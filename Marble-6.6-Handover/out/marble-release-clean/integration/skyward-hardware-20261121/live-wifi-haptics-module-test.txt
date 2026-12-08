@@ -1,0 +1,124 @@
+Dependencies for qcom-hv-haptics:
+Soft pre-dependencies:
+
+Hard dependencies:
+/vendor_dlkm/lib/modules/qmi_helpers.ko
+/vendor_dlkm/lib/modules/qcom_pdr_msg.ko
+/vendor_dlkm/lib/modules/gh_arm_drv.ko
+/vendor_dlkm/lib/modules/gh_dbl.ko
+/vendor_dlkm/lib/modules/gh_msgq.ko
+/vendor_dlkm/lib/modules/gh_rm_drv.ko
+/vendor_dlkm/lib/modules/debug_symbol.ko
+/vendor_dlkm/lib/modules/smem.ko
+/vendor_dlkm/lib/modules/minidump.ko
+/vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+/vendor_dlkm/lib/modules/qcom_glink.ko
+/vendor_dlkm/lib/modules/qcom_glink_smem.ko
+/vendor_dlkm/lib/modules/qcom_smd.ko
+/vendor_dlkm/lib/modules/rproc_qcom_common.ko
+/vendor_dlkm/lib/modules/pdr_interface.ko
+/vendor_dlkm/lib/modules/qti_pmic_glink.ko
+/vendor_dlkm/lib/modules/panel_event_notifier.ko
+/vendor_dlkm/lib/modules/qti_battery_charger_main.ko
+/vendor_dlkm/lib/modules/qpnp-pbs.ko
+/vendor_dlkm/lib/modules/qcom-hv-haptics.ko
+Soft post-dependencies:
+
+Dependencies for qrtr-mhi:
+Soft pre-dependencies:
+
+Hard dependencies:
+/vendor_dlkm/lib/modules/gh_arm_drv.ko
+/vendor_dlkm/lib/modules/gh_dbl.ko
+/vendor_dlkm/lib/modules/gh_msgq.ko
+/vendor_dlkm/lib/modules/gh_rm_drv.ko
+/vendor_dlkm/lib/modules/debug_symbol.ko
+/vendor_dlkm/lib/modules/smem.ko
+/vendor_dlkm/lib/modules/minidump.ko
+/vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+/vendor_dlkm/lib/modules/qcom_glink.ko
+/vendor_dlkm/lib/modules/qcom_glink_smem.ko
+/vendor_dlkm/lib/modules/qcom_smd.ko
+/vendor_dlkm/lib/modules/rproc_qcom_common.ko
+/vendor_dlkm/lib/modules/proxy-consumer.ko
+/vendor_dlkm/lib/modules/debug-regulator.ko
+/vendor_dlkm/lib/modules/gdsc-regulator.ko
+/vendor_dlkm/lib/modules/clk-qcom.ko
+/vendor_dlkm/lib/modules/pci-msm-drv.ko
+/vendor_dlkm/lib/modules/mhi.ko
+/vendor_dlkm/lib/modules/qrtr.ko
+/vendor_dlkm/lib/modules/qrtr-mhi.ko
+Soft post-dependencies:
+
+mode is 0
+mod_dirs is: /vendor_dlkm/lib/modules
+modules is: qcom-hv-haptics
+module parameters is: 
+Loading module /vendor_dlkm/lib/modules/qmi_helpers.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_pdr_msg.ko with args ''
+Loading module /vendor_dlkm/lib/modules/gh_arm_drv.ko with args ''
+Loading module /vendor_dlkm/lib/modules/gh_dbl.ko with args ''
+Loading module /vendor_dlkm/lib/modules/gh_msgq.ko with args ''
+Loading module /vendor_dlkm/lib/modules/gh_rm_drv.ko with args ''
+Loading module /vendor_dlkm/lib/modules/debug_symbol.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_hwspinlock.ko with args ''
+Loading module /vendor_dlkm/lib/modules/smem.ko with args ''
+Loading module /vendor_dlkm/lib/modules/minidump.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_ipc_logging.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_glink.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_glink_smem.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_smd.ko with args ''
+Loading module /vendor_dlkm/lib/modules/rproc_qcom_common.ko with args ''
+Loading module /vendor_dlkm/lib/modules/pdr_interface.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qti_pmic_glink.ko with args ''
+Loading module /vendor_dlkm/lib/modules/panel_event_notifier.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qti_battery_charger_main.ko with args ''
+Loaded kernel module /vendor_dlkm/lib/modules/qti_battery_charger_main.ko
+Loading module /vendor_dlkm/lib/modules/qpnp-pbs.ko with args ''
+Loaded kernel module /vendor_dlkm/lib/modules/qpnp-pbs.ko
+Loading module /vendor_dlkm/lib/modules/qcom-hv-haptics.ko with args ''
+Loaded kernel module /vendor_dlkm/lib/modules/qcom-hv-haptics.ko
+qcom_hv_haptics 131072 0 - Live 0x0000000000000000
+N: Name="qcom-hv-haptics"
+P: Phys=
+S: Sysfs=/devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-03/c42d000.qcom,spmi:qcom,pm8350b@3:qcom,hv-haptics@f000/input/input7
+U: Uniq=
+H: Handlers=event7 
+B: PROP=0
+B: EV=200001
+B: FF=120270000 0
+
+[   73.663279] qcom-hv-haptics c42d000.qcom,spmi:qcom,pm8350b@3:qcom,hv-haptics@f000: haptics revision: HAP_CFG 0x200, HAP_PTN 0x200, HAP_HBST 0x1, hw_type 2
+[   73.664946] input: qcom-hv-haptics as /devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-03/c42d000.qcom,spmi:qcom,pm8350b@3:qcom,hv-haptics@f000/input/input7
+mode is 0
+mod_dirs is: /vendor_dlkm/lib/modules
+modules is: qrtr-mhi
+module parameters is: 
+Loading module /vendor_dlkm/lib/modules/gh_arm_drv.ko with args ''
+Loading module /vendor_dlkm/lib/modules/gh_dbl.ko with args ''
+Loading module /vendor_dlkm/lib/modules/gh_msgq.ko with args ''
+Loading module /vendor_dlkm/lib/modules/gh_rm_drv.ko with args ''
+Loading module /vendor_dlkm/lib/modules/debug_symbol.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_hwspinlock.ko with args ''
+Loading module /vendor_dlkm/lib/modules/smem.ko with args ''
+Loading module /vendor_dlkm/lib/modules/minidump.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_ipc_logging.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_glink.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_glink_smem.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_smd.ko with args ''
+Loading module /vendor_dlkm/lib/modules/rproc_qcom_common.ko with args ''
+Loading module /vendor_dlkm/lib/modules/proxy-consumer.ko with args ''
+Loading module /vendor_dlkm/lib/modules/debug-regulator.ko with args ''
+Loading module /vendor_dlkm/lib/modules/gdsc-regulator.ko with args ''
+Loading module /vendor_dlkm/lib/modules/clk-qcom.ko with args ''
+Loading module /vendor_dlkm/lib/modules/pci-msm-drv.ko with args ''
+Loaded kernel module /vendor_dlkm/lib/modules/pci-msm-drv.ko
+Loading module /vendor_dlkm/lib/modules/mhi.ko with args ''
+Loaded kernel module /vendor_dlkm/lib/modules/mhi.ko
+Loading module /vendor_dlkm/lib/modules/qrtr.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qrtr-mhi.ko with args ''
+Loaded kernel module /vendor_dlkm/lib/modules/qrtr-mhi.ko
+qrtr_mhi 20480 0 - Live 0x0000000000000000
+mhi 155648 1 qrtr_mhi, Live 0x0000000000000000
+qcom_hv_haptics 131072 0 - Live 0x0000000000000000
+/sys/bus/mhi/drivers/qcom_mhi_qrtr

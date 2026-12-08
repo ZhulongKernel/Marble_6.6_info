@@ -1,0 +1,28 @@
+{
+  "status": "PASS_OFFLINE_ONLY_NOT_READY_FOR_DEVICE",
+  "variants": {
+    "control-no-kpm-v2": {
+      "boot_sha256": "a5cabaccd441e3a20712c8bdae99ce64bd9f476a48d0ca075c6ba52869945dda",
+      "vbmeta_sha256": "4a62cb3e6c35c198212eedc24408b180150abf4e0a5a2d7d956f6d19b89d1eb3",
+      "kernel_sha256": "c8b4d097c9271ad9ece374a29942fe19e1b21dadee38ca2008c0f3f7ffffbfc0",
+      "boot_descriptor_and_signature_pass": true
+    },
+    "kpm-pe-corrected-v2": {
+      "boot_sha256": "f7f23fa6c5a25f1c00e8ac400f07951488a724932e4862760163d1f4a797ef10",
+      "vbmeta_sha256": "901d21e78dc253b0e72f6b39eef635ebd7d351713fad9fef53d9a4e4aa11880b",
+      "kernel_sha256": "2e18cd2fdd3406bde12210845a26682e4f99c78de55c3e1286aee52827aeef44",
+      "boot_descriptor_and_signature_pass": true
+    }
+  },
+  "same_441_modules_vendor_boot_vendor_dtbo_avb_chain": true,
+  "PE_control_changes_limited_to_recorded_fields": true,
+  "synthetic_PE_loader": {
+    "target_offset": "0x30b8000",
+    "before_mapped": "00000000000000000000000000000000",
+    "after_mapped": "e9030091ebfffff06b4116916b012091",
+    "file_target_bytes": "e9030091ebfffff06b4116916b012091",
+    "scope": "section copy and zero-fill only; no EFI stub, firmware, instruction execution or boot tested"
+  },
+  "security_tradeoff": "PE .data writable+executable in corrected variant",
+  "runtime_and_bootloader_behavior": "unknown"
+}

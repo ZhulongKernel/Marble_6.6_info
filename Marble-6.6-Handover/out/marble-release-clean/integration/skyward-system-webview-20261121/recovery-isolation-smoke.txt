@@ -1,0 +1,13 @@
+6.6.144-4k-marble-r1
+# CONFIG_USER_NS is not set
+# CONFIG_PID_NS is not set
+CONFIG_ANDROID_BINDERFS=y
+BinderFS filesystem: present
+PID namespace limit interface: present
+Skyward ramdisk marker: present
+Guest binder: 506:8, Binder protocol 8
+Guest hwbinder: 506:9, Binder protocol 8
+Guest vndbinder: 506:10, Binder protocol 8
+Scratch data is on private tmpfs; no Android services started
+Private PID namespace unavailable: Invalid argument (errno=22)
+Recovery mount IDs and original Binder service processes unchanged

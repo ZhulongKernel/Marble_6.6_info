@@ -1,0 +1,23 @@
+#!/system/bin/sh
+umask 077
+PATH=/system/bin:/sbin:/vendor/bin:/bin
+export PATH
+OUTFD=$2
+ZIPFILE=$3
+case "$OUTFD" in ''|*[!0-9]*) exit 1;; esac
+test "$OUTFD" -ge 3 2>/dev/null || exit 1
+ui() { printf 'ui_print %s\nui_print\n' "$1" >"/proc/self/fd/$OUTFD"; }
+test "$(id -u)" = 0 && test -r "$ZIPFILE" || exit 1
+WORK=$(mktemp -d /tmp/marble-install.XXXXXX) || exit 1
+trap 'rm -rf -- "$WORK"' EXIT
+if ! command -v unzip >/dev/null; then ui "Recovery unzip required"; exit 1; fi
+for item in install.sh tools/busybox tools/marble-tool tools/lptools tools/zipstore; do
+    entry="$WORK/$(basename "$item")"
+    unzip -p "$ZIPFILE" "$item" >"$entry" && test -s "$entry" || { ui "Missing ZIP entry $item"; exit 1; }
+done
+chmod 700 "$WORK/busybox" "$WORK/marble-tool" "$WORK/lptools" "$WORK/zipstore" || exit 1
+unset LD_PRELOAD LD_LIBRARY_PATH
+export OUTFD ZIPFILE WORK
+"$WORK/busybox" sh "$WORK/install.sh"
+exit $?
+

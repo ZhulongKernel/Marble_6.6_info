@@ -1,0 +1,81 @@
+I:Command 'install /sdcard/Download/Marble-5.10-to-6.6-HyperOS-OS2-OS3-AVB-OFF-r25.zip' received
+I:operation_start: 'TWRP CLI Command'
+I:Inserting 'install /sdcard/Download/Marble-5.10-to-6.6-HyperOS-OS2-OS3-AVB-OFF-r25.zip'
+I:command is: 'install'
+I:value is: '/sdcard/Download/Marble-5.10-to-6.6-HyperOS-OS2-OS3-AVB-OFF-r25.zip'
+正在安装 Zip 刷机包“/sdcard/Download/Marble-5.10-to-6.6-HyperOS-OS2-OS3-AVB-OFF-r25.zip”
+I:Update binary zip
+Verifying package compatibility...
+Package doesn't contain compatibility.zip entry
+I:Extracting updater binary 'META-INF/com/google/android/update-binary'
+I:Zip does not contain SELinux file_contexts file in its root.
+Bootloader unlock confirmed from kernel bootconfig (Recovery properties absent).
+Target: current Marble slot _a
+选择 Marble 6.6 内核 / Select the Marble 6.6 kernel
+音量上 / Volume Up: 裸 GKI / Bare GKI
+音量下 / Volume Down: SukiSU Nova
+单按选择，90 秒无操作则停止 / Press once to choose; timeout after 90 seconds.
+I:TWFunc::SetBrightness: Setting brightness control to 420
+已选择 / Selected: SukiSU Nova
+生成一键恢复 ZIP？ / Create a one-click restore ZIP?
+音量上 / Volume Up: 备份并继续 / Back up and continue
+音量下 / Volume Down: 跳过备份并继续 / Skip backup and continue
+单按选择，90 秒无操作则停止 / Press once to choose; timeout after 90 seconds.
+已选择 / Selected: 备份并继续 / Back up and continue
+Loading portable tools and checking the installed ROM...
+ROM compatibility profile: hypert-os406-marble
+Rebuilding vendor from the installed partition
+I:TWFunc::SetBrightness: Setting brightness control to 5
+I:TWFunc::SetBrightness: Setting brightness control to 0
+I:Found no matching fstab entry for uevent device '/devices/virtual/block/loop9' - change
+Checking rebuilt vendor.img on read-only /dev/block/loop9
+vendor/bin/ATFWD-daemon differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f61746677645f657865633a733000", "753a6f626a6563745f723a76656e646f725f61746677645f657865633a73300000"]}
+vendor/bin/MI_IC differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a6d695f69635f657865633a733000", "753a6f626a6563745f723a6d695f69635f657865633a73300000"]}
+vendor/bin/MI_RIC differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a6d695f7269635f657865633a733000", "753a6f626a6563745f723a6d695f7269635f657865633a73300000"]}
+vendor/bin/adpl differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f6164706c5f657865633a733000", "753a6f626a6563745f723a76656e646f725f6164706c5f657865633a73300000"]}
+vendor/bin/adsprpcd differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f61647370727063645f657865633a733000", "753a6f626a6563745f723a76656e646f725f61647370727063645f657865633a73300000"]}
+vendor/bin/audioadsprpcd differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f617564696f61647370727063645f657865633a733000", "753a6f626a6563745f723a76656e646f725f617564696f61647370727063645f657865633a73300000"]}
+vendor/bin/batterysecret differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a626174746572797365637265745f657865633a733000", "753a6f626a6563745f723a626174746572797365637265745f657865633a73300000"]}
+vendor/bin/cdsprpcd differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f63647370727063645f657865633a733000", "753a6f626a6563745f723a76656e646f725f63647370727063645f657865633a73300000"]}
+vendor/bin/charge_logger differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a6368617267655f6c6f676765725f657865633a733000", "753a6f626a6563745f723a6368617267655f6c6f676765725f657865633a73300000"]}
+vendor/bin/cnd differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f636e645f657865633a733000", "753a6f626a6563745f723a76656e646f725f636e645f657865633a73300000"]}
+vendor/bin/cnss-daemon differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f77636e73735f736572766963655f657865633a733000", "753a6f626a6563745f723a76656e646f725f77636e73735f736572766963655f657865633a73300000"]}
+vendor/bin/cnss_diag differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f77636e73735f736572766963655f657865633a733000", "753a6f626a6563745f723a76656e646f725f77636e73735f736572766963655f657865633a73300000"]}
+vendor/bin/diag-router differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f646961672d726f757465725f657865633a733000", "753a6f626a6563745f723a76656e646f725f646961672d726f757465725f657865633a73300000"]}
+vendor/bin/diag_mdlog differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f716c6f67645f657865633a733000", "753a6f626a6563745f723a76656e646f725f716c6f67645f657865633a73300000"]}
+vendor/bin/displayfeature differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f646973706c6179666561747572655f657865633a733000", "753a6f626a6563745f723a76656e646f725f646973706c6179666561747572655f657865633a73300000"]}
+vendor/bin/dpmQmiMgr differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f68616c5f64706d516d694d67725f657865633a733000", "753a6f626a6563745f723a76656e646f725f68616c5f64706d516d694d67725f657865633a73300000"]}
+vendor/bin/dspservice differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f647370736572766963655f657865633a733000", "753a6f626a6563745f723a76656e646f725f647370736572766963655f657865633a73300000"]}
+vendor/bin/edgnss-daemon differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f6c6f636174696f6e5f657865633a733000", "753a6f626a6563745f723a76656e646f725f6c6f636174696f6e5f657865633a73300000"]}
+vendor/bin/embmsslServer differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f68616c5f656d626d73736c5f7174695f657865633a733000", "753a6f626a6563745f723a76656e646f725f68616c5f656d626d73736c5f7174695f657865633a73300000"]}
+vendor/bin/engine-service differs (expected, actual): {"xattrs.security.selinux": ["753a6f626a6563745f723a76656e646f725f6c6f636174696f6e5f656e67696e655f736572766963655f657865633a733000", "753a6f626a6563745f723a76656e646f725f6c6f636174696f6e5f656e67696e655f736572766963655f657865633a73300000"]}
+I:Found no matching fstab entry for uevent device '/devices/virtual/block/loop9' - change
+Traceback (most recent call last):
+  File "/tmp/marble-install.UgqgnA/stage/stage.py", line 487, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/marble-install.UgqgnA/stage/stage.py", line 484, in main
+    stage(archive, config, spec, args.output, args.private, args.variant, args.hardware_root)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/marble-install.UgqgnA/stage/stage.py", line 368, in stage
+    recipes.fs_stage(components, base, recipe["filesystem"][name],
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     output, "mkfs.erofs", name, target(name),
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     module_metadata=metadata.get(name))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/marble-install.UgqgnA/stage/recipes.py", line 240, in fs_stage
+    raise_if(mismatch_count, f"{partition} filesystem verification failed for {mismatch_count} paths")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/marble-install.UgqgnA/stage/recipes.py", line 247, in raise_if
+    raise ValueError(explanation)
+ValueError: vendor filesystem verification failed for 492 paths
+ERROR: Staging or AVB verification failed for the current ROM
+No partition image or logical layout was written.
+Updater 过程结束，错误: 1
+I:Install took 89 second(s).
+安装 Zip 刷机包“/sdcard/Download/Marble-5.10-to-6.6-HyperOS-OS2-OS3-AVB-OFF-r25.zip”时出错
+脚本执行完毕
+I:Done reading ORS command from command line
+I:operation_end - status=0
+I:TWFunc::SetBrightness: Setting brightness control to 420

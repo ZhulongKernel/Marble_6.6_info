@@ -1,0 +1,15 @@
+Verifying image /var/tmp/marble-early-log-fxflhz5j/vendor_boot.img using embedded public key
+vbmeta: Successfully verified footer and NONE vbmeta struct in /var/tmp/marble-early-log-fxflhz5j/vendor_boot.img
+vendor_boot: Successfully verified sha256 hash of /var/tmp/marble-early-log-fxflhz5j/vendor_boot.img for image of 28545024 bytes
+{
+  "image": "vendor_boot_a-r30-listener10-early-log.img",
+  "sha256": "8cade04076d8f534e0419a2d2f33c7df6bc61e2a8ec8832d33f5c9b43fb786e6",
+  "base_sha256": "81b4593c5232269f841f83f4527d1c414df0b212d22aee72602a11a751b25698",
+  "bytes": 100663296,
+  "bootconfig_added": [
+    "kernel.log_buf_len = \"16M\"",
+    "kernel.qseecom_dlkm.dyndbg = \"format 'Service %d is registered' +pt; format 'scm_resp->result' +pt; format 'waking up rcv_req_wq' +pt\""
+  ],
+  "ramdisk_dtb_table_unchanged": true,
+  "device_tested": false
+}

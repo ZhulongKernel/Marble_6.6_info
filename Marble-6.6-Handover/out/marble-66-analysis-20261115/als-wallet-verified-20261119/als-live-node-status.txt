@@ -1,0 +1,12 @@
+1
+crw------- 1 root root u:object_r:device:s0  10, 269 1970-09-20 04:15 /dev/disp_feature
+lrwxrwxrwx 1 root root u:object_r:sysfs:s0         0 2026-11-19 10:44 /sys/class/misc/disp_feature -> ../../devices/virtual/misc/disp_feature
+MAJOR=10
+MINOR=269
+DEVNAME=mi_display/disp_feature
+msm_drm              3215360  12 
+[    3.241915] modprobe: Loading module /vendor_dlkm/lib/modules/msm_drm.ko with args 'dsi_display0=qcom,mdss_dsi_m16t_36_0d_0b_dsc_vid: oled_wp=0000000000000000 debugpolicy=0x20'
+[    3.436262] [drm] Initialized msm_drm 1.4.0 20130625 for ae00000.qcom,mdss_mdp on minor 0
+[    3.438543] modprobe: Loaded kernel module /vendor_dlkm/lib/modules/msm_drm.ko
+[   10.123396] fgetpriority: Unknown symbol __symbol_get (err -2)
+[   10.124615] fgetpriority: Unknown symbol __symbol_get (err -2)

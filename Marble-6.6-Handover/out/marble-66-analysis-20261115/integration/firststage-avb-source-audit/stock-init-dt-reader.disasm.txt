@@ -1,0 +1,120 @@
+
+<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/stock/boot-ramdisk/init:     file format elf64-littleaarch64
+
+
+Disassembly of section .text:
+
+00000000002e83fc <.text+0x163fc>:
+  2e83fc:	d10143ff 	sub	sp, sp, #0x50
+  2e8400:	a9027bfd 	stp	x29, x30, [sp, #32]
+  2e8404:	f9001bf5 	str	x21, [sp, #48]
+  2e8408:	a9044ff4 	stp	x20, x19, [sp, #64]
+  2e840c:	910083fd 	add	x29, sp, #0x20
+  2e8410:	d53bd055 	mrs	x21, tpidr_el0
+  2e8414:	f94016a8 	ldr	x8, [x21, #40]
+  2e8418:	aa0103f3 	mov	x19, x1
+  2e841c:	aa0003e1 	mov	x1, x0
+  2e8420:	f81f83a8 	stur	x8, [x29, #-8]
+  2e8424:	f0000b88 	adrp	x8, 0x45b000
+  2e8428:	a9007fff 	stp	xzr, xzr, [sp]
+  2e842c:	f9000bff 	str	xzr, [sp, #16]
+  2e8430:	91038108 	add	x8, x8, #0xe0
+  2e8434:	08dffd08 	ldarb	w8, [x8]
+  2e8438:	36000648 	tbz	w8, #0, 0x2e8500
+  2e843c:	f0000b80 	adrp	x0, 0x45b000
+  2e8440:	91032000 	add	x0, x0, #0xc8
+  2e8444:	910003e8 	mov	x8, sp
+  2e8448:	97ffe0e5 	bl	0x2e07dc
+  2e844c:	910003e0 	mov	x0, sp
+  2e8450:	aa1303e1 	mov	x1, x19
+  2e8454:	2a1f03e2 	mov	w2, wzr
+  2e8458:	94014d06 	bl	0x33b870
+  2e845c:	2a1f03f4 	mov	w20, wzr
+  2e8460:	360002c0 	tbz	w0, #0, 0x2e84b8
+  2e8464:	39400268 	ldrb	w8, [x19]
+  2e8468:	37000128 	tbnz	w8, #0, 0x2e848c
+  2e846c:	d341fd08 	lsr	x8, x8, #1
+  2e8470:	34000228 	cbz	w8, 0x2e84b4
+  2e8474:	d1000508 	sub	x8, x8, #0x1
+  2e8478:	531f7909 	lsl	w9, w8, #1
+  2e847c:	8b080268 	add	x8, x19, x8
+  2e8480:	39000269 	strb	w9, [x19]
+  2e8484:	3900051f 	strb	wzr, [x8, #1]
+  2e8488:	14000007 	b	0x2e84a4
+  2e848c:	f9400668 	ldr	x8, [x19, #8]
+  2e8490:	b4000308 	cbz	x8, 0x2e84f0
+  2e8494:	f9400a69 	ldr	x9, [x19, #16]
+  2e8498:	d1000508 	sub	x8, x8, #0x1
+  2e849c:	f9000668 	str	x8, [x19, #8]
+  2e84a0:	3828693f 	strb	wzr, [x9, x8]
+  2e84a4:	52800034 	mov	w20, #0x1                   	// #1
+  2e84a8:	394003e8 	ldrb	w8, [sp]
+  2e84ac:	370000a8 	tbnz	w8, #0, 0x2e84c0
+  2e84b0:	14000006 	b	0x2e84c8
+  2e84b4:	2a1f03f4 	mov	w20, wzr
+  2e84b8:	394003e8 	ldrb	w8, [sp]
+  2e84bc:	36000068 	tbz	w8, #0, 0x2e84c8
+  2e84c0:	f9400be0 	ldr	x0, [sp, #16]
+  2e84c4:	940447e7 	bl	0x3fa460
+  2e84c8:	f94016a8 	ldr	x8, [x21, #40]
+  2e84cc:	f85f83a9 	ldur	x9, [x29, #-8]
+  2e84d0:	eb09011f 	cmp	x8, x9
+  2e84d4:	540003c1 	b.ne	0x2e854c  // b.any
+  2e84d8:	2a1403e0 	mov	w0, w20
+  2e84dc:	a9444ff4 	ldp	x20, x19, [sp, #64]
+  2e84e0:	f9401bf5 	ldr	x21, [sp, #48]
+  2e84e4:	a9427bfd 	ldp	x29, x30, [sp, #32]
+  2e84e8:	910143ff 	add	sp, sp, #0x50
+  2e84ec:	d65f03c0 	ret
+  2e84f0:	2a1f03f4 	mov	w20, wzr
+  2e84f4:	394003e8 	ldrb	w8, [sp]
+  2e84f8:	3707fe48 	tbnz	w8, #0, 0x2e84c0
+  2e84fc:	17fffff3 	b	0x2e84c8
+  2e8500:	f0000b80 	adrp	x0, 0x45b000
+  2e8504:	91038000 	add	x0, x0, #0xe0
+  2e8508:	aa0103f4 	mov	x20, x1
+  2e850c:	94043f58 	bl	0x3f826c
+  2e8510:	aa1403e1 	mov	x1, x20
+  2e8514:	34fff940 	cbz	w0, 0x2e843c
+  2e8518:	97ffff3a 	bl	0x2e8200
+  2e851c:	90000b80 	adrp	x0, 0x458000
+  2e8520:	f9430800 	ldr	x0, [x0, #1552]
+  2e8524:	f0000b81 	adrp	x1, 0x45b000
+  2e8528:	f0000b82 	adrp	x2, 0x45b000
+  2e852c:	91032021 	add	x1, x1, #0xc8
+  2e8530:	91000042 	add	x2, x2, #0x0
+  2e8534:	9405a3ed 	bl	0x4514e8
+  2e8538:	f0000b80 	adrp	x0, 0x45b000
+  2e853c:	91038000 	add	x0, x0, #0xe0
+  2e8540:	94043f7a 	bl	0x3f8328
+  2e8544:	aa1403e1 	mov	x1, x20
+  2e8548:	17ffffbd 	b	0x2e843c
+  2e854c:	94052143 	bl	0x430a58
+  2e8550:	d10103ff 	sub	sp, sp, #0x40
+  2e8554:	a9027bfd 	stp	x29, x30, [sp, #32]
+  2e8558:	a9034ff4 	stp	x20, x19, [sp, #48]
+  2e855c:	910083fd 	add	x29, sp, #0x20
+  2e8560:	d53bd054 	mrs	x20, tpidr_el0
+  2e8564:	f9401688 	ldr	x8, [x20, #40]
+  2e8568:	aa0103f3 	mov	x19, x1
+  2e856c:	910003e1 	mov	x1, sp
+  2e8570:	f81f83a8 	stur	x8, [x29, #-8]
+  2e8574:	a9007fff 	stp	xzr, xzr, [sp]
+  2e8578:	f9000bff 	str	xzr, [sp, #16]
+  2e857c:	97ffffa0 	bl	0x2e83fc
+  2e8580:	394003e9 	ldrb	w9, [sp]
+  2e8584:	36000400 	tbz	w0, #0, 0x2e8604
+  2e8588:	f94007eb 	ldr	x11, [sp, #8]
+  2e858c:	3940026a 	ldrb	w10, [x19]
+  2e8590:	f940066c 	ldr	x12, [x19, #8]
+  2e8594:	d341fd28 	lsr	x8, x9, #1
+  2e8598:	7200013f 	tst	w9, #0x1
+  2e859c:	9a8b0102 	csel	x2, x8, x11, eq	// eq = none
+  2e85a0:	d341fd4b 	lsr	x11, x10, #1
+  2e85a4:	7200015f 	tst	w10, #0x1
+  2e85a8:	9a8c016b 	csel	x11, x11, x12, eq	// eq = none
+  2e85ac:	eb0b005f 	cmp	x2, x11
+  2e85b0:	540002a1 	b.ne	0x2e8604  // b.any
+  2e85b4:	f9400beb 	ldr	x11, [sp, #16]
+  2e85b8:	f9400a6e 	ldr	x14, [x19, #16]
+  2e85bc:	910003ec 	mov	x12, sp

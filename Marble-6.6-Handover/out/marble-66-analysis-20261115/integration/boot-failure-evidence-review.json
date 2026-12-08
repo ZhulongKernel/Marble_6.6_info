@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "reviewed_utc": "2026-11-15T13:05:22.026183+00:00",
+  "scope": "Offline evidence review only; no phone commands, no image mutation, no flash, no reboot, no source download or compilation.",
+  "status": "FAILURE_CHAIN_CONFIRMED_INIT_EXIT_TRIGGER_UNRESOLVED",
+  "conclusion": {
+    "proven": "Exact 6.6.144 g225ffe72 kernel ran first-stage init, enumerated UFS, then PID 1 exited via exit_group with status 127 at 1.801841 s. Kernel panic was followed by gh-watchdog bite at 1.804063 s.",
+    "unresolved": "The userspace condition causing PID 1 to exit is not present in the captured log. Exit status 127 alone does not identify linker, missing executable, AVB, KernelSU, decryption or a particular failed module.",
+    "supersedes": "The initial UNKNOWN assessment concerned missing live logs and empty post-rollback pstore; later recovered last_kmsg supplies the failure chain."
+  },
+  "proven_stages": [
+    {
+      "stage": "Linux entry",
+      "file": "device-readonly/crash-record-inventory-20261115T125611Z/last_kmsg.txt",
+      "line": 3,
+      "evidence": "Linux 6.6.144-android15-8-g225ffe72c6f3-4k, r510928 clang18"
+    },
+    {
+      "stage": "ramoops registration",
+      "file": "device-readonly/crash-record-inventory-20261115T125611Z/last_kmsg.txt",
+      "lines": [
+        631,
+        632,
+        633,
+        634
+      ],
+      "seconds": 0.060774,
+      "evidence": "ramoops console enabled, Registered ramoops, 4 MiB at 0xa7000000, probe returns 0"
+    },
+    {
+      "stage": "Initial /init executed",
+      "file": "device-readonly/crash-record-inventory-20261115T125611Z/last_kmsg.txt",
+      "lines": [
+        2928,
+        2934
+      ],
+      "seconds": 0.170974,
+      "evidence": "Run /init as init process; init first stage started"
+    },
+    {
+      "stage": "Initial module loading",
+      "file": "device-readonly/crash-record-inventory-20261115T125611Z/last_kmsg.txt",
+      "lines": [
+        2935,
+        2938,
+        2939,
+        2942,
+        2943,
+        2946,
+        2947,
+        2950,
+        2951
+      ],
+      "evidence": "Four gh modules report loaded; fifth loading message names qcom-scm. Kernel qcom_scm initialization/probe later returns 0. Silence is not proof fifth module failed."
+    },
+    {
+      "stage": "UFS block devices and EXT4 access",
+      "file": "device-readonly/crash-record-inventory-20261115T125611Z/last_kmsg.txt",
+      "lines": [
+        4674,
+        4675,
+        4676,
+        4677
+      ],
+      "seconds": 0.770771,
+      "evidence": "UFS sda-sdf and partitions enumerated beforehand; sda17 EXT4 recovery/mount/unmount/remount completes. Partition purpose and /data decryption are not established by these lines."
+    },
+    {
+      "stage": "PID 1 userspace exit causes panic",
+      "file": "device-readonly/crash-record-inventory-20261115T125611Z/last_kmsg.txt",
+      "lines": [
+        4678,
+        4679,
+        4686,
+        4687,
+        4688,
+        4689,
+        4690
+      ],
+      "seconds": 1.801841,
+      "evidence": "Attempted to kill init exitcode=0x00007f00; __arm64_sys_exit_group in EL0 syscall stack. Exit status is 127."
+    },
+    {
+      "stage": "Watchdog consequence",
+      "file": "device-readonly/crash-record-inventory-20261115T125611Z/last_kmsg.txt",
+      "line": 4907,
+      "seconds": 1.804063,
+      "evidence": "QCOM Apps Watchdog bite after panic, not established as original trigger."
+    }
+  ],
+  "init_integrity": {
+    "method": "Read actual candidate boot v4 header offsets; hash compressed ramdisk; decompress with local lz4 to memory; parse newc CPIO; compare init bytes to stock; inspect ELF program headers with readelf.",
+    "stock_and_candidate_compressed_ramdisk_bytes": 1380093,
+    "compressed_sha256": "9cce5e72d95d18a7947697b41b34cee1bde57dd93a22152e70146126f2053ac6",
+    "candidate_ramdisk_offset": 37269504,
+    "stock_ramdisk_offset": 46862336,
+    "candidate_cpio_bytes": 2527744,
+    "candidate_cpio_sha256": "7d935a761f775a1843e222bd8ab0718d43446f9582192ce1f2cc8715518a5247",
+    "init_bytes": 2523864,
+    "init_sha256": "a4400f3de64c620d542425c57767a679d73f12b7b6b6111529fe5926fe6d7120",
+    "candidate_init_equals_stock": true,
+    "elf": "ELF64 AArch64 ET_EXEC, statically linked; 10 program headers; no PT_INTERP or PT_DYNAMIC.",
+    "interpretation": "Initial /init dynamic-linker absence is excluded. Later exec or linker failure is possible but not demonstrated; do not label exit 127 as linker failure."
+  },
+  "logging_risks": {
+    "devkmsg": {
+      "observed_init_messages": 10,
+      "last_message": "Loading module /lib/modules/qcom-scm.ko",
+      "printk_devkmsg_on_absent": true,
+      "assessment": "Strong logging-gap hypothesis: exactly ten init messages before panic within five seconds matches default per-open /dev/kmsg rate limit. No explicit suppressed-message count captured, so not proven which later messages were dropped.",
+      "next_diagnostic_parameter": "printk.devkmsg=on",
+      "reference_scope": "Linux v6.6 upstream implementation; not a claim that the exact donor printk source was fully audited.",
+      "primary_references": [
+        "https://github.com/torvalds/linux/blob/v6.6/kernel/printk/printk.c#L678-L698",
+        "https://github.com/torvalds/linux/blob/v6.6/kernel/printk/printk.c#L849-L869",
+        "https://github.com/torvalds/linux/blob/v6.6/include/linux/ratelimit_types.h#L7-L8"
+      ]
+    },
+    "command_line": {
+      "file": "device-readonly/crash-record-inventory-20261115T125611Z/last_kmsg.txt",
+      "lines": [
+        151,
+        152,
+        154
+      ],
+      "requested_boot_parameters": "loglevel=7 ignore_loglevel printk.time=1 initcall_debug log_buf_len=4M",
+      "final_appended_parameters": "log_buf_len=2M loglevel=6 msm_geni_serial.con_enabled=0",
+      "actual_log_buffer_data_bytes": 2097152,
+      "ignore_loglevel_confirmed_line": 9,
+      "console": "ttynull; no active physical UART capture established",
+      "risk": "Requested boot header parameters are not necessarily final effective values; source CONFIG_CMDLINE, DT, vendor, boot and bootloader contributions coexist."
+    },
+    "persistence": {
+      "physical_range": "0xa7000000..0xa73fffff",
+      "bytes": 4194304,
+      "console_bytes": 2097152,
+      "pmsg_bytes": 2097152,
+      "dedicated_panic_record_bytes": 0,
+      "evidence": "Matched DT uses console 2 MiB + pmsg 2 MiB, no record-size; Linux binding defaults record-size to zero. Actual failed boot registered ramoops and later Xiaomi export preserved last_kmsg.",
+      "risk": "Empty post-rollback /sys/fs/pstore did not imply no crash record. Registration alone does not guarantee persistence, stock-reader compatibility or a dedicated dmesg-ramoops file.",
+      "diagnostic_choice": "Preserve existing console/pmsg offsets for stock reader compatibility; do not invent reserved-memory addresses or relayout merely to add a panic record. panic=0 may prevent automatic kernel panic timeout but cannot promise to stop the observed gh-watchdog bite."
+    }
+  },
+  "avb_assessment": {
+    "staged_vbmeta_flags": 0,
+    "staged_vbmeta_system_flags": 0,
+    "known_good_backup_flags": 3,
+    "offline_candidate_lab_signatures": "Valid according to existing chain audit; this is not proof of ABL lab-key trust.",
+    "proven_now": "This crash demonstrates kernel handoff and first-stage init, so rejection before Linux entry is not the observed failure endpoint.",
+    "remaining_risk": "First-stage AVB, dm-verity or mount policy failure remains possible without the missing init fatal messages. No captured specific AVB failure proves it. Keep flags/key differences explicit; do not disable verification or resign again as a speculative fix.",
+    "readback_limit": "Only vendor_boot readback was supported. Staged flags identify intended input; runtime accepted vbmeta bytes were not independently read back."
+  },
+  "flash_and_rollback": {
+    "candidate": "candidate-v4-device",
+    "seven_partition_commands_okay": true,
+    "flash_failed_count": 0,
+    "rollback_failed_count": 0,
+    "candidate_vendor_boot_readback_sha256": "812c2acafebfda278dfc71c6d2c2eaf8dd150ce9df6b199786cdd282a10fe3e2",
+    "readback_other_six": "Not supported by observed fastbootd; OKAY is not byte readback proof.",
+    "sparse_warning": "Invalid sparse file format at header magic occurs before successful raw-to-sparse transfer in both flash and successful rollback, so not evidence of this boot failure.",
+    "usb_monitor": "No ADB device appeared during the approximately 181-second candidate monitor. Fastboot presence changed several times; this does not distinguish automatic resets from physical-key recovery.",
+    "rollback": "5.10 boot_completed=1, CE available=true, encrypted/file, user confirmed normal OS and usable data. This validates recovery, not candidate decryption."
+  },
+  "normal_log_separation": {
+    "paths": [
+      "device-readonly/log-access-20261115T125034Z",
+      "device-readonly/quoted-root-validation/20261115T125131Z"
+    ],
+    "classification": "Post-rollback current 5.10 boot, not failed 6.6 kernel.",
+    "banner": "Dmesg banner is 5.10.271-Melt-Guxin12; uname output is a different 5.10 string. Neither proves candidate operation.",
+    "noncausal_warnings": [
+      "ramoops_region missing DT resource/probe -22 followed by working fallback ramoops registration",
+      "Failed to get pstore mem",
+      "SELinux AVC denials during a boot that completed"
+    ],
+    "warning": "Do not promote these restored-system warnings to the failed 6.6 root cause."
+  },
+  "not_proven": [
+    "Successful SELinux setup, second-stage init, system/vendor mount completion, Android boot completion or /data CE decryption on 6.6.",
+    "A specific linker, missing binary, first-stage fatal path, KSU preinit path, AVB failure or encryption-key failure as cause of exit 127.",
+    "A graphics failure causing the user-visible flash; screen behavior alone does not locate failure.",
+    "last_tzlog binary contents indicate a TrustZone fault; opaque binary was not decoded.",
+    "Earlier md_history failures belong to this candidate. Only the matching latest record corroborates this crash."
+  ],
+  "next_step": "Deliver a separate diagnostic candidate with printk.devkmsg=on and existing verbose logs, preserving stock init, fstab, encryption inputs, SELinux/CFI and ramoops layout. It is an untested logging candidate, not a boot/decryption fix. No new flash is part of this review.",
+  "source_files": [
+    {
+      "path": "device-test/attempt-1-result.json",
+      "bytes": 2163,
+      "sha256": "4b64b246b5cc5b2e11d224c05b9653ceb5556402cf24e1984599f2a6c1a8a47a"
+    },
+    {
+      "path": "device-test/flash-log.txt",
+      "bytes": 2355,
+      "sha256": "0f0ebcb84bf16caa5ebbed12cf332d46f811ebaa3e68e229e9573a341b9ac283"
+    },
+    {
+      "path": "device-test/rollback-log.txt",
+      "bytes": 2257,
+      "sha256": "1739bb89b4cdc6b1b6a7c5eec6fd01a333151706d994ab2d92c11837c57351b6"
+    },
+    {
+      "path": "device-test/boot-attempt-1/events.json",
+      "bytes": 1068,
+      "sha256": "f7ae83588f27e3369b755801534071e46d80a5c3b433fa2d57388f008354611d"
+    },
+    {
+      "path": "device-test/readback-verification.json",
+      "bytes": 313,
+      "sha256": "00a66a54a0f5868e24b15dea8a00b5ee31c14e47a480ec9fd83ad714dc22151c"
+    },
+    {
+      "path": "device-readonly/crash-record-inventory-20261115T125611Z/last_kmsg.txt",
+      "bytes": 389188,
+      "sha256": "43dfeb8249a1c0a0bd040dd91cc367131004f09690636e1048c2d126e308601c"
+    },
+    {
+      "path": "device-readonly/crash-record-inventory-20261115T125611Z/md_history.txt",
+      "bytes": 6371,
+      "sha256": "c8b339298565f75938991d2bb709260f239bb7e9d2f7bfb7ac2cdf3347ebcf9d"
+    },
+    {
+      "path": "device-readonly/crash-record-inventory-20261115T125611Z/last_tzlog.txt",
+      "bytes": 12332,
+      "sha256": "f8104a816d10f86ca69f14d35bbc3cc99ea2b7fa08f0e64d166d6b73d5f2a3b7"
+    },
+    {
+      "path": "device-readonly/log-access-20261115T125034Z/dmesg.txt",
+      "bytes": 558920,
+      "sha256": "12e095142f65dfad85bb3eeaa48637dd599022b1b8e51c0cb5d5232a84aba32a"
+    },
+    {
+      "path": "device-readonly/quoted-root-validation/20261115T125131Z/dmesg.txt",
+      "bytes": 562634,
+      "sha256": "ead4e240b08c9ce140226ee8ecc26eda95743f4e80f24d999e45268cdddd52e1"
+    },
+    {
+      "path": "device-readonly/quoted-root-validation/20261115T125131Z/identity.txt",
+      "bytes": 203,
+      "sha256": "e0ddf4459335ce92bd5cab6da6a98bef48ddb3b341513bdb036deb18f69553ce"
+    },
+    {
+      "path": "integration/failure-boot-format-audit/image-header-layout-audit.json",
+      "bytes": 68984,
+      "sha256": "d31f5b4b93d7aa365ed0b2eae85f107ebbdcd05ca1ab53d285f271bf61d6382b"
+    }
+  ],
+  "sensitive_scope": "No key files read; no raw log dump embedded; last_tzlog hash only, no unsupported interpretation."
+}

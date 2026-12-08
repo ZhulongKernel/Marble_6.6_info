@@ -1,0 +1,41 @@
+boot=1
+ce=true
+mode=1
+citsensor=running
+drm=msm_drm              3215360  32 
+/sys/class/mi_display/disp_feature
+MAJOR=466
+MINOR=0
+DEVNAME=disp_feature
+ls: /dev/disp_feature: No such file or directory
+crw-rw-rw- 1 root graphics u:object_r:vendor_displayfeature_device:s0  466,   0 1970-09-20 04:25 /dev/mi_display/disp_feature
+COMMAND     PID       USER   FD      TYPE             DEVICE  SIZE/OFF       NODE NAME
+displayfeature@  1466     system    7u      CHR              466,0       0t0       1578 /dev/mi_display/disp_feature
+displayfeature@  1466     system    8u      CHR              466,0       0t0       1578 /dev/mi_display/disp_feature
+displayfeature@  1466     system    9r      CHR              466,0       0t0       1578 /dev/mi_display/disp_feature
+displayfeature@  1466     system   11r      CHR              466,0       0t0       1578 /dev/mi_display/disp_feature
+displayfeature@  1466     system   12r      CHR              466,0       0t0       1578 /dev/mi_display/disp_feature
+surfaceflinger  1592     system   33u      CHR              466,0       0t0       1578 /dev/mi_display/disp_feature
+surfaceflinger  1592     system   34u      CHR              466,0       0t0       1578 /dev/mi_display/disp_feature
+citsensorservic  2343     system   13r      CHR              466,0       0t0       1578 /dev/mi_display/disp_feature
+citsensorservic  2343     system   20r      CHR              466,0       0t0       1578 /dev/mi_display/disp_feature
+/sys/class/backlight/panel0-backlight
+/sys/devices/platform/soc/soc:qcom,dsi-display-primary/panel_power_state=5
+/sys/devices/platform/soc/soc:qcom,dsi-display-primary/dbv=355
+/sys/devices/platform/soc/soc:qcom,dsi-display-primary/dynamic_fps=120
+/sys/class/backlight/panel0-backlight/brightness=322
+/sys/class/backlight/panel0-backlight/actual_brightness=0
+/sys/class/backlight/panel0-backlight/bl_power=0
+[    7.250109] init: Unable to set property 'vendor.display.panel.calibration.status' from uid:1000 gid:1003 pid:1421: SELinux permission check failed
+[    8.416663] thermal_check_panel: count of panel in node PTR_ERR_prim_panel  is: -548424612792
+[   13.281924] BATTERY_CHG: qti_battery_register_panel_notifier_work: ERROR: cookie:00000000a307c5cd
+    mActiveModeId=2
+  mBrightnessReason=automatic
+  mScreenState=ON
+  mScreenBrightness=0.08785216
+  mLightSensorEnabled=true
+  mAmbientLux=48.6
+  mScreenAutoBrightness=0.08785216
+  mAmbientLux=48.6
+  mAmbientLux=3.4028235E38
+  mAmbientLux=48.6

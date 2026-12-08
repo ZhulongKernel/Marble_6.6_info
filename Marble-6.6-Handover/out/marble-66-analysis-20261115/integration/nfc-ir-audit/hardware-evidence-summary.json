@@ -1,0 +1,494 @@
+{
+  "scope": "Saved evidence only. No phone I/O, no card UID or APDU payload copied here.",
+  "inputs": {
+    "device-test/attempt-6/sensors-after-rpc.txt": {
+      "bytes": 92235,
+      "sha256": "c048fac708a7a5366092a18700d7b1943a2500dbb067e037a63379601e1a555e"
+    },
+    "integration/nfc-ir-audit/nfc-snoop-decoded.json": {
+      "bytes": 266014,
+      "sha256": "112f5fa68a48dd6b53da6160697e0c565e3749bf04f9d2e95c57def3bee21c6b"
+    },
+    "integration/nfc-ir-audit/new-ir-spi.c": {
+      "bytes": 4085,
+      "sha256": "df48b330fd347e59ffc244b10245228276a675d5e91d0e5461036326c2b5a927"
+    },
+    "integration/nfc-ir-audit/new-lirc_dev.c": {
+      "bytes": 18238,
+      "sha256": "745fd932a4078914b926b459cc5fbb5b9e3663fdf2c0b64dde1af0216e3753ea"
+    },
+    "integration/nfc-ir-audit/stock/lib64/hw/consumerir.qcom.so": {
+      "bytes": 11112,
+      "sha256": "9161157bc7b63e956c5f70c3419ece29b8fe9927900d47e6e9d08114fed43880"
+    },
+    "integration/nfc-ir-audit/consumerir.qcom.lirc-candidate.so": {
+      "bytes": 6792,
+      "sha256": "21fbb7191c571f110ae919d39cd3a5d77b8fc0495c265d4ae00ec5c38566f596"
+    }
+  },
+  "sensors": {
+    "enumerated_hw_sensors": 51,
+    "saved_recent_event_groups": [
+      {
+        "name": "tcs3701 Ambient Light Sensor Raw Data Non-wakeup",
+        "declared_count": 10,
+        "parsed_count": 10,
+        "first_timestamp_s": 345.793470865,
+        "last_timestamp_s": 345.973470604,
+        "timestamps_strictly_increasing": true,
+        "component_min": [
+          5.0,
+          2.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "component_max": [
+          10.0,
+          7.5,
+          2.5,
+          2.5,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "any_value_changes": true
+      },
+      {
+        "name": "bmi26x Accelerometer Non-wakeup",
+        "declared_count": 50,
+        "parsed_count": 50,
+        "first_timestamp_s": 106.470505176,
+        "last_timestamp_s": 341.145797583,
+        "timestamps_strictly_increasing": true,
+        "component_min": [
+          0.38,
+          7.46,
+          5.2
+        ],
+        "component_max": [
+          0.63,
+          7.96,
+          6.56
+        ],
+        "any_value_changes": true,
+        "three_axis_norm_min_max_m_s2": [
+          9.52329774815426,
+          9.942499685692727
+        ]
+      },
+      {
+        "name": "pocket_mode  Non-wakeup",
+        "declared_count": 3,
+        "parsed_count": 3,
+        "first_timestamp_s": 22.396663481,
+        "last_timestamp_s": 47.874146919,
+        "timestamps_strictly_increasing": true,
+        "component_min": [
+          5.0,
+          -400.0,
+          -1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "component_max": [
+          5.0,
+          55.64,
+          0.0,
+          0.0,
+          54.86,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "any_value_changes": true
+      },
+      {
+        "name": "tcs3701  Non-wakeup",
+        "declared_count": 10,
+        "parsed_count": 10,
+        "first_timestamp_s": 37.8734702,
+        "last_timestamp_s": 341.373470604,
+        "timestamps_strictly_increasing": true,
+        "component_min": [
+          0.0,
+          0.0,
+          1024.0,
+          20.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "component_max": [
+          0.0,
+          2.36,
+          1024.0,
+          20.0,
+          35.0,
+          15.0,
+          12.5,
+          5.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "any_value_changes": true
+      },
+      {
+        "name": "proximity Proximity Sensor Non-wakeup",
+        "declared_count": 11,
+        "parsed_count": 11,
+        "first_timestamp_s": 17.913385929,
+        "last_timestamp_s": 341.408511594,
+        "timestamps_strictly_increasing": true,
+        "component_min": [
+          5.0,
+          0.0,
+          0.0
+        ],
+        "component_max": [
+          5.0,
+          0.0,
+          0.0
+        ],
+        "any_value_changes": false
+      },
+      {
+        "name": "Elevator  Wakeup",
+        "declared_count": 2,
+        "parsed_count": 2,
+        "first_timestamp_s": 73.413211554,
+        "last_timestamp_s": 81.999850958,
+        "timestamps_strictly_increasing": true,
+        "component_min": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "component_max": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "any_value_changes": false
+      },
+      {
+        "name": "NonUi  Non-wakeup",
+        "declared_count": 6,
+        "parsed_count": 6,
+        "first_timestamp_s": 32.023566034,
+        "last_timestamp_s": 47.874017284,
+        "timestamps_strictly_increasing": true,
+        "component_min": [
+          0.0,
+          -400.0,
+          -1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "component_max": [
+          0.0,
+          55.64,
+          0.0,
+          0.0,
+          54.86,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "any_value_changes": true
+      },
+      {
+        "name": "har",
+        "declared_count": 1,
+        "parsed_count": 1,
+        "first_timestamp_s": 53.950435929,
+        "last_timestamp_s": 53.950435929,
+        "timestamps_strictly_increasing": true,
+        "component_min": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "component_max": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "any_value_changes": false
+      },
+      {
+        "name": "proximity Proximity Sensor Wakeup",
+        "declared_count": 11,
+        "parsed_count": 11,
+        "first_timestamp_s": 32.135947127,
+        "last_timestamp_s": 341.408511594,
+        "timestamps_strictly_increasing": true,
+        "component_min": [
+          5.0,
+          0.0,
+          0.0
+        ],
+        "component_max": [
+          5.0,
+          0.0,
+          0.0
+        ],
+        "any_value_changes": false
+      },
+      {
+        "name": "tcs3701 Ambient Light Sensor Non-wakeup",
+        "declared_count": 13,
+        "parsed_count": 13,
+        "first_timestamp_s": 18.373651554,
+        "last_timestamp_s": 196.185173591,
+        "timestamps_strictly_increasing": true,
+        "component_min": [
+          0.0
+        ],
+        "component_max": [
+          0.0
+        ],
+        "any_value_changes": false
+      },
+      {
+        "name": "device_orient  Non-wakeup",
+        "declared_count": 2,
+        "parsed_count": 2,
+        "first_timestamp_s": 28.470527075,
+        "last_timestamp_s": 48.002711554,
+        "timestamps_strictly_increasing": true,
+        "component_min": [
+          0.0
+        ],
+        "component_max": [
+          0.0
+        ],
+        "any_value_changes": false
+      },
+      {
+        "name": "bmi26x Gyroscope Non-wakeup",
+        "declared_count": 10,
+        "parsed_count": 10,
+        "first_timestamp_s": 83.858063926,
+        "last_timestamp_s": 341.267294354,
+        "timestamps_strictly_increasing": true,
+        "component_min": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "component_max": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "any_value_changes": false
+      }
+    ],
+    "limits": "Events prove a delivery path for listed sensors; no controlled motion, light, near/far, accuracy, batching or suspend validation."
+  },
+  "nfc": {
+    "frame_count": 833,
+    "start": "2026-11-15T22:24:28.963+08:00",
+    "end": "2026-11-15T23:02:05.649+08:00",
+    "activation_types": [
+      {
+        "interface": 1,
+        "protocol": 4,
+        "activation_mode": 0,
+        "count": 2
+      },
+      {
+        "interface": 2,
+        "protocol": 4,
+        "activation_mode": 0,
+        "count": 8
+      }
+    ],
+    "data_frame_header_counts": [
+      {
+        "direction": "RX",
+        "declared_payload_length": 2,
+        "count": 12
+      },
+      {
+        "direction": "RX",
+        "declared_payload_length": 3,
+        "count": 4
+      },
+      {
+        "direction": "RX",
+        "declared_payload_length": 4,
+        "count": 2
+      },
+      {
+        "direction": "RX",
+        "declared_payload_length": 10,
+        "count": 2
+      },
+      {
+        "direction": "TX",
+        "declared_payload_length": 2,
+        "count": 2
+      },
+      {
+        "direction": "TX",
+        "declared_payload_length": 3,
+        "count": 8
+      },
+      {
+        "direction": "TX",
+        "declared_payload_length": 5,
+        "count": 4
+      },
+      {
+        "direction": "TX",
+        "declared_payload_length": 12,
+        "count": 4
+      },
+      {
+        "direction": "TX",
+        "declared_payload_length": 13,
+        "count": 4
+      }
+    ],
+    "limits": "Data payload is omitted by snoop summary. No inference of APDU status, tag content, cloning support or application success. Same-card 5.10/6.6 comparison absent."
+  },
+  "ir": {
+    "status": "OFFLINE_ANDROID_LOADER_AND_MOCKED_DEVICE_BOUNDARY_PASS_NOT_HARDWARE_VALIDATED",
+    "old_path": "/dev/ir_spi",
+    "new_path": "/dev/lirc0",
+    "candidate": "consumerir.qcom.lirc-candidate.so",
+    "remaining": [
+      "Integrate exact ueventd and file-context fragments into a NEW reviewable candidate.",
+      "Validate actual module loading/CFI within owning service.",
+      "Verify enforcing SELinux/DAC plus actual ioctl/write behavior.",
+      "Measure IR waveform/carrier and test an actual receiver; duty cycle and regulator/SPI behavior are unverified."
+    ]
+  }
+}

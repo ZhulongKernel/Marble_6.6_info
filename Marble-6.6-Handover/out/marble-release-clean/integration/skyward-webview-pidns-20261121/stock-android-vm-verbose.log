@@ -1,0 +1,494 @@
+[    0.000000][    T0] Booting Linux on physical CPU 0x0000000000 [0x411fd070]
+[    0.000000][    T0] Linux version 6.6.144-4k-marble-r1 (marble@build) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Thu Nov 19 12:00:00 UTC 2026
+[    0.000000][    T0] KASLR enabled
+[    0.000000][    T0] random: crng init done
+[    0.000000][    T0] Machine model: linux,dummy-virt
+[    0.000000][    T0] stackdepot: disabled
+[    0.000000][    T0] KVM is not available. Ignoring kvm-arm.mode
+[    0.000000][    T0] printk: debug: ignoring loglevel setting.
+[    0.000000][    T0] Enabling dynamic shadow call stack
+[    0.000000][    T0] efi: UEFI not found.
+[    0.000000][    T0] Zone ranges:
+[    0.000000][    T0]   DMA32    [mem 0x0000000040000000-0x00000000ffffffff]
+[    0.000000][    T0]   Normal   [mem 0x0000000100000000-0x000000013fffffff]
+[    0.000000][    T0] Movable zone start for each node
+[    0.000000][    T0] NoSplit zone start for each node
+[    0.000000][    T0] NoMerge zone start for each node
+[    0.000000][    T0] Early memory node ranges
+[    0.000000][    T0]   node   0: [mem 0x0000000040000000-0x000000013fffffff]
+[    0.000000][    T0] Initmem setup node 0 [mem 0x0000000040000000-0x000000013fffffff]
+[    0.000000][    T0] cma: Reserved 16 MiB at 0x00000000ff000000 on node -1
+[    0.000000][    T0] psci: probing for conduit method from DT.
+[    0.000000][    T0] psci: PSCIv1.1 detected in firmware.
+[    0.000000][    T0] psci: Using standard PSCI v0.2 function IDs
+[    0.000000][    T0] psci: Trusted OS migration not required
+[    0.000000][    T0] psci: SMC Calling Convention v1.0
+[    0.000000][    T0] 'bootconfig' found on command line, but no bootconfig found
+[    0.000000][    T0] percpu: Embedded 31 pages/cpu s88296 r8192 d30488 u126976
+[    0.000000][    T0] pcpu-alloc: s88296 r8192 d30488 u126976 alloc=31*4096
+[    0.000000][    T0] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 
+[    0.000000][    T0] Detected PIPT I-cache on CPU0
+[    0.000000][    T0] CPU features: SYS_ID_AA64MMFR1_EL1[11:8]: already set to 0
+[    0.000000][    T0] CPU features: detected: GIC system register CPU interface
+[    0.000000][    T0] CPU features: detected: Spectre-v2
+[    0.000000][    T0] CPU features: detected: Spectre-v3a
+[    0.000000][    T0] CPU features: detected: Spectre-v4
+[    0.000000][    T0] CPU features: detected: Spectre-BHB
+[    0.000000][    T0] CPU features: kernel page table isolation forced ON by KASLR
+[    0.000000][    T0] CPU features: detected: Kernel page table isolation (KPTI)
+[    0.000000][    T0] CPU features: detected: ARM erratum 834220
+[    0.000000][    T0] CPU features: detected: ARM erratum 1742098
+[    0.000000][    T0] CPU features: detected: ARM erratum 832075
+[    0.000000][    T0] CPU features: detected: ARM errata 1165522, 1319367, or 1530923
+[    0.000000][    T0] alternatives: applying boot alternatives
+[    0.000000][    T0] Kernel command line: console=ttynull stack_depot_disable=on cgroup_disable=pressure kasan.stacktrace=off kvm-arm.mode=protected bootconfig ioremap_guard console=ttyAMA0 rdinit=/init panic=5 skyward_android_boot_probe=1 androidboot.hardware=skyward_vm androidboot.skyward_webview_guest=1 loglevel=8 ignore_loglevel printk.devkmsg=on
+[    0.000000][    T0] cgroup: Disabling pressure control group feature
+[    0.000000][    T0] Unknown kernel command line parameters "skyward_android_boot_probe=1", will be passed to user space.
+[    0.000000][    T0] printk: log buffer data + meta data: 4194304 + 14680064 = 18874368 bytes
+[    0.000000][    T0] Dentry cache hash table entries: 524288 (order: 10, 4194304 bytes, linear)
+[    0.000000][    T0] Inode-cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.000000][    T0] Built 1 zonelists, mobility grouping on.  Total pages: 1032192
+[    0.000000][    T0] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[    0.000000][    T0] software IO TLB: area num 4.
+[    0.000000][    T0] software IO TLB: mapped [mem 0x00000000fb000000-0x00000000ff000000] (64MB)
+[    0.000000][    T0] Memory: 3973560K/4194304K available (17152K kernel code, 16150K rwdata, 11964K rodata, 4224K init, 4561K bss, 204360K reserved, 16384K cma-reserved)
+[    0.000000][    T0] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000][    T0] trace event string verifier disabled
+[    0.000000][    T0] rcu: Preemptible hierarchical RCU implementation.
+[    0.000000][    T0] rcu: 	RCU event tracing is enabled.
+[    0.000000][    T0] rcu: 	RCU restricting CPUs from NR_CPUS=32 to nr_cpu_ids=4.
+[    0.000000][    T0] rcu: 	RCU priority boosting: priority 1 delay 500 ms.
+[    0.000000][    T0] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000][    T0] 	Tracing variant of Tasks RCU enabled.
+[    0.000000][    T0] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000][    T0] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000][    T0] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000][    T0] GICv3: 256 SPIs implemented
+[    0.000000][    T0] GICv3: 0 Extended SPIs implemented
+[    0.000000][    T0] Root IRQ handler: gic_handle_irq
+[    0.000000][    T0] GICv3: GICv3 features: 16 PPIs
+[    0.000000][    T0] GICv3: CPU0: found redistributor 0 region 0:0x00000000080a0000
+[    0.000000][    T0] ITS [mem 0x08080000-0x0809ffff]
+[    0.000000][    T0] ITS@0x0000000008080000: allocated 8192 Devices @1000f0000 (indirect, esz 8, psz 64K, shr 1)
+[    0.000000][    T0] ITS@0x0000000008080000: allocated 8192 Interrupt Collections @100100000 (flat, esz 8, psz 64K, shr 1)
+[    0.000000][    T0] GICv3: using LPI property table @0x0000000100110000
+[    0.000000][    T0] GICv3: CPU0: using allocated LPI pending table @0x0000000100120000
+[    0.000000][    T0] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000][    T0] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000][    T0] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000048][    T0] sched_clock: 57 bits at 63MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.005348][    T0] kfence: initialized - using 524288 bytes for 63 objects at 0x(____ptrval____)-0x(____ptrval____)
+[    0.012932][    T0] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+[    0.013060][    T0] pid_max: default: 32768 minimum: 301
+[    0.014423][    T0] LSM: initializing lsm=capability,safesetid,selinux,bpf,integrity
+[    0.015460][    T0] SELinux:  Initializing.
+[    0.015917][    T0] LSM support for eBPF active
+[    0.017388][    T0] Mount-cache hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    0.017442][    T0] Mountpoint-cache hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    0.048353][    T1] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    0.056924][    T1] RCU Tasks: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1.
+[    0.057411][    T1] RCU Tasks Trace: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1.
+[    0.058944][    T1] rcu: Hierarchical SRCU implementation.
+[    0.058972][    T1] rcu: 	Max phase no-delay instances is 1000.
+[    0.067331][    T1] Platform MSI: its@8080000 domain created
+[    0.067592][    T1] PCI/MSI: /intc@8000000/its@8080000 domain created
+[    0.069122][    T1] EFI services will not be available.
+[    0.071116][    T1] smp: Bringing up secondary CPUs ...
+[    0.076018][    T0] Detected PIPT I-cache on CPU1
+[    0.076802][    T0] GICv3: CPU1: found redistributor 1 region 0:0x00000000080c0000
+[    0.076953][    T0] GICv3: CPU1: using allocated LPI pending table @0x0000000100130000
+[    0.077283][    T0] CPU1: Booted secondary processor 0x0000000001 [0x411fd070]
+[    0.082339][    T0] Detected PIPT I-cache on CPU2
+[    0.082470][    T0] GICv3: CPU2: found redistributor 2 region 0:0x00000000080e0000
+[    0.082586][    T0] GICv3: CPU2: using allocated LPI pending table @0x0000000100140000
+[    0.082971][    T0] CPU2: Booted secondary processor 0x0000000002 [0x411fd070]
+[    0.084426][    T0] Detected PIPT I-cache on CPU3
+[    0.084533][    T0] GICv3: CPU3: found redistributor 3 region 0:0x0000000008100000
+[    0.084646][    T0] GICv3: CPU3: using allocated LPI pending table @0x0000000100150000
+[    0.085009][    T0] CPU3: Booted secondary processor 0x0000000003 [0x411fd070]
+[    0.085609][    T1] smp: Brought up 1 node, 4 CPUs
+[    0.085637][    T1] SMP: Total of 4 processors activated.
+[    0.085694][    T1] CPU features: detected: 32-bit EL0 Support
+[    0.085709][    T1] CPU features: detected: 32-bit EL1 Support
+[    0.085749][    T1] CPU features: detected: CRC32 instructions
+[    0.089133][    T1] CPU features: emulated: Privileged Access Never (PAN) using TTBR0_EL1 switching
+[    0.089314][    T1] CPU: All CPU(s) started at EL1
+[    0.089544][    T1] alternatives: applying system-wide alternatives
+[    0.121277][    T1] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.121428][    T1] futex hash table entries: 1024 (order: 4, 65536 bytes, linear)
+[    0.126925][    T1] pinctrl core: initialized pinctrl subsystem
+[    0.143769][    T1] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.155766][    T1] DMA: preallocated 512 KiB GFP_KERNEL pool for atomic allocations
+[    0.156354][    T1] DMA: preallocated 512 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.156719][    T1] audit: initializing netlink subsys (disabled)
+[    0.159309][   T42] audit: type=2000 audit(0.140:1): state=initialized audit_enabled=0 res=1
+[    0.164171][    T1] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.164253][    T1] thermal_sys: Registered thermal governor 'step_wise'
+[    0.164271][    T1] thermal_sys: Registered thermal governor 'user_space'
+[    0.164277][    T1] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.165700][    T1] cpuidle: using governor menu
+[    0.167363][    T1] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.168353][    T1] ASID allocator initialised with 32768 entries
+[    0.169771][    T1] Serial: AMBA PL011 UART driver
+[    0.191065][    T1] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 13, base_baud = 0) is a PL011 rev1
+[    0.192356][    T1] printk: console [ttyAMA0] enabled
+[    0.211058][    T1] Modules: 19216 pages in range for non-PLT usage
+[    0.211110][    T1] Modules: 510736 pages in range for PLT usage
+[    0.226147][    T1] iommu: Default domain type: Translated
+[    0.226391][    T1] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.229822][    T1] SCSI subsystem initialized
+[    0.231053][    T1] usbcore: registered new interface driver usbfs
+[    0.231541][    T1] usbcore: registered new interface driver hub
+[    0.231806][    T1] usbcore: registered new device driver usb
+[    0.232620][    T1] mc: Linux media interface: v0.10
+[    0.232882][    T1] videodev: Linux video capture interface: v2.00
+[    0.233998][    T1] EDAC MC: Ver: 3.0.0
+[    0.236654][    T1] scmi_core: SCMI protocol bus registered
+[    0.239203][    T1] Advanced Linux Sound Architecture Driver Initialized.
+[    0.250865][    T1] clocksource: Switched to clocksource arch_sys_counter
+[    0.254507][    T1] VFS: Disk quotas dquot_6.6.0
+[    0.256377][    T1] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.263255][    T1] NET: Registered PF_INET protocol family
+[    0.264926][    T1] IP idents hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[    0.273852][    T1] tcp_listen_portaddr_hash hash table entries: 2048 (order: 3, 32768 bytes, linear)
+[    0.275423][    T1] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.275975][    T1] TCP established hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.276789][    T1] TCP bind hash table entries: 32768 (order: 8, 1048576 bytes, linear)
+[    0.277284][    T1] TCP: Hash tables configured (established 32768 bind 32768)
+[    0.278982][    T1] UDP hash table entries: 2048 (order: 4, 65536 bytes, linear)
+[    0.279598][    T1] UDP-Lite hash table entries: 2048 (order: 4, 65536 bytes, linear)
+[    0.280941][    T1] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.281533][    T1] NET: Registered PF_XDP protocol family
+[    0.281853][    T1] PCI: CLS 0 bytes, default 64
+[    0.284165][    T1] kvm [1]: HYP mode not available
+[    0.289178][    T1] Initialise system trusted keyrings
+[    0.291604][    T1] workingset: timestamp_bits=46 max_order=20 bucket_order=0
+[    0.291656][   T11] Trying to unpack rootfs image as initramfs...
+[    0.295617][    T1] fuse: init (API version 7.39)
+[    0.332877][    T1] Key type asymmetric registered
+[    0.333239][    T1] Asymmetric key parser 'x509' registered
+[    0.333649][    T1] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 241)
+[    0.335594][    T1] io scheduler mq-deadline registered
+[    0.335832][    T1] io scheduler kyber registered
+[    0.336191][    T1] io scheduler bfq registered
+[    0.344878][    T1] pl061_gpio 9030000.pl061: PL061 GPIO chip registered
+[    0.346690][    T1] pci-host-generic 4010000000.pcie: host bridge /pcie@10000000 ranges:
+[    0.347857][    T1] pci-host-generic 4010000000.pcie:       IO 0x003eff0000..0x003effffff -> 0x0000000000
+[    0.348696][    T1] pci-host-generic 4010000000.pcie:      MEM 0x0010000000..0x003efeffff -> 0x0010000000
+[    0.348887][    T1] pci-host-generic 4010000000.pcie:      MEM 0x8000000000..0xffffffffff -> 0x8000000000
+[    0.349586][    T1] pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+[    0.350371][    T1] pci-host-generic 4010000000.pcie: ECAM at [mem 0x4010000000-0x401fffffff] for [bus 00-ff]
+[    0.352368][    T1] pci-host-generic 4010000000.pcie: PCI host bridge to bus 0000:00
+[    0.352995][    T1] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    0.353153][    T1] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[    0.353254][    T1] pci_bus 0000:00: root bus resource [mem 0x10000000-0x3efeffff]
+[    0.353338][    T1] pci_bus 0000:00: root bus resource [mem 0x8000000000-0xffffffffff]
+[    0.355494][    T1] pci 0000:00:00.0: [1b36:0008] type 00 class 0x060000
+[    0.357466][   T11] Freeing initrd memory: 1748K
+[    0.360095][    T1] pci 0000:00:01.0: [1af4:1001] type 00 class 0x010000
+[    0.360453][    T1] pci 0000:00:01.0: BAR 0 [io  0x0000-0x007f]
+[    0.360567][    T1] pci 0000:00:01.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.360679][    T1] pci 0000:00:01.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.361203][    T1] pci 0000:00:02.0: [1af4:1001] type 00 class 0x010000
+[    0.361309][    T1] pci 0000:00:02.0: BAR 0 [io  0x0000-0x007f]
+[    0.361383][    T1] pci 0000:00:02.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.361465][    T1] pci 0000:00:02.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.361778][    T1] pci 0000:00:03.0: [1af4:1001] type 00 class 0x010000
+[    0.361872][    T1] pci 0000:00:03.0: BAR 0 [io  0x0000-0x007f]
+[    0.361944][    T1] pci 0000:00:03.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.362025][    T1] pci 0000:00:03.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.362339][    T1] pci 0000:00:04.0: [1af4:1001] type 00 class 0x010000
+[    0.362433][    T1] pci 0000:00:04.0: BAR 0 [io  0x0000-0x007f]
+[    0.362504][    T1] pci 0000:00:04.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.362585][    T1] pci 0000:00:04.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.363192][    T1] pci 0000:00:05.0: [1af4:1001] type 00 class 0x010000
+[    0.363394][    T1] pci 0000:00:05.0: BAR 0 [io  0x0000-0x007f]
+[    0.363470][    T1] pci 0000:00:05.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.363552][    T1] pci 0000:00:05.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.363878][    T1] pci 0000:00:06.0: [1af4:1001] type 00 class 0x010000
+[    0.363972][    T1] pci 0000:00:06.0: BAR 0 [io  0x0000-0x007f]
+[    0.364043][    T1] pci 0000:00:06.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.364124][    T1] pci 0000:00:06.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.368881][    T1] pci 0000:00:01.0: BAR 4 [mem 0x8000000000-0x8000003fff 64bit pref]: assigned
+[    0.369273][    T1] pci 0000:00:02.0: BAR 4 [mem 0x8000004000-0x8000007fff 64bit pref]: assigned
+[    0.369406][    T1] pci 0000:00:03.0: BAR 4 [mem 0x8000008000-0x800000bfff 64bit pref]: assigned
+[    0.369504][    T1] pci 0000:00:04.0: BAR 4 [mem 0x800000c000-0x800000ffff 64bit pref]: assigned
+[    0.369600][    T1] pci 0000:00:05.0: BAR 4 [mem 0x8000010000-0x8000013fff 64bit pref]: assigned
+[    0.369701][    T1] pci 0000:00:06.0: BAR 4 [mem 0x8000014000-0x8000017fff 64bit pref]: assigned
+[    0.369810][    T1] pci 0000:00:01.0: BAR 1 [mem 0x10000000-0x10000fff]: assigned
+[    0.369897][    T1] pci 0000:00:02.0: BAR 1 [mem 0x10001000-0x10001fff]: assigned
+[    0.369979][    T1] pci 0000:00:03.0: BAR 1 [mem 0x10002000-0x10002fff]: assigned
+[    0.370058][    T1] pci 0000:00:04.0: BAR 1 [mem 0x10003000-0x10003fff]: assigned
+[    0.370137][    T1] pci 0000:00:05.0: BAR 1 [mem 0x10004000-0x10004fff]: assigned
+[    0.370219][    T1] pci 0000:00:06.0: BAR 1 [mem 0x10005000-0x10005fff]: assigned
+[    0.370307][    T1] pci 0000:00:01.0: BAR 0 [io  0x1000-0x107f]: assigned
+[    0.370395][    T1] pci 0000:00:02.0: BAR 0 [io  0x1080-0x10ff]: assigned
+[    0.370470][    T1] pci 0000:00:03.0: BAR 0 [io  0x1100-0x117f]: assigned
+[    0.370542][    T1] pci 0000:00:04.0: BAR 0 [io  0x1180-0x11ff]: assigned
+[    0.370615][    T1] pci 0000:00:05.0: BAR 0 [io  0x1200-0x127f]: assigned
+[    0.371004][    T1] pci 0000:00:06.0: BAR 0 [io  0x1280-0x12ff]: assigned
+[    0.371369][    T1] pci_bus 0000:00: resource 4 [io  0x0000-0xffff]
+[    0.371460][    T1] pci_bus 0000:00: resource 5 [mem 0x10000000-0x3efeffff]
+[    0.371556][    T1] pci_bus 0000:00: resource 6 [mem 0x8000000000-0xffffffffff]
+[    0.379407][    T1] printk: console [ttynull0] enabled
+[    0.410369][    T1] brd: module loaded
+[    0.431860][    T1] loop: module loaded
+[    0.439838][    T1] wireguard: WireGuard 1.0.0 loaded. See www.wireguard.com for information.
+[    0.440024][    T1] wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+[    0.444182][    T1] tun: Universal TUN/TAP device driver, 1.6
+[    0.447397][    T1] usbcore: registered new interface driver uas
+[    0.447798][    T1] usbcore: registered new interface driver usb-storage
+[    0.450466][    T1] usbcore: registered new interface driver xpad
+[    0.456418][    T1] rtc-pl031 9010000.pl031: registered as rtc0
+[    0.457092][    T1] rtc-pl031 9010000.pl031: setting system clock to 2026-11-21T09:29:34 UTC (1795253374)
+[    0.458173][    T1] gspca_main: v2.14.0 registered
+[    0.458580][    T1] usbcore: registered new interface driver uvcvideo
+[    0.459458][    T1] device-mapper: uevent: version 1.0.3
+[    0.460198][    T1] device-mapper: ioctl: 4.48.0-ioctl (2023-03-01) initialised: dm-devel@redhat.com
+[    0.463709][    T1] sdhci: Secure Digital Host Controller Interface driver
+[    0.463863][    T1] sdhci: Copyright(c) Pierre Ossman
+[    0.463940][    T1] sdhci-pltfm: SDHCI platform and OF driver helper
+[    0.465480][    T1] hid: raw HID events driver (C) Jiri Kosina
+[    0.469337][    T1] usbcore: registered new interface driver usbhid
+[    0.469473][    T1] usbhid: USB HID core driver
+[    0.469981][    T1] ashmem: initialized
+[    0.474476][    T1] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.476594][   T54] watchdog: Delayed init of the lockup detector failed: -19
+[    0.476876][   T54] watchdog: Hard watchdog permanently disabled
+[    0.477922][    T1] gnss: GNSS driver registered with major 506
+[    0.480805][    T1] usbcore: registered new interface driver snd-usb-audio
+[    0.483868][    T1] GACT probability NOT on
+[    0.484256][    T1] Mirror/redirect action on
+[    0.484753][    T1] netem: version 1.3
+[    0.484955][    T1] u32 classifier
+[    0.485004][    T1]     input device check on
+[    0.485052][    T1]     Actions configured
+[    0.541359][    T1] xt_time: kernel timezone is -0000
+[    0.541760][    T1] ipip: IPv4 and MPLS over IPv4 tunneling driver
+[    0.543943][    T1] gre: GRE over IPv4 demultiplexor driver
+[    0.544107][    T1] ip_gre: GRE over IPv4 tunneling driver
+[    0.546765][    T1] IPv4 over IPsec tunneling driver
+[    0.549553][    T1] Initializing XFRM netlink socket
+[    0.549919][    T1] IPsec XFRM device driver
+[    0.550949][    T1] NET: Registered PF_INET6 protocol family
+[    0.561513][    T1] Segment Routing with IPv6
+[    0.561848][    T1] In-situ OAM (IOAM) with IPv6
+[    0.563000][    T1] mip6: Mobile IPv6
+[    0.565755][    T1] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    0.568539][    T1] ip6_gre: GRE over IPv6 tunneling driver
+[    0.570434][    T1] NET: Registered PF_PACKET protocol family
+[    0.571078][    T1] NET: Registered PF_KEY protocol family
+[    0.571757][    T1] NET: Registered PF_VSOCK protocol family
+[    0.588845][    T1] registered taskstats version 1
+[    0.591714][    T1] Loading compiled-in X.509 certificates
+[    0.606165][    T1] Loaded X.509 cert 'Build time autogenerated kernel key: 728bb204dafff4fdf51dc2f73f239d0d5cbb6aa1'
+[    0.625890][    T1] page_owner is disabled
+[    0.626728][    T1] Key type .fscrypt registered
+[    0.627424][    T1] Key type fscrypt-provisioning registered
+[    0.637754][    T1] input: gpio-keys as /devices/platform/gpio-keys/input/input0
+[    0.647266][    T1] clk: Disabling unused clocks
+[    0.647970][    T1] ALSA device list:
+[    0.648088][    T1]   No soundcards found.
+[    0.652790][    T1] uart-pl011 9000000.pl011: no DMA platform data
+[    0.714805][    T1] Freeing unused kernel memory: 4224K
+[    0.716303][    T1] Run /init as init process
+[    0.716670][    T1]   with arguments:
+[    0.716770][    T1]     /init
+[    0.716826][    T1]   with environment:
+[    0.716889][    T1]     HOME=/
+[    0.716938][    T1]     TERM=linux
+[    0.716977][    T1]     skyward_android_boot_probe=1
+[    0.976395][   T77] virtio-pci 0000:00:01.0: enabling device (0000 -> 0003)
+[    0.980508][   T77] virtio-pci 0000:00:02.0: enabling device (0000 -> 0003)
+[    0.983177][   T77] virtio-pci 0000:00:03.0: enabling device (0000 -> 0003)
+[    0.985896][   T77] virtio-pci 0000:00:04.0: enabling device (0000 -> 0003)
+[    0.988968][   T77] virtio-pci 0000:00:05.0: enabling device (0000 -> 0003)
+[    0.991652][   T77] virtio-pci 0000:00:06.0: enabling device (0000 -> 0003)
+[    1.014669][   T78] virtio_blk virtio0: 4/0/0 default/read/poll queues
+[    1.027972][   T78] virtio_blk virtio0: [vda] 1484640 512-byte logical blocks (760 MB/725 MiB)
+[    1.035924][   T78] virtio_blk virtio1: 4/0/0 default/read/poll queues
+[    1.039589][   T78] virtio_blk virtio1: [vdb] 9169440 512-byte logical blocks (4.69 GB/4.37 GiB)
+[    1.042635][   T78] virtio_blk virtio2: 4/0/0 default/read/poll queues
+[    1.046075][   T78] virtio_blk virtio2: [vdc] 1506448 512-byte logical blocks (771 MB/736 MiB)
+[    1.049318][   T78] virtio_blk virtio3: 4/0/0 default/read/poll queues
+[    1.051966][   T78] virtio_blk virtio3: [vdd] 3213592 512-byte logical blocks (1.65 GB/1.53 GiB)
+[    1.054512][   T78] virtio_blk virtio4: 4/0/0 default/read/poll queues
+[    1.058199][   T78] virtio_blk virtio4: [vde] 79832 512-byte logical blocks (40.9 MB/39.0 MiB)
+[    1.060903][   T78] virtio_blk virtio5: 4/0/0 default/read/poll queues
+[    1.063266][   T78] virtio_blk virtio5: [vdf] 383904 512-byte logical blocks (197 MB/187 MiB)
+[    1.171845][   T84] erofs: (device vda): initialized per-cpu workers successfully.
+[    1.172460][   T84] erofs: (device vda): mounted with root inode @ nid 59.
+Stock partition mounted read-only: system
+[    1.251879][   T94] erofs: (device vdb): mounted with root inode @ nid 39.
+Stock partition mounted read-only: product
+[    1.339685][  T100] erofs: (device vdc): mounted with root inode @ nid 40.
+Stock partition mounted read-only: system_ext
+[    1.446592][  T107] erofs: (device vdd): mounted with root inode @ nid 55.
+Stock partition mounted read-only: vendor
+[    1.572256][  T115] erofs: (device vde): mounted with root inode @ nid 39.
+Stock partition mounted read-only: odm
+[    1.706038][  T124] erofs: (device vdf): mounted with root inode @ nid 38.
+Stock partition mounted read-only: mi_ext
+Starting stock Android init SELinux setup with temporary Data
+[    2.733830][    T1] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[    2.744699][    T1] init: [libfstab] ReadDefaultFstab(): failed to find device default fstab
+[    2.745149][    T1] init: Could not read default fstab
+[    2.762619][    T1] init: Opening SELinux policy
+[    2.772455][    T1] init: /system/etc/selinux/plat_sepolicy_and_mapping.sha256 and /odm/etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256 differ
+[    2.772999][    T1] init: Compiling SELinux policy
+[   12.209631][    T1] init: /system/bin/secilc: linker: Warning: failed to find generated linker configuration from "/linkerconfig/ld.config.txt"
+[   12.210318][    T1] init: /system/bin/secilc: WARNING: linker: Warning: failed to find generated linker configuration from "/linkerconfig/ld.config.txt"
+[   12.253703][    T1] init: Loading SELinux policy
+[   12.334251][    T1] SELinux:  policy capability network_peer_controls=1
+[   12.334489][    T1] SELinux:  policy capability open_perms=1
+[   12.334581][    T1] SELinux:  policy capability extended_socket_class=1
+[   12.334663][    T1] SELinux:  policy capability always_check_network=0
+[   12.335147][    T1] SELinux:  policy capability cgroup_seclabel=0
+[   12.335424][    T1] SELinux:  policy capability nnp_nosuid_transition=1
+[   12.335565][    T1] SELinux:  policy capability genfs_seclabel_symlinks=0
+[   12.335647][    T1] SELinux:  policy capability ioctl_skip_cloexec=0
+[   12.356206][   T42] audit: type=1403 audit(1795253386.396:2): auid=4294967295 ses=4294967295 lsm=selinux res=1
+[   12.362711][   T42] audit: type=1404 audit(1795253386.400:3): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295 enabled=1 old-enabled=1 lsm=selinux res=1
+[   12.429918][    T1] selinux: SELinux: Loaded file context from:
+[   12.430311][    T1] selinux: 		/system/etc/selinux/plat_file_contexts
+[   12.430502][    T1] selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[   12.430988][    T1] selinux: 		/product/etc/selinux/product_file_contexts
+[   12.431285][    T1] selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[   12.713944][    T1] init: init second stage started!
+[   12.719298][    T1] init: Failed to umount /debug_ramdisk: Invalid argument
+[   12.910166][    T1] selinux: SELinux: Loaded file context from:
+[   12.910513][    T1] selinux: 		/system/etc/selinux/plat_file_contexts
+[   12.910752][    T1] selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[   12.911521][    T1] selinux: 		/product/etc/selinux/product_file_contexts
+[   12.911694][    T1] selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[   13.276100][    T1] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[   13.347279][    T1] init: Overriding previous property 'dalvik.vm.heapsize':'36m' with new value '512m'
+[   13.352037][   T42] audit: type=1107 audit(1795253387.392:4): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.adb.secure pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:build_prop:s0 tclass=property_service permissive=0'
+[   13.353763][    T1] init: Do not have permissions to set 'ro.adb.secure' to '1' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.357821][   T42] audit: type=1107 audit(1795253387.396:5): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.rom.zone pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0'
+[   13.358695][    T1] init: Do not have permissions to set 'ro.rom.zone' to '1' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.362089][   T42] audit: type=1107 audit(1795253387.400:6): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.build.recovery.version.release pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0'
+[   13.367347][    T1] init: Do not have permissions to set 'ro.build.recovery.version.release' to '15' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.369117][    T1] init: Overriding previous property 'ro.control_privapp_permissions':'disable' with new value 'enforce'
+[   13.371408][   T42] audit: type=1107 audit(1795253387.412:7): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=persist.backup.ntpServer pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0'
+[   13.373580][    T1] init: Do not have permissions to set 'persist.backup.ntpServer' to '0.pool.ntp.org' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.380950][   T42] audit: type=1107 audit(1795253387.420:8): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.qc.sdk.audio.ssr pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0'
+[   13.381197][    T1] init: Do not have permissions to set 'ro.qc.sdk.audio.ssr' to 'false' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.382474][   T42] audit: type=1107 audit(1795253387.420:9): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.qc.sdk.audio.fluencetype pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0'
+[   13.387748][    T1] init: Do not have permissions to set 'ro.qc.sdk.audio.fluencetype' to 'none' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.392664][   T42] audit: type=1107 audit(1795253387.432:10): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=persist.audio.fluence.voicecall pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:audio_prop:s0 tclass=property_service permissive=0'
+[   13.393004][    T1] init: Do not have permissions to set 'persist.audio.fluence.voicecall' to 'true' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.394211][   T42] audit: type=1107 audit(1795253387.432:11): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=persist.audio.fluence.voicerec pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:audio_prop:s0 tclass=property_service permissive=0'
+[   13.398356][    T1] init: Do not have permissions to set 'persist.audio.fluence.voicerec' to 'false' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.403391][    T1] init: Do not have permissions to set 'persist.audio.fluence.speaker' to 'true' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.405648][    T1] init: Do not have permissions to set 'persist.vendor.bt.a2dp_offload_cap' to 'sbc-aptx-aptxtws-aptxhd-aac-ldac-lhdc' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.407915][    T1] init: Do not have permissions to set 'audio.sys.noisy.broadcast.delay' to '600' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.408898][    T1] init: Do not have permissions to set 'audio.sys.offload.pstimeout.secs' to '3' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.410219][    T1] init: Do not have permissions to set 'persist.audio.fluence.voicecomm' to 'true' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.414600][    T1] init: Do not have permissions to set 'persist.audio.button_jack.profile' to 'volume' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.419376][    T1] init: Do not have permissions to set 'persist.audio.button_jack.switch' to '0' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.423173][    T1] init: Do not have permissions to set 'persist.demo.hdmirotationlock' to 'false' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.429640][    T1] init: Overriding previous property 'debug.stagefright.ccodec':'1' with new value '4'
+[   13.435561][    T1] init: Do not have permissions to set 'ro.qc.sdk.audio.ssr' to 'false' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.437046][    T1] init: Do not have permissions to set 'ro.qc.sdk.audio.fluencetype' to 'none' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.439164][    T1] init: Do not have permissions to set 'persist.audio.fluence.voicecall' to 'true' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.440497][    T1] init: Do not have permissions to set 'persist.audio.fluence.voicerec' to 'false' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.441692][    T1] init: Do not have permissions to set 'persist.audio.fluence.speaker' to 'true' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.444171][    T1] init: Do not have permissions to set 'persist.vendor.bt.a2dp_offload_cap' to 'sbc-aptx-aptxtws-aptxhd-aac-ldac-lhdc' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.445598][    T1] init: Do not have permissions to set 'audio.sys.noisy.broadcast.delay' to '600' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.447120][    T1] init: Do not have permissions to set 'audio.sys.offload.pstimeout.secs' to '3' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.448329][    T1] init: Do not have permissions to set 'persist.audio.fluence.voicecomm' to 'true' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.450530][    T1] init: Do not have permissions to set 'persist.audio.button_jack.profile' to 'volume' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.453794][    T1] init: Do not have permissions to set 'persist.audio.button_jack.switch' to '0' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.458140][    T1] init: Do not have permissions to set 'ro.rom.zone' to '1' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.460082][    T1] init: Do not have permissions to set 'ro.build.recovery.version.release' to '15' in property file '/vendor/build.prop': SELinux permission check failed
+[   13.462197][    T1] init: Could not expand filename ': property 'ro.boot.product.hardware.sku' doesn't exist while expanding '/vendor/${ro.boot.product.hardware.sku}_build.prop'
+[   13.468387][    T1] init: Could not expand filename ': property 'ro.boot.product.hardware.sku' doesn't exist while expanding '/odm/etc/${ro.boot.product.hardware.sku}_build.prop'
+[   13.469210][    T1] init: Could not expand filename ': property 'ro.boot.product.hardware.sku' doesn't exist while expanding '/odm/etc/${ro.boot.product.hardware.sku}_${ro.boot.hwversion}.prop'
+[   13.473651][    T1] init: Overriding previous property 'ro.com.android.dataroaming':'true' with new value 'false'
+[   13.475259][    T1] init: Overriding previous property 'ro.vendor.audio.ring.filter':'true' with new value 'false'
+[   13.476831][    T1] init: Overriding previous property 'vendor.audio.hw.aac.encoder':'false' with new value 'true'
+[   13.480233][    T1] init: Overriding previous property 'persist.miui.extm.version':'4.0' with new value '3.0'
+[   13.508450][    T1] init_hook_E: Could not find /cust/cust_variant and /data/miui/cust_variant 
+[   13.511269][    T1] init_hook_I: cust prop white key: persist.sys.timezone
+[   13.511791][    T1] init_hook_I: cust prop white key: ro.carrier.name
+[   13.512021][    T1] init_hook_I: cust prop white key: ro.miui.cust_variant
+[   13.512184][    T1] init_hook_I: cust prop white key: ro.miui.region
+[   13.512349][    T1] init_hook_I: cust prop white key: ro.product.locale.language
+[   13.512518][    T1] init_hook_I: cust prop white key: ro.product.locale.region
+[   13.512683][    T1] init_hook_I: cust prop white key: ro.miui.mcc
+[   13.512843][    T1] init_hook_I: cust prop white key: ro.miui.mnc
+[   13.513009][    T1] init_hook_I: cust prop white key: ro.com.android.mobiledata
+[   13.513175][    T1] init_hook_I: cust prop white key: ro.build.hardware.version
+[   13.513343][    T1] init_hook_I: cust prop white key: ro.com.google.clientidbase
+[   13.513510][    T1] init_hook_I: cust prop white key: ro.com.google.clientidbase.ms
+[   13.513669][    T1] init_hook_I: cust prop white key: ro.miui.cts
+[   13.513823][    T1] init_hook_I: cust prop white key: ro.miui.customized.region
+[   13.513993][    T1] init_hook_I: cust prop white key: ro.miui.customized_clientid
+[   13.514153][    T1] init_hook_I: cust prop white key: ro.miui.singlesim
+[   13.514312][    T1] init_hook_I: cust prop white key: ro.com.google.rlz_ap_whitelist
+[   13.514484][    T1] init_hook_I: cust prop white key: ro.com.google.rlzbrandcode
+[   13.514641][    T1] init_hook_I: cust prop white key: persist.miui.density_v2
+[   13.515174][    T1] init_hook_I: cust prop white key: ro.miui.cta
+[   13.515420][    T1] init_hook_I: cust prop white key: ro.miui.cust_hardware
+[   13.515607][    T1] init_hook_I: cust prop white key: persist.sys.miui_optimization
+[   13.515786][    T1] init_hook_I: cust prop white key: ro.vendor.miui.cust_variant
+[   13.515989][    T1] init_hook_I: cust prop white key: ro.vendor.miui.region
+[   13.516163][    T1] init_hook_I: cust prop white key: ro.vendor.miui.mcc
+[   13.516330][    T1] init_hook_I: cust prop white key: ro.vendor.miui.mnc
+[   13.516496][    T1] init_hook_I: cust prop white key: ro.vendor.miui.cts
+[   13.516675][    T1] init_hook_I: cust prop white key: ro.vendor.miui.customized.region
+[   13.516860][    T1] init_hook_I: cust prop white key: ro.vendor.miui.customized_clientid
+[   13.517037][    T1] init_hook_I: cust prop white key: ro.vendor.miui.singlesim
+[   13.517201][    T1] init_hook_I: cust prop white key: ro.vendor.miui.cta
+[   13.517360][    T1] init_hook_I: cust prop white key: ro.vendor.miui.cust_hardware
+[   13.517528][    T1] init_hook_I: cust prop white key: ro.miui.enterprise.licence
+[   13.517698][    T1] init_hook_I: cust prop white key: persist.sys.ent_activated
+[   13.517865][    T1] init_hook_I: cust prop white key: ro.facebook.partnerid
+[   13.582123][    T1] init: Setting product property ro.product.brand to 'Xiaomi' (from ro.product.odm.brand)
+[   13.582979][    T1] init: Setting product property ro.product.device to 'marble' (from ro.product.odm.device)
+[   13.583584][    T1] init: Setting product property ro.product.manufacturer to 'Xiaomi' (from ro.product.odm.manufacturer)
+[   13.584136][    T1] init: Setting product property ro.product.model to 'marble' (from ro.product.odm.model)
+[   13.584617][    T1] init: Setting product property ro.product.name to 'marble' (from ro.product.odm.name)
+[   13.585916][    T1] init: Setting property 'ro.build.fingerprint' to 'Xiaomi/marble/marble:15/AQ3A.250226.002/OS3.0.5.0.VMRCNXM:user/release-keys'
+[   13.587741][    T1] init: Setting property 'ro.product.cpu.abilist' to 'arm64-v8a,armeabi-v7a,armeabi'
+[   13.588354][    T1] init: Setting property 'ro.product.cpu.abilist32' to 'armeabi-v7a,armeabi'
+[   13.588725][    T1] init: Setting property 'ro.product.cpu.abilist64' to 'arm64-v8a'
+[   13.592787][    T1] init: Failed to umount /second_stage_resources: Invalid argument
+[   13.617735][    T1] selinux: SELinux: Loaded file context from:
+[   13.618158][    T1] selinux: 		/system/etc/selinux/plat_file_contexts
+[   13.618353][    T1] selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[   13.618547][    T1] selinux: 		/product/etc/selinux/product_file_contexts
+[   13.619043][    T1] selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[   13.619594][    T1] init: Running restorecon...
+[   13.651824][    T1] selinux: SELinux: Could not set context for /dev/ptmx:  Permission denied
+[   13.674041][    T1] selinux: SELinux: Could not set context for /dev/block/loop15:  Permission denied
+[   13.676111][    T1] selinux: SELinux: Could not set context for /dev/block/loop14:  Permission denied
+[   13.677981][    T1] selinux: SELinux: Could not set context for /dev/block/loop13:  Permission denied
+[   13.679850][    T1] selinux: SELinux: Could not set context for /dev/block/loop12:  Permission denied
+[   13.681622][    T1] selinux: SELinux: Could not set context for /dev/block/loop11:  Permission denied
+[   13.683405][    T1] selinux: SELinux: Could not set context for /dev/block/loop10:  Permission denied
+[   13.685145][    T1] selinux: SELinux: Could not set context for /dev/block/loop9:  Permission denied
+[   13.687390][    T1] selinux: SELinux: Could not set context for /dev/block/loop8:  Permission denied
+[   13.688972][    T1] selinux: SELinux: Could not set context for /dev/block/loop7:  Permission denied
+[   13.691151][    T1] selinux: SELinux: Could not set context for /dev/block/loop6:  Permission denied
+[   13.692736][    T1] selinux: SELinux: Could not set context for /dev/block/loop5:  Permission denied
+[   13.694354][    T1] selinux: SELinux: Could not set context for /dev/block/loop4:  Permission denied
+[   13.696409][    T1] selinux: SELinux: Could not set context for /dev/block/loop3:  Permission denied
+[   13.698010][    T1] selinux: SELinux: Could not set context for /dev/block/loop2:  Permission denied
+[   13.699953][    T1] selinux: SELinux: Could not set context for /dev/block/loop1:  Permission denied
+[   13.701393][    T1] selinux: SELinux: Could not set context for /dev/block/loop0:  Permission denied
+[   13.703819][    T1] selinux: SELinux:  Could not stat /dev/dm-user: No such file or directory.
+[   13.723960][    T1] init: Created socket '/dev/socket/property_service_for_system', mode 660, user 0, group 1000
+[   13.731775][    T1] init: Created socket '/dev/socket/property_service', mode 666, user 0, group 0
+[   13.768881][    T1] init: Failed to bind mount /bootstrap-apex: No such file or directory
+[   13.770759][    T1] init: SetupMountNamespaces failed: No such file or directory
+[   13.784110][    T1] init: InitFatalReboot: signal 6
+[   13.913450][    T1] init:   #00 pc 000000000016f5ec  /android/system/bin/init (android::init::InitFatalReboot(int)+212) (BuildId: 0f347dcddaa714006edcac996beb536f)
+[   13.915491][    T1] init:   #01 pc 00000000000eed60  /android/system/bin/init (android::init::InitAborter(char const*)+56) (BuildId: 0f347dcddaa714006edcac996beb536f)
+[   13.917657][    T1] init:   #02 pc 00000000000163fc  /android/system/lib64/libbase.so (android::base::SetAborter(std::__1::function<void (char const*)>&&)::$_0::__invoke(char const*)+84) (BuildId: c072ea71d0bea7b2af84695a014d0c0b)
+[   13.919038][    T1] init:   #03 pc 000000000001596c  /android/system/lib64/libbase.so (android::base::LogMessage::~LogMessage()+520) (BuildId: c072ea71d0bea7b2af84695a014d0c0b)
+[   13.919769][    T1] init:   #04 pc 0000000000139484  /android/system/bin/init (android::init::SecondStageMain(int, char**)+20396) (BuildId: 0f347dcddaa714006edcac996beb536f)
+[   13.920257][    T1] init:   #05 pc 0000000000058164  /android/system/lib64/bootstrap/libc.so (__libc_init+120) (BuildId: 8db058ad276c2076beda792e0a15f378)
+[   13.920667][    T1] init: Reboot ending, jumping to kernel
+[   13.924251][    T1] reboot: Restarting system with command 'bootloader'

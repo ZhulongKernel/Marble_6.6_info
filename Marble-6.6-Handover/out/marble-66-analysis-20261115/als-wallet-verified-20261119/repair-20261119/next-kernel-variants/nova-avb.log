@@ -1,0 +1,29 @@
+Verifying image <WSL_HOME>/marble-verified-20261119/next-nova-signed/boot.img using key at <WSL_HOME>/marble-verified-20261119/keys/avb-test-rsa2048.pem
+vbmeta: Successfully verified footer and SHA256_RSA2048 vbmeta struct in <WSL_HOME>/marble-verified-20261119/next-nova-signed/boot.img
+boot: Successfully verified sha256 hash of <WSL_HOME>/marble-verified-20261119/next-nova-signed/boot.img for image of 52461568 bytes
+boot: Successfully verified sha256 hash of <WSL_HOME>/marble-verified-20261119/next-nova-signed/boot.img for image of 52461568 bytes
+{
+  "scope": "boot",
+  "status": "SIGNATURE_AND_PAYLOAD_VERIFIED_OFFLINE",
+  "outputs": {
+    "boot_a.img": {
+      "sha256": "ff9a9bc5c66751006216f90a60682def6be08388738620e10fca32e8579a3e2c",
+      "bytes": 201326592
+    },
+    "vbmeta_a.img": {
+      "sha256": "3c4d1a61c7e291d0a357ce40f9cbe94891c3650fa5d40bd71ab33d4f7db80cf9",
+      "bytes": 131072
+    }
+  },
+  "same_root_key_used_by_live_baseline": true,
+  "root_flags": 0,
+  "changed_descriptors": [
+    "boot"
+  ],
+  "device_tested": false,
+  "rollback": {
+    "boot_a.img": "a5cabaccd441e3a20712c8bdae99ce64bd9f476a48d0ca075c6ba52869945dda",
+    "vbmeta_a.img": "c67f1b0f32b4f814030b3c6746ea6a9789f57e48b27483f7bdb80a3bcb6743ca"
+  },
+  "ramdisk_and_other_boot_header_fields_preserved": true
+}

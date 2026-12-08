@@ -1,0 +1,323 @@
+configuration_sha256=9452f87a668546c071d87630e76ccd95eda45de23d85541e881b765187844877
+
+== front ==
+since=11-19 19:23:09.000
+2094
+1367
+binder_dispatcher_started=true
+enumerated camera=0 facing=0 requested_usable=0
+enumerated camera=1 facing=1 requested_usable=1
+submitted camera=1 dimensions=640x480 format=35 usage=3 sequence=0
+  11-19 19:23:12 : Device 1 is open. Client instance dump:
+    Device status: ACTIVE
+      Consumer name: ImageReader-640x480f23u3m4-15890-0
+      Dims: 640 x 480, format 0x23, dataspace 0x8c20000
+      Combined usage: 0x20003, max HAL buffers: 8
+    In-flight requests:
+camera=1 facing=front 640x480 frames=354 span_seconds=11.755 max_gap_ms=33.3 ordered=1 device_error=0 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=355 partial=354 complete=354 failed=0 lost=0 consumer_events=354 acquired=354 hardware_buffers=354 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=0
+11-19 19:23:09.798  2094  7495 D Camera3-Utils: Set real time priority for thread (tid 7495)
+11-19 19:23:09.799  2094  7495 I CameraService: CameraService::connect call (PID 15890 "client.pid<15890>", camera ID 1) and Camera API version 2
+11-19 19:23:09.799  2094  7495 I CameraDeviceClient: CameraDeviceClient 1: Opened
+11-19 19:23:09.799  2094  7495 I CameraService: makeClient: Camera2 API, rotationOverride 0
+11-19 19:23:09.806  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 0], AvailableResource = 100
+11-19 19:23:09.806  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 1], AvailableResource = 0
+11-19 19:23:09.806  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 2], AvailableResource = 100
+11-19 19:23:09.806  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 3], AvailableResource = 100
+11-19 19:23:09.817  2094  7495 D Camera3-Utils: Set regular priority for thread (tid 7495)
+11-19 19:23:09.822  2094  7495 D Camera3-Utils: Set real time priority for thread (tid 7495)
+11-19 19:23:09.822  1367  1785 E CamX    : [ERROR][HAL    ] camxhal3.cpp:2082 configure_streams() FPS: 10 ~ 30
+11-19 19:23:09.822  1367  1785 E CamX    : [ERROR][HAL    ] camxhal3.cpp:1663 GetNCSFlickerLuxData() m_pNCSSensorHandleFlickerLux ARG ERR =0x0
+11-19 19:23:09.831  1367  1785 E CHIUSECASE: [ERROR  ] chifeature2graphselector.cpp:11992 BuildCameraIdSet() Cannot map logical camera type 7
+11-19 19:23:09.831  1367  1785 E CHIUSECASE: [ERROR  ] chifeature2graphselector.cpp:11992 BuildCameraIdSet() Cannot map logical camera type 7
+11-19 19:23:09.837  1367  1785 E CHIUSECASE: [ERROR  ] chifeature2realtime.cpp:7614 OnConfigureOutputPorts() RealTime: update full port failed, pFullPortData  0xb400007cde79d900, negotiationValid 0
+11-19 19:23:09.845  1367  1785 E CamX    : [ERROR][ISP    ] camxifenode.cpp:18554 FetchSensorInfo() RealTimeFeatureZSLPreviewRawForThirdPartyApp_IFE0_cam1, sendor index:1 , W:2304 x H:1728!
+11-19 19:23:09.845  1367  1785 E CamX    : [ERROR][ISP    ] camxifenode.cpp:1472 ProcessingNodeFinalizeInitialization() [debug]: IFE input w=2304,h=1728.
+11-19 19:23:09.846  1367  1785 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5516 GetDefaultSensorResolution() [Debug] offset [0, 0], binning [2, 2], m_sensorModeIndex 1
+11-19 19:23:09.851  1367  1785 E CHIUSECASE: [ERROR  ] chxextensionmodule.cpp:6944 InitializeOverrideSession() sat_roleMap: get logicalCameraInfo is NULL
+11-19 19:23:09.851  1367 15954 E CamX    : [ERROR][STATS_AWB] camxcsafaceassistv1.cpp:289: Configure CID:[1] [RefIllu] Error: Cb Cr Interpolation Type Error!
+11-19 19:23:09.851  1367 15954 E CamX    : [ERROR][FD     ] camxfacexm.cpp:36 FaceXM() FaceXM Init
+11-19 19:23:09.851  1367 15960 E CamX    : [ERROR][FD     ] camxfacexm.cpp:52 getDisableXMFaceFromProperty() FaceXM getDisableXMFaceFromProperty 0
+11-19 19:23:09.851  2094  7495 D Camera3-Device: Set real time priority for request queue thread (tid 15904)
+11-19 19:23:09.851  2094  7495 D Camera3-Utils: Set regular priority for thread (tid 7495)
+11-19 19:23:09.852  2094 15656 I Camera3-Device: convertMetadataListToRequestListLocked: pluginCount 0, mIsPluginBurstRequest 0
+11-19 19:23:09.852  1367 15954 E CamX    : [ERROR][IQMod  ] camxiqinterface.cpp:669 IQSetupTriggerData() Fail to get zoom ratio, pZoomRatioData is NULL
+11-19 19:23:09.854  1367 15951 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 0], AvailableResource = 100
+11-19 19:23:09.854  1367 15951 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 1], AvailableResource = 0
+11-19 19:23:09.854  1367 15951 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 2], AvailableResource = 100
+11-19 19:23:09.854  1367 15951 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 3], AvailableResource = 100
+11-19 19:23:09.958  1367  3017 E CamX    : [ERROR][SENSOR ] camxsensornode.cpp:288 SetSubDeviceHandle() Debug_params: cameraId=1 Subdevice: CSIPHY CSLhandle=0xa30200 main CSLhandle0xa30200 refCount=1
+11-19 19:23:09.968  1367 15951 E CamX    : [ERROR][ISP    ] camxifenode.cpp:18554 FetchSensorInfo() RealTimeFeatureZSLPreviewRawForThirdPartyApp_IFE0_cam1, sendor index:1 , W:2304 x H:1728!
+11-19 19:23:09.969  1367 15951 E CamX    : [ERROR][IQMod  ] camxiqinterface.cpp:669 IQSetupTriggerData() Fail to get zoom ratio, pZoomRatioData is NULL
+11-19 19:23:09.982  1367  3016 E CamX    : [ERROR][TRACKER] camxtrackernode.cpp:1040 CreateROIMixerAlgorithm() ROIMixer creation result 0
+11-19 19:23:10.121  1367  3017 E CHIUSECASE: [ERROR  ] chxextensionmodule.cpp:9638 ReturnFrameworkResult() HalOp: Return first frame, cameraId: 1
+11-19 19:23:13.137  1367  1785 E CamX    : [ERROR][HAL    ] camxhal3.cpp:2450 dump() no support dump
+11-19 19:23:14.506 16012 16014 W BpBinder: PerfMonitor binderTransact: time=1792ms interface=android.hardware.ICameraService code=1598311760
+11-19 19:23:21.855  2094  7495 I Camera3-Device: flush: Camera 1: Flushing all requests
+11-19 19:23:21.855  2094  7495 I Camera3-Device: flush: mExpectedInflightDuration=8000000000, maxExpectedDuration=8000, InflightDuration=8000000000
+11-19 19:23:21.855  2094  7495 I Camera3-Device: watchThread, cycles: 80, mMaxCycles: 650, cycleLength: 100, mCycleLength: 100
+11-19 19:23:21.856  2094  7495 W Camera3-Device: flush: flush while still submitting requests!!
+11-19 19:23:21.861  2094  7495 W Camera3-Device: flush: request thread failed to finish submiting one request within timeout! FORCE to FLUSH!
+11-19 19:23:21.861  1367  8527 I CamX    : [ DUMP][HAL    ] camxhaldevice.cpp:3276 LogRequest() Frame Number ## REQUEST_ERROR ## RESULT_ERROR ## BUFFER_ERROR ## Shutter ##  Metadata[Rcvd/Tot] ## Output[Rcvd/Tot(inErr)] ## Input ## S0[Rcvd/StatusOK/BufErrNotify](0xb400007c7e5ccab8)[0] ## 
+11-19 19:23:21.879  1367  1367 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 362, error_code 00000002, error_stream 0x0
+11-19 19:23:21.880 15890 15894 D ACameraDevice: Device error received, code 3, frame number 362, request ID 0, subseq ID 0
+11-19 19:23:21.880  1367 15951 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 360, error_code 00000004, error_stream 0xb400007c7e5ccab8
+11-19 19:23:21.880  1367 15951 E CHIUSECASE: [ERROR  ] chifeature2graph.cpp:3031 PropagateErrorToDownstreamNode() Graph-URO:360_Graph:RealtimeFG ResultError for sink port [0 0 5] being sent to graph manager
+11-19 19:23:21.880  1367 15951 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 360, error_code 00000003, error_stream 0x0
+11-19 19:23:21.880  1367 15951 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 361, error_code 00000004, error_stream 0xb400007c7e5ccab8
+11-19 19:23:21.881  1367 15951 E CHIUSECASE: [ERROR  ] chifeature2graph.cpp:3031 PropagateErrorToDownstreamNode() Graph-URO:361_Graph:RealtimeFG ResultError for sink port [0 0 5] being sent to graph manager
+11-19 19:23:21.881  1367 15951 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 361, error_code 00000003, error_stream 0x0
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:6 rc:-1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:6 result:1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:6 rc:-1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:6 result:1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:7 rc:-1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:7 result:1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:7 rc:-1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:7 result:1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:7 rc:-1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:7 result:1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:7 rc:-1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:7 result:1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:7 rc:-1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:7 result:1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:7 rc:-1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:7 result:1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:7 rc:-1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:7 result:1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:11 rc:-1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:11 result:1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:11 rc:-1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:11 result:1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:20 rc:-1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:20 result:1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:20 rc:-1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:20 result:1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:20 rc:-1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:20 result:1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:20 rc:-1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:20 result:1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:50 rc:-1
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:50 result:1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:20 rc:-1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:20 result:1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:20 rc:-1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:20 result:1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:20 rc:-1
+11-19 19:23:21.882  1367  3018 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:20 result:1
+11-19 19:23:21.882  1367  3014 E CHIUSECASE: [ERROR  ] chifeature2graph.cpp:3031 PropagateErrorToDownstreamNode() Graph-URO:356_Graph:RealtimeFG ResultError for sink port [0 0 5] being sent to graph manager
+11-19 19:23:21.882  1367  3014 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 356, error_code 00000003, error_stream 0x0
+11-19 19:23:21.883  1367  3014 E CHIUSECASE: [ERROR  ] chifeature2graph.cpp:3031 PropagateErrorToDownstreamNode() Graph-URO:355_Graph:RealtimeFG ResultError for sink port [0 0 5] being sent to graph manager
+11-19 19:23:21.883  1367  3014 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 355, error_code 00000003, error_stream 0x0
+11-19 19:23:21.883  1367  3018 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:52 rc:-1
+11-19 19:23:21.883  1367  3018 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:52 result:1
+11-19 19:23:21.883  1367  3014 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 355, error_code 00000004, error_stream 0xb400007c7e5ccab8
+11-19 19:23:21.883  1367  3014 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 356, error_code 00000004, error_stream 0xb400007c7e5ccab8
+11-19 19:23:21.883  1367  3017 E CHIUSECASE: [ERROR  ] chifeature2graph.cpp:3031 PropagateErrorToDownstreamNode() Graph-URO:357_Graph:RealtimeFG ResultError for sink port [0 0 5] being sent to graph manager
+11-19 19:23:21.883  1367  3017 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 357, error_code 00000003, error_stream 0x0
+11-19 19:23:21.883  1367  3013 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:29 rc:-1
+11-19 19:23:21.883  1367  3013 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:29 result:1
+11-19 19:23:21.883  1367  3016 E CamX    : [ERROR][MEMMGR ] camximagebuffer.h:735 GetCSLBufferInfo() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_EVA0_cam1_OutputPortId1_OutputData][0xb400007c6e8eedf0] Not in valid state, m_isBacked=0
+11-19 19:23:21.883  1367  3017 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 357, error_code 00000004, error_stream 0xb400007c7e5ccab8
+11-19 19:23:21.884  1367  3016 E CamX    : [ERROR][MEMMGR ] camximagebuffer.h:735 GetCSLBufferInfo() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_EVA0_cam1_OutputPortId1_OutputData][0xb400007c6e8e93d0] Not in valid state, m_isBacked=0
+11-19 19:23:21.884  1367  3017 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:48 rc:-1
+11-19 19:23:21.884  1367  3017 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:48 result:1
+11-19 19:23:21.884  1367  3013 E CHIUSECASE: [ERROR  ] chifeature2graph.cpp:3031 PropagateErrorToDownstreamNode() Graph-URO:358_Graph:RealtimeFG ResultError for sink port [0 0 5] being sent to graph manager
+11-19 19:23:21.884  1367  3013 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 358, error_code 00000003, error_stream 0x0
+11-19 19:23:21.884  1367  3013 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 358, error_code 00000004, error_stream 0xb400007c7e5ccab8
+11-19 19:23:21.884  1367  3017 E CHIUSECASE: [ERROR  ] chifeature2graph.cpp:3031 PropagateErrorToDownstreamNode() Graph-URO:359_Graph:RealtimeFG ResultError for sink port [0 0 5] being sent to graph manager
+11-19 19:23:21.884  1367  3017 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 359, error_code 00000003, error_stream 0x0
+11-19 19:23:21.884  1367  3017 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 359, error_code 00000004, error_stream 0xb400007c7e5ccab8
+11-19 19:23:21.884  1367  3015 E CamX    : [ERROR][MEMMGR ] camximagebuffer.h:735 GetCSLBufferInfo() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_EVA0_cam1_OutputPortId1_OutputData][0xb400007c6e8ea0b0] Not in valid state, m_isBacked=0
+11-19 19:23:21.884  1367  3018 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:58 rc:-1
+11-19 19:23:21.884  1367  3018 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:58 result:1
+11-19 19:23:21.884  1367  3015 E CamX    : [ERROR][MEMMGR ] camximagebuffer.h:735 GetCSLBufferInfo() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_EVA0_cam1_OutputPortId1_OutputData][0xb400007c6e8ec750] Not in valid state, m_isBacked=0
+11-19 19:23:21.884  1367  3015 E CamX    : [ERROR][MEMMGR ] camximagebuffer.h:735 GetCSLBufferInfo() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_EVA0_cam1_OutputPortId1_OutputData][0xb400007c6e8ec0e0] Not in valid state, m_isBacked=0
+11-19 19:23:21.887  2094  7495 I Camera3-Device: disconnectImpl: Camera: 1 E
+11-19 19:23:21.887  2094  7495 I Camera3-Device: CameraServiceWatchdog watch close process
+11-19 19:23:21.888  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 0], AvailableResource = 100
+11-19 19:23:21.888  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 1], AvailableResource = 0
+11-19 19:23:21.888  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 2], AvailableResource = 100
+11-19 19:23:21.888  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 3], AvailableResource = 100
+11-19 19:23:21.894  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 0], AvailableResource = 100
+11-19 19:23:21.894  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 1], AvailableResource = 100
+11-19 19:23:21.894  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 2], AvailableResource = 100
+11-19 19:23:21.894  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 3], AvailableResource = 100
+11-19 19:23:21.910  1367 15960 E CamX    : [ERROR][FD     ] camxfacexm.cpp:41 ~FaceXM() FaceXM dispose
+11-19 19:23:21.943  1367  8527 I CamX    : [ DUMP][HAL    ] camxhaldevice.cpp:3966 PrintErrorSummary() ==================================================================================
+11-19 19:23:21.943  1367  8527 I CamX    : [ DUMP][HAL    ] camxhaldevice.cpp:3968 PrintErrorSummary() + Num Unknown Frame Error                   : 0
+11-19 19:23:21.943  1367  8527 I CamX    : [ DUMP][HAL    ] camxhaldevice.cpp:3970 PrintErrorSummary() + Num Unexpected Shutter                    : 0
+11-19 19:23:21.943  1367  8527 I CamX    : [ DUMP][HAL    ] camxhaldevice.cpp:3972 PrintErrorSummary() + Num Unexpected Request Error Notification : 0
+11-19 19:23:21.943  1367  8527 I CamX    : [ DUMP][HAL    ] camxhaldevice.cpp:3974 PrintErrorSummary() + Num Unexpected Buffer Error Notification  : 2
+11-19 19:23:21.943  1367  8527 I CamX    : [ DUMP][HAL    ] camxhaldevice.cpp:3976 PrintErrorSummary() + Num Unexpected Metadata Error Notification: 0
+11-19 19:23:21.943  1367  8527 I CamX    : [ DUMP][HAL    ] camxhaldevice.cpp:3978 PrintErrorSummary() + Num Unexpected Output buffer result       : 0
+11-19 19:23:21.943  1367  8527 I CamX    : [ DUMP][HAL    ] camxhaldevice.cpp:3980 PrintErrorSummary() + Num Unexpected metadata result            : 0
+11-19 19:23:21.943  1367  8527 I CamX    : [ DUMP][HAL    ] camxhaldevice.cpp:3981 PrintErrorSummary() ==================================================================================
+11-19 19:23:21.944  2094  7495 I Camera3-Device: disconnectImpl: X
+11-19 19:23:21.945  2094  7495 I CameraService: disconnect: Disconnected client for camera 1 for PID 15890
+11-19 19:23:21.946  2094  7495 I Camera3-Device: disconnectImpl: Camera: 1 E
+matched_camera_lines=155
+2094
+1367
+
+== back ==
+since=11-19 19:23:24.000
+2094
+1367
+binder_dispatcher_started=true
+enumerated camera=0 facing=0 requested_usable=1
+submitted camera=0 dimensions=640x480 format=35 usage=3 sequence=0
+  11-19 19:23:27 : Device 0 is open. Client instance dump:
+    Device status: ACTIVE
+      Consumer name: ImageReader-640x480f23u3m4-16245-0
+      Dims: 640 x 480, format 0x23, dataspace 0x8c20000
+      Combined usage: 0x20003, max HAL buffers: 8
+    In-flight requests:
+camera=0 facing=back 640x480 frames=354 span_seconds=11.730 max_gap_ms=33.3 ordered=1 device_error=0 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=355 partial=354 complete=354 failed=0 lost=0 consumer_events=354 acquired=354 hardware_buffers=354 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=0
+11-19 19:23:25.065  2094 15656 D Camera3-Utils: Set real time priority for thread (tid 15656)
+11-19 19:23:25.065  2094 15656 I CameraService: CameraService::connect call (PID 16245 "client.pid<16245>", camera ID 0) and Camera API version 2
+11-19 19:23:25.066  2094 15656 I CameraDeviceClient: CameraDeviceClient 0: Opened
+11-19 19:23:25.066  2094 15656 I CameraService: makeClient: Camera2 API, rotationOverride 0
+11-19 19:23:25.066  2094 15656 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=0, newStatus=0
+11-19 19:23:25.068  1367  8527 E CamX    : [ERROR][NCS    ] camxncsintfqsee.cpp:2501 FillCap() Sensor 13 probe failed during boot
+11-19 19:23:25.068  2094 15656 I CameraProviderManager: Camera device device@3.7/legacy/0 torch status is now NOT_AVAILABLE
+11-19 19:23:25.068  2094 15656 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=0, newStatus=0
+11-19 19:23:25.068  2094 15656 I CameraProviderManager: Camera device device@3.7/legacy/2 torch status is now NOT_AVAILABLE
+11-19 19:23:25.068  2094 15656 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=2, newStatus=0
+11-19 19:23:25.068  2094 15656 I CameraProviderManager: Camera device device@3.7/legacy/3 torch status is now NOT_AVAILABLE
+11-19 19:23:25.068  2094 15656 I CameraService: onTorchStatusChangedLocked: Torch status changed for cameraId=3, newStatus=0
+11-19 19:23:25.069  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 0], AvailableResource = 0
+11-19 19:23:25.069  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 1], AvailableResource = 100
+11-19 19:23:25.069  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 2], AvailableResource = 100
+11-19 19:23:25.069  1367  8527 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 3], AvailableResource = 100
+11-19 19:23:25.074  2094 15656 D Camera3-Utils: Set regular priority for thread (tid 15656)
+11-19 19:23:25.078  2094  2426 D Camera3-Utils: Set real time priority for thread (tid 2426)
+11-19 19:23:25.078  1367  1367 E CamX    : [ERROR][HAL    ] camxhal3.cpp:2082 configure_streams() FPS: 10 ~ 30
+11-19 19:23:25.078  1367  1367 E CamX    : [ERROR][HAL    ] camxhal3.cpp:1663 GetNCSFlickerLuxData() m_pNCSSensorHandleFlickerLux ARG ERR =0x0
+11-19 19:23:25.087  1367  1367 E CHIUSECASE: [ERROR  ] chifeature2graphselector.cpp:11992 BuildCameraIdSet() Cannot map logical camera type 7
+11-19 19:23:25.087  1367  1367 E CHIUSECASE: [ERROR  ] chifeature2graphselector.cpp:11992 BuildCameraIdSet() Cannot map logical camera type 7
+11-19 19:23:25.092  1367  1367 E CHIUSECASE: [ERROR  ] chifeature2realtime.cpp:7614 OnConfigureOutputPorts() RealTime: update full port failed, pFullPortData  0xb400007cde78a670, negotiationValid 0
+11-19 19:23:25.100  1367  1367 E CamX    : [ERROR][ISP    ] camxifenode.cpp:18554 FetchSensorInfo() RealTimeFeatureZSLPreviewRawForThirdPartyApp_IFE0_cam0, sendor index:1 , W:4624 x H:3472!
+11-19 19:23:25.100  1367  1367 E CamX    : [ERROR][ISP    ] camxifenode.cpp:1472 ProcessingNodeFinalizeInitialization() [debug]: IFE input w=4624,h=3472.
+11-19 19:23:25.104  1367  1367 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5516 GetDefaultSensorResolution() [Debug] offset [0, 0], binning [2, 2], m_sensorModeIndex 1
+11-19 19:23:25.107  1367 16309 E CamX    : [ERROR][STATS_AEC] caecxflashinlinecalibrator.cpp:318: GetTuningInfo CID:[0] LED table index [10] for calibration is not found, LED calibration tuning is not proper
+11-19 19:23:25.107  1367 16309 E CamX    : [ERROR][STATS_AEC] caecxflashinlinecalibrator.cpp:318: GetTuningInfo CID:[0] LED table index [4] for calibration is not found, LED calibration tuning is not proper
+11-19 19:23:25.107  1367 16309 E CamX    : [ERROR][STATS_AEC] caecxflashinlinecalibrator.cpp:318: GetTuningInfo CID:[0] LED table index [14] for calibration is not found, LED calibration tuning is not proper
+11-19 19:23:25.109  1367 16309 E CamX    : [ERROR][FD     ] camxfacexm.cpp:36 FaceXM() FaceXM Init
+11-19 19:23:25.109  1367 16314 E CamX    : [ERROR][FD     ] camxfacexm.cpp:52 getDisableXMFaceFromProperty() FaceXM getDisableXMFaceFromProperty 0
+11-19 19:23:25.110  1367 16309 E CamX    : [ERROR][IQMod  ] camxiqinterface.cpp:669 IQSetupTriggerData() Fail to get zoom ratio, pZoomRatioData is NULL
+11-19 19:23:25.111  1367  1367 E CHIUSECASE: [ERROR  ] chxextensionmodule.cpp:6944 InitializeOverrideSession() sat_roleMap: get logicalCameraInfo is NULL
+11-19 19:23:25.112  2094  2426 D Camera3-Device: Set real time priority for request queue thread (tid 16259)
+11-19 19:23:25.112  2094  2426 D Camera3-Utils: Set regular priority for thread (tid 2426)
+11-19 19:23:25.112  2094  2426 I Camera3-Device: convertMetadataListToRequestListLocked: pluginCount 0, mIsPluginBurstRequest 0
+11-19 19:23:25.114  1367 16306 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 0], AvailableResource = 0
+11-19 19:23:25.114  1367 16306 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 1], AvailableResource = 100
+11-19 19:23:25.114  1367 16306 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 2], AvailableResource = 100
+11-19 19:23:25.114  1367 16306 I CamX    : [ DUMP][CORE   ] camxresourcemanager.cpp:106 DumpState() [SensorHw : 3], AvailableResource = 100
+11-19 19:23:25.138  1367  3016 E CamX    : [ERROR][SENSOR ] camxsensornode.cpp:288 SetSubDeviceHandle() Debug_params: cameraId=0 Subdevice: CSIPHY CSLhandle=0x660200 main CSLhandle0x660200 refCount=1
+11-19 19:23:25.138  1367  3016 E CamX    : [ERROR][SENSOR ] camxsensornode.cpp:6948 CreateActuatorResources() Sensor[0] Actuator config cmd size: 1200
+11-19 19:23:25.138  1367  3016 E CamX    : [ERROR][SENSOR ] camxsensornode.cpp:288 SetSubDeviceHandle() Debug_params: cameraId=0 Subdevice: Actuator CSLhandle=0x660200 main CSLhandle0x660200 refCount=2
+11-19 19:23:25.173  1367  3016 E CamX    : [ERROR][SENSOR ] camxsensornode.cpp:288 SetSubDeviceHandle() Debug_params: cameraId=0 Subdevice: Flash CSLhandle=0x660200 main CSLhandle0x660200 refCount=3
+11-19 19:23:25.185  1367 16306 E CamX    : [ERROR][ISP    ] camxifenode.cpp:18554 FetchSensorInfo() RealTimeFeatureZSLPreviewRawForThirdPartyApp_IFE0_cam0, sendor index:1 , W:4624 x H:3472!
+11-19 19:23:25.186  1367 16306 E CamX    : [ERROR][IQMod  ] camxiqinterface.cpp:669 IQSetupTriggerData() Fail to get zoom ratio, pZoomRatioData is NULL
+11-19 19:23:25.196  1367  3015 E CamX    : [ERROR][TRACKER] camxtrackernode.cpp:1040 CreateROIMixerAlgorithm() ROIMixer creation result 0
+11-19 19:23:25.384  1367  3016 E CHIUSECASE: [ERROR  ] chxextensionmodule.cpp:9638 ReturnFrameworkResult() HalOp: Return first frame, cameraId: 0
+11-19 19:23:26.052  1367  3014 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.085  1367  3014 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.118  1367  3018 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.151  1367  3017 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.185  1367  3014 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.218  1367  3013 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.251  1367  3014 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.285  1367  3014 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.318  1367  3017 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.351  1367  3015 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.385  1367  3018 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.418  1367  3014 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.451  1367  3018 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.484  1367  3013 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.518  1367  3015 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.551  1367  3013 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.584  1367  3016 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:26.617  1367  3017 E CamX    : [ERROR][STATS_AF ] af_haf.cpp:4324: af_haf_get_algo_type CID:[0] Get haf algo type failed
+11-19 19:23:28.303  1367  1785 E CamX    : [ERROR][HAL    ] camxhal3.cpp:2450 dump() no support dump
+11-19 19:23:29.880 16358 16360 W BpBinder: PerfMonitor binderTransact: time=1914ms interface=android.hardware.ICameraService code=1598311760
+11-19 19:23:37.119  2094  2426 I Camera3-Device: flush: Camera 0: Flushing all requests
+11-19 19:23:37.119  2094  2426 I Camera3-Device: flush: mExpectedInflightDuration=8000000000, maxExpectedDuration=8000, InflightDuration=8000000000
+11-19 19:23:37.119  2094  2426 I Camera3-Device: watchThread, cycles: 80, mMaxCycles: 650, cycleLength: 100, mCycleLength: 100
+11-19 19:23:37.120  2094  2426 W Camera3-Device: flush: flush while still submitting requests!!
+11-19 19:23:37.125  2094  2426 W Camera3-Device: flush: request thread failed to finish submiting one request within timeout! FORCE to FLUSH!
+11-19 19:23:37.125  1367  1367 I CamX    : [ DUMP][HAL    ] camxhaldevice.cpp:3276 LogRequest() Frame Number ## REQUEST_ERROR ## RESULT_ERROR ## BUFFER_ERROR ## Shutter ##  Metadata[Rcvd/Tot] ## Output[Rcvd/Tot(inErr)] ## Input ## S0[Rcvd/StatusOK/BufErrNotify](0xb400007c7e5d1eb8)[0] ## 
+11-19 19:23:37.157  1367 16306 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 361, error_code 00000004, error_stream 0xb400007c7e5d1eb8
+11-19 19:23:37.158  1367 16306 E CHIUSECASE: [ERROR  ] chifeature2graph.cpp:3031 PropagateErrorToDownstreamNode() Graph-URO:361_Graph:RealtimeFG ResultError for sink port [0 0 5] being sent to graph manager
+11-19 19:23:37.158  1367 16306 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 361, error_code 00000003, error_stream 0x0
+11-19 19:23:37.158  1367 16306 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 362, error_code 00000004, error_stream 0xb400007c7e5d1eb8
+11-19 19:23:37.159  1367 16306 E CHIUSECASE: [ERROR  ] chifeature2graph.cpp:3031 PropagateErrorToDownstreamNode() Graph-URO:362_Graph:RealtimeFG ResultError for sink port [0 0 5] being sent to graph manager
+11-19 19:23:37.159  1367 16306 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 362, error_code 00000003, error_stream 0x0
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:6 rc:-1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:6 result:1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:6 rc:-1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:6 result:1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:11 rc:-1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:11 result:1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:11 rc:-1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:11 result:1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:11 rc:-1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:11 result:1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:11 rc:-1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:11 result:1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:11 rc:-1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:11 result:1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:11 rc:-1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:11 result:1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:11 rc:-1
+11-19 19:23:37.160  1367  3017 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:11 result:1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:4 rc:-1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:4 result:1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:4 rc:-1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:4 result:1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:19 rc:-1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:19 result:1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:19 rc:-1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:19 result:1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:19 rc:-1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:19 result:1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:19 rc:-1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:19 result:1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:19 rc:-1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:19 result:1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:19 rc:-1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:19 result:1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:19 rc:-1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:19 result:1
+11-19 19:23:37.161  1367  3017 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:56 rc:-1
+11-19 19:23:37.161  1367  3014 E CHIUSECASE: [ERROR  ] chifeature2graph.cpp:3031 PropagateErrorToDownstreamNode() Graph-URO:357_Graph:RealtimeFG ResultError for sink port [0 0 5] being sent to graph manager
+11-19 19:23:37.161  1367  3017 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:56 result:1
+11-19 19:23:37.161  1367  3014 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 357, error_code 00000003, error_stream 0x0
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:46 rc:-1
+11-19 19:23:37.161  1367  3016 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:46 result:1
+11-19 19:23:37.161  1367  3015 E CHIUSECASE: [ERROR  ] chifeature2graph.cpp:3031 PropagateErrorToDownstreamNode() Graph-URO:356_Graph:RealtimeFG ResultError for sink port [0 0 5] being sent to graph manager
+11-19 19:23:37.161  1367  3015 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 356, error_code 00000003, error_stream 0x0
+11-19 19:23:37.161  1367  3015 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 356, error_code 00000004, error_stream 0xb400007c7e5d1eb8
+11-19 19:23:37.161  1367  3015 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 357, error_code 00000004, error_stream 0xb400007c7e5d1eb8
+11-19 19:23:37.162  1367  3014 E CHIUSECASE: [ERROR  ] chifeature2graph.cpp:3031 PropagateErrorToDownstreamNode() Graph-URO:358_Graph:RealtimeFG ResultError for sink port [0 0 5] being sent to graph manager
+11-19 19:23:37.162  1367  3014 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 358, error_code 00000003, error_stream 0x0
+11-19 19:23:37.162  1367  3013 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:59 rc:-1
+11-19 19:23:37.162  1367  3013 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:59 result:1
+11-19 19:23:37.162  1367  3014 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 358, error_code 00000004, error_stream 0xb400007c7e5d1eb8
+11-19 19:23:37.162  1367  3018 E CamX    : [ERROR][MEMMGR ] camximagebuffer.h:735 GetCSLBufferInfo() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_EVA0_cam0_OutputPortId1_OutputData][0xb400007c6e9157f0] Not in valid state, m_isBacked=0
+11-19 19:23:37.162  1367  3018 E CamX    : [ERROR][MEMMGR ] camximagebuffer.h:735 GetCSLBufferInfo() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_EVA0_cam0_OutputPortId1_OutputData][0xb400007c6e90aa20] Not in valid state, m_isBacked=0
+11-19 19:23:37.162  1367  3018 E CamX    : [ERROR][MEMMGR ] camximagebuffer.h:735 GetCSLBufferInfo() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_EVA0_cam0_OutputPortId1_OutputData][0xb400007c6e8f4810] Not in valid state, m_isBacked=0
+11-19 19:23:37.162  1367  3015 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:68 rc:-1
+11-19 19:23:37.162  1367  3015 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:68 result:1
+11-19 19:23:37.162  1367  3016 E CHIUSECASE: [ERROR  ] chifeature2graph.cpp:3031 PropagateErrorToDownstreamNode() Graph-URO:359_Graph:RealtimeFG ResultError for sink port [0 0 5] being sent to graph manager
+11-19 19:23:37.162  1367  3016 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 359, error_code 00000003, error_stream 0x0
+11-19 19:23:37.162  1367  3016 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 359, error_code 00000004, error_stream 0xb400007c7e5d1eb8
+11-19 19:23:37.163  1367  3017 E CamX    : [ERROR][SYNC   ] camxsyncmanager.cpp:423 Signal() Sync signal IOCTL failed: syncObj:58 rc:-1
+matched_camera_lines=190
+2094
+1367
+measurement_complete=true

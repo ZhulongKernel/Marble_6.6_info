@@ -1,0 +1,612 @@
+[   11.636029] marble 0.3.1 recovery up, misc command "" args [], asking for Menu
+[   11.646576] clock set to 1795167588360 ms from the RTC and persist
+[   11.646767] the CPUs run as the system runs them: policy0 walt, policy4 walt, policy7 walt
+[   11.721397] mounted odm_a on /odm (erofs)
+[   11.721430] mounted product_a on /mnt/product (erofs)
+[   11.721445] mounted system_a on /mnt/system (erofs)
+[   11.721459] mounted system_ext_a on /mnt/system_ext (erofs)
+[   11.721473] mounted vendor_a on /vendor (erofs)
+[   11.721487] mounted vendor_dlkm_a on /vendor_dlkm (erofs)
+[   11.721500] mounted mi_ext_a on /mnt/mi_ext (erofs)
+[   11.803444] APEX com.android.vndk.v32 uses a 41906176-byte RAM backing file
+[   11.804089] mounted /mnt/system_ext/apex/com.android.vndk.v32.apex read-only at /apex/com.android.vndk.v32
+[   11.866476] ran /vendor/bin/init.qti.qcv.sh , which ended: exit status: 0
+[   11.866637] ro.boot.product.vendor.sku is ukee, as the phone's init sets it
+[   11.885093] 35 device nodes given the owner their phone describes
+[   11.886991] ro.build.version.release is the installed system's 15
+[   11.887051] ro.build.version.security_patch is the installed system's 2026-05-01
+[   11.887143] ro.vendor.build.security_patch is the installed system's 2026-02-01
+[   11.887982] modem is mounted on /vendor/firmware_mnt, shown at /firmware
+[   11.889337] persist is mounted on /mnt/vendor/persist
+[   13.070611] loaded /vendor_dlkm/lib/modules/msm_dma_iommu_mapping.ko
+[   13.070695] loaded /vendor_dlkm/lib/modules/spmi-pmic-arb.ko
+[   13.070745] loaded /vendor_dlkm/lib/modules/qti-regmap-debugfs.ko
+[   13.070768] loaded /vendor_dlkm/lib/modules/qcom-spmi-pmic.ko
+[   13.070789] loaded /vendor_dlkm/lib/modules/pinctrl-spmi-gpio.ko
+[   13.070809] loaded /vendor_dlkm/lib/modules/reboot-mode.ko
+[   13.070830] loaded /vendor_dlkm/lib/modules/qcom-pon.ko
+[   13.070850] loaded /vendor_dlkm/lib/modules/mtd.ko
+[   13.070869] loaded /vendor_dlkm/lib/modules/mtdoops.ko
+[   13.070888] loaded /vendor_dlkm/lib/modules/pm8941-pwrkey.ko
+[   13.070908] loaded /vendor_dlkm/lib/modules/sg.ko
+[   13.070927] loaded /vendor_dlkm/lib/modules/msm_ext_display.ko
+[   13.070947] loaded /vendor_dlkm/lib/modules/qcom_hwspinlock.ko
+[   13.070966] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.070985] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.071004] loaded /vendor_dlkm/lib/modules/qcom_smd.ko
+[   13.071023] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.071042] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.071061] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.071080] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.071100] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.071119] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.071138] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.071157] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.071176] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.071194] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.071214] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.071233] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.071252] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.071271] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.071290] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.071310] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.071328] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.071347] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.071367] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.071385] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.071404] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.071422] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.071441] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.071460] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.071479] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.071497] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.071516] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.071534] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.071553] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.071583] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.071602] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.071622] loaded /vendor_dlkm/lib/modules/qcom_glink.ko
+[   13.071640] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.071664] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.071683] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.071702] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.071720] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.071739] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.071758] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.071777] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.071796] loaded /vendor_dlkm/lib/modules/qcom_glink.ko
+[   13.071815] loaded /vendor_dlkm/lib/modules/qcom_glink_smem.ko
+[   13.071834] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.071853] loaded /vendor_dlkm/lib/modules/qcom_smd.ko
+[   13.071872] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.071890] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.071910] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.071929] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.071948] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.071967] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.071985] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.072052] loaded /vendor_dlkm/lib/modules/qcom_glink.ko
+[   13.072073] loaded /vendor_dlkm/lib/modules/qcom_glink_smem.ko
+[   13.072092] loaded /vendor_dlkm/lib/modules/rproc_qcom_common.ko
+[   13.072112] loaded /vendor_dlkm/lib/modules/qmi_helpers.ko
+[   13.072131] loaded /vendor_dlkm/lib/modules/qmi_helpers.ko
+[   13.072150] loaded /vendor_dlkm/lib/modules/qcom_pdr_msg.ko
+[   13.072168] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.072191] loaded /vendor_dlkm/lib/modules/qcom_smd.ko
+[   13.072210] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.072228] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.072247] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.072266] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.072284] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.072303] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.072322] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.072342] loaded /vendor_dlkm/lib/modules/qcom_glink.ko
+[   13.072360] loaded /vendor_dlkm/lib/modules/qcom_glink_smem.ko
+[   13.072379] loaded /vendor_dlkm/lib/modules/rproc_qcom_common.ko
+[   13.072397] loaded /vendor_dlkm/lib/modules/qmi_helpers.ko
+[   13.072416] loaded /vendor_dlkm/lib/modules/qcom_pdr_msg.ko
+[   13.072435] loaded /vendor_dlkm/lib/modules/pdr_interface.ko
+[   13.072453] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.072472] loaded /vendor_dlkm/lib/modules/qcom_smd.ko
+[   13.072491] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.072510] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.072528] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.072546] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.072565] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.072584] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.072602] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.072620] loaded /vendor_dlkm/lib/modules/qcom_glink.ko
+[   13.072639] loaded /vendor_dlkm/lib/modules/qcom_glink_smem.ko
+[   13.072661] loaded /vendor_dlkm/lib/modules/rproc_qcom_common.ko
+[   13.072680] loaded /vendor_dlkm/lib/modules/qmi_helpers.ko
+[   13.072699] loaded /vendor_dlkm/lib/modules/qcom_pdr_msg.ko
+[   13.072718] loaded /vendor_dlkm/lib/modules/pdr_interface.ko
+[   13.072737] loaded /vendor_dlkm/lib/modules/qti_pmic_glink.ko
+[   13.072755] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.072773] loaded /vendor_dlkm/lib/modules/qcom_smd.ko
+[   13.072792] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.072811] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.072829] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.072848] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.072867] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.072886] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.072910] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.072928] loaded /vendor_dlkm/lib/modules/qcom_glink.ko
+[   13.072947] loaded /vendor_dlkm/lib/modules/qcom_glink_smem.ko
+[   13.072965] loaded /vendor_dlkm/lib/modules/rproc_qcom_common.ko
+[   13.072984] loaded /vendor_dlkm/lib/modules/qmi_helpers.ko
+[   13.073002] loaded /vendor_dlkm/lib/modules/qcom_pdr_msg.ko
+[   13.073021] loaded /vendor_dlkm/lib/modules/pdr_interface.ko
+[   13.073040] loaded /vendor_dlkm/lib/modules/qti_pmic_glink.ko
+[   13.073059] loaded /vendor_dlkm/lib/modules/altmode-glink.ko
+[   13.073078] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.073097] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.073116] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.073137] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.073156] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.073175] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.073193] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.073212] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.073230] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.073249] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.073267] loaded /vendor_dlkm/lib/modules/secure_buffer.ko
+[   13.073285] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.073303] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.073322] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.073341] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.073359] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.073377] loaded /vendor_dlkm/lib/modules/secure_buffer.ko
+[   13.073396] loaded /vendor_dlkm/lib/modules/mem_buf_dev.ko
+[   13.073414] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.073433] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.073452] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.073470] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.073489] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.073507] loaded /vendor_dlkm/lib/modules/secure_buffer.ko
+[   13.073525] loaded /vendor_dlkm/lib/modules/mem_buf_dev.ko
+[   13.073544] loaded /vendor_dlkm/lib/modules/smcinvoke_dlkm.ko
+[   13.073562] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.073580] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.073601] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.073620] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.073638] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.073657] loaded /vendor_dlkm/lib/modules/secure_buffer.ko
+[   13.073675] loaded /vendor_dlkm/lib/modules/mem_buf_dev.ko
+[   13.073694] loaded /vendor_dlkm/lib/modules/qseecom_dlkm.ko
+[   13.073712] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.073731] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.073749] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.073768] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.073786] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.073805] loaded /vendor_dlkm/lib/modules/secure_buffer.ko
+[   13.073823] loaded /vendor_dlkm/lib/modules/mem_buf_dev.ko
+[   13.073842] loaded /vendor_dlkm/lib/modules/smcinvoke_dlkm.ko
+[   13.073861] loaded /vendor_dlkm/lib/modules/hdcp_qseecom_dlkm.ko
+[   13.073880] loaded /vendor_dlkm/lib/modules/drm_display_helper.ko
+[   13.073899] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.073917] loaded /vendor_dlkm/lib/modules/qcom_smd.ko
+[   13.073936] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.073954] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.073973] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.073991] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.074009] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.074027] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.074046] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.074068] loaded /vendor_dlkm/lib/modules/qcom_glink.ko
+[   13.074086] loaded /vendor_dlkm/lib/modules/qcom_glink_smem.ko
+[   13.074105] loaded /vendor_dlkm/lib/modules/rproc_qcom_common.ko
+[   13.074124] loaded /vendor_dlkm/lib/modules/qmi_helpers.ko
+[   13.074142] loaded /vendor_dlkm/lib/modules/qcom_pdr_msg.ko
+[   13.074165] loaded /vendor_dlkm/lib/modules/pdr_interface.ko
+[   13.074184] loaded /vendor_dlkm/lib/modules/qti_pmic_glink.ko
+[   13.074203] loaded /vendor_dlkm/lib/modules/ucsi_qti_glink.ko
+[   13.074222] loaded /vendor_dlkm/lib/modules/qti-regmap-debugfs.ko
+[   13.074241] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.074260] loaded /vendor_dlkm/lib/modules/qcom_smd.ko
+[   13.074278] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.074297] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.074316] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.074334] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.074352] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.074371] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.074390] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.074409] loaded /vendor_dlkm/lib/modules/qcom_glink.ko
+[   13.074427] loaded /vendor_dlkm/lib/modules/qcom_glink_smem.ko
+[   13.074446] loaded /vendor_dlkm/lib/modules/rproc_qcom_common.ko
+[   13.074465] loaded /vendor_dlkm/lib/modules/qmi_helpers.ko
+[   13.074483] loaded /vendor_dlkm/lib/modules/qcom_pdr_msg.ko
+[   13.074501] loaded /vendor_dlkm/lib/modules/pdr_interface.ko
+[   13.074520] loaded /vendor_dlkm/lib/modules/qti_pmic_glink.ko
+[   13.074542] loaded /vendor_dlkm/lib/modules/ucsi_qti_glink.ko
+[   13.074561] loaded /vendor_dlkm/lib/modules/qti-regmap-debugfs.ko
+[   13.074580] loaded /vendor_dlkm/lib/modules/fsa4480-i2c.ko
+[   13.074599] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.074618] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.074636] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.074655] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.074673] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.074692] loaded /vendor_dlkm/lib/modules/mdt_loader.ko
+[   13.074711] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.074729] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.074748] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.074766] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.074784] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.074802] loaded /vendor_dlkm/lib/modules/secure_buffer.ko
+[   13.074821] loaded /vendor_dlkm/lib/modules/mdt_loader.ko
+[   13.074839] loaded /vendor_dlkm/lib/modules/gunyah_loader.ko
+[   13.074858] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.074877] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.074896] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.074914] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.074933] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.074951] loaded /vendor_dlkm/lib/modules/secure_buffer.ko
+[   13.074970] loaded /vendor_dlkm/lib/modules/mdt_loader.ko
+[   13.074989] loaded /vendor_dlkm/lib/modules/gunyah_loader.ko
+[   13.075010] loaded /vendor_dlkm/lib/modules/gh_irq_lend.ko
+[   13.075029] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.075048] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.075066] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.075085] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.075103] loaded /vendor_dlkm/lib/modules/gh_mem_notifier.ko
+[   13.075122] loaded /vendor_dlkm/lib/modules/phy-generic.ko
+[   13.075140] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.075159] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.075177] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.075196] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.075214] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.075232] loaded /vendor_dlkm/lib/modules/phy-msm-snps-hs.ko
+[   13.075251] loaded /vendor_dlkm/lib/modules/phy-msm-ssusb-qmp.ko
+[   13.075270] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.075289] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.075307] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.075326] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.075345] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.075364] loaded /vendor_dlkm/lib/modules/eud.ko
+[   13.075383] loaded /vendor_dlkm/lib/modules/debug-regulator.ko
+[   13.075401] loaded /vendor_dlkm/lib/modules/proxy-consumer.ko
+[   13.075424] loaded /vendor_dlkm/lib/modules/gdsc-regulator.ko
+[   13.075443] loaded /vendor_dlkm/lib/modules/clk-qcom.ko
+[   13.075461] loaded /vendor_dlkm/lib/modules/clk-dummy.ko
+[   13.075483] loaded /vendor_dlkm/lib/modules/gcc-waipio.ko
+[   13.075501] loaded /vendor_dlkm/lib/modules/debug-regulator.ko
+[   13.075520] loaded /vendor_dlkm/lib/modules/proxy-consumer.ko
+[   13.075539] loaded /vendor_dlkm/lib/modules/gdsc-regulator.ko
+[   13.075557] loaded /vendor_dlkm/lib/modules/clk-qcom.ko
+[   13.075576] loaded /vendor_dlkm/lib/modules/cmd-db.ko
+[   13.075595] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.075613] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.075632] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.075651] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.075669] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.075687] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.075706] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.075724] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.075743] loaded /vendor_dlkm/lib/modules/qcom_rpmh.ko
+[   13.075761] loaded /vendor_dlkm/lib/modules/clk-rpmh.ko
+[   13.075779] loaded /vendor_dlkm/lib/modules/debug-regulator.ko
+[   13.075798] loaded /vendor_dlkm/lib/modules/proxy-consumer.ko
+[   13.075817] loaded /vendor_dlkm/lib/modules/cmd-db.ko
+[   13.075835] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.075854] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.075873] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.075891] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.075910] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.075928] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.075950] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.075969] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.075988] loaded /vendor_dlkm/lib/modules/qcom_rpmh.ko
+[   13.076029] loaded /vendor_dlkm/lib/modules/rpmh-regulator.ko
+[   13.076050] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.076068] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.076087] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.076105] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.076124] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.076143] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.076161] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.076180] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.076199] loaded /vendor_dlkm/lib/modules/msm_gpi.ko
+[   13.076218] loaded /vendor_dlkm/lib/modules/i2c-msm-geni.ko
+[   13.076236] loaded /vendor_dlkm/lib/modules/repeater.ko
+[   13.076255] loaded /vendor_dlkm/lib/modules/qti-regmap-debugfs.ko
+[   13.076274] loaded /vendor_dlkm/lib/modules/repeater.ko
+[   13.076292] loaded /vendor_dlkm/lib/modules/repeater-i2c-eusb2.ko
+[   13.076311] loaded /vendor_dlkm/lib/modules/repeater.ko
+[   13.076330] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.076348] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.076367] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.076385] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.076403] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.076422] loaded /vendor_dlkm/lib/modules/phy-msm-snps-eusb2.ko
+[   13.076444] loaded /vendor_dlkm/lib/modules/redriver.ko
+[   13.076462] loaded /vendor_dlkm/lib/modules/debug-regulator.ko
+[   13.076481] loaded /vendor_dlkm/lib/modules/proxy-consumer.ko
+[   13.076500] loaded /vendor_dlkm/lib/modules/debug-regulator.ko
+[   13.076519] loaded /vendor_dlkm/lib/modules/proxy-consumer.ko
+[   13.076537] loaded /vendor_dlkm/lib/modules/gdsc-regulator.ko
+[   13.076556] loaded /vendor_dlkm/lib/modules/debug-regulator.ko
+[   13.076574] loaded /vendor_dlkm/lib/modules/proxy-consumer.ko
+[   13.076593] loaded /vendor_dlkm/lib/modules/gdsc-regulator.ko
+[   13.076611] loaded /vendor_dlkm/lib/modules/clk-qcom.ko
+[   13.076630] loaded /vendor_dlkm/lib/modules/repeater.ko
+[   13.076648] loaded /vendor_dlkm/lib/modules/redriver.ko
+[   13.076667] loaded /vendor_dlkm/lib/modules/debug-regulator.ko
+[   13.076689] loaded /vendor_dlkm/lib/modules/proxy-consumer.ko
+[   13.076708] loaded /vendor_dlkm/lib/modules/gdsc-regulator.ko
+[   13.076727] loaded /vendor_dlkm/lib/modules/clk-qcom.ko
+[   13.076746] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.076764] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.076783] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.076802] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.076821] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.076839] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.076858] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.076877] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.076896] loaded /vendor_dlkm/lib/modules/dwc3-msm.ko
+[   13.076917] loaded /vendor_dlkm/lib/modules/panel_event_notifier.ko
+[   13.076936] loaded /vendor_dlkm/lib/modules/llcc-qcom.ko
+[   13.076955] loaded /vendor_dlkm/lib/modules/debug-regulator.ko
+[   13.076974] loaded /vendor_dlkm/lib/modules/proxy-consumer.ko
+[   13.076992] loaded /vendor_dlkm/lib/modules/gdsc-regulator.ko
+[   13.077010] loaded /vendor_dlkm/lib/modules/clk-qcom.ko
+[   13.077029] loaded /vendor_dlkm/lib/modules/msm-mmrm.ko
+[   13.077047] loaded /vendor_dlkm/lib/modules/cmd-db.ko
+[   13.077065] loaded /vendor_dlkm/lib/modules/cmd-db.ko
+[   13.077084] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.077102] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.077121] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.077140] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.077159] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.077178] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.077197] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.077216] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.077235] loaded /vendor_dlkm/lib/modules/qcom_rpmh.ko
+[   13.077254] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.077272] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.077291] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.077309] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.077328] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.077346] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.077365] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.077386] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.077405] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.077424] loaded /vendor_dlkm/lib/modules/qcom-pdc.ko
+[   13.077442] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.077461] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.077479] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.077498] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.077517] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.077536] loaded /vendor_dlkm/lib/modules/pinctrl-msm.ko
+[   13.077555] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.077575] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.077593] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.077612] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.077630] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.077649] loaded /vendor_dlkm/lib/modules/qcom_iommu_util.ko
+[   13.077667] loaded /vendor_dlkm/lib/modules/msm_dma_iommu_mapping.ko
+[   13.077687] loaded /vendor_dlkm/lib/modules/spmi-pmic-arb.ko
+[   13.077706] loaded /vendor_dlkm/lib/modules/msm_ext_display.ko
+[   13.077725] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.077743] loaded /vendor_dlkm/lib/modules/qcom_smd.ko
+[   13.077762] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.077781] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.077799] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.077818] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.077836] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.077858] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.077876] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.077896] loaded /vendor_dlkm/lib/modules/qcom_glink.ko
+[   13.077914] loaded /vendor_dlkm/lib/modules/qcom_glink_smem.ko
+[   13.077932] loaded /vendor_dlkm/lib/modules/rproc_qcom_common.ko
+[   13.077951] loaded /vendor_dlkm/lib/modules/qmi_helpers.ko
+[   13.077974] loaded /vendor_dlkm/lib/modules/qcom_pdr_msg.ko
+[   13.077993] loaded /vendor_dlkm/lib/modules/pdr_interface.ko
+[   13.078012] loaded /vendor_dlkm/lib/modules/qti_pmic_glink.ko
+[   13.078030] loaded /vendor_dlkm/lib/modules/altmode-glink.ko
+[   13.078049] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.078067] loaded /vendor_dlkm/lib/modules/secure_buffer.ko
+[   13.078086] loaded /vendor_dlkm/lib/modules/mem_buf_dev.ko
+[   13.078104] loaded /vendor_dlkm/lib/modules/smcinvoke_dlkm.ko
+[   13.078123] loaded /vendor_dlkm/lib/modules/hdcp_qseecom_dlkm.ko
+[   13.078143] loaded /vendor_dlkm/lib/modules/drm_display_helper.ko
+[   13.078161] loaded /vendor_dlkm/lib/modules/ucsi_qti_glink.ko
+[   13.078180] loaded /vendor_dlkm/lib/modules/qti-regmap-debugfs.ko
+[   13.078198] loaded /vendor_dlkm/lib/modules/fsa4480-i2c.ko
+[   13.078217] loaded /vendor_dlkm/lib/modules/mdt_loader.ko
+[   13.078235] loaded /vendor_dlkm/lib/modules/gunyah_loader.ko
+[   13.078254] loaded /vendor_dlkm/lib/modules/gh_irq_lend.ko
+[   13.078273] loaded /vendor_dlkm/lib/modules/gh_mem_notifier.ko
+[   13.078292] loaded /vendor_dlkm/lib/modules/repeater.ko
+[   13.078310] loaded /vendor_dlkm/lib/modules/redriver.ko
+[   13.078332] loaded /vendor_dlkm/lib/modules/debug-regulator.ko
+[   13.078352] loaded /vendor_dlkm/lib/modules/proxy-consumer.ko
+[   13.078370] loaded /vendor_dlkm/lib/modules/gdsc-regulator.ko
+[   13.078389] loaded /vendor_dlkm/lib/modules/clk-qcom.ko
+[   13.078407] loaded /vendor_dlkm/lib/modules/dwc3-msm.ko
+[   13.078426] loaded /vendor_dlkm/lib/modules/panel_event_notifier.ko
+[   13.078445] loaded /vendor_dlkm/lib/modules/llcc-qcom.ko
+[   13.078463] loaded /vendor_dlkm/lib/modules/msm-mmrm.ko
+[   13.078481] loaded /vendor_dlkm/lib/modules/cmd-db.ko
+[   13.078500] loaded /vendor_dlkm/lib/modules/qcom_rpmh.ko
+[   13.078519] loaded /vendor_dlkm/lib/modules/pinctrl-msm.ko
+[   13.078538] loaded /vendor_dlkm/lib/modules/qcom_iommu_util.ko
+[   13.078556] loaded /vendor_dlkm/lib/modules/msm_drm.ko
+[   13.078575] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.078594] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.078613] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.078632] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.078651] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.078669] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.078687] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.078706] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.078725] loaded /vendor_dlkm/lib/modules/msm_gpi.ko
+[   13.078743] loaded /vendor_dlkm/lib/modules/smem.ko
+[   13.078762] loaded /vendor_dlkm/lib/modules/debug_symbol.ko
+[   13.078780] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.078802] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.078821] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.078839] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.078858] loaded /vendor_dlkm/lib/modules/minidump.ko
+[   13.078877] loaded /vendor_dlkm/lib/modules/qcom_ipc_logging.ko
+[   13.078896] loaded /vendor_dlkm/lib/modules/spi-msm-geni.ko
+[   13.078915] loaded /vendor_dlkm/lib/modules/panel_event_notifier.ko
+[   13.078934] loaded /vendor_dlkm/lib/modules/xiaomi_touch.ko
+[   13.078954] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.078972] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.078991] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.079010] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.079028] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.079047] loaded /vendor_dlkm/lib/modules/secure_buffer.ko
+[   13.079066] loaded /vendor_dlkm/lib/modules/mdt_loader.ko
+[   13.079084] loaded /vendor_dlkm/lib/modules/gunyah_loader.ko
+[   13.079104] loaded /vendor_dlkm/lib/modules/gh_irq_lend.ko
+[   13.079123] loaded /vendor_dlkm/lib/modules/gh_mem_notifier.ko
+[   13.079141] loaded /vendor_dlkm/lib/modules/panel_event_notifier.ko
+[   13.079160] loaded /vendor_dlkm/lib/modules/pinctrl-msm.ko
+[   13.079179] loaded /vendor_dlkm/lib/modules/qts.ko
+[   13.079198] loaded /vendor_dlkm/lib/modules/gh_msgq.ko
+[   13.079221] loaded /vendor_dlkm/lib/modules/gh_dbl.ko
+[   13.079240] loaded /vendor_dlkm/lib/modules/gh_arm_drv.ko
+[   13.079259] loaded /vendor_dlkm/lib/modules/gh_rm_drv.ko
+[   13.079283] loaded /vendor_dlkm/lib/modules/qcom-scm.ko
+[   13.079301] loaded /vendor_dlkm/lib/modules/secure_buffer.ko
+[   13.079321] loaded /vendor_dlkm/lib/modules/mdt_loader.ko
+[   13.079340] loaded /vendor_dlkm/lib/modules/gunyah_loader.ko
+[   13.079359] loaded /vendor_dlkm/lib/modules/gh_irq_lend.ko
+[   13.079377] loaded /vendor_dlkm/lib/modules/gh_mem_notifier.ko
+[   13.079397] loaded /vendor_dlkm/lib/modules/panel_event_notifier.ko
+[   13.079416] loaded /vendor_dlkm/lib/modules/pinctrl-msm.ko
+[   13.079435] loaded /vendor_dlkm/lib/modules/qts.ko
+[   13.079454] loaded /vendor_dlkm/lib/modules/xiaomi_touch.ko
+[   13.079473] loaded /vendor_dlkm/lib/modules/goodix_ts.ko
+[   13.079491] loaded /vendor_dlkm/lib/modules/goodix_tee.ko
+[   13.163757] Marble USB after controller load: Ok(
+    (),
+)
+[   13.163918] spi4.0 driver -> ../../../../../../../../bus/spi/drivers/gtx8_spi
+[   13.164085] spi4.0 modalias: spi:gt9916S
+[   13.164202] gtx8_spi driver holds: uevent, spi4.0, bind, unbind, module
+[   13.164250] /dev/input holds: event5, event4, event3, event2, event1, event0
+[   13.175360] 45 device nodes given their owner once the modules loaded
+[   13.175402] /dev/dri/card0 is there, 0 bytes, mode 20666
+[   13.175429] /dev/graphics/fb0 is not there: No such file or directory (os error 2)
+[   13.175471] bring_up: 2 hardware services to prepare
+[   13.175487] setup_binderfs: start
+[   13.176761] binderfs mounted on /dev/binderfs
+[   13.176803] setup_binderfs: opening binder-control
+[   13.176849] setup_binderfs: /dev/binderfs/binder exists=true
+[   13.176877] setup_binderfs: /dev/binderfs/hwbinder exists=true
+[   13.176950] setup_binderfs: /dev/binderfs/vndbinder exists=true
+[   13.177072] /dev/binder -> /dev/binderfs/binder
+[   13.177147] /dev/hwbinder -> /dev/binderfs/hwbinder
+[   13.177203] /dev/vndbinder -> /dev/binderfs/vndbinder
+[   13.212502] APEX com.android.runtime uses a 11436032-byte RAM backing file
+[   13.213007] mounted /mnt/system/system/apex/com.android.runtime.apex read-only at /apex/com.android.runtime
+[   13.214500] the directory for the phone's hardware services can run
+[   13.214539] setup_binderfs: start
+[   13.214652] setup_binderfs: opening binder-control
+[   13.214672] setup_binderfs: /dev/binderfs/binder exists=true
+[   13.214685] setup_binderfs: /dev/binderfs/hwbinder exists=true
+[   13.214697] setup_binderfs: /dev/binderfs/vndbinder exists=true
+[   13.215930] Marble active linker config: readable=true, service paths=true
+[   13.430302] AIDL directory: servicemanager state=Some("running") pid=Some("308"); HIDL directory: hwservicemanager state=Some("running") pid=Some("306")
+[   13.430361] the service directory is told of 28 of the phone's own services
+[   13.430872] the phone's own libraries are at /apex/com.android.vndk.v32/lib64
+[   13.431012] for the phone's keys: start /vendor/bin/qseecomd, as root in root drmrpc, with the socket notify-topology (Stream, 660, system:drmrpc), ready with vendor.sys.listeners.registered
+[   13.431032] for the phone's keys: start /vendor/bin/ssgtzd, as system in system, with the socket ssgtzd (Stream, 660, system:inet), with the socket ssgtzd_opener (Stream, 660, system:inet), with the socket qwes_ipc (Stream, 660, system:inet)
+[   13.431049] for the phone's keys: start /vendor/bin/hw/android.hardware.security.keymint-service-qti, as system in system drmrpc, ready with android.hardware.security.keymint.IKeyMintDevice/default, registering android.hardware.security.sharedsecret.ISharedSecret/default as well, registering android.hardware.security.secureclock.ISecureClock/default as well, registering android.hardware.security.keymint.IRemotelyProvisionedComponent/default as well
+[   13.431065] for the phone's keys: start /mnt/system_ext/bin/hwservicemanager, as system in system readproc, ready with hwservicemanager.ready
+[   13.431080] for the phone's keys: start /vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti, as system in system, ready with android.hardware.gatekeeper@1.0::IGatekeeper/default
+[   13.431104] for the phone's keys: start /vendor/bin/hw/android.hardware.boot@1.2-service, as root in root, ready with android.hardware.boot@1.2::IBootControl/default
+[   13.858031] 1 of the secure world agreed on the key it signs its notes with
+[   13.899427] /dev/dri/card0: mode 20666, uid 0, gid 1003
+[   13.899476] /dev/dri: mode 40755, uid 0, gid 0
+[   13.965565] the motor is not there: no input device takes force-feedback effects
+[   13.976294] the backlight is not there: panel qcom,mdss_dsi_m16t_36_0d_0b_dsc_vid gives its normal maximum as none of [("mi,normal-max-brightness-clone", "mi,max-brightness-clone"), ("mi,max-brightness-normal", "qcom,mdss-dsi-bl-max-level"), ("mi,mdss-dsi-fac-bl-max-level", "qcom,mdss-dsi-bl-max-level")]
+[   13.979580] the pages speak Hans, with none chosen, and the locale named is zh-CN
+[   34.780202] /dev/block/dm-7 holds f2fs at /data
+[   34.780234] the users whose own files are still closed: [0]
+[   37.111882] the users whose own files are still closed: []
+[   49.148323] install: /sdcard/Download/MiShare/marble_HyperT-OS4.0.6.0.XPCCNXM-BaSO4-4eb49cefc4.zip, 6228057138 bytes
+[   49.193841] install: a zip with an install script
+[   52.195384] kept /mnt/system/system/bin/servicemanager in memory
+[   52.195446] kept /mnt/system/system/lib64/android.hidl.token@1.0.so in memory
+[   52.195481] kept /mnt/system/system/lib64/libapexsupport.so in memory
+[   52.195515] kept /mnt/system/system/lib64/libbase.so in memory
+[   52.195597] kept /mnt/system/system/lib64/libbinder.so in memory
+[   52.195624] kept /mnt/system/system/lib64/libbinder_ndk.so in memory
+[   52.195737] kept /mnt/system/system/lib64/libc++.so in memory
+[   52.195760] kept /mnt/system/system/lib64/libcgrouprc.so in memory
+[   52.195892] kept /mnt/system/system/lib64/libcrypto.so in memory
+[   52.195917] kept /mnt/system/system/lib64/libcutils.so in memory
+[   52.195939] kept /mnt/system/system/lib64/libhidl-gen-utils.so in memory
+[   52.196026] kept /mnt/system/system/lib64/libhidlbase.so in memory
+[   52.196051] kept /mnt/system/system/lib64/liblog.so in memory
+[   52.196079] kept /mnt/system/system/lib64/liblzma.so in memory
+[   52.196099] kept /mnt/system/system/lib64/libnetd_client.so in memory
+[   52.196116] kept /mnt/system/system/lib64/libpackagelistparser.so in memory
+[   52.196162] kept /mnt/system/system/lib64/libpcre2.so in memory
+[   52.196191] kept /mnt/system/system/lib64/libselinux.so in memory
+[   52.196216] kept /mnt/system/system/lib64/libtinyxml2.so in memory
+[   52.196293] kept /mnt/system/system/lib64/libunwindstack.so in memory
+[   52.196317] kept /mnt/system/system/lib64/libutils.so in memory
+[   52.196334] kept /mnt/system/system/lib64/libutilscallstack.so in memory
+[   52.196396] kept /mnt/system/system/lib64/libvintf.so in memory
+[   52.196412] kept /mnt/system/system/lib64/libvndksupport.so in memory
+[   52.196436] kept /mnt/system/system/lib64/libz.so in memory
+[   52.196491] kept /mnt/system_ext/bin/hwservicemanager in memory
+[   52.196522] kept /vendor/bin/hw/android.hardware.boot@1.2-service in memory
+[   52.196549] kept /vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti in memory
+[   52.196569] kept /vendor/bin/hw/android.hardware.security.keymint-service-qti in memory
+[   52.196591] kept /vendor/bin/qseecomd in memory
+[   52.196629] kept /vendor/bin/ssgtzd in memory
+[   52.196653] kept /vendor/lib64/android.hardware.gatekeeper@1.0.so in memory
+[   52.196683] kept /vendor/lib64/android.hardware.keymaster@3.0.so in memory
+[   52.196714] kept /vendor/lib64/android.hardware.keymaster@4.0.so in memory
+[   52.196748] kept /vendor/lib64/android.hardware.keymaster@4.1.so in memory
+[   52.196779] kept /vendor/lib64/hw/android.hardware.boot@1.0-impl-1.2-qti.so in memory
+[   52.196798] kept /vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl-qti.so in memory
+[   52.196816] kept /vendor/lib64/libGPreqcancel.so in memory
+[   52.196833] kept /vendor/lib64/libGPreqcancel_svc.so in memory
+[   52.196857] kept /vendor/lib64/libQSEEComAPI.so in memory
+[   52.196876] kept /vendor/lib64/libconfigdb.so in memory
+[   52.196914] kept /vendor/lib64/libdiag.so in memory
+[   52.196941] kept /vendor/lib64/libdisplayconfig.qti.so in memory
+[   52.196970] kept /vendor/lib64/libdrm.so in memory
+[   52.196990] kept /vendor/lib64/libdrmfs.so in memory
+[   52.197008] kept /vendor/lib64/libdrmtime.so in memory
+[   52.197086] kept /vendor/lib64/libdsi_netctrl.so in memory
+[   52.197111] kept /vendor/lib64/libdsutils.so in memory
+[   52.197130] kept /vendor/lib64/libidl.so in memory
+[   52.197154] kept /vendor/lib64/libkeymaster_messages.so in memory
+[   52.197174] kept /vendor/lib64/libkeymasterdeviceutils.so in memory
+[   52.197209] kept /vendor/lib64/libkeymasterutils.so in memory
+[   52.197228] kept /vendor/lib64/libmdmdetect.so in memory
+[   52.197246] kept /vendor/lib64/libminkdescriptor.so in memory
+[   52.197266] kept /vendor/lib64/libminksocket_vendor.so in memory
+[   52.197298] kept /vendor/lib64/libnetmgr.so in memory
+[   52.197315] kept /vendor/lib64/libnetmgrxfrmutils.so in memory
+[   52.197333] kept /vendor/lib64/libops.so in memory
+[   52.197351] kept /vendor/lib64/libqcbor.so in memory
+[   52.197382] kept /vendor/lib64/libqdi.so in memory
+[   52.197400] kept /vendor/lib64/libqisl.so in memory
+[   52.197443] kept /vendor/lib64/libqmi.so in memory
+[   52.197462] kept /vendor/lib64/libqmi_cci.so in memory
+[   52.197480] kept /vendor/lib64/libqmi_client_helper.so in memory
+[   52.197499] kept /vendor/lib64/libqmi_client_qmux.so in memory
+[   52.197519] kept /vendor/lib64/libqmi_common_so.so in memory
+[   52.197537] kept /vendor/lib64/libqmi_csi.so in memory
+[   52.197555] kept /vendor/lib64/libqmi_encdec.so in memory
+[   52.197583] kept /vendor/lib64/libqmiservices.so in memory
+[   52.197601] kept /vendor/lib64/libqrtr.so in memory
+[   52.197636] kept /vendor/lib64/libqtikeymint.so in memory
+[   52.197654] kept /vendor/lib64/librpmb.so in memory
+[   52.197680] kept /vendor/lib64/libspcom.so in memory
+[   52.197696] kept /vendor/lib64/libspl.so in memory
+[   52.197714] kept /vendor/lib64/libssd.so in memory
+[   52.197731] kept /vendor/lib64/libtime_genoff.so in memory
+[   52.197749] kept /vendor/lib64/libvmmem.so in memory
+[   52.197769] kept /vendor/lib64/libxml.so in memory
+[   52.197795] kept /vendor/lib64/vendor.display.config@2.0.so in memory
+[   52.398973] install: Failed(Error("start /tmp/update-binary: No such file or directory (os error 2)"))
+[   82.652978] mtp: the computer configured the function
+[   82.735891] mtp: the computer opened a session

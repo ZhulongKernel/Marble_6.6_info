@@ -1,0 +1,25 @@
+uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid) context=u:r:su:s0
+6.6.144-4k-marble-r1
+ro.product.device=marble
+ro.boot.slot_suffix=_a
+ro.boot.verifiedbootstate=orange
+ro.boot.flash.locked=0
+ro.build.version.release=17
+/dev/block/bootdevice/by-name/metadata /metadata ext4 rw,seclabel,nosuid,nodev,noatime,discard 0 0
+/dev/block/dm-3 /mnt/system erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+lrwxrwxrwx 1 root root 16 1970-09-22 02:23 /dev/block/by-name/boot_a -> /dev/block/sde14
+lrwxrwxrwx 1 root root 16 1970-09-22 02:23 /dev/block/by-name/boot_b -> /dev/block/sde42
+lrwxrwxrwx 1 root root 16 1970-09-22 02:23 /dev/block/by-name/recovery_a -> /dev/block/sde27
+lrwxrwxrwx 1 root root 16 1970-09-22 02:23 /dev/block/by-name/recovery_b -> /dev/block/sde54
+lrwxrwxrwx 1 root root 16 1970-09-22 02:23 /dev/block/by-name/vendor_boot_a -> /dev/block/sde24
+lrwxrwxrwx 1 root root 16 1970-09-22 02:23 /dev/block/by-name/vendor_boot_b -> /dev/block/sde52
+# CONFIG_PID_NS is not set
+CONFIG_ANDROID_BINDERFS=y
+boot_a size=201326592
+41e6e665e1ca4f04a51addb885166a7d4beb9cb539e04c2e2870ec1b51e0578c  /dev/block/by-name/boot_a
+recovery_a size=104857600
+98d4906f3b706e7cc0f5a1cbb57032ac7a8fa2064472a8942eafcfa7131e71a3  /dev/block/by-name/recovery_a
+vendor_boot_a size=100663296
+81b4593c5232269f841f83f4527d1c414df0b212d22aee72602a11a751b25698  /dev/block/by-name/vendor_boot_a
+vbmeta_a size=131072
+15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6  /dev/block/by-name/vbmeta_a

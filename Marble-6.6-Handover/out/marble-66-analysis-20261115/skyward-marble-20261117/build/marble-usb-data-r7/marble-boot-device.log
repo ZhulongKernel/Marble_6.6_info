@@ -1,0 +1,515 @@
+[    0.000000][    T0] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[    0.000000][    T0] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.126309][    T1] calling  dwc3_driver_init+0x0/0x2c @ 1
+[    0.126424][    T1] initcall dwc3_driver_init+0x0/0x2c returned 0 after 111 usecs
+[    0.133978][    T1] KernelSU: preinit: runner staged (14880 bytes)
+[    0.231349][    T1] init: init first stage started!
+[    0.232117][    T1] init: Loading module /lib/modules/gh_arm_drv.ko with args ''
+[    0.236076][    T1] init: Loaded kernel module /lib/modules/gh_arm_drv.ko
+[    0.236104][    T1] init: Loading module /lib/modules/gh_dbl.ko with args ''
+[    0.240220][    T1] init: Loaded kernel module /lib/modules/gh_dbl.ko
+[    0.240240][    T1] init: Loading module /lib/modules/gh_msgq.ko with args ''
+[    0.243934][    T1] init: Loaded kernel module /lib/modules/gh_msgq.ko
+[    0.243961][    T1] init: Loading module /lib/modules/gh_rm_drv.ko with args ''
+[    0.248866][    T1] init: Loaded kernel module /lib/modules/gh_rm_drv.ko
+[    0.248891][    T1] init: Loading module /lib/modules/qcom-scm.ko with args ''
+[    0.255277][    T1] init: Loaded kernel module /lib/modules/qcom-scm.ko
+[    0.255310][    T1] init: Loading module /lib/modules/qcom_iommu_util.ko with args ''
+[    0.263912][    T1] init: Loaded kernel module /lib/modules/qcom_iommu_util.ko
+[    0.263941][    T1] init: Loading module /lib/modules/iommu-logger.ko with args ''
+[    0.267317][    T1] init: Loaded kernel module /lib/modules/iommu-logger.ko
+[    0.267329][    T1] init: Loading module /lib/modules/arm_smmu.ko with args ''
+[    0.275685][    T1] init: Loaded kernel module /lib/modules/arm_smmu.ko
+[    0.275728][    T1] init: Loading module /lib/modules/debug_symbol.ko with args ''
+[    0.280195][    T1] init: Loaded kernel module /lib/modules/debug_symbol.ko
+[    0.280225][    T1] init: Loading module /lib/modules/qcom_hwspinlock.ko with args ''
+[    0.283164][    T1] init: Loaded kernel module /lib/modules/qcom_hwspinlock.ko
+[    0.283175][    T1] init: Loading module /lib/modules/smem.ko with args ''
+[    0.286807][    T1] init: Loaded kernel module /lib/modules/smem.ko
+[    0.286832][    T1] init: Loading module /lib/modules/minidump.ko with args ''
+[    0.303836][    T1] init: Loaded kernel module /lib/modules/minidump.ko
+[    0.303863][    T1] init: Loading module /lib/modules/qcom_ipc_logging.ko with args ''
+[    0.308019][    T1] init: Loaded kernel module /lib/modules/qcom_ipc_logging.ko
+[    0.308029][    T1] init: Loading module /lib/modules/bcl_pmic5.ko with args ''
+[    0.311347][    T1] init: Loaded kernel module /lib/modules/bcl_pmic5.ko
+[    0.311381][    T1] init: Loading module /lib/modules/cmd-db.ko with args ''
+[    0.314128][    T1] init: Loaded kernel module /lib/modules/cmd-db.ko
+[    0.314166][    T1] init: Loading module /lib/modules/qcom_rpmh.ko with args ''
+[    0.320286][    T1] init: Loaded kernel module /lib/modules/qcom_rpmh.ko
+[    0.320311][    T1] init: Loading module /lib/modules/dcvs_fp.ko with args ''
+[    0.323424][    T1] init: Loaded kernel module /lib/modules/dcvs_fp.ko
+[    0.323462][    T1] init: Loading module /lib/modules/qcom-dcvs.ko with args ''
+[    0.328858][    T1] init: Loaded kernel module /lib/modules/qcom-dcvs.ko
+[    0.328884][    T1] init: Loading module /lib/modules/socinfo.ko with args ''
+[    0.331774][    T1] init: Loaded kernel module /lib/modules/socinfo.ko
+[    0.331795][    T1] init: Loading module /lib/modules/sched-walt.ko with args ''
+[    0.342047][    T1] init: Loaded kernel module /lib/modules/sched-walt.ko
+[    0.342083][    T1] init: Loading module /lib/modules/bwmon.ko with args ''
+[    0.346791][    T1] init: Loaded kernel module /lib/modules/bwmon.ko
+[    0.346839][    T1] init: Loading module /lib/modules/rfkill.ko with args ''
+[    0.350928][    T1] init: Loaded kernel module /lib/modules/rfkill.ko
+[    0.350939][    T1] init: Loading module /lib/modules/cfg80211.ko with args ''
+[    0.366570][    T1] init: Loaded kernel module /lib/modules/cfg80211.ko
+[    0.366633][    T1] init: Loading module /lib/modules/proxy-consumer.ko with args ''
+[    0.370751][    T1] init: Loaded kernel module /lib/modules/proxy-consumer.ko
+[    0.370780][    T1] init: Loading module /lib/modules/debug-regulator.ko with args ''
+[    0.375307][    T1] init: Loaded kernel module /lib/modules/debug-regulator.ko
+[    0.375330][    T1] init: Loading module /lib/modules/gdsc-regulator.ko with args ''
+[    0.379583][    T1] init: Loaded kernel module /lib/modules/gdsc-regulator.ko
+[    0.379606][    T1] init: Loading module /lib/modules/clk-qcom.ko with args ''
+[    0.386115][    T1] init: Loaded kernel module /lib/modules/clk-qcom.ko
+[    0.386132][    T1] init: Loading module /lib/modules/clk-dummy.ko with args ''
+[    0.390432][    T1] init: Loaded kernel module /lib/modules/clk-dummy.ko
+[    0.390465][    T1] init: Loading module /lib/modules/clk-rpmh.ko with args ''
+[    0.395226][    T1] init: Loaded kernel module /lib/modules/clk-rpmh.ko
+[    0.395251][    T1] init: Loading module /lib/modules/cpu_hotplug.ko with args ''
+[    0.400218][    T1] init: Loaded kernel module /lib/modules/cpu_hotplug.ko
+[    0.400273][    T1] init: Loading module /lib/modules/tmecom-intf.ko with args ''
+[    0.403526][    T1] init: Loaded kernel module /lib/modules/tmecom-intf.ko
+[    0.403560][    T1] init: Loading module /lib/modules/qcom_ice.ko with args ''
+[    0.407106][    T1] init: Loaded kernel module /lib/modules/qcom_ice.ko
+[    0.407123][    T1] init: Loading module /lib/modules/cqhci.ko with args ''
+[    0.411061][    T1] init: Loaded kernel module /lib/modules/cqhci.ko
+[    0.411105][    T1] init: Loading module /lib/modules/dispcc-waipio.ko with args ''
+[    0.414589][    T1] init: Loaded kernel module /lib/modules/dispcc-waipio.ko
+[    0.414631][    T1] init: Loading module /lib/modules/gcc-waipio.ko with args ''
+[    0.418284][    T1] init: Loaded kernel module /lib/modules/gcc-waipio.ko
+[    0.418320][    T1] init: Loading module /lib/modules/gh_ctrl.ko with args ''
+[    0.421441][    T1] init: Loaded kernel module /lib/modules/gh_ctrl.ko
+[    0.421497][    T1] init: Loading module /lib/modules/qcom_wdt_core.ko with args ''
+[    0.424737][    T1] init: Loaded kernel module /lib/modules/qcom_wdt_core.ko
+[    0.424762][    T1] init: Loading module /lib/modules/gh_virt_wdt.ko with args ''
+[    0.427653][    T1] init: Loaded kernel module /lib/modules/gh_virt_wdt.ko
+[    0.427690][    T1] init: Loading module /lib/modules/icc-bcm-voter.ko with args ''
+[    0.431421][    T1] init: Loaded kernel module /lib/modules/icc-bcm-voter.ko
+[    0.431453][    T1] init: Loading module /lib/modules/icc-debug.ko with args ''
+[    0.434181][    T1] init: Loaded kernel module /lib/modules/icc-debug.ko
+[    0.434215][    T1] init: Loading module /lib/modules/icc-rpmh.ko with args ''
+[    0.437045][    T1] init: Loaded kernel module /lib/modules/icc-rpmh.ko
+[    0.437065][    T1] init: Loading module /lib/modules/libarc4.ko with args ''
+[    0.440561][    T1] init: Loaded kernel module /lib/modules/libarc4.ko
+[    0.440579][    T1] init: Loading module /lib/modules/llcc-qcom.ko with args ''
+[    0.445146][    T1] init: Loaded kernel module /lib/modules/llcc-qcom.ko
+[    0.445168][    T1] init: Loading module /lib/modules/mac80211.ko with args ''
+[    0.463247][    T1] init: Loaded kernel module /lib/modules/mac80211.ko
+[    0.463303][    T1] init: Loading module /lib/modules/mem-hooks.ko with args ''
+[    0.467419][    T1] init: Loaded kernel module /lib/modules/mem-hooks.ko
+[    0.467440][    T1] init: Loading module /lib/modules/hwid.ko with args 'hwid_value=589824 project=15 build_adc=65290 project_adc=57033'
+[    0.471017][    T1] init: Loaded kernel module /lib/modules/hwid.ko
+[    0.471050][    T1] init: Loading module /lib/modules/secure_buffer.ko with args ''
+[    0.475154][    T1] init: Loaded kernel module /lib/modules/secure_buffer.ko
+[    0.475179][    T1] init: Loading module /lib/modules/mem_buf_dev.ko with args ''
+[    0.479317][    T1] init: Loaded kernel module /lib/modules/mem_buf_dev.ko
+[    0.479346][    T1] init: Loading module /lib/modules/mem_buf.ko with args ''
+[    0.482595][    T1] init: Loaded kernel module /lib/modules/mem_buf.ko
+[    0.482630][    T1] init: Loading module /lib/modules/memory_dump_v2.ko with args ''
+[    0.492449][    T1] init: Loaded kernel module /lib/modules/memory_dump_v2.ko
+[    0.492504][    T1] init: Loading module /lib/modules/msm_dma_iommu_mapping.ko with args ''
+[    0.495782][    T1] init: Loaded kernel module /lib/modules/msm_dma_iommu_mapping.ko
+[    0.495821][    T1] init: Loading module /lib/modules/msm_geni_serial.ko with args 'con_enabled=0
+[    0.495824][    T1] init: '
+[    0.500056][    T1] init: Loaded kernel module /lib/modules/msm_geni_serial.ko
+[    0.500092][    T1] init: Loading module /lib/modules/qcom_aoss.ko with args ''
+[    0.503699][    T1] init: Loaded kernel module /lib/modules/qcom_aoss.ko
+[    0.503709][    T1] init: Loading module /lib/modules/msm_qmp.ko with args ''
+[    0.507556][    T1] init: Loaded kernel module /lib/modules/msm_qmp.ko
+[    0.507575][    T1] init: Loading module /lib/modules/nvmem_qcom-spmi-sdam.ko with args ''
+[    0.511250][    T1] init: Loaded kernel module /lib/modules/nvmem_qcom-spmi-sdam.ko
+[    0.511268][    T1] init: Loading module /lib/modules/phy-generic.ko with args ''
+[    0.514766][    T1] init: Loaded kernel module /lib/modules/phy-generic.ko
+[    0.514793][    T1] init: Loading module /lib/modules/phy-qcom-ufs.ko with args ''
+[    0.518293][    T1] init: Loaded kernel module /lib/modules/phy-qcom-ufs.ko
+[    0.518306][    T1] init: Loading module /lib/modules/phy-qcom-ufs-qmp-v4-cape.ko with args ''
+[    0.522333][    T1] init: Loaded kernel module /lib/modules/phy-qcom-ufs-qmp-v4-cape.ko
+[    0.522366][    T1] init: Loading module /lib/modules/qcom-pdc.ko with args ''
+[    0.526921][    T1] init: Loaded kernel module /lib/modules/qcom-pdc.ko
+[    0.526931][    T1] init: Loading module /lib/modules/pinctrl-msm.ko with args ''
+[    0.530400][    T1] init: Loaded kernel module /lib/modules/pinctrl-msm.ko
+[    0.530434][    T1] init: Loading module /lib/modules/pinctrl-waipio.ko with args ''
+[    0.534113][    T1] init: Loaded kernel module /lib/modules/pinctrl-waipio.ko
+[    0.534132][    T1] init: Loading module /lib/modules/qcom-cpufreq-hw.ko with args ''
+[    0.538144][    T1] init: Loaded kernel module /lib/modules/qcom-cpufreq-hw.ko
+[    0.538179][    T1] init: Loading module /lib/modules/qcom-dload-mode.ko with args ''
+[    0.541550][    T1] init: Loaded kernel module /lib/modules/qcom-dload-mode.ko
+[    0.541571][    T1] init: Loading module /lib/modules/qcom-ipcc.ko with args ''
+[    0.545327][    T1] init: Loaded kernel module /lib/modules/qcom-ipcc.ko
+[    0.545357][    T1] init: Loading module /lib/modules/qcom_llcc_pmu.ko with args ''
+[    0.549324][    T1] init: Loaded kernel module /lib/modules/qcom_llcc_pmu.ko
+[    0.549336][    T1] init: Loading module /lib/modules/qcom-pmu-lib.ko with args ''
+[    0.556983][    T1] init: Loaded kernel module /lib/modules/qcom-pmu-lib.ko
+[    0.557021][    T1] init: Loading module /lib/modules/qcom-reboot-reason.ko with args ''
+[    0.559847][    T1] init: Loaded kernel module /lib/modules/qcom-reboot-reason.ko
+[    0.559880][    T1] init: Loading module /lib/modules/qcom-rng.ko with args ''
+[    0.564380][    T1] init: Loaded kernel module /lib/modules/qcom-rng.ko
+[    0.564413][    T1] init: Loading module /lib/modules/qti-regmap-debugfs.ko with args ''
+[    0.566934][    T1] init: Loaded kernel module /lib/modules/qti-regmap-debugfs.ko
+[    0.566956][    T1] init: Loading module /lib/modules/qcom-spmi-pmic.ko with args ''
+[    0.570422][    T1] init: Loaded kernel module /lib/modules/qcom-spmi-pmic.ko
+[    0.570440][    T1] init: Loading module /lib/modules/qcom_cpu_vendor_hooks.ko with args ''
+[    0.574739][    T1] init: Loaded kernel module /lib/modules/qcom_cpu_vendor_hooks.ko
+[    0.574760][    T1] init: Loading module /lib/modules/qcom_cpucp.ko with args ''
+[    0.578216][    T1] init: Loaded kernel module /lib/modules/qcom_cpucp.ko
+[    0.578241][    T1] init: Loading module /lib/modules/qcom_dma_heaps.ko with args ''
+[    0.617242][    T1] init: Loaded kernel module /lib/modules/qcom_dma_heaps.ko
+[    0.617295][    T1] init: Loading module /lib/modules/qcom_tsens.ko with args ''
+[    0.636580][    T1] init: Loaded kernel module /lib/modules/qcom_tsens.ko
+[    0.636616][    T1] init: Loading module /lib/modules/qnoc-qos.ko with args ''
+[    0.639671][    T1] init: Loaded kernel module /lib/modules/qnoc-qos.ko
+[    0.639709][    T1] init: Loading module /lib/modules/qnoc-waipio.ko with args ''
+[    0.644853][    T1] init: Loaded kernel module /lib/modules/qnoc-waipio.ko
+[    0.644889][    T1] init: Loading module /lib/modules/qrtr.ko with args ''
+[    0.648708][    T1] init: Loaded kernel module /lib/modules/qrtr.ko
+[    0.648748][    T1] init: Loading module /lib/modules/qti-fixed-regulator.ko with args ''
+[    0.652952][    T1] init: Loaded kernel module /lib/modules/qti-fixed-regulator.ko
+[    0.652985][    T1] init: Loading module /lib/modules/reboot-mode.ko with args ''
+[    0.655849][    T1] init: Loaded kernel module /lib/modules/reboot-mode.ko
+[    0.655883][    T1] init: Loading module /lib/modules/rpmh-regulator.ko with args ''
+[    0.665686][    T1] init: Loaded kernel module /lib/modules/rpmh-regulator.ko
+[    0.665722][    T1] init: Loading module /lib/modules/rtc-pm8xxx.ko with args ''
+[    0.669277][    T1] init: Loaded kernel module /lib/modules/rtc-pm8xxx.ko
+[    0.669314][    T1] init: Loading module /lib/modules/spmi-pmic-arb.ko with args ''
+[    0.678137][    T1] init: Loaded kernel module /lib/modules/spmi-pmic-arb.ko
+[    0.678161][    T1] init: Loading module /lib/modules/stub-regulator.ko with args ''
+[    0.679259][    T1] init: Loaded kernel module /lib/modules/stub-regulator.ko
+[    0.679294][    T1] init: Loading module /lib/modules/thermal_pause.ko with args ''
+[    0.685846][    T1] init: Loaded kernel module /lib/modules/thermal_pause.ko
+[    0.685908][    T1] init: Loading module /lib/modules/ufshcd-crypto-qti.ko with args ''
+[    0.688233][    T1] init: Loaded kernel module /lib/modules/ufshcd-crypto-qti.ko
+[    0.688260][    T1] init: Loading module /lib/modules/ufs-qcom.ko with args ''
+[    0.693991][    T1] init: Loaded kernel module /lib/modules/ufs-qcom.ko
+[    0.694189][    T1] init: Loaded 86 kernel modules took 462 ms
+[    0.694311][    T1] init: Copied ramdisk prop to /second_stage_resources/system/etc/ramdisk/build.prop
+[    0.694327][    T1] init: First stage mount skipped (recovery mode)
+[    0.694477][    T1] init: [libfs_mgr]ReadFstabFromDt(): failed to read fstab from dt
+[    0.694603][    T1] init: [libfs_mgr]Warning: unknown flag: wrappedkey
+[    0.694613][    T1] init: [libfs_mgr]Warning: unknown flag: wrappedkey
+[    0.694816][    T1] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    0.781897][    T1] init: bool android::init::BlockDevInitializer::InitDevices(std::set<std::string>): partition(s) not found in /sys, waiting for their uevent(s): metadata, recovery_a, super, vbmeta_a, vbmeta_system_a
+[    0.878589][    T1] init: Wait for partitions returned after 96ms
+[    0.881639][    T1] init: [libfs_avb]Returning avb_handle with status: VerificationError
+[    0.881675][    T1] KernelSU: preinit: exec runner via /proc/self/fd/5
+[    0.900851][    T1] init: DM_DEV_STATUS failed for system_ext_a: No such device or address
+[    0.900858][    T1] init: Could not update logical partition
+[    0.900891][    T1] init: DM_DEV_STATUS failed for product_a: No such device or address
+[    0.900894][    T1] init: Could not update logical partition
+[    0.900901][    T1] init: Opening SELinux policy
+[    0.901718][    T1] init: Loading SELinux policy
+[    0.995849][    T1] KernelSU: sid '66' is set for secctx_name 'u:r:init:s0'
+[    0.995869][    T1] KernelSU: Cached adbd SID: 68
+[    1.005224][    T1] init: init second stage started!
+[    1.014686][    T1] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    1.015004][    T1] init: property_service_qcom_decouple.cpp func property_derive_product_props
+[    1.015010][    T1] init: hwv_value 'ro.boot.hwversion' : '15.9.0'
+[    1.015776][    T1] init: Overriding previous property 'dalvik.vm.heapsize':'36m' with new value '512m'
+[    1.015800][    T1] init: Overriding previous property 'ro.telephony.default_network':'22,22' with new value '33,33'
+[    1.015981][    T1] init: Overriding previous property 'vendor.mm.enable.qcom_parser':'63963135' with new value '16777215'
+[    1.016981][    T1] init: Couldn't load property file '/vendor/marble_build.prop': open() failed: No such file or directory: No such file or directory
+[    1.017055][    T1] init: Couldn't load property file '/odm/etc/marble_build.prop': open() failed: No such file or directory: No such file or directory
+[    1.017063][    T1] init: Couldn't load property file '/odm/etc/marble_15.9.0.prop': open() failed: No such file or directory: No such file or directory
+[    1.017117][    T1] init: Couldn't load property file '/product/etc/marble_build.prop': open() failed: No such file or directory: No such file or directory
+[    1.017125][    T1] init: Couldn't load property file '/product/etc/marble_15.9.0.prop': open() failed: No such file or directory: No such file or directory
+[    1.017166][    T1] init: Overriding previous property 'ro.secure':'1' with new value '0'
+[    1.017171][    T1] init: Overriding previous property 'ro.adb.secure':'1' with new value '0'
+[    1.017176][    T1] init: Overriding previous property 'ro.debuggable':'0' with new value '1'
+[    1.017233][    T1] init: Couldn't load property file '/system/build.prop': open() failed: No such file or directory: No such file or directory
+[    1.017241][    T1] init: Couldn't load property file '/system_ext/etc/build.prop': open() failed: No such file or directory: No such file or directory
+[    1.017247][    T1] init: Couldn't load property file '/system_ext/default.prop': open() failed: No such file or directory: No such file or directory
+[    1.017253][    T1] init: Couldn't load property file '/system_ext/build.prop': open() failed: No such file or directory: No such file or directory
+[    1.017259][    T1] init: Couldn't load property file '/system_ext/default.prop': open() failed: No such file or directory: No such file or directory
+[    1.017265][    T1] init: Couldn't load property file '/system_ext/build.prop': open() failed: No such file or directory: No such file or directory
+[    1.017271][    T1] init: Couldn't load property file '/vendor/default.prop': open() failed: No such file or directory: No such file or directory
+[    1.017277][    T1] init: Couldn't load property file '/vendor/build.prop': open() failed: No such file or directory: No such file or directory
+[    1.017285][    T1] init: Couldn't load property file '/vendor_dlkm/etc/build.prop': open() failed: No such file or directory: No such file or directory
+[    1.017292][    T1] init: Couldn't load property file '/odm_dlkm/etc/build.prop': open() failed: No such file or directory: No such file or directory
+[    1.017298][    T1] init: Couldn't load property file '/odm/etc/build.prop': open() failed: No such file or directory: No such file or directory
+[    1.017304][    T1] init: Couldn't load property file '/odm/default.prop': open() failed: No such file or directory: No such file or directory
+[    1.017310][    T1] init: Couldn't load property file '/odm/build.prop': open() failed: No such file or directory: No such file or directory
+[    1.017315][    T1] init: Couldn't load property file '/odm/default.prop': open() failed: No such file or directory: No such file or directory
+[    1.017320][    T1] init: Couldn't load property file '/odm/build.prop': open() failed: No such file or directory: No such file or directory
+[    1.017327][    T1] init: Couldn't load property file '/product/etc/build.prop': open() failed: No such file or directory: No such file or directory
+[    1.017333][    T1] init: Couldn't load property file '/product/default.prop': open() failed: No such file or directory: No such file or directory
+[    1.017339][    T1] init: Couldn't load property file '/product/build.prop': open() failed: No such file or directory: No such file or directory
+[    1.017345][    T1] init: Couldn't load property file '/product/default.prop': open() failed: No such file or directory: No such file or directory
+[    1.017351][    T1] init: Couldn't load property file '/product/build.prop': open() failed: No such file or directory: No such file or directory
+[    1.018164][    T1] init: Setting product property ro.product.brand to 'Xiaomi' (from ro.product.product.brand)
+[    1.018171][    T1] init: Setting product property ro.product.device to 'marble' (from ro.product.product.device)
+[    1.018178][    T1] init: Setting product property ro.product.manufacturer to 'Xiaomi' (from ro.product.product.manufacturer)
+[    1.018184][    T1] init: Setting product property ro.product.model to 'marble' (from ro.product.product.model)
+[    1.018194][    T1] init: Setting product property ro.product.name to 'marble' (from ro.product.product.name)
+[    1.018210][    T1] init: Setting property 'ro.build.fingerprint' to 'Xiaomi/marble/marble:12/SKQ1.230401.001/OS3.0.5.0.VMRCNXM:user/release-keys'
+[    1.018220][    T1] init: Setting property 'ro.product.cpu.abilist' to 'arm64-v8a,armeabi-v7a,armeabi'
+[    1.018225][    T1] init: Setting property 'ro.product.cpu.abilist32' to 'armeabi-v7a,armeabi'
+[    1.018231][    T1] init: Setting property 'ro.product.cpu.abilist64' to 'arm64-v8a'
+[    1.018237][    T1] init: zy: property_service_qcom_decouple.cpp func property_derive_build_props
+[    1.018241][    T1] init: Setting property 'ro.build.product' to 'marble'
+[    1.018250][    T1] init: Setting property 'ro.build.description' to 'marble-user unknown SKQ1.230401.001 OS3.0.5.0.VMRCNXM release-keys'
+[    1.018257][    T1] init: Setting property 'ro.build.display.id' to 'SKQ1.230401.001 test-keys'
+[    1.019362][    T1] init: Running restorecon...
+[    1.024704][    T1] init: Created socket '/dev/socket/property_service', mode 666, user 0, group 0
+[    1.026020][    T1] init: SetupMountNamespaces done
+[    1.026556][    T1] init: Forked subcontext for 'u:r:vendor_init:s0' with pid 197
+[    1.026588][    T1] init: Parsing file /system/etc/init/hw/init.rc...
+[    1.027119][    T1] init: Added '/init.recovery.hardware.rc' to import list
+[    1.027124][    T1] init: Added '/miui.factoryreset.rc' to import list
+[    1.027129][    T1] init: Added '/init.recovery.qcom.rc' to import list
+[    1.027285][    T1] init: Parsing file /init.recovery.hardware.rc...
+[    1.027295][    T1] init: Parsing file /miui.factoryreset.rc...
+[    1.027313][    T1] init: Parsing file /init.recovery.qcom.rc...
+[    1.027346][    T1] init: Parsing directory /system/etc/init...
+[    1.027360][    T1] init: Parsing file /system/etc/init/logd.rc...
+[    1.027390][    T1] init: Parsing file /system/etc/init/recovery-persist.rc...
+[    1.027400][    T1] init: Parsing file /system/etc/init/recovery-refresh.rc...
+[    1.027409][    T1] init: Parsing file /system/etc/init/skyward-mtp.rc...
+[    1.027435][    T1] init: Parsing file /system_ext/etc/init...
+[    1.027442][    T1] init: Unable to read config file '/system_ext/etc/init': open() failed: No such file or directory
+[    1.027448][    T1] init: Parsing file /vendor/etc/init...
+[    1.027454][    T1] init: Unable to read config file '/vendor/etc/init': open() failed: No such file or directory
+[    1.027461][    T1] init: Parsing file /odm/etc/init...
+[    1.027467][    T1] init: Unable to read config file '/odm/etc/init': open() failed: No such file or directory
+[    1.027473][    T1] init: Parsing file /product/etc/init...
+[    1.027479][    T1] init: Unable to read config file '/product/etc/init': open() failed: No such file or directory
+[    1.027639][    T1] init: processing action (SetupCgroups) from (<Builtin Action>:0)
+[    1.027868][   T76] audit: type=1400 audit(22584864.759:3): avc:  denied  { read } for  pid=197 comm="init" name="bin" dev="rootfs" ino=659 scontext=u:r:vendor_init:s0 tcontext=u:object_r:rootfs:s0 tclass=dir permissive=1
+[    1.028605][    T1] init: processing action (SetKptrRestrict) from (<Builtin Action>:0)
+[    1.028687][    T1] init: processing action (TestPerfEventSelinux) from (<Builtin Action>:0)
+[    1.028697][    T1] init: Permissive SELinux boot, forcing sys.init.perf_lsm_hooks to 1.
+[    1.028785][    T1] init: processing action (early-init) from (/system/etc/init/hw/init.rc:7)
+[    1.028941][    T1] init: starting service 'ueventd'...
+[    1.029773][  T198] init: cpuset cgroup controller is not mounted!
+[    1.029984][    T1] init: processing action (early-init) from (/init.recovery.qcom.rc:27)
+[    1.030067][    T1] init: Command 'insmod /vendor/lib/modules/q6_pdr_dlkm.ko' action=early-init (/init.recovery.qcom.rc:28) took 0ms and failed: finit_module for "/vendor/lib/modules/q6_pdr_dlkm.ko" failed: Exec format error
+[    1.030130][    T1] init: Command 'insmod /vendor/lib/modules/q6_notifier_dlkm.ko' action=early-init (/init.recovery.qcom.rc:29) took 0ms and failed: finit_module for "/vendor/lib/modules/q6_notifier_dlkm.ko" failed: Exec format error
+[    1.030174][    T1] init: Command 'insmod /vendor/lib/modules/snd_event_dlkm.ko' action=early-init (/init.recovery.qcom.rc:30) took 0ms and failed: finit_module for "/vendor/lib/modules/snd_event_dlkm.ko" failed: Exec format error
+[    1.030245][    T1] init: Command 'insmod /vendor/lib/modules/gpr_dlkm.ko' action=early-init (/init.recovery.qcom.rc:31) took 0ms and failed: finit_module for "/vendor/lib/modules/gpr_dlkm.ko" failed: Exec format error
+[    1.030282][   T76] audit: type=1400 audit(22584864.763:4): avc:  denied  { sys_module } for  pid=1 comm="init" capability=16  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=1
+[    1.030289][   T76] audit: type=1400 audit(22584864.763:5): avc:  denied  { module_load } for  pid=1 comm="init" path="/vendor/lib/modules/q6_pdr_dlkm.ko" dev="rootfs" ino=971 scontext=u:r:init:s0 tcontext=u:object_r:rootfs:s0 tclass=system permissive=1
+[    1.030292][    T1] init: Command 'insmod /vendor/lib/modules/spf_core_dlkm.ko' action=early-init (/init.recovery.qcom.rc:32) took 0ms and failed: finit_module for "/vendor/lib/modules/spf_core_dlkm.ko" failed: Exec format error
+[    1.030339][    T1] init: Command 'insmod /vendor/lib/modules/adsp_loader_dlkm.ko' action=early-init (/init.recovery.qcom.rc:33) took 0ms and failed: finit_module for "/vendor/lib/modules/adsp_loader_dlkm.ko" failed: Exec format error
+[    1.030350][    T1] init: processing action (wait_for_coldboot_done) from (<Builtin Action>:0)
+[    1.458329][  T196] init: Wait for property 'ro.cold_boot_done=true' took 427ms
+[    1.458752][    T1] init: processing action (SetMmapRndBits) from (<Builtin Action>:0)
+[    1.458884][    T1] init: processing action (KeychordInit) from (<Builtin Action>:0)
+[    1.458896][    T1] init: processing action (init) from (/system/etc/init/hw/init.rc:20)
+[    1.459560][    T1] init: Command 'symlink /system/bin /bin' action=init (/system/etc/init/hw/init.rc:29) took 0ms and failed: symlink() failed: File exists
+[    1.459583][    T1] init: Command 'symlink /system/etc /etc' action=init (/system/etc/init/hw/init.rc:30) took 0ms and failed: symlink() failed: File exists
+[    1.460377][    T1] init: processing action (init) from (/init.recovery.qcom.rc:35)
+[    1.461388][    T1] init: processing action (late-init) from (/system/etc/init/hw/init.rc:62)
+[    1.461418][    T1] init: processing action (queue_property_triggers) from (<Builtin Action>:0)
+[    1.461431][    T1] init: processing action (sys.usb.configfs=1 && fs) from (/system/etc/init/hw/init.rc:100)
+[    1.462596][    T1] init: processing action (fs) from (/system/etc/init/hw/init.rc:120)
+[    1.463658][   T76] audit: type=1400 audit(22584865.195:7): avc:  denied  { relabelto } for  pid=1 comm="init" name="bin" dev="rootfs" ino=659 scontext=u:r:init:s0 tcontext=u:object_r:system_file:s0 tclass=dir permissive=1
+[    1.464099][   T76] audit: type=1400 audit(22584865.199:8): avc:  denied  { relabelfrom } for  pid=1 comm="init" name="zstd" dev="rootfs" ino=985 scontext=u:r:init:s0 tcontext=u:object_r:rootfs:s0 tclass=lnk_file permissive=1
+[    1.464111][   T76] audit: type=1400 audit(22584865.199:9): avc:  denied  { relabelto } for  pid=1 comm="init" name="zstd" dev="rootfs" ino=985 scontext=u:r:init:s0 tcontext=u:object_r:system_file:s0 tclass=lnk_file permissive=1
+[    1.464478][   T76] audit: type=1400 audit(22584865.199:10): avc:  denied  { relabelto } for  pid=1 comm="init" name="linker64" dev="rootfs" ino=980 scontext=u:r:init:s0 tcontext=u:object_r:system_linker_exec:s0 tclass=lnk_file permissive=1
+[    1.472237][    T1] init: processing action (fs) from (/init.recovery.qcom.rc:47)
+[    1.472255][    T1] init: wait for '/dev/block/platform/soc/1d84000.ufshc' took 0ms
+[    1.479091][    T1] init: [libfs_mgr]__mount(source=/dev/block/bootdevice/by-name/modem_a,target=/vendor/firmware_mnt,type=vfat)=0: Success
+[    1.479265][    T1] init: Parsing file /vendor/etc/init...
+[    1.479273][    T1] init: Unable to read config file '/vendor/etc/init': open() failed: No such file or directory
+[    1.479280][    T1] init: Parsing file /odm/etc/init...
+[    1.479285][    T1] init: Unable to read config file '/odm/etc/init': open() failed: No such file or directory
+[    1.479290][    T1] init: Parsing file /product/etc/init...
+[    1.479295][    T1] init: Unable to read config file '/product/etc/init': open() failed: No such file or directory
+[    6.484722][    T1] init: wait for '/sys/kernel/boot_adsp/boot' timed out and took 5004ms
+[    6.484737][    T1] init: Command 'wait /sys/kernel/boot_adsp/boot' action=fs (/init.recovery.qcom.rc:55) took 5004ms and failed: wait_for_file() failed
+[   11.486153][    T1] init: wait for '/sys/class/power_supply/battery' timed out and took 5001ms
+[   11.486171][    T1] init: Command 'wait /sys/class/power_supply/battery' action=fs (/init.recovery.qcom.rc:57) took 5001ms and failed: wait_for_file() failed
+[   11.486236][    T1] init: processing action (fs) from (/system/etc/init/logd.rc:28)
+[   11.486370][    T1] init: processing action (sys.usb.configfs=1 && fs) from (/system/etc/init/skyward-mtp.rc:4)
+[   11.486726][    T1] init: processing action (post-fs) from (/system/etc/init/recovery-refresh.rc:1)
+[   11.486748][    T1] init: Command 'exec_background - system log -- /system/bin/recovery-refresh' action=post-fs (/system/etc/init/recovery-refresh.rc:2) took 0ms and failed: Could not start exec background service: Cannot find '/system/bin/recovery-refresh': No such file or directory
+[   11.486757][    T1] init: processing action (post-fs-data) from (/system/etc/init/hw/init.rc:224)
+[   11.486945][    T1] init: starting service 'logd'...
+[   11.487043][    T1] init: Created socket '/dev/socket/logd', mode 666, user 1036, group 1036
+[   11.487108][    T1] init: Created socket '/dev/socket/logdr', mode 666, user 1036, group 1036
+[   11.487180][    T1] init: Created socket '/dev/socket/logdw', mode 222, user 1036, group 1036
+[   11.487217][    T1] init: Opened file '/proc/kmsg', flags 0
+[   11.487225][    T1] init: Opened file '/dev/kmsg', flags 1
+[   11.488139][  T208] init: cpuset cgroup controller is not mounted!
+[   11.488163][  T208] init: failed to write pid to files: couldn't write 208 to /dev/cpuset/system-background/tasks: No such file or directory
+[   11.488770][    T1] init: Command 'exec u:r:ksu:s0 root -- /data/adb/ksud post-fs-data' action=post-fs-data (/system/etc/init/hw/init.rc:226) took 0ms and failed: Could not start exec service: Cannot find '/data/adb/ksud': No such file or directory
+[   11.488782][    T1] init: processing action (post-fs-data) from (/system/etc/init/recovery-persist.rc:1)
+[   11.490000][    T1] init: Command 'exec_background - system log -- /system/bin/recovery-persist' action=post-fs-data (/system/etc/init/recovery-persist.rc:3) took 0ms and failed: Could not start exec background service: Cannot find '/system/bin/recovery-persist': No such file or directory
+[   11.490017][    T1] init: processing action (firmware_mounts_complete) from (/system/etc/init/hw/init.rc:58)
+[   11.490037][    T1] init: processing action (boot) from (/system/etc/init/hw/init.rc:51)
+[   11.492421][    T1] init: starting service 'charger'...
+[   11.493220][    T1] init: starting service 'recovery'...
+[   11.493470][    T1] init: Created socket '/dev/socket/recovery', mode 422, user 1000, group 1000
+[   11.494262][    T1] init: processing action (enable_property_trigger) from (<Builtin Action>:0)
+[   11.494294][    T1] init: processing action (ro.boot.usbcontroller=*) from (/init.recovery.qcom.rc:39)
+[   11.494451][  T210] init: cpuset cgroup controller is not mounted!
+[   11.494551][  T209] init: cpuset cgroup controller is not mounted!
+[   11.613670][  T221] type=1400 audit(1795017802.087:67): avc: denied { open } for comm="recovery" path="/dev/__properties__/u:object_r:adbd_config_prop:s0" dev="tmpfs" ino=43 scontext=u:r:recovery:s0 tcontext=u:object_r:adbd_config_prop:s0 tclass=file permissive=1
+[   11.613720][  T221] type=1400 audit(1795017802.087:68): avc: denied { getattr } for comm="recovery" path="/dev/__properties__/u:object_r:adbd_config_prop:s0" dev="tmpfs" ino=43 scontext=u:r:recovery:s0 tcontext=u:object_r:adbd_config_prop:s0 tclass=file permissive=1
+[   11.613767][  T221] type=1400 audit(1795017802.087:69): avc: denied { map } for comm="recovery" path="/dev/__properties__/u:object_r:adbd_config_prop:s0" dev="tmpfs" ino=43 scontext=u:r:recovery:s0 tcontext=u:object_r:adbd_config_prop:s0 tclass=file permissive=1
+[   11.613814][  T221] type=1400 audit(1795017802.087:70): avc: denied { open } for comm="recovery" path="/dev/__properties__/u:object_r:adbd_prop:s0" dev="tmpfs" ino=44 scontext=u:r:recovery:s0 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=1
+[   11.613867][  T221] type=1400 audit(1795017802.087:71): avc: denied { getattr } for comm="recovery" path="/dev/__properties__/u:object_r:adbd_prop:s0" dev="tmpfs" ino=44 scontext=u:r:recovery:s0 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=1
+[   11.613914][  T221] type=1400 audit(1795017802.087:72): avc: denied { map } for comm="recovery" path="/dev/__properties__/u:object_r:adbd_prop:s0" dev="tmpfs" ino=44 scontext=u:r:recovery:s0 tcontext=u:object_r:adbd_prop:s0 tclass=file permissive=1
+[   11.617090][  T221] type=1400 audit(1795017802.087:139): avc: denied { open } for comm="recovery" path="/dev/__properties__/u:object_r:ctl_adbd_prop:s0" dev="tmpfs" ino=83 scontext=u:r:recovery:s0 tcontext=u:object_r:ctl_adbd_prop:s0 tclass=file permissive=1
+[   11.617135][  T221] type=1400 audit(1795017802.087:140): avc: denied { getattr } for comm="recovery" path="/dev/__properties__/u:object_r:ctl_adbd_prop:s0" dev="tmpfs" ino=83 scontext=u:r:recovery:s0 tcontext=u:object_r:ctl_adbd_prop:s0 tclass=file permissive=1
+[   11.617184][  T221] type=1400 audit(1795017802.087:141): avc: denied { map } for comm="recovery" path="/dev/__properties__/u:object_r:ctl_adbd_prop:s0" dev="tmpfs" ino=83 scontext=u:r:recovery:s0 tcontext=u:object_r:ctl_adbd_prop:s0 tclass=file permissive=1
+[   11.684809][  T221] type=1107 audit(1795017802.159:593): uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc: denied { set } for property=ro.vendor.qti.soc_id pid=239 uid=0 gid=0 scontext=u:r:recovery:s0 tcontext=u:object_r:vendor_soc_id_prop:s0 tclass=property_service permissive=1'
+[   11.687498][  T221] type=1107 audit(1795017802.159:594): uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc: denied { set } for property=ro.vendor.qti.soc_name pid=240 uid=0 gid=0 scontext=u:r:recovery:s0 tcontext=u:object_r:vendor_soc_name_prop:s0 tclass=property_service permissive=1'
+[   11.689604][  T221] type=1107 audit(1795017802.163:595): uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc: denied { set } for property=ro.vendor.qti.soc_model pid=241 uid=0 gid=0 scontext=u:r:recovery:s0 tcontext=u:object_r:vendor_soc_model_prop:s0 tclass=property_service permissive=1'
+[   11.690124][  T221] type=1107 audit(1795017802.163:596): uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc: denied { set } for property=ro.boot.product.vendor.sku pid=210 uid=0 gid=0 scontext=u:r:recovery:s0 tcontext=u:object_r:exported_default_prop:s0 tclass=property_service permissive=1'
+[   11.704320][  T221] type=1400 audit(1795017802.179:597): avc: denied { getattr } for comm="recovery" path="/mnt/system_ext/bin/hwservicemanager" dev="dm-3" ino=23606615 scontext=u:r:recovery:s0 tcontext=u:object_r:hwservicemanager_exec:s0 tclass=file permissive=1
+[   11.707121][  T221] type=1400 audit(1795017802.179:606): avc: denied { read } for comm="recovery" name="/" dev="functionfs" ino=11588 scontext=u:r:recovery:s0 tcontext=u:object_r:functionfs:s0 tclass=dir permissive=1
+[   11.707135][  T221] type=1400 audit(1795017802.179:607): avc: denied { open } for comm="recovery" path="/dev/usb-ffs/adb" dev="functionfs" ino=11588 scontext=u:r:recovery:s0 tcontext=u:object_r:functionfs:s0 tclass=dir permissive=1
+[   11.711042][  T221] type=1107 audit(1795017802.183:642): uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc: denied { set } for property=ro.build.version.release pid=210 uid=0 gid=0 scontext=u:r:recovery:s0 tcontext=u:object_r:build_prop:s0 tclass=property_service permissive=1'
+[   11.711234][  T221] type=1107 audit(1795017802.183:643): uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc: denied { set } for property=ro.vendor.build.security_patch pid=210 uid=0 gid=0 scontext=u:r:recovery:s0 tcontext=u:object_r:vendor_security_patch_level_prop:s0 tclass=property_service permissive=1'
+[   12.178799][  T210] calling  init_module+0x0/0x30 [dwc3_msm] @ 210
+[   12.187320][  T210] msm-dwc3 a600000.ssusb: Failed to get gpio
+[   12.187874][  T210] msm-dwc3 a600000.ssusb: Nominal values not found.
+[   12.187878][  T210] msm-dwc3 a600000.ssusb: Using default bus votes
+[   12.188518][  T210] msm-dwc3 a600000.ssusb: unable to get hsphy device
+[   12.188941][  T210] initcall init_module+0x0/0x30 [dwc3_msm] returned 0 after 10114 usecs
+[   12.207089][  T191] msm-dwc3 a600000.ssusb: Failed to get gpio
+[   12.207441][  T191] msm-dwc3 a600000.ssusb: Nominal values not found.
+[   12.207446][  T191] msm-dwc3 a600000.ssusb: Using default bus votes
+[   12.207897][  T191] msm-dwc3 a600000.ssusb: unable to get hsphy device
+[   12.317436][  T191] msm-dwc3 a600000.ssusb: Failed to get gpio
+[   12.318183][  T191] msm-dwc3 a600000.ssusb: Nominal values not found.
+[   12.318191][  T191] msm-dwc3 a600000.ssusb: Using default bus votes
+[   12.318659][  T191] msm-dwc3 a600000.ssusb: unable to get hsphy device
+[   12.319592][  T191] msm-dwc3 a600000.ssusb: Failed to get gpio
+[   12.319941][  T191] msm-dwc3 a600000.ssusb: Nominal values not found.
+[   12.319945][  T191] msm-dwc3 a600000.ssusb: Using default bus votes
+[   12.320277][  T191] msm-dwc3 a600000.ssusb: unable to get hsphy device
+[   12.320334][  T210] [drm:sde_dbg_init:2673] evtlog_status: enable:11, panic:1, dump:2
+[   12.321359][  T191] msm-dwc3 a600000.ssusb: Failed to get gpio
+[   12.321630][  T191] msm-dwc3 a600000.ssusb: Nominal values not found.
+[   12.321633][  T191] msm-dwc3 a600000.ssusb: Using default bus votes
+[   12.321851][  T191] msm-dwc3 a600000.ssusb: unable to get hsphy device
+[   12.322083][  T210] dsi_pll_init: PLL base=000000001aef9790
+[   12.322769][  T191] msm-dwc3 a600000.ssusb: Failed to get gpio
+[   12.322999][  T191] msm-dwc3 a600000.ssusb: Nominal values not found.
+[   12.323003][  T191] msm-dwc3 a600000.ssusb: Using default bus votes
+[   12.323184][  T210] dsi_pll_init: PLL base=000000006bfa773c
+[   12.323194][  T191] msm-dwc3 a600000.ssusb: unable to get hsphy device
+[   12.323839][  T191] msm-dwc3 a600000.ssusb: Failed to get gpio
+[   12.324102][  T191] msm-dwc3 a600000.ssusb: Nominal values not found.
+[   12.324106][  T191] msm-dwc3 a600000.ssusb: Using default bus votes
+[   12.324275][  T191] msm-dwc3 a600000.ssusb: unable to get hsphy device
+[   12.324662][  T191] msm-dwc3 a600000.ssusb: Failed to get gpio
+[   12.324937][  T191] msm-dwc3 a600000.ssusb: Nominal values not found.
+[   12.324942][  T191] msm-dwc3 a600000.ssusb: Using default bus votes
+[   12.325179][  T191] msm-dwc3 a600000.ssusb: unable to get hsphy device
+[   12.326082][  T191] msm-dwc3 a600000.ssusb: Failed to get gpio
+[   12.326366][  T191] msm-dwc3 a600000.ssusb: Nominal values not found.
+[   12.326370][  T191] msm-dwc3 a600000.ssusb: Using default bus votes
+[   12.326546][  T191] msm-dwc3 a600000.ssusb: unable to get hsphy device
+[   12.380233][  T191] msm-dwc3 a600000.ssusb: Failed to get gpio
+[   12.380861][  T191] msm-dwc3 a600000.ssusb: Nominal values not found.
+[   12.380869][  T191] msm-dwc3 a600000.ssusb: Using default bus votes
+[   12.381519][  T191] msm-dwc3 a600000.ssusb: unable to get hsphy device
+[   12.418521][  T191] msm-dwc3 a600000.ssusb: Failed to get gpio
+[   12.418949][  T191] msm-dwc3 a600000.ssusb: Nominal values not found.
+[   12.418954][  T191] msm-dwc3 a600000.ssusb: Using default bus votes
+[   12.419344][  T191] msm-dwc3 a600000.ssusb: unable to get hsphy device
+[   12.420144][  T191] msm-dwc3 a600000.ssusb: Failed to get gpio
+[   12.420472][  T191] msm-dwc3 a600000.ssusb: Nominal values not found.
+[   12.420476][  T191] msm-dwc3 a600000.ssusb: Using default bus votes
+[   12.420775][  T191] msm-dwc3 a600000.ssusb: unable to get hsphy device
+[   12.466027][  T210] [GTP-INF][goodix_ts_core_init:2964] Core layer init:v1.2.4
+[   12.466030][  T210] [GTP-INF][goodix_spi_bus_init:313] Goodix spi driver init
+[   12.466402][  T210] [GTP-INF][goodix_i2c_bus_init:263] Goodix i2c driver init
+[   12.466610][  T191] msm-dwc3 a600000.ssusb: Failed to get gpio
+[   12.466656][  T210] [GTP-INF][goodix_ts_power_init:1437] Power init
+[   12.467117][  T191] msm-dwc3 a600000.ssusb: Nominal values not found.
+[   12.467123][  T191] msm-dwc3 a600000.ssusb: Using default bus votes
+[   12.467522][  T191] msm-dwc3 a600000.ssusb: unable to get hsphy device
+[   12.591871][  T210] [GTP-INF][goodix_tools_init:493] Debug tools miscdev register success
+[   12.593385][   T11] msm-dwc3 a600000.ssusb: Failed to get gpio
+[   12.594458][   T11] msm-dwc3 a600000.ssusb: Nominal values not found.
+[   12.594469][   T11] msm-dwc3 a600000.ssusb: Using default bus votes
+[   12.595152][   T11] msm-dwc3 a600000.ssusb: unable to get hsphy device
+[   12.611153][   T11] msm-dwc3 a600000.ssusb: Failed to get gpio
+[   12.612133][   T11] msm-dwc3 a600000.ssusb: Nominal values not found.
+[   12.612144][   T11] msm-dwc3 a600000.ssusb: Using default bus votes
+[   12.612922][   T11] msm-dwc3 a600000.ssusb: unable to get hsphy device
+[   12.622115][  T210] skyward: loaded /vendor_dlkm/lib/modules/dwc3-msm.ko
+[   12.624708][  T210] skyward: loaded /vendor_dlkm/lib/modules/dwc3-msm.ko
+[   13.844684][  T337] [GTP-INF][goodix_ts_stage2_init:2288] success register irq
+[   13.844783][  T337] [GTP-INF][gesture_module_init:398] gesture module init success
+[   13.844794][  T337] [GTP-INF][inspect_module_init:2963] inspect module init success
+[   16.504076][    T1] init: wait for '/sys/bus/platform/devices/a600000.ssusb/mode' timed out and took 5009ms
+[   16.504127][    T1] init: Command 'wait /sys/bus/platform/devices/${ro.boot.usb.dwc3_msm:-a600000.ssusb}/mode' action=ro.boot.usbcontroller=* (/init.recovery.qcom.rc:41) took 5009ms and failed: wait_for_file() failed
+[   16.508017][  T221] type=1400 audit(1795017806.979:656): avc: denied { add_name } for comm="init" name="mode" scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=1
+[   16.508256][  T221] type=1400 audit(1795017806.983:657): avc: denied { create } for comm="init" name="mode" scontext=u:r:init:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   16.508372][    T1] init: Command 'write /sys/bus/platform/devices/${ro.boot.usb.dwc3_msm:-a600000.ssusb}/mode idle' action=ro.boot.usbcontroller=* (/init.recovery.qcom.rc:42) took 1ms and failed: Unable to write to file '/sys/bus/platform/devices/a600000.ssusb/mode': open() failed: Permission denied
+[   16.508439][    T1] init: wait for '/sys/class/udc/a600000.dwc3' timed out and took 0ms
+[   16.508458][    T1] init: Command 'wait /sys/class/udc/${ro.boot.usbcontroller} 0' action=ro.boot.usbcontroller=* (/init.recovery.qcom.rc:43) took 0ms and failed: wait_for_file() failed
+[   16.508801][    T1] init: Command 'write /sys/bus/platform/devices/${ro.boot.usb.dwc3_msm:-a600000.ssusb}/mode peripheral' action=ro.boot.usbcontroller=* (/init.recovery.qcom.rc:44) took 0ms and failed: Unable to write to file '/sys/bus/platform/devices/a600000.ssusb/mode': open() failed: Permission denied
+[   17.516518][    T1] init: wait for '/sys/class/udc/a600000.dwc3' timed out and took 1007ms
+[   17.516559][    T1] init: Command 'wait /sys/class/udc/${ro.boot.usbcontroller} 1' action=ro.boot.usbcontroller=* (/init.recovery.qcom.rc:45) took 1007ms and failed: wait_for_file() failed
+[   17.661067][  T221] type=1107 audit(1795017808.135:696): uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc: denied { set } for property=hwservicemanager.disabled pid=210 uid=0 gid=0 scontext=u:r:recovery:s0 tcontext=u:object_r:hwservicemanager_prop:s0 tclass=property_service permissive=1'
+[   17.665026][    T1] init: starting service 'hwservicemanager'...
+[   17.665070][    T1] init: Opened file '/dev/kmsg', flags 1
+[   17.667159][  T354] init: cpuset cgroup controller is not mounted!
+[   17.667354][  T354] KernelSU: susfs: mark no sucompat checks for pid: '354', exec: '/mnt/system_ext/bin/hwservicemanager'
+[   17.670568][    T1] init: Control message: Processed ctl.start for 'hwservicemanager' from pid: 210 (/system/bin/recovery)
+[   17.671127][  T221] type=1400 audit(1795017808.143:700): avc: denied { write } for comm="hwservicemanage" path="/dev/kmsg" dev="tmpfs" ino=5 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:kmsg_device:s0 tclass=chr_file permissive=1
+[   17.681304][  T221] type=1400 audit(1795017808.155:701): avc: denied { read } for comm="hwservicemanage" name="enabled" dev="sysfs" ino=56459 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   17.681385][  T221] type=1400 audit(1795017808.155:702): avc: denied { open } for comm="hwservicemanage" path="/sys/kernel/mm/pgsize_migration/enabled" dev="sysfs" ino=56459 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   17.681414][  T221] type=1400 audit(1795017808.155:703): avc: denied { getattr } for comm="hwservicemanage" path="/sys/kernel/mm/pgsize_migration/enabled" dev="sysfs" ino=56459 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   17.687330][  T221] type=1400 audit(1795017808.159:704): avc: denied { read } for comm="hwservicemanage" name="libbase.so" dev="rootfs" ino=904 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   17.687371][  T221] type=1400 audit(1795017808.159:705): avc: denied { open } for comm="hwservicemanage" path="/system/lib64/libbase.so" dev="rootfs" ino=904 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   17.687396][  T221] type=1400 audit(1795017808.159:706): avc: denied { getattr } for comm="hwservicemanage" path="/system/lib64/libbase.so" dev="rootfs" ino=904 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   17.687514][  T221] type=1400 audit(1795017808.159:707): avc: denied { map } for comm="hwservicemanage" path="/system/lib64/libbase.so" dev="rootfs" ino=904 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   17.704346][  T221] type=1400 audit(1795017808.179:708): avc: denied { execute } for comm="hwservicemanage" path="/system/lib64/libbase.so" dev="rootfs" ino=904 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   17.705438][    T1] init: Service 'hwservicemanager' (pid 354) exited with status 1
+[   17.705450][    T1] init: Sending signal 9 to service 'hwservicemanager' (pid 354) process group...
+[   22.673788][    T1] init: starting service 'hwservicemanager'...
+[   22.673835][    T1] init: Opened file '/dev/kmsg', flags 1
+[   22.676222][  T355] init: cpuset cgroup controller is not mounted!
+[   22.676422][  T355] KernelSU: susfs: mark no sucompat checks for pid: '355', exec: '/mnt/system_ext/bin/hwservicemanager'
+[   22.684279][    T1] init: Service 'hwservicemanager' (pid 355) exited with status 1
+[   22.684321][    T1] init: Sending signal 9 to service 'hwservicemanager' (pid 355) process group...
+[   27.681540][    T1] init: starting service 'hwservicemanager'...
+[   27.681587][    T1] init: Opened file '/dev/kmsg', flags 1
+[   27.683778][  T356] init: cpuset cgroup controller is not mounted!
+[   27.684019][  T356] KernelSU: susfs: mark no sucompat checks for pid: '356', exec: '/mnt/system_ext/bin/hwservicemanager'
+[   27.691232][    T1] init: Service 'hwservicemanager' (pid 356) exited with status 1
+[   27.691280][    T1] init: Sending signal 9 to service 'hwservicemanager' (pid 356) process group...
+[   27.696078][    T1] init: starting service 'servicemanager'...
+[   27.696112][    T1] init: Opened file '/dev/kmsg', flags 1
+[   27.698223][  T357] init: cpuset cgroup controller is not mounted!
+[   27.698387][  T357] KernelSU: susfs: mark no sucompat checks for pid: '357', exec: '/mnt/system/system/bin/servicemanager'
+[   27.699094][    T1] init: Control message: Processed ctl.start for 'servicemanager' from pid: 210 (/system/bin/recovery)
+[   27.700728][  T221] type=1400 audit(1795017818.175:709): avc: denied { write } for comm="servicemanager" path="/dev/kmsg" dev="tmpfs" ino=5 scontext=u:r:servicemanager:s0 tcontext=u:object_r:kmsg_device:s0 tclass=chr_file permissive=1
+[   27.702410][  T221] type=1400 audit(1795017818.175:710): avc: denied { read } for comm="servicemanager" name="libbase.so" dev="rootfs" ino=904 scontext=u:r:servicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   27.703135][  T221] type=1400 audit(1795017818.175:711): avc: denied { open } for comm="servicemanager" path="/system/lib64/libbase.so" dev="rootfs" ino=904 scontext=u:r:servicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   27.703197][  T221] type=1400 audit(1795017818.175:712): avc: denied { getattr } for comm="servicemanager" path="/system/lib64/libbase.so" dev="rootfs" ino=904 scontext=u:r:servicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   27.703378][  T221] type=1400 audit(1795017818.175:713): avc: denied { map } for comm="servicemanager" path="/system/lib64/libbase.so" dev="rootfs" ino=904 scontext=u:r:servicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   27.703425][  T221] type=1400 audit(1795017818.175:714): avc: denied { read } for comm="servicemanager" name="enabled" dev="sysfs" ino=56459 scontext=u:r:servicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   27.703458][  T221] type=1400 audit(1795017818.175:715): avc: denied { open } for comm="servicemanager" path="/sys/kernel/mm/pgsize_migration/enabled" dev="sysfs" ino=56459 scontext=u:r:servicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   27.703491][  T221] type=1400 audit(1795017818.175:716): avc: denied { getattr } for comm="servicemanager" path="/sys/kernel/mm/pgsize_migration/enabled" dev="sysfs" ino=56459 scontext=u:r:servicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   27.709971][  T221] type=1400 audit(1795017818.183:717): avc: denied { execute } for comm="servicemanager" path="/system/lib64/libbase.so" dev="rootfs" ino=904 scontext=u:r:servicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   27.712199][    T1] init: Service 'servicemanager' (pid 357) exited with status 1
+[   27.712223][    T1] init: Sending signal 9 to service 'servicemanager' (pid 357) process group...
+[   32.688891][    T1] init: starting service 'hwservicemanager'...
+[   32.688939][    T1] init: Opened file '/dev/kmsg', flags 1
+[   32.691164][  T358] init: cpuset cgroup controller is not mounted!
+[   32.691360][  T358] KernelSU: susfs: mark no sucompat checks for pid: '358', exec: '/mnt/system_ext/bin/hwservicemanager'
+[   32.697594][    T1] init: starting service 'servicemanager'...
+[   32.697630][    T1] init: Opened file '/dev/kmsg', flags 1
+[   32.699722][  T359] init: cpuset cgroup controller is not mounted!
+[   32.700074][  T359] KernelSU: susfs: mark no sucompat checks for pid: '359', exec: '/mnt/system/system/bin/servicemanager'
+[   32.700197][    T1] init: Service 'hwservicemanager' (pid 358) exited with status 1
+[   32.700219][    T1] init: Sending signal 9 to service 'hwservicemanager' (pid 358) process group...
+[   32.708956][    T1] init: Service 'servicemanager' (pid 359) exited with status 1
+[   32.708980][    T1] init: Sending signal 9 to service 'servicemanager' (pid 359) process group...
+[   37.696542][    T1] init: starting service 'hwservicemanager'...
+[   37.696587][    T1] init: Opened file '/dev/kmsg', flags 1
+[   37.698706][  T360] init: cpuset cgroup controller is not mounted!
+[   37.698891][  T360] KernelSU: susfs: mark no sucompat checks for pid: '360', exec: '/mnt/system_ext/bin/hwservicemanager'
+[   37.701219][    T1] init: starting service 'servicemanager'...
+[   37.701255][    T1] init: Opened file '/dev/kmsg', flags 1
+[   37.703144][  T361] init: cpuset cgroup controller is not mounted!
+[   37.703426][  T361] KernelSU: susfs: mark no sucompat checks for pid: '361', exec: '/mnt/system/system/bin/servicemanager'
+[   37.707308][    T1] init: Service 'hwservicemanager' (pid 360) exited with status 1
+[   37.707334][    T1] init: Sending signal 9 to service 'hwservicemanager' (pid 360) process group...
+[   37.712292][    T1] init: Service 'servicemanager' (pid 361) exited with status 1
+[   37.712315][    T1] init: Sending signal 9 to service 'servicemanager' (pid 361) process group...
+[   37.727379][  T210] skyward: AIDL directory: servicemanager state=Some("restarting") pid=Some("361"); HIDL directory: hwservicemanager state=Some("restarting") pid=Some("360")
+[   37.727888][  T210] skyward: devices not brought up: the service directory did not answer: servicemanager state=Some("restarting") pid=Some("361")

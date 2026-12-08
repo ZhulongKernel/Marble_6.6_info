@@ -1,0 +1,17 @@
+A slot Skyward read-only preflight (2026-11-22, Asia/Shanghai)
+5584c0f9bc4a587606053a264257c5195d49d0d5f228107c1491e27fbda278e2  /dev/block/mapper/vendor_dlkm_a
+2ed2595c4fc627855e592298c5b6ec93de1832bd70905212be4c4b86d2d7b5e8  /dev/block/mapper/vendor_a
+b14e2678c2d9511d10326e040f144606f54f551add84102bf9a335d02fb59c4e  /dev/block/by-name/boot_a
+2290ec6e85823d2d7a490ebffa20cb3de2f29eb1c8e5088719e75c0581d49cbd  /dev/block/by-name/vendor_boot_a
+18bba2f7ac2e0a7e68824fc246cdfd806acac8a8205424ddefe7fc344f8dda86  /dev/block/by-name/recovery_a
+15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6  /dev/block/by-name/vbmeta_a
+f567e68638fbc6bd6e4aec5906fa891a93dc79c71f7b1d3966cceee15ef877c1  /dev/block/by-name/dtbo_a
+Exact matching rollback files (relative to listener10-ab)
+vendor_a       ../unlock-transport/vendor_a-ssgtzd-runtime-provider-ab.img
+vendor_dlkm_a  ../unlock-transport/vendor_dlkm_a-qsee-unlock-trace.img
+vendor_boot_a  ../session-continuation-control/vendor_boot_a-session-continuation-control.img
+Host COM ports: COM3 COM4 COM5 COM6 (bthspp.inf, Bluetooth)
+Recovery /proc/consoles: ttynull0, ramoops-1
+Recovery pstore contents: empty
+No device writes or reboot during preflight
+

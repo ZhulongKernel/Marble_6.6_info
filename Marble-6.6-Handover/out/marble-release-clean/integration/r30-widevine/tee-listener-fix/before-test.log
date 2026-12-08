@@ -1,0 +1,20 @@
+/tmp/marble-listener-test-qm5zgryq/test.c: In function ‘__qseecom_process_reentrancy_blocked_on_listener’:
+/tmp/marble-listener-test-qm5zgryq/test.c:83:16: warning: missing initializer for field ‘app_id’ of ‘struct qseecom_registered_app_list’ [-Wmissing-field-initializers]
+   83 |         struct qseecom_registered_app_list dummy_app_entry = { {NULL} };
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/marble-listener-test-qm5zgryq/test.c:22:14: note: ‘app_id’ declared here
+   22 |     unsigned app_id, blocked_on_listener_id;
+      |              ^~~~~~
+/tmp/marble-listener-test-qm5zgryq/test.c: At top level:
+/tmp/marble-listener-test-qm5zgryq/test.c:43:13: warning: ‘msleep’ defined but not used [-Wunused-function]
+   43 | static void msleep(unsigned interval) {
+      |             ^~~~~~
+test: /tmp/marble-listener-test-qm5zgryq/test.c:212: main: Assertion `__qseecom_process_reentrancy_blocked_on_listener(&resp, &app, &client) == -ETIMEDOUT' failed.
+Traceback (most recent call last):
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-widevine/tee-listener-fix/test_listener.py", line 110, in <module>
+    subprocess.run([path / "test"], check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '[PosixPath('/tmp/marble-listener-test-qm5zgryq/test')]' died with <Signals.SIGABRT: 6>.

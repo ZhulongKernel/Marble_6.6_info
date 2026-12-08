@@ -1,0 +1,221 @@
+[    0.004988] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    0.798531] ufshcd-qcom 1d84000.ufshc: ufshcd_populate_vreg: unable to find vdd-hba-max-microamp
+[    0.798561] ufshcd-qcom 1d84000.ufshc: ufshcd_populate_vreg: Unable to find vccq2-supply regulator, assuming enabled
+[    0.799064] ufshcd-qcom 1d84000.ufshc: ufs_qcom_parse_reg_info: Unable to find qcom,vccq-parent-supply regulator, assuming enabled
+[    0.799068] ufshcd-qcom 1d84000.ufshc: ufs_qcom_parse_reg_info: Unable to find qcom,vccq2-parent-supply regulator, assuming enabled
+[    1.052687] init: Unable to read config file '/system_ext/etc/init': open() failed: No such file or directory
+[    1.052699] init: Unable to read config file '/vendor/etc/init': open() failed: No such file or directory
+[    1.052710] init: Unable to read config file '/odm/etc/init': open() failed: No such file or directory
+[    1.052720] init: Unable to read config file '/product/etc/init': open() failed: No such file or directory
+[    1.066518] ueventd: Unable to read config file '/vendor/etc/ueventd.rc': open() failed: No such file or directory
+[    1.066531] ueventd: Unable to read config file '/odm/etc/ueventd.rc': open() failed: No such file or directory
+[    1.502402] init: Unable to read config file '/vendor/etc/init': open() failed: No such file or directory
+[    1.502414] init: Unable to read config file '/odm/etc/init': open() failed: No such file or directory
+[    1.502425] init: Unable to read config file '/product/etc/init': open() failed: No such file or directory
+[   11.732700] type=1400 audit(1795018495.459:589): avc: denied { getattr } for comm="recovery" path="/mnt/system_ext/bin/hwservicemanager" dev="dm-3" ino=23606615 scontext=u:r:recovery:s0 tcontext=u:object_r:hwservicemanager_exec:s0 tclass=file permissive=1
+[   12.754747] init: Command 'write /config/usb_gadget/g1/UDC none' action=sys.usb.config=none && sys.usb.configfs=1 (/system/etc/init/hw/init.rc:168) took 0ms and failed: Unable to write to file '/config/usb_gadget/g1/UDC': Unable to write file contents: No such device
+[   12.901078] type=1107 audit(1795018496.627:747): uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc: denied { set } for property=hwservicemanager.disabled pid=208 uid=0 gid=0 scontext=u:r:recovery:s0 tcontext=u:object_r:hwservicemanager_prop:s0 tclass=property_service permissive=1'
+[   12.904611] skyward: Marble active linker config: readable=true, service paths=true
+[   12.905131] init: starting service 'hwservicemanager'...
+[   12.909771] init: Control message: Processed ctl.start for 'hwservicemanager' from pid: 208 (/system/bin/recovery)
+[   12.912389] type=1400 audit(1795018496.631:751): avc: denied { entrypoint } for comm="init" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   12.912524] type=1400 audit(1795018496.635:752): avc: denied { write } for comm="sh" path="/dev/kmsg" dev="tmpfs" ino=5 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:kmsg_device:s0 tclass=chr_file permissive=1
+[   12.912719] type=1400 audit(1795018496.635:753): avc: denied { map } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   12.912762] type=1400 audit(1795018496.635:754): avc: denied { read } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   12.912796] type=1400 audit(1795018496.635:755): avc: denied { execute } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   12.912827] type=1400 audit(1795018496.635:756): avc: denied { getattr } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   12.912856] type=1400 audit(1795018496.635:757): avc: denied { read } for comm="sh" name="libc.so" dev="rootfs" ino=908 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   12.912885] type=1400 audit(1795018496.635:758): avc: denied { open } for comm="sh" path="/system/lib64/libc.so" dev="rootfs" ino=908 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   12.912914] type=1400 audit(1795018496.635:759): avc: denied { getattr } for comm="sh" path="/system/lib64/libc.so" dev="rootfs" ino=908 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   12.912942] type=1400 audit(1795018496.635:760): avc: denied { map } for comm="sh" path="/system/lib64/libc.so" dev="rootfs" ino=908 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   12.912970] type=1400 audit(1795018496.635:761): avc: denied { execute } for comm="sh" path="/system/lib64/libdl.so" dev="rootfs" ino=914 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   12.912999] type=1400 audit(1795018496.635:762): avc: denied { open } for comm="sh" path="/dev/kmsg" dev="tmpfs" ino=5 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:kmsg_device:s0 tclass=chr_file permissive=1
+[   12.913028] type=1400 audit(1795018496.635:763): avc: denied { getattr } for comm="sh" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   12.913056] type=1400 audit(1795018496.635:764): avc: denied { execute } for comm="sh" name="toybox" dev="rootfs" ino=834 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   12.913250] type=1400 audit(1795018496.639:765): avc: denied { read open } for comm="sh" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   12.913329] type=1400 audit(1795018496.639:766): avc: denied { execute_no_trans } for comm="sh" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   12.913560] type=1400 audit(1795018496.639:767): avc: denied { map } for comm="printf" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   12.938559] CANNOT LINK EXECUTABLE "
+[   12.938577] cannot locate symbol "_ZNSt3__122__libcpp_verbose_abortEPKcz" referenced by "/mnt/system/system/lib64/liblog.so"...
+[   12.939460] type=1400 audit(1795018496.663:768): avc: denied { execute_no_trans } for comm="sh" path="/apex/com.android.runtime/bin/linker64" dev="loop1" ino=16 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:system_linker_exec:s0 tclass=file permissive=1
+[   12.950331] type=1400 audit(1795018496.675:769): avc: denied { read } for comm="linker64" name="enabled" dev="sysfs" ino=56459 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   12.950388] type=1400 audit(1795018496.675:770): avc: denied { open } for comm="linker64" path="/sys/kernel/mm/pgsize_migration/enabled" dev="sysfs" ino=56459 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   12.950417] type=1400 audit(1795018496.675:771): avc: denied { getattr } for comm="linker64" path="/sys/kernel/mm/pgsize_migration/enabled" dev="sysfs" ino=56459 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   12.960704] CANNOT LINK EXECUTABLE "
+[   12.960708] /mnt/system_ext/bin/hwservicemanager
+[   12.960717] cannot locate symbol "_ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE" referenced by "/mnt/system_ext/bin/hwservicemanager"...
+[   12.961032] init: Service 'hwservicemanager' (pid 299) exited with status 1
+[   12.961055] init: Sending signal 9 to service 'hwservicemanager' (pid 299) process group...
+[   17.913606] init: starting service 'hwservicemanager'...
+[   17.917506] type=1400 audit(1795018501.643:806): avc: denied { entrypoint } for comm="init" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   17.918386] type=1400 audit(1795018501.643:807): avc: denied { map } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   17.918542] type=1400 audit(1795018501.643:808): avc: denied { read } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   17.918609] type=1400 audit(1795018501.643:809): avc: denied { execute } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   17.918662] type=1400 audit(1795018501.643:810): avc: denied { getattr } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   17.925786] CANNOT LINK EXECUTABLE "
+[   17.925810] cannot locate symbol "_ZNSt3__122__libcpp_verbose_abortEPKcz" referenced by "/mnt/system/system/lib64/liblog.so"...
+[   17.931790] CANNOT LINK EXECUTABLE "
+[   17.931797] /mnt/system_ext/bin/hwservicemanager
+[   17.931812] cannot locate symbol "_ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE" referenced by "/mnt/system_ext/bin/hwservicemanager"...
+[   17.932505] init: Service 'hwservicemanager' (pid 318) exited with status 1
+[   17.932529] init: Sending signal 9 to service 'hwservicemanager' (pid 318) process group...
+[   22.911895] init: starting service 'servicemanager'...
+[   22.915791] type=1400 audit(1795018506.639:811): avc: denied { entrypoint } for comm="init" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:servicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   22.919349] type=1400 audit(1795018506.639:812): avc: denied { write } for comm="sh" path="/dev/kmsg" dev="tmpfs" ino=5 scontext=u:r:servicemanager:s0 tcontext=u:object_r:kmsg_device:s0 tclass=chr_file permissive=1
+[   22.919445] type=1400 audit(1795018506.639:813): avc: denied { map } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:servicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   22.919480] type=1400 audit(1795018506.639:814): avc: denied { read } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:servicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   22.919512] type=1400 audit(1795018506.639:815): avc: denied { execute } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:servicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   22.919541] type=1400 audit(1795018506.643:816): avc: denied { getattr } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:servicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   22.919571] type=1400 audit(1795018506.643:817): avc: denied { read } for comm="sh" name="libc.so" dev="rootfs" ino=908 scontext=u:r:servicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   22.919606] type=1400 audit(1795018506.643:818): avc: denied { open } for comm="sh" path="/system/lib64/libc.so" dev="rootfs" ino=908 scontext=u:r:servicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   22.919636] type=1400 audit(1795018506.643:819): avc: denied { getattr } for comm="sh" path="/system/lib64/libc.so" dev="rootfs" ino=908 scontext=u:r:servicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   22.919667] type=1400 audit(1795018506.643:820): avc: denied { map } for comm="sh" path="/system/lib64/libc.so" dev="rootfs" ino=908 scontext=u:r:servicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   22.919699] type=1400 audit(1795018506.643:821): avc: denied { execute } for comm="sh" path="/system/lib64/libdl.so" dev="rootfs" ino=914 scontext=u:r:servicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   22.919733] type=1400 audit(1795018506.643:822): avc: denied { open } for comm="sh" path="/dev/kmsg" dev="tmpfs" ino=5 scontext=u:r:servicemanager:s0 tcontext=u:object_r:kmsg_device:s0 tclass=chr_file permissive=1
+[   22.919771] type=1400 audit(1795018506.643:823): avc: denied { getattr } for comm="sh" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:servicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   22.919804] type=1400 audit(1795018506.643:824): avc: denied { execute } for comm="sh" name="toybox" dev="rootfs" ino=834 scontext=u:r:servicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   22.920343] init: Control message: Processed ctl.start for 'servicemanager' from pid: 208 (/system/bin/recovery)
+[   22.920412] init: starting service 'hwservicemanager'...
+[   22.926440] CANNOT LINK EXECUTABLE "
+[   22.926461] cannot locate symbol "_ZNSt3__122__libcpp_verbose_abortEPKcz" referenced by "/mnt/system/system/lib64/liblog.so"...
+[   22.927261] type=1400 audit(1795018506.647:825): avc: denied { read open } for comm="sh" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:servicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   22.927336] type=1400 audit(1795018506.647:826): avc: denied { execute_no_trans } for comm="sh" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:servicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   22.927387] type=1400 audit(1795018506.647:827): avc: denied { map } for comm="printf" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:servicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   22.927711] type=1400 audit(1795018506.651:828): avc: denied { execute_no_trans } for comm="sh" path="/apex/com.android.runtime/bin/linker64" dev="loop1" ino=16 scontext=u:r:servicemanager:s0 tcontext=u:object_r:system_linker_exec:s0 tclass=file permissive=1
+[   22.933050] CANNOT LINK EXECUTABLE "
+[   22.933067] cannot locate symbol "_ZNSt3__122__libcpp_verbose_abortEPKcz" referenced by "/mnt/system/system/lib64/liblog.so"...
+[   22.935058] type=1400 audit(1795018506.659:829): avc: denied { read } for comm="linker64" name="enabled" dev="sysfs" ino=56459 scontext=u:r:servicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   22.935128] type=1400 audit(1795018506.659:830): avc: denied { open } for comm="linker64" path="/sys/kernel/mm/pgsize_migration/enabled" dev="sysfs" ino=56459 scontext=u:r:servicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   22.935145] type=1400 audit(1795018506.659:831): avc: denied { getattr } for comm="linker64" path="/sys/kernel/mm/pgsize_migration/enabled" dev="sysfs" ino=56459 scontext=u:r:servicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   22.936198] CANNOT LINK EXECUTABLE "
+[   22.936201] /mnt/system_ext/bin/hwservicemanager
+[   22.936208] cannot locate symbol "_ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE" referenced by "/mnt/system_ext/bin/hwservicemanager"...
+[   22.936473] init: Service 'hwservicemanager' (pid 322) exited with status 1
+[   22.936483] init: Sending signal 9 to service 'hwservicemanager' (pid 322) process group...
+[   22.940646] CANNOT LINK EXECUTABLE "
+[   22.940648] /mnt/system/system/bin/servicemanager
+[   22.940654] cannot locate symbol "_ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE" referenced by "/mnt/system/system/bin/servicemanager"...
+[   22.940841] init: Service 'servicemanager' (pid 320) exited with status 1
+[   22.940848] init: Sending signal 9 to service 'servicemanager' (pid 320) process group...
+[   27.920066] init: starting service 'servicemanager'...
+[   27.927331] init: starting service 'hwservicemanager'...
+[   27.932964] CANNOT LINK EXECUTABLE "
+[   27.932983] cannot locate symbol "_ZNSt3__122__libcpp_verbose_abortEPKcz" referenced by "/mnt/system/system/lib64/liblog.so"...
+[   27.938551] CANNOT LINK EXECUTABLE "
+[   27.938558] /mnt/system/system/bin/servicemanager
+[   27.938572] cannot locate symbol "_ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE" referenced by "/mnt/system/system/bin/servicemanager"...
+[   27.941022] CANNOT LINK EXECUTABLE "
+[   27.941031] cannot locate symbol "_ZNSt3__122__libcpp_verbose_abortEPKcz" referenced by "/mnt/system/system/lib64/liblog.so"...
+[   27.941957] init: Service 'servicemanager' (pid 324) exited with status 1
+[   27.942039] init: Sending signal 9 to service 'servicemanager' (pid 324) process group...
+[   27.945426] CANNOT LINK EXECUTABLE "
+[   27.945430] /mnt/system_ext/bin/hwservicemanager
+[   27.945438] cannot locate symbol "_ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE" referenced by "/mnt/system_ext/bin/hwservicemanager"...
+[   27.945675] init: Service 'hwservicemanager' (pid 326) exited with status 1
+[   27.945684] init: Sending signal 9 to service 'hwservicemanager' (pid 326) process group...
+[   32.927001] init: starting service 'servicemanager'...
+[   32.935235] init: starting service 'hwservicemanager'...
+[   32.941400] CANNOT LINK EXECUTABLE "
+[   32.941436] cannot locate symbol "_ZNSt3__122__libcpp_verbose_abortEPKcz" referenced by "/mnt/system/system/lib64/liblog.so"...
+[   32.947132] CANNOT LINK EXECUTABLE "
+[   32.947139] /mnt/system/system/bin/servicemanager
+[   32.947154] cannot locate symbol "_ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE" referenced by "/mnt/system/system/bin/servicemanager"...
+[   32.947991] init: Service 'servicemanager' (pid 336) exited with status 1
+[   32.948080] CANNOT LINK EXECUTABLE "
+[   32.948112] init: Sending signal 9 to service 'servicemanager' (pid 336) process group...
+[   32.948114] cannot locate symbol "_ZNSt3__122__libcpp_verbose_abortEPKcz" referenced by "/mnt/system/system/lib64/liblog.so"...
+[   32.952141] CANNOT LINK EXECUTABLE "
+[   32.952146] /mnt/system_ext/bin/hwservicemanager
+[   32.952160] cannot locate symbol "_ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE" referenced by "/mnt/system_ext/bin/hwservicemanager"...
+[   32.952889] init: Service 'hwservicemanager' (pid 338) exited with status 1
+[   32.952908] init: Sending signal 9 to service 'hwservicemanager' (pid 338) process group...
+[   33.022624] skyward: AIDL directory: servicemanager state=Some("restarting") pid=Some("336"); HIDL directory: hwservicemanager state=Some("restarting") pid=Some("338")
+[   33.023091] skyward: devices not brought up: the service directory did not answer: servicemanager state=Some("restarting") pid=Some("336")
+[   37.938383] init: starting service 'servicemanager'...
+[   37.944541] init: starting service 'hwservicemanager'...
+[   37.954121] type=1400 audit(1795018521.667:886): avc: denied { entrypoint } for comm="init" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:servicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   37.954269] type=1400 audit(1795018521.667:887): avc: denied { write } for comm="sh" path="/dev/kmsg" dev="tmpfs" ino=5 scontext=u:r:servicemanager:s0 tcontext=u:object_r:kmsg_device:s0 tclass=chr_file permissive=1
+[   37.954306] type=1400 audit(1795018521.667:888): avc: denied { map } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:servicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   37.954339] type=1400 audit(1795018521.667:889): avc: denied { read } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:servicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   37.954374] type=1400 audit(1795018521.667:890): avc: denied { execute } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:servicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   37.954404] type=1400 audit(1795018521.667:891): avc: denied { getattr } for comm="sh" path="/system/bin/sh" dev="rootfs" ino=804 scontext=u:r:servicemanager:s0 tcontext=u:object_r:shell_exec:s0 tclass=file permissive=1
+[   37.954485] type=1400 audit(1795018521.671:892): avc: denied { write } for comm="sh" path="/dev/kmsg" dev="tmpfs" ino=5 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:kmsg_device:s0 tclass=chr_file permissive=1
+[   37.954554] type=1400 audit(1795018521.675:893): avc: denied { read } for comm="sh" name="libc.so" dev="rootfs" ino=908 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   37.954584] type=1400 audit(1795018521.675:894): avc: denied { open } for comm="sh" path="/system/lib64/libc.so" dev="rootfs" ino=908 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   37.954614] type=1400 audit(1795018521.675:895): avc: denied { getattr } for comm="sh" path="/system/lib64/libc.so" dev="rootfs" ino=908 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   37.954642] type=1400 audit(1795018521.675:896): avc: denied { map } for comm="sh" path="/system/lib64/libc.so" dev="rootfs" ino=908 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   37.954671] type=1400 audit(1795018521.675:897): avc: denied { execute } for comm="sh" path="/system/lib64/libdl.so" dev="rootfs" ino=914 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   37.954700] type=1400 audit(1795018521.675:898): avc: denied { open } for comm="sh" path="/dev/kmsg" dev="tmpfs" ino=5 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:kmsg_device:s0 tclass=chr_file permissive=1
+[   37.956486] type=1400 audit(1795018521.675:899): avc: denied { getattr } for comm="sh" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   37.956524] type=1400 audit(1795018521.675:900): avc: denied { execute } for comm="sh" name="toybox" dev="rootfs" ino=834 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   37.956553] type=1400 audit(1795018521.675:901): avc: denied { read } for comm="sh" name="libc.so" dev="rootfs" ino=908 scontext=u:r:servicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   37.956578] type=1400 audit(1795018521.675:902): avc: denied { open } for comm="sh" path="/system/lib64/libc.so" dev="rootfs" ino=908 scontext=u:r:servicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   37.956603] type=1400 audit(1795018521.675:903): avc: denied { getattr } for comm="sh" path="/system/lib64/libc.so" dev="rootfs" ino=908 scontext=u:r:servicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   37.956631] type=1400 audit(1795018521.675:904): avc: denied { map } for comm="sh" path="/system/lib64/libc.so" dev="rootfs" ino=908 scontext=u:r:servicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   37.956654] type=1400 audit(1795018521.679:905): avc: denied { execute } for comm="sh" path="/system/lib64/libc.so" dev="rootfs" ino=908 scontext=u:r:servicemanager:s0 tcontext=u:object_r:rootfs:s0 tclass=file permissive=1
+[   37.956676] type=1400 audit(1795018521.679:906): avc: denied { open } for comm="sh" path="/dev/kmsg" dev="tmpfs" ino=5 scontext=u:r:servicemanager:s0 tcontext=u:object_r:kmsg_device:s0 tclass=chr_file permissive=1
+[   37.956699] type=1400 audit(1795018521.679:907): avc: denied { getattr } for comm="sh" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:servicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   37.956722] type=1400 audit(1795018521.679:908): avc: denied { execute } for comm="sh" name="toybox" dev="rootfs" ino=834 scontext=u:r:servicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   37.956804] type=1400 audit(1795018521.679:909): avc: denied { read open } for comm="sh" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:servicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   37.956866] type=1400 audit(1795018521.679:910): avc: denied { execute_no_trans } for comm="sh" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:servicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   37.956889] type=1400 audit(1795018521.679:911): avc: denied { map } for comm="printf" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:servicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   37.956944] type=1400 audit(1795018521.679:912): avc: denied { read open } for comm="sh" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   37.956995] type=1400 audit(1795018521.679:913): avc: denied { execute_no_trans } for comm="sh" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   37.957018] type=1400 audit(1795018521.679:914): avc: denied { map } for comm="printf" path="/system/bin/toybox" dev="rootfs" ino=834 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:toolbox_exec:s0 tclass=file permissive=1
+[   37.959093] CANNOT LINK EXECUTABLE "
+[   37.959110] cannot locate symbol "_ZNSt3__122__libcpp_verbose_abortEPKcz" referenced by "/mnt/system/system/lib64/liblog.so"...
+[   37.959340] CANNOT LINK EXECUTABLE "
+[   37.959367] cannot locate symbol "_ZNSt3__122__libcpp_verbose_abortEPKcz" referenced by "/mnt/system/system/lib64/liblog.so"...
+[   37.961564] type=1400 audit(1795018521.687:915): avc: denied { execute_no_trans } for comm="sh" path="/apex/com.android.runtime/bin/linker64" dev="loop1" ino=16 scontext=u:r:servicemanager:s0 tcontext=u:object_r:system_linker_exec:s0 tclass=file permissive=1
+[   37.961685] type=1400 audit(1795018521.687:916): avc: denied { read } for comm="linker64" name="enabled" dev="sysfs" ino=56459 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   37.961749] type=1400 audit(1795018521.687:917): avc: denied { open } for comm="linker64" path="/sys/kernel/mm/pgsize_migration/enabled" dev="sysfs" ino=56459 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   37.961801] type=1400 audit(1795018521.687:918): avc: denied { getattr } for comm="linker64" path="/sys/kernel/mm/pgsize_migration/enabled" dev="sysfs" ino=56459 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   37.962912] type=1400 audit(1795018521.687:919): avc: denied { read } for comm="linker64" name="enabled" dev="sysfs" ino=56459 scontext=u:r:servicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   37.963030] type=1400 audit(1795018521.687:920): avc: denied { open } for comm="linker64" path="/sys/kernel/mm/pgsize_migration/enabled" dev="sysfs" ino=56459 scontext=u:r:servicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   37.963110] type=1400 audit(1795018521.687:921): avc: denied { getattr } for comm="linker64" path="/sys/kernel/mm/pgsize_migration/enabled" dev="sysfs" ino=56459 scontext=u:r:servicemanager:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[   37.963943] CANNOT LINK EXECUTABLE "
+[   37.963949] /mnt/system_ext/bin/hwservicemanager
+[   37.963964] cannot locate symbol "_ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE" referenced by "/mnt/system_ext/bin/hwservicemanager"...
+[   37.964743] init: Service 'hwservicemanager' (pid 355) exited with status 1
+[   37.964767] init: Sending signal 9 to service 'hwservicemanager' (pid 355) process group...
+[   37.968324] CANNOT LINK EXECUTABLE "
+[   37.968338] /mnt/system/system/bin/servicemanager
+[   37.968364] cannot locate symbol "_ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE" referenced by "/mnt/system/system/bin/servicemanager"...
+[   37.969578] init: Service 'servicemanager' (pid 354) exited with status 1
+[   37.969603] init: Sending signal 9 to service 'servicemanager' (pid 354) process group...
+[   42.946119] init: starting service 'servicemanager'...
+[   42.952485] init: starting service 'hwservicemanager'...
+[   42.959366] CANNOT LINK EXECUTABLE "
+[   42.959388] cannot locate symbol "_ZNSt3__122__libcpp_verbose_abortEPKcz" referenced by "/mnt/system/system/lib64/liblog.so"...
+[   42.965412] CANNOT LINK EXECUTABLE "
+[   42.965415] /mnt/system/system/bin/servicemanager
+[   42.965421] cannot locate symbol "_ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE" referenced by "/mnt/system/system/bin/servicemanager"...
+[   42.965907] init: Service 'servicemanager' (pid 358) exited with status 1
+[   42.965922] init: Sending signal 9 to service 'servicemanager' (pid 358) process group...
+[   42.965934] CANNOT LINK EXECUTABLE "
+[   42.965946] cannot locate symbol "_ZNSt3__122__libcpp_verbose_abortEPKcz" referenced by "/mnt/system/system/lib64/liblog.so"...
+[   42.967820] CANNOT LINK EXECUTABLE "
+[   42.967822] /mnt/system_ext/bin/hwservicemanager
+[   42.967829] cannot locate symbol "_ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE" referenced by "/mnt/system_ext/bin/hwservicemanager"...
+[   42.968665] init: Service 'hwservicemanager' (pid 359) exited with status 1
+[   42.968721] init: Sending signal 9 to service 'hwservicemanager' (pid 359) process group...
+[   47.953270] init: starting service 'servicemanager'...
+[   47.958955] init: starting service 'hwservicemanager'...
+[   47.969708] CANNOT LINK EXECUTABLE "
+[   47.969746] cannot locate symbol "_ZNSt3__122__libcpp_verbose_abortEPKcz" referenced by "/mnt/system/system/lib64/liblog.so"...
+[   47.969980] CANNOT LINK EXECUTABLE "
+[   47.970004] cannot locate symbol "_ZNSt3__122__libcpp_verbose_abortEPKcz" referenced by "/mnt/system/system/lib64/liblog.so"...
+[   47.974408] CANNOT LINK EXECUTABLE "
+[   47.974415] /mnt/system_ext/bin/hwservicemanager
+[   47.974425] cannot locate symbol "_ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE" referenced by "/mnt/system_ext/bin/hwservicemanager"...
+[   47.974914] init: Service 'hwservicemanager' (pid 364) exited with status 1
+[   47.974928] init: Sending signal 9 to service 'hwservicemanager' (pid 364) process group...
+[   47.974965] CANNOT LINK EXECUTABLE "
+[   47.974969] /mnt/system/system/bin/servicemanager
+[   47.974977] cannot locate symbol "_ZTVNSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocatorIcEEEE" referenced by "/mnt/system/system/bin/servicemanager"...
+[   47.975242] init: Service 'servicemanager' (pid 363) exited with status 1
+[   47.975248] init: Sending signal 9 to service 'servicemanager' (pid 363) process group...
+[   52.960461] init: starting service 'servicemanager'...
+[   52.963667] init: starting service 'hwservicemanager'...
+[   52.965705] CANNOT LINK EXECUTABLE "
+[   52.965718] cannot locate symbol "_ZNSt3__122__libcpp_verbose_abortEPKcz" referenced by "/mnt/system/system/lib64/liblog.so"...

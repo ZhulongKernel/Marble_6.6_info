@@ -1,0 +1,97 @@
+{
+  "status": "PASS_SHELL_CONTROL_FLOW_FIXTURES_ONLY",
+  "cases": [
+    {
+      "case": "success",
+      "exit": 0,
+      "action_count": 13
+    },
+    {
+      "case": "wrong_slot",
+      "exit": 1,
+      "action_count": 0
+    },
+    {
+      "case": "wrong_serial",
+      "exit": 1,
+      "action_count": 0
+    },
+    {
+      "case": "active_snapshot",
+      "exit": 1,
+      "action_count": 0
+    },
+    {
+      "case": "corrupt_zip",
+      "exit": 1,
+      "action_count": 0
+    },
+    {
+      "case": "fail_lptools:unmap:vendor_a",
+      "exit": 1,
+      "action_count": 1
+    },
+    {
+      "case": "fail_lptools:unmap:vendor_dlkm_a",
+      "exit": 1,
+      "action_count": 2
+    },
+    {
+      "case": "fail_lptools:resize:vendor_a",
+      "exit": 1,
+      "action_count": 3
+    },
+    {
+      "case": "fail_lptools:resize:vendor_dlkm_a",
+      "exit": 1,
+      "action_count": 4
+    },
+    {
+      "case": "fail_lptools:map:vendor_a",
+      "exit": 1,
+      "action_count": 5
+    },
+    {
+      "case": "fail_lptools:map:vendor_dlkm_a",
+      "exit": 1,
+      "action_count": 6
+    },
+    {
+      "case": "fail_dd:vendor_dlkm_a",
+      "exit": 1,
+      "action_count": 7
+    },
+    {
+      "case": "fail_dd:vendor_a",
+      "exit": 1,
+      "action_count": 8
+    },
+    {
+      "case": "fail_dd:boot_a",
+      "exit": 1,
+      "action_count": 9
+    },
+    {
+      "case": "fail_dd:vendor_boot_a",
+      "exit": 1,
+      "action_count": 10
+    },
+    {
+      "case": "fail_dd:dtbo_a",
+      "exit": 1,
+      "action_count": 11
+    },
+    {
+      "case": "fail_dd:vbmeta_system_a",
+      "exit": 1,
+      "action_count": 12
+    },
+    {
+      "case": "fail_dd:vbmeta_a",
+      "exit": 1,
+      "action_count": 13
+    }
+  ],
+  "real_block_device_or_phone_tested": false,
+  "warning": "fixture replaces device paths, sizes, hashes and low-level tools"
+}

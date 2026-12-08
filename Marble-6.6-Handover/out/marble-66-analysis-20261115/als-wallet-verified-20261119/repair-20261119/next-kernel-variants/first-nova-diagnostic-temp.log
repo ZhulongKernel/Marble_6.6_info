@@ -1,0 +1,65 @@
+nova 2026-11-19T19:21:36.1093488+08:00
+a5cabaccd441e3a20712c8bdae99ce64bd9f476a48d0ca075c6ba52869945dda  /dev/block/by-name/boot_a
+c67f1b0f32b4f814030b3c6746ea6a9789f57e48b27483f7bdb80a3bcb6743ca  /dev/block/by-name/vbmeta_a
+f76aa2536903699d864394a938e4b0ace799d2fdfa098a7555ea8bd03a7fc5dc  /dev/block/by-name/recovery_a
+9452f87a668546c071d87630e76ccd95eda45de23d85541e881b765187844877  /vendor/etc/camera/camxoverridesettings.txt
+product: marble
+Finished. Total time: 0.005s
+current-slot: a
+Finished. Total time: 0.004s
+is-userspace: no
+Finished. Total time: 0.004s
+Sending 'boot.img' (196608 KB)                     OKAY [  4.132s]
+Booting                                            OKAY [  0.250s]
+Finished. Total time: 4.486s
+Linux version 6.6.144-4k-g225ffe72c6f3-dirty (build@marble) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #3 SMP PREEMPT Thu Nov 19 19:04:29 CST 2026
+temporary_boot_smoke_passed=true
+awaiting_user_unlock=nova
+android_and_user_storage_ready=true
+Service media.camera: found
+Service media.audio_flinger: found
+Service sensorservice: found
+Service nfc: not found
+1
+configuration_sha256=9452f87a668546c071d87630e76ccd95eda45de23d85541e881b765187844877
+== front ==
+binder_dispatcher_started=true
+camera=1 facing=front 640x480 frames=288 span_seconds=11.512 max_gap_ms=133.2 ordered=1 device_error=0 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=290 partial=289 complete=289 failed=0 lost=0 consumer_events=288 acquired=288 hardware_buffers=288 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=0
+== back ==
+binder_dispatcher_started=true
+camera=0 facing=back 640x480 frames=0 span_seconds=0.000 max_gap_ms=0.0 ordered=1 device_error=4 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=0 partial=0 complete=0 failed=0 lost=0 consumer_events=0 acquired=0 hardware_buffers=0 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=1
+measurement_complete=true
+configuration_sha256=9452f87a668546c071d87630e76ccd95eda45de23d85541e881b765187844877
+== front ==
+binder_dispatcher_started=true
+camera=1 facing=front 640x480 frames=354 span_seconds=11.755 max_gap_ms=33.3 ordered=1 device_error=0 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=355 partial=354 complete=354 failed=0 lost=0 consumer_events=354 acquired=354 hardware_buffers=354 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=0
+== back ==
+binder_dispatcher_started=true
+camera=0 facing=back 640x480 frames=354 span_seconds=11.730 max_gap_ms=33.3 ordered=1 device_error=0 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=355 partial=354 complete=354 failed=0 lost=0 consumer_events=354 acquired=354 hardware_buffers=354 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=0
+measurement_complete=true
+temporary_camera_matrix_failure=private preview failed, private frame counters failed
+audio_start=0 write_result=480 written=96000 consumed=92160 timestamp_status=0 presented=88656 device=3 xruns=0
+sensor=accelerometer available=1 samples=248 ordered=1
+sensor=magnetometer available=1 samples=251 ordered=1
+sensor=gyroscope available=1 samples=248 ordered=1
+sensor=light available=1 samples=1 ordered=1
+audio_and_sensor_probe_passed=true
+<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/als-wallet-verified-20261119/repair-20261119/next-kernel-variants/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk: 1 file pushed, 0 skipped. 22.0 MB/s (12016450 bytes in 0.520s)
+Performing Push Install
+Success
+Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] pkg=com.sukisu.nova }
+Error: Activity not started, unable to resolve Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.sukisu.nova }
+Success
+a5cabaccd441e3a20712c8bdae99ce64bd9f476a48d0ca075c6ba52869945dda  /dev/block/by-name/boot_a
+c67f1b0f32b4f814030b3c6746ea6a9789f57e48b27483f7bdb80a3bcb6743ca  /dev/block/by-name/vbmeta_a
+f76aa2536903699d864394a938e4b0ace799d2fdfa098a7555ea8bd03a7fc5dc  /dev/block/by-name/recovery_a
+9452f87a668546c071d87630e76ccd95eda45de23d85541e881b765187844877  /vendor/etc/camera/camxoverridesettings.txt
+original_boot_and_recovery_a_verified=true

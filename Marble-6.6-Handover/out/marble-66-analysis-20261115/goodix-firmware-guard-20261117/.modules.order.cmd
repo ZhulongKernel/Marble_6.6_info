@@ -1,0 +1,1 @@
+savedcmd_../modules/qcom/opensource/touch-drivers/modules.order := {   echo ../modules/qcom/opensource/touch-drivers/qts.o;   echo ../modules/qcom/opensource/touch-drivers/goodix_ts.o; :; } > ../modules/qcom/opensource/touch-drivers/modules.order

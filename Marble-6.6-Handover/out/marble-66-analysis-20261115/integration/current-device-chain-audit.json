@@ -1,0 +1,567 @@
+{
+  "summary": {
+    "backup_files_match_capture_manifest": true,
+    "vbmeta_system_effective_bytes_identical_to_official": false,
+    "vbmeta_system_key_identical_to_official": true,
+    "vbmeta_system_signature_valid": false,
+    "TWRP_recovery_own_signature_valid": true,
+    "current_root_recovery_chain_key_matches_TWRP": false,
+    "current_root_system_chain_key_matches_backup": true,
+    "backup_root_signature_valid": false,
+    "physical_capacities": {
+      "boot": 201326592,
+      "vendor_boot": 100663296,
+      "dtbo": 25165824,
+      "vbmeta": 131072,
+      "vbmeta_system": 131072,
+      "recovery": 104857600
+    },
+    "scope": "offline captured-file audit; no phone access and no deployment authorization"
+  },
+  "effective_byte_differences_from_official": {
+    "device-readonly/boot-backups/20261115T114714Z/vbmeta_system_a.img": {
+      "different_effective_byte_offsets": [
+        123
+      ],
+      "difference_only_header_flags": true,
+      "signature_valid_after_flags_restored_IN_MEMORY_ONLY": true,
+      "backup_not_modified": true
+    },
+    "device-readonly/boot-backups/20261115T114714Z/vbmeta_a.img": {
+      "different_effective_byte_offsets": [
+        123
+      ],
+      "difference_only_header_flags": true,
+      "signature_valid_after_flags_restored_IN_MEMORY_ONLY": true,
+      "backup_not_modified": true
+    }
+  },
+  "images": {
+    "device-readonly/boot-backups/20261115T114714Z/vbmeta_a.img": {
+      "image_bytes": 131072,
+      "image_sha256": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6",
+      "effective_vbmeta_bytes": 5824,
+      "effective_vbmeta_sha256": "80123d79e16ffbbade197a9d3799b5c26206d16ab57015016aabd4eac2845f3b",
+      "signature_valid": false,
+      "algorithm_type": 1,
+      "flags": 3,
+      "rollback_index": 0,
+      "rollback_location": 0,
+      "key_bytes": 520,
+      "key_sha1": "b2a02f1e56e366d727a1a8e089762fe0b91bbc84",
+      "key_sha256": "c5d3c71bc70d58e3e0409ca9d9b34c0dbac1d2f09a5de948a4b8f090f1926965",
+      "descriptors": [
+        {
+          "type": "AvbChainPartitionDescriptor",
+          "partition": "recovery",
+          "chain_rollback_location": 1
+        },
+        {
+          "type": "AvbChainPartitionDescriptor",
+          "partition": "vbmeta_system",
+          "chain_rollback_location": 2
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashDescriptor",
+          "partition": "boot",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashDescriptor",
+          "partition": "dtbo",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashDescriptor",
+          "partition": "vendor_boot",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "mi_ext",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "odm",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "vendor",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "vendor_dlkm",
+          "chain_rollback_location": null
+        }
+      ]
+    },
+    "stock/vbmeta.img": {
+      "image_bytes": 8192,
+      "image_sha256": "98a364b65306cee5d4cdbcb7494ddd6065c76e3268c1ca885fbf8f2b38e94719",
+      "effective_vbmeta_bytes": 5824,
+      "effective_vbmeta_sha256": "788cca8b052fb6d0db3e64b990ded6dd52e3edbb224429a3b2df6bba39093e3d",
+      "signature_valid": true,
+      "algorithm_type": 1,
+      "flags": 0,
+      "rollback_index": 0,
+      "rollback_location": 0,
+      "key_bytes": 520,
+      "key_sha1": "b2a02f1e56e366d727a1a8e089762fe0b91bbc84",
+      "key_sha256": "c5d3c71bc70d58e3e0409ca9d9b34c0dbac1d2f09a5de948a4b8f090f1926965",
+      "descriptors": [
+        {
+          "type": "AvbChainPartitionDescriptor",
+          "partition": "recovery",
+          "chain_rollback_location": 1
+        },
+        {
+          "type": "AvbChainPartitionDescriptor",
+          "partition": "vbmeta_system",
+          "chain_rollback_location": 2
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashDescriptor",
+          "partition": "boot",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashDescriptor",
+          "partition": "dtbo",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashDescriptor",
+          "partition": "vendor_boot",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "mi_ext",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "odm",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "vendor",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "vendor_dlkm",
+          "chain_rollback_location": null
+        }
+      ]
+    },
+    "device-readonly/boot-backups/20261115T114714Z/vbmeta_system_a.img": {
+      "image_bytes": 131072,
+      "image_sha256": "ade393ada8d10c18319362aa27d751fd9795f4258f1525dcf5f493a8b700c2b3",
+      "effective_vbmeta_bytes": 2816,
+      "effective_vbmeta_sha256": "8111acb7aefa4bc2f96e1d0f4059827a488650f6b7525c1c4b88692df53a6e45",
+      "signature_valid": false,
+      "algorithm_type": 1,
+      "flags": 3,
+      "rollback_index": 1777593600,
+      "rollback_location": 0,
+      "key_bytes": 520,
+      "key_sha1": "b2a02f1e56e366d727a1a8e089762fe0b91bbc84",
+      "key_sha256": "c5d3c71bc70d58e3e0409ca9d9b34c0dbac1d2f09a5de948a4b8f090f1926965",
+      "descriptors": [
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "product",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "system",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "system_ext",
+          "chain_rollback_location": null
+        }
+      ]
+    },
+    "stock/vbmeta_system.img": {
+      "image_bytes": 4096,
+      "image_sha256": "a2e388e867bbf3618ae3eb0711bba0ceaf94174a3efd67b1017b660320cbca33",
+      "effective_vbmeta_bytes": 2816,
+      "effective_vbmeta_sha256": "aec70abc5672ad6169ee3599801c974917ce5577b7bcc6f797c86fae6d1a4755",
+      "signature_valid": true,
+      "algorithm_type": 1,
+      "flags": 0,
+      "rollback_index": 1777593600,
+      "rollback_location": 0,
+      "key_bytes": 520,
+      "key_sha1": "b2a02f1e56e366d727a1a8e089762fe0b91bbc84",
+      "key_sha256": "c5d3c71bc70d58e3e0409ca9d9b34c0dbac1d2f09a5de948a4b8f090f1926965",
+      "descriptors": [
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "product",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "system",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbHashtreeDescriptor",
+          "partition": "system_ext",
+          "chain_rollback_location": null
+        }
+      ]
+    },
+    "device-readonly/boot-backups/20261115T114714Z/recovery_a.img": {
+      "image_bytes": 104857600,
+      "image_sha256": "5af2485e67ac04310b1f285571509b1adc8af082524cfe9652747a4ac17c0724",
+      "effective_vbmeta_bytes": 2432,
+      "effective_vbmeta_sha256": "cfe95d69fa02bb4981912f063d965e8aa4bae7f8953ac5f7cf05869f80a2e6f0",
+      "signature_valid": true,
+      "algorithm_type": 2,
+      "flags": 0,
+      "rollback_index": 1,
+      "rollback_location": 0,
+      "key_bytes": 1032,
+      "key_sha1": "2597c218aae470a130f61162feaae70afd97f011",
+      "key_sha256": "7728e30f50bfa5cea165f473175a08803f6a8346642b5aa10913e9d9e6defef6",
+      "descriptors": [
+        {
+          "type": "AvbHashDescriptor",
+          "partition": "recovery",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        }
+      ]
+    },
+    "stock/recovery.img": {
+      "image_bytes": 104857600,
+      "image_sha256": "707cc936e55169fcfc208b4faa92bea27310067b1cfebd6d8965ba2ffe400303",
+      "effective_vbmeta_bytes": 1856,
+      "effective_vbmeta_sha256": "3867407f9abb6dbf27d1f095569d40a35a62aa45f777ae9199b85c143bc7fe25",
+      "signature_valid": true,
+      "algorithm_type": 1,
+      "flags": 0,
+      "rollback_index": 1,
+      "rollback_location": 0,
+      "key_bytes": 520,
+      "key_sha1": "b2a02f1e56e366d727a1a8e089762fe0b91bbc84",
+      "key_sha256": "c5d3c71bc70d58e3e0409ca9d9b34c0dbac1d2f09a5de948a4b8f090f1926965",
+      "descriptors": [
+        {
+          "type": "AvbHashDescriptor",
+          "partition": "recovery",
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        },
+        {
+          "type": "AvbPropertyDescriptor",
+          "partition": null,
+          "chain_rollback_location": null
+        }
+      ]
+    }
+  }
+}

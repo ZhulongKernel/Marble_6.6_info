@@ -1,0 +1,110 @@
+--- a/qseecom.c
++++ b/qseecom.c
+@@ -96,7 +96,7 @@
+ 
+ #define QSEECOM_SEND_CMD_CRYPTO_TIMEOUT	2000
+ #define QSEECOM_LOAD_APP_CRYPTO_TIMEOUT	2000
+-#define QSEECOM_LISTENER_CONTINUE_LIMIT	128
++#define QSEECOM_LISTENER_TRACE_CHECKPOINT	128
+ #define QSEECOM_LISTENER_CONTINUE_DELAY_MS	20
+ #define TWO 2
+ #define QSEECOM_UFS_ICE_CE_NUM 10
+@@ -2484,7 +2484,7 @@
+ 	struct qseecom_continue_blocked_request_ireq ireq;
+ 	struct qseecom_command_scm_resp continue_resp;
+ 	unsigned int session_id;
+-	unsigned int continuations = 0;
++	unsigned long long continuations = 0;
+ 	bool trace = false;
+ 	bool released_block = false;
+ 	sigset_t new_sigset;
+@@ -2532,9 +2532,11 @@
+ 	do {
+ 		session_id = resp->resp_type;
+ 		trace = !continuations ||
+-			continuations >= QSEECOM_LISTENER_CONTINUE_LIMIT - 4;
++			(continuations >= QSEECOM_LISTENER_TRACE_CHECKPOINT - 4 &&
++			 continuations <= QSEECOM_LISTENER_TRACE_CHECKPOINT + 3) ||
++			(continuations + 1) % QSEECOM_LISTENER_TRACE_CHECKPOINT == 0;
+ 		if (trace)
+-			pr_notice("QSEE128 retry=%u phase=wait-enter pid=%d app=%u listener=%u session=%u\n",
++			pr_notice("QSEE128 retry=%llu phase=wait-enter pid=%d app=%u listener=%u session=%u\n",
+ 				  continuations + 1, current->pid, data->client.app_id,
+ 				  resp->data, session_id);
+ 		mutex_lock(&listener_access_lock);
+@@ -2562,7 +2564,7 @@
+ 			if (continuations)
+ 					msleep(QSEECOM_LISTENER_CONTINUE_DELAY_MS);
+ 			if (trace)
+-				pr_notice("QSEE128 retry=%u phase=wait-condition pid=%d session=%u\n",
++				pr_notice("QSEE128 retry=%llu phase=wait-condition pid=%d session=%u\n",
+ 					  continuations + 1, current->pid, session_id);
+ 			wait_event_interruptible(
+ 				list_ptr->listener_block_app_wq,
+@@ -2575,7 +2577,7 @@
+ 		ptr_app->blocked_on_listener_id = 0;
+ 		released_block = true;
+ 		if (trace)
+-			pr_notice("QSEE128 retry=%u phase=wait-cleanup pid=%d session=%u blocked=%u refs=%d\n",
++			pr_notice("QSEE128 retry=%llu phase=wait-cleanup pid=%d session=%u blocked=%u refs=%d\n",
+ 				  continuations + 1, current->pid, session_id,
+ 				  ptr_app->app_blocked, qseecom.app_block_ref_cnt);
+ 		pr_warn("Lsntr %d is available, unblock session(%d) app(%d)\n",
+@@ -2590,16 +2592,16 @@
+ 			ireq.app_or_session_id = data->client.app_id;
+ 
+ 		if (trace)
+-			pr_notice("QSEE128 retry=%u phase=scm-enter pid=%d session=%u wire_id=%u modern=%u\n",
++			pr_notice("QSEE128 retry=%llu phase=scm-enter pid=%d session=%u wire_id=%u modern=%u\n",
+ 				  continuations + 1, current->pid, session_id,
+ 				  ireq.app_or_session_id, qseecom.smcinvoke_support);
+ 		ret = qseecom_scm_continue(&ireq, &continue_resp, trace);
+ 		if (trace && !ret)
+-			pr_notice("QSEE128 retry=%u phase=scm-exit pid=%d session=%u ret=%d tz_result=%u reply_session=%u reply_data=%u\n",
++			pr_notice("QSEE128 retry=%llu phase=scm-exit pid=%d session=%u ret=%d tz_result=%u reply_session=%u reply_data=%u\n",
+ 				  continuations + 1, current->pid, session_id, ret,
+ 				  continue_resp.result, continue_resp.resp_type, continue_resp.data);
+ 		else if (trace)
+-			pr_notice("QSEE128 retry=%u phase=scm-error pid=%d session=%u ret=%d\n",
++			pr_notice("QSEE128 retry=%llu phase=scm-error pid=%d session=%u ret=%d\n",
+ 				  continuations + 1, current->pid, session_id, ret);
+ 
+ 		if (ret && qseecom.smcinvoke_support) {
+@@ -2608,16 +2610,16 @@
+ 			qseecom.smcinvoke_support = false;
+ 			ireq.app_or_session_id = data->client.app_id;
+ 			if (trace)
+-				pr_notice("QSEE128 retry=%u phase=legacy-enter pid=%d session=%u wire_id=%u\n",
++				pr_notice("QSEE128 retry=%llu phase=legacy-enter pid=%d session=%u wire_id=%u\n",
+ 					  continuations + 1, current->pid, session_id,
+ 					  ireq.app_or_session_id);
+ 			ret = qseecom_scm_continue(&ireq, &continue_resp, trace);
+ 			if (trace && !ret)
+-				pr_notice("QSEE128 retry=%u phase=legacy-exit pid=%d session=%u ret=%d tz_result=%u reply_session=%u reply_data=%u\n",
++				pr_notice("QSEE128 retry=%llu phase=legacy-exit pid=%d session=%u ret=%d tz_result=%u reply_session=%u reply_data=%u\n",
+ 					  continuations + 1, current->pid, session_id, ret,
+ 					  continue_resp.result, continue_resp.resp_type, continue_resp.data);
+ 			else if (trace)
+-				pr_notice("QSEE128 retry=%u phase=legacy-error pid=%d session=%u ret=%d\n",
++				pr_notice("QSEE128 retry=%llu phase=legacy-error pid=%d session=%u ret=%d\n",
+ 					  continuations + 1, current->pid, session_id, ret);
+ 			qseecom.smcinvoke_support = true;
+ 		}
+@@ -2631,15 +2633,10 @@
+ 		resp->resp_type = continue_resp.resp_type;
+ 		resp->data = continue_resp.data;
+ 		if (resp->result == QSEOS_RESULT_BLOCKED_ON_LISTENER &&
+-		    ++continuations >= QSEECOM_LISTENER_CONTINUE_LIMIT) {
+-			pr_err_ratelimited("app %u remains blocked on listener %u\n",
+-					   data->client.app_id, resp->data);
+-			pr_notice("QSEE128 retry=%u phase=timeout pid=%d app=%u session=%u next_session=%u listener=%u\n",
++		    ++continuations == QSEECOM_LISTENER_TRACE_CHECKPOINT)
++			pr_notice("QSEE128 retry=%llu phase=continue-past-128 pid=%d app=%u session=%u next_session=%u listener=%u\n",
+ 				  continuations, current->pid, data->client.app_id,
+ 				  session_id, resp->resp_type, resp->data);
+-			ret = -ETIMEDOUT;
+-			goto exit;
+-		}
+ 	} while (resp->result == QSEOS_RESULT_BLOCKED_ON_LISTENER);
+ 
+ 	if (resp->result != QSEOS_RESULT_INCOMPLETE) {

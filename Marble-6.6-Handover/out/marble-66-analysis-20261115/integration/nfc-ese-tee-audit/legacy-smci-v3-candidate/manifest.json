@@ -1,0 +1,13 @@
+{
+  "status": "UNREVIEWED_V3_EXACT_CALLBACK_RESERVATION_NOT_FOR_INTEGRATION",
+  "source_sha256": "db09177a221e3ec5210500b9033d9da4519b5808d41f34d2a41d0ceb2caa81ca",
+  "headers_sha256": {
+    "smcinvoke_legacy_abi.h": "48e4a6ac3551003e29ce96775070d166d8094ff2be1a6d6b7718584330a53dab",
+    "smcinvoke_legacy_resources.h": "cbc5747224a5cc940de8a604fbe297cb02b0f3540599d8c3d79c2a4575786ea4",
+    "smcinvoke_legacy_publish.h": "a639ab6f8b12b0a3e8bed84573f79aee976c77eaa90b32f75d518550fe362c54",
+    "smcinvoke_legacy_owner.h": "a1bb081540f3e2c53f83060df84462f5975be0313edcc941d9436cfb4e0c72b1"
+  },
+  "patch_sha256": "9d69525ebee6c6baf7eb084ac486629297279136ff697b1baccc851d528e8dda",
+  "shared_native_build_modified": false,
+  "limits": "Zero-OI cleanup callbacks reserve no owner nodes. Nonzero-OI resource pressure, quarantine recovery and prequeue ref transfer remain unproven. No secure-world acceptance."
+}

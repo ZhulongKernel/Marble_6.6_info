@@ -1,0 +1,163 @@
+{
+  "r20_to_r21_content_changed": [
+    "system/bin/recovery"
+  ],
+  "r21_source_files_changed": [
+    "crates/skyward-install/src/logs.rs",
+    "crates/skyward-sys/src/lib.rs"
+  ],
+  "r21_source_hashes_verified": 14102,
+  "r21_to_r22_additions": [
+    "sbin",
+    "sbin/bash"
+  ],
+  "r21_entries_identical_count": 969,
+  "r22_entries": 971,
+  "r22_original_sha256": "b47b08359b890e714b2f10fedd92825de6855c5ddd44e559e0b10b7ae3489ec2",
+  "avb_public_sha256": "7728e30f50bfa5cea165f473175a08803f6a8346642b5aa10913e9d9e6defef6",
+  "parent_snapshots": {
+    "marble-ota-r18/recovery-only-preflight/vbmeta_a.img": "c67f1b0f32b4f814030b3c6746ea6a9789f57e48b27483f7bdb80a3bcb6743ca",
+    "marble-bash-r22/device-test-20261120/vbmeta_a.img": "221e8bbca5bda941248d179bf769991d7e2fd75e2dcd41e3b405b543f9cccb85"
+  },
+  "ubuntu_deb": "bash-static_5.3-2ubuntu1_arm64.deb",
+  "deb_sha256": "f035c6b3990592de4df92ec79465c22cd7cb814a15987fca091abd8a27f5e74b",
+  "ubuntu_inrelease_verified": true,
+  "ubuntu_index_sha256": "6d9808157b5ee63b0cfcea5ce0e87bfb62ae4fa730a9d49c6054726afea48c7b",
+  "ubuntu_pkg_source": "bash",
+  "bash_sha256": "51ba778ca51d3931bb0362c361e91ad04c149182cbc06848b5b93915b2bbac19",
+  "bash_all_known_workstation_hits": [],
+  "bash_generic_path_samples": [],
+  "bash_linkage": {
+    "elf_ident": "7f454c460201010300000000000000000200b700",
+    "interp": [],
+    "needed": [],
+    "import_count": 0,
+    "imports_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "shebang_empty_root_offline_smoke": "ui_print bash=5.3.9(1)-release ok\nui_print\n",
+  "recovery_module_layout_same_as_r20": true,
+  "rebuilt_module_inputs_verified": 71,
+  "kernel_acceptance_sha256": "a1bf3b73aa20ccd56e7f7af5dc0037f10a539e6977dfb79eb2297b04733a849b",
+  "recovery_msm_drm_sha256": "c1c7702cdec4415190fbc35325d2fd4263dfa796d9e5a9351988dc7aee533c00",
+  "candidate": "recovery-skyward-r22-clean-OFFLINE.img",
+  "bytes": 104857600,
+  "sha256": "755aa13c43e4b6329f41c177fd6b17efed1d9d9f3c50fc92da7a5386f2f4fd1c",
+  "modules_sha256": {
+    "lib/skyward-fastboot/modules/altmode-glink.ko": "3fc5ae6ba84c39e0eeaf1d85dbfa8255624e78139d74a042e1741dd4d3f2c348",
+    "lib/skyward-fastboot/modules/clk-dummy.ko": "bda2b8b2b736790d3a3c072fba963d8802443510a3070f706c6c6cd910876451",
+    "lib/skyward-fastboot/modules/clk-qcom.ko": "4fe52c6695ea670079b9324b3ef4e2b3b41dede3619a6c430ae7bffc31ba6880",
+    "lib/skyward-fastboot/modules/clk-rpmh.ko": "f5604874a1a01e996da5a73365e10e61b72356bad922bd5e84000d7ab5235cac",
+    "lib/skyward-fastboot/modules/cmd-db.ko": "cb6cb19f6606a860e9b15858cedfe83296bbd984a402ace088fed623d98c4615",
+    "lib/skyward-fastboot/modules/debug-regulator.ko": "51896ce24d1d8358d4146eebe50bdfe35c7e08d9854ef8ddb28e658933828a11",
+    "lib/skyward-fastboot/modules/debug_symbol.ko": "43956fa8c92027d9a9d9c4d0fdaaa6df863431a2a8119a58ef57585bd2258159",
+    "lib/skyward-fastboot/modules/drm_display_helper.ko": "fb28d88b1976f9d03e6631d080209dec4ce232d3fa7ad5a03bc70c040a8d5ba5",
+    "lib/skyward-fastboot/modules/dwc3-msm.ko": "25731158f1e1f0c1b3c45e6894a0ca05a9139bfc1226032e71a43b0834e069ed",
+    "lib/skyward-fastboot/modules/eud.ko": "a75867e758dc940ec08d64a13589bbc3882e2681ada0db1ab393d1010ccdba2a",
+    "lib/skyward-fastboot/modules/fsa4480-i2c.ko": "d3fa52d54739696f39f8280e1536e89896cb07ec92c7979827426dc5e43c108f",
+    "lib/skyward-fastboot/modules/gcc-waipio.ko": "be879ebd986211aa85931d2ff99ac9cd7db5cf898bf340859a62ca815cee71d5",
+    "lib/skyward-fastboot/modules/gdsc-regulator.ko": "bea5d2745047486aa1956b8331bf48d0d601ca707ffa0ee4bf36a47d7f63b33b",
+    "lib/skyward-fastboot/modules/gh_arm_drv.ko": "26761da1fbb11e6986b905de45a27e2da3faa188523c2152b771952324c54e3a",
+    "lib/skyward-fastboot/modules/gh_dbl.ko": "c7a48e538aae60bb8d81f71397c0478533a8208f427289ee650ecf47a848461c",
+    "lib/skyward-fastboot/modules/gh_irq_lend.ko": "8732a6a18eea6554c4ff4d0a8ac86fad58e747613abfc7bf6b1c3b933a2e4272",
+    "lib/skyward-fastboot/modules/gh_mem_notifier.ko": "331a95bdbaa4fa6de07935acdb3ce98a8de1615287ae9c9dd18daaab4c69e554",
+    "lib/skyward-fastboot/modules/gh_msgq.ko": "d7b98da34fcaab0e6168047ff9e352f403faf9b6d5ce43a3c47deeee69c43cd4",
+    "lib/skyward-fastboot/modules/gh_rm_drv.ko": "33534b2f1b482f7fd2dce797c050370701027e0e3c9e3eaeaf781f43031435ed",
+    "lib/skyward-fastboot/modules/gunyah_loader.ko": "14c2448e1eee3bfc0b3f89a1e43d2ca03c1a1e128d49d677fcaaa0dfa70aca33",
+    "lib/skyward-fastboot/modules/hdcp_qseecom_dlkm.ko": "4132c373fdd93febd594f2066d832c4f70c5ab8a73478714550a3ae4a4c68b84",
+    "lib/skyward-fastboot/modules/i2c-msm-geni.ko": "e1fcaedc5fa7926a10c76ccb9a96c539ab0dff799f3622bc5162abce7024da95",
+    "lib/skyward-fastboot/modules/llcc-qcom.ko": "cc13bab531e0973d33f18379ad3ada5839b784b4a217f5bc649f193053095479",
+    "lib/skyward-fastboot/modules/mdt_loader.ko": "1b84fa0931d2a599bd68945bf07d8a2e8c25554700284b28ce5168cd8fa1e837",
+    "lib/skyward-fastboot/modules/mem_buf_dev.ko": "87c4f84fa52c8004dd3644a49cfaf48332902141f6e9720a52e1d0146d97b259",
+    "lib/skyward-fastboot/modules/minidump.ko": "e86ade69a8a2e872abe09326b0032ba567ccdf7ed991f3b075df2714cec0cd02",
+    "lib/skyward-fastboot/modules/msm-mmrm.ko": "0229bb523bdf16239e7fcc3e260e30231ae876b8a224bc233dca8caccea6b49a",
+    "lib/skyward-fastboot/modules/msm_dma_iommu_mapping.ko": "1373c36e456e7b0e8639895ed40480844f19594ad3fe8bb01c035860dd1a84e4",
+    "lib/skyward-fastboot/modules/msm_drm.ko": "c1c7702cdec4415190fbc35325d2fd4263dfa796d9e5a9351988dc7aee533c00",
+    "lib/skyward-fastboot/modules/msm_ext_display.ko": "b972ded1ed711088c1ee904a438204478c3336fe890c826d12d3e18f1d8f41a5",
+    "lib/skyward-fastboot/modules/msm_gpi.ko": "a883f86f469fcf43899add2324b3961cbd3907f32ae32c6ef5c45fbdde71143a",
+    "lib/skyward-fastboot/modules/mtd.ko": "69cfc5a1b72da06db7e87f1874c25caaadb9d63dfb40ee637b50b56259f2c244",
+    "lib/skyward-fastboot/modules/mtdoops.ko": "533ac1859bc1ec293de76b8f42c7f99cefa934e3d21e7c64af8e1db102d21dc5",
+    "lib/skyward-fastboot/modules/panel_event_notifier.ko": "8e9c80d045d7d51a67a7227e80846a773aba0bac6b73d971d415805641886df7",
+    "lib/skyward-fastboot/modules/pdr_interface.ko": "9d92eb5a44308acb2ff7af7d96bd67ddd303d97282ba11f744fe51420de2e965",
+    "lib/skyward-fastboot/modules/phy-generic.ko": "8aea7d7d3062f73e17d529c3f2359bdf1831bf2d6ef8f1438994434eb575b03d",
+    "lib/skyward-fastboot/modules/phy-msm-snps-eusb2.ko": "a7af9764a587c6b2aa9c6c4c4326daa95f1d5583ef03405f86e716e48fdf2ebf",
+    "lib/skyward-fastboot/modules/phy-msm-snps-hs.ko": "e39ab22d5b653bc321500a897f8580c5b719a6f4fbeb93c1a77d92d37901c828",
+    "lib/skyward-fastboot/modules/phy-msm-ssusb-qmp.ko": "569444a18a3ed05d37d178aea7254e815d1c967dc96100a46e32b45d83748648",
+    "lib/skyward-fastboot/modules/pinctrl-msm.ko": "698d6c114c1f60cab8a992875b929e524d78e28268b18bfec8e6b541ae1f74b0",
+    "lib/skyward-fastboot/modules/pinctrl-spmi-gpio.ko": "a8bcb03a340ffc1469d96d003a93219305e7b60665031a6dab5be4c0e0e1e87a",
+    "lib/skyward-fastboot/modules/pm8941-pwrkey.ko": "e6b7eae29f13e3ae21ddb4328391bc5f2f3a48615556c766ed0b051935f64749",
+    "lib/skyward-fastboot/modules/proxy-consumer.ko": "529e828346e7af6945a4c31eff6ba34ca8163993b3bdedb416cd2a3909e3644a",
+    "lib/skyward-fastboot/modules/qcom-pdc.ko": "4b82846395eb830df183f7b29c303b458dd1e2d71bc6508873b2cff77b896b4e",
+    "lib/skyward-fastboot/modules/qcom-pon.ko": "89c6d9df4f3810c620e3c94f3f078e5350e042fa2147b5c6f15fb02ff9fbb874",
+    "lib/skyward-fastboot/modules/qcom-scm.ko": "f0e73f7dc05ec92a04a285c68c82399031e413be8f879ab481d0fc23672c9112",
+    "lib/skyward-fastboot/modules/qcom-spmi-pmic.ko": "50ffe941e6c08ab7b4ef4c8239ab94da93b2395103b12972ae1d2f7627fc2c66",
+    "lib/skyward-fastboot/modules/qcom_glink.ko": "ea3ab4775bbba1746e8cb91687f19dd86fa5228a8946e73db7c1e3ed9a44f73e",
+    "lib/skyward-fastboot/modules/qcom_glink_smem.ko": "69c63a2f42e0562cf78feabadb76df128e6b0bf0984a7fc3df4d9857be0fd2eb",
+    "lib/skyward-fastboot/modules/qcom_hwspinlock.ko": "f2e0f14d3ee2381041ee6510f467fafae011c6ba71709d9bd802466c04ebe64b",
+    "lib/skyward-fastboot/modules/qcom_iommu_util.ko": "670b78f13a48b63c4f74e7a774839428659c95e8b5f96f1cd01904b3b7edb102",
+    "lib/skyward-fastboot/modules/qcom_ipc_logging.ko": "d04845a1b3c09ac5911c626236504d34c2c104a00a8565e3e7dcccb36d50112d",
+    "lib/skyward-fastboot/modules/qcom_pdr_msg.ko": "f818ed3ade976d3119afb8dcadaeb17e044d44fd68be184e5f7ee96f12224f19",
+    "lib/skyward-fastboot/modules/qcom_rpmh.ko": "b5f4ec0af0d144253d9232e918a731630a6ca0c15912ec0479300cfdcb77117a",
+    "lib/skyward-fastboot/modules/qcom_smd.ko": "0906427bd18b1917f08932e3f8d53f3664e6a7527d29c5bdb51de5ed92b6c430",
+    "lib/skyward-fastboot/modules/qmi_helpers.ko": "a1c1657fe4990b2e546c55102c3063659209797ce5c67ef3b6948c281731d1e7",
+    "lib/skyward-fastboot/modules/qseecom_dlkm.ko": "d030c3a6942bb4abb0941c2b6c6213cb2b6b0367e7a4a17caccfb6538e36aa93",
+    "lib/skyward-fastboot/modules/qti-regmap-debugfs.ko": "67d058bc359492ffaf89ac9ea62c5fc8a99b28ef36ee58b513b2a16eb9ed3c96",
+    "lib/skyward-fastboot/modules/qti_pmic_glink.ko": "c921bf8941997b355c9ffb7ca559a5ad912919b7f4733e2111758ff59cb16130",
+    "lib/skyward-fastboot/modules/reboot-mode.ko": "8ac11123193fadf09b34f892e6d66fe73b03174b955c6f65af72564aa9985baa",
+    "lib/skyward-fastboot/modules/redriver.ko": "5edcdbe17936ad3309b1c936918d39652aa8d74bd2e2914aa7545be964bf5eb0",
+    "lib/skyward-fastboot/modules/repeater-i2c-eusb2.ko": "6c0077f4af799c414d3b203964711804eec682386450784f4074415cfc4485b5",
+    "lib/skyward-fastboot/modules/repeater.ko": "31ac7c12053437ca44939337b1f7a3ec595dd0edba0cbf355a6e04bf1fd044fc",
+    "lib/skyward-fastboot/modules/rpmh-regulator.ko": "5ba8e572751a91d1d5eeac5dbee52312da26bdad01b58ed9a15b0a75ba7e53f6",
+    "lib/skyward-fastboot/modules/rproc_qcom_common.ko": "6f45a9b6e30c97c50aa1bbef2bf303dc1b18d551e1d57f0d65f674e11dc9a836",
+    "lib/skyward-fastboot/modules/secure_buffer.ko": "098dee9dcdba2d8d16f91bc7f663311b974e09fa5e358dc40b4e9f74c281b608",
+    "lib/skyward-fastboot/modules/sg.ko": "16e715442f57364a06eb176abc64341144fd0be7a909a010a84b3358d7d6a966",
+    "lib/skyward-fastboot/modules/smcinvoke_dlkm.ko": "b496332bf909b72fb8c9fd96c90fdb775fd51a630272806d6f7b1dd2460477ac",
+    "lib/skyward-fastboot/modules/smem.ko": "9364e3b4c97830d5de953b2ae73ff4e33c33d405e0bb4ef84658daf3676059ae",
+    "lib/skyward-fastboot/modules/spmi-pmic-arb.ko": "999f8cfbda429de350ffb9cfd77aff80d0b45d5042d681963318259534536b1d",
+    "lib/skyward-fastboot/modules/ucsi_qti_glink.ko": "48e5aa5a796418a14860182d24f532670252639706818c9591355e1e5bb17609"
+  },
+  "release_tests": [
+    881,
+    0,
+    0
+  ],
+  "rebuilt_elf": {
+    "system/bin/recovery": {
+      "baseline": "e30a4460689c757f9aa8ba86028a80106c2dec7284df73f2151c1a50829c8958",
+      "rebuilt": "8db6fb3ba9be94fc2f3a9fd0087881ffc53ad41f0547fe588e2fe44ee8b0a078",
+      "bytes": 8855936,
+      "linkage": {
+        "elf_ident": "7f454c460201010000000000000000000300b700",
+        "interp": [
+          "/system/bin/linker64"
+        ],
+        "needed": [
+          "libc.so",
+          "libdl.so",
+          "libm.so"
+        ],
+        "import_count": 213,
+        "imports_sha256": "23f141574bfa7505f3243fee1f6a2942c8d0214f1c202c2d050e64716a89da4e"
+      },
+      "workstation_hits": []
+    },
+    "skyward/system-init": {
+      "baseline": "f6ec5468f53d5373901cf16bcfa8bb31c12e45a755bd9bdef107522f4c602b48",
+      "rebuilt": "4b66f9a1615264e88cab58daadae9afea723e65023c0f71309b939cd100acb29",
+      "bytes": 1041432,
+      "linkage": {
+        "elf_ident": "7f454c460201010000000000000000000200b700",
+        "interp": [],
+        "needed": [],
+        "import_count": 0,
+        "imports_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "workstation_hits": []
+    }
+  },
+  "unchanged_members": 898,
+  "changed_member_count": 73,
+  "new_signature_and_hash_verified": true,
+  "device_accessed": false,
+  "flags": 0,
+  "rollback_index": 1
+}

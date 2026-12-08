@@ -1,0 +1,15 @@
+Verify nova on ext4 with packaged stage and native EROFS
+mkfs.erofs (erofs-utils) 1.9
+available compressors: lz4, lz4hc, lzma, deflate, libdeflate, zstd
+Rebuilding vendor from the installed partition
+Checking rebuilt vendor.img on read-only /dev/loop7
+Checking rebuilt vendor.img on read-only /dev/loop6
+Rebuilding vendor_dlkm from the installed partition
+Checking rebuilt vendor_dlkm.img on read-only /dev/loop7
+Checking rebuilt vendor_dlkm.img on read-only /dev/loop6
+Checking rebuilt AVB chain
+Skyward r20 image SHA-256 ff80e20a70eb8f44dc01c7963338156f19a13b2acd0461fde83f296fa5ab96d0
+Embedded Recovery key SHA-1 2597c218aae470a130f61162feaae70afd97f011
+Skyward sg.ko imports matched: {'rootless': 96, 'nova': 96}
+Validated rebuilt boot set, Skyward r20, and AVB descriptors: nova
+nova full reconstruction, Skyward r20 and AVB PASS

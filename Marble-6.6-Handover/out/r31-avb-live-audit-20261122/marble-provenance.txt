@@ -1,0 +1,32 @@
+[logical slot B]
+  Name: product_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly
+  Extents:
+  Name: system_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly
+  Extents:
+  Name: vendor_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly
+  Extents:
+  Name: vendor_dlkm_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly
+  Extents:
+[relevant ROM init scripts]
+/vendor/etc/init/hw/init.qcom.rc:1012:   mount debugfs debugfs /sys/kernel/debug
+[mi_ext, product, scratch and kernel fs mounts]
+44 43 254:0 / /mnt/vendor/mi_ext ro,relatime shared:8 - erofs /dev/block/dm-0 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+49 37 254:2 / /product ro,relatime shared:11 - erofs /dev/block/dm-2 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+69 41 0:11 / /sys/kernel/tracing rw,relatime shared:23 - tracefs tracefs rw,seclabel,gid=3012
+23475 38 0:6 / /dev/ynuqjbrg/ahdqdgii rw,relatime shared:77 - debugfs debugfs rw,seclabel,mode=755
+[trace support]
+CONFIG_BPF_SYSCALL=y
+CONFIG_KPROBES=y
+CONFIG_DEBUG_INFO_BTF=y
+CONFIG_TRACING=y
+CONFIG_KPROBE_EVENTS=y
+-rwxrwxrwx 1 root readtracefs 0 1970-01-01 08:00 /sys/kernel/tracing/kprobe_events
+/system/bin/bpftool

@@ -1,0 +1,11 @@
+{
+  "status": "HARD_AND_SOFT_GRAPH_PRECHECK_PASS",
+  "unresolved_generated_softdeps": [],
+  "early_softdeps_with_only_late_providers": [],
+  "early_unresolved_softdeps": [],
+  "all_generated_softdep_text": "# Soft dependencies extracted from modules themselves.\nsoftdep dwc3_msm pre: phy-generic phy-msm-snps-hs phy-msm-ssusb-qmp eud\nsoftdep ipam pre: arm_smmu\nsoftdep leds_qti_tri_led pre: pwm-qti-lpg\nsoftdep machine_dlkm pre: bt_fm_slim\nsoftdep msm_eva pre: msm-mmrm\nsoftdep msm_kgsl pre: arm_smmu nvmem_qfprom socinfo governor_msm_adreno_tz governor_gpubw_mon\nsoftdep msm_video pre: msm-mmrm\nsoftdep phy_msm_snps_eusb2 pre: repeater-i2c-eusb2\nsoftdep pinctrl_msm pre: qcom-pdc\nsoftdep q6_notifier_dlkm pre: qcom_q6v5_pas\nsoftdep qsee_ipc_irq_bridge pre: qcom_ipcc\nsoftdep sched_walt pre: socinfo\nsoftdep smem pre: qcom_hwspinlock\nsoftdep spcom pre: spss_utils\nsoftdep spss_utils pre: qcom_spss\n",
+  "hard_graph_nodes": 441,
+  "generic_hard_closure": 73,
+  "vendor_hard_closure": 287,
+  "early_hard_closure": 86
+}

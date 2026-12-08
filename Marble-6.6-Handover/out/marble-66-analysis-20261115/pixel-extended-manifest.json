@@ -1,0 +1,288 @@
+{
+  "version": 2,
+  "block_size": 4096,
+  "minor": 0,
+  "partitions": [
+    {
+      "name": "abl",
+      "size": 204800,
+      "sha256": "124db0463370455e5d17ba0a2089372b8971b889a87022dc0a8e664675349df6",
+      "operations": {
+        "8": 1
+      }
+    },
+    {
+      "name": "aop",
+      "size": 237568,
+      "sha256": "84cd3397bf0e86ba58e219e427a48d40e014cbe86bf421e01a9e87cfe987e7c6",
+      "operations": {
+        "8": 1
+      }
+    },
+    {
+      "name": "aop_config",
+      "size": 16384,
+      "sha256": "027ef5eff63090fe1e03f9928304da90708bd07345a02954b1b25dfef7fd8e90",
+      "operations": {
+        "8": 1
+      }
+    },
+    {
+      "name": "bluetooth",
+      "size": 2240512,
+      "sha256": "ce0ff848ed117269c4b34ad6c6ee57338bdfffcf3bb18951497f5eb0ee942897",
+      "operations": {
+        "8": 2
+      }
+    },
+    {
+      "name": "boot",
+      "size": 201326592,
+      "sha256": "2f54641187aa2bad94f38f775fcfbc3f7f7a25ff49e1cdd53601359697b00b36",
+      "operations": {
+        "8": 20,
+        "1": 76
+      }
+    },
+    {
+      "name": "cpucp",
+      "size": 159744,
+      "sha256": "21f28bd61f8b1920540793c9944b5582c2f787f9742e3731c74e418a6640f8dd",
+      "operations": {
+        "8": 1
+      }
+    },
+    {
+      "name": "devcfg",
+      "size": 57344,
+      "sha256": "7d938e925ae0898fb80a367af8c9c92cf9bb250c95ebaeb0ef7e43286c8b60c2",
+      "operations": {
+        "8": 1
+      }
+    },
+    {
+      "name": "dsp",
+      "size": 67108864,
+      "sha256": "e44091efa28d068b5620eac4679e3721f3b269372f28044472aad2bbc0d74cc6",
+      "operations": {
+        "1": 5,
+        "8": 27
+      }
+    },
+    {
+      "name": "dtbo",
+      "size": 25165824,
+      "sha256": "e9977153e917f5a81f63c72a14e91afdd503aa9a7ad81ecc02df6ac52d496f65",
+      "operations": {
+        "8": 2,
+        "1": 10
+      }
+    },
+    {
+      "name": "featenabler",
+      "size": 98304,
+      "sha256": "9b42c2e2bfb2189383384e113692744ec97cb238ab9c436a6acc5b72c128ea7f",
+      "operations": {
+        "8": 1
+      }
+    },
+    {
+      "name": "hyp",
+      "size": 1257472,
+      "sha256": "68c4585a2a8b6697df5c080503a72f3cdbf02b636595bebaad6d819d9e63fea4",
+      "operations": {
+        "8": 1
+      }
+    },
+    {
+      "name": "imagefv",
+      "size": 6299648,
+      "sha256": "3f7040bf7c6924df8a256bf5961729573e64cc645747abe14fc8032645075e29",
+      "operations": {
+        "8": 2,
+        "1": 2
+      }
+    },
+    {
+      "name": "keymaster",
+      "size": 372736,
+      "sha256": "d2ef8924cac97693e4169819a84c6450d3324cb69da0367aaab899ef9bbed524",
+      "operations": {
+        "8": 1
+      }
+    },
+    {
+      "name": "modem",
+      "size": 276025344,
+      "sha256": "3f1fb50297b910fe57628954de3ff626c9ea5bb4fd28b86b23287e87995d03d3",
+      "operations": {
+        "8": 124,
+        "0": 2,
+        "1": 6
+      }
+    },
+    {
+      "name": "odm",
+      "size": 2310144,
+      "sha256": "14cd219a4563fe988408ef5f134a6b62de19380ccad0b24bc015d3e69f68c160",
+      "operations": {
+        "8": 2
+      }
+    },
+    {
+      "name": "product",
+      "size": 2924335104,
+      "sha256": "0b30c1a9c88264555ad384b8b501c1ecdce163985a2aa0d3e8c914ea7518a41c",
+      "operations": {
+        "8": 1144,
+        "0": 93,
+        "1": 158
+      }
+    },
+    {
+      "name": "qupfw",
+      "size": 53248,
+      "sha256": "b5ea891ad352978155430f41e376abd84e1c394a0c1ffda1b1bb482a1fada29e",
+      "operations": {
+        "8": 1
+      }
+    },
+    {
+      "name": "recovery",
+      "size": 104857600,
+      "sha256": "e97b3fbe8d5e54ede157f1d363086372d941494d6c6f5ffa1baf2d95948d9889",
+      "operations": {
+        "8": 14,
+        "1": 36
+      }
+    },
+    {
+      "name": "shrm",
+      "size": 65536,
+      "sha256": "7cd2ee60fcf82a6d090d7e4c46b72505872c75ff0ba3f9f6e7d1e9b7311c1790",
+      "operations": {
+        "8": 1
+      }
+    },
+    {
+      "name": "system",
+      "size": 1119531008,
+      "sha256": "6d4cceb3c8f0c93be7db9ca3a11af8bb6712d0ea604198da5819899947222a7f",
+      "operations": {
+        "8": 503,
+        "0": 18,
+        "1": 13
+      }
+    },
+    {
+      "name": "system_dlkm",
+      "size": 11640832,
+      "sha256": "12e310f0bf82eee47d5fa51b0648d6a47fef652543dae0dfa63ee189fd1df344",
+      "operations": {
+        "8": 5,
+        "0": 1
+      }
+    },
+    {
+      "name": "system_ext",
+      "size": 533340160,
+      "sha256": "ae5e4d2f594e6109c54430f06bc85c40290a39bb8ec918bc4bad76c046be605e",
+      "operations": {
+        "8": 219,
+        "1": 24,
+        "0": 12
+      }
+    },
+    {
+      "name": "tz",
+      "size": 3911680,
+      "sha256": "72d8cbe0039e0cabe7974e7b74032ea2589b6daa30807d5a078b6000e5fd1502",
+      "operations": {
+        "8": 2
+      }
+    },
+    {
+      "name": "uefi",
+      "size": 2760704,
+      "sha256": "d0d44ba15b96191831ab196a72f7ab95b985502fffb5bb659a15bed7ed3b59ff",
+      "operations": {
+        "8": 2
+      }
+    },
+    {
+      "name": "uefisecapp",
+      "size": 176128,
+      "sha256": "105bf0a2dec26908a8f397f1af9338af9a311bb00fba7ab35e55e012ea56164a",
+      "operations": {
+        "8": 1
+      }
+    },
+    {
+      "name": "vbmeta",
+      "size": 8192,
+      "sha256": "74caf665ab689de9e0bf407619a4f5d9776dddaf7a950db0b27bd829d7e96f8b",
+      "operations": {
+        "8": 1
+      }
+    },
+    {
+      "name": "vbmeta_system",
+      "size": 4096,
+      "sha256": "1ae43f69d7f3cf8bef7af6a13474b8b42abad57b631f8c4180c1eb089efaffeb",
+      "operations": {
+        "8": 1
+      }
+    },
+    {
+      "name": "vendor",
+      "size": 2045607936,
+      "sha256": "75acdac7152a1f867744a1f09163d38b2ca99437d6babf50a92d9c79d19c6a24",
+      "operations": {
+        "8": 921,
+        "0": 20,
+        "1": 35
+      }
+    },
+    {
+      "name": "vendor_boot",
+      "size": 100663296,
+      "sha256": "257b0f0013d40840bca03ac109b7a9c7ae2a1ad82a1f73a67f57bbf63cccf463",
+      "operations": {
+        "8": 4,
+        "1": 44
+      }
+    },
+    {
+      "name": "vendor_dlkm",
+      "size": 71544832,
+      "sha256": "50cbc8bab5f3e6c09e8407700462579f5c3f270022db3bb25cd51be0042457fb",
+      "operations": {
+        "8": 35
+      }
+    },
+    {
+      "name": "xbl",
+      "size": 1093632,
+      "sha256": "35eae731737985b3a3f03183ecb04d4b8910f0a8b5b61f975b60fb0a1a4bde13",
+      "operations": {
+        "8": 1
+      }
+    },
+    {
+      "name": "xbl_config",
+      "size": 114688,
+      "sha256": "d90b22aaefb3704d680af42b50069e030f1f833fa8a9d04efa39c6046f8cb595",
+      "operations": {
+        "8": 1
+      }
+    },
+    {
+      "name": "xbl_ramdump",
+      "size": 872448,
+      "sha256": "3f7f29267b48bfd3cacd73b4021753f9cb98f4e4447ad78151a00d2fa6d50036",
+      "operations": {
+        "8": 1
+      }
+    }
+  ]
+}

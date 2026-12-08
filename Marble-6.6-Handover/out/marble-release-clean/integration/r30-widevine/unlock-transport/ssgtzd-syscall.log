@@ -1,0 +1,130 @@
+logd: SmcInvoke_MinkDescriptor|ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+|
+logd: SmcInvoke_TZCom|TZCom_getRootEnvObject ret=1
+|
+logd: ssgtzd|failed to get client env object, retrying
+|
+logd: SmcInvoke_MinkDescriptor|ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+|
+logd: SmcInvoke_TZCom|TZCom_getRootEnvObject ret=1
+|
+logd: ssgtzd|failed to get client env object, retrying
+|
+logd: SmcInvoke_MinkDescriptor|ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+|
+logd: SmcInvoke_TZCom|TZCom_getRootEnvObject ret=1
+|
+logd: ssgtzd|failed to get client env object, retrying
+|
+logd: SmcInvoke_MinkDescriptor|ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+|
+logd: SmcInvoke_TZCom|TZCom_getRootEnvObject ret=1
+|
+logd: ssgtzd|failed to get client env object, retrying
+|
+logd: SmcInvoke_MinkDescriptor|ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+|
+logd: SmcInvoke_TZCom|TZCom_getRootEnvObject ret=1
+|
+logd: ssgtzd|failed to get client env object, retrying
+|
+before ELF SHA-256 7a28dbe141b4259047252b913b0922f3a9d5b27762f4e4d104dcb0b16a26f16a
+167120 openat(-100,"/vendor/lib64/libminkdescriptor.so",O_RDONLY|O_CLOEXEC) = 5
+167120 openat(-100,"/dev/smcinvoke",O_RDWR) = 3
+167120 ioctl(3,0xc0049803,0xb200f6f0) = -1 errno=25 (Inappropriate ioctl for device)
+167120 openat(-100,"/dev/smcinvoke",O_RDWR) = 5
+167120 ioctl(5,0xc0049803,0xb200f6f0) = -1 errno=25 (Inappropriate ioctl for device)
+167120 openat(-100,"/dev/smcinvoke",O_RDWR) = 6
+167120 ioctl(6,0xc0049803,0xb200f6f0) = -1 errno=25 (Inappropriate ioctl for device)
+167120 openat(-100,"/dev/smcinvoke",O_RDWR) = 7
+167120 ioctl(7,0xc0049803,0xb200f6f0) = -1 errno=25 (Inappropriate ioctl for device)
+167120 openat(-100,"/dev/smcinvoke",O_RDWR) = 8
+167120 ioctl(8,0xc0049803,0xb200f6f0) = -1 errno=25 (Inappropriate ioctl for device)
+before emitted SERVER_REQ: 0xc0049803
+logd: SmcInvoke_MinkDescriptor|ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+|
+logd: SmcInvoke_TZCom|TZCom_getRootEnvObject ret=1
+|
+logd: ssgtzd|failed to get client env object, retrying
+|
+logd: SmcInvoke_MinkDescriptor|ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+|
+logd: SmcInvoke_TZCom|TZCom_getRootEnvObject ret=1
+|
+logd: ssgtzd|failed to get client env object, retrying
+|
+logd: SmcInvoke_MinkDescriptor|ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+|
+logd: SmcInvoke_TZCom|TZCom_getRootEnvObject ret=1
+|
+logd: ssgtzd|failed to get client env object, retrying
+|
+logd: SmcInvoke_MinkDescriptor|ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+|
+logd: SmcInvoke_TZCom|TZCom_getRootEnvObject ret=1
+|
+logd: ssgtzd|failed to get client env object, retrying
+|
+logd: SmcInvoke_MinkDescriptor|ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+|
+logd: SmcInvoke_TZCom|TZCom_getRootEnvObject ret=1
+|
+logd: ssgtzd|failed to get client env object, retrying
+|
+after ELF SHA-256 2ee326302452b74663287b92fcdf2f93339e95a8eabf7b1ae1b41897a87c59bf
+167166 openat(-100,"/vendor/lib64/libmink_marble_66.so",O_RDONLY|O_CLOEXEC) = 5
+167166 openat(-100,"/vendor/lib64/libminkdescriptor.so",O_RDONLY|O_CLOEXEC) = 3
+167166 openat(-100,"/dev/smcinvoke",O_RDWR) = 3
+167166 ioctl(3,0xc0049803,0x5780f6f0) = -1 errno=25 (Inappropriate ioctl for device)
+167166 openat(-100,"/dev/smcinvoke",O_RDWR) = 5
+167166 ioctl(5,0xc0049803,0x5780f6f0) = -1 errno=25 (Inappropriate ioctl for device)
+167166 openat(-100,"/dev/smcinvoke",O_RDWR) = 6
+167166 ioctl(6,0xc0049803,0x5780f6f0) = -1 errno=25 (Inappropriate ioctl for device)
+167166 openat(-100,"/dev/smcinvoke",O_RDWR) = 7
+167166 ioctl(7,0xc0049803,0x5780f6f0) = -1 errno=25 (Inappropriate ioctl for device)
+167166 openat(-100,"/dev/smcinvoke",O_RDWR) = 8
+167166 ioctl(8,0xc0049803,0x5780f6f0) = -1 errno=25 (Inappropriate ioctl for device)
+after emitted SERVER_REQ: 0xc0049803
+logd: SmcInvoke_MinkDescriptor|ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+|
+logd: SmcInvoke_TZCom|TZCom_getRootEnvObject ret=1
+|
+logd: ssgtzd|failed to get client env object, retrying
+|
+logd: SmcInvoke_MinkDescriptor|ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+|
+logd: SmcInvoke_TZCom|TZCom_getRootEnvObject ret=1
+|
+logd: ssgtzd|failed to get client env object, retrying
+|
+logd: SmcInvoke_MinkDescriptor|ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+|
+logd: SmcInvoke_TZCom|TZCom_getRootEnvObject ret=1
+|
+logd: ssgtzd|failed to get client env object, retrying
+|
+logd: SmcInvoke_MinkDescriptor|ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+|
+logd: SmcInvoke_TZCom|TZCom_getRootEnvObject ret=1
+|
+logd: ssgtzd|failed to get client env object, retrying
+|
+logd: SmcInvoke_MinkDescriptor|ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+|
+logd: SmcInvoke_TZCom|TZCom_getRootEnvObject ret=1
+|
+logd: ssgtzd|failed to get client env object, retrying
+|
+fixed ELF SHA-256 5a3e90269f172d20f5cb5ecaf6b9cda19828087f2f1f200e723cd6ac336c002a
+167211 openat(-100,"/vendor/lib64/libmink_marble_66.so",O_RDONLY|O_CLOEXEC) = 5
+167211 openat(-100,"/dev/smcinvoke",O_RDWR) = 3
+167211 ioctl(3,0xc0109803,0xc3c57708) = -1 errno=25 (Inappropriate ioctl for device)
+167211 openat(-100,"/dev/smcinvoke",O_RDWR) = 5
+167211 ioctl(5,0xc0109803,0xc3c57708) = -1 errno=25 (Inappropriate ioctl for device)
+167211 openat(-100,"/dev/smcinvoke",O_RDWR) = 6
+167211 ioctl(6,0xc0109803,0xc3c57708) = -1 errno=25 (Inappropriate ioctl for device)
+167211 openat(-100,"/dev/smcinvoke",O_RDWR) = 7
+167211 ioctl(7,0xc0109803,0xc3c57708) = -1 errno=25 (Inappropriate ioctl for device)
+167211 openat(-100,"/dev/smcinvoke",O_RDWR) = 8
+167211 ioctl(8,0xc0109803,0xc3c57708) = -1 errno=25 (Inappropriate ioctl for device)
+fixed emitted SERVER_REQ: 0xc0109803

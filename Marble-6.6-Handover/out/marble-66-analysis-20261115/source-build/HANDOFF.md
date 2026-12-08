@@ -1,0 +1,49 @@
+# Source/build handoff
+
+## Current downloads (DO NOT duplicate/cancel)
+- Kernel exact commit `225ffe72c6f3d2a285bb682b33157d9b85daf52b`: the codeload transfer exited with `curl: (92) HTTP/2 stream ... CANCEL` at 118,735,573 bytes; gzip EOF failure evidence is retained only. An earlier Windows `source-kernel` smart-HTTP fetch was stopped after GitHub rejected explicit blob OIDs due commit negotiation. Parent recovered 39,873 exact Git-verified blobs into `<WSL_HOME>/marble66-object-cache/kernel.git`; I fetched the remaining objects using noop negotiation and four disjoint 256-object packs (`--stdin`, `--no-write-fetch-head`, no auto-maintenance). Final report `kernel-chunks/kernel-noop-fetch.json` passes 78,014/78,014 unique blobs with zero missing. Exact detached Linux checkout is `<WSL_HOME>/marble66-build-sources-20261115/sm8450`; `kernel-linux-checkout-verification.json` confirms all 78,455 blob paths, 69 symlinks, 1,386,372,142 bytes, zero missing/type/mode/hash/extra errors, and clean Git status. This tree is ready for the build agent. The old Windows `source-kernel` partial checkout remains dirty/incomplete and was not used.
+- Android Clang r510928 exact commit `921f6da692b1ffc96a0daa7e741373f0089d40b0`: the Gitiles archive stopped at 104,809,325 bytes and is incomplete; Range is unsupported. Read-only verification found 99 complete members/79 unique blobs matching pinned Git blob SHA/mode (303,966,160 uncompressed bytes), stopping inside `bin/clang-scan-deps`; see `clang-segments/partial-archive-member-audit.json`. The exact 12 previously missing verified blobs were imported into the metadata clone, 223,749,074 bytes; recovery report `clang-segments/partial-archive-recovery.json` says 80/7,492 unique objects present, 7,412 still missing, whole source incomplete, refs/worktree unchanged. Old full worker PID `1062364` and its in-flight fetch were stopped after checking 12 of its 16 OIDs were already imported, preventing ~224MB duplicate transfer. Current priority worker PID `1073055` uses the exact commit and a path list for compiler/linker utilities, resource headers, and top-level shared libs, excluding its prior in-flight OIDs; report/log `clang-segments/priority-tools-fetch.json` and `.jsonl`. It had verified 3 target objects at last check; no complete compiler/toolchain claim yet. The updated generic fetcher uses noop negotiation, `--stdin`, no FETCH_HEAD/auto-maintenance, all-object presence enumeration, and supports four disjoint packs. The active priority worker predates no full-source restart; any restart must use the updated fetcher and recomputed missing set.
+- A separate official Gitiles `libexec` segment at the same Clang commit passed all 6 blob and mode checks (`clang-segments/libexec-verification.json`); this does not constitute a complete toolchain.
+- Parent owns the Xiaomi modules archive; coordinate its current status directly. The prior session ID is historical and must not be assumed active.
+- Prior bounded WSL restore attempt (session 6139) is historical; check current `source-kernel` worktree state before relying on it.
+
+## Verified artifacts
+- `devicetrees-5d1f519-lf.tar.gz` verified all7281 blob contents and Git modes at commit5d1f51925eacddb7425daa2b87f2724ae6abb473; `devicetrees-verification.json` PASS.
+- Official AOSP `lpmake` and its nine shared-library dependencies are complete at fixed `kernel/prebuilts/build-tools` commit `c2c3319b5293bab98e2367a27e993773e698f886`; raw Git blob IDs match, `ldd` has no unresolved libraries, and `lpmake --help` passes. See `lpmake-libs/verification.json`.
+- Xiaomi modules archive `R/modules-65014260.tar.gz` is complete at commit `65014260f19ab34922f2a3a2069a90fc0191bf95`; `verify_pinned_archive.py` passed all 9,168 blobs and modes with zero missing entries. See `modules-archive-verification.json`.
+- Parent extracted and reverified modules (9,168 blobs/modes) and devicetrees (7,281 blobs/modes) under `<WSL_HOME>/marble66-build-sources-20261115/{modules,devicetrees}`. Combined verification is recorded in `linux-extraction-verification.json`; the modules `.clang-format` symlink to `../sm8450/.clang-format` is valid.
+- `clang-segments/libexec.tar.gz` matches all six blobs and modes from Clang commit `921f6da692b1ffc96a0daa7e741373f0089d40b0`; verification report PASS. This is only one subtree.
+- `verify_pinned_archive.py` compares tar members to local Git ls-tree including content SHA1/modes. Negative truncated archive test detects EOF and missing members. Do not print full result on failing huge archive.
+- Windows git archive default autocrlf produced incorrect CRLF bytes; LF fixture generated using git -c core.autocrlf=false archive.
+- `verify_touch_module.py` WSL checker compares29 import CRCs, vermagic/name/deps, CFI presence and flags new imports. Baseline self-check PASS. Necessary static checks only, not runtime/KMI proof.
+- `build-dependencies.json` pins known dependencies and remaining build gates.
+- `xiaomi-touch-import-crcs.txt`, modinfo and symbols contain donor module evidence.
+
+## Facts / limits
+- Exact kernel HEAD225ffe72c6f3d2a285bb682b33157d9b85daf52b. Partial Git source-kernel metadata5202objects~2.6MB; no complete checkout.
+- Pinned build.config.constants confirms CLANG_VERSION=r510928. Official AndroidVersion.txt at android15-release confirms18.0.0. Ref resolved official commit921f6da692b1ffc96a0daa7e741373f0089d40b0 saved clang-android15-ref.json.
+- Local WSL only Clang21, no bazel, not correct compiler. make/pahole/readelf/modprobe exist.
+- Codeload ignores Range (HTTP200 chunked), saved codeload-range-headers.txt; cannot parallelize/restart byte ranges safely. Proxy127.0.0.1:7890 same low speed.
+- Existing kernel-proxy archive and codeload-range-probe files are intentional incomplete probes, NEVER build inputs.
+- Exact donor config pixel/kernel-config.txt has MODVERSIONS, CFI, SHADOW_CALL_STACK, MODULE_SIG_PROTECT; no SIG_FORCE. Need matching generated headers + Module.symvers including panel_event_notifier export CRCs. Vermagic-only insufficient.
+- HAL agent created integration/hal-audit/touch-legacy-compat.patch; actual-function host harness PASS but NO rebuilt kernel module yet.
+- Touch Makefile: obj-$(CONFIG_TOUCHSCREEN_XIAOMI_TOUCHFEATURE) += xiaomi_touch.o . Kconfig tristate depends DRM, INPUT_TOUCHSCREEN, OF.
+
+## Next
+1. Let the two bounded Git smart-HTTP transfers finish without duplicate transfer. Generate local pinned archives from their verified Git objects; run `verify_pinned_archive.py` for the kernel and the Clang subtree verifier before extraction.
+2. Extract source on Linux filesystem preserving symlinks/case/modes. Patch isolated copy with HAL patch.
+3. Generate exact donor config headers, build with matching Clang and correct localversion; compare effective configs.
+4. Build kernel/modules to obtain correct symvers/CFI ABI; validate rebuilt touch module then hand to offline_integration. No device writes.
+
+## Actual build update — 2026-11-16 (supersedes historical download status)
+
+- Frozen verified build manifest: `ACTUAL-BUILD-FROZEN.json`.
+- Linux build root `<WSL_HOME>/marble66-root-build-20261116`; source `sm8450`, generated outputs `build`, newly signed delivery `staged-441/lib/modules/6.6.144-4k-g225ffe72c6f3-dirty`.
+- Real main Image/vmlinux/Module.symvers were compiled with exact Android Clang r510928 / LLVM18. The necessary verified tool subset is `<WSL_HOME>/marble66-toolchain-r510928`; this does not assert the whole upstream toolchain tree was downloaded.
+- `build/Image.SukiSU-SuSFS-KPM` is KPM postprocessing of the new Image, not donor Image. `build/root-feature-gate.json` was finally rerun and frozen. Actual SukiSU, SuSFS, KPM bridge and preinit symbols/config/logs passed; raw and patched Image both retain the compiled X509 exactly once.
+- Exactly441 newly built modules passed real ELF names, generated-release vermagic, all import CRCs, strong-import closure restricted to vmlinux or the441 delivered providers, actual ARM64 KCFI prefixes, and CMS `-nointern` verification against the candidate certificate compiled into vmlinux.439 have KCFI function metadata; heap_mem_ext_v01/qcom_pdr_msg are strictly data-only (no defined functions or nonzero executable bytes). The CFI checker has one positive function fixture and three rejected negative fixtures plus a positive data-only case.
+- Frozen stage files are read-only. No stage changes after acceptance. Signing private key remains local and was not exported. Rejected intermediate stages/logs remain distinct for audit.
+- `actual-source-diff-audit.json` checked all9168 module source paths: zero missing, nine deliberate source/config changes; `actual-external-source.patch` records all. SukiSU copied sources differ from the pinned source only in the deterministic offline Makefile version metadata. `actual-kernel-tracked-source.patch`, root integration installer/pins, source lock and effective config reports record main-source changes.
+- Actual native build plan `actual-native-module-plan.json` includes reviewed target selections/dependencies from fixed waipio DDK definitions: GSI/IPAM/IPANET, rmnet_mem before core, CDSP/RMNET_CTL, proper QCA6490 module identity, exact codec and Goodix/QTS selection. No protection/KMI trimming was disabled. Explicit441 import API list supplements pinned qcom public list; `required-441-api-whitelist.json` is the provenance.
+- Initial frozen stage does not include the proposed NFC smcinvoke dual-ABI patch. Any accepted future patch requires a new stage and all gates again.
+- Independent image/provider/loader metadata gate and image assembly are handed to the hardware integration agent. Device boot, stock Data decryption, HAL operation, hiding and root/KPM runtime remain unvalidated. No phone commands or writes were used for this build.

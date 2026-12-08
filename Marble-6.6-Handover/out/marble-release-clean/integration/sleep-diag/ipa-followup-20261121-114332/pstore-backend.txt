@@ -1,0 +1,36 @@
+=== crash backend ===
+pstore /sys/fs/pstore pstore rw,seclabel,nosuid,nodev,noexec,relatime 0 0
+/sys/bus/platform/drivers/ramoops/a7000000.ramoops
+/sys/bus/platform/drivers/ramoops/bind
+/sys/bus/platform/drivers/ramoops/uevent
+/sys/bus/platform/drivers/ramoops/unbind
+/sys/firmware/devicetree/base/reserved-memory/ramoops@0xa7000000
+/sys/firmware/devicetree/base/reserved-memory/ramoops_region
+Drop box contents: 202 entries
+Max entries: 1000
+Low priority rate limit period: 2000 ms
+Low priority tags: {data_app_wtf, keymaster, system_server_wtf, system_app_strictmode, system_app_wtf, system_server_strictmode, data_app_strictmode, netstats}
+Searching for: SYSTEM_LAST_KMSG
+
+(No entries found.)
+=== selected suspend events ===
+[37580.622332] PM: suspend entry (s2idle)
+[37581.003058] PM: suspend exit
+[37879.544934] PM: suspend entry (s2idle)
+[37879.750314] PM: suspend exit
+[37939.869268] PM: suspend entry (s2idle)
+[37940.267614] PM: suspend exit
+[38000.270902] PM: suspend entry (s2idle)
+[38000.640056] PM: suspend exit
+[38060.643833] PM: suspend entry (s2idle)
+[38061.048487] PM: suspend exit
+[38121.051753] PM: suspend entry (s2idle)
+[38121.071181] PM: suspend exit
+[38181.182486] PM: suspend entry (s2idle)
+[38181.566038] PM: suspend exit
+[38241.572886] PM: suspend entry (s2idle)
+[38241.923755] PM: suspend exit
+[38302.142169] PM: suspend entry (s2idle)
+[38302.525460] PM: suspend exit
+[38362.808120] PM: suspend entry (s2idle)
+[38363.160553] PM: suspend exit

@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "mount": "read-only EROFS actual v7 vendor_dlkm image",
+  "before_count": 79,
+  "after_count": 73,
+  "removed_blocklisted_gki": [
+    "kheaders",
+    "ptp_kvm",
+    "vmw_vsock_virtio_transport",
+    "can_raw",
+    "can_bcm",
+    "can_gw"
+  ],
+  "exact_original_byte_filter_and_order_match": true,
+  "only_changed_entry": [
+    "lib/modules/modules.load.gki"
+  ],
+  "changed_entry_metadata_unchanged": true,
+  "all_441_signed_ko_bytes_and_metadata_unchanged": true,
+  "all_other_paths_content_mode_owner_mtime_link_xattr_unchanged": true,
+  "modules_blocklist_alias_dep_softdep_and_vendor_modules_load_unchanged": true,
+  "file_entries_compared": 450
+}

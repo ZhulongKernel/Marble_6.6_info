@@ -1,0 +1,233 @@
+{
+  "inputs": {
+    "os3": {
+      "boot_cmdline": "",
+      "boot_ramdisk": "9cce5e72d95d18a7947697b41b34cee1bde57dd93a22152e70146126f2053ac6",
+      "boot_entries": {
+        "debug_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dev": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/debug_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/dev": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/metadata": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/mnt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/proc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/second_stage_resources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/sys": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "init": "a4400f3de64c620d542425c57767a679d73f12b7b6b6111529fe5926fe6d7120",
+        "metadata": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mnt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "proc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "second_stage_resources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sys": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system/etc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system/etc/ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system/etc/ramdisk/build.prop": "9d2dba6e6e85e09d8d6d2c11c2e9fc24f9b94f31937cd12734f29c3e3713a290"
+      },
+      "vendor_cmdline": "video=vfb:640x400,bpp=32,memsize=3072000 disable_dma32=on swinfo.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user mtdoops.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user bootconfig",
+      "vendor_config": [
+        "androidboot.hardware=qcom"
+      ],
+      "vendor_non_modules": {
+        "avb": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "avb/q-gsi.avbpubkey": "07b37325316fd483765d474aafcaca908b4de4773e16ed87aed415c15f71fb98",
+        "avb/r-gsi.avbpubkey": "4706b8d2ffd46c5759d9431b8bf95f5c0544f4f6c87bbe35ff591325eb1783f5",
+        "avb/s-gsi.avbpubkey": "ec60e13d92331e2c2d5d1372a5d7f2131861dc602815fd87c0637d14790b4538",
+        "first_stage_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/fstab.qcom": "c19019a181e72c4f773d5f3db29df03a2a153c85f15ac2487e97b76c02ace372",
+        "lib": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lib/modules": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "vendor_dtb": "4f61675722e69c5b1e01533db80da73fb64c6461552f22065e808db590df2093",
+      "vendor_fstab_data": {
+        "first_stage_ramdisk/fstab.qcom": [
+          "/dev/block/by-name/metadata /metadata ext4 noatime,nosuid,nodev,discard wait,check,formattable,first_stage_mount",
+          "/dev/block/bootdevice/by-name/userdata /data f2fs noatime,nosuid,nodev,discard,reserve_root=32768,resgid=1065,fsync_mode=nobarrier,inlinecrypt,gc_merge,compress_mode=user,compress_cache,age_extent_cache,atgc latemount,wait,check,formattable,fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0,keydirectory=/metadata/vold/metadata_encryption,metadata_encryption=aes-256-xts:wrappedkey_v0,quota,reservedsize=128M,sysfs_path=/sys/devices/platform/soc/1d84000.ufshc,checkpoint=fs"
+        ]
+      }
+    },
+    "os2": {
+      "boot_cmdline": "",
+      "boot_ramdisk": "b0d0e49688dd75c639f556265150a39f363f8fae1f98187672348cc37b353ddc",
+      "boot_entries": {
+        "debug_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dev": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/debug_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/dev": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/metadata": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/mnt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/proc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/second_stage_resources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/sys": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "init": "a4400f3de64c620d542425c57767a679d73f12b7b6b6111529fe5926fe6d7120",
+        "metadata": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mnt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "proc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "second_stage_resources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sys": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system/etc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system/etc/ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system/etc/ramdisk/build.prop": "8848201b08a289afc36674abd598472c5e2c694ad4e03d4025dc0c55dd25ec40"
+      },
+      "vendor_cmdline": "video=vfb:640x400,bpp=32,memsize=3072000 disable_dma32=on swinfo.fingerprint=marble:12/OS2.0.215.0.VMRCNXM:user mtdoops.fingerprint=marble:12/OS2.0.215.0.VMRCNXM:user bootconfig",
+      "vendor_config": [
+        "androidboot.hardware=qcom"
+      ],
+      "vendor_non_modules": {
+        "avb": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "avb/q-gsi.avbpubkey": "07b37325316fd483765d474aafcaca908b4de4773e16ed87aed415c15f71fb98",
+        "avb/r-gsi.avbpubkey": "4706b8d2ffd46c5759d9431b8bf95f5c0544f4f6c87bbe35ff591325eb1783f5",
+        "avb/s-gsi.avbpubkey": "ec60e13d92331e2c2d5d1372a5d7f2131861dc602815fd87c0637d14790b4538",
+        "first_stage_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/fstab.qcom": "c19019a181e72c4f773d5f3db29df03a2a153c85f15ac2487e97b76c02ace372",
+        "lib": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lib/modules": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "vendor_dtb": "55bcf7336fbb81440fb25be9e51197f5d15f0b3dbb4f492cd5f7b2a3c3675383",
+      "vendor_fstab_data": {
+        "first_stage_ramdisk/fstab.qcom": [
+          "/dev/block/by-name/metadata /metadata ext4 noatime,nosuid,nodev,discard wait,check,formattable,first_stage_mount",
+          "/dev/block/bootdevice/by-name/userdata /data f2fs noatime,nosuid,nodev,discard,reserve_root=32768,resgid=1065,fsync_mode=nobarrier,inlinecrypt,gc_merge,compress_mode=user,compress_cache,age_extent_cache,atgc latemount,wait,check,formattable,fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0,keydirectory=/metadata/vold/metadata_encryption,metadata_encryption=aes-256-xts:wrappedkey_v0,quota,reservedsize=128M,sysfs_path=/sys/devices/platform/soc/1d84000.ufshc,checkpoint=fs"
+        ]
+      }
+    },
+    "hypert_clean": {
+      "boot_cmdline": "",
+      "boot_ramdisk": "9cce5e72d95d18a7947697b41b34cee1bde57dd93a22152e70146126f2053ac6",
+      "boot_entries": {
+        "debug_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dev": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/debug_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/dev": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/metadata": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/mnt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/proc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/second_stage_resources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/sys": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "init": "a4400f3de64c620d542425c57767a679d73f12b7b6b6111529fe5926fe6d7120",
+        "metadata": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mnt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "proc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "second_stage_resources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sys": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system/etc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system/etc/ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system/etc/ramdisk/build.prop": "9d2dba6e6e85e09d8d6d2c11c2e9fc24f9b94f31937cd12734f29c3e3713a290"
+      },
+      "vendor_cmdline": "video=vfb:640x400,bpp=32,memsize=3072000 disable_dma32=on swinfo.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user mtdoops.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user bootconfig",
+      "vendor_config": [
+        "androidboot.hardware=qcom"
+      ],
+      "vendor_non_modules": {
+        "avb": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "avb/q-gsi.avbpubkey": "07b37325316fd483765d474aafcaca908b4de4773e16ed87aed415c15f71fb98",
+        "avb/r-gsi.avbpubkey": "4706b8d2ffd46c5759d9431b8bf95f5c0544f4f6c87bbe35ff591325eb1783f5",
+        "avb/s-gsi.avbpubkey": "ec60e13d92331e2c2d5d1372a5d7f2131861dc602815fd87c0637d14790b4538",
+        "first_stage_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/fstab.qcom": "c19019a181e72c4f773d5f3db29df03a2a153c85f15ac2487e97b76c02ace372",
+        "lib": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lib/modules": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "vendor_dtb": "4f61675722e69c5b1e01533db80da73fb64c6461552f22065e808db590df2093",
+      "vendor_fstab_data": {
+        "first_stage_ramdisk/fstab.qcom": [
+          "/dev/block/by-name/metadata /metadata ext4 noatime,nosuid,nodev,discard wait,check,formattable,first_stage_mount",
+          "/dev/block/bootdevice/by-name/userdata /data f2fs noatime,nosuid,nodev,discard,reserve_root=32768,resgid=1065,fsync_mode=nobarrier,inlinecrypt,gc_merge,compress_mode=user,compress_cache,age_extent_cache,atgc latemount,wait,check,formattable,fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0,keydirectory=/metadata/vold/metadata_encryption,metadata_encryption=aes-256-xts:wrappedkey_v0,quota,reservedsize=128M,sysfs_path=/sys/devices/platform/soc/1d84000.ufshc,checkpoint=fs"
+        ]
+      }
+    },
+    "hypert_mixed": {
+      "boot_cmdline": "",
+      "boot_ramdisk": "9cce5e72d95d18a7947697b41b34cee1bde57dd93a22152e70146126f2053ac6",
+      "boot_entries": {
+        "debug_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dev": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/debug_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/dev": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/metadata": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/mnt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/proc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/second_stage_resources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/sys": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "init": "a4400f3de64c620d542425c57767a679d73f12b7b6b6111529fe5926fe6d7120",
+        "metadata": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "mnt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "proc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "second_stage_resources": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sys": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system/etc": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system/etc/ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "system/etc/ramdisk/build.prop": "9d2dba6e6e85e09d8d6d2c11c2e9fc24f9b94f31937cd12734f29c3e3713a290"
+      },
+      "vendor_cmdline": "video=vfb:640x400,bpp=32,memsize=3072000 disable_dma32=on swinfo.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user mtdoops.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user bootconfig",
+      "vendor_config": [
+        "androidboot.hardware=qcom"
+      ],
+      "vendor_non_modules": {
+        "avb": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "avb/q-gsi.avbpubkey": "07b37325316fd483765d474aafcaca908b4de4773e16ed87aed415c15f71fb98",
+        "avb/r-gsi.avbpubkey": "4706b8d2ffd46c5759d9431b8bf95f5c0544f4f6c87bbe35ff591325eb1783f5",
+        "avb/s-gsi.avbpubkey": "ec60e13d92331e2c2d5d1372a5d7f2131861dc602815fd87c0637d14790b4538",
+        "first_stage_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "first_stage_ramdisk/fstab.qcom": "c19019a181e72c4f773d5f3db29df03a2a153c85f15ac2487e97b76c02ace372",
+        "lib": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "lib/modules": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "vendor_dtb": "f998a19cd58f06b41baf073aae25359562d0fd0d86f5215df4508fe3d63c04cf",
+      "vendor_fstab_data": {
+        "first_stage_ramdisk/fstab.qcom": [
+          "/dev/block/by-name/metadata /metadata ext4 noatime,nosuid,nodev,discard wait,check,formattable,first_stage_mount",
+          "/dev/block/bootdevice/by-name/userdata /data f2fs noatime,nosuid,nodev,discard,reserve_root=32768,resgid=1065,fsync_mode=nobarrier,inlinecrypt,gc_merge,compress_mode=user,compress_cache,age_extent_cache,atgc latemount,wait,check,formattable,fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0,keydirectory=/metadata/vold/metadata_encryption,metadata_encryption=aes-256-xts:wrappedkey_v0,quota,reservedsize=128M,sysfs_path=/sys/devices/platform/soc/1d84000.ufshc,checkpoint=fs"
+        ]
+      }
+    }
+  },
+  "differences_from_os3": {
+    "os3": {
+      "boot_entries": [],
+      "vendor_non_modules": [],
+      "boot_cmdline_matches": true,
+      "vendor_cmdline_matches": true,
+      "vendor_fstab_matches": true
+    },
+    "os2": {
+      "boot_entries": [
+        "system/etc/ramdisk/build.prop"
+      ],
+      "vendor_non_modules": [],
+      "boot_cmdline_matches": true,
+      "vendor_cmdline_matches": false,
+      "vendor_fstab_matches": true
+    },
+    "hypert_clean": {
+      "boot_entries": [],
+      "vendor_non_modules": [],
+      "boot_cmdline_matches": true,
+      "vendor_cmdline_matches": true,
+      "vendor_fstab_matches": true
+    },
+    "hypert_mixed": {
+      "boot_entries": [],
+      "vendor_non_modules": [],
+      "boot_cmdline_matches": true,
+      "vendor_cmdline_matches": true,
+      "vendor_fstab_matches": true
+    }
+  },
+  "storage_module_changes_r20_to_r25": {
+    "qcom_ice.ko": [],
+    "tmecom-intf.ko": [],
+    "ufs-qcom.ko": [],
+    "ufshcd-crypto-qti.ko": [],
+    "qcom-scm.ko": [],
+    "qseecom_dlkm.ko": [],
+    "smcinvoke_dlkm.ko": []
+  }
+}

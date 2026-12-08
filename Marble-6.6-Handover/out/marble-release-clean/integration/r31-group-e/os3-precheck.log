@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r31-group-e/verify-release.py", line 163, in <module>
+    run_matrix(args.mode, args.output or HERE / args.mode)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r31-group-e/verify-release.py", line 145, in run_matrix
+    verify(argparse.Namespace(
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^
+        base=ANALYSIS, package=OUT, output=output, scratch=Path("/var/tmp"),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        overwrite_from=BASE if mode == "hypert" else None,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ))
+    ^^
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-standby-sixzone/cardzip/verify_candidate.py", line 292, in verify
+    check_fixes(base, stock["vendor"], images, package)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r31-group-e/verify-release.py", line 125, in check_staged
+    assert "liboemcrypto.so" in entries and "libwidevine_ta_port.so" not in entries
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

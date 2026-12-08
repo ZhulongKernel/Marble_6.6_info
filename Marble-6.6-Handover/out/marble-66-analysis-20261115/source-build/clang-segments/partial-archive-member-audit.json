@@ -1,0 +1,512 @@
+{
+  "summary": {
+    "commit": "921f6da692b1ffc96a0daa7e741373f0089d40b0",
+    "archive": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/source-build/clang-r510928-921f6da.download",
+    "expected_tree_entries": 7906,
+    "verified_complete_members": 99,
+    "verified_unique_blobs": 79,
+    "verified_uncompressed_bytes": 303966160,
+    "mismatches_or_unexpected_first20": [],
+    "mismatch_count": 0,
+    "stop_reason": "incomplete:bin/clang-scan-deps:ReadError",
+    "whole_archive_complete": false,
+    "whole_archive_verification": "NOT PASSED; this audit only identifies complete member contents matching pinned Git blobs and modes"
+  },
+  "verified_members": [
+    {
+      "path": "AndroidVersion.txt",
+      "mode": "100644",
+      "oid": "171fdf234e6146752d28521e0bfa6998d9dd360c"
+    },
+    {
+      "path": "BUILD.bazel",
+      "mode": "100644",
+      "oid": "06e7548ab01e44ec54c71cd66833bf7ee4ce66f4"
+    },
+    {
+      "path": "BUILD_INFO",
+      "mode": "100644",
+      "oid": "d6fbf71e7adb06145fb6797e9fbdd8a390415772"
+    },
+    {
+      "path": "MODULE_LICENSE_APACHE2",
+      "mode": "100644",
+      "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "MODULE_LICENSE_BSD_LIKE",
+      "mode": "100644",
+      "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "MODULE_LICENSE_MIT",
+      "mode": "100644",
+      "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "NOTICE",
+      "mode": "100644",
+      "oid": "b051002f8a69f553700ee907ccd3c56d9a2c6c8e"
+    },
+    {
+      "path": "android_libc++/ndk/aarch64/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "32dba9d1b9a026315473b6cac8282cfe6a6504e5"
+    },
+    {
+      "path": "android_libc++/ndk/aarch64/lib/libc++_shared.so",
+      "mode": "100755",
+      "oid": "efcfef92c4356ffb1ee8339a4fd504d3c46901cb"
+    },
+    {
+      "path": "android_libc++/ndk/aarch64/lib/libc++_static.a",
+      "mode": "100644",
+      "oid": "9c9b4dad5825c7e13ef0634408b5c87315dcc254"
+    },
+    {
+      "path": "android_libc++/ndk/aarch64/lib/libc++abi.a",
+      "mode": "100644",
+      "oid": "a61dd4536061764b795477ac1be7b5eac3ab1d33"
+    },
+    {
+      "path": "android_libc++/ndk/aarch64/lib/libc++experimental.a",
+      "mode": "100644",
+      "oid": "f6145aa5f0ea0858a09a698fb90fac87fb45535b"
+    },
+    {
+      "path": "android_libc++/ndk/arm/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "32dba9d1b9a026315473b6cac8282cfe6a6504e5"
+    },
+    {
+      "path": "android_libc++/ndk/arm/lib/libc++_shared.so",
+      "mode": "100755",
+      "oid": "e1fddbedc888769c60135260f9f0eee647ab1a1f"
+    },
+    {
+      "path": "android_libc++/ndk/arm/lib/libc++_static.a",
+      "mode": "100644",
+      "oid": "1faca15a8728e28a54d99dcc530a57ded35dadc6"
+    },
+    {
+      "path": "android_libc++/ndk/arm/lib/libc++abi.a",
+      "mode": "100644",
+      "oid": "6ca1f2dce45bf93fd30a71d92030e2ebf2d1049d"
+    },
+    {
+      "path": "android_libc++/ndk/arm/lib/libc++experimental.a",
+      "mode": "100644",
+      "oid": "49dec323cb537038d7138283783583f1879b3eaf"
+    },
+    {
+      "path": "android_libc++/ndk/i386/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "32dba9d1b9a026315473b6cac8282cfe6a6504e5"
+    },
+    {
+      "path": "android_libc++/ndk/i386/lib/libc++_shared.so",
+      "mode": "100755",
+      "oid": "a204abcb5825e09542338992272a1d9e9eb6d31b"
+    },
+    {
+      "path": "android_libc++/ndk/i386/lib/libc++_static.a",
+      "mode": "100644",
+      "oid": "3fc2c573aa5b6528449a683c2bb1fe3e1549c076"
+    },
+    {
+      "path": "android_libc++/ndk/i386/lib/libc++abi.a",
+      "mode": "100644",
+      "oid": "3e33fc2066062a237382376ccfa1403c92cf58c4"
+    },
+    {
+      "path": "android_libc++/ndk/i386/lib/libc++experimental.a",
+      "mode": "100644",
+      "oid": "4f08fcd100cf9e06e24ab93626eea3a42f9d909c"
+    },
+    {
+      "path": "android_libc++/ndk/riscv64/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "32dba9d1b9a026315473b6cac8282cfe6a6504e5"
+    },
+    {
+      "path": "android_libc++/ndk/riscv64/lib/libc++_shared.so",
+      "mode": "100755",
+      "oid": "bde3511d2e406747dff0b6f90321f13d3df7e807"
+    },
+    {
+      "path": "android_libc++/ndk/riscv64/lib/libc++_static.a",
+      "mode": "100644",
+      "oid": "5a42a506d778f4c2f771e731f25b21481fdf88cd"
+    },
+    {
+      "path": "android_libc++/ndk/riscv64/lib/libc++abi.a",
+      "mode": "100644",
+      "oid": "8804b63e1b41212d0019f0060b348ab6bc0c6444"
+    },
+    {
+      "path": "android_libc++/ndk/riscv64/lib/libc++experimental.a",
+      "mode": "100644",
+      "oid": "e81a49800f6b768a56437729fb8c0d2088cbded9"
+    },
+    {
+      "path": "android_libc++/ndk/x86_64/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "32dba9d1b9a026315473b6cac8282cfe6a6504e5"
+    },
+    {
+      "path": "android_libc++/ndk/x86_64/lib/libc++_shared.so",
+      "mode": "100755",
+      "oid": "c2d7ba43e9d2f8207c0cf43e91537610c4b4cb96"
+    },
+    {
+      "path": "android_libc++/ndk/x86_64/lib/libc++_static.a",
+      "mode": "100644",
+      "oid": "204971684c30dff73dbc064be84f126d9c117590"
+    },
+    {
+      "path": "android_libc++/ndk/x86_64/lib/libc++abi.a",
+      "mode": "100644",
+      "oid": "702b6486ff75f089e655b2309524e0ecedc517bd"
+    },
+    {
+      "path": "android_libc++/ndk/x86_64/lib/libc++experimental.a",
+      "mode": "100644",
+      "oid": "0fa3f038b36ac13b31d63a87d031a2be660ec81d"
+    },
+    {
+      "path": "android_libc++/ndk_hwasan/aarch64/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "32dba9d1b9a026315473b6cac8282cfe6a6504e5"
+    },
+    {
+      "path": "android_libc++/ndk_hwasan/aarch64/lib/libc++_shared.so",
+      "mode": "100755",
+      "oid": "131bfbec590258fb79a629040f4fd48239d11c8e"
+    },
+    {
+      "path": "android_libc++/ndk_hwasan/aarch64/lib/libc++_static.a",
+      "mode": "100644",
+      "oid": "3cdc3c090b6cc1e16ba30416fbe45aea3c38168c"
+    },
+    {
+      "path": "android_libc++/ndk_hwasan/aarch64/lib/libc++abi.a",
+      "mode": "100644",
+      "oid": "5e6fe7e9e138f76564155401b97cc28a227f9241"
+    },
+    {
+      "path": "android_libc++/ndk_hwasan/aarch64/lib/libc++experimental.a",
+      "mode": "100644",
+      "oid": "53693cf8707762bd31a766750d85aff1d6b27d5c"
+    },
+    {
+      "path": "android_libc++/platform/aarch64/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "490dcc3686b6a92006649a3b9f932d0f5f20b2e0"
+    },
+    {
+      "path": "android_libc++/platform/aarch64/lib/libc++.so",
+      "mode": "100755",
+      "oid": "6341de30aeee0fd0f4720f6f1dd4611b7a742423"
+    },
+    {
+      "path": "android_libc++/platform/aarch64/lib/libc++_static.a",
+      "mode": "100644",
+      "oid": "093476ebc4d93607d00142ede3759224f02175bf"
+    },
+    {
+      "path": "android_libc++/platform/aarch64/lib/libc++abi.a",
+      "mode": "100644",
+      "oid": "4b9b063018581eefc0016c6e744d6629697690d4"
+    },
+    {
+      "path": "android_libc++/platform/aarch64/lib/libc++demangle.a",
+      "mode": "100644",
+      "oid": "991680d4d5f03529ab3588b81711e6e779e23350"
+    },
+    {
+      "path": "android_libc++/platform/arm/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "490dcc3686b6a92006649a3b9f932d0f5f20b2e0"
+    },
+    {
+      "path": "android_libc++/platform/arm/lib/libc++.so",
+      "mode": "100755",
+      "oid": "f14881240973923cb6b657df707d6fa9b09921d3"
+    },
+    {
+      "path": "android_libc++/platform/arm/lib/libc++_static.a",
+      "mode": "100644",
+      "oid": "55241158199931c70ff9b6a25b5e2363b9f9dc46"
+    },
+    {
+      "path": "android_libc++/platform/arm/lib/libc++abi.a",
+      "mode": "100644",
+      "oid": "0b08799498fee5897a68cb87355bab1700e3ee6d"
+    },
+    {
+      "path": "android_libc++/platform/arm/lib/libc++demangle.a",
+      "mode": "100644",
+      "oid": "538ac067a733e2002aa8a80cf92f73dd2d1a451c"
+    },
+    {
+      "path": "android_libc++/platform/i386/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "490dcc3686b6a92006649a3b9f932d0f5f20b2e0"
+    },
+    {
+      "path": "android_libc++/platform/i386/lib/libc++.so",
+      "mode": "100755",
+      "oid": "47678a04d2e606f7bf855692ee80c9be75c516ff"
+    },
+    {
+      "path": "android_libc++/platform/i386/lib/libc++_static.a",
+      "mode": "100644",
+      "oid": "41b7fc6c87704e080041b9654f23553cd5cac510"
+    },
+    {
+      "path": "android_libc++/platform/i386/lib/libc++abi.a",
+      "mode": "100644",
+      "oid": "98343ac988c6daab06bc0f1fa7cd7978c68845a0"
+    },
+    {
+      "path": "android_libc++/platform/i386/lib/libc++demangle.a",
+      "mode": "100644",
+      "oid": "8d204544d0a5dc74511d4e29d7266e758dc66e13"
+    },
+    {
+      "path": "android_libc++/platform/riscv64/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "490dcc3686b6a92006649a3b9f932d0f5f20b2e0"
+    },
+    {
+      "path": "android_libc++/platform/riscv64/lib/libc++.so",
+      "mode": "100755",
+      "oid": "14962b626d3e51fa758e1694d7bcf041e719b659"
+    },
+    {
+      "path": "android_libc++/platform/riscv64/lib/libc++_static.a",
+      "mode": "100644",
+      "oid": "9fc86e699fd6b6717f613e5971bc4b00be7e6c80"
+    },
+    {
+      "path": "android_libc++/platform/riscv64/lib/libc++abi.a",
+      "mode": "100644",
+      "oid": "8e1f531a5a47cefa7f8a235c6480721890e1eaaf"
+    },
+    {
+      "path": "android_libc++/platform/riscv64/lib/libc++demangle.a",
+      "mode": "100644",
+      "oid": "4b2b8da226adef37f89d7e3d5312d1795ea63746"
+    },
+    {
+      "path": "android_libc++/platform/x86_64/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "490dcc3686b6a92006649a3b9f932d0f5f20b2e0"
+    },
+    {
+      "path": "android_libc++/platform/x86_64/lib/libc++.so",
+      "mode": "100755",
+      "oid": "48d283dd61e57c6e0b0d66763cb1e2f4dc1d5061"
+    },
+    {
+      "path": "android_libc++/platform/x86_64/lib/libc++_static.a",
+      "mode": "100644",
+      "oid": "ed0e980309da1d8d15b0ef56c3edbdf5010b536c"
+    },
+    {
+      "path": "android_libc++/platform/x86_64/lib/libc++abi.a",
+      "mode": "100644",
+      "oid": "33344bf76208a9a086b4acea0a91de3cdff1c598"
+    },
+    {
+      "path": "android_libc++/platform/x86_64/lib/libc++demangle.a",
+      "mode": "100644",
+      "oid": "c33f4603888de6451956acf5ccafd6490047eda6"
+    },
+    {
+      "path": "android_libc++/platform_hwasan/aarch64/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "490dcc3686b6a92006649a3b9f932d0f5f20b2e0"
+    },
+    {
+      "path": "android_libc++/platform_hwasan/aarch64/lib/libc++.so",
+      "mode": "100755",
+      "oid": "e3129463d69d9cc28d5feee43f6971ed1a5ca88d"
+    },
+    {
+      "path": "android_libc++/platform_hwasan/aarch64/lib/libc++_static.a",
+      "mode": "100644",
+      "oid": "0235c053dc1eee66cf4820d5b090e4bcdd5a434b"
+    },
+    {
+      "path": "android_libc++/platform_hwasan/aarch64/lib/libc++abi.a",
+      "mode": "100644",
+      "oid": "88eee23dd1d96966d4130edb872e34b8aea73953"
+    },
+    {
+      "path": "android_libc++/platform_hwasan/aarch64/lib/libc++demangle.a",
+      "mode": "100644",
+      "oid": "fc351999be319e2848fc88a4d0cf05496b2ba2b6"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/aarch64/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "490dcc3686b6a92006649a3b9f932d0f5f20b2e0"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/aarch64/lib/libc++_static_noexcept.a",
+      "mode": "100644",
+      "oid": "5c3264b9c0efc730af61200adce9660e0f0e855d"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/aarch64/lib/libc++abi_noexcept.a",
+      "mode": "100644",
+      "oid": "5e853aed40acc3dc96ff530f1a503efe9caf929f"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/aarch64/lib/libc++demangle_noexcept.a",
+      "mode": "100644",
+      "oid": "10a3d1fa6010953db57a01601fb97a2e0fafdf05"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/arm/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "490dcc3686b6a92006649a3b9f932d0f5f20b2e0"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/arm/lib/libc++_static_noexcept.a",
+      "mode": "100644",
+      "oid": "c8277eb3aa505b61bfa8be923e86faf3ba1c30d2"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/arm/lib/libc++abi_noexcept.a",
+      "mode": "100644",
+      "oid": "9a96c4bb5a17e125c0a0b101302967d61ca61873"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/arm/lib/libc++demangle_noexcept.a",
+      "mode": "100644",
+      "oid": "2756c8752a6378746bcc511df2e8302d9856732a"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/i386/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "490dcc3686b6a92006649a3b9f932d0f5f20b2e0"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/i386/lib/libc++_static_noexcept.a",
+      "mode": "100644",
+      "oid": "2dd764b49db8b2699e9d0c9e2d34cc74f00d2238"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/i386/lib/libc++abi_noexcept.a",
+      "mode": "100644",
+      "oid": "799c82bf6fccd6e105ed1172a9e20758023cb34e"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/i386/lib/libc++demangle_noexcept.a",
+      "mode": "100644",
+      "oid": "7b9a7f901a91da0a51cdfdc542e4b22f314c094d"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/riscv64/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "490dcc3686b6a92006649a3b9f932d0f5f20b2e0"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/riscv64/lib/libc++_static_noexcept.a",
+      "mode": "100644",
+      "oid": "b62002d044a0c2920323d05d54c19b7d7035dc5c"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/riscv64/lib/libc++abi_noexcept.a",
+      "mode": "100644",
+      "oid": "7268cd5958917eec0469547ba7e1629518a20015"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/riscv64/lib/libc++demangle_noexcept.a",
+      "mode": "100644",
+      "oid": "d2a60f083c5eb3f6b9a8a50afe0d035a630e4a43"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/x86_64/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "490dcc3686b6a92006649a3b9f932d0f5f20b2e0"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/x86_64/lib/libc++_static_noexcept.a",
+      "mode": "100644",
+      "oid": "7718e4783c7a3b8178ecbca35d3568de03c18b99"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/x86_64/lib/libc++abi_noexcept.a",
+      "mode": "100644",
+      "oid": "e22c2b4e8ffcd887269604f4862f1ff182d53729"
+    },
+    {
+      "path": "android_libc++/platform_noexcept/x86_64/lib/libc++demangle_noexcept.a",
+      "mode": "100644",
+      "oid": "dd656c21cf573d13ca11f2fe86049bbbc22d7bf5"
+    },
+    {
+      "path": "android_libc++/platform_noexcept_hwasan/aarch64/include/c++/v1/__config_site",
+      "mode": "100644",
+      "oid": "490dcc3686b6a92006649a3b9f932d0f5f20b2e0"
+    },
+    {
+      "path": "android_libc++/platform_noexcept_hwasan/aarch64/lib/libc++_static_noexcept.a",
+      "mode": "100644",
+      "oid": "5f44b135b8552059f6d4ea472674b8d8510b5fae"
+    },
+    {
+      "path": "android_libc++/platform_noexcept_hwasan/aarch64/lib/libc++abi_noexcept.a",
+      "mode": "100644",
+      "oid": "45a48d5141a684327deefee6ea2fec4b29eff604"
+    },
+    {
+      "path": "android_libc++/platform_noexcept_hwasan/aarch64/lib/libc++demangle_noexcept.a",
+      "mode": "100644",
+      "oid": "73bf0c9b1f5100f22a484d57cdf990617619d6b4"
+    },
+    {
+      "path": "bin/bisect_driver.py",
+      "mode": "100644",
+      "oid": "95d0ad13b44f58da2c288d80c4428db346d5ac14"
+    },
+    {
+      "path": "bin/clang",
+      "mode": "100755",
+      "oid": "170b33f91aa75c4c82a8a6ef3e04acc966f34428"
+    },
+    {
+      "path": "bin/clang++",
+      "mode": "100755",
+      "oid": "170b33f91aa75c4c82a8a6ef3e04acc966f34428"
+    },
+    {
+      "path": "bin/clang++.real",
+      "mode": "120000",
+      "oid": "5f658f398bf17919e714d958dcada6a8c483f75d"
+    },
+    {
+      "path": "bin/clang-18",
+      "mode": "100755",
+      "oid": "bbdfece0e1d9293a9115d524a279d30be095e201"
+    },
+    {
+      "path": "bin/clang-check",
+      "mode": "100755",
+      "oid": "52814347cb2f048004eafd10d92f6a1e0ddb1cc8"
+    },
+    {
+      "path": "bin/clang-cl",
+      "mode": "120000",
+      "oid": "5f658f398bf17919e714d958dcada6a8c483f75d"
+    },
+    {
+      "path": "bin/clang-format",
+      "mode": "100755",
+      "oid": "afc24c759fe690284a1ade87d4b7becfef3771af"
+    }
+  ]
+}

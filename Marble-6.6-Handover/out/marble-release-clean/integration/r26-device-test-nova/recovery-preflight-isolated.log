@@ -1,0 +1,34 @@
+ROM compatibility profile: hypert-os406-marble
+Rebuilding vendor from the installed partition
+Checking rebuilt vendor.img on read-only /dev/block/loop12
+Rebuilding vendor_dlkm from the installed partition
+Checking rebuilt vendor_dlkm.img on read-only /dev/block/loop12
+Installed AVB is disabled; checking the rebuilt partitions and Recovery.
+Checking rebuilt AVB chain
+Verified rebuilt images with a separate signing root; keeping installed vbmeta.
+
+Staged SHA-256 and lengths
+vendor_dlkm 310378496 7786c1359cc79ea37ed2f12a4339620a67908beba02347f573e7bbc684c8d1e2
+vendor 1619030016 b5e70850b84c5f489c7f8b5bf25d6e9e9c8a30ff4c70d259cb739b7a10693bea
+dtbo 25165824 f567e68638fbc6bd6e4aec5906fa891a93dc79c71f7b1d3966cceee15ef877c1
+vendor_boot 100663296 f83a9d1ccf3a677d3dd5cb7372ddea58b29e71b1c3e8b0c9fd326b17038d5864
+boot 201326592 41e6e665e1ca4f04a51addb885166a7d4beb9cb539e04c2e2870ec1b51e0578c
+recovery 104857600 69684056472eb7f2fd7532a638ede57961c046f2ec086f5e6566676eeb088dcd
+vbmeta 131072 15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6
+
+AVB validation
+Verifying image /tmp/marble-r26-preflight.LFdqcj/images/vbmeta.img using embedded public key
+vbmeta: Successfully verified SHA256_RSA2048 vbmeta struct in /tmp/marble-r26-preflight.LFdqcj/images/vbmeta.img
+boot: Successfully verified sha256 hash of /tmp/marble-r26-preflight.LFdqcj/images/boot.img for image of 52461568 bytes
+dtbo: Successfully verified sha256 hash of /tmp/marble-r26-preflight.LFdqcj/images/dtbo.img for image of 259153 bytes
+vendor_boot: Successfully verified sha256 hash of /tmp/marble-r26-preflight.LFdqcj/images/vendor_boot.img for image of 28987392 bytes
+vendor: Successfully verified sha256 hash of /tmp/marble-r26-preflight.LFdqcj/images/vendor.img for image of 1616920576 bytes
+vendor_dlkm: Successfully verified sha256 hashtree of /tmp/marble-r26-preflight.LFdqcj/images/vendor_dlkm.img for image of 307666944 bytes
+recovery: Successfully verified chain partition descriptor matches expected data
+--
+Verifying image /tmp/marble-r26-preflight.LFdqcj/images/recovery.img using embedded public key
+vbmeta: Successfully verified footer and SHA256_RSA4096 vbmeta struct in /tmp/marble-r26-preflight.LFdqcj/images/recovery.img
+recovery: Successfully verified sha256 hash of /tmp/marble-r26-preflight.LFdqcj/images/recovery.img for image of 75075584 bytes
+
+PASS r26 Nova with unchanged original vbmeta in 5.10 TWRP
+umount: can't unmount /tmp/marble-r26-preflight.LFdqcj: Device or resource busy

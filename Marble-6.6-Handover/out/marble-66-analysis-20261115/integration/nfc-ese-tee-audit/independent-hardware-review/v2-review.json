@@ -1,0 +1,62 @@
+{
+  "status": "BLOCKED_CALLBACK_REFERENCE_CONTRACT_AND_PROGRESS_DO_NOT_INTEGRATE",
+  "candidate_source_sha256": "020a40ae0156ab11e44c33b4d3ec22676385832f3ff2bcc672c75db3c4f7bb77",
+  "production_headers_sha256": {
+    "smcinvoke_legacy_abi.h": "48e4a6ac3551003e29ce96775070d166d8094ff2be1a6d6b7718584330a53dab",
+    "smcinvoke_legacy_resources.h": "cbc5747224a5cc940de8a604fbe297cb02b0f3540599d8c3d79c2a4575786ea4",
+    "smcinvoke_legacy_publish.h": "a639ab6f8b12b0a3e8bed84573f79aee976c77eaa90b32f75d518550fe362c54",
+    "smcinvoke_legacy_owner.h": "a1bb081540f3e2c53f83060df84462f5975be0313edcc941d9436cfb4e0c72b1"
+  },
+  "patch_sha256": "905ffd529e1815ae8dd505b6b1f04e7859e2343c946b9cb73d632c9593f2cbc9",
+  "unsigned_module_sha256": "fa6de49737d04af4ba9501cf3517d188a7b2d8965c8c01cca44f907b28637065",
+  "module_compilation_binding": "Retained module SHA matches author isolated-build source/helper hashes; independent audit did not rebuild module or execute it in kernel.",
+  "independently_replayed": {
+    "helpers": "PASS_V2_MODELED_RESOURCE_FIXTURES_PROTOCOL_LIFETIME_AND_PROGRESS_UNVERIFIED",
+    "prepare_state_machine": "PASS_ACK_FALSE_IS_NOT_NONEXECUTION_PROOF",
+    "callback_capacity": "REPRODUCED_MODELED_CALLBACK_CAPACITY_NO_PROGRESS"
+  },
+  "resolved_in_current_source": [
+    "V1 final callback header before response-table registration race: one global lock now covers registration, final copy and fd install; failure removes table entry before rollback.",
+    "V1 unclaimed successfully returned INVOKE OO/accepted callback OI slots: whole validated object table adopted before BO/user-copy/file allocation; one node per slot including duplicate handles.",
+    "Acknowledgement ambiguity: exact prepare function can return EBUSY and ack=false after initial RELEASE was accepted and callback-response failed. Current worker never automatically resends after entering prepare.",
+    "Pending FD publication uses reserved descriptors and retained files; copy failure does not close a published descriptor by number; deferred fput retains node until actual file release. Borrowed memory region FD is not queued.",
+    "Worker removes queue item under remote lock and drops it before entering transport; publication rollback fput/CB release happens outside global lock."
+  ],
+  "remaining_gates": [
+    {
+      "id": "CALLBACK_PREQUEUE_OWNERSHIP_UNPROVEN",
+      "kind": "protocol_ownership_uncertainty_blocks_integration",
+      "evidence": "process_tzcb_req kmemdup failure, cb_txn allocation failure, invalid/defunct server and timeout occur before ACCEPT marshal adoption. No new owner ledger covers these branches. Error is returned to secure side. Fixed driver/Object headers show retain/release APIs, but do not establish whether secure callback OI is borrowed, transferred at arrival, or rolled back by sender on error.",
+      "required": "Establish primary transport ownership/rollback contract and cover every prequeue/timeout/interrupted/server-defunct branch with a secure-reference ledger consistent with that contract. Do not claim a proved leak or send an extra RELEASE until ownership is established."
+    },
+    {
+      "id": "QUARANTINE_NO_RECOVERY",
+      "kind": "confirmed_source_behavior",
+      "evidence": "All uncertain outcomes after prepare are permanently quarantined; there is no production acknowledgement/query/reset resolution path. Nodes hold count and module reference. Finite bounded retention does not establish remote object release, service recovery, or unload completion.",
+      "required": "Define evidence-backed recovery/diagnostic/reset behavior and its effect on secure references; never force-clear or retransmit uncertain release merely to reclaim capacity."
+    },
+    {
+      "id": "CAPACITY_CLEANUP_CALLBACK_CYCLE",
+      "kind": "source_plus_explicit_boundary_model",
+      "evidence": "Global owner limit4096 counts file-held, queued and quarantine nodes. Every legacy ACCEPT reserves15 before dequeue even if actual callback OI is0. At4082 occupied nodes reserve15 fails. Exact owner helper with modeled RELEASE\u2192callback\u2192ACCEPT reservation\u2192non-suspended timeout moves all4082 nodes to quarantine with refs/count unchanged. Real prepare can enter callback; no secure-world claim that RELEASE will do so on this phone.",
+      "required": "Separate callback emergency capacity or another proven progress mechanism; test exact worker+prepare+callback reservation paths near capacity. Suspended-server wait can reset retries indefinitely and hold the single cleanup worker before reaching quarantine."
+    }
+  ],
+  "native_scope": "Native NULL-pending success fixture independently passes. Existing native error/refcount cleanup and transport retry behavior are not repaired or fully accepted by this legacy-only candidate. No SELinux or caller validation bypass was introduced in reviewed dispatch.",
+  "source_line_anchors": {
+    "tmp_cb_req = kmemdup": 1711,
+    "cb_txn = kzalloc": 1720,
+    "srvr_info = get_cb_server_locked(server_id)": 1754,
+    "hash_add(srvr_info->reqs_table": 1768,
+    "if (srvr_info->is_server_suspended > 0)": 1818,
+    "static int marshal_in_tzcb_req": 2199,
+    "smci_owner_adopt(pending, i - OBJECT_COUNTS_INDEX_OI": 2217,
+    "ret = smci_pending_reserve_owners(&pending, 15)": 2799,
+    "static int prepare_send_scm_msg(const uint8_t *in_buf": 402,
+    "if (file_data->remote_owner)": 3216
+  },
+  "scope_limits": [
+    "Host ASan/UBSan boundary models and static source review only; no secure-world execution, signed module acceptance, full Android service or card-copy acceptance.",
+    "No candidate source was modified by independent review; no TEE patch was included in candidate-new-kernel-final; phone and frozen baselines untouched."
+  ]
+}

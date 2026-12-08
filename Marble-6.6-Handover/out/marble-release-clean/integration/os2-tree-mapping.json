@@ -1,0 +1,150 @@
+{
+  "dtb": {
+    "os2_entry_count": 14,
+    "target_entry_count": 4,
+    "os2_marble": [
+      {
+        "entry": 7,
+        "record_ids": null,
+        "selector": {
+          "compatible": "qcom,ukee",
+          "qcom,board-id": "0 0",
+          "qcom,msm-id": "24f 10000"
+        }
+      }
+    ],
+    "target_marble": [
+      {
+        "entry": 1,
+        "record_ids": null,
+        "selector": {
+          "compatible": "qcom,ukee",
+          "qcom,board-id": "0 0",
+          "qcom,msm-id": "24f 10000"
+        }
+      }
+    ],
+    "exact_selector_pairs": [
+      {
+        "os2": 7,
+        "target": 1
+      }
+    ]
+  },
+  "dtbo": {
+    "os2_entry_count": 44,
+    "target_entry_count": 9,
+    "os2_marble": [
+      {
+        "entry": 17,
+        "record_ids": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "selector": {
+          "compatible": "qcom,ukee-mtp qcom,ukee qcom,mtp",
+          "qcom,board-id": "10008 0",
+          "qcom,msm-id": "24f 10000"
+        }
+      },
+      {
+        "entry": 24,
+        "record_ids": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "selector": {
+          "compatible": "qcom,ukee-mtp qcom,ukee qcom,mtp",
+          "qcom,board-id": "10008 3",
+          "qcom,msm-id": "24f 10000"
+        }
+      },
+      {
+        "entry": 25,
+        "record_ids": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "selector": {
+          "compatible": "qcom,ukee-mtp qcom,ukee qcom,mtp",
+          "qcom,board-id": "10008 2",
+          "qcom,msm-id": "24f 10000"
+        }
+      },
+      {
+        "entry": 26,
+        "record_ids": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "selector": {
+          "compatible": "qcom,ukee-mtp qcom,ukee qcom,mtp",
+          "qcom,board-id": "10008 0",
+          "qcom,msm-id": "24f 10000"
+        }
+      },
+      {
+        "entry": 27,
+        "record_ids": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "selector": {
+          "compatible": "qcom,ukee-qrd qcom,ukee qcom,qrd",
+          "qcom,board-id": "1000b 0",
+          "qcom,msm-id": "24f 10000"
+        }
+      }
+    ],
+    "target_marble": [
+      {
+        "entry": 2,
+        "record_ids": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "selector": {
+          "compatible": "qcom,ukee-mtp qcom,ukee qcom,mtp",
+          "qcom,board-id": "10008 0",
+          "qcom,msm-id": "24f 10000"
+        }
+      }
+    ],
+    "exact_selector_pairs": [
+      {
+        "os2": 17,
+        "target": 2
+      },
+      {
+        "os2": 26,
+        "target": 2
+      }
+    ],
+    "os2_page_bytes": 4096,
+    "target_page_bytes": 4096
+  }
+}

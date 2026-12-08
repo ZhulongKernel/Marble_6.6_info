@@ -1,0 +1,44 @@
+{
+  "image_sha256": "cbdfbe8e6660e55a625741e7cc6e886ac64472a63011a7fe7486760dc9901dcf",
+  "size_bytes": 104857600,
+  "kernel_series": "6.6",
+  "required_load_order": [
+    "spmi-pmic-arb",
+    "qcom-spmi-pmic",
+    "pinctrl-spmi-gpio",
+    "qcom-pon",
+    "pm8941-pwrkey"
+  ],
+  "fastboot_module_count": 70,
+  "key_module_dependency_closure": [
+    "mtd.ko",
+    "mtdoops.ko",
+    "pinctrl-spmi-gpio.ko",
+    "pm8941-pwrkey.ko",
+    "qcom-pon.ko",
+    "qcom-spmi-pmic.ko",
+    "qti-regmap-debugfs.ko",
+    "reboot-mode.ko",
+    "spmi-pmic-arb.ko"
+  ],
+  "key_module_symbol_crc_verified_for": {
+    "rootless": "6.6.144-4k-marble-r1",
+    "nova": "6.6.144-4k-marble-r1"
+  },
+  "recovery_image_files_changed": [
+    "lib/skyward-fastboot/modules/modules.dep",
+    "lib/skyward-fastboot/modules/modules.load",
+    "skyward/device.toml",
+    "system/bin/recovery"
+  ],
+  "recovery_files_added": [
+    "lib/skyward-fastboot/modules/mtd.ko",
+    "lib/skyward-fastboot/modules/mtdoops.ko",
+    "lib/skyward-fastboot/modules/pm8941-pwrkey.ko",
+    "lib/skyward-fastboot/modules/qcom-pon.ko",
+    "lib/skyward-fastboot/modules/qcom-spmi-pmic.ko",
+    "lib/skyward-fastboot/modules/reboot-mode.ko"
+  ],
+  "other_ramdisk_entries_and_header_match_r16": true,
+  "physical_device_tested": false
+}

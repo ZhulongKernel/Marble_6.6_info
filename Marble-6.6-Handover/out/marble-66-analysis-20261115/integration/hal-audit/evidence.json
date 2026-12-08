@@ -1,0 +1,64 @@
+{
+  "status": "partial source adaptation; binary not rebuilt or integrated",
+  "device_observations": {
+    "touch_bus_driver": "spi0.0 -> gtx8_spi",
+    "touch_platform_driver": "goodix_ts.0 -> goodix_core",
+    "touch_chip": "BERLIN patch_pid 9916R patch_vid00800294",
+    "fingerprint": "soc:fingerprint_goodix -> goodix_fp -> goodix_3626; /dev/goodix_fp present",
+    "audio_card": "ukee-mtp-snd-card (matches new Marble DTS qcom,model)",
+    "display_modes": [
+      "1080x2400x60vid",
+      "1080x2400x120vid",
+      "1080x2400x90vid",
+      "1080x2400x30vid"
+    ]
+  },
+  "confirmed_abi_issue": {
+    "official_hal_set": "VA0x3334-0x3348 ioctl0x5400 pointer to three ints [id,mode,value]",
+    "official_hal_get": "VA0x342c-0x3454 ioctl0x5401 [id,mode], return result in first buffer word",
+    "kernel_commit": "225ffe72c6f3d2a285bb682b33157d9b85daf52b",
+    "original_driver": "copies8 bytes into [mode,value] and switches only low command number; legacy SET silently misinterpreted",
+    "patch": "touch-legacy-compat.patch",
+    "mapped_modes": {
+      "14": "TOUCH_MODE_DOUBLETAP_GESTURE",
+      "21": "TOUCH_MODE_SINGLETAP_GESTURE"
+    },
+    "limitations": [
+      "Legacy enum source is public Marble melt-rebase, not authenticated original ROM driver source",
+      "Only primary id0 accepted; other IDs rejected",
+      "Legacy report-rate,game,grip,FOD,nonui,reset,min/max/default and long commands intentionally unsupported",
+      "No fabricated no-op success",
+      "Native setter pre-existing implementation ignores hardware callback return; unchanged limitation",
+      "Source patch not compiled with target kernel toolchain; ABI/runtime gate remains blocked"
+    ]
+  },
+  "tests": {
+    "host_patch_harness": "PASS with cc -Wall -Wextra -Werror -Wno-unused-parameter",
+    "original_function_same_harness": "FAIL at first SET decoded mode/value assertion, as expected",
+    "runtime": "NOT RUN; no writes to device"
+  },
+  "files": {
+    "touchfeature-hal": {
+      "sha256": "c69ec2a201f0db9bd940b290e60a8af19ff069ae1287f5c37bd8762723f6f520"
+    },
+    "touchfeature-disassembly.txt": {
+      "sha256": "64ab8b46844a7f9272d434963facfc7d002f008a7738ea33d546e5b6c918ef0b"
+    },
+    "xiaomi_touch.original.c": {
+      "sha256": "e8a22c1293ae478a9486a96d8795b75f45e73dd65916e90a5c85351dabf89811"
+    },
+    "xiaomi_touch.uapi.h": {
+      "sha256": "9f0d0b0be6c0b70abb81a0d5b5aa49f64f0ccb45f957c244340ddc7af62fd230"
+    },
+    "legacy-marble-touch.h": {
+      "sha256": "f16872cec43898b1e8600796cd5a488b8af44f777dc8c35921d2a1995d5b4a5e"
+    },
+    "touch-legacy-compat.patch": {
+      "sha256": "217bfe4c0d133068c23754c36e26bbed820b256f748300aec824e92027dfba7d"
+    },
+    "test-touch-compat.c": {
+      "sha256": "a2b141732673b27182b4023390d12ac5a82f338639be921a19163a123ded6278"
+    }
+  },
+  "legacy_source_url": "https://raw.githubusercontent.com/Pzqqt/android_kernel_xiaomi_marble/melt-rebase/drivers/input/touchscreen/xiaomi/xiaomi_touch.h"
+}

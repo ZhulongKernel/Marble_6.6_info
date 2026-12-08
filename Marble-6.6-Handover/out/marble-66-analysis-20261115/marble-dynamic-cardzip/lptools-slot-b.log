@@ -1,0 +1,19 @@
+11-19 22:32:59.104  1191  1191 I lpmake  : builder.cpp:1093 [liblp] Partition system_b will resize from 0 bytes to 4194304 bytes
+11-19 22:32:59.105  1191  1191 I lpmake  : builder.cpp:1093 [liblp] Partition vendor_b will resize from 0 bytes to 8388608 bytes
+11-19 22:32:59.105  1191  1191 I lpmake  : builder.cpp:1093 [liblp] Partition marble_cardzip_fixture_vendor_dlkm_b will resize from 0 bytes to 4194304 bytes
+Best group seems to be qti_dynamic_partitions_a
+Resizing partition 1
+Best group seems to be qti_dynamic_partitions_a
+Creating dm partition for marble_cardzip_fixture_vendor_dlkm_b answered 1 at /dev/block/dm-0
+Best group seems to be qti_dynamic_partitions_a
+cat: /sys/block/dm-0/dm/name: Invalid argument
+cat: /sys/block/dm-0/dm/name: Invalid argument
+cat: /sys/block/dm-0/dm/name: Invalid argument
+Best group seems to be qti_dynamic_partitions_a
+Resizing partition 1
+Best group seems to be qti_dynamic_partitions_a
+Creating dm partition for marble_cardzip_fixture_vendor_dlkm_b answered 1 at /dev/block/dm-0
+Best group seems to be qti_dynamic_partitions_a
+cat: /sys/block/dm-0/dm/name: Invalid argument
+cat: /sys/block/dm-0/dm/name: No such file or directory
+PASS packaged lptools map, grow, remap and restore size

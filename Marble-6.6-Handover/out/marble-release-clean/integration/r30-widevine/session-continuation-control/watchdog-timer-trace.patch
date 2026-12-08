@@ -1,0 +1,82 @@
+--- a/qcom_wdt_core.c
++++ b/qcom_wdt_core.c
+@@ -554,6 +554,10 @@
+ 		from_timer(wdog_dd, t, pet_timer);
+ 	wdog_dd->timer_expired = true;
+ 	wdog_dd->timer_fired = sched_clock();
++	if (wdog_dd->timer_fired < WDT_DIAG_BOOT_NS)
++		pr_notice("WDT128 phase=timer-fired cpu=%u now=%llu last_pet=%llu expires=%lu\n",
++			  raw_smp_processor_id(), wdog_dd->timer_fired,
++			  READ_ONCE(wdog_dd->last_pet), t->expires);
+ 	wake_up(&wdog_dd->pet_complete);
+ }
+ static void qcom_wdt_user_pet_bite(struct timer_list *t)
+@@ -575,28 +579,42 @@
+ 
+ 	sched_setscheduler(current, SCHED_FIFO, &param);
+ 	while (!kthread_should_stop()) {
++		bool trace;
++		bool rearmed = false;
++
+ 		do {
+ 			ret = wait_event_interruptible(wdog_dd->pet_complete,
+ 						wdog_dd->timer_expired);
+ 		} while (ret != 0);
+ 
+ 		wdog_dd->thread_start = sched_clock();
++		trace = wdog_dd->thread_start < WDT_DIAG_BOOT_NS;
++		if (trace)
++			pr_notice("WDT128 phase=worker-start cpu=%u now=%llu fired=%llu ipi=%u\n",
++				  raw_smp_processor_id(), wdog_dd->thread_start,
++				  READ_ONCE(wdog_dd->timer_fired), wdog_dd->do_ipi_ping);
+ 		for_each_cpu(cpu, cpu_present_mask)
+ 			wdog_dd->ping_start[cpu] = wdog_dd->ping_end[cpu] = 0;
+ 
+ 		if (wdog_dd->do_ipi_ping)
+ 			qcom_wdt_ping_other_cpus(wdog_dd);
+ 
++		if (trace)
++			pr_notice("WDT128 phase=user-wait now=%llu required=%u ready=%u\n",
++				  sched_clock(), READ_ONCE(wdog_dd->user_pet_enabled),
++				  READ_ONCE(wdog_dd->user_pet_complete));
+ 		do {
+ 			ret = wait_event_interruptible(wdog_dd->pet_complete,
+ 						wdog_dd->user_pet_complete);
+ 		} while (ret != 0);
++		if (trace)
++			pr_notice("WDT128 phase=user-ready now=%llu enabled=%u\n",
++				  sched_clock(), READ_ONCE(wdog_dd->enabled));
+ 
+ 		wdog_dd->timer_expired = false;
+ 		wdog_dd->user_pet_complete = !wdog_dd->user_pet_enabled;
+ 
+ 		if (wdog_dd->enabled) {
+-			bool trace = wdog_dd->thread_start < WDT_DIAG_BOOT_NS;
+ 			int pet_ret;
+ 
+ 			delay_time = msecs_to_jiffies(wdog_dd->pet_time);
+@@ -614,13 +632,23 @@
+ 		 */
+ 		if (!kthread_should_stop()) {
+ 			spin_lock(&wdog_dd->freeze_lock);
+-			if (!wdog_dd->freeze_in_progress)
++			if (!wdog_dd->freeze_in_progress) {
+ 				mod_timer(&wdog_dd->pet_timer,
+ 					jiffies + delay_time);
++				rearmed = true;
++			}
+ 			spin_unlock(&wdog_dd->freeze_lock);
+ 		}
+ 
++		if (trace)
++			pr_notice("WDT128 phase=timer-rearm now=%llu armed=%u delay_jiffies=%lu expires=%lu\n",
++				  sched_clock(), rearmed, delay_time,
++				  READ_ONCE(wdog_dd->pet_timer.expires));
++		if (trace)
++			pr_notice("WDT128 phase=irq-count-enter now=%llu\n", sched_clock());
+ 		record_irq_count();
++		if (trace)
++			pr_notice("WDT128 phase=irq-count-exit now=%llu\n", sched_clock());
+ 	}
+ 	return 0;
+ }

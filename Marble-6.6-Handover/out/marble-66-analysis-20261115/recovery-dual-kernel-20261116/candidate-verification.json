@@ -1,0 +1,32 @@
+{
+  "status": "OFFLINE_CANDIDATE_DO_NOT_FLASH",
+  "recovery_sha256": "fa88f9dc840ba35ceca042747050fd70090ac76171df34b763d9e4639143eb12",
+  "recovery_bytes": 104857600,
+  "original_sha256": "5af2485e67ac04310b1f285571509b1adc8af082524cfe9652747a4ac17c0724",
+  "embedded_kernel_bytes": 0,
+  "module_sha256": {
+    "hwid": "1394ebaf4e475534f0a8d1e890a0fc5aa2bc2cdba9a640db0d057f1454102752",
+    "panel_event_notifier": "00cdb181300169a75896bc4d1a56d6c328c30478ca2a527a8819b4054aad5444",
+    "xiaomi_touch": "58925311b64f468fcc172f64db6430d87750e9edd93a28fb66ddc46bb8a61eb5",
+    "fts_touch_spi": "462f2cc298c82c3e2caa519191cd07baea90c577e9f0a20a7b39e75ef76e1c55"
+  },
+  "all_modules_match_signed_441_and_actual_dlkm": true,
+  "existing_cpio_entries_preserved_except_beforemodules": true,
+  "recovery_signature_valid": true,
+  "paired_vbmeta": {
+    "6.6": {
+      "sha256": "3b7d086418f49a67687c2376bdaeb4f84cc18cee402d3904d8531b85263923bc",
+      "base_sha256": "4a62cb3e6c35c198212eedc24408b180150abf4e0a5a2d7d956f6d19b89d1eb3",
+      "only_recovery_key_descriptor_changed": true,
+      "flags_unchanged": 0
+    },
+    "5.10": {
+      "sha256": "196b944c78fef564221e0f7e1ed80628fd52e7ca3b2116fbc9930ed0372df1c0",
+      "base_sha256": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6",
+      "only_recovery_key_descriptor_changed": true,
+      "flags_unchanged": 3
+    }
+  },
+  "runtime_validation": false,
+  "note": "Physical boot/recovery/DTB/crypto behavior not verified; recovery key changed to local lab key."
+}

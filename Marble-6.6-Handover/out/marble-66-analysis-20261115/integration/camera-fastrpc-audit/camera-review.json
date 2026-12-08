@@ -1,0 +1,145 @@
+{
+  "status": "investigated_offline_RPC64_subset_prepared_images_frozen_runtime_unverified",
+  "summary": "Two reproducible camera-provider crashes disconnect all camera devices. Both occur in libcamera_scene SNPE runtime capability check; second is immediately preceded in the same thread by FastRPC CDSP-domain missing-node failure. New driver/old RPC library node+ioctl mismatch is proven, but no repair has been runtime tested.",
+  "crashes": [
+    {
+      "time": "22:27:52.247",
+      "pid": 1378,
+      "tid": 29158,
+      "fault": "SEGV_ACCERR executing stack_and_tls address",
+      "backtrace": "libcamera_scene -> SNPEFactory::isRuntimeAvailable -> libSNPE -> libc++ exception unwind -> libc unwind -> stack_and_tls",
+      "crash_lines": [
+        1242,
+        1250,
+        1266,
+        1280
+      ]
+    },
+    {
+      "time": "22:29:42.258",
+      "pid": 29770,
+      "tid": 4622,
+      "same_backtrace": true,
+      "preceding_same_thread": [
+        "scene_classify_plus initialize",
+        "model_back.dlc SNPE2.4.1.3916",
+        "domain3 open_device_node errno2",
+        "remote_get_info attribute1 failure",
+        "remote_handle_control request2 failure"
+      ],
+      "logcat_lines": [
+        189326,
+        189337
+      ],
+      "crash_lines": [
+        2029,
+        2061
+      ]
+    }
+  ],
+  "camera_framework": {
+    "provider_disconnects": [
+      "22:27:52.972236",
+      "22:29:42.770986"
+    ],
+    "all_devices_removed": 7,
+    "preview_frame_stats": {
+      "first_frame": 1,
+      "last_frame": 6
+    },
+    "usb_disconnect_evidence": false
+  },
+  "driver_hardware": {
+    "sensor_acquire_success": true,
+    "sensor_start_success": true,
+    "first_sof_seen": true,
+    "initial_sync_cleanup_errors_do_not_prove_cause": true,
+    "remoteprocs": [
+      "ADSP running",
+      "CDSP running",
+      "SLPI running"
+    ],
+    "firmware_initial_enoent_not_final_failure_proof": true
+  },
+  "abi": {
+    "fixed_modules_commit": "65014260f19ab34922f2a3a2069a90fc0191bf95",
+    "actual_module": "frpc_adsprpc",
+    "node_register_source": "module-fastrpc.c:6087",
+    "new_nodes": [
+      "fastrpc-adsp-secure",
+      "fastrpc-cdsp",
+      "fastrpc-cdsp-secure",
+      "fastrpc-sdsp-secure"
+    ],
+    "actual_stock_lib_paths": [
+      "/dev/adsprpc-smd",
+      "/dev/adsprpc-smd-secure",
+      "/dev/cdsprpc-smd",
+      "/dev/sdsprpc-smd",
+      "/dev/mdsprpc-smd"
+    ],
+    "stock_libcdsprpc_binary_GETINFO": {
+      "call_va": "0x30068",
+      "request": "0xc0045208",
+      "size": 4
+    },
+    "new_driver_nr8": {
+      "request": "0x5208",
+      "operation": "INIT_ATTACH_SNS",
+      "size": 0
+    },
+    "new_driver_GET_DSP_INFO": {
+      "request": "0xc01c520d",
+      "size": 28
+    },
+    "pixel_libcdsprpc_binary_GET_DSP_INFO": {
+      "call_va": "0x3a8d8",
+      "request": "0xc01c520d"
+    },
+    "symlink_alone_compatible": false
+  },
+  "repair_preparation": {
+    "candidate_not_generated": true,
+    "donor_available": [
+      "lib64/libadsprpc.so",
+      "lib64/libcdsprpc.so",
+      "lib64/libsdsprpc.so"
+    ],
+    "donor_missing": [
+      "all lib/32-bit RPC variants",
+      "lib64/libmdsprpc.so"
+    ],
+    "all_44_stock_exports_retained_for_three_64bit_libs": true,
+    "new_exports": 5,
+    "needed_added": [
+      "libbinder_ndk.so",
+      "vendor.qti.hardware.dsp-V1-ndk.so"
+    ],
+    "new_aidl_indirect_needed": [
+      "android.hardware.common-V2-ndk.so"
+    ],
+    "still_required": [
+      "required SukiSU Ultra/SuSFS/KPM kernel and matching modules not supplied by this package",
+      "32-bit/MDSP compatibility absent",
+      "DSP, nonempty FD/Binder and camera runtime verification absent",
+      "node mapping and exact new-library label changes not integrated or image-verified"
+    ],
+    "not_claimed": [
+      "all camera dependencies fixed",
+      "DSP protocol runtime operation proven",
+      "exception unwinding root cause fully established"
+    ],
+    "artifact_manifest": "prepared-rpc-manifest.json",
+    "offline_RTLD_NOW_and_Parcel_integer_tests": "PASS_actual_stock_linker_vendor_namespace"
+  },
+  "evidence_sha256": {
+    "camera-after-142940Z/status.txt": "90e3eca5ce75dfbd825051f3aeebe63df2ea15a5564bc1f34f29a3967f0c66c3",
+    "camera-after-142940Z/camera-service.txt": "f5fb9b7c691798ac68c49898b9f7ce0b38aa3cdbeb2cdc0c60e7bc16270379c5",
+    "camera-after-142940Z/crash.txt": "4dc1889468ffd0306bee43121389fbf6b18b076ee8cb9d1ee3d8d724ec5e8780",
+    "camera-after-142940Z/dmesg.txt": "670d4ccbe0fc1349ccf00a27464330a8b642ae647715f876de6b29700d4f716d",
+    "camera-after-142940Z/logcat.txt": "26c770d2749e4746e2badf373086cc9cfb414a735b504bb61e8e5ab9b968373b",
+    "fastrpc-live/nodes.txt": "e690895577f0e318e40816e420aedc421b077d4ee0e1c419982172a00f26bbcf",
+    "fastrpc-live/remoteproc.txt": "429c4051a63b60f77d9cb99c9ecafc960a494e7c30ded463ebdd83763204fcae",
+    "fastrpc-live/uevent.txt": "62476865da5b81f9c252fdc14441811c71e95d69b8acfbcaca5d13d866ea2c83"
+  }
+}

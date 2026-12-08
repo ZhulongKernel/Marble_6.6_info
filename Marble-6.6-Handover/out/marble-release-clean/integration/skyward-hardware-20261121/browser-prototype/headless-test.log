@@ -1,0 +1,55 @@
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Activating service name='org.gtk.vfs.Daemon' requested by ':1.0' (uid=1000 pid=25 comm="/usr/bin/qemu-aarch64 /usr/lib/aarch64-linux-gnu/." label="kernel")
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Successfully activated service 'org.gtk.vfs.Daemon'
+phoc-server-Message: 15:30:15.717: Linux dmabuf support unavailable
+Running compositor on wayland display 'wayland-0'
+phoc-output-Message: 15:30:15.948: Output 'HEADLESS-1' has invalid physical size, using default scale
+phoc-output-Message: 15:30:16.096: Output 'HEADLESS-1' added ('(null)'/'(null)'/'(null)'), 0mm x 0mm
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Activating service name='org.freedesktop.portal.Desktop' requested by ':1.5' (uid=1000 pid=74 comm="/usr/bin/qemu-aarch64 /usr/bin/python3 /usr/bin/py" label="kernel")
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Activating service name='org.freedesktop.impl.portal.PermissionStore' requested by ':1.6' (uid=1000 pid=83 comm="/usr/bin/qemu-aarch64 /usr/libexec/xdg-desktop-por" label="kernel")
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.PermissionStore'
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Activating service name='org.freedesktop.portal.Documents' requested by ':1.6' (uid=1000 pid=83 comm="/usr/bin/qemu-aarch64 /usr/libexec/xdg-desktop-por" label="kernel")
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Successfully activated service 'org.freedesktop.portal.Documents'
+fuse: device /dev/fuse not found. Kernel module not loaded?
+error: fuse init failed: Can't mount path /tmp/work/runtime/doc
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:30:17.787: Document portal fuse mount point unknown: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name :1.8 was not provided by any .service files
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:30:17.794: Choosing gtk.portal for org.freedesktop.impl.portal.Lockdown as a last-resort fallback
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.6' (uid=1000 pid=83 comm="/usr/bin/qemu-aarch64 /usr/libexec/xdg-desktop-por" label="kernel")
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Activating service name='org.a11y.Bus' requested by ':1.10' (uid=1000 pid=111 comm="/usr/bin/qemu-aarch64 /usr/libexec/xdg-desktop-por" label="kernel")
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Successfully activated service 'org.a11y.Bus'
+dbus-daemon[130]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=1000 pid=111 comm="/usr/bin/qemu-aarch64 /usr/libexec/xdg-desktop-por" label="kernel")
+
+(xdg-desktop-portal-gtk:111): xdg-desktop-portal-gtk-WARNING **: 15:30:18.895: error: Could not connect: No such file or directory
+
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:30:18.928: Choosing gtk.portal for org.freedesktop.impl.portal.Access as a last-resort fallback
+dbus-daemon[130]: Successfully activated service 'org.a11y.atspi.Registry'
+SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:30:19.041: Failed to create RealtimeKit proxy: Could not connect: No such file or directory
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:30:19.042: Choosing gtk.portal for org.freedesktop.impl.portal.Settings as a last-resort fallback
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:30:19.049: Choosing gtk.portal for org.freedesktop.impl.portal.FileChooser as a last-resort fallback
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:30:19.055: Choosing gtk.portal for org.freedesktop.impl.portal.AppChooser as a last-resort fallback
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:30:19.062: Choosing gtk.portal for org.freedesktop.impl.portal.Print as a last-resort fallback
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:30:19.069: Choosing gtk.portal for org.freedesktop.impl.portal.Notification as a last-resort fallback
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:30:19.078: Choosing gtk.portal for org.freedesktop.impl.portal.Inhibit as a last-resort fallback
+[W][15:30:19.098167] pw.conf      | [          conf.c: 1182 try_load_conf()] can't load config client.conf: No such file or directory
+[E][15:30:19.098871] pw.conf      | [          conf.c: 1215 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:30:19.099: Failed to connect to PipeWire: Couldn't create PipeWire context
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:30:19.100: Choosing gtk.portal for org.freedesktop.impl.portal.Account as a last-resort fallback
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:30:19.108: Choosing gtk.portal for org.freedesktop.impl.portal.Email as a last-resort fallback
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:30:19.113: Choosing gtk.portal for org.freedesktop.impl.portal.DynamicLauncher as a last-resort fallback
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Successfully activated service 'org.freedesktop.portal.Desktop'
+Gdk-Message: 15:31:21.503: Error reading events from display: Broken pipe

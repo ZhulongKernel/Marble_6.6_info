@@ -1,0 +1,282 @@
+{
+  "status": "INDEPENDENT_OFFLINE_REVIEW_NO_BLOCKING_IMPLEMENTATION_DEFECT_IDENTIFIED",
+  "candidate_sha256": "21fbb7191c571f110ae919d39cd3a5d77b8fc0495c265d4ae00ec5c38566f596",
+  "inputs_sha256": {
+    "stock\\vendor-etc\\selinux\\vendor_sepolicy.cil": "3a5377712367b054519551a44ba745a7c5943f8a8b5ad3d5ac74bdeb0c797a03",
+    "stock\\vendor-etc\\selinux\\plat_pub_versioned.cil": "6159017431b3b8c24601cd5bc9587df411583b238210f980b18279a3f6d05d50",
+    "integration\\fastrpc-permission-audit\\plat_sepolicy.cil": "f80e3aeb841ca64757daf019cc157eb414cd10eed7c6607ae25b083e43c16df2",
+    "integration\\fastrpc-permission-audit\\system_ext_sepolicy.cil": "3fb349c3bf36ebe2188b115e95d34345b7cf719684b52a75e8a10cddab8f0afe",
+    "integration\\fastrpc-permission-audit\\product_sepolicy.cil": "e9559e3b496d6ded6e24a5be0175eb6eab474cc9182c539fa1f413635018b0b5",
+    "integration\\nfc-ir-audit\\consumerir_lirc.c": "3d51403203c020cc44b8634cf6f9335703320a188f45b0e46c38802908071417",
+    "integration\\nfc-ir-audit\\consumerir.qcom.lirc-candidate.so": "21fbb7191c571f110ae919d39cd3a5d77b8fc0495c265d4ae00ec5c38566f596",
+    "integration\\nfc-ir-audit\\ir_hal_abi.h": "e6bd97fdbb85c9f66ecad98cb0bb2f59a00b77e70b7379d5146b5c2a8d4c240f",
+    "integration\\nfc-ir-audit\\aosp-consumerir.h": "7b6428bf2b4e1efa11ba445263f54a59666b4d2c5b8de173ffa062fdfa725e9a",
+    "integration\\nfc-ir-audit\\aosp-hardware.h": "05cc2f0108d6c87e36384380559943d34acd104e3c2ade9aeba4415cfb23aee8",
+    "integration\\nfc-ir-audit\\new-ir-spi.c": "df48b330fd347e59ffc244b10245228276a675d5e91d0e5461036326c2b5a927",
+    "integration\\nfc-ir-audit\\new-lirc_dev.c": "745fd932a4078914b926b459cc5fbb5b9e3663fdf2c0b64dde1af0216e3753ea",
+    "integration\\nfc-ir-audit\\new-lirc.h": "423113b83ea4426f8096f60c0d492a3965df9e73234e8126b3cf997cdf832bd8",
+    "integration\\nfc-ir-audit\\candidate-file_contexts.fragment": "c32e47fed54b882edc874d44a76de0f9731c56c5b14fb299e2b40e31c63a9718",
+    "integration\\nfc-ir-audit\\candidate-ueventd.fragment.rc": "d4ebea40350873b109bcba133b2188636461518e9279ff64a2f6359d5533cb55",
+    "device-test\\current-observation-20261116\\ir-service-bitness.txt": "6867e30016e177dd0f9bd5560436a683ec14a35a0405b49574354296dad0394a",
+    "source-build\\root-support\\kernel-audit-subset\\security\\selinux\\avc.c": "8a93a20217bcf2e8121d6795510968e846b858ba7fd88b378575558afc36eb37",
+    "source-build\\root-support\\kernel-audit-subset\\security\\selinux\\hooks.c": "980f007fecab66df9a9d9f2dd903817103b533f7b777ce7e79fd5d4302b0fb80"
+  },
+  "ABI": {
+    "module_size": 248,
+    "hw_device_size": 120,
+    "ir_device_size": 184,
+    "method_offsets": {
+      "close": 112,
+      "transmit": 120,
+      "get_num_carrier_freqs": 128,
+      "get_carrier_freqs": 136
+    },
+    "evidence": "AOSP supplied full headers agree with ir_hal_abi.h; original ARM64 consumerir allocates184 and stores callbacks at0x70/0x78/0x80/0x88; existing harness dispatches actual HMI",
+    "actual_service": "Saved live process maps actual 64-bit hw/consumerir.qcom.so; stock service ELF64 AArch64 independently read; init user/group system"
+  },
+  "LIRC": {
+    "ioctl": {
+      "GET_FEATURES": "0x80046900",
+      "SET_SEND_MODE": "0x40046911",
+      "SET_SEND_CARRIER": "0x40046913"
+    },
+    "feature_mask": "0x102 = pulse send plus carrier control",
+    "kernel_bounds": "count odd <=1024, duration<=500000us, u32 product+500000 no overflow, summed periods<32768; candidate validates these and only removes trailing off gap into post-write sleep",
+    "waveform_example": {
+      "carrier": 38000,
+      "pattern_us": [
+        9000,
+        4500,
+        560
+      ],
+      "periods": [
+        342,
+        171,
+        21
+      ],
+      "u16_elements": 534,
+      "bytes": 1068,
+      "speed_hz": 608000
+    },
+    "limit": "Source/arithmetical check only; actual SPI waveform and receiver response remain unvalidated"
+  },
+  "errors_and_concurrency": {
+    "negative_errors": "open/ioctl/write errno preserved; no whole-buffer retry on error or short write; close/sleep failure branches inspected and additional authored tests requested",
+    "same_process": "Independent actual Bionic pthread test holds first38000Hz even-pattern tail gap while second56000Hz transmit waits; both finish with2 opens/writes/closes, no interleaving",
+    "test_sensitivity": "Local derived no-lock negative test exits90 on overlapping device ownership; production candidate unmodified",
+    "cross_process": "Atomic lock is process-local; kernel ioctl/write separately lock global device carrier. Do not claim cross-process carrier/write atomicity; require one service owning node unless explicit cross-process serialization is implemented."
+  },
+  "access_control": {
+    "DAC": "system:system0660 matches saved live service user/group; original root:root0600 lirc must be changed in future candidate",
+    "file_type": "precise /dev/lirc0 -> existing ir_spi_device; actual loaded HAL file originally vendor_file and 64-bit path; preserve original file label",
+    "base_allow_lines": [
+      12435,
+      12491,
+      12492
+    ],
+    "ioctl_xperm_targets": [
+      "apexd_devpts",
+      "binder_device",
+      "binder_device_32_0",
+      "devpts",
+      "devpts_32_0",
+      "loop_control_device_32_0",
+      "odsign_devpts",
+      "priv_app_devpts",
+      "tun_device",
+      "tun_device_32_0",
+      "untrusted_app_all_devpts",
+      "usb_serial_device_32_0",
+      "vendor_dmabuf_display_heap_device",
+      "vendor_dmabuf_system_heap_device",
+      "vendor_rpmb_device",
+      "wae_app_devpts"
+    ],
+    "ioctl_xperm_inventory": [
+      {
+        "file": "stock\\vendor-etc\\selinux\\vendor_sepolicy.cil",
+        "line": 3482,
+        "target": "usb_serial_device_32_0",
+        "rule": "(allowx hal_can_socketcan usb_serial_device_32_0 (ioctl chr_file (0x5401 0x5403 ((range 0x541e 0x541f)) 0x5423)))"
+      },
+      {
+        "file": "stock\\vendor-etc\\selinux\\vendor_sepolicy.cil",
+        "line": 3483,
+        "target": "usb_serial_device_32_0",
+        "rule": "(allowx hal_can_socketcan usb_serial_device_32_0 (ioctl chr_file (0x8910)))"
+      },
+      {
+        "file": "stock\\vendor-etc\\selinux\\vendor_sepolicy.cil",
+        "line": 4775,
+        "target": "vendor_dmabuf_system_heap_device",
+        "rule": "(allowx hal_graphics_composer_default vendor_dmabuf_system_heap_device (ioctl chr_file (0x4800)))"
+      },
+      {
+        "file": "stock\\vendor-etc\\selinux\\vendor_sepolicy.cil",
+        "line": 6473,
+        "target": "vendor_rpmb_device",
+        "rule": "(allowx tee_32_0 vendor_rpmb_device (ioctl chr_file (0xb301)))"
+      },
+      {
+        "file": "stock\\vendor-etc\\selinux\\vendor_sepolicy.cil",
+        "line": 6842,
+        "target": "loop_control_device_32_0",
+        "rule": "(allowx vendor_vm_mgr loop_control_device_32_0 (ioctl chr_file (0x4c82)))"
+      },
+      {
+        "file": "stock\\vendor-etc\\selinux\\vendor_sepolicy.cil",
+        "line": 8741,
+        "target": "vendor_rpmb_device",
+        "rule": "(allowx tee_32_0 vendor_rpmb_device (ioctl chr_file (0xb301)))"
+      },
+      {
+        "file": "stock\\vendor-etc\\selinux\\vendor_sepolicy.cil",
+        "line": 9460,
+        "target": "vendor_dmabuf_display_heap_device",
+        "rule": "(allowx hal_camera_default vendor_dmabuf_display_heap_device (ioctl chr_file (0x4800)))"
+      },
+      {
+        "file": "stock\\vendor-etc\\selinux\\plat_pub_versioned.cil",
+        "line": 5083,
+        "target": "tun_device_32_0",
+        "rule": "(allowx base_typeattr_193_32_0 tun_device_32_0 (ioctl chr_file (0x54d2)))"
+      },
+      {
+        "file": "stock\\vendor-etc\\selinux\\plat_pub_versioned.cil",
+        "line": 5588,
+        "target": "binder_device_32_0",
+        "rule": "(allowx domain binder_device_32_0 (ioctl chr_file (0x6201 0x6203 ((range 0x6205 0x6209)) ((range 0x620b 0x620d)) 0x6210)))"
+      },
+      {
+        "file": "stock\\vendor-etc\\selinux\\plat_pub_versioned.cil",
+        "line": 5716,
+        "target": "devpts_32_0",
+        "rule": "(allowx domain devpts_32_0 (ioctl chr_file (((range 0x5401 0x5404)) 0x540b ((range 0x540e 0x5411)) ((range 0x5413 0x5414)) ((range 0x5450 0x5451)))))"
+      },
+      {
+        "file": "stock\\vendor-etc\\selinux\\plat_pub_versioned.cil",
+        "line": 5741,
+        "target": "tun_device_32_0",
+        "rule": "(allowx domain tun_device_32_0 (ioctl chr_file (((range 0x5450 0x5451)))))"
+      },
+      {
+        "file": "stock\\vendor-etc\\selinux\\plat_pub_versioned.cil",
+        "line": 9430,
+        "target": "tun_device_32_0",
+        "rule": "(allowx netd_32_0 tun_device_32_0 (ioctl chr_file (0x54ca 0x54d2)))"
+      },
+      {
+        "file": "stock\\vendor-etc\\selinux\\plat_pub_versioned.cil",
+        "line": 10033,
+        "target": "tun_device_32_0",
+        "rule": "(allowx racoon_32_0 tun_device_32_0 (ioctl chr_file (0x54ca)))"
+      },
+      {
+        "file": "integration\\fastrpc-permission-audit\\plat_sepolicy.cil",
+        "line": 8835,
+        "target": "apexd_devpts",
+        "rule": "(allowx apexd apexd_devpts (ioctl chr_file ((range 0x5401 0x5404) 0x540b (range 0x540e 0x5411) (range 0x5413 0x5414) (range 0x5450 0x5451))))"
+      },
+      {
+        "file": "integration\\fastrpc-permission-audit\\plat_sepolicy.cil",
+        "line": 9073,
+        "target": "tun_device",
+        "rule": "(allowx base_typeattr_244 tun_device (ioctl chr_file (0x54d2)))"
+      },
+      {
+        "file": "integration\\fastrpc-permission-audit\\plat_sepolicy.cil",
+        "line": 12086,
+        "target": "tun_device",
+        "rule": "(allowx bluetooth tun_device (ioctl chr_file (0x54ca 0x54d2)))"
+      },
+      {
+        "file": "integration\\fastrpc-permission-audit\\plat_sepolicy.cil",
+        "line": 13524,
+        "target": "binder_device",
+        "rule": "(allowx domain binder_device (ioctl chr_file (0x6201 0x6203 (range 0x6205 0x6209) (range 0x620b 0x620d) (range 0x6210 0x6211))))"
+      },
+      {
+        "file": "integration\\fastrpc-permission-audit\\plat_sepolicy.cil",
+        "line": 13626,
+        "target": "devpts",
+        "rule": "(allowx domain devpts (ioctl chr_file ((range 0x5401 0x5404) 0x540b (range 0x540e 0x5411) (range 0x5413 0x5414) (range 0x5450 0x5451))))"
+      },
+      {
+        "file": "integration\\fastrpc-permission-audit\\plat_sepolicy.cil",
+        "line": 13651,
+        "target": "tun_device",
+        "rule": "(allowx domain tun_device (ioctl chr_file ((range 0x5450 0x5451))))"
+      },
+      {
+        "file": "integration\\fastrpc-permission-audit\\plat_sepolicy.cil",
+        "line": 23152,
+        "target": "tun_device",
+        "rule": "(allowx netd tun_device (ioctl chr_file (0x54ca 0x54d2)))"
+      },
+      {
+        "file": "integration\\fastrpc-permission-audit\\plat_sepolicy.cil",
+        "line": 23468,
+        "target": "tun_device",
+        "rule": "(allowx network_stack tun_device (ioctl chr_file (0x54ca 0x54cd 0x54d2 0x54e2)))"
+      },
+      {
+        "file": "integration\\fastrpc-permission-audit\\plat_sepolicy.cil",
+        "line": 23654,
+        "target": "odsign_devpts",
+        "rule": "(allowx odsign odsign_devpts (ioctl chr_file ((range 0x5401 0x5404) 0x540b (range 0x540e 0x5411) (range 0x5413 0x5414) (range 0x5450 0x5451))))"
+      },
+      {
+        "file": "integration\\fastrpc-permission-audit\\plat_sepolicy.cil",
+        "line": 24282,
+        "target": "priv_app_devpts",
+        "rule": "(allowx priv_app priv_app_devpts (ioctl chr_file ((range 0x5401 0x5404) 0x540b (range 0x540e 0x5411) (range 0x5413 0x5414) (range 0x5450 0x5451))))"
+      },
+      {
+        "file": "integration\\fastrpc-permission-audit\\plat_sepolicy.cil",
+        "line": 27954,
+        "target": "tun_device",
+        "rule": "(allowx system_server tun_device (ioctl chr_file (0x54ca 0x54cd 0x54d2 0x54e2)))"
+      },
+      {
+        "file": "integration\\fastrpc-permission-audit\\plat_sepolicy.cil",
+        "line": 28650,
+        "target": "binder_device",
+        "rule": "(allowx system_server binder_device (ioctl chr_file ((range 0x620e 0x620f))))"
+      },
+      {
+        "file": "integration\\fastrpc-permission-audit\\plat_sepolicy.cil",
+        "line": 29872,
+        "target": "untrusted_app_all_devpts",
+        "rule": "(allowx untrusted_app_all untrusted_app_all_devpts (ioctl chr_file ((range 0x5401 0x5404) 0x540b (range 0x540e 0x5411) (range 0x5413 0x5414) (range 0x5450 0x5451))))"
+      },
+      {
+        "file": "integration\\fastrpc-permission-audit\\system_ext_sepolicy.cil",
+        "line": 4911,
+        "target": "wae_app_devpts",
+        "rule": "(allowx wae_app wae_app_devpts (ioctl chr_file ((range 0x5401 0x5404) 0x540b (range 0x540e 0x5411) (range 0x5413 0x5414) (range 0x5450 0x5451))))"
+      }
+    ],
+    "static_conclusion": "No chr_file allowx target in complete original generated CIL matches ir_spi_device or its attributes. Existing general ioctl grant suffices under fixed kernel no-xperm tuple semantics; no new broad allowx needed for0x6900/6911/6913.",
+    "limit": "Not a live compiled-policy/AVC or final integrated-image permission test",
+    "kernel_source_checks": {
+      "hooks.c:3695-3696": "ioctl command u16 projected driver=cmd>>8, nr=cmd&0xff",
+      "hooks.c:3763-3764": "default ioctl requires FILE__IOCTL through ioctl_has_perm",
+      "avc.c:1059-1061": "No extended permissions defined for tuple: use ordinary av_decision only",
+      "avc.c:1073-1075": "With tuple xperms, absent driver removes requested permission",
+      "avc.c:1089-1090": "With driver xperms, disallowed command removes requested permission",
+      "IR_commands_projection": [
+        "0x6900",
+        "0x6911",
+        "0x6913"
+      ],
+      "source_provenance": "Exact supplied225ffe72 kernel audit subset read directly in this independent review; hashes above"
+    }
+  },
+  "remaining_gates": [
+    "Actual hw_get_module selection/full HIDL caller and CFI with installed64-bit hw path",
+    "Final candidate ueventd/file_contexts integration and enforcing DAC/SELinux ioctl behavior",
+    "Actual LIRC driver, SPI/regulator, carrier/duty-cycle, receiver and Android app response",
+    "Single owning service or cross-process carrier transaction serialization",
+    "Retain OEM Fastboot and preserve frozen images; all this review was offline"
+  ]
+}

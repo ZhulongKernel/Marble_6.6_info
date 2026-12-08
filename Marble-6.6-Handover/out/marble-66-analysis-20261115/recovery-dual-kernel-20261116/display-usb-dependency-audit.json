@@ -1,0 +1,629 @@
+{
+  "roots": [
+    "msm_drm.ko",
+    "dwc3-msm.ko",
+    "phy-msm-snps-eusb2.ko",
+    "phy-msm-ssusb-qmp.ko",
+    "repeater-i2c-eusb2.ko",
+    "ucsi_qti_glink.ko"
+  ],
+  "closure_count": 51,
+  "ordered": [
+    {
+      "module": "spmi-pmic-arb.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": []
+    },
+    {
+      "module": "msm_ext_display.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": false,
+      "dependencies": []
+    },
+    {
+      "module": "qmi_helpers.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": []
+    },
+    {
+      "module": "qcom_pdr_msg.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "qmi_helpers.ko"
+      ]
+    },
+    {
+      "module": "smem.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": []
+    },
+    {
+      "module": "qcom_smd.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "smem.ko"
+      ]
+    },
+    {
+      "module": "debug_symbol.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": []
+    },
+    {
+      "module": "gh_msgq.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": []
+    },
+    {
+      "module": "gh_dbl.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": []
+    },
+    {
+      "module": "gh_arm_drv.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": []
+    },
+    {
+      "module": "gh_rm_drv.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "minidump.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "smem.ko",
+        "debug_symbol.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "qcom_ipc_logging.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "minidump.ko",
+        "smem.ko",
+        "debug_symbol.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "qcom_glink.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "qcom_ipc_logging.ko",
+        "minidump.ko",
+        "smem.ko",
+        "debug_symbol.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "qcom_glink_smem.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "qcom_glink.ko",
+        "qcom_ipc_logging.ko",
+        "minidump.ko",
+        "smem.ko",
+        "debug_symbol.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "rproc_qcom_common.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "qcom_smd.ko",
+        "qcom_glink_smem.ko",
+        "qcom_glink.ko",
+        "qcom_ipc_logging.ko",
+        "minidump.ko",
+        "smem.ko",
+        "debug_symbol.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "pdr_interface.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "qcom_pdr_msg.ko",
+        "qmi_helpers.ko",
+        "rproc_qcom_common.ko",
+        "qcom_smd.ko",
+        "qcom_glink_smem.ko",
+        "qcom_glink.ko",
+        "qcom_ipc_logging.ko",
+        "minidump.ko",
+        "smem.ko",
+        "debug_symbol.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "qti_pmic_glink.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "pdr_interface.ko",
+        "qcom_pdr_msg.ko",
+        "qmi_helpers.ko",
+        "rproc_qcom_common.ko",
+        "qcom_smd.ko",
+        "qcom_glink_smem.ko",
+        "qcom_glink.ko",
+        "qcom_ipc_logging.ko",
+        "minidump.ko",
+        "smem.ko",
+        "debug_symbol.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "altmode-glink.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": false,
+      "dependencies": [
+        "qti_pmic_glink.ko",
+        "pdr_interface.ko",
+        "qcom_pdr_msg.ko",
+        "qmi_helpers.ko",
+        "rproc_qcom_common.ko",
+        "qcom_smd.ko",
+        "qcom_glink_smem.ko",
+        "qcom_glink.ko",
+        "qcom_ipc_logging.ko",
+        "minidump.ko",
+        "smem.ko",
+        "debug_symbol.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "qcom-scm.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "secure_buffer.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "qcom-scm.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "mem_buf_dev.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "secure_buffer.ko",
+        "qcom-scm.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "smcinvoke_dlkm.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": false,
+      "dependencies": [
+        "mem_buf_dev.ko",
+        "secure_buffer.ko",
+        "qcom-scm.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "hdcp_qseecom_dlkm.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": false,
+      "dependencies": [
+        "smcinvoke_dlkm.ko",
+        "mem_buf_dev.ko",
+        "secure_buffer.ko",
+        "qcom-scm.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "drm_display_helper.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": false,
+      "dependencies": []
+    },
+    {
+      "module": "mdt_loader.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": false,
+      "dependencies": [
+        "qcom-scm.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "gunyah_loader.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": false,
+      "dependencies": [
+        "mdt_loader.ko",
+        "secure_buffer.ko",
+        "qcom-scm.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "gh_irq_lend.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": false,
+      "dependencies": [
+        "gunyah_loader.ko",
+        "mdt_loader.ko",
+        "secure_buffer.ko",
+        "qcom-scm.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "gh_mem_notifier.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": false,
+      "dependencies": [
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "cmd-db.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": []
+    },
+    {
+      "module": "qcom_rpmh.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "cmd-db.ko",
+        "qcom_ipc_logging.ko",
+        "minidump.ko",
+        "smem.ko",
+        "debug_symbol.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "msm_dma_iommu_mapping.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": false,
+      "dependencies": []
+    },
+    {
+      "module": "repeater.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": []
+    },
+    {
+      "module": "redriver.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": []
+    },
+    {
+      "module": "proxy-consumer.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": false,
+      "dependencies": []
+    },
+    {
+      "module": "debug-regulator.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": []
+    },
+    {
+      "module": "gdsc-regulator.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "proxy-consumer.ko",
+        "debug-regulator.ko"
+      ]
+    },
+    {
+      "module": "clk-qcom.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "gdsc-regulator.ko",
+        "proxy-consumer.ko",
+        "debug-regulator.ko"
+      ]
+    },
+    {
+      "module": "dwc3-msm.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "repeater.ko",
+        "redriver.ko",
+        "qcom_ipc_logging.ko",
+        "minidump.ko",
+        "smem.ko",
+        "debug_symbol.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko",
+        "clk-qcom.ko",
+        "gdsc-regulator.ko",
+        "proxy-consumer.ko",
+        "debug-regulator.ko"
+      ]
+    },
+    {
+      "module": "llcc-qcom.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": []
+    },
+    {
+      "module": "msm-mmrm.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": false,
+      "dependencies": [
+        "clk-qcom.ko",
+        "gdsc-regulator.ko",
+        "proxy-consumer.ko",
+        "debug-regulator.ko"
+      ]
+    },
+    {
+      "module": "qcom_iommu_util.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "qcom-scm.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "panel_event_notifier.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": []
+    },
+    {
+      "module": "ucsi_qti_glink.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "qti_pmic_glink.ko",
+        "pdr_interface.ko",
+        "qcom_pdr_msg.ko",
+        "qmi_helpers.ko",
+        "rproc_qcom_common.ko",
+        "qcom_smd.ko",
+        "qcom_glink_smem.ko",
+        "qcom_glink.ko",
+        "qcom_ipc_logging.ko",
+        "minidump.ko",
+        "smem.ko",
+        "debug_symbol.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "qti-regmap-debugfs.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": false,
+      "dependencies": []
+    },
+    {
+      "module": "fsa4480-i2c.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": false,
+      "dependencies": [
+        "ucsi_qti_glink.ko",
+        "qti_pmic_glink.ko",
+        "qti-regmap-debugfs.ko",
+        "pdr_interface.ko",
+        "qcom_pdr_msg.ko",
+        "qmi_helpers.ko",
+        "rproc_qcom_common.ko",
+        "qcom_smd.ko",
+        "qcom_glink_smem.ko",
+        "qcom_glink.ko",
+        "qcom_ipc_logging.ko",
+        "minidump.ko",
+        "smem.ko",
+        "debug_symbol.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "pinctrl-msm.ko",
+      "in_vendor_boot": true,
+      "explicit_log_evidence": false,
+      "dependencies": [
+        "qcom-scm.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "msm_drm.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": false,
+      "dependencies": [
+        "spmi-pmic-arb.ko",
+        "msm_ext_display.ko",
+        "altmode-glink.ko",
+        "hdcp_qseecom_dlkm.ko",
+        "smcinvoke_dlkm.ko",
+        "drm_display_helper.ko",
+        "gh_irq_lend.ko",
+        "gunyah_loader.ko",
+        "gh_mem_notifier.ko",
+        "qcom_rpmh.ko",
+        "cmd-db.ko",
+        "msm_dma_iommu_mapping.ko",
+        "dwc3-msm.ko",
+        "repeater.ko",
+        "redriver.ko",
+        "mdt_loader.ko",
+        "llcc-qcom.ko",
+        "msm-mmrm.ko",
+        "qcom_iommu_util.ko",
+        "panel_event_notifier.ko",
+        "fsa4480-i2c.ko",
+        "ucsi_qti_glink.ko",
+        "qti_pmic_glink.ko",
+        "qti-regmap-debugfs.ko",
+        "pdr_interface.ko",
+        "qcom_pdr_msg.ko",
+        "qmi_helpers.ko",
+        "pinctrl-msm.ko",
+        "mem_buf_dev.ko",
+        "secure_buffer.ko",
+        "qcom-scm.ko",
+        "rproc_qcom_common.ko",
+        "qcom_smd.ko",
+        "qcom_glink_smem.ko",
+        "qcom_glink.ko",
+        "qcom_ipc_logging.ko",
+        "minidump.ko",
+        "smem.ko",
+        "debug_symbol.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko",
+        "clk-qcom.ko",
+        "gdsc-regulator.ko",
+        "proxy-consumer.ko",
+        "debug-regulator.ko"
+      ]
+    },
+    {
+      "module": "phy-msm-snps-eusb2.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "repeater.ko",
+        "qcom-scm.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    {
+      "module": "phy-msm-ssusb-qmp.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": []
+    },
+    {
+      "module": "repeater-i2c-eusb2.ko",
+      "in_vendor_boot": false,
+      "explicit_log_evidence": true,
+      "dependencies": [
+        "repeater.ko",
+        "qti-regmap-debugfs.ko"
+      ]
+    }
+  ],
+  "softdeps": "# Soft dependencies extracted from modules themselves.\nsoftdep q6_notifier_dlkm pre: qcom_q6v5_pas\nsoftdep msm_video pre: msm-mmrm\nsoftdep msm_kgsl pre: arm_smmu nvmem_qfprom socinfo governor_msm_adreno_tz governor_gpubw_mon\nsoftdep spcom pre: spss_utils\nsoftdep msm_eva pre: msm-mmrm\nsoftdep phy_msm_snps_eusb2 pre: repeater-i2c-eusb2\nsoftdep qsee_ipc_irq_bridge pre: qcom_ipcc\nsoftdep smem pre: qcom_hwspinlock\nsoftdep dwc3_msm pre: phy-generic phy-msm-snps-hs phy-msm-ssusb-qmp eud\nsoftdep pinctrl_msm pre: qcom-pdc\nsoftdep machine_dlkm pre: bt_fm_slim\nsoftdep ipam pre: arm_smmu\nsoftdep sched_walt pre: socinfo\nsoftdep leds_qti_tri_led pre: pwm-qti-lpg\nsoftdep spss_utils pre: qcom_spss\n",
+  "limits": "Symbol dependencies are not all probe/DT dependencies; missing log evidence is not proof of absent module. No runtime changes."
+}

@@ -1,0 +1,98 @@
+{
+  "passed": true,
+  "encoding_checks": [
+    "UTF-8",
+    "UTF-16LE",
+    "UTF-16BE"
+  ],
+  "components": {
+    "recovery": {
+      "original": {
+        "size": 8864896,
+        "sha256": "462c099211f77332bbb4abf8e85b2bdc35ec56bccec840a5c25f6726940ab48c",
+        "class": "ELF64",
+        "machine": "AArch64",
+        "type": "DYN (Position-Independent Executable file)",
+        "interpreter": "/system/bin/linker64",
+        "needed": [
+          "libc.so",
+          "libdl.so",
+          "libm.so"
+        ],
+        "undefined_symbols_sha256": "23f141574bfa7505f3243fee1f6a2942c8d0214f1c202c2d050e64716a89da4e",
+        "undefined_symbol_names": 213,
+        "path_hits": [
+          "/home/",
+          "<hostname>",
+          "skyward-cargo",
+          "zeroarch"
+        ]
+      },
+      "rebuilt": {
+        "size": 8855936,
+        "sha256": "b33413c4d294c285d18560423f0764425e50b724b0782cff627f340631694b01",
+        "class": "ELF64",
+        "machine": "AArch64",
+        "type": "DYN (Position-Independent Executable file)",
+        "interpreter": "/system/bin/linker64",
+        "needed": [
+          "libc.so",
+          "libdl.so",
+          "libm.so"
+        ],
+        "undefined_symbols_sha256": "23f141574bfa7505f3243fee1f6a2942c8d0214f1c202c2d050e64716a89da4e",
+        "undefined_symbol_names": 213,
+        "path_hits": []
+      },
+      "ABI_comparison": {
+        "class": true,
+        "machine": true,
+        "type": true,
+        "interpreter": true,
+        "needed": true,
+        "undefined_symbols_sha256": true
+      },
+      "passed": true
+    },
+    "system-init": {
+      "original": {
+        "size": 1042008,
+        "sha256": "f6ec5468f53d5373901cf16bcfa8bb31c12e45a755bd9bdef107522f4c602b48",
+        "class": "ELF64",
+        "machine": "AArch64",
+        "type": "EXEC (Executable file)",
+        "interpreter": null,
+        "needed": [],
+        "undefined_symbols_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "undefined_symbol_names": 0,
+        "path_hits": [
+          "/home/",
+          "<hostname>",
+          "skyward-cargo",
+          "zeroarch"
+        ]
+      },
+      "rebuilt": {
+        "size": 1041432,
+        "sha256": "4b66f9a1615264e88cab58daadae9afea723e65023c0f71309b939cd100acb29",
+        "class": "ELF64",
+        "machine": "AArch64",
+        "type": "EXEC (Executable file)",
+        "interpreter": null,
+        "needed": [],
+        "undefined_symbols_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "undefined_symbol_names": 0,
+        "path_hits": []
+      },
+      "ABI_comparison": {
+        "class": true,
+        "machine": true,
+        "type": true,
+        "interpreter": true,
+        "needed": true,
+        "undefined_symbols_sha256": true
+      },
+      "passed": true
+    }
+  }
+}

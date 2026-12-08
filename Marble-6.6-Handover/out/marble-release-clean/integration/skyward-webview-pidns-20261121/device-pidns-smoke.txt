@@ -1,0 +1,30 @@
+Linux localhost 6.6.144-4k-marble-r1 #1 SMP PREEMPT Thu Nov 19 12:00:00 UTC 2026 aarch64
+CONFIG_PID_NS=y
+CONFIG_ANDROID_BINDERFS=y
+tmpfs /dev tmpfs rw,seclabel,nosuid,relatime,size=7735884k,nr_inodes=1933971,mode=755 0 0
+/dev/block/bootdevice/by-name/metadata /metadata ext4 rw,seclabel,nosuid,nodev,noatime,discard 0 0
+BinderFS filesystem: present
+PID namespace limit interface: present
+Skyward ramdisk marker: present
+Guest binder: 506:8, Binder protocol 8
+Guest hwbinder: 506:9, Binder protocol 8
+Guest vndbinder: 506:10, Binder protocol 8
+Scratch data is on private tmpfs; no Android services started
+Private PID namespace: a test child became PID 1
+init.svc.servicemanager=running
+init.svc.hwservicemanager=running
+init.svc.surfaceflinger=
+init.svc.zygote=
+drwxr-xr-x  4 root root  80 2026-11-21 09:26 /apex
+drwxr-xr-x  2 root root  80 2026-11-21 09:26 /dev/dri
+drwxr-xr-x  2 root root  60 1970-09-22 02:57 /linkerconfig
+drwxr-xr-x 19 root root 326 2009-01-01 00:00 /mnt/product
+drwxr-xr-x 33 root root 796 2009-01-01 00:00 /mnt/system
+drwxr-xr-x  3 root root  60 2026-11-21 09:26 /mnt/vendor
+tmpfs /apex tmpfs rw,seclabel,nosuid,nodev,noexec,relatime,size=7735884k,nr_inodes=1933971,mode=755 0 0
+/dev/block/dm-2 /mnt/product erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/dm-3 /mnt/system erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+41e6e665e1ca4f04a51addb885166a7d4beb9cb539e04c2e2870ec1b51e0578c  /dev/block/by-name/boot_a
+98d4906f3b706e7cc0f5a1cbb57032ac7a8fa2064472a8942eafcfa7131e71a3  /dev/block/by-name/recovery_a
+81b4593c5232269f841f83f4527d1c414df0b212d22aee72602a11a751b25698  /dev/block/by-name/vendor_boot_a
+15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6  /dev/block/by-name/vbmeta_a

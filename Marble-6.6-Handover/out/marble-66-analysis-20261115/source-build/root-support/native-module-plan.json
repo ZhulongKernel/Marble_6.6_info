@@ -1,0 +1,236 @@
+{
+  "status": "NATIVE_COMMANDS_PREPARED_NOT_COMPILED",
+  "kernel_commit": "225ffe72c6f3d2a285bb682b33157d9b85daf52b",
+  "modules_commit": "65014260f19ab34922f2a3a2069a90fc0191bf95",
+  "target": "waipio/perf + marble",
+  "steps": [
+    {
+      "path": "qcom/opensource/mmrm-driver",
+      "make_vars": {
+        "MMRM_ROOT": "{ROOT}"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "1e07d812a6f9d89a132e6fd6fddf30d393c7faa6a9d4e009b07ef7a194b6a476"
+    },
+    {
+      "path": "qcom/opensource/securemsm-kernel",
+      "make_vars": {
+        "SSG_MODULE_ROOT": "{ROOT}",
+        "CONFIG_DISABLE_TEST_MODULES": "y"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "45ad799d970c05ca1dd96b92c543786ef2f2262558f44cce961bb8e3ab22ade5"
+    },
+    {
+      "path": "qcom/opensource/synx-kernel-v1",
+      "make_vars": {
+        "SYNX_ROOT": "{ROOT}"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "26ba4e653b4136738eb91221f701746264e463a0b338891afecbfd607e8d7876"
+    },
+    {
+      "path": "qcom/opensource/mm-drivers/sync_fence",
+      "make_vars": {
+        "SYNC_FENCE_ROOT": "{MODULES}/qcom/opensource/mm-drivers/",
+        "CONFIG_QCOM_SPEC_SYNC": "m"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "6b0c1fabf391cdcfc9a2de89f19c023cb76d74bbdd09ae79007700863f32da93"
+    },
+    {
+      "path": "qcom/opensource/mm-drivers/msm_ext_display",
+      "make_vars": {
+        "MSM_EXT_DISPLAY_ROOT": "{MODULES}/qcom/opensource/mm-drivers",
+        "CONFIG_MSM_EXT_DISPLAY": "m"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "4fcd424d65bad9e4979a4fe7aaa85ccf3780138c1d85468dfecc3c3bdc25ebe6"
+    },
+    {
+      "path": "qcom/opensource/display-drivers",
+      "make_vars": {
+        "DISPLAY_ROOT": "{ROOT}",
+        "CONFIG_DRM_MSM": "m"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "19797f3799bb30faea956d3e83598a9709e883c23fd9abadcac2e321160c089f"
+    },
+    {
+      "path": "qcom/opensource/graphics-kernel",
+      "make_vars": {
+        "KGSL_PATH": "{ROOT}",
+        "CONFIG_QCOM_KGSL": "m"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "7281594f33a3e88e0c86979405f86964f1301da149b59538fd439bfed040cbb4"
+    },
+    {
+      "path": "qcom/opensource/dsp-kernel",
+      "make_vars": {
+        "DSP_ROOT": "{ROOT}"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "f3bd854d3b2b48e7e8b969f5af0a64992c56ed79ef27d6bb75d069d45dc360c2"
+    },
+    {
+      "path": "qcom/opensource/audio-kernel",
+      "make_vars": {
+        "AUDIO_ROOT": "{ROOT}",
+        "MODNAME": "audio_dlkm"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "afd16c446a8e5d48c42d49df397915aad3faf141636463c47d8c65b3d04da463"
+    },
+    {
+      "path": "qcom/opensource/bt-kernel",
+      "make_vars": {
+        "BT_ROOT": "{ROOT}"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "44072cf8cf4cc2c256793066a72d9950cc158a5d1e03e5bba2134f5635b475da"
+    },
+    {
+      "path": "qcom/opensource/camera-kernel",
+      "make_vars": {
+        "CAMERA_KERNEL_ROOT": "{ROOT}",
+        "KERNEL_ROOT": "{KERNEL}"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "bce3fd8a1459de18ae99cdfcc961257c631e53b547687017e620ea46663a91ea"
+    },
+    {
+      "path": "qcom/opensource/video-driver",
+      "make_vars": {
+        "VIDEO_ROOT": "{ROOT}"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "9e072df1cf2ccfa252a2bf136baf3e500bd91d2b411394cef03947bde2840879"
+    },
+    {
+      "path": "qcom/opensource/eva-kernel-v1",
+      "make_vars": {
+        "EVA_ROOT": "{ROOT}"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "26ba4e653b4136738eb91221f701746264e463a0b338891afecbfd607e8d7876"
+    },
+    {
+      "path": "qcom/opensource/spu-kernel",
+      "make_vars": {
+        "SPU_ROOT": "{ROOT}"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "95549e57d1c99335cd68b74def0d968661782eeb772d2e53f2e7fa0bc8c9cd16"
+    },
+    {
+      "path": "qcom/opensource/wlan/platform",
+      "make_vars": {
+        "WLAN_PLATFORM_ROOT": "{ROOT}"
+      },
+      "config_files": [
+        "qcom/opensource/wlan/platform/cnss2/waipio_gki_defconfig",
+        "qcom/opensource/wlan/platform/cnss_genl/waipio_gki_defconfig",
+        "qcom/opensource/wlan/platform/cnss_prealloc/waipio_gki_defconfig",
+        "qcom/opensource/wlan/platform/cnss_utils/waipio_gki_defconfig"
+      ],
+      "Kbuild_sha256": "b394c552b00a7a0dbcb443198a44f488926a05dfee4106080279fc8f07a04897"
+    },
+    {
+      "path": "qcom/opensource/wlan/qcacld-3.0",
+      "make_vars": {
+        "WLAN_ROOT": "{ROOT}",
+        "MODNAME": "qca_cld3",
+        "CONFIG_QCA_CLD_WLAN": "m",
+        "CONFIG_QCA_CLD_WLAN_PROFILE": "waipio_gki_qca6490",
+        "WLAN_COMMON_ROOT": "cmn",
+        "WLAN_FW_API": "{MODULES}/qcom/opensource/wlan/fw-api/",
+        "WLAN_PLATFORM_INC": "{MODULES}/qcom/opensource/wlan/platform/inc"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "9082f4828a020068ff31b7d875aaf332159d1ca8390fb8543727b3f37d72b311"
+    },
+    {
+      "path": "qcom/opensource/datarmnet/core",
+      "make_vars": {
+        "CONFIG_RMNET_DATA": "m"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "023650d25f548147f8bfc97d2a5df3b134cbe673ae631e9e657c8ef941f4677d"
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/aps",
+      "make_vars": {},
+      "config_files": [],
+      "Kbuild_sha256": "fdccdd4ece132d1ed535639d63d448014543a756b4691b3b0c50fc2d5f8abf0a"
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/mem",
+      "make_vars": {},
+      "config_files": [],
+      "Kbuild_sha256": "1ea1038a8fcd0563c1fe0130a114b41dd4fa8007d4887e9d3dc2aca630a22026"
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/offload",
+      "make_vars": {},
+      "config_files": [],
+      "Kbuild_sha256": "43172b4a62745888322a378afe12337bd271b69a44d2e33516421dc81c3e1f94"
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/perf",
+      "make_vars": {},
+      "config_files": [],
+      "Kbuild_sha256": "84320cbb86b4345eae1b26d83c93f2e3c9fc10c0f41528d8276ec532f85ca46a"
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/perf_tether",
+      "make_vars": {},
+      "config_files": [],
+      "Kbuild_sha256": "4ddee3f32cd3a181e2403dc03a2efdb4a8405b89cf3007d7c484ed02b77781cc"
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/sch",
+      "make_vars": {},
+      "config_files": [],
+      "Kbuild_sha256": "efdfd579ee63377d27dae40dd74c43492536d3ba099497eb3115ca656c958282"
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/shs",
+      "make_vars": {},
+      "config_files": [],
+      "Kbuild_sha256": "3e810e549907ae54a87a7cb40180d4dd607e0ae728cb785ca8b4b1514046b76c"
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/wlan",
+      "make_vars": {},
+      "config_files": [],
+      "Kbuild_sha256": "83dac9f23ffcdec3fe77b7fe590506c7a330a122847bd250def254264655f6de"
+    },
+    {
+      "path": "nxp/opensource/driver",
+      "make_vars": {},
+      "config_files": [],
+      "Kbuild_sha256": "6384ad18f4074b968287a6099d9fc815206f06369ed6cdd8676b7eae7b240fbd"
+    },
+    {
+      "path": "st/opensource/driver",
+      "make_vars": {},
+      "config_files": [],
+      "Kbuild_sha256": "37391b75ad434ba733c561b066fd8b5ed93b53d7ccf0ec17f556b6d5e93dc0e3"
+    },
+    {
+      "path": "qcom/opensource/touch-drivers",
+      "make_vars": {
+        "TOUCH_ROOT": "{ROOT}"
+      },
+      "config_files": [],
+      "Kbuild_sha256": "d7f8d2e731cf7bb692c502d2d23f9efd8a03edd9168d06a06dc94061eb16b0a2"
+    }
+  ],
+  "limits": [
+    "First real build may reveal missing per-driver local_defines/DDK-only source selection; fix explicitly then rerun in a fresh isolated source/output copy",
+    "WLAN native Kbuild has parrot-only auto include; pass existing exact waipio configs and qca6490 profile without altering original sources",
+    "Do not infer output completeness from these commands; all441 expected filenames, CRC/CFI/signature/cert gates must pass",
+    "Bazel DDK build not available without full pinned build/kleaf workspace; native route preserves same effective base headers but needs actual verification"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source_sha256": "58850fb4ddfd874803b3f430981c36ebc252dd1130245b923b36ea3272244e0d",
+  "output_sha256": "4d22ad51207b668088821c1ce1aa012d775b9a1cf8d98de6e8130aac2ba56b4b",
+  "output": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/backlight-hal-audit/libsdmcore.nodelete.so",
+  "bytes": 862976,
+  "changed_byte_offsets": [
+    132820,
+    132821,
+    132822,
+    132823,
+    132824,
+    132825,
+    132826,
+    132827,
+    132828,
+    132829,
+    132831,
+    132832,
+    132833,
+    132834,
+    132835,
+    848056
+  ],
+  "old_needed": "libhidltransport.so",
+  "new_needed": "libmb_blfix.so",
+  "dependency_chain_preserved_by_adapter_needed": "libmb_blfix.so -> libhidltransport.so + libsdmutils.so",
+  "code_headers_relocations_dynamic_layout_unchanged": true,
+  "DT_FLAGS_1": {
+    "value_file_offset": 848056,
+    "original": 1,
+    "new": 9,
+    "DF_1_NODELETE": true,
+    "reason": "Pin root libsdmcore localgroup; Bionic ignores child-only NODELETE on root unload"
+  },
+  "string_file_offset": 132817,
+  "deployment_status": "OFFLINE_ONLY_UNTESTED_ON_ANDROID"
+}

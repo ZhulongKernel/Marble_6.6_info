@@ -1,0 +1,10 @@
+	linux-vdso.so.1 => [vdso] (0x74326bf94000)
+	liblog.so => /system/lib64/liblog.so (0x743268155000)
+	libcutils.so => /system/lib64/libcutils.so (0x743268c8b000)
+	libbase.so => /system/lib64/libbase.so (0x7432682c5000)
+	libutils.so => /system/lib64/libutils.so (0x74326939a000)
+	libhardware.so => /system/lib64/libhardware.so (0x743268263000)
+	libbinder_ndk.so => /mnt/system/system/lib64/libbinder_ndk.so (0x743268d52000)
+CANNOT LINK EXECUTABLE "/system/bin/linker64": cannot locate symbol "_ZN7android7BBinder21setTransactionCodeMapEPKNS_19TransactionCodeDataE" referenced by "/mnt/system/system/lib64/libbinder_ndk.so"...
+linker: CANNOT LINK EXECUTABLE "/system/bin/linker64": cannot locate symbol "_ZN7android7BBinder21setTransactionCodeMapEPKNS_19TransactionCodeDataE" referenced by "/mnt/system/system/lib64/libbinder_ndk.so"...
+

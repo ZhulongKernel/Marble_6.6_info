@@ -1,0 +1,13 @@
+{
+  "status": "PASS_QEMU_STATIC_ZIP_AND_REAL_RECOVERY_UNZIP",
+  "device_tested": false,
+  "file_sha256": "8936f4edea58a703f5c515a3e2a9c60d74002416a07a72e21747df2d9f5e5aef",
+  "tests": [
+    "two entries exact",
+    "CRC readback",
+    "real recovery ziptool",
+    "no overwrite",
+    "path traversal rejected",
+    "duplicate rejected"
+  ]
+}

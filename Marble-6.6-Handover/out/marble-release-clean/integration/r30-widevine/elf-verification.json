@@ -1,0 +1,24 @@
+{
+  "imports_from_native_mink": {
+    "liboemcrypto.so": [
+      "TZCom_getClientEnvObject",
+      "TZCom_getFdObject"
+    ],
+    "libtrustedapploader.so": [
+      "TZCom_getClientEnvObject"
+    ]
+  },
+  "native_mink_sha256": "c5b6624a779069dac5cc03e9b0de53b368e8bc585ffb9310f5fa6ee4476669f1",
+  "vendor_actions": {
+    "crypto_new": "53bdd6881c7d2d0ce17cdcd93b313f473b39eb268ab139e08e28f1aaf359040f",
+    "crypto_old": "a663a6dfdc82b0a262846d21c6264dc62c6071412e2cbabab3e7ff30fc346b08",
+    "mink": "b4202c8ceb649a829f00d8d5bfd548de7bfbb42d9370056be77791e88b234c63",
+    "tal": "460c67bee140ffba5ac4587dc3b54b5ea86b728094523596f3841abc09e33839",
+    "tal_new": "3a833124b9ebc67067228cb8b5e0ebc3ea182dc2ca5c60130d4a90e83ada0d50"
+  },
+  "verified_sources": [
+    "os3",
+    "os2",
+    "hypert"
+  ]
+}

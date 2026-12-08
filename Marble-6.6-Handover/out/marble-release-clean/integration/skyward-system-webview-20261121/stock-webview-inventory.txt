@@ -1,0 +1,68 @@
+/var/tmp/marble-runtime-arm64-20261119/root/usr/bin/dump.erofs: ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, BuildID[sha1]=f9bf6c89b80ed3cf12d25d2bc95e78392249cf99, for GNU/Linux 3.7.0, stripped
+Path : /
+Size: 289  On-disk size: 289  directory
+NID: 39   Links: 17   Layout: 2   Compression ratio: 100.00%
+Inode size: 32   Xattr size: 16
+Uid: 0   Gid: 0  Access: 0755/rwxr-xr-x
+Timestamp: 2009-01-01 08:00:00.000000000
+
+       NID TYPE  FILENAME
+        39    2  .
+        39    2  ..
+        50    2  app
+       121    2  bin
+ 143843840    2  data-app
+ 143843871    2  etc
+ 143843918    2  fonts
+ 143849344    2  framework
+ 143849364    2  lib
+ 143849375    2  lib64
+       125    2  media
+ 143849387    2  opcust
+       128    2  overlay
+       233    2  pangu
+       236    2  prebuilts
+ 143849390    2  priv-app
+       240    2  usr
+system:/system/bin   23239934    7  app_process
+system:/system/bin   23244123    1  app_process32
+system:/system/bin   23244127    1  app_process64
+system:/system/bin   23239956    7  hwservicemanager
+system:/system/bin   23240549    1  servicemanager
+system:/system/bin   23242664    1  surfaceflinger
+product:/app  143849521    2  TrichromeLibrary64
+product:/app  143849549    2  WebViewGoogle64
+Path : /app/WebViewGoogle64
+Path : /app/TrichromeLibrary64
+Path : /system/apex
+  23237484    1  com.android.art.capex
+Path : /system/etc/init
+  23266816    1  servicemanager.rc
+  23266870    1  surfaceflinger.rc
+# CONFIG_USER_NS is not set
+# CONFIG_PID_NS is not set
+CONFIG_ANDROID_BINDER_IPC=y
+CONFIG_ANDROID_BINDERFS=y
+# CONFIG_ANDROID_BINDER_IPC_SELFTEST is not set
+Path : /app/WebViewGoogle64
+Size: 58  On-disk size: 58  directory
+NID: 143849549   Links: 2   Layout: 2   Compression ratio: 100.00%
+Inode size: 32   Xattr size: 16
+Uid: 0   Gid: 0  Access: 0755/rwxr-xr-x
+Timestamp: 2009-01-01 08:00:00.000000000
+
+       NID TYPE  FILENAME
+ 143849549    2  .
+        50    2  ..
+ 143894770    1  WebViewGoogle64.apk
+Path : /app/TrichromeLibrary64
+Size: 61  On-disk size: 61  directory
+NID: 143849521   Links: 2   Layout: 2   Compression ratio: 100.00%
+Inode size: 32   Xattr size: 16
+Uid: 0   Gid: 0  Access: 0755/rwxr-xr-x
+Timestamp: 2009-01-01 08:00:00.000000000
+
+       NID TYPE  FILENAME
+ 143849521    2  .
+        50    2  ..
+ 143891698    1  TrichromeLibrary64.apk

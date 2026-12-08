@@ -1,0 +1,426 @@
+update_engine_sideload I 11-19 13:24:27   430   430 [INFO:sideload_main.cc(193)] Update Engine Sideloading starting
+cutils-trace E 11-19 13:24:27   430   430 Error opening trace file: No such file or directory (2)
+update_engine_sideload I 11-19 13:24:27   430   430 [INFO:boot_control_android.cc(68)] Loaded boot control hidl hal.
+update_engine_sideload I 11-19 13:24:27   430   430 [INFO:update_attempter_android.cc(191)] Skip ScheduleCleanupPreviousUpdate in sideload because ApplyPayload will call it later.
+update_engine_sideload W 11-19 13:24:27   430   430 [WARNING:update_attempter_android.cc(139)] read file /sys/devices/soc0/chip_name error
+update_engine_sideload I 11-19 13:24:27   430   430 [INFO:update_attempter_android.cc(315)] Using this install plan:
+update_engine_sideload I 11-19 13:24:27   430   430 [INFO:install_plan.cc(79)] InstallPlan: 
+type: new_update
+version: 
+source_slot: A
+target_slot: B
+initial url: file:///sideload/package.zip
+hash_checks_mandatory: false
+powerwash_required: false
+switch_slot_on_reboot: true
+run_post_install: true
+is_rollback: false
+rollback_data_save_requested: false
+write_verity: true
+Payload: 0
+  urls: ()
+  size: 6426820150
+  metadata_size: 246334
+  metadata_signature: 
+  hash: E7E0FE5F6C245BD10229026AC2C7010EB774460C75149EA351EA87295B621EC1
+  type: unknown
+  fingerprint: 
+  app_id: 
+  already_applied: false
+update_engine_sideload I 11-19 13:24:27   430   430 [INFO:postinstall_runner_action.cc(67)] postinstall mount point: /postinstall
+update_engine_sideload I 11-19 13:24:27   430   430 [INFO:metrics_utils.cc(318)] Number of Reboots during current update attempt = 0
+update_engine_sideload I 11-19 13:24:27   430   430 [INFO:metrics_utils.cc(326)] Payload Attempt Number = 1
+__bionic_open_tzdata: couldn't find any tzdata when looking for GMT!
+__bionic_open_tzdata: couldn't find any tzdata when looking for posixrules!
+update_engine_sideload I 11-19 13:24:27   430   430 [INFO:metrics_utils.cc(343)] Update Monotonic Timestamp Start = 1/1/1970 0:01:00 GMT
+update_engine_sideload I 11-19 13:24:27   430   430 [INFO:metrics_utils.cc(352)] Update Boot Timestamp Start = 1/1/1970 0:01:00 GMT
+update_engine_sideload I 11-19 13:24:27   430   430 [INFO:update_attempter_android.cc(713)] Scheduling an action processor start.
+update_engine_sideload I 11-19 13:24:27   430   430 [INFO:action_processor.cc(51)] ActionProcessor: starting UpdateBootFlagsAction
+update_engine_sideload I 11-19 13:24:27   430   430 [INFO:update_boot_flags_action.cc(45)] Marking booted slot as good.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:action_processor.cc(116)] ActionProcessor: finished UpdateBootFlagsAction with code ErrorCode::kSuccess
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:action_processor.cc(143)] ActionProcessor: starting CleanupPreviousUpdateAction
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:cleanup_previous_update_action.cc(149)] Starting/resuming CleanupPreviousUpdateAction
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:cleanup_previous_update_action.cc(189)] Boot completed, waiting on markBootSuccessful()
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr.cpp:381] [libfs_mgr]superblock s_max_mnt_count:65535,/dev/block/bootdevice/by-name/metadata
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr.cpp:248] [libfs_mgr]check_fs(): mount(/dev/block/bootdevice/by-name/metadata,/metadata,ext4)=0: Success
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr.cpp:256] [libfs_mgr]check_fs(): unmount(/metadata) succeeded
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr.cpp:277] [libfs_mgr]Not running /system/bin/e2fsck on /dev/block/sda17 (executable not in system image)
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr.cpp:882] [libfs_mgr]__mount(source=/dev/block/bootdevice/by-name/metadata,target=/metadata,type=ext4)=0: Success
+update_engine_sideload E 11-19 13:24:28   430   430 snapshot.cpp:3576] Couldn't access state file.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:cleanup_previous_update_action.cc(240)] Snapshot devices are not created
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot_stats.cpp:37] Read merge statistics file failed: No such file or directory
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:cleanup_previous_update_action.cc(261)] Waiting for any previous merge request to complete. This can take up to several minutes.
+update_engine_sideload E 11-19 13:24:28   430   430 snapshot.cpp:2518] Read state file failed: No such file or directory
+update_engine_sideload E 11-19 13:24:28   430   430 snapshot.cpp:2518] Read state file failed: No such file or directory
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:938] CheckMergeState for snapshots returned: 0
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:910] ProcessUpdateState handling state: 0
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:cleanup_previous_update_action.cc(287)] Can't find any snapshot to merge.
+update_engine_sideload E 11-19 13:24:28   430   430 snapshot.cpp:2518] Read state file failed: No such file or directory
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:cleanup_previous_update_action.cc(130)] Stopping/suspending/completing CleanupPreviousUpdateAction
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:cleanup_previous_update_action.cc(462)] Skip reporting merge stats in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:cleanup_previous_update_action.cc(130)] Stopping/suspending/completing CleanupPreviousUpdateAction
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:action_processor.cc(116)] ActionProcessor: finished CleanupPreviousUpdateAction with code ErrorCode::kSuccess
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:action_processor.cc(143)] ActionProcessor: starting InstallPlanAction
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:action_processor.cc(116)] ActionProcessor: finished InstallPlanAction with code ErrorCode::kSuccess
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:action_processor.cc(143)] ActionProcessor: starting DownloadAction
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:install_plan.cc(79)] InstallPlan: 
+type: new_update
+version: 
+source_slot: A
+target_slot: B
+initial url: file:///sideload/package.zip
+hash_checks_mandatory: false
+powerwash_required: false
+switch_slot_on_reboot: true
+run_post_install: true
+is_rollback: false
+rollback_data_save_requested: false
+write_verity: true
+Payload: 0
+  urls: ()
+  size: 6426820150
+  metadata_size: 246334
+  metadata_signature: 
+  hash: E7E0FE5F6C245BD10229026AC2C7010EB774460C75149EA351EA87295B621EC1
+  type: unknown
+  fingerprint: 
+  app_id: 
+  already_applied: false
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:download_action.cc(84)] Marking new slot as unbootable
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:multi_range_http_fetcher.cc(45)] starting first transfer
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:multi_range_http_fetcher.cc(74)] starting transfer of range 4451+6426820150
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(115)] Completed 0/? operations, 16384/6426820150 bytes downloaded (0%), overall progress 0%
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(346)] Manifest size in payload matches expected value from Omaha
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(1009)] Verifying using certificates: /system/etc/security/otacerts.zip
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:payload_verifier.cc(102)] signature blob size = 267
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:payload_verifier.cc(118)] Truncating the signature to its unpadded size: 256.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:payload_verifier.cc(155)] key_type: 6
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:payload_verifier.cc(156)] EVP_PKEY_RSA: 6
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:payload_verifier.cc(157)] EVP_PKEY_EC: 408
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:payload_verifier.cc(129)] Verified correct signature 1 out of 1 signatures.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:payload_metadata.cc(221)] Metadata hash signature matches value in Omaha response.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(1046)] Detected a 'full' payload.
+update_engine_sideload E 11-19 13:24:28   430   430 [ERROR:delta_performer.cc(1170)] The current OS build timestamp (1778256618) is newer than the maximum timestamp in the manifest (1778252730)
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(1086)] The current OS build allows downgrade, continuing to apply the payload with an older timestamp.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(808)] Preparing partitions for new update. last hash = , new hash = 5+D+X2wkW9ECKQJqwscBDrd0Rgx1FJ6jUeqHKVtiHsE=Bzvbo/86ST8vlYKTVDXgyGxFkn55DE1SKpBNiZbKuEY=
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(1396)] Resetting recorded hash for prepared partitions.
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr.cpp:381] [libfs_mgr]superblock s_max_mnt_count:65535,/dev/block/bootdevice/by-name/metadata
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr.cpp:248] [libfs_mgr]check_fs(): mount(/dev/block/bootdevice/by-name/metadata,/metadata,ext4)=0: Success
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr.cpp:256] [libfs_mgr]check_fs(): unmount(/metadata) succeeded
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr.cpp:277] [libfs_mgr]Not running /system/bin/e2fsck on /dev/block/sda17 (executable not in system image)
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr.cpp:882] [libfs_mgr]__mount(source=/dev/block/bootdevice/by-name/metadata,target=/metadata,type=ext4)=0: Success
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(762)] Erasing AVB footer of system_other partition before update.
+update_engine_sideload E 11-19 13:24:28   430   430 fs_mgr_fstab.cpp:703] [libfs_mgr]ReadFstabFromFile(): cannot open file: '/system/etc/fstab.postinstall': No such file or directory
+update_engine_sideload W 11-19 13:24:28   430   430 [WARNING:dynamic_partition_control_android.cc(636)] Cannot read fstab from /system/etc/fstab.postinstall: No such file or directory (2)
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(663)] AVB is not enabled on system_other. Skip erasing.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload E 11-19 13:24:28   430   430 snapshot.cpp:2518] Read state file failed: No such file or directory
+update_engine_sideload E 11-19 13:24:28   430   430 snapshot.cpp:2518] Read state file failed: No such file or directory
+bootcontrolhal I 11-19 13:24:28   430   430 set_snapshot_merge_status: MergeStatus = 0, current_slot = 0, returning: true 
+
+update_engine_sideload I 11-19 13:24:28   430   430 builder.cpp:1093] [liblp]Partition vendor_dlkm_b will resize from 310988800 bytes to 29564928 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 builder.cpp:1093] [liblp]Partition vendor_b will resize from 1615413248 bytes to 1645359104 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2805]  dap_metadata.cow_version(): 0 writer.GetCowVersion(): 2
+update_engine_sideload I 11-19 13:24:28   430   430 partition_cow_creator.cpp:239] Remaining free space for COW: 1243705344 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2946] For partition odm_b, device size = 40873984, snapshot size = 40873984, cow partition size = 41037824, cow file size = 0
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot odm_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 builder.cpp:1093] [liblp]Partition odm_b-cow will resize from 0 bytes to 41037824 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:3015] Successfully created snapshot partition for odm_b
+update_engine_sideload I 11-19 13:24:28   430   430 partition_cow_creator.cpp:239] Remaining free space for COW: 1202667520 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2946] For partition product_b, device size = 4694753280, snapshot size = 4694753280, cow partition size = 1202667520, cow file size = 3510431744
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot product_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 builder.cpp:1093] [liblp]Partition product_b-cow will resize from 0 bytes to 1202667520 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:3015] Successfully created snapshot partition for product_b
+update_engine_sideload I 11-19 13:24:28   430   430 partition_cow_creator.cpp:239] Remaining free space for COW: 0 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2946] For partition system_b, device size = 760135680, snapshot size = 760135680, cow partition size = 0, cow file size = 763109376
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot system_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:3015] Successfully created snapshot partition for system_b
+update_engine_sideload I 11-19 13:24:28   430   430 partition_cow_creator.cpp:239] Remaining free space for COW: 0 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2946] For partition system_ext_b, device size = 771301376, snapshot size = 771301376, cow partition size = 0, cow file size = 774320128
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot system_ext_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:3015] Successfully created snapshot partition for system_ext_b
+update_engine_sideload I 11-19 13:24:28   430   430 partition_cow_creator.cpp:239] Remaining free space for COW: 0 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2946] For partition vendor_b, device size = 1645359104, snapshot size = 1645359104, cow partition size = 0, cow file size = 1651793920
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot vendor_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:3015] Successfully created snapshot partition for vendor_b
+update_engine_sideload I 11-19 13:24:28   430   430 partition_cow_creator.cpp:239] Remaining free space for COW: 0 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2946] For partition vendor_dlkm_b, device size = 29564928, snapshot size = 29564928, cow partition size = 0, cow file size = 29687808
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot vendor_dlkm_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:3015] Successfully created snapshot partition for vendor_dlkm_b
+update_engine_sideload I 11-19 13:24:28   430   430 partition_cow_creator.cpp:239] Remaining free space for COW: 0 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2946] For partition mi_ext_b, device size = 196558848, snapshot size = 196558848, cow partition size = 0, cow file size = 197332992
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot mi_ext_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:3015] Successfully created snapshot partition for mi_ext_b
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:3018] Allocating CoW images.
+update_engine_sideload E 11-19 13:24:28   430   430 fiemap_writer.cpp:699] Failed to create file at: /data/gsi/ota/mi_ext_b-cow-img.img: Read-only file system
+update_engine_sideload E 11-19 13:24:28   430   430 split_fiemap_writer.cpp:68] Could not determine maximum file size for /data/gsi/ota/mi_ext_b-cow-img.img
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot mi_ext_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot vendor_dlkm_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot vendor_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot system_ext_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot system_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot product_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot odm_b in recovery.
+update_engine_sideload E 11-19 13:24:28   430   430 [ERROR:dynamic_partition_control_android.cc(952)] Cannot create update snapshots: Error
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(503)] PrepareSnapshotPartitionsForUpdate failed in recovery. Attempt to overwrite existing partitions if possible
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:194] Update has been initiated, now canceling
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:255] Removing all update state.
+update_engine_sideload W 11-19 13:24:28   430   430 snapshot.cpp:214] Cannot read /metadata/ota/snapshot-boot: No such file or directory
+update_engine_sideload W 11-19 13:24:28   430   430 snapshot.cpp:1693] Failed to get flashing status
+update_engine_sideload W 11-19 13:24:28   430   430 snapshot.cpp:214] Cannot read /metadata/ota/snapshot-boot: No such file or directory
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2197] Successfully unmapped snapshot mi_ext_b
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot mi_ext_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2197] Successfully unmapped snapshot odm_b
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot odm_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2197] Successfully unmapped snapshot vendor_b
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot vendor_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2197] Successfully unmapped snapshot system_ext_b
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot system_ext_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2197] Successfully unmapped snapshot product_b
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot product_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2197] Successfully unmapped snapshot system_b
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot system_b in recovery.
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2197] Successfully unmapped snapshot vendor_dlkm_b
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:618] Skipping delete of snapshot vendor_dlkm_b in recovery.
+bootcontrolhal I 11-19 13:24:28   430   430 set_snapshot_merge_status: MergeStatus = 0, current_slot = 0, returning: true 
+
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(353)] Created metadata for new update from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1258)] Will overwrite existing partitions. Slot A may be unbootable until update finishes!
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(979)] Not using snapshot on VAB device because sideloading.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_utils.cc(33)] Removing group qti_dynamic_partitions_b
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1008)] Added group qti_dynamic_partitions_b with size 8589934592
+update_engine_sideload I 11-19 13:24:28   430   430 builder.cpp:1093] [liblp]Partition odm_b will resize from 0 bytes to 40873984 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1042)] Added partition odm_b to group qti_dynamic_partitions_b with size 40873984
+update_engine_sideload I 11-19 13:24:28   430   430 builder.cpp:1093] [liblp]Partition product_b will resize from 0 bytes to 4694753280 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1042)] Added partition product_b to group qti_dynamic_partitions_b with size 4694753280
+update_engine_sideload I 11-19 13:24:28   430   430 builder.cpp:1093] [liblp]Partition system_b will resize from 0 bytes to 760135680 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1042)] Added partition system_b to group qti_dynamic_partitions_b with size 760135680
+update_engine_sideload I 11-19 13:24:28   430   430 builder.cpp:1093] [liblp]Partition system_ext_b will resize from 0 bytes to 771301376 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1042)] Added partition system_ext_b to group qti_dynamic_partitions_b with size 771301376
+update_engine_sideload I 11-19 13:24:28   430   430 builder.cpp:1093] [liblp]Partition vendor_b will resize from 0 bytes to 1645359104 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1042)] Added partition vendor_b to group qti_dynamic_partitions_b with size 1645359104
+update_engine_sideload I 11-19 13:24:28   430   430 builder.cpp:1093] [liblp]Partition vendor_dlkm_b will resize from 0 bytes to 29564928 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1042)] Added partition vendor_dlkm_b to group qti_dynamic_partitions_b with size 29564928
+update_engine_sideload I 11-19 13:24:28   430   430 builder.cpp:1093] [liblp]Partition mi_ext_b will resize from 0 bytes to 196558848 bytes
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1042)] Added partition mi_ext_b to group qti_dynamic_partitions_b with size 196558848
+update_engine_sideload I 11-19 13:24:28   430   430 writer.cpp:397] [liblp]Updated logical partition table at slot 1 on device /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(384)] Copied metadata to slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(826)] PreparePartitionsForUpdate done.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] abl_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] aop_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] aop_config_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] bluetooth_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] boot_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] cpucp_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] devcfg_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] dsp_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] dtbo_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] featenabler_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] hyp_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] imagefv_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] keymaster_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] modem_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2197] Successfully unmapped snapshot odm_b
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2010] Detected re-flashing of partition, will skip snapshot: odm_b
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr_dm_linear.cpp:247] [libfs_mgr]Created logical partition odm_b on device /dev/block/dm-0
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(205)] Succesfully mapped odm_b to device mapper (force_writable = 1); device path at /dev/block/dm-0
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2197] Successfully unmapped snapshot product_b
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2010] Detected re-flashing of partition, will skip snapshot: product_b
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr_dm_linear.cpp:247] [libfs_mgr]Created logical partition product_b on device /dev/block/dm-1
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(205)] Succesfully mapped product_b to device mapper (force_writable = 1); device path at /dev/block/dm-1
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] qupfw_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] recovery_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] shrm_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2197] Successfully unmapped snapshot system_b
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2010] Detected re-flashing of partition, will skip snapshot: system_b
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr_dm_linear.cpp:247] [libfs_mgr]Created logical partition system_b on device /dev/block/dm-5
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(205)] Succesfully mapped system_b to device mapper (force_writable = 1); device path at /dev/block/dm-5
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2197] Successfully unmapped snapshot system_ext_b
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2010] Detected re-flashing of partition, will skip snapshot: system_ext_b
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr_dm_linear.cpp:247] [libfs_mgr]Created logical partition system_ext_b on device /dev/block/dm-6
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(205)] Succesfully mapped system_ext_b to device mapper (force_writable = 1); device path at /dev/block/dm-6
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] tz_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] uefi_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] uefisecapp_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] vbmeta_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] vbmeta_system_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2197] Successfully unmapped snapshot vendor_b
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2010] Detected re-flashing of partition, will skip snapshot: vendor_b
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr_dm_linear.cpp:247] [libfs_mgr]Created logical partition vendor_b on device /dev/block/dm-8
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(205)] Succesfully mapped vendor_b to device mapper (force_writable = 1); device path at /dev/block/dm-8
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] vendor_boot_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2197] Successfully unmapped snapshot vendor_dlkm_b
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2010] Detected re-flashing of partition, will skip snapshot: vendor_dlkm_b
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr_dm_linear.cpp:247] [libfs_mgr]Created logical partition vendor_dlkm_b on device /dev/block/dm-9
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(205)] Succesfully mapped vendor_dlkm_b to device mapper (force_writable = 1); device path at /dev/block/dm-9
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] xbl_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] xbl_config_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(1190)] xbl_ramdump_b is not in super partition metadata.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot A in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2197] Successfully unmapped snapshot mi_ext_b
+update_engine_sideload I 11-19 13:24:28   430   430 snapshot.cpp:2010] Detected re-flashing of partition, will skip snapshot: mi_ext_b
+update_engine_sideload I 11-19 13:24:28   430   430 fs_mgr_dm_linear.cpp:247] [libfs_mgr]Created logical partition mi_ext_b on device /dev/block/dm-10
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(205)] Succesfully mapped mi_ext_b to device mapper (force_writable = 1); device path at /dev/block/dm-10
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new abl sha256: 3vcOBHSPU88+mZRuy3jpQxgxWRROLN4YTE5MmxCSy9w= size: 204800
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new aop sha256: gBlGcf80KXZv0pRxPqfC1KFzXqyirh7bc8Xnebuklq0= size: 237568
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new aop_config sha256: vR/8WbFmZuc6IK823mDymrEE25POh75dglzE8KkbIeA= size: 16384
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new bluetooth sha256: J9yumPSv2d9f7qhiB0kSW2ifkrIQFCXCjRKiV5HiEGA= size: 2240512
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new boot sha256: 5N9JZxpxlbeyvxwKCqpxJiXrOF9G2SmRyg/MscGX1RU= size: 201326592
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new cpucp sha256: VUZHYpWaikQ/I0vebb8uWMrN2tW6TEySkKOVHP54LQw= size: 159744
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new devcfg sha256: xWFuMDg3J3USrNUdn5yyrEWVtIdpJnJSos1Y52kMVNo= size: 57344
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new dsp sha256: 5ECR76KNBotWIOrEZ543IfOyaTcvKAREcqrSu8DXTMY= size: 67108864
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new dtbo sha256: wr0ZkGcehfPRG1wZXMrMcX0wafCtYWrNKY3gAHhrps4= size: 24117248
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new featenabler sha256: pAH2mUAH9yLzC7RZNTu/cmF7uhsYb9I2xE4wO1LgALg= size: 98304
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new hyp sha256: l66xK6i0hDqcKSSLTqNqfU/zgCZdAIL8Fg3AY2s+nIM= size: 1257472
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new imagefv sha256: W7Y4/FNMmzwGKZ9mCOMHQcMVUK+FyVzoxa43woiBxcY= size: 6299648
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new keymaster sha256: Bsb62/qGIXZbHFKBRp6ARNadVme9yOsKlpCoTAgpflE= size: 372736
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new modem sha256: eEzgQ+jh+BU69GiHjOD94fX9RlXhcLnKmDKSVCbF6ew= size: 275271680
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new odm sha256: 0iniNozgVpsIRlbC8ExK2sXrSdGt4EuCm3/b8izOmXM= size: 40873984
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new product sha256: CEqgYY83wLSSrTacxn+1+jMiR2zCMfo1zDE/axiiS/k= size: 4694753280
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new qupfw sha256: nZ4MQG+eiDNFpIQC1du0HvK9sJ1VfIUv31Hjc3lJ6xo= size: 53248
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new recovery sha256: cHzJNuVRafz8IItPqpK+onMQBnsc/r1tiWW6L/5AAwM= size: 104857600
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new shrm sha256: Gr7AL4bXsryfgBVoRxWOMeAIIIA1Pt2CWqnUfzbTSOM= size: 65536
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new system sha256: m/79awNJrmNugzHR2xkO+7khDBOl1/uTDax1YB7W1l4= size: 760135680
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new system_ext sha256: cWtqZMz3+1JvTF3mg3uCaRX2E0jcFiS9MeLdHU75CtE= size: 771301376
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new tz sha256: dmQ0rqVS6KdnSM6dfFEPAFGYiAbSP3GWc7p7lE++epM= size: 3911680
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new uefi sha256: mSthMkWZY+pLsl5qMZPAV1mTgKsq9b0L5zZSgSta2rE= size: 2760704
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new uefisecapp sha256: m2xSPz33yEwmtxe7OnzmmV7Pa/b/vMtt0MIknlL8VBg= size: 176128
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new vbmeta sha256: mKNktlMGzuXUzby3SU3dYGXHbjJowcqIX7+PKzjpRxk= size: 8192
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new vbmeta_system sha256: ouOI6Ge782GK4+sHEbugzq+UF0o+/WexAXtmAyDLyjM= size: 4096
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new vendor sha256: 1VdCqW+YuKXEvp2iMEIpnWEb+s4kMQYk+AARLmprvLA= size: 1645359104
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new vendor_boot sha256: O1RdmmLS242vfQ3FXz1WJzlJCFdI/qkb8Gl4fgId0M0= size: 100663296
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new vendor_dlkm sha256: a2w7N3gua8Y0vO7RabJkLjgFPKYJREiMzG8hhX5PmeM= size: 29564928
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new xbl sha256: s23HghRb135kXP/l7CPWvp2iuV7npJ8H+V9ru7vIpVw= size: 1093632
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new xbl_config sha256: 1RMbSXk0GW510F1PGlZ7pa8Tkuxsvbbtu7DuUv5VQ7A= size: 114688
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new xbl_ramdump sha256: EouD5hzrBN+MEP83jfvn3JBuJ9uxU6BgEW0YF4O/DUM= size: 872448
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(271)] PartitionInfo new mi_ext sha256: XzN5rlO8BVsAB71nAH2rkpxqlqYBs/YESKm6Cmuomn0= size: 196558848
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:dynamic_partition_control_android.cc(331)] Loaded metadata from slot B in /dev/block/bootdevice/by-name/super
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `abl`
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/bootdevice/by-name/abl_b partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer.cc(307)] Applying 1 operations to partition "abl"
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:delta_performer.cc(488)] Starting to apply update payload operations
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `aop`
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/bootdevice/by-name/aop_b partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer.cc(307)] Applying 1 operations to partition "aop"
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `aop_config`
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/bootdevice/by-name/aop_config_b partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer.cc(307)] Applying 1 operations to partition "aop_config"
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `bluetooth`
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/bootdevice/by-name/bluetooth_b partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer.cc(307)] Applying 2 operations to partition "bluetooth"
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `boot`
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/bootdevice/by-name/boot_b partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:28   430   430 [INFO:partition_writer.cc(307)] Applying 96 operations to partition "boot"
+update_engine_sideload I 11-19 13:24:30   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `cpucp`
+update_engine_sideload I 11-19 13:24:30   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/bootdevice/by-name/cpucp_b partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:30   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:30   430   430 [INFO:partition_writer.cc(307)] Applying 1 operations to partition "cpucp"
+update_engine_sideload I 11-19 13:24:30   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `devcfg`
+update_engine_sideload I 11-19 13:24:30   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/bootdevice/by-name/devcfg_b partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:30   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:30   430   430 [INFO:partition_writer.cc(307)] Applying 1 operations to partition "devcfg"
+update_engine_sideload I 11-19 13:24:30   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `dsp`
+update_engine_sideload I 11-19 13:24:30   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/bootdevice/by-name/dsp_b partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:30   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:30   430   430 [INFO:partition_writer.cc(307)] Applying 32 operations to partition "dsp"
+update_engine_sideload I 11-19 13:24:31   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `dtbo`
+update_engine_sideload I 11-19 13:24:31   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/bootdevice/by-name/dtbo_b partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:31   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:31   430   430 [INFO:partition_writer.cc(307)] Applying 12 operations to partition "dtbo"
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `featenabler`
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/bootdevice/by-name/featenabler_b partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer.cc(307)] Applying 1 operations to partition "featenabler"
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `hyp`
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/bootdevice/by-name/hyp_b partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer.cc(307)] Applying 1 operations to partition "hyp"
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `imagefv`
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/bootdevice/by-name/imagefv_b partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer.cc(307)] Applying 4 operations to partition "imagefv"
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `keymaster`
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/bootdevice/by-name/keymaster_b partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer.cc(307)] Applying 1 operations to partition "keymaster"
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `modem`
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/bootdevice/by-name/modem_b partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:32   430   430 [INFO:partition_writer.cc(307)] Applying 132 operations to partition "modem"
+update_engine_sideload I 11-19 13:24:39   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `odm`
+update_engine_sideload I 11-19 13:24:39   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/dm-0 partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:39   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:39   430   430 [INFO:partition_writer.cc(307)] Applying 20 operations to partition "odm"
+update_engine_sideload I 11-19 13:24:41   430   430 [INFO:partition_writer_factory_android.cc(44)] Virtual AB Compression disabled, using Partition Writer for `product`
+update_engine_sideload I 11-19 13:24:41   430   430 [INFO:partition_writer.cc(295)] Opening /dev/block/dm-1 partition without O_DSYNC
+update_engine_sideload I 11-19 13:24:41   430   430 [INFO:partition_writer.cc(100)] Caching writes.
+update_engine_sideload I 11-19 13:24:41   430   430 [INFO:partition_writer.cc(307)] Applying 2239 operations to partition "product"
+update_engine_sideload I 11-19 13:24:58   430   430 [INFO:delta_performer.cc(115)] Completed 448/4280 operations (10%), 376078336/6426820150 bytes downloaded (5%), overall progress 7%
+update_engine_sideload I 11-19 13:25:08   430   430 [INFO:delta_performer.cc(115)] Completed 534/4280 operations (12%), 514146304/6426820150 bytes downloaded (8%), overall progress 10%
+update_engine_sideload I 11-19 13:25:38   430   430 [INFO:delta_performer.cc(115)] Completed 784/4280 operations (18%), 905838592/6426820150 bytes downloaded (14%), overall progress 16%
+update_engine_sideload I 11-19 13:25:57   430   430 [INFO:delta_performer.cc(115)] Completed 942/4280 operations (22%), 1175552000/6426820150 bytes downloaded (18%), overall progress 20%
+update_engine_sideload I 11-19 13:26:27   430   430 [INFO:delta_performer.cc(115)] Completed 1200/4280 operations (28%), 1650966528/6426820150 bytes downloaded (25%), overall progress 26%
+update_engine_sideload I 11-19 13:26:44   430   430 [INFO:delta_performer.cc(115)] Completed 1348/4280 operations (31%), 1928052736/6426820150 bytes downloaded (30%), overall progress 30%

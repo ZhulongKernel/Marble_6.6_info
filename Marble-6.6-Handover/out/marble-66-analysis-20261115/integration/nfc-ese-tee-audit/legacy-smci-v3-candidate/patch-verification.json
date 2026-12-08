@@ -1,0 +1,23 @@
+{
+  "status": "EXACT_PATCH_APPLY_AND_SECURITY_INPUT_FUNCTIONS_UNCHANGED",
+  "baseline_sha256": "50e015ca4b632a3bafb49f73a78b435223f106cc0d64429c610347acfc814661",
+  "files_sha256": {
+    "smcinvoke.c": "db09177a221e3ec5210500b9033d9da4519b5808d41f34d2a41d0ceb2caa81ca",
+    "smcinvoke_legacy_abi.h": "48e4a6ac3551003e29ce96775070d166d8094ff2be1a6d6b7718584330a53dab",
+    "smcinvoke_legacy_owner.h": "a1bb081540f3e2c53f83060df84462f5975be0313edcc941d9436cfb4e0c72b1",
+    "smcinvoke_legacy_publish.h": "a639ab6f8b12b0a3e8bed84573f79aee976c77eaa90b32f75d518550fe362c54",
+    "smcinvoke_legacy_resources.h": "cbc5747224a5cc940de8a604fbe297cb02b0f3540599d8c3d79c2a4575786ea4"
+  },
+  "unchanged_production_function_sha256": {
+    "get_tzhandle_from_uhandle": "912e9d3f15c8ccad6390d5a79fe4616181971ee421c48e2b6adf639825e61ae5",
+    "get_uhandle_from_tzhandle": "4e48b148d091f8cece039366ddc2cad4cadf38b44d0dc7581f2321b9591c6b71",
+    "invoke_cmd_handler": "2557441b5fe2677c881557d685e27de2037f47376aa26fed4726e974d45b7d3d",
+    "marshal_in_invoke_req": "d44484e728d546c69c616d82578591b045d249d1f9378d0aa130e4a1d339708e",
+    "process_ack_local_obj": "09c33cc8cbb659d44012cea7d6883406a148e4acfb6ff1445ae712922189dede",
+    "release_tzhandle_locked": "caca845ec85214147e9a70054b314035d02df9ddbdb7490987aa32da023c5587",
+    "release_tzhandles": "68b01104a09d1f77cafc7e336e8f57dbf39381398abcec4d0fc47a8b2812a9a5"
+  },
+  "patch_sha256": "9d69525ebee6c6baf7eb084ac486629297279136ff697b1baccc851d528e8dda",
+  "patch_output": "patching file smcinvoke/compat/smcinvoke.c\npatching file smcinvoke/compat/smcinvoke_legacy_abi.h\npatching file smcinvoke/compat/smcinvoke_legacy_resources.h\npatching file smcinvoke/compat/smcinvoke_legacy_publish.h\npatching file smcinvoke/compat/smcinvoke_legacy_owner.h\n",
+  "scope": "Static equality of listed input/security functions and rootenv guards. Does not prove whole-kernel or secure-world correctness."
+}

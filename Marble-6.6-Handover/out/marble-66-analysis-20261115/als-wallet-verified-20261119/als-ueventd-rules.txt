@@ -1,0 +1,9 @@
+/odm/etc/ueventd.rc:50:subsystem mi_display
+/odm/etc/ueventd.rc:52:    dirname /dev/mi_display
+/odm/etc/ueventd.rc:55:/dev/mi_display/*         0666   root       graphics
+/vendor/etc/init/vendor.xiaomi.hardware.displayfeature@1.0-service.rc:13:    chown system system /sys/class/mi_display/disp-DSI-0/disp_count
+/vendor/etc/init/vendor.xiaomi.hardware.displayfeature@1.0-service.rc:14:    chmod 0664 /sys/class/mi_display/disp-DSI-0/disp_count
+/vendor/etc/init/vendor.xiaomi.hardware.displayfeature@1.0-service.rc:15:    chown system system /sys/class/mi_display/disp-DSI-1/disp_count
+/vendor/etc/init/vendor.xiaomi.hardware.displayfeature@1.0-service.rc:16:    chmod 0664 /sys/class/mi_display/disp-DSI-1/disp_count
+system        2346 vendor.xiaomi.sensor.citsensorservice@2.0-service
+running

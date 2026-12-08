@@ -1,0 +1,57 @@
+QCA6490 vendor INI staged in RAM
+mode is 0
+mod_dirs is: /vendor_dlkm/lib/modules
+modules is: qca_cld3_qca6490
+module parameters is: 
+Loading module /vendor_dlkm/lib/modules/qmi_helpers.ko with args ''
+Loading module /vendor_dlkm/lib/modules/gh_arm_drv.ko with args ''
+Loading module /vendor_dlkm/lib/modules/gh_dbl.ko with args ''
+Loading module /vendor_dlkm/lib/modules/gh_msgq.ko with args ''
+Loading module /vendor_dlkm/lib/modules/gh_rm_drv.ko with args ''
+Loading module /vendor_dlkm/lib/modules/debug_symbol.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_hwspinlock.ko with args ''
+Loading module /vendor_dlkm/lib/modules/smem.ko with args ''
+Loading module /vendor_dlkm/lib/modules/minidump.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_ipc_logging.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_glink.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_glink_smem.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_smd.ko with args ''
+Loading module /vendor_dlkm/lib/modules/rproc_qcom_common.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_aoss.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_ramdump.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom-scm.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom_iommu_util.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qcom-pdc.ko with args ''
+Loading module /vendor_dlkm/lib/modules/pinctrl-msm.ko with args ''
+Loading module /vendor_dlkm/lib/modules/rfkill.ko with args ''
+Loading module /vendor_dlkm/lib/modules/cmd-db.ko with args ''
+Loading module /vendor_dlkm/lib/modules/proxy-consumer.ko with args ''
+Loading module /vendor_dlkm/lib/modules/debug-regulator.ko with args ''
+Loading module /vendor_dlkm/lib/modules/gdsc-regulator.ko with args ''
+Loading module /vendor_dlkm/lib/modules/clk-qcom.ko with args ''
+Loading module /vendor_dlkm/lib/modules/hwid.ko with args 'hwid_value=589824 project=15 build_adc=65296 project_adc=57054'
+Loading module /vendor_dlkm/lib/modules/cfg80211.ko with args ''
+Loading module /vendor_dlkm/lib/modules/pci-msm-drv.ko with args ''
+Loading module /vendor_dlkm/lib/modules/mhi.ko with args ''
+Loading module /vendor_dlkm/lib/modules/cnss_nl.ko with args ''
+Loading module /vendor_dlkm/lib/modules/cnss_plat_ipc_qmi_svc.ko with args ''
+Loading module /vendor_dlkm/lib/modules/memory_dump_v2.ko with args ''
+Loading module /vendor_dlkm/lib/modules/cnss_utils.ko with args ''
+Loading module /vendor_dlkm/lib/modules/cnss_prealloc.ko with args ''
+Loading module /vendor_dlkm/lib/modules/wlan_firmware_service.ko with args ''
+Loading module /vendor_dlkm/lib/modules/cnss2.ko with args ''
+Loading module /vendor_dlkm/lib/modules/qca_cld3_qca6490.ko with args ''
+Loaded kernel module /vendor_dlkm/lib/modules/qca_cld3_qca6490.ko
+PASS wlan0 created
+[  246.784653] cnss: Platform driver probed successfully.
+[  247.311614] cnss: WLAN register driver deferred for Calibration
+[  248.263924] cnss: QMI WLFW service connected, state: 0x42c00009
+[  254.589684] cnss: Calibration took 6200 ms
+[  254.803398] cnss: QMI WLFW service disconnected, state: 0x32ca0000
+[  255.758288] cnss: QMI WLFW service connected, state: 0x46c20011
+[  255.867244] cnss: DMS QMI connection not established
+[  255.874285] cnss: Failed to probe host driver, err = -1
+[  255.940931] cnss: QMI WLFW service disconnected, state: 0x36ca0010
+[  267.360726] skyward: the WLAN did not come up: the driver made no wlan0 in 20 seconds
+[  531.568142] cnss: QMI WLFW service connected, state: 0x46c20011
+[  531.673896] cnss: DMS QMI connection not established

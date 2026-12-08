@@ -1,0 +1,29 @@
+{
+  "source_sha256": "58850fb4ddfd874803b3f430981c36ebc252dd1130245b923b36ea3272244e0d",
+  "output_sha256": "01031b2b1e0aacd18d52226ecf05b5f77b0db7b64ff2967bc01126eaae94c052",
+  "output": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/backlight-hal-audit/libsdmcore.private.so",
+  "bytes": 862976,
+  "changed_byte_offsets": [
+    132820,
+    132821,
+    132822,
+    132823,
+    132824,
+    132825,
+    132826,
+    132827,
+    132828,
+    132829,
+    132831,
+    132832,
+    132833,
+    132834,
+    132835
+  ],
+  "old_needed": "libhidltransport.so",
+  "new_needed": "libmb_blfix.so",
+  "dependency_chain_preserved_by_adapter_needed": "libmb_blfix.so -> libhidltransport.so + libsdmutils.so",
+  "code_headers_relocations_dynamic_table_unchanged": true,
+  "string_file_offset": 132817,
+  "deployment_status": "OFFLINE_ONLY_UNTESTED_ON_ANDROID"
+}

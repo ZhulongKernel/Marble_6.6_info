@@ -1,0 +1,25 @@
+{
+  "status": "SIGNED_CAMERA_SYNX_STATIC_PASS_NOT_DEVICE_TESTED",
+  "sha256": "744cb9201c987ea545e8013adae710d3199c351809955417a2c792c4df54589e",
+  "base_sha256": "d9ad10e884f666d9c2ffb025e5f77a032e1abc6eea0ff09b98450bbf94c09c74",
+  "vermagic": "6.6.144-4k-g225ffe72c6f3-dirty SMP preempt mod_unload modversions aarch64",
+  "all_previous_import_crcs_unchanged": true,
+  "new_imports": [
+    "synx_deregister_ops",
+    "synx_register_ops"
+  ],
+  "new_imports_match_synx_provider_crc": true,
+  "module_signature_verified": true,
+  "kcfi": {
+    "format": "ARM64 4-byte prefix at function-4 with $d/$x ELF mappings",
+    "typed_functions": 1800,
+    "entry_type_hashes": {
+      "init_module": "0x36b1c5a6",
+      "cleanup_module": "0xa540670c"
+    },
+    "runtime_cfi_get_offset": 4,
+    "runtime_validation": false
+  },
+  "runtime_camera_validation": false,
+  "images_built": false
+}

@@ -1,0 +1,15 @@
+{
+  "sandbox": "bwrap isolated tmp/dev, QEMU user mode",
+  "service_stayed_alive": true,
+  "synthetic_tombstone_protocol": true,
+  "protocol_detail": "SCM_RIGHTS and completed text tombstone verified in isolated tmpfs",
+  "stdout": "",
+  "stderr": "WARNING: linker: Warning: failed to find generated linker configuration from \"/linkerconfig/ld.config.txt\"\n",
+  "logd_messages": [
+    "\u0000\ufffd\u0006\u0016\ufffd\ufffdju\ufffd\u001d)\u0005linker\u0000Warning: failed to find generated linker configuration from \"/linkerconfig/ld.config.txt\"\u0000",
+    "\u0000\ufffd\u0006\u0016\ufffd\ufffdj\ufffd0),\u0004tombstoned\u0000tombstoned successfully initialized\u0000",
+    "\u0000\ufffd\u0006\u0017\ufffd\ufffdj\ufffdO+'\u0004tombstoned\u0000received crash request for pid 67234\u0000",
+    "\u0000\ufffd\u0006\u0017\ufffd\ufffdjTlD'\u0006tombstoned\u0000Tombstone written to: tombstone_00\u0000"
+  ],
+  "warning": "Synthetic request only; Android init, crash_dump64 integration and ARM64 device kernel behavior not verified"
+}

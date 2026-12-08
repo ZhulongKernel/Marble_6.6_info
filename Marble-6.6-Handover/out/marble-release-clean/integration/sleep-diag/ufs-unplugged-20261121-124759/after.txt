@@ -1,0 +1,38 @@
+Sat Nov 21 12:51:34 CST 2026
+ee7fbfdf-770b-4e91-8bb5-9c5d8476ffbf
+1421.95 10347.90
+--- passive trace ---
+# tracer: nop
+#
+# entries-in-buffer/entries-written: 1/1   #P:8
+#
+#                                _-----=> irqs-off/BH-disabled
+#                               / _----=> need-resched
+#                              | / _---=> hardirq/softirq
+#                              || / _--=> preempt-depth
+#                              ||| / _-=> migrate-disable
+#                              |||| /     delay
+#           TASK-PID     CPU#  |||||  TIMESTAMP  FUNCTION
+#              | |         |   |||||     |         |
+          printf-18673   [007] .....  1205.956812: tracing_mark_write: MARBLE_UFS_UNPLUGGED uptime=1205.90 8830.56 wall=1795236478
+--- suspend counters ---
+/sys/power/suspend_stats/success
+0
+/sys/power/suspend_stats/fail
+0
+/sys/power/suspend_stats/last_failed_step
+
+/sys/power/suspend_stats/last_failed_errno
+0
+/sys/kernel/wakeup_reasons/last_resume_reason
+/sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc/power/runtime_status
+active
+/sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc/power/runtime_suspended_time
+0
+/sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc/power/control
+auto
+--- UFS and suspend printk logs ---
+--- pstore ---
+total 0
+dr-xr-x---  2 system log  0 1970-09-22 05:59 .
+drwxr-xr-x 11 root   root 0 1970-01-01 08:00 ..

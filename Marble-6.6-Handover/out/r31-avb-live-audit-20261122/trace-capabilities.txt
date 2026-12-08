@@ -1,0 +1,13 @@
+[btf affinity layout]
+[8208] STRUCT 'affinity_context' size=24 vlen=3
+	'new_mask' type_id=2421 bits_offset=0
+	'user_mask' type_id=638 bits_offset=64
+	'flags' type_id=55 bits_offset=128
+[symbol names]
+t __set_cpus_allowed_ptr
+T relax_compatible_cpus_allowed_ptr
+t __sched_setaffinity
+D __cpu_online_mask
+D __cpu_active_mask
+[trace instances]
+/sys/kernel/tracing/instances

@@ -1,0 +1,23 @@
+{
+  "scope": "offline candidate; frame callback drops frame when vector begin==end, unlocks mutex, preserves tracing and skips invalid read",
+  "source_sha256": "186d5f610b9eb996242151b28f21c64d14b5452bd513fe57df019ae184a66577",
+  "output_sha256": "8ba31fca353b3679193428620f76da56289e741f79f1dedb5fe240dcaba6a34e",
+  "branch_offset": "0xad188",
+  "stub_offset": "0xc4f00",
+  "rx_filesz_old": "0x25f00",
+  "rx_filesz_new": "0x25f14",
+  "runtime_device": "NOT TESTED",
+  "empty_frame_handling": "drops frame; does not synthesize display metadata",
+  "limit": "no physical device test; skips empty frame, does not restore missing display event or establish sleep death cause",
+  "qemu_actual_branch_bytes": {
+    "fixed_null_empty": "PASS",
+    "fixed_allocated_empty": "PASS",
+    "fixed_nonempty": "PASS",
+    "original_null_empty_negative_return": 11
+  },
+  "evidence_limits": "standalone ARM64 harness uses actual branch/stub bytes and real pointer loads; not full HAL or Android dynamic loader",
+  "actual_android_rtld_now": "PASS: actual stock Android linker and vendor namespace with real vendor/VNDK dependencies in local QEMU",
+  "actual_android_callback": "PASS: patched real callback, null and allocated empty vector, pthread mutex unlock checked",
+  "actual_android_callback_original_negative": "nonzero exit1, SIGSEGV fault 0xffffffffffffffa0, same fixture",
+  "actual_android_secure_callback": "PASS: AT_SECURE=1 asserted, Android vendor namespace, actual callback null and allocated empty, pthread mutex unlock checked"
+}

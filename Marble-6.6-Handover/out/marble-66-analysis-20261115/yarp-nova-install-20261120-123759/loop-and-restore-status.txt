@@ -1,0 +1,44 @@
+_a
+0
+none
+LOOP_SUPPORT
+  7 loop
+brw------- 1 root root  7,   0 1970-09-20 02:51 /dev/block/loop0
+brw------- 1 root root  7,   8 1970-09-20 02:51 /dev/block/loop1
+brw------- 1 root root  7,  80 1970-09-20 02:51 /dev/block/loop10
+brw------- 1 root root  7,  88 1970-09-20 02:51 /dev/block/loop11
+brw------- 1 root root  7,  96 1970-09-20 02:51 /dev/block/loop12
+brw------- 1 root root  7, 104 1970-09-20 02:51 /dev/block/loop13
+brw------- 1 root root  7, 112 1970-09-20 02:51 /dev/block/loop14
+brw------- 1 root root  7, 120 1970-09-20 02:51 /dev/block/loop15
+brw------- 1 root root  7,  16 1970-09-20 02:51 /dev/block/loop2
+brw------- 1 root root  7,  24 1970-09-20 02:51 /dev/block/loop3
+brw------- 1 root root  7,  32 1970-09-20 02:51 /dev/block/loop4
+brw------- 1 root root  7,  40 1970-09-20 02:51 /dev/block/loop5
+brw------- 1 root root  7,  48 1970-09-20 02:51 /dev/block/loop6
+brw------- 1 root root  7,  56 1970-09-20 02:51 /dev/block/loop7
+brw------- 1 root root  7,  64 1970-09-20 02:51 /dev/block/loop8
+brw------- 1 root root  7,  72 1970-09-20 02:51 /dev/block/loop9
+crw------- 1 root root 10, 237 1970-09-20 02:51 /dev/loop-control
+crw------- 1 root root 10, 237 1970-09-20 02:51 /dev/loop-control
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop0 -> ../devices/virtual/block/loop0
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop1 -> ../devices/virtual/block/loop1
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop10 -> ../devices/virtual/block/loop10
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop11 -> ../devices/virtual/block/loop11
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop12 -> ../devices/virtual/block/loop12
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop13 -> ../devices/virtual/block/loop13
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop14 -> ../devices/virtual/block/loop14
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop15 -> ../devices/virtual/block/loop15
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop2 -> ../devices/virtual/block/loop2
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop3 -> ../devices/virtual/block/loop3
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop4 -> ../devices/virtual/block/loop4
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop5 -> ../devices/virtual/block/loop5
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop6 -> ../devices/virtual/block/loop6
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop7 -> ../devices/virtual/block/loop7
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop8 -> ../devices/virtual/block/loop8
+lrwxrwxrwx 1 root root       0 1970-09-20 02:51 /sys/block/loop9 -> ../devices/virtual/block/loop9
+drwxr-xr-x 3 root root       0 2026-11-19 22:42 /sys/module/loop
+BACKUP_CANDIDATES
+STAGING_DIRECTORY
+DATA_MOUNT
+/dev/block/dm-7 /data f2fs rw,lazytime,seclabel,nosuid,nodev,noatime,background_gc=on,gc_merge,discard,no_heap,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,extent_cache,age_extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,resuid=0,resgid=1065,inlinecrypt,alloc_mode=default,checkpoint=disable:10435070,checkpoint_merge,fsync_mode=nobarrier,atgc,memory=normal 0 0

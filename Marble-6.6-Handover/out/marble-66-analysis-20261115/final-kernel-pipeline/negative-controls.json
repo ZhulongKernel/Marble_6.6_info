@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "cases": {
+    "missing441": {
+      "exit_code": 1,
+      "expected_rejection": "Missing input",
+      "no_output_directory": true
+    },
+    "diagnostic_without_confirmation": {
+      "exit_code": 1,
+      "expected_rejection": "requires explicit final selection",
+      "no_output_directory": true
+    }
+  }
+}

@@ -1,0 +1,28 @@
+PASS libminkdescriptor.so SERVER_REQ=0xc0049803, bytes=4
+    8090: d0ffffc0     	adrp	x0, 0x2000
+    8094: f9000fe1     	str	x1, [sp, #0x18]
+    8098: 91253800     	add	x0, x0, #0x94e
+    809c: 52800041     	mov	w1, #0x2                // =2
+    80a0: 940003a8     	bl	0x8f40 <__open_2@plt>
+    80a4: 37f80360     	tbnz	w0, #0x1f, 0x8110 <_ZN13MinkCBContextD2Ev+0x180>
+    80a8: 52930061     	mov	w1, #0x9803             // =38915
+    80ac: 12800008     	mov	w8, #-0x1               // =-1
+    80b0: 910043e2     	add	x2, sp, #0x10
+    80b4: 72b80081     	movk	w1, #0xc004, lsl #16
+    80b8: 2a0003f4     	mov	w20, w0
+    80bc: 290223f3     	stp	w19, w8, [sp, #0x10]
+    80c0: 940002e8     	bl	0x8c60 <ioctl@plt>
+PASS libmink_marble_66.so SERVER_REQ=0xc0109803, bytes=16
+    c17c: 52800041     	mov	w1, #0x2                // =2
+    c180: aa0203f5     	mov	x21, x2
+    c184: f81f83a8     	stur	x8, [x29, #-0x8]
+    c188: 940004de     	bl	0xd500 <__open_2@plt>
+    c18c: 37f80520     	tbnz	w0, #0x1f, 0xc230 <_ZN13MinkCBContextD2Ev+0x184>
+    c190: 2a0003f4     	mov	w20, w0
+    c194: 92407ee8     	and	x8, x23, #0xffffffff
+    c198: a900ffe8     	stp	x8, xzr, [sp, #0x8]
+    c19c: 52930061     	mov	w1, #0x9803             // =38915
+    c1a0: 910023e2     	add	x2, sp, #0x8
+    c1a4: aa1f03f3     	mov	x19, xzr
+    c1a8: 72b80201     	movk	w1, #0xc010, lsl #16
+    c1ac: 94000431     	bl	0xd270 <ioctl@plt>

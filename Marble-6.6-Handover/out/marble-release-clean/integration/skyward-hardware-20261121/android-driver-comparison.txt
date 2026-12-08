@@ -1,0 +1,81 @@
+--- display ---
+/sys/class/backlight/panel0-backlight/brightness=371
+/sys/class/backlight/panel0-backlight/max_brightness=4095
+/sys/module/msm_drm/parameters/dsi_display0=qcom,mdss_dsi_m16t_36_0d_0b_dsc_vid:
+B: KEY=10000000000000 0
+
+I: Bus=0000 Vendor=0000 Product=0000 Version=0000
+N: Name="qcom-hv-haptics"
+P: Phys=
+S: Sysfs=/devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-03/c42d000.qcom,spmi:qcom,pm8350b@3:qcom,hv-haptics@f000/input/input6
+U: Uniq=
+H: Handlers=event6 
+B: PROP=0
+B: EV=200001
+B: FF=120270000 0
+
+rmnet_wlan 53248 0 -
+rmnet_core 299008 7 rmnet_shs,rmnet_perf,rmnet_offload,rmnet_aps,rmnet_wlan,rmnet_perf_tether,
+qcom_hv_haptics 131072 1 -
+cnss2 454656 1 qca_cld3_qca6490,
+wlan_firmware_service 102400 1 cnss2,[permanent],
+aw8697_haptic 200704 0 -
+qti_battery_charger_main 131072 2 qcom_hv_haptics,leds_qti_flash,
+mhi 155648 3 mhi_dev_uci,cnss2,qrtr_mhi,
+qpnp_pbs 24576 2 qcom_hv_haptics,pwm_qti_lpg,
+pci_msm_drv 241664 2 cnss2,mhi,
+cnss_plat_ipc_qmi_svc 32768 1 cnss2,
+cnss_prealloc 40960 2 qca_cld3_qca6490,cnss2,
+cnss_nl 24576 1 qca_cld3_qca6490,
+cnss_utils 28672 2 qca_cld3_qca6490,cnss2,
+qcom_ramdump 24576 3 ipam,cnss2,qcom_q6v5_pas,
+rproc_qcom_common 40960 16 ipam,qcom_hv_haptics,slim_qcom_ngd_ctrl,msm_memshare,spss_utils,qcom_spss,qsee_ipc_irq_bridge,glink_probe,pci_msm_drv,qti_pmic_glink,adsp_sleepmon,q6_notifier_dlkm,qcom_q6v5_pas,qcom_q6v5,qcom_sysmon,pdr_interface,
+qmi_helpers 32768 15 rmnet_core,ipam,slim_qcom_ngd_ctrl,msm_memshare,qti_qmi_cdev,cnss2,snd_usb_audio_qmi,wlan_firmware_service,qti_qmi_sensor_v2,qcom_pd_mapper,heap_mem_ext_v01,cnss_plat_ipc_qmi_svc,qcom_sysmon,pdr_interface,qcom_pdr_msg,
+xhci_pci 28672 0 -
+xhci_pci_renesas 24576 1 xhci_pci,
+virtio_pci 36864 0 -
+virtio_pci_legacy_dev 24576 1 virtio_pci,
+virtio_pci_modern_dev 32768 1 virtio_pci,
+pinctrl_msm 40960 84 msm_drm,nxp_nci,qts,i3c_master_msm_geni,cnss2,sdhci_msm,wcd_core_dlkm,btpower,pinctrl_waipio,
+qcom_aoss 28672 112 msm_kgsl,sys_pm_vx,cnss2,qcom_spss,qcom_stats,btpower,qcom_q6v5,msm_qmp,
+memory_dump_v2 32768 1 cnss2,
+hwid 16384 4 machine_dlkm,camera,cnss2,fts_touch_spi,
+clk_qcom 212992 15 camera,msm_kgsl,sdhci_msm,videocc_waipio,dwc3_msm,pci_msm_drv,msm_mmrm,gpucc_waipio,debugcc_waipio,camcc_waipio,ufs_qcom,gcc_waipio,dispcc_waipio,clk_rpmh,clk_dummy,
+cmd_db 20480 7 msm_kgsl,cnss2,rpmh_regulator,icc_rpmh,clk_rpmh,dcvs_fp,qcom_rpmh,[permanent],
+qcom_ipc_logging 32768 45 rmnet_ctl,ipanetm,msm_drm,ipam,mhi_dev_uci,spcom,nxp_nci,smp2p,slim_qcom_ngd_ctrl,i3c_master_msm_geni,pmic_pon_log,cnss2,snd_usb_audio_qmi,sdhci_msm,spi_msm_geni,ucsi_qti_glink,usb_f_gsi,i2c_msm_geni,sps_drv,mhi,altmode_glink,usb_f_qdss,qsee_ipc_irq_bridge,dwc3_msm,glink_probe,audio_pkt_dlkm,pci_msm_drv,gsim,glink_pkt,msm_gpi,qti_pmic_glink,bam_dma,cnss_plat_ipc_qmi_svc,qcom_glink_smem,qcom_glink,ufs_qcom,rpmh_regulator,qrtr,qcom_tsens,qcom_pdc,msm_qmp,qcom_aoss,msm_geni_serial,qcom_rpmh,bcl_pmic5,
+minidump 45056 9 msm_eva,cnss2,qcom_logbuf_vendor_hooks,dcc_v2,ufs_qcom,qcom_dload_mode,memory_dump_v2,qcom_wdt_core,qcom_ipc_logging,
+qcom_iommu_util 90112 7 camera,msm_drm,msm_kgsl,ipam,cnss2,coresight_tmc,arm_smmu,[permanent],
+--w------- 1 root root     4096 2026-11-21 15:14 /sys/kernel/cnss/fs_ready
+-rwxr-xr-x 1 root shell 3515472 2009-01-01 08:00 /vendor/bin/hw/wpa_supplicant
+/vendor/firmware_mnt/image/qca6490
+/vendor/firmware_mnt/image/qca6490
+[    3.475990] cnss: Failed to get power ctrl mode, ret -22
+[    3.476251] cnss: Failed to get cpumask for wlan txrx interrupts
+[    3.568875] qcom-hv-haptics c42d000.qcom,spmi:qcom,pm8350b@3:qcom,hv-haptics@f000: haptics revision: HAP_CFG 0x200, HAP_PTN 0x200, HAP_HBST 0x1, hw_type 2
+[    3.578576] input: qcom-hv-haptics as /devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-03/c42d000.qcom,spmi:qcom,pm8350b@3:qcom,hv-haptics@f000/input/input6
+[    3.578965] spf-core-platform soc:spf_core_platform: Failed to create device link (0x180) with c42d000.qcom,spmi:qcom,pm8350b@3:qcom,hv-haptics@f000
+[    4.164772] cnss: WLAN register driver deferred for Calibration
+[    6.467102] mhi mhi_1103_00.01.00: Direct firmware load for qca6490/amss20.bin failed with error -2
+[    7.499015] cnss: Host BDF config: HW_XPA: 1 CalDB: 0 Radio OFF: 0
+[    7.539004] cnss: Qmi fail: respons with error:57
+[    7.539016] cnss: Qmi fail: request rejected, req 55, ret -1
+[    7.539021] cnss: pcss recovery setting failed with ret -1
+[    7.540002] cnss: CAL DB file not required as per BDF
+[    8.879009] cnss: Qmi fail: respons with error:57
+[    8.879035] cnss: Qmi fail: request rejected, req 55, ret -1
+[    8.879046] cnss: pcss recovery setting failed with ret -1
+[    9.593899] cnss_plat: MAC: 1 HW_TRC: 0 CAL: 0
+[   13.752430] cnss: Calibration took 6212 ms
+[   13.954905] cnss: CAL DB file not required as per BDF
+[   14.101121] mhi mhi_1103_00.01.00: Direct firmware load for qca6490/amss20.bin failed with error -2
+[   14.920769] ueventd: firmware: loading 'qca6490/regdb_xiaomi.bin' for '/devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!regdb_xiaomi.bin'
+[   14.920983] ueventd: found /vendor/firmware_mnt/image/qca6490/regdb_xiaomi.bin for /devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!regdb_xiaomi.bin
+[   14.922103] ueventd: loading /devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!regdb_xiaomi.bin took 1ms
+[   14.935820] ueventd: firmware: loading 'qca6490/bd_m16tgf.elf' for '/devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!bd_m16tgf.elf'
+[   14.936002] ueventd: found /vendor/firmware_mnt/image/qca6490/bd_m16tgf.elf for /devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!bd_m16tgf.elf
+[   14.936116] ueventd: loading /devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!bd_m16tgf.elf took 0ms
+[   14.959112] cnss: Host BDF config: HW_XPA: 1 CalDB: 0 Radio OFF: 0
+[   14.966018] ueventd: firmware: loading 'qca6490/qdss_trace_config_perf_v2.cfg' for '/devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!qdss_trace_config_perf_v2.cfg'
+[   14.975068] cnss: Qmi fail: respons with error:57
+[   14.975077] cnss: Qmi fail: request rejected, req 55, ret -1
+[   14.975082] cnss: pcss recovery setting failed with ret -1

@@ -1,0 +1,77 @@
+2026-11-16T09:32:29.299677+00:00 START ('getvar', 'product')
+product: marble
+Finished. Total time: 0.000s
+
+2026-11-16T09:32:29.337007+00:00 START ('getvar', 'current-slot')
+current-slot: a
+Finished. Total time: 0.000s
+
+2026-11-16T09:32:29.371350+00:00 START ('getvar', 'is-userspace')
+is-userspace: yes
+Finished. Total time: 0.000s
+
+2026-11-16T09:32:29.407031+00:00 START ('getvar', 'snapshot-update-status')
+snapshot-update-status: none
+Finished. Total time: 0.002s
+
+2026-11-16T09:32:29.442546+00:00 START ('getvar', 'partition-size:vendor_dlkm_a')
+partition-size:vendor_dlkm_a: 0x1C32000
+Finished. Total time: 0.031s
+
+2026-11-16T09:32:29.513061+00:00 START ('resize-logical-partition', 'vendor_dlkm_a', '309940224')
+Resizing 'vendor_dlkm_a'                           OKAY [  0.003s]
+Finished. Total time: 0.005s
+
+2026-11-16T09:32:29.553182+00:00 START ('flash', 'vendor_dlkm_a', WindowsPath('<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/candidate-new-kernel-final/vendor_dlkm.img'))
+Resizing 'vendor_dlkm_a'                           OKAY [  0.002s]
+Invalid sparse file format at header magic
+Sending sparse 'vendor_dlkm_a' 1/2 (262140 KB)     OKAY [  5.730s]
+Writing 'vendor_dlkm_a'                            OKAY [  0.324s]
+Sending sparse 'vendor_dlkm_a' 2/2 (40536 KB)      OKAY [  0.887s]
+Writing 'vendor_dlkm_a'                            OKAY [  0.064s]
+Finished. Total time: 7.323s
+
+2026-11-16T09:32:36.912779+00:00 START ('flash', 'vendor_a', WindowsPath('<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/candidate-new-kernel-final/vendor.img'))
+Resizing 'vendor_a'                                OKAY [  0.002s]
+Invalid sparse file format at header magic
+Sending sparse 'vendor_a' 1/7 (262140 KB)          OKAY [  5.774s]
+Writing 'vendor_a'                                 OKAY [  0.317s]
+Sending sparse 'vendor_a' 2/7 (262140 KB)          OKAY [  5.738s]
+Writing 'vendor_a'                                 OKAY [  0.313s]
+Sending sparse 'vendor_a' 3/7 (262140 KB)          OKAY [  5.745s]
+Writing 'vendor_a'                                 OKAY [  0.246s]
+Sending sparse 'vendor_a' 4/7 (262140 KB)          OKAY [  5.735s]
+Writing 'vendor_a'                                 OKAY [  0.253s]
+Sending sparse 'vendor_a' 5/7 (262140 KB)          OKAY [  5.733s]
+Writing 'vendor_a'                                 OKAY [  0.250s]
+Sending sparse 'vendor_a' 6/7 (262140 KB)          OKAY [  5.742s]
+Writing 'vendor_a'                                 OKAY [  0.318s]
+Sending sparse 'vendor_a' 7/7 (4704 KB)            OKAY [  0.104s]
+Writing 'vendor_a'                                 OKAY [  0.019s]
+Finished. Total time: 37.994s
+
+2026-11-16T09:33:14.944792+00:00 START ('flash', 'boot_a', WindowsPath('<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/kpm-comparison-20261116/control-no-kpm-v2/boot.img'))
+Sending 'boot_a' (196608 KB)                       OKAY [  4.281s]
+Writing 'boot_a'                                   OKAY [  0.194s]
+Finished. Total time: 4.481s
+
+2026-11-16T09:33:19.462489+00:00 START ('flash', 'vendor_boot_a', WindowsPath('<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/candidate-new-kernel-final/vendor_boot.img'))
+Sending 'vendor_boot_a' (98304 KB)                 OKAY [  2.135s]
+Writing 'vendor_boot_a'                            OKAY [  0.076s]
+Finished. Total time: 2.216s
+
+2026-11-16T09:33:21.715106+00:00 START ('flash', 'dtbo_a', WindowsPath('<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/candidate-new-kernel-final/dtbo.img'))
+Sending 'dtbo_a' (24576 KB)                        OKAY [  0.536s]
+Writing 'dtbo_a'                                   OKAY [  0.031s]
+Finished. Total time: 0.572s
+
+2026-11-16T09:33:22.323261+00:00 START ('flash', 'vbmeta_system_a', WindowsPath('<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/kpm-comparison-20261116/control-no-kpm-v2/vbmeta_system_a.img'))
+Sending 'vbmeta_system_a' (128 KB)                 OKAY [  0.003s]
+Writing 'vbmeta_system_a'                          OKAY [  0.004s]
+Finished. Total time: 0.014s
+
+2026-11-16T09:33:22.376551+00:00 START ('flash', 'vbmeta_a', WindowsPath('<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/kpm-comparison-20261116/control-no-kpm-v2/vbmeta.img'))
+Sending 'vbmeta_a' (128 KB)                        OKAY [  0.003s]
+Writing 'vbmeta_a'                                 OKAY [  0.004s]
+Finished. Total time: 0.015s
+

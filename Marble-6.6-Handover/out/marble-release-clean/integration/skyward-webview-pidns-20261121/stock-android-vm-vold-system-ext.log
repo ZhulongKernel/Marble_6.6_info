@@ -1,0 +1,1353 @@
+[    0.000000][    T0] Booting Linux on physical CPU 0x0000000000 [0x411fd070]
+[    0.000000][    T0] Linux version 6.6.144-4k-marble-r1 (marble@build) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Thu Nov 19 12:00:00 UTC 2026
+[    0.000000][    T0] KASLR enabled
+[    0.000000][    T0] random: crng init done
+[    0.000000][    T0] Machine model: linux,dummy-virt
+[    0.000000][    T0] stackdepot: disabled
+[    0.000000][    T0] KVM is not available. Ignoring kvm-arm.mode
+[    0.000000][    T0] printk: debug: ignoring loglevel setting.
+[    0.000000][    T0] Enabling dynamic shadow call stack
+[    0.000000][    T0] efi: UEFI not found.
+[    0.000000][    T0] Zone ranges:
+[    0.000000][    T0]   DMA32    [mem 0x0000000040000000-0x00000000ffffffff]
+[    0.000000][    T0]   Normal   [mem 0x0000000100000000-0x000000013fffffff]
+[    0.000000][    T0] Movable zone start for each node
+[    0.000000][    T0] NoSplit zone start for each node
+[    0.000000][    T0] NoMerge zone start for each node
+[    0.000000][    T0] Early memory node ranges
+[    0.000000][    T0]   node   0: [mem 0x0000000040000000-0x000000013fffffff]
+[    0.000000][    T0] Initmem setup node 0 [mem 0x0000000040000000-0x000000013fffffff]
+[    0.000000][    T0] cma: Reserved 16 MiB at 0x00000000ff000000 on node -1
+[    0.000000][    T0] psci: probing for conduit method from DT.
+[    0.000000][    T0] psci: PSCIv1.1 detected in firmware.
+[    0.000000][    T0] psci: Using standard PSCI v0.2 function IDs
+[    0.000000][    T0] psci: Trusted OS migration not required
+[    0.000000][    T0] psci: SMC Calling Convention v1.0
+[    0.000000][    T0] 'bootconfig' found on command line, but no bootconfig found
+[    0.000000][    T0] percpu: Embedded 31 pages/cpu s88296 r8192 d30488 u126976
+[    0.000000][    T0] pcpu-alloc: s88296 r8192 d30488 u126976 alloc=31*4096
+[    0.000000][    T0] pcpu-alloc: [0] 0 [0] 1 [0] 2 [0] 3 
+[    0.000000][    T0] Detected PIPT I-cache on CPU0
+[    0.000000][    T0] CPU features: SYS_ID_AA64MMFR1_EL1[11:8]: already set to 0
+[    0.000000][    T0] CPU features: detected: GIC system register CPU interface
+[    0.000000][    T0] CPU features: detected: Spectre-v2
+[    0.000000][    T0] CPU features: detected: Spectre-v3a
+[    0.000000][    T0] CPU features: detected: Spectre-v4
+[    0.000000][    T0] CPU features: detected: Spectre-BHB
+[    0.000000][    T0] CPU features: kernel page table isolation forced ON by KASLR
+[    0.000000][    T0] CPU features: detected: Kernel page table isolation (KPTI)
+[    0.000000][    T0] CPU features: detected: ARM erratum 834220
+[    0.000000][    T0] CPU features: detected: ARM erratum 1742098
+[    0.000000][    T0] CPU features: detected: ARM erratum 832075
+[    0.000000][    T0] CPU features: detected: ARM errata 1165522, 1319367, or 1530923
+[    0.000000][    T0] alternatives: applying boot alternatives
+[    0.000000][    T0] Kernel command line: console=ttynull stack_depot_disable=on cgroup_disable=pressure kasan.stacktrace=off kvm-arm.mode=protected bootconfig ioremap_guard console=ttyAMA0 rdinit=/init panic=5 skyward_android_boot_probe=1 androidboot.hardware=skyward_vm androidboot.fstab_suffix=qcom androidboot.skyward_webview_guest=1 loglevel=8 ignore_loglevel printk.devkmsg=on
+[    0.000000][    T0] cgroup: Disabling pressure control group feature
+[    0.000000][    T0] Unknown kernel command line parameters "skyward_android_boot_probe=1", will be passed to user space.
+[    0.000000][    T0] printk: log buffer data + meta data: 4194304 + 14680064 = 18874368 bytes
+[    0.000000][    T0] Dentry cache hash table entries: 524288 (order: 10, 4194304 bytes, linear)
+[    0.000000][    T0] Inode-cache hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    0.000000][    T0] Built 1 zonelists, mobility grouping on.  Total pages: 1032192
+[    0.000000][    T0] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[    0.000000][    T0] software IO TLB: area num 4.
+[    0.000000][    T0] software IO TLB: mapped [mem 0x00000000fb000000-0x00000000ff000000] (64MB)
+[    0.000000][    T0] Memory: 3974548K/4194304K available (17152K kernel code, 16150K rwdata, 11964K rodata, 4224K init, 4561K bss, 203372K reserved, 16384K cma-reserved)
+[    0.000000][    T0] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000][    T0] trace event string verifier disabled
+[    0.000000][    T0] rcu: Preemptible hierarchical RCU implementation.
+[    0.000000][    T0] rcu: 	RCU event tracing is enabled.
+[    0.000000][    T0] rcu: 	RCU restricting CPUs from NR_CPUS=32 to nr_cpu_ids=4.
+[    0.000000][    T0] rcu: 	RCU priority boosting: priority 1 delay 500 ms.
+[    0.000000][    T0] 	Trampoline variant of Tasks RCU enabled.
+[    0.000000][    T0] 	Tracing variant of Tasks RCU enabled.
+[    0.000000][    T0] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000][    T0] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000][    T0] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000][    T0] GICv3: 256 SPIs implemented
+[    0.000000][    T0] GICv3: 0 Extended SPIs implemented
+[    0.000000][    T0] Root IRQ handler: gic_handle_irq
+[    0.000000][    T0] GICv3: GICv3 features: 16 PPIs
+[    0.000000][    T0] GICv3: CPU0: found redistributor 0 region 0:0x00000000080a0000
+[    0.000000][    T0] ITS [mem 0x08080000-0x0809ffff]
+[    0.000000][    T0] ITS@0x0000000008080000: allocated 8192 Devices @1000f0000 (indirect, esz 8, psz 64K, shr 1)
+[    0.000000][    T0] ITS@0x0000000008080000: allocated 8192 Interrupt Collections @100100000 (flat, esz 8, psz 64K, shr 1)
+[    0.000000][    T0] GICv3: using LPI property table @0x0000000100110000
+[    0.000000][    T0] GICv3: CPU0: using allocated LPI pending table @0x0000000100120000
+[    0.000000][    T0] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000][    T0] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000][    T0] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000065][    T0] sched_clock: 57 bits at 63MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.005712][    T0] kfence: initialized - using 524288 bytes for 63 objects at 0x(____ptrval____)-0x(____ptrval____)
+[    0.012772][    T0] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+[    0.012893][    T0] pid_max: default: 32768 minimum: 301
+[    0.014249][    T0] LSM: initializing lsm=capability,safesetid,selinux,bpf,integrity
+[    0.015536][    T0] SELinux:  Initializing.
+[    0.016229][    T0] LSM support for eBPF active
+[    0.018204][    T0] Mount-cache hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    0.018266][    T0] Mountpoint-cache hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    0.051366][    T1] cacheinfo: Unable to detect cache hierarchy for CPU 0
+[    0.062274][    T1] RCU Tasks: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1.
+[    0.062806][    T1] RCU Tasks Trace: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1.
+[    0.064523][    T1] rcu: Hierarchical SRCU implementation.
+[    0.064554][    T1] rcu: 	Max phase no-delay instances is 1000.
+[    0.073638][    T1] Platform MSI: its@8080000 domain created
+[    0.073974][    T1] PCI/MSI: /intc@8000000/its@8080000 domain created
+[    0.075801][    T1] EFI services will not be available.
+[    0.079253][    T1] smp: Bringing up secondary CPUs ...
+[    0.083547][    T0] Detected PIPT I-cache on CPU1
+[    0.084293][    T0] GICv3: CPU1: found redistributor 1 region 0:0x00000000080c0000
+[    0.084478][    T0] GICv3: CPU1: using allocated LPI pending table @0x0000000100130000
+[    0.085495][    T0] CPU1: Booted secondary processor 0x0000000001 [0x411fd070]
+[    0.091521][    T0] Detected PIPT I-cache on CPU2
+[    0.091663][    T0] GICv3: CPU2: found redistributor 2 region 0:0x00000000080e0000
+[    0.091794][    T0] GICv3: CPU2: using allocated LPI pending table @0x0000000100140000
+[    0.092103][    T0] CPU2: Booted secondary processor 0x0000000002 [0x411fd070]
+[    0.093876][    T0] Detected PIPT I-cache on CPU3
+[    0.093999][    T0] GICv3: CPU3: found redistributor 3 region 0:0x0000000008100000
+[    0.094154][    T0] GICv3: CPU3: using allocated LPI pending table @0x0000000100150000
+[    0.094527][    T0] CPU3: Booted secondary processor 0x0000000003 [0x411fd070]
+[    0.094976][    T1] smp: Brought up 1 node, 4 CPUs
+[    0.095006][    T1] SMP: Total of 4 processors activated.
+[    0.095081][    T1] CPU features: detected: 32-bit EL0 Support
+[    0.095096][    T1] CPU features: detected: 32-bit EL1 Support
+[    0.095135][    T1] CPU features: detected: CRC32 instructions
+[    0.098849][    T1] CPU features: emulated: Privileged Access Never (PAN) using TTBR0_EL1 switching
+[    0.099083][    T1] CPU: All CPU(s) started at EL1
+[    0.099356][    T1] alternatives: applying system-wide alternatives
+[    0.133762][    T1] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.133908][    T1] futex hash table entries: 1024 (order: 4, 65536 bytes, linear)
+[    0.138548][    T1] pinctrl core: initialized pinctrl subsystem
+[    0.158918][    T1] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.169643][    T1] DMA: preallocated 512 KiB GFP_KERNEL pool for atomic allocations
+[    0.170249][    T1] DMA: preallocated 512 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.170561][    T1] audit: initializing netlink subsys (disabled)
+[    0.172704][   T42] audit: type=2000 audit(0.152:1): state=initialized audit_enabled=0 res=1
+[    0.177358][    T1] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.177429][    T1] thermal_sys: Registered thermal governor 'step_wise'
+[    0.177445][    T1] thermal_sys: Registered thermal governor 'user_space'
+[    0.177449][    T1] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.177762][    T1] cpuidle: using governor menu
+[    0.179987][    T1] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.180937][    T1] ASID allocator initialised with 32768 entries
+[    0.182228][    T1] Serial: AMBA PL011 UART driver
+[    0.205228][    T1] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 13, base_baud = 0) is a PL011 rev1
+[    0.206465][    T1] printk: console [ttyAMA0] enabled
+[    0.228597][    T1] Modules: 19216 pages in range for non-PLT usage
+[    0.228636][    T1] Modules: 510736 pages in range for PLT usage
+[    0.243011][    T1] iommu: Default domain type: Translated
+[    0.243280][    T1] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.246923][    T1] SCSI subsystem initialized
+[    0.248143][    T1] usbcore: registered new interface driver usbfs
+[    0.248647][    T1] usbcore: registered new interface driver hub
+[    0.248898][    T1] usbcore: registered new device driver usb
+[    0.249788][    T1] mc: Linux media interface: v0.10
+[    0.250315][    T1] videodev: Linux video capture interface: v2.00
+[    0.251988][    T1] EDAC MC: Ver: 3.0.0
+[    0.255593][    T1] scmi_core: SCMI protocol bus registered
+[    0.258833][    T1] Advanced Linux Sound Architecture Driver Initialized.
+[    0.274125][    T1] clocksource: Switched to clocksource arch_sys_counter
+[    0.282997][    T1] VFS: Disk quotas dquot_6.6.0
+[    0.283865][    T1] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.289351][    T1] NET: Registered PF_INET protocol family
+[    0.291077][    T1] IP idents hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[    0.301072][    T1] tcp_listen_portaddr_hash hash table entries: 2048 (order: 3, 32768 bytes, linear)
+[    0.302720][    T1] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.303110][    T1] TCP established hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.303783][    T1] TCP bind hash table entries: 32768 (order: 8, 1048576 bytes, linear)
+[    0.304224][    T1] TCP: Hash tables configured (established 32768 bind 32768)
+[    0.305739][    T1] UDP hash table entries: 2048 (order: 4, 65536 bytes, linear)
+[    0.306284][    T1] UDP-Lite hash table entries: 2048 (order: 4, 65536 bytes, linear)
+[    0.307856][    T1] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.308519][    T1] NET: Registered PF_XDP protocol family
+[    0.308931][    T1] PCI: CLS 0 bytes, default 64
+[    0.314770][    T1] kvm [1]: HYP mode not available
+[    0.320630][   T11] Trying to unpack rootfs image as initramfs...
+[    0.320683][    T1] Initialise system trusted keyrings
+[    0.322971][    T1] workingset: timestamp_bits=46 max_order=20 bucket_order=0
+[    0.328292][    T1] fuse: init (API version 7.39)
+[    0.368213][    T1] Key type asymmetric registered
+[    0.368646][    T1] Asymmetric key parser 'x509' registered
+[    0.369095][    T1] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 241)
+[    0.370930][    T1] io scheduler mq-deadline registered
+[    0.371203][    T1] io scheduler kyber registered
+[    0.371523][    T1] io scheduler bfq registered
+[    0.381353][    T1] pl061_gpio 9030000.pl061: PL061 GPIO chip registered
+[    0.383919][    T1] pci-host-generic 4010000000.pcie: host bridge /pcie@10000000 ranges:
+[    0.384770][    T1] pci-host-generic 4010000000.pcie:       IO 0x003eff0000..0x003effffff -> 0x0000000000
+[    0.386338][    T1] pci-host-generic 4010000000.pcie:      MEM 0x0010000000..0x003efeffff -> 0x0010000000
+[    0.386652][    T1] pci-host-generic 4010000000.pcie:      MEM 0x8000000000..0xffffffffff -> 0x8000000000
+[    0.387197][    T1] pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+[    0.387889][    T1] pci-host-generic 4010000000.pcie: ECAM at [mem 0x4010000000-0x401fffffff] for [bus 00-ff]
+[    0.388979][   T11] Freeing initrd memory: 1748K
+[    0.389248][    T1] pci-host-generic 4010000000.pcie: PCI host bridge to bus 0000:00
+[    0.390328][    T1] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    0.390556][    T1] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[    0.390656][    T1] pci_bus 0000:00: root bus resource [mem 0x10000000-0x3efeffff]
+[    0.390734][    T1] pci_bus 0000:00: root bus resource [mem 0x8000000000-0xffffffffff]
+[    0.392312][    T1] pci 0000:00:00.0: [1b36:0008] type 00 class 0x060000
+[    0.397136][    T1] pci 0000:00:01.0: [1af4:1001] type 00 class 0x010000
+[    0.397496][    T1] pci 0000:00:01.0: BAR 0 [io  0x0000-0x007f]
+[    0.398010][    T1] pci 0000:00:01.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.398246][    T1] pci 0000:00:01.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.398811][    T1] pci 0000:00:02.0: [1af4:1001] type 00 class 0x010000
+[    0.398914][    T1] pci 0000:00:02.0: BAR 0 [io  0x0000-0x007f]
+[    0.398980][    T1] pci 0000:00:02.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.399109][    T1] pci 0000:00:02.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.399458][    T1] pci 0000:00:03.0: [1af4:1001] type 00 class 0x010000
+[    0.399549][    T1] pci 0000:00:03.0: BAR 0 [io  0x0000-0x007f]
+[    0.399617][    T1] pci 0000:00:03.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.399693][    T1] pci 0000:00:03.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.400075][    T1] pci 0000:00:04.0: [1af4:1001] type 00 class 0x010000
+[    0.400226][    T1] pci 0000:00:04.0: BAR 0 [io  0x0000-0x007f]
+[    0.400302][    T1] pci 0000:00:04.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.400381][    T1] pci 0000:00:04.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.400712][    T1] pci 0000:00:05.0: [1af4:1001] type 00 class 0x010000
+[    0.400806][    T1] pci 0000:00:05.0: BAR 0 [io  0x0000-0x007f]
+[    0.400877][    T1] pci 0000:00:05.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.400956][    T1] pci 0000:00:05.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.401281][    T1] pci 0000:00:06.0: [1af4:1001] type 00 class 0x010000
+[    0.401377][    T1] pci 0000:00:06.0: BAR 0 [io  0x0000-0x007f]
+[    0.401449][    T1] pci 0000:00:06.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.402156][    T1] pci 0000:00:06.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.402566][    T1] pci 0000:00:07.0: [1af4:1001] type 00 class 0x010000
+[    0.402663][    T1] pci 0000:00:07.0: BAR 0 [io  0x0000-0x007f]
+[    0.402732][    T1] pci 0000:00:07.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.402808][    T1] pci 0000:00:07.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.403121][    T1] pci 0000:00:08.0: [1af4:1001] type 00 class 0x010000
+[    0.403211][    T1] pci 0000:00:08.0: BAR 0 [io  0x0000-0x007f]
+[    0.403279][    T1] pci 0000:00:08.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.403356][    T1] pci 0000:00:08.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.407908][    T1] pci 0000:00:01.0: BAR 4 [mem 0x8000000000-0x8000003fff 64bit pref]: assigned
+[    0.408330][    T1] pci 0000:00:02.0: BAR 4 [mem 0x8000004000-0x8000007fff 64bit pref]: assigned
+[    0.408480][    T1] pci 0000:00:03.0: BAR 4 [mem 0x8000008000-0x800000bfff 64bit pref]: assigned
+[    0.408647][    T1] pci 0000:00:04.0: BAR 4 [mem 0x800000c000-0x800000ffff 64bit pref]: assigned
+[    0.408762][    T1] pci 0000:00:05.0: BAR 4 [mem 0x8000010000-0x8000013fff 64bit pref]: assigned
+[    0.408858][    T1] pci 0000:00:06.0: BAR 4 [mem 0x8000014000-0x8000017fff 64bit pref]: assigned
+[    0.408951][    T1] pci 0000:00:07.0: BAR 4 [mem 0x8000018000-0x800001bfff 64bit pref]: assigned
+[    0.409042][    T1] pci 0000:00:08.0: BAR 4 [mem 0x800001c000-0x800001ffff 64bit pref]: assigned
+[    0.409162][    T1] pci 0000:00:01.0: BAR 1 [mem 0x10000000-0x10000fff]: assigned
+[    0.409252][    T1] pci 0000:00:02.0: BAR 1 [mem 0x10001000-0x10001fff]: assigned
+[    0.409330][    T1] pci 0000:00:03.0: BAR 1 [mem 0x10002000-0x10002fff]: assigned
+[    0.409406][    T1] pci 0000:00:04.0: BAR 1 [mem 0x10003000-0x10003fff]: assigned
+[    0.409482][    T1] pci 0000:00:05.0: BAR 1 [mem 0x10004000-0x10004fff]: assigned
+[    0.410041][    T1] pci 0000:00:06.0: BAR 1 [mem 0x10005000-0x10005fff]: assigned
+[    0.410206][    T1] pci 0000:00:07.0: BAR 1 [mem 0x10006000-0x10006fff]: assigned
+[    0.410294][    T1] pci 0000:00:08.0: BAR 1 [mem 0x10007000-0x10007fff]: assigned
+[    0.410398][    T1] pci 0000:00:01.0: BAR 0 [io  0x1000-0x107f]: assigned
+[    0.410500][    T1] pci 0000:00:02.0: BAR 0 [io  0x1080-0x10ff]: assigned
+[    0.410576][    T1] pci 0000:00:03.0: BAR 0 [io  0x1100-0x117f]: assigned
+[    0.410654][    T1] pci 0000:00:04.0: BAR 0 [io  0x1180-0x11ff]: assigned
+[    0.410726][    T1] pci 0000:00:05.0: BAR 0 [io  0x1200-0x127f]: assigned
+[    0.410795][    T1] pci 0000:00:06.0: BAR 0 [io  0x1280-0x12ff]: assigned
+[    0.410864][    T1] pci 0000:00:07.0: BAR 0 [io  0x1300-0x137f]: assigned
+[    0.410940][    T1] pci 0000:00:08.0: BAR 0 [io  0x1380-0x13ff]: assigned
+[    0.411249][    T1] pci_bus 0000:00: resource 4 [io  0x0000-0xffff]
+[    0.411335][    T1] pci_bus 0000:00: resource 5 [mem 0x10000000-0x3efeffff]
+[    0.411409][    T1] pci_bus 0000:00: resource 6 [mem 0x8000000000-0xffffffffff]
+[    0.418801][    T1] printk: console [ttynull0] enabled
+[    0.450612][    T1] brd: module loaded
+[    0.472855][    T1] loop: module loaded
+[    0.482333][    T1] wireguard: WireGuard 1.0.0 loaded. See www.wireguard.com for information.
+[    0.482555][    T1] wireguard: Copyright (C) 2015-2019 Jason A. Donenfeld <Jason@zx2c4.com>. All Rights Reserved.
+[    0.486829][    T1] tun: Universal TUN/TAP device driver, 1.6
+[    0.489325][    T1] usbcore: registered new interface driver uas
+[    0.489912][    T1] usbcore: registered new interface driver usb-storage
+[    0.492608][    T1] usbcore: registered new interface driver xpad
+[    0.499168][    T1] rtc-pl031 9010000.pl031: registered as rtc0
+[    0.499909][    T1] rtc-pl031 9010000.pl031: setting system clock to 2026-11-21T09:51:38 UTC (1795254698)
+[    0.500963][    T1] gspca_main: v2.14.0 registered
+[    0.501334][    T1] usbcore: registered new interface driver uvcvideo
+[    0.502344][    T1] device-mapper: uevent: version 1.0.3
+[    0.503070][    T1] device-mapper: ioctl: 4.48.0-ioctl (2023-03-01) initialised: dm-devel@redhat.com
+[    0.506337][    T1] sdhci: Secure Digital Host Controller Interface driver
+[    0.506486][    T1] sdhci: Copyright(c) Pierre Ossman
+[    0.506553][    T1] sdhci-pltfm: SDHCI platform and OF driver helper
+[    0.508065][    T1] hid: raw HID events driver (C) Jiri Kosina
+[    0.512020][    T1] usbcore: registered new interface driver usbhid
+[    0.512220][    T1] usbhid: USB HID core driver
+[    0.512776][    T1] ashmem: initialized
+[    0.518517][    T1] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 counters available
+[    0.520177][   T59] watchdog: Delayed init of the lockup detector failed: -19
+[    0.520358][   T59] watchdog: Hard watchdog permanently disabled
+[    0.521322][    T1] gnss: GNSS driver registered with major 506
+[    0.523911][    T1] usbcore: registered new interface driver snd-usb-audio
+[    0.526515][    T1] GACT probability NOT on
+[    0.526841][    T1] Mirror/redirect action on
+[    0.527197][    T1] netem: version 1.3
+[    0.527362][    T1] u32 classifier
+[    0.527408][    T1]     input device check on
+[    0.527453][    T1]     Actions configured
+[    0.586685][    T1] xt_time: kernel timezone is -0000
+[    0.587207][    T1] ipip: IPv4 and MPLS over IPv4 tunneling driver
+[    0.590685][    T1] gre: GRE over IPv4 demultiplexor driver
+[    0.590919][    T1] ip_gre: GRE over IPv4 tunneling driver
+[    0.594228][    T1] IPv4 over IPsec tunneling driver
+[    0.597141][    T1] Initializing XFRM netlink socket
+[    0.597731][    T1] IPsec XFRM device driver
+[    0.598829][    T1] NET: Registered PF_INET6 protocol family
+[    0.611529][    T1] Segment Routing with IPv6
+[    0.611923][    T1] In-situ OAM (IOAM) with IPv6
+[    0.612742][    T1] mip6: Mobile IPv6
+[    0.615814][    T1] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    0.618954][    T1] ip6_gre: GRE over IPv6 tunneling driver
+[    0.620653][    T1] NET: Registered PF_PACKET protocol family
+[    0.620924][    T1] NET: Registered PF_KEY protocol family
+[    0.621690][    T1] NET: Registered PF_VSOCK protocol family
+[    0.638640][    T1] registered taskstats version 1
+[    0.642198][    T1] Loading compiled-in X.509 certificates
+[    0.656076][    T1] Loaded X.509 cert 'Build time autogenerated kernel key: 728bb204dafff4fdf51dc2f73f239d0d5cbb6aa1'
+[    0.676787][    T1] page_owner is disabled
+[    0.677474][    T1] Key type .fscrypt registered
+[    0.677663][    T1] Key type fscrypt-provisioning registered
+[    0.690738][    T1] input: gpio-keys as /devices/platform/gpio-keys/input/input0
+[    0.696993][    T1] clk: Disabling unused clocks
+[    0.697917][    T1] ALSA device list:
+[    0.698216][    T1]   No soundcards found.
+[    0.702976][    T1] uart-pl011 9000000.pl011: no DMA platform data
+[    0.775067][    T1] Freeing unused kernel memory: 4224K
+[    0.776405][    T1] Run /init as init process
+[    0.776743][    T1]   with arguments:
+[    0.776844][    T1]     /init
+[    0.776899][    T1]   with environment:
+[    0.776956][    T1]     HOME=/
+[    0.777008][    T1]     TERM=linux
+[    0.777047][    T1]     skyward_android_boot_probe=1
+[    1.067420][   T78] virtio-pci 0000:00:01.0: enabling device (0000 -> 0003)
+[    1.071575][   T78] virtio-pci 0000:00:02.0: enabling device (0000 -> 0003)
+[    1.074377][   T78] virtio-pci 0000:00:03.0: enabling device (0000 -> 0003)
+[    1.077327][   T78] virtio-pci 0000:00:04.0: enabling device (0000 -> 0003)
+[    1.080369][   T78] virtio-pci 0000:00:05.0: enabling device (0000 -> 0003)
+[    1.084069][   T78] virtio-pci 0000:00:06.0: enabling device (0000 -> 0003)
+[    1.087057][   T78] virtio-pci 0000:00:07.0: enabling device (0000 -> 0003)
+[    1.089451][   T78] virtio-pci 0000:00:08.0: enabling device (0000 -> 0003)
+[    1.126902][   T79] virtio_blk virtio0: 4/0/0 default/read/poll queues
+[    1.140371][   T79] virtio_blk virtio0: [vda] 1484640 512-byte logical blocks (760 MB/725 MiB)
+[    1.150580][   T79] virtio_blk virtio1: 4/0/0 default/read/poll queues
+[    1.154741][   T79] virtio_blk virtio1: [vdb] 9169440 512-byte logical blocks (4.69 GB/4.37 GiB)
+[    1.158260][   T79] virtio_blk virtio2: 4/0/0 default/read/poll queues
+[    1.160545][   T79] virtio_blk virtio2: [vdc] 1506448 512-byte logical blocks (771 MB/736 MiB)
+[    1.163887][   T79] virtio_blk virtio3: 4/0/0 default/read/poll queues
+[    1.166709][   T79] virtio_blk virtio3: [vdd] 3213592 512-byte logical blocks (1.65 GB/1.53 GiB)
+[    1.170232][   T79] virtio_blk virtio4: 4/0/0 default/read/poll queues
+[    1.172485][   T79] virtio_blk virtio4: [vde] 79832 512-byte logical blocks (40.9 MB/39.0 MiB)
+[    1.176813][   T79] virtio_blk virtio5: 4/0/0 default/read/poll queues
+[    1.180465][   T79] virtio_blk virtio5: [vdf] 383904 512-byte logical blocks (197 MB/187 MiB)
+[    1.206111][   T79] virtio_blk virtio6: 4/0/0 default/read/poll queues
+[    1.208600][   T79] virtio_blk virtio6: [vdg] 16384 512-byte logical blocks (8.39 MB/8.00 MiB)
+[    1.211708][   T79] virtio_blk virtio7: 4/0/0 default/read/poll queues
+[    1.214175][   T79] virtio_blk virtio7: [vdh] 65536 512-byte logical blocks (33.6 MB/32.0 MiB)
+[    1.311172][   T83] erofs: (device vda): initialized per-cpu workers successfully.
+[    1.311780][   T83] erofs: (device vda): mounted with root inode @ nid 59.
+Stock partition mounted read-only: system
+[    1.400048][   T94] erofs: (device vdb): mounted with root inode @ nid 39.
+Stock partition mounted read-only: product
+[    1.499951][  T100] erofs: (device vdc): mounted with root inode @ nid 40.
+Stock partition mounted read-only: system_ext
+[    1.623865][  T107] erofs: (device vdd): mounted with root inode @ nid 55.
+Stock partition mounted read-only: vendor
+[    1.742980][  T115] erofs: (device vde): mounted with root inode @ nid 39.
+Stock partition mounted read-only: odm
+[    1.893432][  T124] erofs: (device vdf): mounted with root inode @ nid 38.
+Stock partition mounted read-only: mi_ext
+[    2.242861][  T143] EXT4-fs (vdg): write access unavailable, skipping orphan cleanup
+[    2.243641][  T143] EXT4-fs (vdg): mounted filesystem 766299bd-93f8-4de0-8fa3-5271dc4ebb8f ro without journal. Quota mode: none.
+[    2.510201][  T158] EXT4-fs (vdh): mounted filesystem 756315c5-4824-4194-bcef-5d208a74e143 r/w with ordered data mode. Quota mode: none.
+VM vendor fstab points only to temporary Data
+Starting stock Android init SELinux setup with temporary Data
+[    3.459893][    T1] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[    3.467117][    T1] init: [libfstab] dt_fstab: Using a specified mount point /data for data
+[    3.502798][    T1] init: Opening SELinux policy
+[    3.513420][    T1] init: /system/etc/selinux/plat_sepolicy_and_mapping.sha256 and /odm/etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256 differ
+[    3.515608][    T1] init: Compiling SELinux policy
+[   13.824252][    T1] init: /system/bin/secilc: linker: Warning: failed to find generated linker configuration from "/linkerconfig/ld.config.txt"
+[   13.824954][    T1] init: /system/bin/secilc: WARNING: linker: Warning: failed to find generated linker configuration from "/linkerconfig/ld.config.txt"
+[   13.868377][    T1] init: Loading SELinux policy
+[   13.946302][    T1] SELinux:  policy capability network_peer_controls=1
+[   13.946552][    T1] SELinux:  policy capability open_perms=1
+[   13.946630][    T1] SELinux:  policy capability extended_socket_class=1
+[   13.946709][    T1] SELinux:  policy capability always_check_network=0
+[   13.946784][    T1] SELinux:  policy capability cgroup_seclabel=0
+[   13.946854][    T1] SELinux:  policy capability nnp_nosuid_transition=1
+[   13.946929][    T1] SELinux:  policy capability genfs_seclabel_symlinks=0
+[   13.947005][    T1] SELinux:  policy capability ioctl_skip_cloexec=0
+[   13.968460][   T42] audit: type=1403 audit(1795254711.964:2): auid=4294967295 ses=4294967295 lsm=selinux res=1
+[   13.975397][   T42] audit: type=1404 audit(1795254711.972:3): enforcing=1 old_enforcing=0 auid=4294967295 ses=4294967295 enabled=1 old-enabled=1 lsm=selinux res=1
+[   14.039892][    T1] selinux: SELinux: Loaded file context from:
+[   14.040297][    T1] selinux: 		/system/etc/selinux/plat_file_contexts
+[   14.040484][    T1] selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[   14.040644][    T1] selinux: 		/product/etc/selinux/product_file_contexts
+[   14.040789][    T1] selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[   14.343697][    T1] init: init second stage started!
+[   14.349180][    T1] init: Failed to umount /debug_ramdisk: Invalid argument
+[   14.555760][    T1] selinux: SELinux: Loaded file context from:
+[   14.556067][    T1] selinux: 		/system/etc/selinux/plat_file_contexts
+[   14.556217][    T1] selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[   14.556366][    T1] selinux: 		/product/etc/selinux/product_file_contexts
+[   14.556508][    T1] selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[   14.941029][    T1] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[   15.014705][    T1] init: Overriding previous property 'dalvik.vm.heapsize':'36m' with new value '512m'
+[   15.020647][   T42] audit: type=1107 audit(1795254713.016:4): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.adb.secure pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:build_prop:s0 tclass=property_service permissive=0'
+[   15.024283][    T1] init: Do not have permissions to set 'ro.adb.secure' to '1' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.028336][   T42] audit: type=1107 audit(1795254713.024:5): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.rom.zone pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0'
+[   15.028557][    T1] init: Do not have permissions to set 'ro.rom.zone' to '1' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.029492][   T42] audit: type=1107 audit(1795254713.024:6): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.build.recovery.version.release pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0'
+[   15.030457][    T1] init: Do not have permissions to set 'ro.build.recovery.version.release' to '15' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.031580][    T1] init: Overriding previous property 'ro.control_privapp_permissions':'disable' with new value 'enforce'
+[   15.032911][   T42] audit: type=1107 audit(1795254713.028:7): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=persist.backup.ntpServer pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0'
+[   15.033199][    T1] init: Do not have permissions to set 'persist.backup.ntpServer' to '0.pool.ntp.org' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.041364][   T42] audit: type=1107 audit(1795254713.036:8): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.qc.sdk.audio.ssr pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0'
+[   15.043376][    T1] init: Do not have permissions to set 'ro.qc.sdk.audio.ssr' to 'false' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.044558][   T42] audit: type=1107 audit(1795254713.040:9): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.qc.sdk.audio.fluencetype pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0'
+[   15.044870][    T1] init: Do not have permissions to set 'ro.qc.sdk.audio.fluencetype' to 'none' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.046669][   T42] audit: type=1107 audit(1795254713.044:10): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=persist.audio.fluence.voicecall pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:audio_prop:s0 tclass=property_service permissive=0'
+[   15.046869][    T1] init: Do not have permissions to set 'persist.audio.fluence.voicecall' to 'true' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.047951][   T42] audit: type=1107 audit(1795254713.044:11): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=persist.audio.fluence.voicerec pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:audio_prop:s0 tclass=property_service permissive=0'
+[   15.048711][    T1] init: Do not have permissions to set 'persist.audio.fluence.voicerec' to 'false' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.050601][    T1] init: Do not have permissions to set 'persist.audio.fluence.speaker' to 'true' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.053171][    T1] init: Do not have permissions to set 'persist.vendor.bt.a2dp_offload_cap' to 'sbc-aptx-aptxtws-aptxhd-aac-ldac-lhdc' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.056512][    T1] init: Do not have permissions to set 'audio.sys.noisy.broadcast.delay' to '600' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.057846][    T1] init: Do not have permissions to set 'audio.sys.offload.pstimeout.secs' to '3' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.059158][    T1] init: Do not have permissions to set 'persist.audio.fluence.voicecomm' to 'true' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.063729][    T1] init: Do not have permissions to set 'persist.audio.button_jack.profile' to 'volume' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.064708][    T1] init: Do not have permissions to set 'persist.audio.button_jack.switch' to '0' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.068423][    T1] init: Do not have permissions to set 'persist.demo.hdmirotationlock' to 'false' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.074208][    T1] init: Overriding previous property 'debug.stagefright.ccodec':'1' with new value '4'
+[   15.079324][    T1] init: Do not have permissions to set 'ro.qc.sdk.audio.ssr' to 'false' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.080537][    T1] init: Do not have permissions to set 'ro.qc.sdk.audio.fluencetype' to 'none' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.081753][    T1] init: Do not have permissions to set 'persist.audio.fluence.voicecall' to 'true' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.083177][    T1] init: Do not have permissions to set 'persist.audio.fluence.voicerec' to 'false' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.084332][    T1] init: Do not have permissions to set 'persist.audio.fluence.speaker' to 'true' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.086109][    T1] init: Do not have permissions to set 'persist.vendor.bt.a2dp_offload_cap' to 'sbc-aptx-aptxtws-aptxhd-aac-ldac-lhdc' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.087296][    T1] init: Do not have permissions to set 'audio.sys.noisy.broadcast.delay' to '600' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.088175][    T1] init: Do not have permissions to set 'audio.sys.offload.pstimeout.secs' to '3' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.089175][    T1] init: Do not have permissions to set 'persist.audio.fluence.voicecomm' to 'true' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.091250][    T1] init: Do not have permissions to set 'persist.audio.button_jack.profile' to 'volume' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.092211][    T1] init: Do not have permissions to set 'persist.audio.button_jack.switch' to '0' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.096050][    T1] init: Do not have permissions to set 'ro.rom.zone' to '1' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.097090][    T1] init: Do not have permissions to set 'ro.build.recovery.version.release' to '15' in property file '/vendor/build.prop': SELinux permission check failed
+[   15.099440][    T1] init: Could not expand filename ': property 'ro.boot.product.hardware.sku' doesn't exist while expanding '/vendor/${ro.boot.product.hardware.sku}_build.prop'
+[   15.104503][    T1] init: Could not expand filename ': property 'ro.boot.product.hardware.sku' doesn't exist while expanding '/odm/etc/${ro.boot.product.hardware.sku}_build.prop'
+[   15.105127][    T1] init: Could not expand filename ': property 'ro.boot.product.hardware.sku' doesn't exist while expanding '/odm/etc/${ro.boot.product.hardware.sku}_${ro.boot.hwversion}.prop'
+[   15.109419][    T1] init: Overriding previous property 'ro.com.android.dataroaming':'true' with new value 'false'
+[   15.112239][    T1] init: Overriding previous property 'ro.vendor.audio.ring.filter':'true' with new value 'false'
+[   15.114779][    T1] init: Overriding previous property 'vendor.audio.hw.aac.encoder':'false' with new value 'true'
+[   15.118328][    T1] init: Overriding previous property 'persist.miui.extm.version':'4.0' with new value '3.0'
+[   15.147713][    T1] init_hook_E: Could not find /cust/cust_variant and /data/miui/cust_variant 
+[   15.150262][    T1] init_hook_I: cust prop white key: persist.sys.timezone
+[   15.150701][    T1] init_hook_I: cust prop white key: ro.carrier.name
+[   15.150909][    T1] init_hook_I: cust prop white key: ro.miui.cust_variant
+[   15.151173][    T1] init_hook_I: cust prop white key: ro.miui.region
+[   15.151359][    T1] init_hook_I: cust prop white key: ro.product.locale.language
+[   15.151804][    T1] init_hook_I: cust prop white key: ro.product.locale.region
+[   15.152203][    T1] init_hook_I: cust prop white key: ro.miui.mcc
+[   15.152549][    T1] init_hook_I: cust prop white key: ro.miui.mnc
+[   15.152856][    T1] init_hook_I: cust prop white key: ro.com.android.mobiledata
+[   15.153182][    T1] init_hook_I: cust prop white key: ro.build.hardware.version
+[   15.153466][    T1] init_hook_I: cust prop white key: ro.com.google.clientidbase
+[   15.154155][    T1] init_hook_I: cust prop white key: ro.com.google.clientidbase.ms
+[   15.154350][    T1] init_hook_I: cust prop white key: ro.miui.cts
+[   15.154506][    T1] init_hook_I: cust prop white key: ro.miui.customized.region
+[   15.154675][    T1] init_hook_I: cust prop white key: ro.miui.customized_clientid
+[   15.154838][    T1] init_hook_I: cust prop white key: ro.miui.singlesim
+[   15.154990][    T1] init_hook_I: cust prop white key: ro.com.google.rlz_ap_whitelist
+[   15.155151][    T1] init_hook_I: cust prop white key: ro.com.google.rlzbrandcode
+[   15.155309][    T1] init_hook_I: cust prop white key: persist.miui.density_v2
+[   15.155465][    T1] init_hook_I: cust prop white key: ro.miui.cta
+[   15.155611][    T1] init_hook_I: cust prop white key: ro.miui.cust_hardware
+[   15.155827][    T1] init_hook_I: cust prop white key: persist.sys.miui_optimization
+[   15.156050][    T1] init_hook_I: cust prop white key: ro.vendor.miui.cust_variant
+[   15.156220][    T1] init_hook_I: cust prop white key: ro.vendor.miui.region
+[   15.156379][    T1] init_hook_I: cust prop white key: ro.vendor.miui.mcc
+[   15.156534][    T1] init_hook_I: cust prop white key: ro.vendor.miui.mnc
+[   15.156687][    T1] init_hook_I: cust prop white key: ro.vendor.miui.cts
+[   15.156846][    T1] init_hook_I: cust prop white key: ro.vendor.miui.customized.region
+[   15.157010][    T1] init_hook_I: cust prop white key: ro.vendor.miui.customized_clientid
+[   15.157177][    T1] init_hook_I: cust prop white key: ro.vendor.miui.singlesim
+[   15.157334][    T1] init_hook_I: cust prop white key: ro.vendor.miui.cta
+[   15.157555][    T1] init_hook_I: cust prop white key: ro.vendor.miui.cust_hardware
+[   15.157903][    T1] init_hook_I: cust prop white key: ro.miui.enterprise.licence
+[   15.158108][    T1] init_hook_I: cust prop white key: persist.sys.ent_activated
+[   15.158279][    T1] init_hook_I: cust prop white key: ro.facebook.partnerid
+[   15.219433][    T1] init: Setting product property ro.product.brand to 'Xiaomi' (from ro.product.odm.brand)
+[   15.220129][    T1] init: Setting product property ro.product.device to 'marble' (from ro.product.odm.device)
+[   15.220515][    T1] init: Setting product property ro.product.manufacturer to 'Xiaomi' (from ro.product.odm.manufacturer)
+[   15.220866][    T1] init: Setting product property ro.product.model to 'marble' (from ro.product.odm.model)
+[   15.221208][    T1] init: Setting product property ro.product.name to 'marble' (from ro.product.odm.name)
+[   15.222575][    T1] init: Setting property 'ro.build.fingerprint' to 'Xiaomi/marble/marble:15/AQ3A.250226.002/OS3.0.5.0.VMRCNXM:user/release-keys'
+[   15.224161][    T1] init: Setting property 'ro.product.cpu.abilist' to 'arm64-v8a,armeabi-v7a,armeabi'
+[   15.224671][    T1] init: Setting property 'ro.product.cpu.abilist32' to 'armeabi-v7a,armeabi'
+[   15.224976][    T1] init: Setting property 'ro.product.cpu.abilist64' to 'arm64-v8a'
+[   15.229333][    T1] init: Failed to umount /second_stage_resources: Invalid argument
+[   15.253320][    T1] selinux: SELinux: Loaded file context from:
+[   15.253999][    T1] selinux: 		/system/etc/selinux/plat_file_contexts
+[   15.254277][    T1] selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[   15.254446][    T1] selinux: 		/product/etc/selinux/product_file_contexts
+[   15.254595][    T1] selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[   15.254942][    T1] init: Running restorecon...
+[   15.286450][    T1] selinux: SELinux: Could not set context for /dev/ptmx:  Permission denied
+[   15.306415][    T1] selinux: SELinux:  Could not stat /dev/dm-user: No such file or directory.
+[   15.327358][    T1] init: Created socket '/dev/socket/property_service_for_system', mode 660, user 0, group 1000
+[   15.334938][    T1] init: Created socket '/dev/socket/property_service', mode 666, user 0, group 0
+[   15.372229][    T1] init: SetupMountNamespaces done
+[   15.384908][    T1] init: Forked subcontext for 'u:r:vendor_init:s0' with pid 179
+[   15.393377][    T1] init: Parsing file /system/etc/init/hw/init.rc...
+[   15.403129][    T1] init: Added '/init.environ.rc' to import list
+[   15.405337][    T1] init: Added '/system/etc/init/hw/init.usb.rc' to import list
+[   15.408107][    T1] init: Added '/init.skyward_vm.rc' to import list
+[   15.410920][    T1] init: Added '/vendor/etc/init/hw/init.skyward_vm.rc' to import list
+[   15.412396][    T1] init: Added '/system/etc/init/hw/init.usb.configfs.rc' to import list
+[   15.412889][    T1] init: Added '/system/etc/init/hw/init.zygote64_32.rc' to import list
+[   15.437530][    T1] init: Added '/system/etc/init/hw/init.boringssl.zygote64_32.rc' to import list
+[   15.462430][    T1] init: No user specified for service 'audioshell_system', so it is root.
+[   15.464646][    T1] init: Parsing file /init.environ.rc...
+[   15.467836][    T1] init: Parsing file /system/etc/init/hw/init.usb.rc...
+[   15.474902][    T1] init: Parsing file /init.skyward_vm.rc...
+[   15.476353][    T1] init: Unable to read config file '/init.skyward_vm.rc': open() failed: No such file or directory
+[   15.480306][    T1] init: Parsing file /vendor/etc/init/hw/init.skyward_vm.rc...
+[   15.482788][    T1] init: Unable to read config file '/vendor/etc/init/hw/init.skyward_vm.rc': open() failed: No such file or directory
+[   15.484715][    T1] init: Parsing file /system/etc/init/hw/init.usb.configfs.rc...
+[   15.495281][    T1] init: Parsing file /system/etc/init/hw/init.zygote64_32.rc...
+[   15.497847][    T1] init: Added '/system/etc/init/hw/init.zygote64.rc' to import list
+[   15.500886][    T1] init: Parsing file /system/etc/init/hw/init.zygote64.rc...
+[   15.505473][    T1] init: Parsing file /system/etc/init/hw/init.boringssl.zygote64_32.rc...
+[   15.513192][    T1] init: Parsing directory /system/etc/init...
+[   15.519614][    T1] init: Parsing file /system/etc/init/UprobeStats.rc...
+[   15.523521][    T1] init: Parsing file /system/etc/init/aconfigd.rc...
+[   15.525781][    T1] init: Parsing file /system/etc/init/android.system.suspend-service.rc...
+[   15.528383][    T1] init: Parsing file /system/etc/init/apexd.rc...
+[   15.530241][    T1] init: Parsing file /system/etc/init/atrace.rc...
+[   15.546112][    T1] init: Parsing file /system/etc/init/audioserver.rc...
+[   15.550481][    T1] init: Parsing file /system/etc/init/blank_screen.rc...
+[   15.552227][    T1] init: Parsing file /system/etc/init/bootanim.rc...
+[   15.555168][    T1] init: Parsing file /system/etc/init/bootstat.rc...
+[   15.558991][    T1] init: Parsing file /system/etc/init/cameraserver.rc...
+[   15.562296][    T1] init: Parsing file /system/etc/init/cppreopts.rc...
+[   15.564532][    T1] init: Parsing file /system/etc/init/dmesgd.rc...
+[   15.566958][    T1] init: Parsing file /system/etc/init/drmserver_dynamic.rc...
+[   15.568119][    T1] init: Added '/system/etc/init/hw/drmserver.zygote64_32.rc' to import list
+[   15.570363][    T1] init: Parsing file /system/etc/init/hw/drmserver.zygote64_32.rc...
+[   15.572998][    T1] init: Parsing file /system/etc/init/dumpstate.rc...
+[   15.574559][    T1] init: No user specified for service 'miuibmdump', so it is root.
+[   15.575092][    T1] init: Parsing file /system/etc/init/flags_health_check.rc...
+[   15.576071][    T1] init: Parsing file /system/etc/init/gatekeeperd.rc...
+[   15.576985][    T1] init: Parsing file /system/etc/init/gpuservice.rc...
+[   15.579430][    T1] init: Parsing file /system/etc/init/gsid.rc...
+[   15.580857][    T1] init: Parsing file /system/etc/init/heapprofd.rc...
+[   15.584328][    T1] init: Parsing file /system/etc/init/idmap2d.rc...
+[   15.585904][    T1] init: Parsing file /system/etc/init/incidentd.rc...
+[   15.587383][    T1] init: Parsing file /system/etc/init/init.offline.log.rc...
+[   15.591248][    T1] init: Parsing file /system/etc/init/installd.rc...
+[   15.595020][    T1] init: Parsing file /system/etc/init/kcmdlinectrl.rc...
+[   15.597066][    T1] init: Parsing file /system/etc/init/keystore2.rc...
+[   15.599757][    T1] init: Parsing file /system/etc/init/lmkd.rc...
+[   15.603906][    T1] init: Parsing file /system/etc/init/logd.rc...
+[   15.608369][    T1] init: Parsing file /system/etc/init/lpdumpd.rc...
+[   15.614428][    T1] init: Parsing file /system/etc/init/mdnsd.rc...
+[   15.616497][    T1] init: Parsing file /system/etc/init/mediaextractor.rc...
+[   15.617831][    T1] init: Parsing file /system/etc/init/mediametrics.rc...
+[   15.619527][    T1] init: Parsing file /system/etc/init/mediaserver_dynamic.rc...
+[   15.621407][    T1] init: Added '/system/etc/init/hw/mediaserver.64bit_true.rc' to import list
+[   15.625281][    T1] init: Parsing file /system/etc/init/hw/mediaserver.64bit_true.rc...
+[   15.628917][    T1] init: Parsing file /system/etc/init/misctrl.rc...
+[   15.631918][    T1] init: Parsing file /system/etc/init/mtectrl.rc...
+[   15.633333][    T1] init: Parsing file /system/etc/init/netbpfload.rc...
+[   15.638764][    T1] init: Parsing file /system/etc/init/netd.rc...
+[   15.641802][    T1] init: Parsing file /system/etc/init/odsign.rc...
+[   15.644446][    T1] init: Parsing file /system/etc/init/otapreopt.rc...
+[   15.647339][    T1] init: Parsing file /system/etc/init/perfetto.rc...
+[   15.657048][    T1] init: Parsing file /system/etc/init/prng_seeder.rc...
+[   15.662216][    T1] init: Parsing file /system/etc/init/recovery-persist.rc...
+[   15.665806][    T1] init: Parsing file /system/etc/init/recovery-refresh.rc...
+[   15.669022][    T1] init: Parsing file /system/etc/init/rss_hwm_reset.rc...
+[   15.673379][    T1] init: Parsing file /system/etc/init/servicemanager.rc...
+[   15.678912][    T1] init: Parsing file /system/etc/init/simpleperf.rc...
+[   15.682893][    T1] init: Parsing file /system/etc/init/snapuserd.rc...
+[   15.687311][    T1] init: Parsing file /system/etc/init/storaged.rc...
+[   15.690020][    T1] init: Parsing file /system/etc/init/surfaceflinger.rc...
+[   15.692208][    T1] init: Parsing file /system/etc/init/tombstoned.rc...
+[   15.696005][    T1] init: Parsing file /system/etc/init/traced_perf.rc...
+[   15.700020][    T1] init: Parsing file /system/etc/init/uncrypt.rc...
+[   15.700945][    T1] init: No user specified for service 'uncrypt', so it is root.
+[   15.702369][    T1] init: No user specified for service 'cust_data_keeper', so it is root.
+[   15.704653][    T1] init: No user specified for service 'setup-bcb', so it is root.
+[   15.706433][    T1] init: No user specified for service 'clear-bcb', so it is root.
+[   15.707452][    T1] init: Parsing file /system/etc/init/update_engine.rc...
+[   15.709030][    T1] init: Parsing file /system/etc/init/update_verifier.rc...
+[   15.711188][    T1] init: Parsing file /system/etc/init/usbd.rc...
+[   15.712590][    T1] init: Parsing file /system/etc/init/vdc.rc...
+[   15.715819][    T1] init: Parsing file /system/etc/init/virtual_camera.hal.rc...
+[   15.720030][    T1] init: Parsing file /system/etc/init/vold.rc...
+[   15.724302][    T1] init: /system/etc/init/vold.rc: 4: Invalid keyword '--blkid_context=u:r:blkid:s0'
+[   15.725129][    T1] init: Parsing file /system/etc/init/wifi.rc...
+[   15.729106][    T1] init: Parsing file /system/etc/init/wificond.rc...
+[   15.733055][    T1] init: Parsing directory /system_ext/etc/init...
+[   15.737178][    T1] init: Parsing file /system_ext/etc/init/android.hidl.allocator@1.0-service.rc...
+[   15.743918][    T1] init: Parsing file /system_ext/etc/init/bpf_service.rc...
+[   15.747374][    T1] init: Parsing file /system_ext/etc/init/checknv.rc...
+[   15.750550][    T1] init: Parsing file /system_ext/etc/init/com.qualcomm.qti.sigma_miracast@1.0-service.rc...
+[   15.756486][    T1] init: Parsing file /system_ext/etc/init/com.qualcomm.qti.sigma_miracast_aidl-service.rc...
+[   15.760355][    T1] init: Parsing file /system_ext/etc/init/dpmd.rc...
+[   15.774191][    T1] init: No user specified for service 'dpmd', so it is root.
+[   15.775259][    T1] init: Parsing file /system_ext/etc/init/f2fs.dfc.native@1.0-service.rc...
+[   15.778541][    T1] init: Parsing file /system_ext/etc/init/hwservicemanager.rc...
+[   15.781958][    T1] init: Parsing file /system_ext/etc/init/hyper_bpfloader.rc...
+[   15.785328][    T1] init: Parsing file /system_ext/etc/init/hypsys_system.rc...
+[   15.788648][    T1] init: Parsing file /system_ext/etc/init/init.launch_boost.rc...
+[   15.790774][    T1] init: 'writepid /dev/cpuset/foreground/tasks' is converted into 'task_profiles ProcessCapacityHigh' for service iorapd
+[   15.792347][    T1] init: Parsing file /system_ext/etc/init/init.midfs.rc...
+[   15.795028][    T1] init: Parsing file /system_ext/etc/init/init.milletmonitor.rc...
+[   15.799012][    T1] init: Parsing file /system_ext/etc/init/init.misight.rc...
+[   15.805368][    T1] init: Parsing file /system_ext/etc/init/init.miui.cameraopt.rc...
+[   15.812911][    T1] init: Parsing file /system_ext/etc/init/init.miui.cust.rc...
+[   15.816301][    T1] init: Parsing file /system_ext/etc/init/init.miui.dumpaudiobinderInfo.rc...
+[   15.821351][    T1] init: Parsing file /system_ext/etc/init/init.miui.ext.rc...
+[   15.827275][    T1] init: Added '/system_ext/etc/init/init.hyos_spawner.rc' to import list
+[   15.836891][    T1] init: No user specified for service 'mcd_service', so it is root.
+[   15.842137][    T1] init: Parsing file /system_ext/etc/init/init.hyos_spawner.rc...
+[   15.843345][    T1] init: Unable to read config file '/system_ext/etc/init/init.hyos_spawner.rc': open() failed: No such file or directory
+[   15.844221][    T1] init: Parsing file /system_ext/etc/init/init.miuitcptracker.rc...
+[   15.847208][    T1] init: Parsing file /system_ext/etc/init/init.nativedebug.rc...
+[   15.849192][    T1] init: Parsing file /system_ext/etc/init/init.qadaemon.rc...
+[   15.850790][    T1] init: Parsing file /system_ext/etc/init/init.qseelogd.rc...
+[   15.852197][    T1] init: Parsing file /system_ext/etc/init/init.secureboot.rc...
+[   15.854939][    T1] init: Parsing file /system_ext/etc/init/init.xiaomi.cammsger.rc...
+[   15.858581][    T1] init: Parsing file /system_ext/etc/init/memory.fbo.native@1.0-service.rc...
+[   15.861972][    T1] init: Parsing file /system_ext/etc/init/memory.swap.native@1.0-service.rc...
+[   15.863933][    T1] init: Parsing file /system_ext/etc/init/miuibooster.rc...
+[   15.866476][    T1] init: Parsing file /system_ext/etc/init/miupdater.rc...
+[   15.868083][    T1] init: Parsing file /system_ext/etc/init/miuserfs.rc...
+[   15.869491][    T1] init: Parsing file /system_ext/etc/init/native.hang@1.0-service.rc...
+[   15.873027][    T1] init: Parsing file /system_ext/etc/init/perfservice.rc...
+[   15.875674][    T1] init: Parsing file /system_ext/etc/init/qsguard.rc...
+[   15.877283][    T1] init: Parsing file /system_ext/etc/init/qspmsvc.rc...
+[   15.879704][    T1] init: Parsing file /system_ext/etc/init/samba.rc...
+[   15.882080][    T1] init: Parsing file /system_ext/etc/init/sxrauxd_ext.rc...
+[   15.883257][    T1] init: Parsing file /system_ext/etc/init/tcmd.rc...
+[   15.884332][    T1] init: Parsing file /system_ext/etc/init/usbudev.rc...
+[   15.885417][    T1] init: Parsing file /system_ext/etc/init/vendor.qti.hardware.qccsyshal@1.2-service.rc...
+[   15.889276][    T1] init: Parsing file /system_ext/etc/init/vendor.qti.qccsyshal_aidl-service.rc...
+[   15.892844][    T1] init: Parsing file /system_ext/etc/init/wae.rc...
+[   15.896655][    T1] init: Parsing file /system_ext/etc/init/wfdservice.rc...
+[   15.898769][    T1] init: Parsing directory /vendor/etc/init...
+[   15.911451][    T1] init: Parsing file /vendor/etc/init/android.hardware.atrace@1.0-service.rc...
+[   15.914480][    T1] init: Parsing file /vendor/etc/init/android.hardware.audio.service_64.rc...
+[   15.916712][    T1] init: 'writepid /dev/cpuset/foreground/tasks' is converted into 'task_profiles ProcessCapacityHigh' for service vendor.audio-hal
+[   15.917339][    T1] init: 'writepid /dev/stune/foreground/tasks' is converted into 'task_profiles HighPerformance' for service vendor.audio-hal
+[   15.919245][    T1] init: Parsing file /vendor/etc/init/android.hardware.bluetooth@1.0-service-qti.rc...
+[   15.921598][    T1] init: Parsing file /vendor/etc/init/android.hardware.boot@1.2-service.rc...
+[   15.924619][    T1] init: Parsing file /vendor/etc/init/android.hardware.camera.provider@2.7-virtual-camera-service.rc...
+[   15.927272][    T1] init: Parsing file /vendor/etc/init/android.hardware.cas@1.2-service.rc...
+[   15.928833][    T1] init: 'writepid /dev/cpuset/foreground/tasks' is converted into 'task_profiles ProcessCapacityHigh' for service vendor.cas-hal-1-2
+[   15.929517][    T1] init: Parsing file /vendor/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc...
+[   15.932243][    T1] init: Parsing file /vendor/etc/init/android.hardware.drm@1.4-service.clearkey.rc...
+[   15.934665][    T1] init: 'writepid /dev/cpuset/foreground/tasks' is converted into 'task_profiles ProcessCapacityHigh' for service vendor.drm-clearkey-hal-1-4
+[   15.935204][    T1] init: Parsing file /vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc...
+[   15.953076][    T1] init: 'writepid /dev/cpuset/foreground/tasks' is converted into 'task_profiles ProcessCapacityHigh' for service vendor.drm-widevine-hal-1-4
+[   15.954564][    T1] init: Parsing file /vendor/etc/init/android.hardware.dumpstate@1.1-service.xiaomi.rc...
+[   15.956146][    T1] init: Parsing file /vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc...
+[   15.957282][    T1] init: Parsing file /vendor/etc/init/android.hardware.gnss-aidl-service-qti.rc...
+[   15.958949][    T1] init: Parsing file /vendor/etc/init/android.hardware.health@2.1-service.rc...
+[   15.960205][    T1] init: Parsing file /vendor/etc/init/android.hardware.identity-service-qti.rc...
+[   15.961261][    T1] init: Parsing file /vendor/etc/init/android.hardware.ir@1.0-service.rc...
+[   15.962625][    T1] init: Parsing file /vendor/etc/init/android.hardware.keymaster@4.1-service-qti.rc...
+[   15.963669][    T1] init: Parsing file /vendor/etc/init/android.hardware.media.omx@1.0-service.rc...
+[   15.965682][    T1] init: 'writepid /dev/cpuset/foreground/tasks' is converted into 'task_profiles ProcessCapacityHigh' for service vendor.media.omx
+[   15.966617][    T1] init: Parsing file /vendor/etc/init/android.hardware.power-service.rc...
+[   15.967500][    T1] init: Parsing file /vendor/etc/init/android.hardware.security.keymint-service-qti.rc...
+[   15.968676][    T1] init: Parsing file /vendor/etc/init/android.hardware.sensors@2.1-service-multihal.rc...
+[   15.970593][    T1] init: 'writepid /dev/cpuset/system-background/tasks' is converted into 'task_profiles ServiceCapacityLow' for service vendor.sensors-hal-2-1-multihal
+[   15.971341][    T1] init: Parsing file /vendor/etc/init/android.hardware.thermal@2.0-service.qti-v2.rc...
+[   15.972524][    T1] init: Parsing file /vendor/etc/init/android.hardware.usb@1.2-service-qti.rc...
+[   15.974800][    T1] init: Parsing file /vendor/etc/init/android.hardware.wifi.supplicant-service.rc...
+[   15.976530][    T1] init: No user specified for service 'wpa_supplicant', so it is root.
+[   15.978637][    T1] init: Parsing file /vendor/etc/init/android.hardware.wifi@1.0-service.rc...
+[   15.980127][    T1] init: Parsing file /vendor/etc/init/boringssl_self_test.rc...
+[   15.982580][    T1] init: No user specified for service 'boringssl_self_test32_vendor', so it is root.
+[   15.983227][    T1] init: No user specified for service 'boringssl_self_test64_vendor', so it is root.
+[   15.983473][    T1] init: Parsing file /vendor/etc/init/cnd.rc...
+[   15.984350][    T1] init: Parsing file /vendor/etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc...
+[   15.986182][    T1] init: Parsing file /vendor/etc/init/dataadpl.rc...
+[   15.988263][    T1] init: Parsing file /vendor/etc/init/dataqti.rc...
+[   15.989431][    T1] init: Parsing file /vendor/etc/init/ddr_training.rc...
+[   15.991920][    T1] init: No user specified for service 'do_ddr_training', so it is root.
+[   15.992302][    T1] init: Parsing file /vendor/etc/init/dpmQmiMgr.rc...
+[   15.993819][    T1] init: Parsing file /vendor/etc/init/ffu.rc...
+[   15.994963][    T1] init: No user specified for service 'ffu_w', so it is root.
+[   15.995405][    T1] init: No user specified for service 'ffu_r', so it is root.
+[   15.995800][    T1] init: Parsing file /vendor/etc/init/hostapd.android.rc...
+[   15.996987][    T1] init: Parsing file /vendor/etc/init/ims_rtp_daemon.rc...
+[   15.998129][    T1] init: Parsing file /vendor/etc/init/imsdaemon.rc...
+[   15.999107][    T1] init: Parsing file /vendor/etc/init/init.charge_logger.rc...
+[   16.000788][    T1] init: Parsing file /vendor/etc/init/init.elliptic.rc...
+[   16.002806][    T1] init: Parsing file /vendor/etc/init/init.embmssl_server.rc...
+[   16.004151][    T1] init: Parsing file /vendor/etc/init/init.hwinfo.rc...
+[   16.005087][    T1] init: Parsing file /vendor/etc/init/init.mfp-daemon.rc...
+[   16.007733][    T1] init: Parsing file /vendor/etc/init/init.qdmastats.rc...
+[   16.008972][    T1] init: Parsing file /vendor/etc/init/init.qti.display_boot.rc...
+[   16.011851][    T1] init: Parsing file /vendor/etc/init/init.qti.fm.rc...
+[   16.013025][    T1] init: Parsing file /vendor/etc/init/init.qti.media.rc...
+[   16.015530][    T1] init: Parsing file /vendor/etc/init/init.qti.qcv.rc...
+[   16.016493][    T1] init: Parsing file /vendor/etc/init/init.qti.touch_boot.rc...
+[   16.017787][    T1] init: Parsing file /vendor/etc/init/init.spuservice.rc...
+[   16.019260][    T1] init: Parsing file /vendor/etc/init/init.time_daemon.rc...
+[   16.021110][    T1] init: Parsing file /vendor/etc/init/init.vendor.ins.rc...
+[   16.022372][    T1] init: Parsing file /vendor/etc/init/init.vendor.sensors.rc...
+[   16.024555][    T1] init: Parsing file /vendor/etc/init/init.vendor.wlan.rc...
+[   16.025683][    T1] init: Parsing file /vendor/etc/init/init.wallpapercolor.rc...
+[   16.027485][    T1] init: Parsing file /vendor/etc/init/init_thermal-engine-v2.rc...
+[   16.028404][    T1] init: Parsing file /vendor/etc/init/ipa_fws.rc...
+[   16.029234][    T1] init: Parsing file /vendor/etc/init/ipacm-diag.rc...
+[   16.031463][    T1] init: Parsing file /vendor/etc/init/ipacm.rc...
+[   16.032427][    T1] init: Parsing file /vendor/etc/init/loc-launcher.rc...
+[   16.035410][    T1] init: Parsing file /vendor/etc/init/memtrack_qti.rc...
+[   16.036532][    T1] init: Parsing file /vendor/etc/init/mi-misight.rc...
+[   16.038264][    T1] init: Parsing file /vendor/etc/init/mi_ic.rc...
+[   16.039336][    T1] init: No user specified for service 'mi_ic', so it is root.
+[   16.040064][    T1] init: Parsing file /vendor/etc/init/mi_ric.rc...
+[   16.041109][    T1] init: No user specified for service 'mi_ric_init', so it is root.
+[   16.041419][    T1] init: No user specified for service 'mi_ric_run', so it is root.
+[   16.042238][    T1] init: No user specified for service 'mi_ric_file', so it is root.
+[   16.042700][    T1] init: Parsing file /vendor/etc/init/minetd.rc...
+[   16.044728][    T1] init: No user specified for service 'minetd', so it is root.
+[   16.045207][    T1] init: Parsing file /vendor/etc/init/minidump.rc...
+[   16.046847][    T1] init: Parsing file /vendor/etc/init/modemManager.rc...
+[   16.047856][    T1] init: Parsing file /vendor/etc/init/mrm.rc...
+[   16.048793][    T1] init: Parsing file /vendor/etc/init/netmgrd.rc...
+[   16.051324][    T1] init: No user specified for service 'vendor.netmgrd', so it is root.
+[   16.053444][    T1] init: Parsing file /vendor/etc/init/port-bridge.rc...
+[   16.055611][    T1] init: Parsing file /vendor/etc/init/poweropt-service.rc...
+[   16.057879][    T1] init: Parsing file /vendor/etc/init/qapeservice.rc...
+[   16.058972][    T1] init: Parsing file /vendor/etc/init/qconfig.rc...
+[   16.060515][    T1] init: Parsing file /vendor/etc/init/qcrilNrd.rc...
+[   16.064885][    T1] init: Parsing file /vendor/etc/init/qdcmss.rc...
+[   16.066879][    T1] init: Parsing file /vendor/etc/init/qesdk-manager.rc...
+[   16.067977][    T1] init: Parsing file /vendor/etc/init/qguard.rc...
+[   16.069069][    T1] init: Parsing file /vendor/etc/init/qmipriod.debug.rc...
+[   16.070741][    T1] init: Parsing file /vendor/etc/init/qmipriod.rc...
+[   16.072754][    T1] init: Parsing file /vendor/etc/init/qms.rc...
+[   16.074071][    T1] init: Parsing file /vendor/etc/init/qseecomd.rc...
+[   16.075129][    T1] init: Parsing file /vendor/etc/init/qvrd_vndr.rc...
+[   16.076820][    T1] init: Parsing file /vendor/etc/init/slad.rc...
+[   16.078609][    T1] init: No user specified for service 'slad', so it is root.
+[   16.080656][    T1] init: Parsing file /vendor/etc/init/ssgtzd.rc...
+[   16.082586][    T1] init: Parsing file /vendor/etc/init/sxrd.rc...
+[   16.085404][    T1] init: Parsing file /vendor/etc/init/tlping.rc...
+[   16.088025][    T1] init: Parsing file /vendor/etc/init/trusteduilistener.rc...
+[   16.089234][    T1] init: Parsing file /vendor/etc/init/vendor.display.color@1.0-service.rc...
+[   16.091229][    T1] init: Parsing file /vendor/etc/init/vendor.dolby.hardware.dms@2.0-service.rc...
+[   16.092281][    T1] init: Parsing file /vendor/etc/init/vendor.dolby.media.c2@1.0-service.rc...
+[   16.093953][    T1] init: 'writepid /dev/cpuset/foreground/tasks' is converted into 'task_profiles ProcessCapacityHigh' for service dolbycodec2
+[   16.095150][    T1] init: Parsing file /vendor/etc/init/vendor.dpmd.rc...
+[   16.096574][    T1] init: No user specified for service 'vendor.dpmd', so it is root.
+[   16.096969][    T1] init: Parsing file /vendor/etc/init/vendor.nxp.hardware.nfc@2.0-service.rc...
+[   16.098334][    T1] init: Parsing file /vendor/etc/init/vendor.qti.adsprpc-guestos-service.rc...
+[   16.100314][    T1] init: Parsing file /vendor/etc/init/vendor.qti.audio-adsprpc-service.rc...
+[   16.102086][    T1] init: Parsing file /vendor/etc/init/vendor.qti.camera.provider@2.7-service_64.rc...
+[   16.105397][    T1] init: Parsing file /vendor/etc/init/vendor.qti.cdsprpc-service.rc...
+[   16.109157][    T1] init: Parsing file /vendor/etc/init/vendor.qti.diag.rc...
+[   16.110866][    T1] init: Parsing file /vendor/etc/init/vendor.qti.esepowermanager@1.1-service.rc...
+[   16.112560][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.AGMIPC@1.0-service.rc...
+[   16.115012][    T1] init: 'writepid /dev/cpuset/foreground/tasks' is converted into 'task_profiles ProcessCapacityHigh' for service vendor.agm-1-0
+[   16.115544][    T1] init: 'writepid /dev/stune/foreground/tasks' is converted into 'task_profiles HighPerformance' for service vendor.agm-1-0
+[   16.115861][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.alarm@1.0-service.rc...
+[   16.116992][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.capabilityconfigstore@1.0-service.rc...
+[   16.119126][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.display.allocator-service.rc...
+[   16.120603][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.display.composer-service.rc...
+[   16.122182][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.dsp@1.0-service.rc...
+[   16.124139][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.eid@1.0-service.rc...
+[   16.125440][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.factory@1.0-service.rc...
+[   16.128062][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.iop@2.0-service.rc...
+[   16.129137][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.lights.service.rc...
+[   16.130654][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.limits-service.rc...
+[   16.131641][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.perf-hal-service.rc...
+[   16.134380][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc...
+[   16.135500][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.qteeconnector@1.0-service.rc...
+[   16.136531][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.sensorscalibrate@1.0-service.rc...
+[   16.138142][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.servicetracker@1.2-service.rc...
+[   16.139268][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.soter@1.0-service.rc...
+[   16.140453][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.trustedui@1.0-service-qti.rc...
+[   16.141919][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc...
+[   16.143227][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.wifi.wificfr@1.0-service.rc...
+[   16.146102][    T1] init: Parsing file /vendor/etc/init/vendor.qti.hardware.wifi.wifilearner@1.0-service.rc...
+[   16.147256][    T1] init: Parsing file /vendor/etc/init/vendor.qti.media.c2@1.0-service.rc...
+[   16.148202][    T1] init: 'writepid /dev/cpuset/foreground/tasks' is converted into 'task_profiles ProcessCapacityHigh' for service vendor-qti-media-c2-hal-1-0
+[   16.148620][    T1] init: Parsing file /vendor/etc/init/vendor.qti.media.c2audio@1.0-service.rc...
+[   16.149450][    T1] init: 'writepid /dev/cpuset/foreground/tasks' is converted into 'task_profiles ProcessCapacityHigh' for service vendor-qti-media-c2audio-hal-1-0
+[   16.151759][    T1] init: Parsing file /vendor/etc/init/vendor.qti.psiclient@1.0-service.rc...
+[   16.155175][    T1] init: Parsing file /vendor/etc/init/vendor.qti.qspmhal@1.0-service.rc...
+[   16.156526][    T1] init: Parsing file /vendor/etc/init/vendor.qti.rmt_storage.rc...
+[   16.157614][    T1] init: Parsing file /vendor/etc/init/vendor.qti.secure_element@1.2-service.rc...
+[   16.159059][    T1] init: Parsing file /vendor/etc/init/vendor.qti.sla.service@1.0-service.rc...
+[   16.160291][    T1] init: Parsing file /vendor/etc/init/vendor.qti.tftp.rc...
+[   16.161369][    T1] init: Parsing file /vendor/etc/init/vendor.sensors.qesdk.rc...
+[   16.163884][    T1] init: Parsing file /vendor/etc/init/vendor.sensors.qti.rc...
+[   16.164978][    T1] init: Parsing file /vendor/etc/init/vendor.sensors.sscrpcd.rc...
+[   16.166828][    T1] init: Parsing file /vendor/etc/init/vendor.wlan.lowirpcd.rc...
+[   16.167847][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.cit.bluetooth@1.0-service.rc...
+[   16.168799][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.cit.wifi@1.0-service.rc...
+[   16.170048][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.cld@1.0-service.rc...
+[   16.171011][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.displayfeature@1.0-service.rc...
+[   16.172387][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.dtool@1.0-service.rc...
+[   16.173367][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.mfidoca@1.0-service.rc...
+[   16.176106][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.micharge@1.0-service.rc...
+[   16.182562][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.miface@1.0-service.rc...
+[   16.183969][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.mimd@1.0-service.rc...
+[   16.187318][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.miperf@1.0-service.rc...
+[   16.188775][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.misys@1.0-service.rc...
+[   16.190340][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.misys@2.0-service.rc...
+[   16.191670][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.misys@3.0-service.rc...
+[   16.192732][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.misys@4.0-service.rc...
+[   16.195082][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.mlipay@1.1-service.rc...
+[   16.196962][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.mtdservice@1.3-service.rc...
+[   16.198402][    T1] init: No user specified for service 'vendor.mtdservice-1-3', so it is root.
+[   16.198887][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.otrpagent@2.0-service.rc...
+[   16.200631][    T1] init: No user specified for service 'vendor.otrpagent-2-0', so it is root.
+[   16.200982][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.tidaservice@1.2-service.rc...
+[   16.202768][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.vibratorfeature.service.rc...
+[   16.205148][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.vibratorfeature@1.0-service.rc...
+[   16.208806][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hardware.vsimapp@1.0-service.rc...
+[   16.210323][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hidl.minet@1.0-service.rc...
+[   16.211745][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hidl.miwill@1.0-service.rc...
+[   16.212952][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.hw.touchfeature@1.0-service.rc...
+[   16.218337][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.sensor.citsensorservice@2.0-service.rc...
+[   16.220830][    T1] init: Parsing file /vendor/etc/init/vendor.xiaomi.sensor.communicate@1.0-service.rc...
+[   16.222412][    T1] init: Parsing file /vendor/etc/init/vendor_flash_recovery.rc...
+[   16.223281][    T1] init: No user specified for service 'vendor_flash_recovery', so it is root.
+[   16.223641][    T1] init: Parsing file /vendor/etc/init/vmmgr.rc...
+[   16.224422][    T1] init: Parsing file /vendor/etc/init/vndservicemanager.rc...
+[   16.225304][    T1] init: 'writepid /dev/cpuset/system-background/tasks' is converted into 'task_profiles ServiceCapacityLow' for service vndservicemanager
+[   16.226821][    T1] init: Parsing file /vendor/etc/init/vppservice.rc...
+[   16.229638][    T1] init: Parsing file /vendor/etc/init/wfdvndservice.rc...
+[   16.231847][    T1] init: Parsing file /vendor/etc/init/wlanramdumpcollector.rc...
+[   16.233357][    T1] init: Parsing directory /odm/etc/init...
+[   16.234662][    T1] init: Parsing file /odm/etc/init/vendor.xiaomi.hardware.mikeybag.rc...
+[   16.237295][    T1] init: Parsing directory /product/etc/init...
+[   16.238569][    T1] init: Parsing file /product/etc/init/init.miui.ext.rc...
+[   16.240209][    T1] init: Parsing file /product/etc/init/init.qti.display.rc...
+[   16.242156][    T1] init: Parsing file /product/etc/init/qvirtmgr.rc...
+[   16.245049][    T1] init: Parsing file /mnt/vendor/mi_ext/etc/init...
+[   16.246164][    T1] init: Unable to read config file '/mnt/vendor/mi_ext/etc/init': open() failed: No such file or directory
+[   16.256489][    T1] init: processing action (SetupCgroups) from (<Builtin Action>:0)
+[   16.312732][    T1] init: processing action (SetKptrRestrict) from (<Builtin Action>:0)
+[   16.322245][    T1] init: processing action (TestPerfEventSelinux) from (<Builtin Action>:0)
+[   16.333373][    T1] init: processing action (early-init) from (/system/etc/init/hw/init.rc:15)
+[   16.350953][    T1] init: Command 'mkdir /acct/uid' action=early-init (/system/etc/init/hw/init.rc:34) took 2ms and failed: mkdir() failed on /acct/uid: Read-only file system
+[   16.457208][    T1] init: starting service 'ueventd'...
+[   16.474433][    T1] init: failed write pid 180 to memcg
+[   16.535875][    T1] libprocessgroup: JoinCgroup: controller schedtune is not found
+[   16.563982][    T1] init: ... started service 'ueventd' has pid 180
+[   16.567029][    T1] init: Command 'start ueventd' action=early-init (/system/etc/init/hw/init.rc:98) took 111ms and succeeded
+[   16.593422][    T1] init: starting service 'apexd-bootstrap'...
+[   16.607579][    T1] init: failed write pid 181 to memcg
+[   16.639240][    T1] init: ... started service 'apexd-bootstrap' has pid 181
+[   16.640499][    T1] init: SVC_EXEC service 'apexd-bootstrap' pid 181 (uid 0 gid 1000+0 context default) started; waiting...
+[   16.643495][    T1] init: Command 'exec_start apexd-bootstrap' action=early-init (/system/etc/init/hw/init.rc:103) took 74ms and succeeded
+[   16.935762][  T180] ueventd: ueventd started!
+[   17.012079][  T180] selinux: SELinux: Loaded file context from:
+[   17.012471][  T180] selinux: 		/system/etc/selinux/plat_file_contexts
+[   17.012676][  T180] selinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[   17.013016][  T180] selinux: 		/product/etc/selinux/product_file_contexts
+[   17.013260][  T180] selinux: 		/vendor/etc/selinux/vendor_file_contexts
+[   17.020721][  T180] ueventd: Parsing file /system/etc/ueventd.rc...
+[   17.022716][  T180] ueventd: Added '/vendor/etc/ueventd.rc' to import list
+[   17.023488][  T180] ueventd: Added '/odm/etc/ueventd.rc' to import list
+[   17.034818][  T180] ueventd: Parsing file /vendor/etc/ueventd.rc...
+[   17.043349][  T180] ueventd: /vendor/etc/ueventd.rc: 35: ignoring duplicate subsystem entry
+[   17.056256][  T180] ueventd: /vendor/etc/ueventd.rc: 193: /sys/ lines must have 5 or 6 entries
+[   17.060253][  T180] ueventd: /vendor/etc/ueventd.rc: 445: Invalid section keyword found
+[   17.064034][  T180] ueventd: Parsing file /odm/etc/ueventd.rc...
+[   17.075253][  T180] ueventd: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[   17.082614][  T180] ueventd: [libfstab] dt_fstab: Using a specified mount point /data for data
+[   17.163351][  T181] apexd: Started. subcommand = --bootstrap
+[   17.167974][  T181] cutils-trace: Error opening trace file: No such file or directory (2)
+[   17.173138][  T181] apexd-bootstrap: Scanning /system/apex for pre-installed ApexFiles
+[   17.180407][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.adbd.capex
+[   17.195488][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.adservices.capex
+[   17.206219][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.apex.cts.shim.apex
+[   17.219792][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.appsearch.capex
+[   17.227718][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.art.capex
+[   17.235740][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.btservices.apex
+[   17.249336][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.cellbroadcast.capex
+[   17.257450][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.configinfrastructure.capex
+[   17.265341][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.conscrypt.capex
+[   17.273317][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.devicelock.apex
+[   17.284649][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.healthfitness.apex
+[   17.294509][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.i18n.apex
+[   17.303916][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.ipsec.capex
+[   17.309765][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.media.capex
+[   17.316301][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.media.swcodec.capex
+[   17.320856][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.mediaprovider.capex
+[   17.326781][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.neuralnetworks.capex
+[   17.333422][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.nfcservices.apex
+[   17.344201][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.ondevicepersonalization.capex
+[   17.350575][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.os.statsd.apex
+[   17.362268][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.permission.capex
+[   17.370341][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.profiling.capex
+[   17.378583][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.resolv.capex
+[   17.384876][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.rkpd.apex
+[   17.392799][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.runtime.apex
+[   17.402867][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.scheduling.capex
+[   17.409964][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.sdkext.apex
+[   17.419197][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.tethering.capex
+[   17.424884][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.tzdata.apex
+[   17.434275][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.uwb.capex
+[   17.440355][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.virt.apex
+[   17.450571][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.android.wifi.capex
+[   17.459012][  T181] apexd-bootstrap: Found pre-installed APEX /system/apex/com.google.android.extservices.cn.capex
+[   17.464002][  T181] apexd-bootstrap: Scanning /system_ext/apex for pre-installed ApexFiles
+[   17.465468][  T181] apexd-bootstrap: Found pre-installed APEX /system_ext/apex/com.android.art.compatible.apex
+[   17.476118][  T181] apexd-bootstrap: Found pre-installed APEX /system_ext/apex/com.android.compos.apex
+[   17.486241][  T181] apexd-bootstrap: Found pre-installed APEX /system_ext/apex/com.android.vndk.v30.apex
+[   17.498780][  T181] apexd-bootstrap: Found pre-installed APEX /system_ext/apex/com.android.vndk.v31.apex
+[   17.510534][  T181] apexd-bootstrap: Found pre-installed APEX /system_ext/apex/com.android.vndk.v32.apex
+[   17.520165][  T181] apexd-bootstrap: Found pre-installed APEX /system_ext/apex/com.android.vndk.v33.apex
+[   17.530951][  T181] apexd-bootstrap: Scanning /product/apex for pre-installed ApexFiles
+[   17.532636][  T181] apexd-bootstrap: /product/apex does not exist. Skipping
+[   17.532933][  T181] apexd-bootstrap: Scanning /vendor/apex for pre-installed ApexFiles
+[   17.533264][  T181] apexd-bootstrap: /vendor/apex does not exist. Skipping
+[   17.533453][  T181] apexd-bootstrap: Scanning /odm/apex for pre-installed ApexFiles
+[   17.534199][  T181] apexd-bootstrap: /odm/apex does not exist. Skipping
+[   17.536464][  T181] apexd-bootstrap: Found bootstrap APEX /system_ext/apex/com.android.vndk.v32.apex
+[   17.537404][  T181] apexd-bootstrap: Found bootstrap APEX /system/apex/com.android.runtime.apex
+[   17.538821][  T181] apexd-bootstrap: Found bootstrap APEX /system/apex/com.android.i18n.apex
+[   17.539115][  T181] apexd-bootstrap: Found bootstrap APEX /system/apex/com.android.tzdata.apex
+[   17.539581][  T181] apexd-bootstrap: Need to pre-allocate 43 loop devices for 39 APEX packages
+[   17.540614][  T181] apexd-bootstrap: No block apex metadata partition found, not adding block apexes
+[   18.849191][  T184] ueventd: Cannot set 'u:object_r:device:s0' SELinux label on '/dev/ttyAMA0' device: Permission denied
+[   18.853302][  T184] ueventd: Cannot chmod /dev/ttyAMA0 to 8576: Permission denied
+[   18.855181][  T184] ueventd: Cannot chown /dev/ttyAMA0 0 4294967295: Permission denied
+[   18.894067][  T183] ueventd: Cannot get SELinux label on '/dev/ptmx' device: Permission denied
+[   18.895282][  T183] ueventd: Cannot chown /dev/ptmx 0 4294967295: Permission denied
+[   18.922320][  T184] ueventd: Cannot set 'u:object_r:zero_device:s0' SELinux label on '/dev/zero' device: Permission denied
+[   18.923602][  T184] ueventd: Cannot chown /dev/zero 0 4294967295: Permission denied
+[   18.942522][  T181] apexd-bootstrap: wait for '/dev/loop-control' took 1401ms
+[   19.018567][  T181] apexd-bootstrap: Found 16 idle loopback devices that were pre-allocated by kernel. Allocated 27 more.
+[   19.137545][  T226] apexd-bootstrap: Fallback to buffered I/O for /system/apex/com.android.runtime.apex
+[   19.141279][  T226] loop0: detected capacity change from 0 to 22336
+[   19.143534][  T225] apexd-bootstrap: Fallback to buffered I/O for /system_ext/apex/com.android.vndk.v32.apex
+[   19.144338][  T225] loop1: detected capacity change from 0 to 81848
+[   19.146211][  T228] apexd-bootstrap: Fallback to buffered I/O for /system/apex/com.android.tzdata.apex
+[   19.146872][  T228] loop2: detected capacity change from 0 to 1648
+[   19.148778][  T227] apexd-bootstrap: Fallback to buffered I/O for /system/apex/com.android.i18n.apex
+[   19.149383][  T227] loop3: detected capacity change from 0 to 77848
+[   19.239706][  T225] EXT4-fs (loop1): mounted filesystem 7d1522e1-9dfa-5edb-a43e-98e3a4d20250 ro without journal. Quota mode: none.
+[   19.240085][  T226] EXT4-fs (loop0): mounted filesystem 7d1522e1-9dfa-5edb-a43e-98e3a4d20250 ro without journal. Quota mode: none.
+[   19.240780][  T225] apexd-bootstrap: Successfully mounted package /system_ext/apex/com.android.vndk.v32.apex on /apex/com.android.vndk.v32@1 duration=109
+[   19.240780][  T226] apexd-bootstrap: Successfully mounted package /system/apex/com.android.runtime.apex on /apex/com.android.runtime@1 duration=109
+[   19.247149][  T227] EXT4-fs (loop3): mounted filesystem 7d1522e1-9dfa-5edb-a43e-98e3a4d20250 ro without journal. Quota mode: none.
+[   19.248140][  T227] apexd-bootstrap: Successfully mounted package /system/apex/com.android.i18n.apex on /apex/com.android.i18n@1 duration=115
+[   19.256239][  T228] EXT4-fs (loop2): mounted filesystem 7d1522e1-9dfa-5edb-a43e-98e3a4d20250 ro without journal. Quota mode: none.
+[   19.258917][  T228] apexd-bootstrap: Successfully mounted package /system/apex/com.android.tzdata.apex on /apex/com.android.tzdata@352090000 duration=123
+[   19.294046][  T181] apexd-bootstrap: Activated 4 packages.
+[   19.356729][  T181] SELinux: SELinux: Loaded file context from:
+[   19.359745][  T181] SELinux: 		/system/etc/selinux/plat_file_contexts
+[   19.360800][  T181] SELinux: 		/system_ext/etc/selinux/system_ext_file_contexts
+[   19.361902][  T181] SELinux: 		/product/etc/selinux/product_file_contexts
+[   19.362710][  T181] SELinux: 		/vendor/etc/selinux/vendor_file_contexts
+[   19.386235][  T181] apexd-bootstrap: OnBootstrap done, duration=2214
+[   19.511855][    T1] init: Service 'apexd-bootstrap' (pid 181) exited with status 0 waiting took 2.901000 seconds
+[   19.512427][    T1] init: Sending signal 9 to service 'apexd-bootstrap' (pid 181) process group...
+[   19.520546][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_0/pid_181
+[   19.738477][   T42] kauditd_printk_skb: 33 callbacks suppressed
+[   19.738628][    T1] logwrapper: Problem with /dev/ptmx
+[   19.738648][   T42] audit: type=1400 audit(1795254717.736:45): avc:  denied  { ioctl } for  pid=1 comm="init" path="/dev/pts/ptmx" dev="devpts" ino=2 ioctlcmd=0x5431 scontext=u:r:init:s0 tcontext=u:object_r:devpts:s0 tclass=chr_file permissive=0
+[   19.740046][    T1] logwrapper: 
+[   19.742985][    T1] init: Command 'perform_apex_config --bootstrap' action=early-init (/system/etc/init/hw/init.rc:104) took 27ms and failed: failed to execute linkerconfig: Permission denied
+[   19.787141][    T1] init: processing action (early-init) from (/init.environ.rc:2)
+[   19.793185][    T1] init: processing action (early-init) from (/system/etc/init/prng_seeder.rc:5)
+[   19.797218][    T1] init: starting service 'prng_seeder'...
+[   19.801288][    T1] init: Created socket '/dev/socket/prng_seeder', mode 666, user 1092, group 1092
+[   19.815076][    T1] init: failed write pid 235 to memcg
+[   19.860600][    T1] init: ... started service 'prng_seeder' has pid 235
+[   19.863083][    T1] init: Command 'start prng_seeder' action=early-init (/system/etc/init/prng_seeder.rc:6) took 68ms and succeeded
+[   19.866702][    T1] init: processing action (early-init) from (/system_ext/etc/init/init.miui.cust.rc:1)
+[   19.868169][    T1] init: Command 'mkdir /cust 0775 system system' action=early-init (/system_ext/etc/init/init.miui.cust.rc:2) took 0ms and failed: lchown failed on /cust: Read-only file system
+[   19.870114][    T1] init: processing action (ro.product.cpu.abilist32=* && early-init) from (/vendor/etc/init/boringssl_self_test.rc:2)
+[   19.882859][    T1] init: starting service 'boringssl_self_test32_vendor'...
+[   19.895894][    T1] init: failed write pid 236 to memcg
+[   19.940307][    T1] init: ... started service 'boringssl_self_test32_vendor' has pid 236
+[   19.944470][    T1] init: SVC_EXEC service 'boringssl_self_test32_vendor' pid 236 (uid 0 gid 0+0 context default) started; waiting...
+[   19.948196][    T1] init: Command 'exec_start boringssl_self_test32_vendor' action=ro.product.cpu.abilist32=* && early-init (/vendor/etc/init/boringssl_self_test.rc:3) took 76ms and succeeded
+[   20.094444][  T180] ueventd: Coldboot took 2.997 seconds
+[   20.291409][    T1] init: Service 'boringssl_self_test32_vendor' (pid 236) exited with status 0 waiting took 0.394000 seconds
+[   20.294183][    T1] init: Sending signal 9 to service 'boringssl_self_test32_vendor' (pid 236) process group...
+[   20.298913][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_0/pid_236
+[   20.315970][    T1] init: processing action (ro.product.cpu.abilist64=* && early-init) from (/vendor/etc/init/boringssl_self_test.rc:4)
+[   20.328187][    T1] init: starting service 'boringssl_self_test64_vendor'...
+[   20.354347][    T1] init: failed write pid 238 to memcg
+[   20.393022][    T1] init: ... started service 'boringssl_self_test64_vendor' has pid 238
+[   20.396186][    T1] init: SVC_EXEC service 'boringssl_self_test64_vendor' pid 238 (uid 0 gid 0+0 context default) started; waiting...
+[   20.400237][    T1] init: Command 'exec_start boringssl_self_test64_vendor' action=ro.product.cpu.abilist64=* && early-init (/vendor/etc/init/boringssl_self_test.rc:5) took 79ms and succeeded
+[   20.433793][   T42] audit: type=1400 audit(1795254718.428:46): avc:  denied  { read } for  pid=238 comm="boringssl_self_" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=484 scontext=u:r:vendor_boringssl_self_test:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[   20.563846][    T1] init: Service 'boringssl_self_test64_vendor' (pid 238) exited with status 0 waiting took 0.207000 seconds
+[   20.564434][    T1] init: Sending signal 9 to service 'boringssl_self_test64_vendor' (pid 238) process group...
+[   20.567784][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_0/pid_238
+[   20.575562][    T1] init: processing action (early-init) from (/vendor/etc/init/init.hwinfo.rc:11)
+[   20.579518][    T1] init: starting service 'hwinfo'...
+[   20.591865][    T1] init: failed write pid 239 to memcg
+[   20.627348][    T1] init: ... started service 'hwinfo' has pid 239
+[   20.629292][    T1] init: Command 'start hwinfo' action=early-init (/vendor/etc/init/init.hwinfo.rc:12) took 52ms and succeeded
+[   20.633948][    T1] init: processing action (early-init) from (/vendor/etc/init/init.qti.media.rc:42)
+[   20.649970][    T1] init: processing action (early-init) from (/vendor/etc/init/init.qti.qcv.rc:8)
+[   20.658392][    T1] init: starting service 'exec 1 (/vendor/bin/init.qti.qcv.sh)'...
+[   20.665417][   T42] audit: type=1400 audit(1795254718.660:47): avc:  denied  { read } for  pid=239 comm="hwinfo" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=484 scontext=u:r:hwinfo:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[   20.683588][    T1] init: failed write pid 240 to memcg
+[   20.704126][    T1] init: ... started service 'exec 1 (/vendor/bin/init.qti.qcv.sh)' has pid 240
+[   20.707404][    T1] init: SVC_EXEC service 'exec 1 (/vendor/bin/init.qti.qcv.sh)' pid 240 (uid 0 gid 0+0 context u:r:vendor_qti_init_shell:s0) started; waiting...
+[   20.712346][    T1] init: Command 'exec u:r:vendor_qti_init_shell:s0 -- /vendor/bin/init.qti.qcv.sh' action=early-init (/vendor/etc/init/init.qti.qcv.rc:10) took 60ms and succeeded
+[   21.262146][    T1] init: Service 'exec 1 (/vendor/bin/init.qti.qcv.sh)' (pid 240) exited with status 0 waiting took 0.576000 seconds
+[   21.262791][    T1] init: Sending signal 9 to service 'exec 1 (/vendor/bin/init.qti.qcv.sh)' (pid 240) process group...
+[   21.266395][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_0/pid_240
+[   21.272453][    T1] init: Command 'setprop ro.boot.product.vendor.sku ${ro.vendor.qti.soc_name}' action=early-init (/vendor/etc/init/init.qti.qcv.rc:11) took 3ms and failed: property 'ro.vendor.qti.soc_name' doesn't exist while expanding '${ro.vendor.qti.soc_name}'
+[   21.276025][    T1] init: Command 'setprop ro.soc.model ${ro.vendor.qti.soc_model}' action=early-init (/vendor/etc/init/init.qti.qcv.rc:12) took 1ms and failed: property 'ro.vendor.qti.soc_model' doesn't exist while expanding '${ro.vendor.qti.soc_model}'
+[   21.280259][    T1] init: Command 'setprop ro.odm.build.media_performance_class ${ro.vendor.media_performance_class}' action=early-init (/vendor/etc/init/init.qti.qcv.rc:13) took 2ms and failed: property 'ro.vendor.media_performance_class' doesn't exist while expanding '${ro.vendor.media_performance_class}'
+[   21.282159][    T1] init: processing action (early-init) from (/vendor/etc/init/vendor.qti.audio-adsprpc-service.rc:36)
+[   21.288117][    T1] init: starting service 'vendor.audioadsprpcd_audiopd'...
+[   21.301525][    T1] init: failed write pid 243 to memcg
+[   21.342487][    T1] init: ... started service 'vendor.audioadsprpcd_audiopd' has pid 243
+[   21.343796][    T1] init: Command 'start vendor.audioadsprpcd_audiopd' action=early-init (/vendor/etc/init/vendor.qti.audio-adsprpc-service.rc:37) took 60ms and succeeded
+[   21.346413][    T1] init: processing action (ConnectEarlyStageSnapuserd) from (<Builtin Action>:0)
+[   21.349480][    T1] init: processing action (wait_for_coldboot_done) from (<Builtin Action>:0)
+[   21.351436][    T1] init: start_waiting_for_property("ro.cold_boot_done", "true"): already set
+[   21.355518][    T1] init: processing action (SetMmapRndBits) from (<Builtin Action>:0)
+[   21.377430][    T1] init: processing action (KeychordInit) from (<Builtin Action>:0)
+[   21.379272][   T42] audit: type=1400 audit(1795254719.376:48): avc:  denied  { read } for  pid=243 comm="audioadsprpcd" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=484 scontext=u:r:vendor_audioadsprpcd:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[   21.382807][    T1] init: processing action (init) from (/system/etc/init/hw/init.rc:149)
+[   21.392063][    T1] init: Command 'copy /system/etc/prop.default /dev/urandom' action=init (/system/etc/init/hw/init.rc:157) took 0ms and failed: Could not read input file '/system/etc/prop.default': open() failed: No such file or directory
+[   21.598880][    T1] init: Command 'write /dev/blkio/blkio.weight 1000' action=init (/system/etc/init/hw/init.rc:300) took 3ms and failed: Unable to write to file '/dev/blkio/blkio.weight': open() failed: Permission denied
+[   21.607381][    T1] init: Command 'write /dev/blkio/background/blkio.weight 200' action=init (/system/etc/init/hw/init.rc:301) took 4ms and failed: Unable to write to file '/dev/blkio/background/blkio.weight': open() failed: Permission denied
+[   21.620877][    T1] init: Command 'write /dev/blkio/blkio.group_idle 0' action=init (/system/etc/init/hw/init.rc:303) took 5ms and failed: Unable to write to file '/dev/blkio/blkio.group_idle': open() failed: Permission denied
+[   21.624427][    T1] init: Command 'write /dev/blkio/background/blkio.group_idle 0' action=init (/system/etc/init/hw/init.rc:304) took 1ms and failed: Unable to write to file '/dev/blkio/background/blkio.group_idle': open() failed: Permission denied
+[   21.980422][    T1] init: Command 'write /dev/cpuset/misf/cpus 4-7' action=init (/system/etc/init/hw/init.rc:452) took 3ms and failed: Unable to write to file '/dev/cpuset/misf/cpus': Unable to write file contents: Math result not representable
+[   22.143508][    T1] init: starting service 'logd'...
+[   22.148374][    T1] init: Created socket '/dev/socket/logd', mode 666, user 1036, group 1036
+[   22.152581][    T1] init: Created socket '/dev/socket/logdr', mode 666, user 1036, group 1036
+[   22.157476][    T1] init: Created socket '/dev/socket/logdw', mode 222, user 1036, group 1036
+[   22.187907][    T1] init: failed write pid 244 to memcg
+[   22.266723][    T1] init: ... started service 'logd' has pid 244
+[   22.267660][    T1] init: Command 'start logd' action=init (/system/etc/init/hw/init.rc:592) took 127ms and succeeded
+[   22.280696][    T1] init: starting service 'lmkd'...
+[   22.298832][    T1] init: Created socket '/dev/socket/lmkd', mode 660, user 1000, group 1000
+[   22.327844][    T1] init: failed write pid 245 to memcg
+[   22.433407][    T1] init: ... started service 'lmkd' has pid 245
+[   22.435375][    T1] init: Command 'start lmkd' action=init (/system/etc/init/hw/init.rc:599) took 159ms and succeeded
+[   22.443049][    T1] init: starting service 'servicemanager'...
+[   22.467299][    T1] init: failed write pid 246 to memcg
+[   22.638465][    T1] init: ... started service 'servicemanager' has pid 246
+[   22.641805][    T1] init: Command 'start servicemanager' action=init (/system/etc/init/hw/init.rc:602) took 202ms and succeeded
+[   22.654850][    T1] init: starting service 'hwservicemanager'...
+[   22.690409][    T1] init: failed write pid 247 to memcg
+[   22.779158][    T1] init: ... started service 'hwservicemanager' has pid 247
+[   22.781950][    T1] init: Command 'start hwservicemanager' action=init (/system/etc/init/hw/init.rc:603) took 134ms and succeeded
+[   22.802379][    T1] init: starting service 'vndservicemanager'...
+[   22.829756][    T1] init: failed write pid 248 to memcg
+[   22.948401][    T1] init: ... started service 'vndservicemanager' has pid 248
+[   22.955513][    T1] init: Command 'start vndservicemanager' action=init (/system/etc/init/hw/init.rc:604) took 171ms and succeeded
+[   22.957264][    T1] init: processing action (init) from (/system/etc/init/hw/init.usb.rc:28)
+[   22.967181][    T1] init: processing action (ro.product.cpu.abilist32=* && init) from (/system/etc/init/hw/init.boringssl.zygote64_32.rc:1)
+[   22.975133][  T244] logd: libprocessgroup: JoinCgroup: controller schedtune is not found
+[   22.977436][    T1] init: starting service 'boringssl_self_test32'...
+[   23.028913][    T1] init: failed write pid 249 to memcg
+[   23.067296][   T42] audit: type=1400 audit(1795254721.060:49): avc:  denied  { read } for  pid=248 comm="vndservicemanag" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=484 scontext=u:r:vndservicemanager:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[   23.302445][    T1] init: ... started service 'boringssl_self_test32' has pid 249
+[   23.304734][    T1] init: SVC_EXEC service 'boringssl_self_test32' pid 249 (uid 9999 gid 0+0 context default) started; waiting...
+[   23.314986][    T1] init: Command 'exec_start boringssl_self_test32' action=ro.product.cpu.abilist32=* && init (/system/etc/init/hw/init.boringssl.zygote64_32.rc:2) took 345ms and succeeded
+[   23.356567][  T244] logd.auditd: start
+[   23.359133][  T244] logd.klogd: 23332789408
+[   23.418933][  T246] servicemanager: Starting sm instance on /dev/binder
+[   23.572517][  T246] SELinux: Multiple same specifications for vendor.qti.gnss.ILocAidlGnss/default.
+[   23.595316][  T246] SELinux: SELinux: Loaded service context from:
+[   23.598306][  T246] SELinux: 		/system/etc/selinux/plat_service_contexts
+[   23.600326][  T246] SELinux: 		/system_ext/etc/selinux/system_ext_service_contexts
+[   23.603099][  T246] SELinux: 		/product/etc/selinux/product_service_contexts
+[   23.603835][  T246] SELinux: 		/vendor/etc/selinux/vendor_service_contexts
+[   23.711991][  T244] logd: Loaded bug_map file: /system_ext/etc/selinux/bug_map
+[   23.724037][  T244] logd: Loaded bug_map file: /vendor/etc/selinux/selinux_denial_metadata
+[   23.728724][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'dnsmasq netd fifo_file b/77868789', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77868789'
+[   23.740708][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'dnsmasq netd unix_stream_socket b/77868789', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77868789'
+[   23.762516][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'gmscore_app system_data_file dir b/146166941', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/146166941'
+[   23.765358][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'init app_data_file file b/77873135', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77873135'
+[   23.776208][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'init cache_file blk_file b/77873135', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77873135'
+[   23.779758][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'init logpersist file b/77873135', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77873135'
+[   23.780723][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'init nativetest_data_file dir b/77873135', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77873135'
+[   23.781092][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'init pstorefs dir b/77873135', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77873135'
+[   23.781436][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'init shell_data_file dir b/77873135', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77873135'
+[   23.783493][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'init shell_data_file file b/77873135', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77873135'
+[   23.787115][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'init shell_data_file lnk_file b/77873135', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77873135'
+[   23.792726][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'init shell_data_file sock_file b/77873135', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77873135'
+[   23.795218][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'init system_data_file chr_file b/77873135', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77873135'
+[   23.800839][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'isolated_app privapp_data_file dir b/119596573', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/119596573'
+[   23.806330][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'isolated_app app_data_file dir b/120394782', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/120394782'
+[   23.818721][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'mediaextractor app_data_file file b/77923736', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77923736'
+[   23.831791][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'mediaextractor radio_data_file file b/77923736', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77923736'
+[   23.850380][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'mediaprovider cache_file blk_file b/77925342', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77925342'
+[   23.862337][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'mediaprovider mnt_media_rw_file dir b/77925342', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77925342'
+[   23.869032][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'mediaprovider shell_data_file dir b/77925342', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77925342'
+[   23.878805][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'mediaswcodec ashmem_device chr_file b/142679232', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/142679232'
+[   23.891858][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'platform_app nfc_data_file dir b/74331887', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/74331887'
+[   23.906238][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'system_server overlayfs_file file b/142390309', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/142390309'
+[   23.927666][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'system_server sdcardfs file b/77856826', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77856826'
+[   23.936785][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'system_server zygote process b/77856826', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77856826'
+[   23.953166][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'untrusted_app untrusted_app netlink_route_socket b/155595000', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/155595000'
+[   23.970248][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'vold system_data_file file b/124108085', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/124108085'
+[   23.983010][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'zygote untrusted_app_25 process b/77925912', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/77925912'
+[   23.984435][  T244] logd: Ignored bug_map definition in /system/etc/selinux/bug_map: 'zygote labeledfs filesystem b/170748799', (scontext, tcontext, tclass) denial combination is already tagged with bug metadata 'b/170748799'
+[   23.984775][  T244] logd: Loaded bug_map file: /system/etc/selinux/bug_map
+[   24.056418][    T1] init: Service 'boringssl_self_test32' (pid 249) exited with status 0 waiting took 1.021000 seconds
+[   24.060295][    T1] init: Sending signal 9 to service 'boringssl_self_test32' (pid 249) process group...
+[   24.071040][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_9999/pid_249
+[   24.084961][    T1] init: processing action (ro.product.cpu.abilist64=* && init) from (/system/etc/init/hw/init.boringssl.zygote64_32.rc:3)
+[   24.090620][    T1] init: starting service 'boringssl_self_test64'...
+[   24.104097][    T1] init: failed write pid 258 to memcg
+[   24.174469][  T260] type=1400 audit(1795254721.456:50): avc:  denied  { read } for  comm="hwservicemanage" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=382 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[   24.180731][  T260] type=1400 audit(1795254721.468:51): avc:  denied  { read } for  comm="hwservicemanage" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=382 scontext=u:r:hwservicemanager:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[   24.186844][  T260] type=1400 audit(1795254721.956:52): avc:  denied  { dac_override } for  comm="crash_dump64" capability=1  scontext=u:r:crash_dump:s0 tcontext=u:r:crash_dump:s0 tclass=capability permissive=0
+[   24.192481][    T1] init: ... started service 'boringssl_self_test64' has pid 258
+[   24.193944][    T1] init: SVC_EXEC service 'boringssl_self_test64' pid 258 (uid 9999 gid 0+0 context default) started; waiting...
+[   24.195956][    T1] init: Command 'exec_start boringssl_self_test64' action=ro.product.cpu.abilist64=* && init (/system/etc/init/hw/init.boringssl.zygote64_32.rc:4) took 107ms and succeeded
+[   24.457902][    T1] init: Service 'boringssl_self_test64' (pid 258) exited with status 0 waiting took 0.352000 seconds
+[   24.459650][    T1] init: Sending signal 9 to service 'boringssl_self_test64' (pid 258) process group...
+[   24.465584][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_9999/pid_258
+[   24.476948][    T1] init: processing action (init) from (/system/etc/init/audioserver.rc:63)
+[   24.485036][    T1] init: processing action (init) from (/system/etc/init/perfetto.rc:153)
+[   24.517258][    T1] init: processing action (init) from (/system_ext/etc/init/hypsys_system.rc:1)
+[   24.522785][    T1] init: processing action (ro.build.ab_update=true && init) from (/system_ext/etc/init/hypsys_system.rc:6)
+[   24.532095][    T1] init: processing action (init) from (/system_ext/etc/init/init.miui.cameraopt.rc:1)
+[   24.765196][    T1] init: processing action (init) from (/system_ext/etc/init/init.miui.cust.rc:4)
+[   24.768164][    T1] init: Command 'mkdir /cust 0775 system system' action=init (/system_ext/etc/init/init.miui.cust.rc:5) took 0ms and failed: lchown failed on /cust: Read-only file system
+[   24.771572][    T1] init: processing action (init) from (/system_ext/etc/init/init.miui.ext.rc:5)
+[   24.779472][    T1] init: processing action (ro.build.ab_update=true && init) from (/system_ext/etc/init/init.miui.ext.rc:10)
+[   24.787725][    T1] init: processing action (ro.product.brand=Xiaomi && init) from (/system_ext/etc/init/init.miui.ext.rc:356)
+[   24.808233][    T1] init: processing action (ro.secureboot.devicelock=1 && init) from (/system_ext/etc/init/init.secureboot.rc:9)
+[   24.824682][    T1] init: processing action (init) from (/vendor/etc/init/android.hardware.keymaster@4.1-service-qti.rc:1)
+[   24.836423][    T1] init: starting service 'vendor.keymaster-4-1'...
+[   24.851490][    T1] init: failed write pid 261 to memcg
+[   24.918052][    T1] init: ... started service 'vendor.keymaster-4-1' has pid 261
+[   24.920401][    T1] init: Command 'start vendor.keymaster-4-1' action=init (/vendor/etc/init/android.hardware.keymaster@4.1-service-qti.rc:2) took 91ms and succeeded
+[   24.926613][    T1] init: processing action (init) from (/vendor/etc/init/android.hardware.security.keymint-service-qti.rc:5)
+[   24.937558][    T1] init: starting service 'vendor.keymint-qti'...
+[   24.971228][    T1] init: failed write pid 262 to memcg
+[   25.042069][  T260] type=1400 audit(1795254723.012:53): avc:  denied  { read } for  comm="android.hardwar" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=484 scontext=u:r:vendor_hal_keymaster_qti:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[   25.122201][    T1] init: ... started service 'vendor.keymint-qti' has pid 262
+[   25.124630][    T1] init: Command 'start vendor.keymint-qti' action=init (/vendor/etc/init/android.hardware.security.keymint-service-qti.rc:6) took 196ms and succeeded
+[   25.128597][    T1] init: processing action (init) from (/vendor/etc/init/qseecomd.rc:5)
+[   25.157010][    T1] init: starting service 'vendor.qseecomd'...
+[   25.176079][    T1] init: Created socket '/dev/socket/notify-topology', mode 660, user 1000, group 1026
+[   25.210747][    T1] init: failed write pid 263 to memcg
+[   25.270835][  T260] type=1400 audit(1795254723.244:54): avc:  denied  { read } for  comm="android.hardwar" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=484 scontext=u:r:vendor_hal_keymint_qti:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[   25.340082][    T1] init: ... started service 'vendor.qseecomd' has pid 263
+[   25.346391][    T1] init: Command 'start vendor.qseecomd' action=init (/vendor/etc/init/qseecomd.rc:6) took 212ms and succeeded
+[   25.352790][    T1] init: processing action (init) from (/vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc:8)
+[   25.368599][    T1] init: starting service 'qseecom-service'...
+[   25.394582][    T1] init: failed write pid 264 to memcg
+[   25.478942][  T260] type=1400 audit(1795254723.472:55): avc:  denied  { read } for  comm="qseecomd" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=484 scontext=u:r:tee:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[   25.491664][    T1] init: ... started service 'qseecom-service' has pid 264
+[   25.500705][    T1] init: Command 'start qseecom-service' action=init (/vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc:9) took 144ms and succeeded
+[   25.534216][    T1] init: Service 'vendor.keymint-qti' (pid 262) exited with status 1
+[   25.539237][    T1] init: Sending signal 9 to service 'vendor.keymint-qti' (pid 262) process group...
+[   25.568032][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1000/pid_262
+[   25.621232][    T1] init: processing action (init) from (/vendor/etc/init/vendor.xiaomi.hardware.mimd@1.0-service.rc:10)
+[   25.769379][  T260] type=1400 audit(1795254723.752:56): avc:  denied  { read } for  comm="vendor.qti.hard" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=484 scontext=u:r:vendor_hal_qseecom_default:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[   26.043440][    T1] init: Command 'mkdir /dev/memcg/mimd 0755 system system' action=init (/vendor/etc/init/vendor.xiaomi.hardware.mimd@1.0-service.rc:12) took 416ms and succeeded
+[   26.050569][    T1] init: Service 'vendor.qseecomd' (pid 263) exited with status 1
+[   26.051402][    T1] init: Sending signal 9 to service 'vendor.qseecomd' (pid 263) process group...
+[   26.066616][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_0/pid_263
+[   26.803468][    T1] init: processing action (late-init) from (/system/etc/init/hw/init.rc:648)
+[   26.852964][    T1] init: processing action (late-init) from (/system/etc/init/atrace.rc:3)
+[   26.903763][    T1] init: Service 'qseecom-service' (pid 264) exited with status 1
+[   26.906085][    T1] init: Sending signal 9 to service 'qseecom-service' (pid 264) process group...
+[   26.931224][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1000/pid_264
+[   27.648535][    T1] init: Untracked pid 255 exited with status 0
+[   27.649029][    T1] init: Untracked pid 255 did not have an associated service entry and will not be reaped
+[   27.652790][    T1] init: Service 'lmkd' (pid 245) received signal 4 from uid 1069 pid 245
+[   27.654970][    T1] init: Sending signal 9 to service 'lmkd' (pid 245) process group...
+[   27.662354][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1069/pid_245
+[   27.673057][    T1] init: Untracked pid 257 exited with status 0
+[   27.675292][    T1] init: Untracked pid 257 did not have an associated service entry and will not be reaped
+[   27.681210][    T1] init: starting service 'lmkd'...
+[   27.689491][    T1] init: Created socket '/dev/socket/lmkd', mode 660, user 1000, group 1000
+[   27.718836][    T1] init: failed write pid 265 to memcg
+[   27.795039][    T1] init: ... started service 'lmkd' has pid 265
+[   27.954120][    T1] init: Command 'copy /system/etc/ftrace_synthetic_events.conf /sys/kernel/debug/tracing/synthetic_events' action=late-init (/system/etc/init/atrace.rc:302) took 4ms and failed: Could not write to output file '/sys/kernel/debug/tracing/synthetic_events': open() failed: No such file or directory
+[   27.968696][    T1] init: processing action (ro.boot.fastboot.boottrace= && late-init) from (/system/etc/init/atrace.rc:320)
+[   27.978945][    T1] init: processing action (late-init) from (/system_ext/etc/init/init.miui.cameraopt.rc:91)
+[   28.002931][    T1] init: Command 'write /dev/cpuset/camera-daemon/limit-level3/cpus 0-4' action=late-init (/system_ext/etc/init/init.miui.cameraopt.rc:95) took 7ms and failed: Unable to write to file '/dev/cpuset/camera-daemon/limit-level3/cpus': Unable to write file contents: Math result not representable
+[   28.070963][    T1] init: processing action (late-init) from (/system_ext/etc/init/init.miui.ext.rc:17)
+[   28.133249][    T1] init: processing action (late-init) from (/vendor/etc/init/android.hardware.atrace@1.0-service.rc:1)
+[   28.168607][    T1] init: processing action (queue_property_triggers) from (<Builtin Action>:0)
+[   28.172515][    T1] init: processing action (early-fs) from (/system/etc/init/hw/init.rc:709)
+[   28.179773][    T1] init: starting service 'vold'...
+[   28.193156][    T1] init: failed write pid 266 to memcg
+[   28.300910][    T1] init: ... started service 'vold' has pid 266
+[   28.303892][    T1] init: Command 'start vold' action=early-fs (/system/etc/init/hw/init.rc:714) took 128ms and succeeded
+[   28.310600][    T1] init: processing action (early-fs) from (/system/etc/init/logd.rc:40)
+[   28.318306][    T1] init: starting service 'skyward-vold-logcat'...
+[   28.348910][    T1] init: failed write pid 267 to memcg
+[   28.472306][    T1] init: ... started service 'skyward-vold-logcat' has pid 267
+[   28.474558][    T1] init: Command 'start skyward-vold-logcat' action=early-fs (/system/etc/init/logd.rc:41) took 159ms and succeeded
+[   28.478666][    T1] init: processing action (fs) from (/system/etc/init/logd.rc:29)
+[   28.491110][    T1] init: processing action (fs) from (/system/etc/init/wifi.rc:27)
+[   28.500094][    T1] init: processing action (ro.miui.cust_erofs=1 && ro.miui.preinstall_to_data= && fs) from (/system_ext/etc/init/init.miui.cust.rc:7)
+[   28.539519][  T260] type=1400 audit(1795254726.532:57): avc:  denied  { read } for  comm="vold" name="libmisight.so" dev="vdd" ino=50021101 scontext=u:r:vold:s0 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0
+[   28.704625][  T260] type=1400 audit(1795254726.700:58): avc:  denied  { dac_override } for  comm="crash_dump64" capability=1  scontext=u:r:crash_dump:s0 tcontext=u:r:crash_dump:s0 tclass=capability permissive=0
+[   29.447851][  T251] logd: logdr: UID=2000 GID=2000 PID=267 b tail=0 logMask=bf pid=0 start=0ns deadline=0ns
+[   33.507586][    T1] init: wait for '/dev/block/bootdevice/by-name/cust' timed out and took 5003ms
+[   33.509062][    T1] init: Command 'wait ${ro.miui.block_device_path}/cust' action=ro.miui.cust_erofs=1 && ro.miui.preinstall_to_data= && fs (/system_ext/etc/init/init.miui.cust.rc:8) took 5004ms and failed: wait_for_file() failed
+[   33.515285][    T1] init: starting service 'vendor.keymint-qti'...
+[   33.530215][    T1] init: failed write pid 275 to memcg
+[   33.577074][    T1] init: ... started service 'vendor.keymint-qti' has pid 275
+[   33.592447][    T1] init: starting service 'vendor.qseecomd'...
+[   33.607176][    T1] init: Created socket '/dev/socket/notify-topology', mode 660, user 1000, group 1026
+[   33.630121][    T1] init: failed write pid 276 to memcg
+[   33.643022][  T260] type=1400 audit(1795254731.636:59): avc:  denied  { read } for  comm="android.hardwar" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=484 scontext=u:r:vendor_hal_keymint_qti:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[   33.701332][    T1] init: ... started service 'vendor.qseecomd' has pid 276
+[   33.709144][    T1] init: starting service 'qseecom-service'...
+[   33.735930][    T1] init: failed write pid 277 to memcg
+[   33.779066][  T260] type=1400 audit(1795254731.768:60): avc:  denied  { read } for  comm="qseecomd" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=484 scontext=u:r:tee:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[   33.826825][    T1] init: ... started service 'qseecom-service' has pid 277
+[   33.831289][    T1] init: Service 'lmkd' (pid 265) received signal 4 from uid 1069 pid 265
+[   33.832764][    T1] init: Sending signal 9 to service 'lmkd' (pid 265) process group...
+[   33.854762][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1069/pid_265
+[   33.883484][    T1] init: Service 'vold' (pid 266) exited with status 1
+[   33.885365][    T1] init: Sending signal 9 to service 'vold' (pid 266) process group...
+[   33.896882][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_0/pid_266
+[   33.899915][    T1] init: Service vold has 'reboot_on_failure' option and failed, shutting down system.
+[   33.911837][  T260] type=1400 audit(1795254731.900:61): avc:  denied  { read } for  comm="vendor.qti.hard" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=484 scontext=u:r:vendor_hal_qseecom_default:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[   33.912089][    T1] init: Untracked pid 272 exited with status 0
+[   33.915582][    T1] init: Untracked pid 272 did not have an associated service entry and will not be reaped
+[   33.917127][    T1] init: Untracked pid 270 exited with status 0
+[   33.919908][    T1] init: Untracked pid 270 did not have an associated service entry and will not be reaped
+[   33.924823][    T1] init: Service 'vendor.keymint-qti' (pid 275) exited with status 1
+[   33.926705][    T1] init: Sending signal 9 to service 'vendor.keymint-qti' (pid 275) process group...
+[   33.935023][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1000/pid_275
+[   33.943296][    T1] init: Service 'vendor.qseecomd' (pid 276) exited with status 1
+[   33.944964][    T1] init: Sending signal 9 to service 'vendor.qseecomd' (pid 276) process group...
+[   33.963795][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_0/pid_276
+[   33.990944][    T1] init: Got shutdown_command 'reboot,vold-failed' Calling HandlePowerctlMessage()
+[   34.071194][    T1] init: failed open:/mnt/rescue/recovery/last_extension_parametersNo such file or directory
+[   34.085269][    T1] init: [libfstab] dt_fstab: Using a specified mount point /data for data
+[   34.107632][    T1] init: Clear action queue and start shutdown trigger
+[   34.114786][    T1] init: Entering shutdown mode
+[   34.152533][    T1] init: processing action (shutdown_done) from (<Builtin Action>:0)
+[   34.155265][    T1] init: Reboot start, reason: reboot,vold-failed, reboot_target: vold-failed
+[   34.158256][    T1] init: Shutdown timeout: 6000 ms
+[   34.162202][    T1] init: Create reboot monitor thread.
+[   34.175263][  T278] init: shutdown_timeout_timespec.tv_sec: 340
+[   34.188400][    T1] init: Could not open '/metadata/bootstat/persist.sys.boot.reason' to persist reboot reason: No such file or directory
+[   34.193442][    T1] init: service 'ueventd' requested start, but it is already running (flags: 2084)
+[   34.208231][    T1] init: starting service 'blank_screen'...
+[   34.259191][    T1] init: failed write pid 279 to memcg
+[   34.359433][    T1] init: ... started service 'blank_screen' has pid 279
+[   34.367392][    T1] init: service 'servicemanager' requested start, but it is already running (flags: 2084)
+[   34.377294][    T1] init: starting service 'vold'...
+[   34.400508][    T1] init: failed write pid 280 to memcg
+[   34.539005][    T1] init: ... started service 'vold' has pid 280
+[   34.544893][    T1] init: service 'hwservicemanager' requested start, but it is already running (flags: 2212)
+[   34.572016][    T1] init: starting service 'vendor.qti.light'...
+[   34.604786][    T1] init: failed write pid 281 to memcg
+[   34.751427][    T1] init: ... started service 'vendor.qti.light' has pid 281
+[   34.793118][    T1] init: starting service 'vendor.rmt_storage'...
+[   34.831484][    T1] init: failed write pid 282 to memcg
+[   34.849030][  T260] type=1400 audit(1795254732.840:62): avc:  denied  { read } for  comm="vold" name="libmisight.so" dev="vdd" ino=50021101 scontext=u:r:vold:s0 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0
+[   34.882802][  T260] type=1400 audit(1795254732.872:63): avc:  denied  { read } for  comm="vendor.qti.hard" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=484 scontext=u:r:hal_light_default:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[   35.028644][    T1] init: ... started service 'vendor.rmt_storage' has pid 282
+[   35.076738][    T1] init: starting service 'vendor.sensors'...
+[   35.080842][  T246] cutils-trace: Error opening trace file: No such file or directory (2)
+[   35.127094][  T246] servicemanager: getDeviceHalManifest: Reading VINTF information.
+[   35.160835][  T260] type=1400 audit(1795254733.132:64): avc:  denied  { read } for  comm="rmt_storage" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=484 scontext=u:r:vendor_rmt_storage:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[   35.168517][    T1] init: failed write pid 283 to memcg
+[   35.172799][  T246] servicemanager: getDeviceHalManifest: status from fetching VINTF information: -2
+[   35.182690][  T246] servicemanager: getDeviceHalManifest: -2 VINTF parse error: Cannot read /vendor/manifest.xml: No such file or directory
+[   35.187143][  T246] servicemanager: getFrameworkHalManifest: Reading VINTF information.
+[   35.263786][  T246] servicemanager: Loaded APEX Infos from /bootstrap-apex/apex-info-list.xml
+[   35.266583][  T246] servicemanager: getDeviceHalManifest: Reading VINTF information.
+[   35.272101][  T246] servicemanager: getDeviceHalManifest: status from fetching VINTF information: -2
+[   35.274996][  T246] servicemanager: getDeviceHalManifest: -2 VINTF parse error: Cannot read /vendor/manifest.xml: No such file or directory
+[   35.278755][  T246] servicemanager: Cannot fetch device manifest to determine target FCM version to filter framework manifest HALs properly. Treating as infinitely old device.
+[   35.285448][  T246] servicemanager: getFrameworkHalManifest: Successfully processed VINTF information
+[   35.289133][  T246] servicemanager: NULL VINTF MANIFEST!: device
+[   35.294347][  T246] servicemanager: getDeviceHalManifest: Reading VINTF information.
+[   35.295905][  T246] servicemanager: getDeviceHalManifest: status from fetching VINTF information: -2
+[   35.296680][  T246] servicemanager: getDeviceHalManifest: -2 VINTF parse error: Cannot read /vendor/manifest.xml: No such file or directory
+[   35.302643][  T246] servicemanager: NULL VINTF MANIFEST!: device
+[   35.306984][    T1] init: ... started service 'vendor.sensors' has pid 283
+[   35.310401][  T246] servicemanager: Caller(pid=279,uid=1000,sid=u:r:blank_screen:s0) Could not find android.hardware.light.ILights/default in the VINTF manifest. No alternative instances declared in VINTF.
+[   35.316493][    T1] init: service 'vndservicemanager' requested start, but it is already running (flags: 2052)
+[   35.328845][    T1] init: Stopping 298 services by sending SIGTERM
+[   35.343574][    T1] init: Sending signal 15 to service 'qseecom-service' (pid 277) process group...
+[   35.368412][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1000/pid_277
+[   35.379050][    T1] init: Sending signal 15 to service 'skyward-vold-logcat' (pid 267) process group...
+[   35.399917][  T260] type=1400 audit(1795254733.364:65): avc:  denied  { read } for  comm="sscrpcd" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=484 scontext=u:r:vendor_sensors:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[   35.408913][    T1] libprocessgroup: Still waiting on process(es) to exit for cgroup /sys/fs/cgroup/uid_2000/pid_267 after 12 ms
+[   35.416933][    T1] libprocessgroup: Unable to remove cgroup /sys/fs/cgroup/uid_2000/pid_267: Device or resource busy
+[   35.426164][    T1] init: Sending signal 15 to service 'vendor.keymaster-4-1' (pid 261) process group...
+[   35.456480][    T1] libprocessgroup: Still waiting on process(es) to exit for cgroup /sys/fs/cgroup/uid_1000/pid_261 after 16 ms
+[   35.459965][    T1] libprocessgroup: Unable to remove cgroup /sys/fs/cgroup/uid_1000/pid_261: Device or resource busy
+[   35.479905][    T1] init: Sending signal 15 to service 'vendor.audioadsprpcd_audiopd' (pid 243) process group...
+[   35.494139][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1013/pid_243
+[   35.502274][    T1] init: Sending signal 15 to service 'hwinfo' (pid 239) process group...
+[   35.504447][  T274] logd: SocketClient: write error (Connection reset by peer)
+[   35.516234][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_0/pid_239
+[   35.526736][    T1] init: Sending signal 15 to service 'prng_seeder' (pid 235) process group...
+[   35.548037][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1092/pid_235
+[   35.560464][    T1] init: Service 'prng_seeder' (pid 235) received signal 15 from uid 1092 pid 235
+[   35.562420][    T1] init: Sending signal 9 to service 'prng_seeder' (pid 235) process group...
+[   35.568287][    T1] libprocessgroup: Failed to write 1 to /sys/fs/cgroup/uid_1092/pid_235/cgroup.kill: No such file or directory
+[   35.571176][    T1] libprocessgroup: Failed to open /sys/fs/cgroup/uid_1092/pid_235/cgroup.procs: No such file or directory
+[   35.571460][  T282] rmt_storage:ERR:check_support_using_property: Remote storage service is not supported on unknown target
+[   35.602882][    T1] init: Service 'hwinfo' (pid 239) received signal 15 from uid 0 pid 239 oneshot service took 15.007000 seconds in background
+[   35.607020][    T1] init: Sending signal 9 to service 'hwinfo' (pid 239) process group...
+[   35.612954][    T1] libprocessgroup: Failed to write 1 to /sys/fs/cgroup/uid_0/pid_239/cgroup.kill: No such file or directory
+[   35.614341][    T1] libprocessgroup: Failed to open /sys/fs/cgroup/uid_0/pid_239/cgroup.procs: No such file or directory
+[   35.626821][    T1] init: Service 'vendor.audioadsprpcd_audiopd' (pid 243) received signal 15 from uid 1013 pid 243
+[   35.627711][    T1] init: Sending signal 9 to service 'vendor.audioadsprpcd_audiopd' (pid 243) process group...
+[   35.632053][    T1] libprocessgroup: Failed to write 1 to /sys/fs/cgroup/uid_1013/pid_243/cgroup.kill: No such file or directory
+[   35.633458][    T1] libprocessgroup: Failed to open /sys/fs/cgroup/uid_1013/pid_243/cgroup.procs: No such file or directory
+[   35.646858][    T1] init: Service 'vendor.keymaster-4-1' (pid 261) received signal 15 from uid 1000 pid 261
+[   35.650201][    T1] init: Sending signal 9 to service 'vendor.keymaster-4-1' (pid 261) process group...
+[   35.656781][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1000/pid_261
+[   35.667470][    T1] init: Service 'skyward-vold-logcat' (pid 267) received signal 15 from uid 2000 pid 267 oneshot service took 7.317000 seconds in background
+[   35.668328][    T1] init: Sending signal 9 to service 'skyward-vold-logcat' (pid 267) process group...
+[   35.672827][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_2000/pid_267
+[   35.680082][    T1] init: Service 'qseecom-service' (pid 277) exited with status 1
+[   35.680685][    T1] init: Sending signal 9 to service 'qseecom-service' (pid 277) process group...
+[   35.683440][    T1] libprocessgroup: Failed to write 1 to /sys/fs/cgroup/uid_1000/pid_277/cgroup.kill: No such file or directory
+[   35.684952][    T1] libprocessgroup: Failed to open /sys/fs/cgroup/uid_1000/pid_277/cgroup.procs: No such file or directory
+[   35.697303][    T1] init: Service 'blank_screen' (pid 279) exited with status 255 oneshot service took 1.436000 seconds in background
+[   35.700681][    T1] init: Sending signal 9 to service 'blank_screen' (pid 279) process group...
+[   35.709198][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1000/pid_279
+[   35.716533][    T1] init: Service 'vold' (pid 280) exited with status 1
+[   35.716930][    T1] init: Sending signal 9 to service 'vold' (pid 280) process group...
+[   35.720478][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_0/pid_280
+[   35.722435][    T1] init: Service vold has 'reboot_on_failure' option and failed, shutting down system.
+[   35.727771][    T1] init: Service 'vendor.qti.light' (pid 281) exited with status 1
+[   35.728706][    T1] init: Sending signal 9 to service 'vendor.qti.light' (pid 281) process group...
+[   35.734210][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1000/pid_281
+[   35.739334][    T1] init: Service 'vendor.rmt_storage' (pid 282) exited with status 1
+[   35.741297][    T1] init: Sending signal 9 to service 'vendor.rmt_storage' (pid 282) process group...
+[   35.755069][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_0/pid_282
+[   35.764996][    T1] init: Waiting for 6 pids to be reaped took 205ms with 0 of them still running
+[   35.767979][    T1] init: Stopping 298 services by sending SIGKILL
+[   35.774161][    T1] init: vold not running, skipping vold shutdown
+[   35.774515][    T1] init: Stopping 4 services by sending SIGKILL
+[   35.774824][    T1] init: Sending signal 9 to service 'logd' (pid 244) process group...
+[   35.782847][    T1] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1036/pid_244
+[   35.786311][    T1] init: Subcontext received signal 15 from uid 0 pid 179
+[   35.786622][    T1] init: Subcontext did not have an associated service entry and will not be reaped
+[   35.787521][    T1] init: Service 'logd' (pid 244) received signal 9 from uid 1036 pid 244
+[   35.787826][    T1] init: Sending signal 9 to service 'logd' (pid 244) process group...
+[   35.789435][    T1] libprocessgroup: Failed to write 1 to /sys/fs/cgroup/uid_1036/pid_244/cgroup.kill: No such file or directory
+[   35.792545][    T1] libprocessgroup: Failed to open /sys/fs/cgroup/uid_1036/pid_244/cgroup.procs: No such file or directory
+[   35.801273][    T1] init: sync() before umount...
+[   35.811885][    T1] init: sync() before umount took10ms
+[   35.813475][    T1] init: Ready to unmount apexes. So far shutdown sequence took 1658ms
+[   35.815638][    T1] logwrapper: Problem with /dev/ptmx
+[   35.815889][   T42] audit: type=1400 audit(1795254733.812:66): avc:  denied  { ioctl } for  pid=1 comm="init" path="/dev/pts/ptmx" dev="devpts" ino=2 ioctlcmd=0x5431 scontext=u:r:init:s0 tcontext=u:object_r:devpts:s0 tclass=chr_file permissive=0
+[   35.815973][    T1] logwrapper: 
+[   35.817314][    T1] init: Failed to call '/system/bin/apexd --unmount-all': Permission denied
+[   35.885261][    T1] init: sync() after umount...
+[   35.890172][    T1] init: sync() after umount took4ms
+[   35.992344][    T1] init: powerctl_shutdown_time_ms:1837:0
+[   35.995618][  T278] init: remaining_shutdown_time: 305
+[   35.997027][    T1] init: Reboot ending, jumping to kernel
+[   36.002129][    T1] reboot: Restarting system with command 'vold-failed'

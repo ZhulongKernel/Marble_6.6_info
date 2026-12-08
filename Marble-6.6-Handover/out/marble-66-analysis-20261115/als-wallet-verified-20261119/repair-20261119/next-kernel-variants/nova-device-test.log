@@ -1,0 +1,51 @@
+nova 2026-11-19T19:15:07.8441997+08:00
+product: marble
+Finished. Total time: 0.003s
+current-slot: a
+Finished. Total time: 0.004s
+is-userspace: no
+Finished. Total time: 0.004s
+prior_temporary_boot_verified=true
+Sending 'boot_a' (196608 KB)                       OKAY [  4.207s]
+Writing 'boot_a'                                   OKAY [  0.353s]
+Finished. Total time: 4.597s
+Sending 'vbmeta_a' (128 KB)                        OKAY [  0.004s]
+Writing 'vbmeta_a'                                 OKAY [  0.002s]
+Finished. Total time: 0.032s
+Rebooting                                          OKAY [  0.000s]
+Finished. Total time: 0.000s
+Linux version 6.6.144-4k-g225ffe72c6f3-dirty (build@marble) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #3 SMP PREEMPT Thu Nov 19 19:04:29 CST 2026
+awaiting_user_unlock=nova
+android_and_user_storage_ready=true
+Service media.camera: found
+Service media.audio_flinger: found
+Service sensorservice: found
+Service nfc: found
+1
+configuration_sha256=9452f87a668546c071d87630e76ccd95eda45de23d85541e881b765187844877
+== front ==
+binder_dispatcher_started=true
+camera=1 facing=front 640x480 frames=337 span_seconds=11.612 max_gap_ms=99.9 ordered=1 device_error=0 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=339 partial=338 complete=338 failed=0 lost=0 consumer_events=337 acquired=337 hardware_buffers=337 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=0
+== back ==
+binder_dispatcher_started=true
+camera=0 facing=back 640x480 frames=71 span_seconds=2.318 max_gap_ms=33.3 ordered=1 device_error=4 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=73 partial=72 complete=71 failed=0 lost=0 consumer_events=71 acquired=71 hardware_buffers=71 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=1
+measurement_complete=true
+starting_original_flash_restore=true
+product: marble
+Finished. Total time: 0.003s
+current-slot: a
+Finished. Total time: 0.004s
+is-userspace: no
+Finished. Total time: 0.006s
+Sending 'boot_a' (196608 KB)                       OKAY [  4.202s]
+Writing 'boot_a'                                   OKAY [  0.342s]
+Finished. Total time: 4.570s
+Sending 'vbmeta_a' (128 KB)                        OKAY [  0.004s]
+Writing 'vbmeta_a'                                 OKAY [  0.002s]
+Finished. Total time: 0.035s
+Rebooting                                          OKAY [  0.000s]
+Finished. Total time: 0.000s

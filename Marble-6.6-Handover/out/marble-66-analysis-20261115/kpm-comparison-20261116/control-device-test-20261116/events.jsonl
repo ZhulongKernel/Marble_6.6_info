@@ -1,0 +1,11 @@
+{"utc": "2026-11-16T09:33:33.829895+00:00", "kind": "monitor_started", "scope": "read-only host monitoring; no input/reboot/flash", "limit": "cannot capture events before ADB or after USB loss"}
+{"utc": "2026-11-16T09:33:33.920975+00:00", "kind": "connection", "state": "fastboot"}
+{"utc": "2026-11-16T09:34:01.156276+00:00", "kind": "connection", "state": "not_detected"}
+{"utc": "2026-11-16T09:34:13.755239+00:00", "kind": "connection", "state": "adb"}
+{"utc": "2026-11-16T09:34:13.946833+00:00", "kind": "snapshot", "name": "identity", "returncode": 0, "bytes": 91}
+{"utc": "2026-11-16T09:34:14.055476+00:00", "kind": "snapshot", "name": "pstore-list", "returncode": 0, "bytes": 7}
+{"utc": "2026-11-16T09:34:14.369556+00:00", "kind": "snapshot", "name": "dmesg-snapshot", "returncode": 0, "bytes": 1772249}
+{"utc": "2026-11-16T09:34:14.439337+00:00", "kind": "streams_started", "names": ["kernel", "boot-logcat"]}
+{"utc": "2026-11-16T09:38:34.484623+00:00", "kind": "stream_ended", "name": "kernel", "returncode": 1}
+{"utc": "2026-11-16T09:38:34.488550+00:00", "kind": "stream_ended", "name": "boot-logcat", "returncode": 1}
+{"utc": "2026-11-16T09:38:34.489068+00:00", "kind": "ended", "reason": "deadline_or_disconnect"}

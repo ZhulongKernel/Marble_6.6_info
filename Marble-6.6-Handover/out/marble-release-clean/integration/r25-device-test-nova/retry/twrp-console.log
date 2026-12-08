@@ -1,0 +1,41 @@
+正在安装 Zip 刷机包“/sdcard/Download/Marble-5.10-to-6.6-HyperOS-OS2-OS3-AVB-OFF-SELinux-FIX-r25.zip”
+Bootloader unlock confirmed from kernel bootconfig (Recovery properties absent).
+Target: current Marble slot _a
+选择 Marble 6.6 内核 / Select the Marble 6.6 kernel
+音量上 / Volume Up: 裸 GKI / Bare GKI
+音量下 / Volume Down: SukiSU Nova
+单按选择，90 秒无操作则停止 / Press once to choose; timeout after 90 seconds.
+已选择 / Selected: SukiSU Nova
+生成一键恢复 ZIP？ / Create a one-click restore ZIP?
+音量上 / Volume Up: 备份并继续 / Back up and continue
+音量下 / Volume Down: 跳过备份并继续 / Skip backup and continue
+单按选择，90 秒无操作则停止 / Press once to choose; timeout after 90 seconds.
+已选择 / Selected: 备份并继续 / Back up and continue
+Loading portable tools and checking the installed ROM...
+ROM compatibility profile: hypert-os406-marble
+Rebuilding vendor from the installed partition
+Checking rebuilt vendor.img on read-only /dev/block/loop9
+Rebuilding vendor_dlkm from the installed partition
+Checking rebuilt vendor_dlkm.img on read-only /dev/block/loop9
+Installed AVB is disabled; checking the rebuilt partitions and Recovery.
+Checking rebuilt AVB chain
+AVB and dm-verity will be disabled on the target slot; offline image verification passed.
+此包将关闭当前槽的 AVB 和 dm-verity / This package disables AVB and dm-verity on the current slot
+Creating a recovery ZIP from the original partitions...
+Verified restore ZIP: /data/media/0/MarbleKernelBackups/Marble-restore-20261120-063147-marble-install.bWWxmG.zip
+确认刷入 _a 槽的 SukiSU Nova、驱动及配套 Skyward？ / Flash the verified kernel, drivers and Skyward on _a?
+音量上 / Volume Up: 确认刷入 / Flash verified images
+音量下 / Volume Down: 取消刷入 / Cancel installation
+单按选择，90 秒无操作则停止 / Press once to choose; timeout after 90 seconds.
+已选择 / Selected: 确认刷入 / Flash verified images
+Resizing vendor_dlkm_a...
+Writing and verifying vendor_dlkm_a...
+Writing and verifying vendor_a...
+Writing and verifying dtbo_a...
+Writing and verifying vendor_boot_a...
+Writing and verifying boot_a...
+Writing and verifying recovery_a...
+Writing and verifying vbmeta_a...
+Complete. All written partitions passed readback. Slot unchanged.
+安装耗时 181 秒。
+脚本执行完毕

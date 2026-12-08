@@ -1,0 +1,1380 @@
+I:modules_fix: unloaded unbound goodix_core
+I:identity: sku='marble' region='CN'
+I:identity: device name -> marble
+I:identity: on-disk device name -> marble
+I:identity: marble -> Redmi Redmi Note 12 Turbo
+I:unzip-zip64: >4GiB archives now go through 7za
+Starting TWRP 3.7.1_16-Redmi_Note_12_Turbo-by-qiqi-79ebb8f8-dirty on Mon Sep 21 04:10:32 1970
+ (pid 567)
+RECOVERY_SDCARD_ON_DATA := true
+I:Lun file '/config/usb_gadget/g1/functions/mass_storage.0/lun.0/file'
+TW_INCLUDE_FASTBOOTD := true
+PRODUCT_USE_DYNAMIC_PARTITIONS := true
+TW_INCLUDE_CRYPTO := true
+I:TW_BRIGHTNESS_PATH := /sys/class/backlight/panel0-backlight/brightness
+I:Found brightness file at '/sys/class/backlight/panel0-backlight/brightness'
+I:TWFunc::SetBrightness: Setting brightness control to 420
+I:LANG: zh_CN
+I:AB_OTA_UPDATER := true
+boot command: boot-recovery
+I:Startup Commands: 
+Starting the UI...
+I:TWFunc::SetBrightness: Setting brightness control to 420
+DRM driver: msm_drm
+width: 1080, height: 2400, enabling at 60 Hz
+setting DRM_FORMAT_XBGR8888 and GGL_PIXEL_FORMAT_RGBA_8888
+setting DRM_FORMAT_XBGR8888 and GGL_PIXEL_FORMAT_RGBA_8888
+number of lms in topology 1
+Atomic Commit succeed
+Switched to 1080x2400@120
+Using drm graphics.
+DRM flip had no recorded damage; synchronizing full frame
+I:Opened input device 'event2' (uinput-goodix)
+I:Opened input device 'event0' (gpio-keys)
+I:Opened input device 'event3' (pmic_pwrkey)
+I:Opened input device 'event5' (pmic_pwrkey_bark)
+I:Opened input device 'event6' (pmic_pwrkey_resin_bark)
+I:Opened input device 'event4' (pmic_resin)
+I:Opened input device 'event1' (qcom-hv-haptics)
+gui2: 1080x2400, short side 69 mm, scale 0.90
+=> Linking mtab
+=> Processing /etc/recovery.fstab
+I:Reading /etc/twrp.flags
+I:Reading /etc/recovery.fstab
+I:Processing '/system'
+I:Created '/system_root' folder.
+I:Unhandled flag: 'avb=vbmeta_system'
+I:Unhandled flag: 'first_stage_mount'
+I:Unhandled flag: 'avb_keys=/avb/q-gsi.avbpubkey:/avb/r-gsi.avbpubkey:/avb/s-gsi.avbpubkey:/avb/t-gsi.avbpubkey:/avb/u-gsi.avbpubkey:/avb/v-gsi.avbpubkey:/avb/w-gsi.avbpubkey'
+I:Trying to prepare system from super partition
+I:Symlinking /dev/block/dm-3 => /dev/block/by-name/system 
+I:Found an additional entry for '/system'
+I:Processing '/system'
+I:Processing '/system_ext'
+I:Created '/system_ext' folder.
+I:Unhandled flag: 'avb=vbmeta_system'
+I:Unhandled flag: 'first_stage_mount'
+I:Trying to prepare system_ext from super partition
+I:Symlinking /dev/block/dm-4 => /dev/block/by-name/system_ext 
+I:Found an additional entry for '/system_ext'
+I:Processing '/system_ext'
+I:Processing '/product'
+I:Created '/product' folder.
+I:Unhandled flag: 'avb=vbmeta_system'
+I:Unhandled flag: 'first_stage_mount'
+I:Trying to prepare product from super partition
+I:Symlinking /dev/block/dm-2 => /dev/block/by-name/product 
+I:Found an additional entry for '/product'
+I:Processing '/product'
+I:Processing '/vendor'
+I:Unhandled flag: 'avb=vbmeta'
+I:Unhandled flag: 'first_stage_mount'
+I:Trying to prepare vendor from super partition
+I:Symlinking /dev/block/dm-5 => /dev/block/by-name/vendor 
+I:Found an additional entry for '/vendor'
+I:Processing '/vendor'
+I:Processing '/vendor_dlkm'
+I:Unhandled flag: 'avb=vbmeta'
+I:Unhandled flag: 'first_stage_mount'
+I:Trying to prepare vendor_dlkm from super partition
+I:Symlinking /dev/block/dm-6 => /dev/block/by-name/vendor_dlkm 
+I:Found an additional entry for '/vendor_dlkm'
+I:Processing '/vendor_dlkm'
+I:Processing '/system_dlkm'
+I:Unhandled flag: 'avb=vbmeta'
+I:Unhandled flag: 'first_stage_mount'
+I:Unhandled flag: 'nofail'
+I:Trying to prepare system_dlkm from super partition
+I:unable to update logical partition: /system_dlkm
+I:Processing '/system_dlkm'
+I:Unhandled flag: 'avb=vbmeta'
+I:Unhandled flag: 'first_stage_mount'
+I:Unhandled flag: 'nofail'
+I:Trying to prepare system_dlkm from super partition
+I:unable to update logical partition: /system_dlkm
+I:Processing '/odm'
+I:Unhandled flag: 'avb=vbmeta'
+I:Unhandled flag: 'first_stage_mount'
+I:Trying to prepare odm from super partition
+I:Symlinking /dev/block/dm-1 => /dev/block/by-name/odm 
+I:Found an additional entry for '/odm'
+I:Processing '/odm'
+I:Processing '/mi_ext'
+I:Created '/mi_ext' folder.
+I:Unhandled flag: 'avb=vbmeta'
+I:Unhandled flag: 'first_stage_mount'
+I:Unhandled flag: 'nofail'
+I:Trying to prepare mi_ext from super partition
+I:Symlinking /dev/block/dm-0 => /dev/block/by-name/mi_ext 
+I:Found an additional entry for '/mi_ext'
+I:Processing '/mi_ext'
+I:Processing '/metadata'
+I:Unhandled flag: 'first_stage_mount'
+I:Processing '/cache'
+I:Created '/cache' folder.
+I:Processing '/data'
+I:Unhandled flag: 'latemount'
+I:FBE contents 'aes-256-xts', filenames 'aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0'
+I:Metadata contents 'aes-256-xts', filenames 'wrappedkey_v0'
+I:setting Key_Directory to: /metadata/vold/metadata_encryption
+I:Unhandled flag: 'reservedsize=128M'
+I:Unhandled flag: 'sysfs_path=/sys/devices/platform/soc/1d84000.ufshc'
+I:Unhandled flag: 'checkpoint=fs'
+I:FBE contents 'aes-256-xts', filenames 'aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0,metadata_encryption=aes-256-xts:wrappedkey_v0,keydirectory=/metadata/vold/metadata_encryption'
+I:Processing '/misc'
+I:Processing '/persist'
+I:Processing '/usbotg'
+I:Created '/usbotg' folder.
+I:Processing remaining twrp.flags
+I:Processing '/bluetooth'
+I:Processing '/boot'
+I:Processing '/dsp'
+I:Processing '/dtbo'
+I:Processing '/efs1'
+I:Processing '/efs2'
+I:Processing '/efsc'
+I:Processing '/efsg'
+I:Processing '/firmware'
+I:Created '/firmware' folder.
+I:Processing '/frp'
+I:Processing '/modem'
+I:Processing '/persist_image'
+I:Processing '/recovery'
+I:Processing '/system_image'
+I:Processing '/vbmeta'
+I:Processing '/vbmeta_system'
+I:Processing '/vendor_boot'
+I:Mount_Flags: 0, Mount_Options: 
+I:Mount_Flags: 0, Mount_Options: 
+I:Setting 'external_storage.casefold.enabled' to '1' from /vendor/build.prop
+I:Setting 'external_storage.sdcardfs.enabled' to '0' from /vendor/build.prop
+I:GetFstabPath: /odm/etc/fstab.default
+I:GetFstabPath: /vendor/etc/fstab.default
+I:GetFstabPath: /system/etc/fstab.default
+I:GetFstabPath: /first_stage_ramdisk/system/etc/fstab.default
+I:GetFstabPath: /fstab.default
+I:GetFstabPath: /first_stage_ramdisk/fstab.default
+I:GetFstabPath: /odm/etc/fstab.qcom
+I:GetFstabPath: /vendor/etc/fstab.qcom
+I:Fstab: /vendor/etc/fstab.qcom
+I:Reading /etc/additional.fstab
+I:Processing '/metadata'
+I:Unhandled flag: 'first_stage_mount'
+I:Processing '/data'
+I:Unhandled flag: 'latemount'
+I:FBE contents 'aes-256-xts', filenames 'aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0'
+I:setting Key_Directory to: /metadata/vold/metadata_encryption
+I:Metadata contents 'aes-256-xts', filenames 'wrappedkey_v0'
+I:Unhandled flag: 'reservedsize=128M'
+I:Unhandled flag: 'sysfs_path=/sys/devices/platform/soc/1d84000.ufshc'
+I:Unhandled flag: 'checkpoint=fs'
+I:Property ro.boot.product.vendor.sku not found, trying to get vintf manifest file name from ro.board.platform
+I:Separate manifest doesn't exist for 'android.hardware.keymaster'
+I:Looking for 'android.hardware.keymaster' service in manifest
+I:Found fqname in manifest: @4.1::IKeymasterDevice/default
+I:Keymaster_Ver::Using keymaster version '4.x' for decryption
+I:Done processing fstab files
+I:Attempting to load modules
+I:Mount_Flags: 0, Mount_Options: 
+I:Mount_Flags: 0, Mount_Options: 
+I:Mount_Flags: 0, Mount_Options: 
+device-runtime: cached xiaomi HAL and touch resources
+I:/system/bin/sh /system/bin/cache-device-runtime.sh process ended with RC=0
+I:Checking directory: /vendor/lib/modules
+I:number of modules already in kernel: 441
+I:found module to dedupe: adsp_loader_dlkm
+I:found module to dedupe: goodix_core
+I:found module to dedupe: fts_touch_spi
+I:found module to dedupe: focaltech_fts
+I:found module to dedupe: synaptics_dsx
+I:found module to dedupe: nt36xxx_i2c
+I:found module to dedupe: nt36xxx_spi
+I:found module to dedupe: xiaomi_touch
+I:mounting /tmp/vendor/lib/modules on /vendor/lib/modules
+I:libmodprobe processed 8 modules from /vendor/lib/modules
+I:Checking directory: /vendor/lib/modules/1.1
+I:number of modules already in kernel: 449
+I:found module to dedupe: adsp_loader_dlkm
+I:found module to dedupe: goodix_core
+I:found module to dedupe: fts_touch_spi
+I:found module to dedupe: focaltech_fts
+I:found module to dedupe: synaptics_dsx
+I:found module to dedupe: nt36xxx_i2c
+I:found module to dedupe: nt36xxx_spi
+I:found module to dedupe: xiaomi_touch
+I:No requested modules found in /tmp/vendor/lib/modules/1.1
+I:Checking directory: /vendor_dlkm/lib/modules
+I:number of modules already in kernel: 449
+I:found module to dedupe: adsp_loader_dlkm
+I:found module to dedupe: goodix_core
+I:found module to dedupe: fts_touch_spi
+I:found module to dedupe: focaltech_fts
+I:found module to dedupe: synaptics_dsx
+I:found module to dedupe: nt36xxx_i2c
+I:found module to dedupe: nt36xxx_spi
+I:found module to dedupe: xiaomi_touch
+I:No requested modules found in /tmp/vendor_dlkm/lib/modules
+I:Found sub-directory mount '/vendor_dlkm/lib/modules' under '/vendor_dlkm'
+I:Unmounting sub-directory mount '/vendor_dlkm/lib/modules'
+I:/system/bin/sh /system/bin/restore-device-runtime.sh process ended with RC=0
+I:Finished attempting to load requested kernel modules; unavailable modules are optional for this device
+I:Overriding ro.build.date.utc with value: "0"
+I:Overriding ro.bootimage.build.date.utc with value: "0"
+I:Overriding ro.vendor.build.date.utc with value: "0"
+I:Overriding ro.system.build.date.utc with value: "0"
+I:Overriding ro.system_ext.build.date.utc with value: "0"
+I:Overriding ro.product.build.date.utc with value: "0"
+I:Overriding ro.odm.build.date.utc with value: "0"
+I:Unable to override property "ro.build.fingerprint: property not found in /system/build.prop
+I:Unable to override property ro.build.version.incremental": property not found in /system/build.prop
+I:Apex is disabled in this build
+I:Unmounting main partitions...
+I:Opened input device 'event7' (goodix_ts)
+I:Opened input device 'event2' (uinput-goodix)
+I:Opened input device 'event0' (gpio-keys)
+I:Opened input device 'event3' (pmic_pwrkey)
+I:Opened input device 'event5' (pmic_pwrkey_bark)
+I:Opened input device 'event6' (pmic_pwrkey_resin_bark)
+I:Opened input device 'event4' (pmic_resin)
+I:Opened input device 'event1' (qcom-hv-haptics)
+I:Can't probe device /dev/block/sda33
+I:Unable to mount '/data'
+I:Actual block device: '/dev/block/sda33', current file system: 'f2fs'
+I:Setting up '/data' as data/media emulated storage.
+I:Can't probe device /dev/block/sda33
+I:Unable to mount '/data'
+I:Actual block device: '/dev/block/sda33', current file system: 'f2fs'
+I:Backup folder set to '/data/media/TWRP/BACKUPS/<DEVICE_SERIAL_1>'
+Using additional fstab for decryption /etc/additional.fstab 
+I:Successfully decrypted metadata encrypted data partition with new block device: '/dev/block/mapper/userdata'
+I:File Based Encryption is present
+Attempting to initialize DE keys
+SELinux: Loaded file context from:
+		/plat_file_contexts
+		/system_ext_file_contexts
+		/product_file_contexts
+		/vendor_file_contexts
+		/odm_file_contexts
+SELinux: Loaded file context from:
+		/plat_file_contexts
+		/system_ext_file_contexts
+		/product_file_contexts
+		/vendor_file_contexts
+		/odm_file_contexts
+Handle is 'c29756b0a9b98e1e'
+Credential type: PIN
+I:Android 12+: '/data/system/users/0.xml' converted to plain XML (user 0).
+Handle is 'c29756b0a9b98e1e'
+Credential type: PIN
+I:User 0 is not decrypted.
+正在更新分区详情…
+I:Deferring the data backup size to a background walk.
+…完成
+/super | /dev/block/bootdevice/by-name/super | Size: 0 B
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Alternate_Block_Device: /dev/block/bootdevice/by-name/super
+   Display_Name: super
+   Backup_Path: /super
+   Backup_Name: super
+   Backup_Display_Name: Super (9) partitions
+   Current_File_System: emmc
+   Backup_Method: dd
+
+I:Attempt to load settings from settings file...
+I:IsMounted: Unable to find partition for path '/mnt/vendor/persist/TWRP'
+I:InfoManager loading from '/mnt/vendor/persist/TWRP/.twrp_settings'.
+I:LoadValues setting storage path to '/data/media'
+I:Backup folder set to '/data/media/TWRP/BACKUPS/<DEVICE_SERIAL_1>'
+I:Unable to write version to: /cache/recovery/.version. Data may be unmounted. Error: No space left on device
+I:Unable to mount '/usbotg'
+I:Actual block device: '', current file system: 'auto'
+I:TWFunc::SetBrightness: Setting brightness control to 420
+service.adb.tcp.port=5555
+persist.adb.wifi.guid=adb-<DEVICE_SERIAL_1>-Efo6AS
+ro.boot.dp=0x20
+ro.boot.hwc=CN
+ro.boot.cpuid=0x0000043b22d44480
+ro.boot.memcg=1
+ro.boot.camera.config=n
+ro.boot.dtb_idx=0
+ro.boot.hwlevel=MP
+ro.boot.oled_wp=0000000000000000
+ro.boot.ramdump=disable
+ro.boot.baseband=msm
+ro.boot.dtbo_idx=0
+ro.boot.hardware=qcom
+ro.boot.hardware.cpu.pagesize=4096
+ro.boot.hardware.sku=marble
+ro.boot.hwversion=15.9.0
+ro.boot.keymaster=1
+ro.boot.bootdevice=1d84000.ufshc
+ro.boot.rpmbstatus=19
+ro.boot.secureboot=1
+ro.boot.avb_version=1.2
+ro.boot.boot_devices=soc/1d84000.ufshc
+ro.boot.usbcontroller=a600000.dwc3
+ro.boot.verifiedbootstate=orange
+ro.baseband=msm
+ro.bootmode=unknown
+ro.hardware=qcom
+ro.revision=0
+ro.bootloader=unknown
+ro.boottime.adbd=1699287186
+ro.boottime.init=355324843
+ro.boottime.init.modules=1016
+ro.boottime.init.selinux=47453281
+ro.boottime.init.first_stage=1038851197
+ro.boottime.init.cold_boot_wait=120
+ro.boottime.logd=1587784373
+ro.boottime.ttyd=1764812394
+ro.boottime.vendor.qseecomd=1691324373
+ro.boottime.vendor.keymaster-4-1=1799902342
+ro.boottime.charger=1697171509
+ro.boottime.ueventd=1460237707
+ro.boottime.recovery=1698032707
+ro.boottime.keystore2=1693602498
+ro.boottime.microhttpd=1763479946
+ro.boottime.keymint-qti=1788965623
+ro.boottime.boot-hal-1-2=1789759217
+ro.boottime.gatekeeper-1-0=1790529894
+ro.boottime.servicemanager=1586730363
+ro.boottime.twrp-check-thp=5094883070
+ro.boottime.hwservicemanager=1692179425
+ro.boottime.vndservicemanager=1692884113
+ro.boottime.twrp-vibrator-alias=5093903122
+ro.boottime.twrp-vibrator-feature=5092355257
+ro.boottime.twrp-wait-for-battery=5097691612
+ro.boottime.init.fsck.data=147
+ro.boottime.init.mount.data=78
+ro.product.bootimage.name=gsi_arm64
+ro.product.bootimage.brand=Android
+ro.product.bootimage.model=GSI on ARM64
+ro.product.bootimage.device=marble
+ro.product.bootimage.manufacturer=unknown
+ro.bootimage.build.id=SGR1.250504.001.A7
+ro.bootimage.build.date=Mon Oct 27 03:08:20 UTC 2025
+ro.bootimage.build.date.utc=0
+ro.bootimage.build.tags=release-keys
+ro.bootimage.build.type=user
+ro.bootimage.build.version.sdk=31
+ro.bootimage.build.version.release=12
+ro.bootimage.build.version.incremental=14334501
+ro.bootimage.build.version.release_or_codename=12
+ro.bootimage.build.fingerprint=Android/gsi_arm64/generic_arm64:12/SGR1.250504.001.A7/14334501:user/release-keys
+ro.odm.build.date=Wed Oct 28 21:16:58 CST 2026
+ro.odm.build.date.utc=0
+ro.odm.build.version.incremental=eng.twrpbu
+ro.odm.build.fingerprint=Xiaomi/twrp_taro_wifi/taro:99.87.36/BP2A.250605.031.A2/eng.twrpbu:eng/test-keys
+ro.product.odm.name=twrp_taro_wifi
+ro.product.odm.brand=Xiaomi
+ro.product.odm.model=taro (Wi-Fi experimental)
+ro.product.odm.device=marble
+ro.product.odm.manufacturer=Xiaomi
+ro.adb.secure=0
+ro.build.id=BP2A.250605.031.A2
+ro.build.date=Wed Oct 28 21:16:58 CST 2026
+ro.build.date.utc=0
+ro.build.host=LingQiqi
+ro.build.tags=test-keys
+ro.build.type=eng
+ro.build.user=twrpbuilder
+ro.build.flavor=twrp_taro_wifi-eng
+ro.build.display.id=twrp_taro_wifi-eng 99.87.36 BP2A.250605.031.A2 eng.twrpbu test-keys
+ro.build.product=marble
+ro.build.version.sdk=36
+ro.build.version.base_os=
+ro.build.version.release=99.87.36
+ro.build.version.codename=REL
+ro.build.version.incremental=eng.twrpbu
+ro.build.version.preview_sdk=0
+ro.build.version.all_codenames=REL
+ro.build.version.security_patch=2099-12-31
+ro.build.version.release_or_codename=99.87.36
+ro.build.version.preview_sdk_fingerprint=REL
+ro.build.version.min_supported_target_sdk=28
+ro.build.description=twrp_taro_wifi-eng 99.87.36 BP2A.250605.031.A2 eng.twrpbu test-keys
+ro.build.characteristics=default
+ro.build.backported_fixes.alias_bitset.long_list=18
+ro.force.debuggable=0
+ro.llndk.api_level=202504
+ro.system.build.id=BP2A.250605.031.A2
+ro.system.build.date=Wed Oct 28 21:16:58 CST 2026
+ro.system.build.date.utc=0
+ro.system.build.tags=test-keys
+ro.system.build.type=eng
+ro.system.build.version.sdk=36
+ro.system.build.version.release=99.87.36
+ro.system.build.version.incremental=eng.twrpbu
+ro.system.build.version.release_or_codename=99.87.36
+ro.system.build.fingerprint=Xiaomi/twrp_taro_wifi/taro:99.87.36/BP2A.250605.031.A2/eng.twrpbu:eng/test-keys
+ro.treble.enabled=true
+ro.product.cpu.abi=arm64-v8a
+ro.product.cpu.abilist=arm64-v8a
+ro.product.cpu.pagesize.max=4096
+ro.product.cpu.abilist32=
+ro.product.cpu.abilist64=arm64-v8a
+ro.product.name=twrp_taro_wifi
+ro.product.brand=Redmi
+ro.product.build.id=BP2A.250605.031.A2
+ro.product.build.date=Wed Oct 28 21:16:58 CST 2026
+ro.product.build.date.utc=0
+ro.product.build.tags=test-keys
+ro.product.build.type=eng
+ro.product.build.version.sdk=36
+ro.product.build.version.release=99.87.36
+ro.product.build.version.incremental=eng.twrpbu
+ro.product.build.version.release_or_codename=99.87.36
+ro.product.build.fingerprint=Xiaomi/twrp_taro_wifi/taro:99.87.36/BP2A.250605.031.A2/eng.twrpbu:eng/test-keys
+ro.product.model=Redmi Note 12 Turbo
+ro.product.device=marble
+ro.product.system.name=twrp_taro_wifi
+ro.product.system.brand=Xiaomi
+ro.product.system.model=taro (Wi-Fi experimental)
+ro.product.system.device=marble
+ro.product.system.manufacturer=Xiaomi
+ro.product.product.name=twrp_taro_wifi
+ro.product.product.brand=Xiaomi
+ro.product.product.model=taro (Wi-Fi experimental)
+ro.product.product.device=marble
+ro.product.product.manufacturer=Xiaomi
+ro.product.system_ext.name=twrp_taro_wifi
+ro.product.system_ext.brand=Xiaomi
+ro.product.system_ext.model=taro (Wi-Fi experimental)
+ro.product.system_ext.device=marble
+ro.product.system_ext.manufacturer=Xiaomi
+ro.product.manufacturer=Xiaomi
+ro.system_ext.build.id=BP2A.250605.031.A2
+ro.system_ext.build.date=Wed Oct 28 21:16:58 CST 2026
+ro.system_ext.build.date.utc=0
+ro.system_ext.build.tags=test-keys
+ro.system_ext.build.type=eng
+ro.system_ext.build.version.sdk=36
+ro.system_ext.build.version.release=99.87.36
+ro.system_ext.build.version.incremental=eng.twrpbu
+ro.system_ext.build.version.release_or_codename=99.87.36
+ro.system_ext.build.fingerprint=Xiaomi/twrp_taro_wifi/taro:99.87.36/BP2A.250605.031.A2/eng.twrpbu:eng/test-keys
+ro.actionable_compatible_property.enabled=true
+ro.board.api_level=202504
+ro.board.api_frozen=true
+ro.board.first_api_level=33
+ro.vendor.build.date=Mon Oct 26 18:12:55 CST 2026
+ro.vendor.build.date.utc=0
+ro.vendor.product.cpu.abilist=arm64-v8a
+ro.vendor.product.cpu.abilist32=
+ro.vendor.product.cpu.abilist64=arm64-v8a
+ro.vendor.api_level=33
+ro.product.board=ukee
+ro.product.vendor.name=twrp_taro_wifi
+ro.product.vendor.brand=Xiaomi
+ro.product.vendor.model=taro (Wi-Fi experimental)
+ro.product.vendor.device=marble
+ro.product.vendor.manufacturer=Xiaomi
+ro.product.first_api_level=33
+ro.charger.enable_suspend=1
+ro.cold_boot_done=true
+ro.bionic.arch=arm64
+ro.bionic.2nd_arch=
+ro.bionic.cpu_variant=generic
+ro.bionic.2nd_cpu_variant=
+ro.dalvik.vm.native.bridge=0
+ro.dalvik.vm.enable_uffd_gc=true
+ro.zygote=zygote64
+dalvik.vm.isa.arm64.variant=generic
+dalvik.vm.isa.arm64.features=default
+dalvik.vm.dexopt.secondary=true
+dalvik.vm.dexopt.thermal-cutoff=2
+dalvik.vm.usejit=true
+dalvik.vm.madvise.odexfile.size=104857600
+dalvik.vm.madvise.vdexfile.size=104857600
+dalvik.vm.lockprof.threshold=500
+dalvik.vm.dex2oat64.enabled=true
+dalvik.vm.dex2oat-Xms=64m
+dalvik.vm.dex2oat-Xmx=512m
+dalvik.vm.minidebuginfo=true
+dalvik.vm.useartservice=true
+dalvik.vm.appimageformat=lz4
+dalvik.vm.enable_pr_dexopt=true
+dalvik.vm.disable-odrefresh=true
+dalvik.vm.image-dex2oat-Xms=64m
+dalvik.vm.image-dex2oat-Xmx=64m
+dalvik.vm.usap_pool_enabled=false
+dalvik.vm.usap_pool_size_max=3
+dalvik.vm.usap_pool_size_min=1
+dalvik.vm.dex2oat-minidebuginfo=true
+dalvik.vm.usap_refill_threshold=1
+dalvik.vm.usap_pool_refill_delay_ms=3000
+dalvik.vm.disable-art-service-dexopt=true
+dalvik.vm.dex2oat-max-image-block-size=524288
+dalvik.vm.dex2oat-resolve-startup-strings=true
+persist.sys.dalvik.vm.lib.2=libart.so
+debug.atrace.tags.enableflags=0
+ro.product.debugfs_restrictions.enabled=true
+ro.twrp.boot=1
+ro.twrp.version=3.7.1_16-Redmi_Note_12_Turbo-by-qiqi
+ro.twrp.fastbootd=0
+ro.twrp.device_version=Redmi_Note_12_Turbo-by-qiqi
+ro.wifi.channels=
+ro.allow.mock.location=1
+ro.build.selinux=1
+ro.build.version.sdk_full=36.0
+ro.build.version.known_codenames=Base,Base11,Cupcake,Donut,Eclair,Eclair01,EclairMr1,Froyo,Gingerbread,GingerbreadMr1,Honeycomb,HoneycombMr1,HoneycombMr2,IceCreamSandwich,IceCreamSandwichMr1,JellyBean,JellyBeanMr1,JellyBeanMr2,Kitkat,KitkatWatch,Lollipop,LollipopMr1,M,N,NMr1,O,OMr1,P,Q,R,S,Sv2,Tiramisu,UpsideDownCake,VanillaIceCream,Baklava
+ro.build.version.release_or_preview_display=16
+ro.kernel.android.checkjni=1
+ro.kernel.version=5.10
+ro.system.build.version.sdk_full=36.0
+ro.system.product.cpu.abilist=arm64-v8a
+ro.system.product.cpu.abilist32=
+ro.system.product.cpu.abilist64=arm64-v8a
+ro.dynamic.full_size=9663676416
+ro.product.build.version.sdk_full=36.0
+ro.appsearch.feature.enable_isolated_storage=
+ro.system_ext.build.version.sdk_full=36.0
+ro.postinstall.fstab.prefix=/system
+fbe.contents=aes-256-xts
+fbe.filenames=aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0
+init.svc_debug.no_fatal.zygote=true
+twrp.all.users.decrypted=false
+twrp.drm.fast_mode=true
+twrp.user.0.decrypt=0
+twrp.super.symlinks_created=true
+twrp.device.runtime.ready=true
+twrp.haptics.kind=xiaomi
+twrp.modules.loaded=true
+twrp.storage.ready=1
+twrp.crash_counter=0
+fstab.additional=1
+metadata.contents=aes-256-xts
+metadata.filenames=wrappedkey_v0
+keymaster_ver=4.x
+ro.product.build.16k_page.enabled=false
+ro.apex.updatable=true
+ro.boot.product.hardware.sku=marble
+ro.boot.slot_suffix=_a
+ro.boot.fstab_suffix=default
+ro.boot.dynamic_partitions=true
+ro.hwui.use_vulkan=
+ro.board.platform=ukee
+ro.build.ab_update=true
+ro.hardware.bootctrl=qti
+pm.dexopt.ab-ota=speed-profile
+pm.dexopt.shared=speed
+pm.dexopt.cmdline=verify
+pm.dexopt.install=speed-profile
+pm.dexopt.inactive=verify
+pm.dexopt.bg-dexopt=speed-profile
+pm.dexopt.post-boot=verify
+pm.dexopt.first-boot=verify
+pm.dexopt.install-bulk=speed-profile
+pm.dexopt.install-fast=skip
+pm.dexopt.boot-after-ota=verify
+pm.dexopt.install-bulk-secondary=verify
+pm.dexopt.install-bulk-downgraded=verify
+pm.dexopt.boot-after-mainline-update=verify
+pm.dexopt.install-bulk-secondary-downgraded=verify
+sys.usb.ffs.ready=1
+ro.build.fingerprint=Xiaomi/twrp_taro_wifi/taro:99.87.36/BP2A.250605.031.A2/eng.twrpbu:eng/test-keys
+ro.gsid.image_running=0
+gsid.image_installed=0
+hwservicemanager.ready=true
+init.svc.logd=running
+init.svc.ttyd=running
+init.svc.charger=running
+init.svc.ueventd=running
+init.svc.recovery=running
+init.svc.keystore2=running
+init.svc.microhttpd=running
+init.svc.keymint-qti=running
+init.svc.boot-hal-1-2=running
+init.svc.gatekeeper-1-0=running
+init.svc.servicemanager=running
+init.svc.twrp-check-thp=running
+init.svc.hwservicemanager=running
+init.svc.vndservicemanager=running
+init.svc.twrp-vibrator-alias=running
+init.svc.twrp-vibrator-feature=running
+init.svc.twrp-wait-for-battery=running
+init.svc.adbd=running
+init.svc_debug_pid.adbd=1608
+init.svc_debug_pid.logd=518
+init.svc_debug_pid.ttyd=600
+init.svc_debug_pid.vendor.qseecomd=562
+init.svc_debug_pid.vendor.keymaster-4-1=605
+init.svc_debug_pid.charger=566
+init.svc_debug_pid.ueventd=507
+init.svc_debug_pid.recovery=567
+init.svc_debug_pid.keystore2=565
+init.svc_debug_pid.microhttpd=599
+init.svc_debug_pid.keymint-qti=602
+init.svc_debug_pid.boot-hal-1-2=603
+init.svc_debug_pid.gatekeeper-1-0=604
+init.svc_debug_pid.servicemanager=517
+init.svc_debug_pid.twrp-check-thp=1537
+init.svc_debug_pid.hwservicemanager=563
+init.svc_debug_pid.vndservicemanager=564
+init.svc_debug_pid.twrp-vibrator-alias=1536
+init.svc_debug_pid.twrp-vibrator-feature=1535
+init.svc_debug_pid.twrp-wait-for-battery=1538
+keystore.crash_count=0
+ro.logd.kernel=true
+logd.ready=true
+ro.vendor.build.ab_ota_partitions=boot,dtbo,init_boot,recovery,super,vbmeta,vbmeta_system,vendor_boot,vendor_dlkm
+ro.product.ab_ota_partitions=boot,dtbo,init_boot,recovery,super,vbmeta,vbmeta_system,vendor_boot,vendor_dlkm
+ro.cp_system_other_odex=1
+ro.product.page_size=4096
+persist.debug.dalvik.vm.core_platform_api_policy=just-warn
+persist.debug.perfetto.persistent_sysui_tracing_for_bugreport=1
+ro.property_service.version=2
+ro.minui.pixel_format=RGBX_8888
+ro.minui.overscan_percent=0
+ro.recovery.usb.adb.pid=D001
+ro.recovery.usb.vid=18D1
+ro.recovery.usb.fastboot.pid=4EE0
+ro.boot.serialno=<DEVICE_SERIAL_1>
+ro.serialno=<DEVICE_SERIAL_1>
+servicemanager.ready=true
+service.adb.root=1
+external_storage.projid.enabled=1
+external_storage.casefold.enabled=1
+external_storage.sdcardfs.enabled=0
+ro.surface_flinger.game_default_frame_rate_override=60
+dev.mnt.blk.mnt.vendor.persist=sdf7
+dev.mnt.blk.odm=
+dev.mnt.blk.data=sda33
+dev.mnt.blk.data.user.0=sda33
+dev.mnt.blk.cache=sda30
+dev.mnt.blk.vendor=
+dev.mnt.blk.persist=sdf7
+dev.mnt.blk.product=
+dev.mnt.blk.firmware=sde7
+dev.mnt.blk.metadata=sda17
+dev.mnt.blk.system_ext=
+dev.mnt.blk.system_root=
+dev.mnt.blk.vendor_dlkm=
+dev.mnt.dev.mnt.vendor.persist=sdf7
+dev.mnt.dev.odm=
+dev.mnt.dev.data=dm-7
+dev.mnt.dev.data.user.0=dm-7
+dev.mnt.dev.cache=sda30
+dev.mnt.dev.vendor=
+dev.mnt.dev.persist=sdf7
+dev.mnt.dev.product=
+dev.mnt.dev.firmware=sde7
+dev.mnt.dev.metadata=sda17
+dev.mnt.dev.system_ext=
+dev.mnt.dev.system_root=
+dev.mnt.dev.vendor_dlkm=
+dev.mnt.rootdisk.mnt.vendor.persist=sdf
+dev.mnt.rootdisk.odm=
+dev.mnt.rootdisk.data=sda
+dev.mnt.rootdisk.data.user.0=sda
+dev.mnt.rootdisk.cache=sda
+dev.mnt.rootdisk.vendor=
+dev.mnt.rootdisk.persist=sdf
+dev.mnt.rootdisk.product=
+dev.mnt.rootdisk.firmware=sde
+dev.mnt.rootdisk.metadata=sda
+dev.mnt.rootdisk.system_ext=
+dev.mnt.rootdisk.system_root=
+dev.mnt.rootdisk.vendor_dlkm=
+net.bt.name=Android
+persist.sys.usb.config=adb
+persist.sys.fuse.passthrough.enable=true
+persist.sys.disable_rescue=true
+persist.sys.timezone=CST6CDT,M3.2.0,M11.1.0
+persist.traced.enable=1
+sys.usb.mtp.batchcancel=1
+sys.usb.mtp.device_type=3
+sys.usb.state=adb
+sys.usb.config=adb
+sys.usb.configfs=1
+sys.usb.controller=a600000.dwc3
+ro.secure=0
+ro.debuggable=1
+ro.odm.build.id=BP2A.250605.031.A2
+ro.odm.build.tags=test-keys
+ro.odm.build.type=eng
+ro.odm.build.version.sdk=36
+ro.odm.build.version.release=99.87.36
+ro.odm.build.version.sdk_full=36.0
+ro.odm.build.version.release_or_codename=99.87.36
+ro.odm.product.cpu.abilist=arm64-v8a
+ro.odm.product.cpu.abilist32=
+ro.odm.product.cpu.abilist64=arm64-v8a
+ro.vendor.product.device=marble
+init.svc.vendor.qseecomd=running
+init.svc.vendor.keymaster-4-1=running
+vendor.sys.listeners.registered=true
+vendor.usb.configfs=1
+vendor.usb.rps_mask=0
+vendor.usb.use_ffs_mtp=1
+vendor.gatekeeper.disable_spu=true
+vendor.gatekeeper.is_security_level_spu=0
+ro.vendor.build.security_patch=2099-12-31
+ro.virtual_ab.enabled=true
+ro.virtual_ab.io_uring.enabled=true
+ro.virtual_ab.userspace.snapshots.enabled=true
+ro.virtual_ab.compression.xor.enabled=true
+ro.virtual_ab.compression.enabled=true
+ro.virtual_ab.batch_writes=true
+ro.crypto.metadata.enabled=true
+ro.crypto.fs_crypto_blkdev=/dev/block/mapper/userdata
+ro.crypto.type=file
+ro.crypto.state=encrypted
+
+stopping keystore2 to sync '/data/misc/keystore/persistent.sqlite'
+I:Is encrypted, do decrypt page first
+I:battery_wait: ready after 32 attempts
+I:firmware_cleanup: unmounted after 0 retries
+I:operation_start: 'Decrypt'
+尝试为用户 0 解密 FBE…
+Attempting to decrypt user
+Handle is 'c29756b0a9b98e1e'
+Credential type: PIN
+Using synthetic password method
+Attempting to unlock the user's LSKF-based SP protector
+Get_Weaver_Data
+trying to read weaver_file data with leading 0
+Failed to read '/data/system_de/0/spblob/c29756b0a9b98e1e.weaver'
+Get_Weaver_Data: No weaver file found for c29756b0a9b98e1e
+using secdis to decrypt spblob
+Gatekeeper status -> 0
+GateKeeper status ok
+Attempting to unwrap synthetic password blob
+spblob v2 / v3
+Attempting to unlock user storage
+Attempting to prepare user storage
+SELinux: Skipping restorecon on directory(/data/system_ce/0/backup)
+SELinux: Skipping restorecon on directory(/data/system_ce/0/backup_stage)
+SELinux: Skipping restorecon on directory(/data/system_ce/0/usagestats)
+SELinux: Skipping restorecon on directory(/data/system_ce/0/fingerprint)
+SELinux: Skipping restorecon on directory(/data/system_ce/0/recent_images)
+SELinux: Skipping restorecon on directory(/data/system_ce/0/shortcut_service)
+SELinux: Skipping restorecon on directory(/data/system_ce/0/people)
+SELinux: Skipping restorecon on directory(/data/system_ce/0/healthconnect)
+SELinux: Skipping restorecon on directory(/data/system_ce/0/recent_tasks)
+SELinux: Skipping restorecon on directory(/data/system_ce/0/qs_snapshots)
+SELinux: Skipping restorecon on directory(/data/system_ce/0/snapshots)
+SELinux: Skipping restorecon on directory(/data/system_ce/0/pre_starting_bitmap)
+SELinux: Skipping restorecon on directory(/data/system_ce/0/pre_starting_color)
+SELinux: Skipping restorecon on directory(/data/system_ce/0/activity_snapshots)
+SELinux: Skipping restorecon on directory(/data/system_ce/0/package_configs)
+SELinux: Skipping restorecon on directory(/data/system_ce/0/sla)
+SELinux: Skipping restorecon on directory(/data/vendor_ce/0/facedata)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/sdksandbox)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/vold)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/storaged)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/rollback)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexrollback)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.adbd)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.adservices)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.apex.cts.shim)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.appsearch)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.art)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.art.compatible)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.btservices)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.cellbroadcast)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.compos)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.configinfrastructure)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.conscrypt)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.devicelock)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.extservices)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.healthfitness)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.i18n)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.ipsec)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.media)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.media.swcodec)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.mediaprovider)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.neuralnetworks)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.nfcservices)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.ondevicepersonalization)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.os.statsd)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.permission)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.profiling)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.resolv)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.rkpd)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.runtime)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.scheduling)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.sdkext)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.tethering)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.tzdata)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.uwb)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.virt)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.vndk.v30)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.vndk.v31)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.vndk.v32)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/com.android.vndk.v33)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/ce76af59-59e9-411d-aca0-93d32701823b)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/apexdata/72c8d231-614c-4f04-9be9-87e27bc4dcac)
+SELinux: Skipping restorecon on directory(/data/misc_ce/0/checkin)
+SELinux: Loaded file context from:
+		/plat_file_contexts
+		/system_ext_file_contexts
+		/product_file_contexts
+		/vendor_file_contexts
+		/odm_file_contexts
+User 0 Decrypted Successfully!
+Free_Return
+用户 0 解密成功
+I:All found users are decrypted.
+Data 分区已成功解密
+I:Backup folder set to '/data/media/0/TWRP/BACKUPS/<DEVICE_SERIAL_1>'
+I:New storage path after decryption: /data/media/0
+正在更新分区详情…
+I:Deferring the data backup size to a background walk.
+…完成
+/data | /dev/block/mapper/userdata | Size: 400 GB Used: 167 GB Free: 233 GB Backup Size: 167 GB
+   Flags: Can_Be_Mounted Can_Be_Wiped Can_Be_Backed_Up Wipe_During_Factory_Reset Wipe_Available_in_GUI IsPresent Can_Be_Encrypted Is_Encrypted Is_Decrypted Has_Data_Media Can_Encrypt_Backup Use_Userdata_Encryption Is_Storage Is_Settings_Storage 
+   Symlink_Path: /data/media/0
+   Symlink_Mount_Point: /sdcard
+   Primary_Block_Device: /dev/block/sda33
+   Decrypted_Block_Device: /dev/block/mapper/userdata
+   Display_Name: Data
+   Storage_Name: Internal Storage
+   Backup_Path: /data
+   Backup_Name: data
+   Backup_Display_Name: Data
+   Storage_Path: /data/media/0
+   Current_File_System: f2fs
+   Fstab_File_System: f2fs
+   Backup_Method: files
+   Mount_Flags: 1030, Mount_Options: discard,reserve_root=32768,resgid=1065,fsync_mode=nobarrier,inlinecrypt,gc_merge,compress_mode=user,compress_cache,age_extent_cache,atgc
+   MTP_Storage_ID: 65538
+   Metadata Key Directory: /metadata/vold/metadata_encryption
+
+I:One custom recovery folder found.
+I:Backup folder set to '/data/media/0/QwenDownloads/BACKUPS/<DEVICE_SERIAL_1>'
+tw_get_context got selinux context: u:object_r:media_rw_data_file:s0, file: /data/media/0
+I:Got default contexts and file mode for storage files.
+I:operation_end - status=0
+I:SELinux contexts loaded from /file_contexts
+完整 SELinux 支持。
+
+
+Partition Logs:
+/system_root | /dev/block/dm-3 | Size: 928 MB Used: 928 MB Free: 0 B Backup Size: 928 MB
+   Flags: Can_Be_Mounted IsPresent SlotSelect Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-3
+   Display_Name: System
+   Storage_Name: System
+   Backup_Path: /system_root
+   Backup_Name: system
+   Backup_Display_Name: System
+   Storage_Path: /system_root
+   Current_File_System: erofs
+   Fstab_File_System: ext4
+   Backup_Method: files
+
+/system_ext | /dev/block/dm-4 | Size: 884 MB Used: 884 MB Free: 0 B Backup Size: 884 MB
+   Flags: Can_Be_Mounted IsPresent SlotSelect Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-4
+   Display_Name: System_EXT
+   Storage_Name: System_EXT
+   Backup_Path: /system_ext
+   Backup_Name: System_EXT
+   Backup_Display_Name: System_EXT
+   Storage_Path: /system_ext
+   Current_File_System: erofs
+   Fstab_File_System: ext4
+   Backup_Method: files
+
+/product | /dev/block/dm-2 | Size: 3.49 GB Used: 3.49 GB Free: 0 B Backup Size: 3.49 GB
+   Flags: Can_Be_Mounted IsPresent SlotSelect Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-2
+   Display_Name: Product
+   Storage_Name: Product
+   Backup_Path: /product
+   Backup_Name: Product
+   Backup_Display_Name: Product
+   Storage_Path: /product
+   Current_File_System: erofs
+   Fstab_File_System: ext4
+   Backup_Method: files
+   Mount_Flags: 0, Mount_Options: barrier=1,discard
+
+/vendor | /dev/block/dm-5 | Size: 1.51 GB Used: 1.51 GB Free: 0 B Backup Size: 1.51 GB
+   Flags: Can_Be_Mounted IsPresent SlotSelect Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-5
+   Display_Name: Vendor
+   Storage_Name: Vendor
+   Backup_Path: /vendor
+   Backup_Name: vendor
+   Backup_Display_Name: Vendor
+   Storage_Path: /vendor
+   Current_File_System: erofs
+   Fstab_File_System: ext4
+   Backup_Method: files
+
+/vendor_dlkm | /dev/block/dm-6 | Size: 27.6 MB Used: 20.3 MB Free: 0 B Backup Size: 20.3 MB
+   Flags: Can_Be_Mounted IsPresent SlotSelect Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-6
+   Display_Name: Vendor DLKM
+   Storage_Name: Vendor DLKM
+   Backup_Path: /vendor_dlkm
+   Backup_Name: vendor_dlkm
+   Backup_Display_Name: Vendor DLKM
+   Storage_Path: /vendor_dlkm
+   Current_File_System: erofs
+   Fstab_File_System: ext4
+   Backup_Method: files
+
+/odm | /dev/block/dm-1 | Size: 21.8 MB Used: 21.8 MB Free: 0 B Backup Size: 21.8 MB
+   Flags: Can_Be_Mounted IsPresent SlotSelect Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-1
+   Display_Name: ODM
+   Storage_Name: ODM
+   Backup_Path: /odm
+   Backup_Name: ODM
+   Backup_Display_Name: ODM
+   Storage_Path: /odm
+   Current_File_System: erofs
+   Fstab_File_System: ext4
+   Backup_Method: files
+
+/mi_ext | /dev/block/dm-0 | Size: 50.1 MB Used: 50.1 MB Free: 0 B Backup Size: 50.1 MB
+   Flags: Can_Be_Mounted IsPresent SlotSelect Mount_Read_Only Is_Super 
+   Primary_Block_Device: /dev/block/dm-0
+   Display_Name: mi_ext
+   Storage_Name: mi_ext
+   Backup_Path: /mi_ext
+   Backup_Name: mi_ext
+   Backup_Display_Name: mi_ext
+   Storage_Path: /mi_ext
+   Current_File_System: erofs
+   Fstab_File_System: ext4
+   Backup_Method: files
+   Mount_Flags: 0, Mount_Options: barrier=1,discard
+
+/cache | /dev/block/sda30 | Size: 128 MB Used: 260 KB Free: 128 MB Backup Size: 260 KB
+   Flags: Can_Be_Mounted Can_Be_Wiped Wipe_During_Factory_Reset Wipe_Available_in_GUI IsPresent 
+   Primary_Block_Device: /dev/block/sda30
+   Display_Name: Cache
+   Storage_Name: Cache
+   Backup_Path: /cache
+   Backup_Name: cache
+   Backup_Display_Name: Cache
+   Storage_Path: /cache
+   Current_File_System: ext4
+   Fstab_File_System: ext4
+   Backup_Method: files
+   Mount_Flags: 1030, Mount_Options: barrier=1
+
+/misc | /dev/block/sda11 | Size: 4.00 MB
+   Flags: IsPresent 
+   Primary_Block_Device: /dev/block/sda11
+   Display_Name: misc
+   Storage_Name: misc
+   Backup_Path: /misc
+   Backup_Name: misc
+   Backup_Display_Name: misc
+   Storage_Path: /misc
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/persist | /dev/block/sdf7 | Size: 27.0 MB Used: 2.68 MB Free: 24.3 MB Backup Size: 2.68 MB
+   Flags: Can_Be_Mounted Can_Be_Wiped IsPresent 
+   Primary_Block_Device: /dev/block/sdf7
+   Display_Name: Persist
+   Storage_Name: persist
+   Backup_Path: /persist
+   Backup_Name: persist
+   Backup_Display_Name: persist
+   Storage_Path: /persist
+   Current_File_System: ext4
+   Fstab_File_System: ext4
+   Backup_Method: files
+   Mount_Flags: 1030, Mount_Options: barrier=1
+
+/usbotg |  | Size: 0 B Used: 0 B Free: 0 B Backup Size: 0 B
+   Flags: Can_Be_Mounted Can_Be_Wiped Wipe_Available_in_GUI Removable Is_Storage 
+   Display_Name: usbotg
+   Storage_Name: usbotg
+   Backup_Path: /usbotg
+   Backup_Name: usbotg
+   Backup_Display_Name: usbotg
+   Storage_Path: /usbotg
+   Current_File_System: auto
+   Fstab_File_System: auto
+   Backup_Method: files
+   Mount_Flags: 6, Mount_Options: 
+   MTP_Storage_ID: 65537
+
+/bluetooth | /dev/block/bootdevice/by-name/bluetooth_a | Size: 4.00 MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img SlotSelect 
+   Primary_Block_Device: /dev/block/bootdevice/by-name/bluetooth
+   Display_Name: Bluetooth
+   Storage_Name: Bluetooth
+   Backup_Path: /bluetooth
+   Backup_Name: bluetooth
+   Backup_Display_Name: Bluetooth
+   Storage_Path: /bluetooth
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/boot | /dev/block/bootdevice/by-name/boot_a | Size: 192 MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img SlotSelect 
+   Primary_Block_Device: /dev/block/bootdevice/by-name/boot
+   Display_Name: Boot
+   Storage_Name: boot
+   Backup_Path: /boot
+   Backup_Name: boot
+   Backup_Display_Name: Boot
+   Storage_Path: /boot
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/dsp | /dev/block/bootdevice/by-name/dsp_a | Size: 64.0 MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img SlotSelect 
+   Primary_Block_Device: /dev/block/bootdevice/by-name/dsp
+   Display_Name: DSP
+   Storage_Name: DSP
+   Backup_Path: /dsp
+   Backup_Name: dsp
+   Backup_Display_Name: DSP
+   Storage_Path: /dsp
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/dtbo | /dev/block/bootdevice/by-name/dtbo_a | Size: 24.0 MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img SlotSelect 
+   Primary_Block_Device: /dev/block/bootdevice/by-name/dtbo
+   Display_Name: DTBO
+   Storage_Name: DTBO
+   Backup_Path: /dtbo
+   Backup_Name: dtbo
+   Backup_Display_Name: DTBO
+   Storage_Path: /dtbo
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/efs1 | /dev/block/sdf3 | Size: 8.00 MB
+   Flags: Can_Be_Backed_Up Has_SubPartition IsPresent 
+   Primary_Block_Device: /dev/block/sdf3
+   Display_Name: EFS
+   Storage_Name: EFS
+   Backup_Path: /efs1
+   Backup_Name: efs1
+   Backup_Display_Name: EFS
+   Storage_Path: /efs1
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/efs2 | /dev/block/sdf4 | Size: 8.00 MB
+   Flags: Can_Be_Backed_Up Is_SubPartition IsPresent 
+   SubPartition_Of: /efs1
+   Primary_Block_Device: /dev/block/sdf4
+   Display_Name: efs2
+   Storage_Name: efs2
+   Backup_Path: /efs2
+   Backup_Name: efs2
+   Backup_Display_Name: efs2
+   Storage_Path: /efs2
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/efsc | /dev/block/sdf6 | Size: 1.00 MB
+   Flags: Can_Be_Backed_Up Is_SubPartition IsPresent 
+   SubPartition_Of: /efs1
+   Primary_Block_Device: /dev/block/sdf6
+   Display_Name: efsc
+   Storage_Name: efsc
+   Backup_Path: /efsc
+   Backup_Name: efsc
+   Backup_Display_Name: efsc
+   Storage_Path: /efsc
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/efsg | /dev/block/sdf5 | Size: 8.00 MB
+   Flags: Can_Be_Backed_Up Is_SubPartition IsPresent 
+   SubPartition_Of: /efs1
+   Primary_Block_Device: /dev/block/sdf5
+   Display_Name: efsg
+   Storage_Name: efsg
+   Backup_Path: /efsg
+   Backup_Name: efsg
+   Backup_Display_Name: efsg
+   Storage_Path: /efsg
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/firmware | /dev/block/bootdevice/by-name/modem_a | Size: 380 MB Used: 262 MB Free: 117 MB Backup Size: 262 MB
+   Flags: Can_Be_Mounted Can_Be_Wiped IsPresent Mount_To_Decrypt SlotSelect Mount_Read_Only 
+   Primary_Block_Device: /dev/block/bootdevice/by-name/modem
+   Display_Name: Firmware
+   Storage_Name: Firmware
+   Backup_Path: /firmware
+   Backup_Name: firmware
+   Backup_Display_Name: Firmware
+   Storage_Path: /firmware
+   Current_File_System: vfat
+   Fstab_File_System: vfat
+   Backup_Method: files
+   Mount_Flags: 0, Mount_Options: shortname=lower,uid=1000,gid=1000,dmask=227,fmask=337,context=u:object_r:firmware_file:s0
+
+/frp | /dev/block/sda9 | Size: 512 KB
+   Flags: Can_Be_Wiped Wipe_Available_in_GUI IsPresent 
+   Primary_Block_Device: /dev/block/sda9
+   Display_Name: FRP
+   Storage_Name: FRP
+   Backup_Path: /frp
+   Backup_Name: frp
+   Backup_Display_Name: FRP
+   Storage_Path: /frp
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/modem | /dev/block/bootdevice/by-name/modem_a | Size: 380 MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img SlotSelect 
+   Primary_Block_Device: /dev/block/bootdevice/by-name/modem
+   Display_Name: Modem
+   Storage_Name: Modem
+   Backup_Path: /modem
+   Backup_Name: modem
+   Backup_Display_Name: Modem
+   Storage_Path: /modem
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/persist_image | /dev/block/sdf7 | Size: 38.0 MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Primary_Block_Device: /dev/block/sdf7
+   Display_Name: Persist
+   Storage_Name: Persist
+   Backup_Path: /persist_image
+   Backup_Name: persist_image
+   Backup_Display_Name: Persist
+   Storage_Path: /persist_image
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/recovery | /dev/block/bootdevice/by-name/recovery_a | Size: 100 MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img SlotSelect 
+   Primary_Block_Device: /dev/block/bootdevice/by-name/recovery
+   Display_Name: Recovery
+   Storage_Name: recovery
+   Backup_Path: /recovery
+   Backup_Name: recovery
+   Backup_Display_Name: Recovery
+   Storage_Path: /recovery
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/system_image | /dev/block/mapper/system_a | Size: 928 MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img SlotSelect 
+   Primary_Block_Device: /dev/block/mapper/system
+   Display_Name: System Image
+   Storage_Name: system_image
+   Backup_Path: /system_image
+   Backup_Name: system_image
+   Backup_Display_Name: System Image
+   Storage_Path: /system_image
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/vbmeta | /dev/block/bootdevice/by-name/vbmeta_a | Size: 128 KB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img SlotSelect 
+   Primary_Block_Device: /dev/block/bootdevice/by-name/vbmeta
+   Display_Name: VBMeta
+   Storage_Name: VBMeta
+   Backup_Path: /vbmeta
+   Backup_Name: vbmeta
+   Backup_Display_Name: VBMeta
+   Storage_Path: /vbmeta
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/vbmeta_system | /dev/block/bootdevice/by-name/vbmeta_system_a | Size: 128 KB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img SlotSelect 
+   Primary_Block_Device: /dev/block/bootdevice/by-name/vbmeta_system
+   Display_Name: VBMeta System
+   Storage_Name: VBMeta System
+   Backup_Path: /vbmeta_system
+   Backup_Name: vbmeta_system
+   Backup_Display_Name: VBMeta System
+   Storage_Path: /vbmeta_system
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/vendor_boot | /dev/block/bootdevice/by-name/vendor_boot_a | Size: 96.0 MB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img SlotSelect 
+   Primary_Block_Device: /dev/block/bootdevice/by-name/vendor_boot
+   Display_Name: Vendor Boot
+   Storage_Name: Vendor Boot
+   Backup_Path: /vendor_boot
+   Backup_Name: vendor_boot
+   Backup_Display_Name: Vendor Boot
+   Storage_Path: /vendor_boot
+   Current_File_System: emmc
+   Fstab_File_System: emmc
+   Backup_Method: dd
+
+/metadata | /dev/block/sda17 | Size: 52.0 MB Used: 3.88 MB Free: 48.1 MB Backup Size: 3.88 MB
+   Flags: Can_Be_Mounted Can_Be_Wiped Wipe_Available_in_GUI IsPresent 
+   Primary_Block_Device: /dev/block/sda17
+   Display_Name: Metadata
+   Storage_Name: Metadata
+   Backup_Path: /metadata
+   Backup_Name: metadata
+   Backup_Display_Name: Metadata
+   Storage_Path: /metadata
+   Current_File_System: ext4
+   Fstab_File_System: ext4
+   Backup_Method: files
+   Mount_Flags: 1030, Mount_Options: discard
+
+/data | /dev/block/mapper/userdata | Size: 400 GB Used: 167 GB Free: 233 GB Backup Size: 167 GB
+   Flags: Can_Be_Mounted Can_Be_Wiped Can_Be_Backed_Up Wipe_During_Factory_Reset Wipe_Available_in_GUI IsPresent Can_Be_Encrypted Is_Encrypted Is_Decrypted Has_Data_Media Can_Encrypt_Backup Use_Userdata_Encryption Is_Storage Is_Settings_Storage 
+   Symlink_Path: /data/media/0
+   Symlink_Mount_Point: /sdcard
+   Primary_Block_Device: /dev/block/sda33
+   Decrypted_Block_Device: /dev/block/mapper/userdata
+   Display_Name: Data
+   Storage_Name: Internal Storage
+   Backup_Path: /data
+   Backup_Name: data
+   Backup_Display_Name: Data
+   Storage_Path: /data/media/0
+   Current_File_System: f2fs
+   Fstab_File_System: f2fs
+   Backup_Method: files
+   Mount_Flags: 1030, Mount_Options: discard,reserve_root=32768,resgid=1065,fsync_mode=nobarrier,inlinecrypt,gc_merge,compress_mode=user,compress_cache,age_extent_cache,atgc
+   MTP_Storage_ID: 65538
+   Metadata Key Directory: /metadata/vold/metadata_encryption
+
+/super | /dev/block/bootdevice/by-name/super | Size: 9.00 GB
+   Flags: Can_Be_Backed_Up IsPresent Can_Flash_Img 
+   Alternate_Block_Device: /dev/block/bootdevice/by-name/super
+   Display_Name: super
+   Backup_Path: /super
+   Backup_Name: super
+   Backup_Display_Name: Super (9) partitions
+   Current_File_System: emmc
+   Backup_Method: dd
+
+I:TWFunc::FixupTimeOnBoot: Pre-fix date and time: 1970-09-20--23-10-45
+I:TWFunc::FixupTimeOnBoot: Setting time offset from file /sys/class/rtc/rtc0/since_epoch
+I:TWFunc::FixupTimeOnBoot: will attempt to use the ats files now.
+I:TWFunc::FixupTimeOnBoot: Setting time offset from file /data/vendor/time/ats_2, offset 1772432925532
+I:TWFunc::FixupTimeOnBoot: Date and time corrected: 2026-11-20--04-39-30
+I:One custom recovery folder found.
+I:Starting MTP
+I:Cannot find file /sys/class/android_usb/android0/idVendor
+I:Cannot find file /sys/class/android_usb/android0/idProduct
+I:sending message to add 65538 '/data/media/0' 'Internal Storage'
+I:Message sent, add storage ID: 65538 '/data/media/0'
+MTP 已启用
+I:[MTP] Starting MTP
+I:Path /cache/recovery/log.gz does not exist. Unable to copy file to /cache/recovery/last_log.gz
+�      �}]�#9����W���f�R*3���W�=u��][U=3�H�2))�R���Q?�m��0�a��b~8�/��q?�����p��$SRu�z�i`�$F0HF��`�:��'�Hl.܇���^`9ā� �e��`�ADZ�S�!~�&�S%�Mgk+�{�@�������
+�C�\�(��&J�
+C�`~�q��0Y���v���	QtC�I�y ����;�߰?U~��)Vd��;+~p�Q�U�˕2�`��+J\��|}u��ԑ����Ci�H������;���ng4!��x1�~G�#@����I������6��>i-��u��p�y�����W�W�2�O��N̷o̓ÛCe:S�(ő�N}e���v�/�e7����r�$�.��"���w�V�qD֒�Z�K}�?V=h�|m��9~����<;��9z���$o����ɻ�����y�7������������7�9Z���կ.oޖ:	����W_ܼ9����7_ �?�]ۃnu�}��U�-�xZ�(�G��'q�ΨrEl�V�"�ڭ3��tzM��0�$T��f��IxJ(}CC��y5U>���7����|{sh���^��AU�k�w�
+~�D��H�����r���B��Qޝ����^�\](N:�4�צ�[�����������"Xu�}�ߚ{H�9Ԕ/>�b�2��^]ޘ����?z��z�ڼ<���u�zuth"�9U�t='�,o+��	/X>*z�0	֮MY�&J��6!N���M�X8���:��]����+��
+W���-������VP$�.�Z���s%~�m���+/R�SX��ې����a�d��܁�1��RZ�a�����/C7�ܒ�x3jPC��G��yPE6�Vt��ưV#"�����z��f\p��D��:++L@����kLy��xD T���p���Pb[0�5u��f�P^��-Jd�Xs�~6�=uIbw���.b�8�^�ɡ�}��Z�u�P�D�ڕ���\G�J`�Y���>P��g�;��
+�3U����n�&�ed���	XfP>s.�b-�eօO���e��)L�P:����0�&��TVx'+��R[=R�(aDB+"
+1L�`35�)�u��������삮t�^`�v�u���hKE�����y�䋀�+��Pr��+�AQEb����!���_H�M,�6�̶�F�Q�;�.c�>U@a��]�_V�ɘ�|2��e�v`[�M����Mt��i�s�<���'�b��
+NnN#k���t�[�����ʓ92��Fsg����٤�+�,?XX���"m�]�~#�Ji���W�Wsa�.��Jy ��8/��@�Ɋ�7(6��A���d����~XXYy�n�ɜ���\��������!|�@ߞ��JuۂmQ������J�ƶ<���qvtJ��0�dE�1v���M7�Ȓ�N���s��;z3�=���@���þ,$�<�4$~���KB�l��%�����'p>	`vf������o&�i��܅a�ކDwĉ��3�_H�����f4��>q7�����8���3�]����xeKɀ`��0p�d��_��m��g%��*6�q2fζ3R�ܱ-�F$��X��4�ɲ���L��Y[�O�wy�W!:�R��nm%4�Q�ЉC�,�B!Yĺ�А�<�¥P�z}6�ʂ��i�."������x8�M�4�7�"�Z����[/��d"�@�b������V���T�0:�F; kJ"0�y�Ӷb��Si��8��l�}��SP�o7�ۊ�E\%�m"��$g_��0 ��%>И�ꐅ�z���)��x�fy݈�5ҟR��ķT���D;���Q��J��X�塞g��?����߳����	�C�<*Q���Q�f\e��Ʒ������V��E\�D�:em���	;e��Lt~S�0�լ��V��;�����?H��"	����Q�:�
+*�1W�{kf���rnCU��\u�����\���,���_�U}:=�2�pBY�-&d1�"�tʢ�y����#𕃾�p@�琒֜>��d3��-�3\�P�0���cB����o�`
+Չ��]��B=`Gyp�`�*_��I��+�%� �lڷ�&�]����WJ�S%�g8�x�p�&+��x��EǨ��,"������y�`Iq����/�yD���2D�����JU��!s�Q��La��&=����hj���	k��&e���&� ��	<��/~��)������7|xx0]��ksߘ��0 ��c�2$�P"	<�����<�z�8W��V�Q����	��4�Y��� ߧ`)�S��>7���R~���I��H�2�e4N�\�
+5�Pm�ցU�$�������n^~`�*O[��`��g��q�,�����e�Y�G����b�1�-t����^h�-x�K�n���C�j�جGw�Ƨ�ϴ������S+r�O?���Z3sA�X6H۫��C��LW'��,��H�(��������#Ӵ��u��8�U�d���ٓZ9Ƀ����t[M�?P�(VuBaЧ��,W�9a�	� &[.~J�xj*,�nu�S��Ka�رz��e0�3�I
+愢sSWI��N����dL�psn�M_�IÌ�b�:�wM�R�:�hD-���x�~dٷ�oރ=^BcJݢ�]�6����� ��ı�<ɩt��7`�}�<BCf�Eǘ���U�u3��M�����c6�'�F��A�Maǚq�d��|��p҇/�Vu��V�Z���('��'�[ק�]?}�*�Y�)e'�X��i�����L�cia�E��"���B9��Zᏸk_�x	2��6&��p�Y��dLtr�:�͘�Iѣ�<�y�,���ϧ�*r��"������p�`��������k����h����;Z��+������w��������?��w����~�O���}��������hY�œ(������8v�,#��[ޭڂ�����|��߶��4��VN��+a�]��p�k�9�^�E�1�'�1q>�|*��%�m
+�xe���
+�9�hh9|l�<�h������7�6�bfK�,4\+�#WI]�~6����"�1�a&Nc��0�^�%J$Y�Tq�V ʽM����d��yLC8(F�d{иa���~�m���5�hk��Epa�`�#�6�Na����*"�Y�T�����Պ��f��B�L?˖�י��MH|�A\xʏh��ǥ�����Gְ�9I0U��(
+���8�`]��"��F�Zq�&_��1+M�geU�j9s5�C5�d6�-.!
+�w��L]g�:�:��`xx�ʂ�N8��f�}uoώ��_�	h��������q��&k{9Ӌ
+0)"Ke)�3�h'����0+�䁣��..� \Y�zT��#�AI�g�����L��t����dPo��g�ԣ^��UCPW��k�����2��b \�f�@��Eky`�ğ�F�*��b��zG��3}���t���-�t͛V�J&?�	�9(0W,�h)�U����(@��8�;Ef0�acD$<�s�Y����=���zE��s��hʕ����Ao��>�L��H+0twf���g���� R�&|�k�X���1��@a���S,����>�x6X.z0k�[�#��J��0��x4�^���L�G�����n�&�
+�o���LؚrA���Ip�\�:��$'��f��F�a,Q���>�ڤN�Z���h�U��R�>�zF�'�ZD���d\A�mS��$�c�����a���۝��(��d8��ҫ!+���q�C�z�'KP�[B������d\c0��k�衈�����Dk\���u�U8����6�
+yu_�6�^M�Ơ*-ߑ ��}]�4{��#X��ފ���D�醱uA�p�td&�1�Ȩ�p:s�p�Dy�5��4��[�X���k!������M�B7l��]ӊ�þzv�;�r�,����9�ʇWM��m-L�����FF	v�S�����ց6�������H�����R{k'�1R��TOMyws�Z���]a	�P�;�,"#K�%R$��p� fO���z�&�̬����]���m�&l�l�Uy�P[��\a�K��"d�oS��2�f��"3�u�U����a�E5V}����r|}���腈�rK����k�Vq˃��F��3���D������:��a���8����
+�]=4��)|�&$N�eڍRW��Q�Dc����ê�g_��3W!`D]6������*O��9tK�'õ>�g��NB��)Z�
+�d���K��[�	VaeiN��ԩ㿋���� ���S�창"�QDS2�+���Bꊤ���eWT��C�|N�d<!���$b������m�U�]@rob5ly^n/byKT���sa����&��nt���j��X�Y���^��b�i�{/ش$�[%tPƸ$~ۑ��F�*t�`~��1�<�RTr���-��ԋ0�n�lpK���AݙN{k�<].qc�$�y�s�Z�k��.e]w+�A��W85�:���L�3�8{���$� ��!���Y�7�mT�J�^9�Nz$�˜�{�%+�[ak���۹[ U�F�l#��C���P��Ȱ/��e�c�}c�R�YY�#ǭ�*?�d�Z���Z���
+5V����Yg7RnT�j�O��0gE�FE	��E��l�e���g��'�M�ƶn58O֎��:��<��[����<�R^�N"`�@Q�,
+Zk�8��j �[V�Z�Ď��$���b��M�fEX9K���S�Ҽ�J�����������/l�,�v.�П58�.~�2:�U�eE�<����įUaaɢb�����"1T�1욧�AEu�i@Lm8h�Zߌ�W�f����1��*B70�YzK*ӓW�bA��6X~���5�FFq�Őˑ�h����"����f'�I��v���#L�<���1)�TR0�ȵ`��J�FA��ݹ�����{��:�Y�-B�}N�\�y�><.ay��?л��[*��Z��G6��N�䐇 �G$��X�#k[�'+�-�c�I�X̌l�u�z���ܹ1QA7�+����ǃ�P�$�w[1�t`����@��A(�3�j3��7�x6쯥���@7� ج�tw����NFoE	�LׁV�X�ް����,B.�02����c�N�Dd��#Pҝ�!��5x[��gf�ZX^L�(�"�`ׇ�&�t����<��.m�����MnO�J�3����4�6���a\����y�o��l���ݑN̞Ԃ�� 3���1���y��s՘����-��J"�&ԣ�Z@��V�>uc���^W�Bz�8ؤ_�C�]��+-�8������Y���tzb6����Bd����:ط8s-�)���cDI�ƐR,�P����C)Ѕy^m������жnI�$�Ӥ}j{��?��?\Dz�,
+��+���1;������ܑy�R|�s�����5�����
+��_�{<"�_|�#�/���J���12�~x�a�+]�ߴ�����������U��}}g�o��Z�q�~��V'��c��W���ʺ����;kc�/�����m5�4F����]&A̴e��b�Q�k��Ԍ�ݦf����<��������k6{�Ѱ�o��=�+����̮�`,04��[�|WP�q��`j<�D�օ�0�q�Ŝ����z
+�oPΞ~ó���l�Y+?0�#�F����F3��<o�/!�~DkjWL��PT�*����CKi�0����6��^��̑��C�7ZJ`�&�޺������T�vh�F���(�Ў0oΦ�M���h�,gU��ZȠ��<� -묯>�ڦoM� �Յ��yP��04�\�oJWO7�����1���I���Qf��p8Mb3�,R��vW����4�R���g�^+����<�Ƞ��MA"�-�e'�7{���0�<�y'H�8����l-�c���R��vP�g4��s�����n�NRs�̼���8g;t5*�-K�w�3n�C�	5�oݰ�3L�����@���7�9�~,#:eDV�	�t��u��%��sJ㹺X������#KX1��l�}�g>`�
+� �G����%�L'K]⤊R��$�f�E �* y>� )2�P)�HV-����!Z�൤�'�,!.�	bf���ZN��,H�&�	h4��^ʖT3���y�X��3Х0�D�1���o������SE��i�`8��3h#8���P
+/�u0�6_���d�@"�ݡ&oE��ZO�S��֗a�m�KGU�i}Г�	�=J�&*�`(�L͡q�����R1ȕ�ǭL�e׉���}3���d.�T�`+;(�6�"��S4���t�M]�6{��]y�]z�'�L�1�\�OҘr$hk.��غ����R�Lgq�{��_mfN�}���ڏ�oSX����kU�ۂ$I��b�N]I]�`���9]F���g��1w3˒϶s����{��@<����^}����Ȯض|(�$Ӆ��c\�1�	�jv��4�
+� ��Dd1
+Z�zZ�Co]��Y��O�ZBa�]��p����[7�I�Q�I�SӉ�6��²����hML�Yp�}1�k�`���u�3��ҿى�,v�
+N�g��y�.֋�M�wChy���j�]��*���c�N��ٖ
+�ի�bC=��SYJ�I�g��nb!�����^9��H(�8( eĿu��ƎĿrҿr�_K�U��1���.�xN�Y吒R�9[EP��9`c�2�%(�Z���]Vy^g�O@�y@��]A���׈��U@`#�:q�k�["I���1m�8�a>�q�������}�SUk_躪�Z�K�ݙQ���o���c��X�īAx�����r�G�C���Z��K7��)�Ԗ����S�"7f(b�@	VJs��� &K�R��	5��c���$}m�6�X�3b�m]m/#��d��+{��Q�Ô�S@���9RMgJ�Q�@�mK��Z, ��z��'N��vJ(nl晸��"k�G�1]�΍��iͅ�����6��(.��Tc�
+�U��gM%t�҈�6P�� �u�&��ZDi|8�-�P��-�O&,�L��J�茤A���Y��)�V��0��Ա}*^#şn��ٺ��͠���V�������ڊd��t�,���7�
+{���ؔ��=�C_D⫏i�t��pZ�����N"��3��<=y3��T98a��������?�������Ͽ�����#T������������)^r������ޘy�E{�z0vA�k+���} b8������[z��;����_�u��=��K|E#�o�^����X`�L���*XD*�D��K��5	�?ש��,�c�	P����w�n�"ͻ�a���A��4�����)�H^'�JO����b�d�Un-v�^L��_V��[�}x� �6%��+w��U�zr��7�����=n^Aɟ���uٌ��G�]�W��G�>���F��>�v��y��S������"��#ܻ�@�3�D��N�l{�<j!	B�4V�� ���>%�\?�M�aqΖ�g2|?d`�1��a������G�v�����33tS�5`��c^�s��YO'�w[l*��
+�N��	�6�Us<<�
+����^0s�,��Bs�x��/:���</OV^�(�����H㙾w�r�/@�'��r�{;M���;�y�bR�	�sX����S�/�ij_]A���f\�D#1�l�N�E�a�;i|��T�9=��O�w�>��O���w����������z�>���u�GxM[��$�,�'	l�>ƍ�F~a��V>���L9�<쿝��i�����s��_��,���2�J�?��p�湛{��o-�/�^��a)�;ل`:�Kt8��ܭ��lz?�;M���(>�p��^���R���"��a2Z���3��I���Nǲ-�3�9���>6z�ѐ�a���w�z���Z�3�C��1Fs���Vu���B�ď�]�*�I�Nr����:�1�x�~����׿��?�w|WP����}P���-����w�V�Q��aQ��i�7��r);�(��ggK�^��]Z���n�L(_��iʫ#x�L}8�/��b�z����a3�A^��l��k7,���b�yB���3�**9M!���!��o�zw^{�H���e���/��|a��P¼���cM�i��X�w�f�l s�E��;�y���zi��oE�%0���ˀ�@�e?!�2r���=b�z��g�iƭ��	O��R> ^z�䬬X|�8�VyҸV����H8�7کB��RP��c��WP^�y*]뉿P�޷�辰,���1-1�N�<�d7v�`n��#Q�tk��(������2d�}QD�q�8~L��n��dI_p����t�<?�*�&�" {�K��?-������	�`�S�=k%≃���P�Ѵ���x}o��ܛ�^U�T,�D���c���`�-tߌ���ݛ��(�i��_��k���}��&�e�b��atuBV�����RP+���(~6H���s9��w�'��ZͿ�G%�������o������j�.�g�_�e�n)]�j`�u��[Չ1V.2�ʿ0��)5�ʠ�&�0��^�\�����|�{��^�W�w�2�U�\�Y'�����y�	��z�mM�i�_D�]e�� q�-F�������������1觖]�Iv��77M��`RCJ��Ҫ���%��MA�F.ƞڟ�M��A���%i���d�XTe
+��
+[[)�Wn�5[\���;��|�Y�� �A.j]�%'�k5jQDQE�%J�(�
+��^�Ѕ�m���=9KI��Ԇ�Ԍ�:,�������?�ԆMRSN^y�$�(��%#b�S�r���)l�Y�,u���dߚd���Z��(˷'�ª�`��̪�)W��[6kW��h�x���ɾ5���?�x4Q<l\���򪐄��m��~� �LVeL���`y�a5��L�R��a�H��nv�zH��#��W�o׊r�tKuZr�s�>W�҈E.z:�c[��^X]|;:S��x]b�]٬�mٜ��JQ7S���+X2�7�@V��^��bTvB�ҬQ�����3��:oʎ���X�$[6
+Q"a�m	@S�jK�ؒH��7�@~�_����O���g�m�`Ѯ�:����u^�W�z'J�(�
+J(o@�֊@N*$��!e���4$�����^J� HV[�/�4�6n�� ,y';;M=E}TU�]U>��X%d�et�iB�B�S�&|d���>1~@���a�w��*�y5v��RѬn�^#�Oy8q�U�;��4�}��A�Q'ח�0xa�,�U�EU�6R�R٫�y�]�{��$�V��(n��Jd�Kk���Ҩn�^#�O��E��^q"3޾����u:/�|��I�UNϮE���*{q{k�i��왻����S�{���e��vQ�.l���`�E�g���F�ש����&p1,žP�K��a)�%��Z�u3��=s~)p~�c�yɁvX�y�ΣV*E�L�Fh��Ϯ{o]`15`]Za{��n~h�y]Ib`r?u�V��}n�,�hS�ck:0Q�g�1��ː��"�U� ��&!*����J$��>28J��҇<���D�f�hZ{�}p���1j/�^o����R�J�� �NAŋB!�6)��!��n
+<="7���J�/��#�_��m�\���)M�#���07�����*�����h�tKuZ/#eW�7DJ{�޼캤=%�y�%���#0�	���&��E���m�d���&��#���
+�\�*A	�����$D�)3��$�=<?�#�jJ�ۿ�*=eÆ��g�\�Oy`������zC��{�t�,��HN���9�z#J�"��.�kY(9�jJ�x[+��K��"������#���4�C�n�L�%�Y��{���^\��]�nٌ�`j�OٲD-��CX�k�lU�R�N-˩�ս��0�
+�90�g�=u\:k�YNRe�Qvܠ�k��K��슆��/Aj���ο�ޚ��?�/��~�`����.���`֥?�u�ΰ�ڬ�I����C�jPB��$�.�J��60�b9rm�B���s������d�<��|}���tz�>�፻&o}\��R�,���ހç#0�b�u�I��:��ѵN���-��,h��7z�7W]Xw�����n��6�UثM��]��f�/gƄ^Q���M���gt��#uT���ʦ��0��������mlj��@�"�zv��vt��R�wz�NO���5<g|���}]��E�_�kfϳ�Z�u�e������9�´�O���(������ڵ��n������M+gw+s�Q'ԂA+��������w��
+��R�	�.�?��\�^�T�'�ꑀ#�/�+�����{;��PM��h�����  I:Translating partition display names
+I:One custom recovery folder found.
+I:Backup folder set to '/data/media/0/QwenDownloads/BACKUPS/<DEVICE_SERIAL_1>'
+I:Translating partition display names
+I:One custom recovery folder found.
+I:Backup folder set to '/data/media/0/QwenDownloads/BACKUPS/<DEVICE_SERIAL_1>'
+I:[MTP] created new TwrpMtpServer object
+I:[MTP] mtppipe add storage 65538 '/data/media/0'
+I:Data size: f2fs fast path hit (exclusions 150486588703 bytes).
+I:Data backup size is 23.7 GB.
+I:operation_start: 'Flashing'
+正在安装 Zip 刷机包“/sdcard/Marble-5.10-to-6.6-Dynamic-Skyward-r22-SOURCE-REBUILT-OFFLINE.zip”
+I:Update binary zip
+Verifying package compatibility...
+Package doesn't contain compatibility.zip entry
+I:Extracting updater binary 'META-INF/com/google/android/update-binary'
+I:Zip does not contain SELinux file_contexts file in its root.
+Bootloader unlock confirmed from kernel bootconfig (Recovery properties absent).
+Target: current Marble slot _a
+选择 Marble 6.6 内核 / Select the Marble 6.6 kernel
+音量上 / Volume Up: 裸 GKI / Bare GKI
+音量下 / Volume Down: SukiSU Nova
+单按选择，90 秒无操作则停止 / Press once to choose; timeout after 90 seconds.
+已选择 / Selected: SukiSU Nova
+生成一键恢复 ZIP？ / Create a one-click restore ZIP?
+音量上 / Volume Up: 备份并继续 / Back up and continue
+音量下 / Volume Down: 跳过备份并继续 / Skip backup and continue
+单按选择，90 秒无操作则停止 / Press once to choose; timeout after 90 seconds.
+已选择 / Selected: 备份并继续 / Back up and continue
+Loading portable tools and checking the installed ROM...
+Traceback (most recent call last):
+  File "/tmp/marble-install.KYD2Jv/stage/stage.py", line 315, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/marble-install.KYD2Jv/stage/stage.py", line 312, in main
+    stage(archive, config, spec, args.output, args.private, args.variant)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/marble-install.KYD2Jv/stage/stage.py", line 182, in stage
+    raise ValueError("Installed AVB metadata has unsupported flags or key metadata")
+ValueError: Installed AVB metadata has unsupported flags or key metadata
+ERROR: Staging or AVB verification failed for the current ROM
+No partition image or logical layout was written.
+Updater 过程结束，错误: 1
+I:Install took 7 second(s).
+安装 Zip 刷机包“/sdcard/Marble-5.10-to-6.6-Dynamic-Skyward-r22-SOURCE-REBUILT-OFFLINE.zip”时出错
+正在更新分区详情…
+I:Deferring the data backup size to a background walk.
+…完成
+I:operation_end - status=1
+I:Data size: f2fs fast path hit (exclusions 150486588703 bytes).
+I:Data backup size is 23.7 GB.
+I:TWFunc::SetBrightness: Setting brightness control to 5
+I:TWFunc::SetBrightness: Setting brightness control to 0

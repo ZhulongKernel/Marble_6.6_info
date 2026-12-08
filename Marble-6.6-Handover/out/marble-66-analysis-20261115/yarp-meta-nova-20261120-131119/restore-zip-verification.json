@@ -1,0 +1,51 @@
+{
+  "path": "/data/media/0/MarbleKernelBackups/Marble-restore-20261119-231032-marble-install.qve2Sa.zip",
+  "sha256": "13d3bb0fb75bf0c6fdc3ffd7596549d42667fd9f2f7ace1ff0e98951f5872945",
+  "bytes": 2114511158,
+  "entrypoints_verified": [
+    "META-INF/com/google/android/update-binary",
+    "META-INF/com/google/android/updater-script",
+    "install.sh",
+    "tools/busybox",
+    "tools/marble-tool",
+    "tools/lptools",
+    "tools/zipstore"
+  ],
+  "partitions": {
+    "vendor_dlkm": {
+      "old_bytes": 29564928,
+      "new_bytes": 310378496,
+      "sha256": "6b6c3b37782e6bc634bceed169b2642e38053ca60944488ccc6f21857e4f99e3"
+    },
+    "vendor": {
+      "old_bytes": 1645359104,
+      "new_bytes": 1645359104,
+      "sha256": "d55742a96f98b8a5c4be9da23042299d611bface24310624f800112e6a6bbcb0"
+    },
+    "dtbo": {
+      "old_bytes": 25165824,
+      "new_bytes": 25165824,
+      "sha256": "9c769d8ad57df5590a0fe682fed42b3a641d5f8f4eb764e637f3fa1be800e5ee"
+    },
+    "vendor_boot": {
+      "old_bytes": 100663296,
+      "new_bytes": 100663296,
+      "sha256": "3b545d9a62d2db8daf7d0dc55f3d56273949085748fea91bf069787e021dd0cd"
+    },
+    "boot": {
+      "old_bytes": 201326592,
+      "new_bytes": 201326592,
+      "sha256": "e4df49671a7195b7b2bf1c0a0aaa712625eb385f46d92991ca0fccb1c197d515"
+    },
+    "recovery": {
+      "old_bytes": 104857600,
+      "new_bytes": 104857600,
+      "sha256": "db76f7896ced2b1e43b334db5d567375da3893bf93d4d0bb0f45acd52ba37d1e"
+    },
+    "vbmeta": {
+      "old_bytes": 131072,
+      "new_bytes": 131072,
+      "sha256": "524966c3a357eadcf15411d79c2c9469d86098e071c5c81d2e0767cddc865edd"
+    }
+  }
+}

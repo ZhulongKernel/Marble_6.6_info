@@ -1,0 +1,61 @@
+configuration_sha256=9452f87a668546c071d87630e76ccd95eda45de23d85541e881b765187844877
+
+== front ==
+since=11-19 18:29:53.000
+2067
+1344
+enumerated camera=0 facing=0 requested_usable=0
+enumerated camera=1 facing=1 requested_usable=1
+submitted camera=1 dimensions=640x480 format=35 usage=3 sequence=0
+  11-19 18:29:57 : Device 1 is open. Client instance dump:
+    Device status: ACTIVE
+camera=1 facing=front 640x480 frames=0 span_seconds=0.000 max_gap_ms=0.0 ordered=1 device_error=0 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=0 partial=0 complete=0 failed=0 lost=0 consumer_events=0 acquired=0 hardware_buffers=0 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=124
+11-19 18:29:55.029  1344  3002 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1899 GetStreamBuffer() Can't get buffer for stream 0xb400007c6307e278 : (0, 8, 0) : (avail, pending, used),m_initialized, m_errorState,bufferListsize: (1, 0, 0) requestQueueSize: 1:
+11-19 18:29:55.029  1344  3002 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1536 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE1_cam1_OutputPortId8_Display][0xb400007ce33df150] Invalid Gralloc buffer [0x0] to import
+11-19 18:29:55.195  1344  2997 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1899 GetStreamBuffer() Can't get buffer for stream 0xb400007c6307e278 : (0, 8, 0) : (avail, pending, used),m_initialized, m_errorState,bufferListsize: (1, 0, 0) requestQueueSize: 1:
+11-19 18:29:55.195  1344  2997 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1536 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE1_cam1_OutputPortId8_Display][0xb400007ce33dfe30] Invalid Gralloc buffer [0x0] to import
+11-19 18:29:56.392 11573 12844 I HWUI    : Davey! duration=1003ms; Flags=33, FrameTimelineVsyncId=34631, IntendedVsync=58065713054, Vsync=58525424064, InputEventId=0, HandleInputStart=58528350758, AnimationStart=58528351695, PerformTraversalsStart=58528642476, DrawStart=58845581174, FrameDeadline=58077379721, FrameInterval=58527761331, FrameStartTime=8358382, FlingPosition=0, FlingFrameInterval=0, InputEventTime=0, InputEventAction=0, FirstTimeForInputEventAction=0, SyncQueued=59031692685, SyncStart=59035305601, IssueDrawCommandsStart=59061437424, SwapBuffers=59071361591, FrameCompleted=59073189299, DequeueBufferDuration=11667, QueueBufferDuration=379531, GpuCompleted=59072498674, SwapBuffersCompleted=59073189299, DisplayPresentTime=0, CommandSubmissionCompleted=59071361591, 
+11-19 18:29:56.814  4226  4891 W RenderInspector: DequeueBuffer time out on com.miui.home/com.miui.home.launcher.Launcher, count=1, avg=14 ms, max=14 ms.
+11-19 18:29:56.857  4226  4891 W RenderInspector: DequeueBuffer time out on com.miui.home/com.miui.home.launcher.Launcher, count=1, avg=10 ms, max=10 ms.
+11-19 18:29:56.924  4226  4891 W RenderInspector: DequeueBuffer time out on com.miui.home/com.miui.home.launcher.Launcher, count=1, avg=13 ms, max=13 ms.
+11-19 18:29:56.973  4226  4891 W RenderInspector: DequeueBuffer time out on com.miui.home/com.miui.home.launcher.Launcher, count=1, avg=9 ms, max=9 ms.
+11-19 18:30:00.025  4683  5060 W RenderInspector: DequeueBuffer time out on StatusBar, count=1, avg=17 ms, max=17 ms.
+11-19 18:30:22.132  2067  2268 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Broken pipe (-32)
+11-19 18:30:22.134  1344 13917 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007c6307e278, 3, 8, 1) : (Stream, status, pending, num_buff_req)
+11-19 18:30:22.134  1344 13917 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007c6307e278
+11-19 18:30:22.134  1344 13917 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007c6307e278, 3, 7, 7) : (Stream, status, pending, num_buff_req)
+11-19 18:30:22.134  1344 13917 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007c6307e278
+11-19 18:30:22.225  2067  2288 I Camera3-Device: CameraServiceWatchdog watch close process
+11-19 18:30:22.226  2067  2288 I CameraLatencyHistogram: Stream 0 dequeueBuffer latency histogram (1) samples:
+matched_buffer_lines=17
+2067
+15230
+
+== back ==
+since=11-19 18:30:31.000
+2067
+15230
+enumerated camera=0 facing=0 requested_usable=1
+submitted camera=0 dimensions=640x480 format=35 usage=3 sequence=0
+  11-19 18:30:34 : Device 0 is open. Client instance dump:
+    Device status: ACTIVE
+camera=0 facing=back 640x480 frames=0 span_seconds=0.000 max_gap_ms=0.0 ordered=1 device_error=0 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=0 partial=0 complete=0 failed=0 lost=0 consumer_events=0 acquired=0 hardware_buffers=0 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=124
+11-19 18:30:31.992 15230 15373 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1899 GetStreamBuffer() Can't get buffer for stream 0xb4000070b9853a78 : (0, 8, 0) : (avail, pending, used),m_initialized, m_errorState,bufferListsize: (1, 0, 0) requestQueueSize: 1:
+11-19 18:30:31.992 15230 15373 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1536 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE1_cam0_OutputPortId8_Display][0xb400007049bbab70] Invalid Gralloc buffer [0x0] to import
+11-19 18:30:32.143 15230 15366 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1899 GetStreamBuffer() Can't get buffer for stream 0xb4000070b9853a78 : (0, 8, 0) : (avail, pending, used),m_initialized, m_errorState,bufferListsize: (1, 0, 0) requestQueueSize: 1:
+11-19 18:30:32.144 15230 15366 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1536 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE1_cam0_OutputPortId8_Display][0xb400007049bb7e60] Invalid Gralloc buffer [0x0] to import
+11-19 18:30:59.246  2067  2268 E Camera3-OutputStream: getBufferLockedCommon: Stream 0: Can't dequeue next output buffer: Broken pipe (-32)
+11-19 18:30:59.247 15230 15578 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb4000070b9853a78, 3, 8, 1) : (Stream, status, pending, num_buff_req)
+11-19 18:30:59.247 15230 15578 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb4000070b9853a78
+11-19 18:30:59.247 15230 15578 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb4000070b9853a78, 3, 7, 7) : (Stream, status, pending, num_buff_req)
+11-19 18:30:59.247 15230 15578 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb4000070b9853a78
+11-19 18:30:59.426  2067  3910 I Camera3-Device: CameraServiceWatchdog watch close process
+11-19 18:30:59.426  2067  3910 I CameraLatencyHistogram: Stream 0 dequeueBuffer latency histogram (1) samples:
+matched_buffer_lines=11
+2067
+16058
+measurement_complete=true

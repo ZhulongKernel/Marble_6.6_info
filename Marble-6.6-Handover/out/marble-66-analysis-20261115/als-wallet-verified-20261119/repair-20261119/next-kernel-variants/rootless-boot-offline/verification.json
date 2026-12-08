@@ -1,0 +1,40 @@
+{
+  "scope": "boot",
+  "status": "SIGNATURE_AND_PAYLOAD_VERIFIED_OFFLINE",
+  "outputs": {
+    "boot_a.img": {
+      "sha256": "97fdca919c846bea54d0a6b6bb177c22e6c34ce64297d0df03901a5a28151ede",
+      "bytes": 201326592
+    },
+    "vbmeta_a.img": {
+      "sha256": "c53a066d7bb2fe3dd92ab23c35f9b2c7738e2b874aeb969a05afde063e47ebe0",
+      "bytes": 131072
+    }
+  },
+  "same_root_key_used_by_live_baseline": true,
+  "root_flags": 0,
+  "changed_descriptors": [
+    "boot"
+  ],
+  "device_tested": true,
+  "rollback": {
+    "boot_a.img": "a5cabaccd441e3a20712c8bdae99ce64bd9f476a48d0ca075c6ba52869945dda",
+    "vbmeta_a.img": "c67f1b0f32b4f814030b3c6746ea6a9789f57e48b27483f7bdb80a3bcb6743ca"
+  },
+  "ramdisk_and_other_boot_header_fields_preserved": true,
+  "device_test": {
+    "method": "actual boot_a and vbmeta_a flash",
+    "camera2_private": {
+      "front": 334,
+      "rear": 353
+    },
+    "camera2_yuv": {
+      "front": 353,
+      "rear": 354
+    },
+    "silent_pcm_and_native_sensors": true,
+    "android_data_unlocked": true,
+    "original_boot_and_recovery_verified": true,
+    "log": "../rootless-device-test.log"
+  }
+}

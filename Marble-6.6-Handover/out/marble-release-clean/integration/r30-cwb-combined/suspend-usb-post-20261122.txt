@@ -1,0 +1,18 @@
+-- current locks --
+
+-- suspend service threads --
+  PID   TID NAME                        WCHAN 
+  919   919 android.system.suspend-service binder_thread_read
+  919   924 android.system.suspend-service binder_thread_read
+  919   925 android.system.suspend-service binder_thread_read
+  919  2367 android.system.suspend-service binder_thread_read
+  919  3648 android.system.suspend-service binder_thread_read
+  919  3679 android.system.suspend-service binder_thread_read
+  919  4912 android.system.suspend-service binder_thread_read
+  919  6682 android.system.suspend-service pm_get_wakeup_count
+-- active source ages --
+a600000.ssusb 325740
+-- recent I/O errors --
+    State: RUNNING_LOCKED
+  Started users state: [0=RUNNING_LOCKED]
+

@@ -1,0 +1,24 @@
+Checking rebuilt original.img on read-only /dev/loop7
+PASS signed QSEECom module, 109 matching import CRCs across both kernel builds
+Checking rebuilt vendor_dlkm.img on read-only /dev/loop6
+Verifying image /var/tmp/marble-waiter-stage-l2z7cem4/vendor_dlkm.img using embedded public key
+vbmeta: Successfully verified footer and NONE vbmeta struct in /var/tmp/marble-waiter-stage-l2z7cem4/vendor_dlkm.img
+vendor_dlkm: Successfully verified sha256 hashtree of /var/tmp/marble-waiter-stage-l2z7cem4/vendor_dlkm.img for image of 293171200 bytes
+Checking rebuilt vendor_dlkm.img on read-only /dev/loop7
+{
+  "target": "vendor_dlkm_a",
+  "image": "vendor_dlkm_a-session128-waiter-fix.img",
+  "bytes": 310378496,
+  "image_sha256": "6576e3daa9d2afc8fa58352e286c2b68a1245bcbad2a2ef7288f666afffe5885",
+  "base_sha256": "86423d05ee2f0c73dfbeb576b170660cc1fb78e95134dcc49b9bc4f3d3306a1e",
+  "base_vbmeta_sha256": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6",
+  "base_vbmeta_flags": 3,
+  "changed_paths": [
+    "lib/modules/qseecom_dlkm.ko"
+  ],
+  "entries_verified": 458,
+  "old_module_sha256": "570b35b1be8e1c539599ac72d24b73e2d6cf7b9126f26b5f741a3d511a1a0e51",
+  "new_module_sha256": "3e0dd60384cdfdeb386d84131a5e0154fc79b6ff5c6df762be1dfd7b6a81604f",
+  "matched_import_crcs": 109,
+  "device_tested": false
+}

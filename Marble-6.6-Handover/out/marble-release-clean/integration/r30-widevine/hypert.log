@@ -1,0 +1,27 @@
+Verified original disabled vbmeta is byte-for-byte preserved
+rootless full staged and read back offline
+Traceback (most recent call last):
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-widevine/verify.py", line 71, in <module>
+    main()
+    ~~~~^^
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-widevine/verify.py", line 60, in main
+    verify(argparse.Namespace(
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^
+        package=PACKAGE, base=ANALYSIS, output=HERE / args.rom, scratch=Path("/var/tmp"),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        os2_images=Path("<WSL_HOME>/marble-release-clean/os2-source-check/images") if args.rom == "os2" else None,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ))
+    ^^
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-standby-sixzone/cardzip/verify_candidate.py", line 336, in verify
+    subprocess.run([sys.executable, "-Bu", older / "stage.py", a.overwrite_from, variant,
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    partitions, prior, prior_state, *stage_options], check=True,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   env=env, stdout=log, stderr=subprocess.STDOUT)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '-Bu', PosixPath('/var/tmp/marble-os3050-aqth25vz/older-stage/stage.py'), PosixPath('<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-cwb-combined/Marble-HyperOS-r30-UFS-Sixzone-CWB.zip'), 'rootless', PosixPath('/var/tmp/marble-os3050-aqth25vz/partitions'), PosixPath('/var/tmp/marble-os3050-aqth25vz/rootless-hld8g02k/prior'), PosixPath('/var/tmp/marble-os3050-aqth25vz/rootless-hld8g02k/prior-state'), '--hardware-root', '/var/tmp/marble-os3050-aqth25vz/device-tree']' returned non-zero exit status 1.

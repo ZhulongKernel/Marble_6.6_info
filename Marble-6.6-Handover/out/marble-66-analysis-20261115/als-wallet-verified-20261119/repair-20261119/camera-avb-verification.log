@@ -1,0 +1,28 @@
+Verifying image <WSL_HOME>/marble-verified-20261119/camera-framework-buffers-signed/vendor.img using key at <WSL_HOME>/marble-verified-20261119/keys/avb-test-rsa2048.pem
+vbmeta: Successfully verified footer and SHA256_RSA2048 vbmeta struct in <WSL_HOME>/marble-verified-20261119/camera-framework-buffers-signed/vendor.img
+vendor: Successfully verified sha256 hashtree of <WSL_HOME>/marble-verified-20261119/camera-framework-buffers-signed/vendor.img for image of 1600561152 bytes
+vendor: Successfully verified sha256 hashtree of <WSL_HOME>/marble-verified-20261119/camera-framework-buffers-signed/vendor.img for image of 1600561152 bytes
+{
+  "scope": "vendor",
+  "status": "SIGNATURE_AND_PAYLOAD_VERIFIED_OFFLINE",
+  "outputs": {
+    "vendor_a.img": {
+      "sha256": "683e56ff25310b54e63f580d0268b8f7051768fab61844568199ad2ae068e206",
+      "bytes": 1615413248
+    },
+    "vbmeta_a.img": {
+      "sha256": "84f8cd907b4c889debfbdebcd037e48fc812df2d2b60e3ff5333eca5dfe1f073",
+      "bytes": 131072
+    }
+  },
+  "same_root_key_used_by_live_baseline": true,
+  "root_flags": 0,
+  "changed_descriptors": [
+    "vendor"
+  ],
+  "device_tested": false,
+  "rollback": {
+    "vendor_a.img": "55a9aa17524c573a27ae7427a61b36854700cbd07a87f34a72b89f9619b1367e",
+    "vbmeta_a.img": "c67f1b0f32b4f814030b3c6746ea6a9789f57e48b27483f7bdb80a3bcb6743ca"
+  }
+}

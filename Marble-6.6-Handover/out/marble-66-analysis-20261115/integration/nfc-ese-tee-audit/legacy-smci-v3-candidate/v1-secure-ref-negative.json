@@ -1,0 +1,7 @@
+{
+  "test_exit_code": 0,
+  "candidate_verdict": "V1_REJECTED_UNCLAIMED_REMOTE_REFERENCE_LEAK",
+  "v1_source_sha256": "e1e8d0d94a1cb48d165e4f83f483f9a52e393dc66e452558abfe771d02890fd3",
+  "modeled_contract": "Each delivered remote OO/OI reference must be owned by a live file, retained cleanup record, or released once. Model credits fput for references that reached a file. Secure-world implementation not executed.",
+  "output": "V1_INVOKE_OO_BUFFER_COPY_FAIL_UNCLAIMED_REMOTE_REFS_2_REPRODUCED\nV1_INVOKE_OO_SECOND_FILE_ALLOC_FAIL_UNCLAIMED_REMOTE_REFS_1_REPRODUCED\nV1_CALLBACK_OI_BUFFER_COPY_FAIL_UNCLAIMED_REMOTE_REFS_2_REPRODUCED\nV1_CALLBACK_OI_SECOND_FILE_ALLOC_FAIL_UNCLAIMED_REMOTE_REFS_1_REPRODUCED\n"
+}

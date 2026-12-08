@@ -1,0 +1,12 @@
+AT_SECURE=1
+actual production core RTLD_NOW, real Sys::open_ constructor and CFI PASS
+both exact missing-clone paths use standard fixtures PASS
+existing clone paths keep original nodes PASS
+72e2b49a4000-72e2b49a5000 r--p 00000000 08:30 2574659                    /vendor/lib64/libmb_blfix.so
+72e2b49a9000-72e2b49ab000 r-xp 00001000 08:30 2574659                    /vendor/lib64/libmb_blfix.so
+72e2b49ae000-72e2b49af000 r--p 00002000 08:30 2574659                    /vendor/lib64/libmb_blfix.so
+72e2b49b2000-72e2b49b3000 rw-p 00002000 08:30 2574659                    /vendor/lib64/libmb_blfix.so
+wrapper remains mapped after dlclose
+Android NODELETE: dlclose, NOLOAD, post-close calls and reopen PASS
+foreign panel stays ENOENT PASS
+BACKLIGHT_ANDROID_PRODUCTION_ARTIFACTS_PASS

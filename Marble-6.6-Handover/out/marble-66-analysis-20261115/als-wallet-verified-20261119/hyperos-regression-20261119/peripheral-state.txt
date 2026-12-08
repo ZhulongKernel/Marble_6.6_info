@@ -1,0 +1,12 @@
+/sys/power/suspend_stats/success=0
+/sys/power/suspend_stats/fail=0
+/sys/power/suspend_stats/last_failed_dev=
+/sys/power/suspend_stats/last_failed_step=
+/sys/power/state=freeze mem disk
+/sys/power/mem_sleep=[s2idle] deep
+reboot,from_fastboot
+reboot,from_fastboot
+/dev/lirc0  /sys/class/rc/rc0
+Service android.hardware.ir.IConsumerIr/default: not found
+[init.svc.gnss_service]: [running]
+[init.svc_debug_pid.gnss_service]: [1385]

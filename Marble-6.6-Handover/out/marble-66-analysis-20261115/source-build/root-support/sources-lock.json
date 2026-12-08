@@ -1,0 +1,44 @@
+{
+  "sources": {
+    "SukiSU-Ultra": {
+      "repository": "https://github.com/SukiSU-Ultra/SukiSU-Ultra.git",
+      "commit": "f9aa2fec23c3f4a06a935f69dc04cb85b261e7f3",
+      "tree": "c246b10ea63e5d5a04807a2a273aad1ef5e988cf",
+      "commit_date": "2026-11-12T21:07:48+08:00",
+      "commit_subject": "kernel: Fix 3.10 build and compile out KPM/cpu_spoof below 5.10"
+    },
+    "susfs4ksu": {
+      "repository": "https://gitlab.com/simonpunk/susfs4ksu.git",
+      "commit": "f98f08223bbf469cc0a1542166383d253557fc32",
+      "tree": "215af11c40dfaee00272ef133c5e434f1eefe360",
+      "commit_date": "2026-11-15T10:49:52+08:00",
+      "commit_subject": "kernel & KernelSU: Sync with upstream"
+    },
+    "SukiSU_KernelPatch_patch": {
+      "repository": "https://github.com/SukiSU-Ultra/SukiSU_KernelPatch_patch.git",
+      "commit": "1c5b608916357ac86a94cc736e235db1fac4a29d",
+      "tree": "ae8001c2ac06afd24cdba96ebe1bcbd1808a0a95",
+      "commit_date": "2026-10-28T04:06:06+08:00",
+      "commit_subject": "Revert \"feat(sukisu): publish the installed hook list from a hook registry\""
+    }
+  },
+  "reviewed_files_sha256": {
+    "SukiSU-Ultra/kernel/setup.sh": "0ea8369c334a116ee94076cce834eb585a3ecbb949d7d3c29253d9beefd43bf0",
+    "SukiSU-Ultra/kernel/Makefile": "8dd6c7d062afc86f4f9d29c4f460af82a2e55f67f99453bdebb2dccb75c02c44",
+    "SukiSU-Ultra/kernel/Kconfig": "fb6719616d58ae20b9e5ce039f57f1d4e2bedad84cf37fb256039641550fa9bc",
+    "SukiSU_KernelPatch_patch/build.sh": "ef66d8e7d1e0d526ffcf13337ffd8b2dcea80c6f8caa1fab024d59487c2f8c68",
+    "SukiSU_KernelPatch_patch/patch/main.cpp": "5df3bc5835a18f83dbefdec2f6328e5f6efd2f648f3eb6be55f407d23f8deb94",
+    "SukiSU_KernelPatch_patch/patch/CMakeLists.txt": "d19df2b3a2ce911b8183c3d994f543a0cc0f8319dc95af3203c00a82326f4986",
+    "SukiSU_KernelPatch_patch/.github/workflows/builddev.yml": "2a08153dccb60c71b6701a53b25564bf228b0a1afdd91481c563b808ebb91115",
+    "susfs4ksu/README.md": "e5b8c8a2cdeefb99a075a863b9cb33236e33dd50a357caa85e0b3960d5047a57",
+    "susfs4ksu/kernel_patches/50_add_susfs_in_gki-android15-6.6.patch": "d80c5ec2235de5a0ec03df2545479477642e8e95bf3d8c4037c21f8ef61a5bf7"
+  },
+  "selection": "SukiSU official integration guide identifies builtin as SUSFS branch; that branch Makefile references official simonpunk/susfs4ksu; android15-6.6 stable branch selected, not dev",
+  "build_status": "main kernel NOT built; exact kernel archive/Android Clang18 download incomplete",
+  "constraints": [
+    "offline files only; no device writes",
+    "one KSU implementation only",
+    "CFI/SCS/SELinux/module protection preserved in config",
+    "KPM upstream scopes CFI exceptions to KP/KPM memory; runtime compatibility unverified"
+  ]
+}

@@ -1,0 +1,62 @@
+
+Permissive Types: 0
+
+recovery: context manager and binder device
+allow recovery binder_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+allow recovery hwbinder_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+
+servicemanager: context manager and binder device
+allow servicemanager servicemanager:binder { set_context_mgr transfer };
+allow servicemanager binder_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+
+hwservicemanager: context manager and binder device
+allow hwservicemanager hwservicemanager:binder set_context_mgr;
+allow hwservicemanager hwbinder_device:chr_file { append getattr ioctl lock map open read watch watch_reads write };
+
+Recovery to servicemanager: binder calls
+
+Servicemanager: executable entrypoints
+allow servicemanager servicemanager_exec:file { entrypoint execute getattr map open read };
+
+Recovery: set service control properties
+allow recovery ctl_snapuserd_prop:property_service set;
+allow recovery fastbootd_protocol_prop:property_service set;
+allow recovery ffs_control_prop:property_service set;
+allow recovery gsid_prop:property_service set;
+allow recovery powerctl_prop:property_service set;
+allow recovery usb_control_prop:property_service set;
+allow recovery usb_prop:property_service set;
+
+Stock context labels
+/(vendor|system/vendor)/apex(/[^/]+){0,2}                      u:object_r:vendor_apex_file:s0
+/apex/(\.(bootstrap|default)-)?apex-info-list.xml u:object_r:apex_info_file:s0
+/data/apex(/.*)?		u:object_r:apex_data_file:s0
+/data/misc_de/[0-9]+/apexdata(/.*)?       u:object_r:apex_module_data_file:s0
+/data/misc_ce/[0-9]+/apexdata(/.*)?       u:object_r:apex_module_data_file:s0
+/data/misc_ce/[0-9]+/apexdata/com\.android\.appsearch(/.*)?   u:object_r:apex_appsearch_data_file:s0
+/data/misc_de/[0-9]+/apexdata/com\.android\.permission(/.*)?  u:object_r:apex_permission_data_file:s0
+/data/misc_ce/[0-9]+/apexdata/com\.android\.permission(/.*)?  u:object_r:apex_permission_data_file:s0
+/data/misc_de/[0-9]+/apexdata/com\.android\.wifi(/.*)?  u:object_r:apex_wifi_data_file:s0
+/data/misc_ce/[0-9]+/apexdata/com\.android\.wifi(/.*)?  u:object_r:apex_wifi_data_file:s0
+/data/misc_de/[0-9]+/apexrollback(/.*)?   u:object_r:apex_rollback_data_file:s0
+/data/misc_ce/[0-9]+/apexrollback(/.*)?   u:object_r:apex_rollback_data_file:s0
+/metadata/apex(/.*)?      u:object_r:apex_metadata_file:s0
+/system/apex/com.android.art	u:object_r:art_apex_dir:s0
+/data/apex/active/(.*)?		u:object_r:staging_data_file:s0
+/data/apex/backup/(.*)?		u:object_r:staging_data_file:s0
+/data/misc/apexdata(/.*)?       u:object_r:apex_module_data_file:s0
+/data/apex/ota_reserved(/.*)?       u:object_r:apex_ota_reserved_file:s0
+/data/misc/apexrollback(/.*)?   u:object_r:apex_rollback_data_file:s0
+/data/apex/decompressed/(.*)?    u:object_r:staging_data_file:s0
+/data/misc/apexdata/com\.android\.art(/.*)?           u:object_r:apex_art_data_file:s0
+/data/misc/apexdata/com\.android\.wifi(/.*)?          u:object_r:apex_wifi_data_file:s0
+/data/misc/apexdata/com\.android\.permission(/.*)?    u:object_r:apex_permission_data_file:s0
+/data/misc/apexdata/com\.android\.scheduling(/.*)?    u:object_r:apex_scheduling_data_file:s0
+/apex               u:object_r:apex_mnt_dir:s0
+/dev/binder		u:object_r:binder_device:s0
+/dev/hwbinder		u:object_r:hwbinder_device:s0
+/dev/vndbinder		u:object_r:vndbinder_device:s0
+/postinstall/apex    u:object_r:postinstall_apex_mnt_dir:s0
+/system/bin/apexd                u:object_r:apexd_exec:s0
+/system/bin/servicemanager	u:object_r:servicemanager_exec:s0
+/system/bin/hwservicemanager	u:object_r:hwservicemanager_exec:s0

@@ -1,0 +1,26 @@
+# tracer: nop
+#
+# entries-in-buffer/entries-written: 14/14   #P:8
+#
+#                                _-----=> irqs-off/BH-disabled
+#                               / _----=> need-resched
+#                              | / _---=> hardirq/softirq
+#                              || / _--=> preempt-depth
+#                              ||| / _-=> migrate-disable
+#                              |||| /     delay
+#           TASK-PID     CPU#  |||||  TIMESTAMP  FUNCTION
+#              | |         |   |||||     |         |
+ android.hardwar-857     [006] d....  1513.482715: scm_in: (__qseecom_scm_call2_locked+0x0/0x21c [qseecom_dlkm]) command=0x30000006
+ android.hardwar-857     [006] .....  1513.483879: scm_out: (qseecom_scm_call+0xab0/0xcb8 [qseecom_dlkm] <- __qseecom_scm_call2_locked) ret=0
+ android.hardwar-857     [003] d....  1513.486460: scm_in: (__qseecom_scm_call2_locked+0x0/0x21c [qseecom_dlkm]) command=0x32000205
+ android.hardwar-857     [006] .....  1513.497187: scm_out: (qseecom_scm_call+0xab0/0xcb8 [qseecom_dlkm] <- __qseecom_scm_call2_locked) ret=0
+ android.hardwar-857     [005] d....  1513.501128: scm_in: (__qseecom_scm_call2_locked+0x0/0x21c [qseecom_dlkm]) command=0x30000006
+ android.hardwar-857     [007] .....  1513.510982: scm_out: (qseecom_scm_call+0xab0/0xcb8 [qseecom_dlkm] <- __qseecom_scm_call2_locked) ret=0
+ android.hardwar-857     [007] d....  1513.511609: scm_in: (__qseecom_scm_call2_locked+0x0/0x21c [qseecom_dlkm]) command=0x30000006
+ android.hardwar-857     [007] .....  1513.512464: scm_out: (qseecom_scm_call+0xab0/0xcb8 [qseecom_dlkm] <- __qseecom_scm_call2_locked) ret=0
+ android.hardwar-857     [007] d....  1513.512666: scm_in: (__qseecom_scm_call2_locked+0x0/0x21c [qseecom_dlkm]) command=0x30000006
+ android.hardwar-857     [007] .....  1513.513418: scm_out: (qseecom_scm_call+0xab0/0xcb8 [qseecom_dlkm] <- __qseecom_scm_call2_locked) ret=0
+ android.hardwar-857     [006] d....  1513.513795: scm_in: (__qseecom_scm_call2_locked+0x0/0x21c [qseecom_dlkm]) command=0x30000006
+ android.hardwar-857     [006] .....  1513.514483: scm_out: (qseecom_scm_call+0xab0/0xcb8 [qseecom_dlkm] <- __qseecom_scm_call2_locked) ret=0
+ android.hardwar-857     [007] d....  1513.515712: scm_in: (__qseecom_scm_call2_locked+0x0/0x21c [qseecom_dlkm]) command=0x30000006
+ android.hardwar-857     [007] .....  1513.524939: scm_out: (qseecom_scm_call+0xab0/0xcb8 [qseecom_dlkm] <- __qseecom_scm_call2_locked) ret=0

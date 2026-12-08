@@ -1,0 +1,113 @@
+{
+  "status": "PASS_OFFLINE_RUNTIME_UNVERIFIED",
+  "utc": "2026-11-15T13:41:37.652798+00:00",
+  "scope": "Independent read-only final v6 image checks; no image mutation or phone access.",
+  "dtbs": [
+    {
+      "index": 0,
+      "base_sha256": "7776020578be5ed9656c857e934ef6382a3be56bbdac474c5876384a061ad9bc",
+      "new_sha256": "b82a6c1a7b5bc8e4fa0c6317188b66d19f539bcdddc74e64e281467f2466b219",
+      "added_nodes": [
+        "/firmware/android",
+        "/firmware/android/vbmeta"
+      ],
+      "only_property_added": "/firmware/android/vbmeta/parts",
+      "value_hex": "7265636f7665727900",
+      "existing_properties_unchanged": true,
+      "reserved_memory_map_unchanged": true,
+      "fdt_version_and_cpuid_unchanged": true
+    },
+    {
+      "index": 1,
+      "base_sha256": "39ace676042021e37aa6a3cf1dcd7a27ee1379a9af15ba3a5268f2847b514d90",
+      "new_sha256": "92769ca734f3d642f2dbd0f543e219a93d857659013c64b86b6151bca00e8ad8",
+      "added_nodes": [
+        "/firmware/android",
+        "/firmware/android/vbmeta"
+      ],
+      "only_property_added": "/firmware/android/vbmeta/parts",
+      "value_hex": "7265636f7665727900",
+      "existing_properties_unchanged": true,
+      "reserved_memory_map_unchanged": true,
+      "fdt_version_and_cpuid_unchanged": true
+    },
+    {
+      "index": 2,
+      "base_sha256": "3b3c7b2a82e187e242042bbf112185ac2cce979d9ff1f326b33916e016adcc6c",
+      "new_sha256": "2b100f871745957efeaa3c4a99e30c1033e18010b74fd3c5d34b90d627d068f6",
+      "added_nodes": [
+        "/firmware/android",
+        "/firmware/android/vbmeta"
+      ],
+      "only_property_added": "/firmware/android/vbmeta/parts",
+      "value_hex": "7265636f7665727900",
+      "existing_properties_unchanged": true,
+      "reserved_memory_map_unchanged": true,
+      "fdt_version_and_cpuid_unchanged": true
+    },
+    {
+      "index": 3,
+      "base_sha256": "2f6895a2e6d684c82de70ef3565241976490dd82cd057e6cea5346a774ef00ab",
+      "new_sha256": "237edbd3cfc2d55cfcfc02a084a0ac17e250be071996d0eaaecaf7a1685bf725",
+      "added_nodes": [
+        "/firmware/android",
+        "/firmware/android/vbmeta"
+      ],
+      "only_property_added": "/firmware/android/vbmeta/parts",
+      "value_hex": "7265636f7665727900",
+      "existing_properties_unchanged": true,
+      "reserved_memory_map_unchanged": true,
+      "fdt_version_and_cpuid_unchanged": true
+    }
+  ],
+  "vendor_boot_preservation": {
+    "header_except_dtb_size_unchanged": true,
+    "ramdisk_unchanged": true,
+    "table_unchanged": true,
+    "bootconfig_unchanged": true
+  },
+  "root_avb": {
+    "signature_verification": "Both base/v6 SHA256_RSA2048 signatures independently checked using modular exponentiation and exact PKCS1v1.5 DigestInfo padding, plus stored digest comparison.",
+    "flags": 0,
+    "key_unchanged": true,
+    "public_key_sha256": "5ecab19376ee4217eaf88e43bd6c7656271e6a02f5f0f5096a79c8e66c6c6120",
+    "rollback_index_and_location_unchanged": true,
+    "only_descriptor_changed": "vendor_boot hash",
+    "recovery_and_system_chain_unchanged": true
+  },
+  "other_images_same_immutable_file_as_v5": [
+    "boot.img",
+    "dtbo.img",
+    "mi_ext.img",
+    "odm.img",
+    "product.img",
+    "recovery.img",
+    "super.img",
+    "system.img",
+    "system_ext.img",
+    "vbmeta_system.img",
+    "vendor.img",
+    "vendor_dlkm.img"
+  ],
+  "limits": "Four vendor DTBs examined directly. Overlay combinations covered by integration agent separate audit. Offline PASS does not prove node readiness/AVB mount/Android boot/Data decryption on phone.",
+  "integration_final_matrix_review": {
+    "path": "candidate-v6-recovery-node/dt-overlay-matrix.json",
+    "pairs": 36,
+    "applicable_pairs": 17,
+    "previously_matched_comparison_pair": {
+      "base": 1,
+      "overlay": 2,
+      "applicable": true,
+      "only_expected_property_and_empty_parent_nodes_added": true,
+      "ramoops_unchanged": true
+    },
+    "matrix_not_reexecuted": true,
+    "bootloader_actual_selection_proven": false,
+    "FINAL_GATE": "PASS_OFFLINE_RECOVERY_DEPENDENCY_FIX_ONLY",
+    "runtime_test_result": "NOT_RUN"
+  },
+  "final_image_sha256": {
+    "vendor_boot.img": "e9729bd2cce1a90be16507afdf595d964a1b2ded949643ae146a3ecebf20cad6",
+    "vbmeta.img": "9f92cb4938cb0041b097c03964ce32927aa16528d36a299adcad9a009193e9c4"
+  }
+}

@@ -1,0 +1,959 @@
+{
+  "scope": "Actual frozen v7 vendor ELF DT_NEEDED only; excludes runtime dlopen names, APK archives and other partitions.",
+  "elf_scanned": {
+    "32": 1096,
+    "64": 1746
+  },
+  "errors": [],
+  "consumers": [
+    {
+      "path": "/vendor/lib/libFace3D_hlos.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libQ6MSFR_manager_stub.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libSnpeDspV65Stub.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libSnpeDspV66Stub.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libSnpeHtpV68Stub.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libSnpeHtpV69Stub.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libSnpeHtpV73Stub.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libadsp_default_listener.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libadsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libcalculator.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libcalculator_htp.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libcdsp_default_listener.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libcvpcpuRev_skel.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libfastcvdsp_stub.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libfastcvopt.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libgnss.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libadsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libhta.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libhta_hexagon_runtime_snpe.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libopenvx.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libscveCommon.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libscveCommon_stub.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libscveObjectTracker_stub.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libsnpe_dsp_domains_v2.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libsnpe_dsp_domains_v3.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libsns_device_mode_stub.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libadsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libsns_direct_channel_stub.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libadsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libssc_default_listener.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libsdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libvpphcp.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libvpphvx.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libvppimmotion.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libadsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libvpplibrary.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/libxmi_slow_motion_mein.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib/sensors.ssc.so",
+      "bits": 32,
+      "rpc_needed": [
+        "libadsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/com.qti.feature2.anchorsync.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/com.qti.qseeutils.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libDspIOProxy_stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libFace3D_hlos.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libMapService.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libQ6MSFR_manager_stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libQnnHtpAltPrepV69Stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libSnpeDspV65Stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libSnpeDspV66Stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libSnpeHtpV68Stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libSnpeHtpV69Stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libSnpeHtpV73Stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libadsp_default_listener.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libadsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libaidenoiser.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libarcsoft_qnnhtp.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libarcsoft_super_night_raw.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libbitmlengine.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libbitmlenginev2.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libcalculator.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libcalculator_htp.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libcamera_nn_stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libcamlog.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libcamxfdengine.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libcamxhwnodecontext.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libcamxifestriping.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libcamximageformatutils.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libcdsp_default_listener.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libcvpcpuRev_skel.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libeye_tracking_dsp_sample_stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libfastcvdsp_stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libfastcvopt.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libgnss.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libadsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libhta.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libhta_hexagon_runtime_snpe.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libipebpsstriping.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libipebpsstriping170.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libipebpsstriping480.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libjpege.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libloadalgo_stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmctfengine_stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmialgo_aio_seg.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmialgo_ellc.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmialgo_globalsaliency.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmialgo_ie_capture.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmialgo_ie_preview.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmialgo_image_colourkeeping.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmialgo_pureView.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmialgo_rfs.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmialgo_snsc.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmialgo_utils.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmialgo_video_colourkeeping.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmialgo_video_enhance.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmialgo_video_seg_depth.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmiphone_capture_bokeh.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmiphone_preview_bokeh.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmmcamera_bestats.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmmcamera_cac3.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmmcamera_lscv35.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmmcamera_mfnr.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmmcamera_mfnr_t4.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libmmcamera_pdpc.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libopenvx.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libopestriping.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libqll.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libqll10.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libqvr_cam_cdsp_driver_stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libqvr_cdsp_driver_stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libscveCommon.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libscveCommon_stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libscveObjectTracker_stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libsfeShiftExtrapolation.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libsnpe_dsp_domains_v2.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libsnpe_dsp_domains_v3.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libsns_device_mode_stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libadsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libsns_direct_channel_stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libadsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libssc_default_listener.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libsdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libtfestriping.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libtracker_6dof_impl.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libubifocus.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libvideoBokeh.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libvpphcp.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libvpphvx.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libvppimmotion.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libadsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libvpplibrary.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libxmi_slow_motion_mein.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/libxmi_slow_motion_triger.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/sensors.ssc.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libadsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/camera/libQnnHtpV69Stub.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/hw/camera.qcom.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/camera/components/com.bots.node.vendortagwrite.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/camera/components/com.qti.camx.chiiqutils.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/camera/components/com.qti.node.eisv2.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/camera/components/com.qti.node.eisv3.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/camera/components/com.qti.node.gme.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/camera/components/com.qti.node.gyrornn.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/camera/components/com.qti.node.hdr10pgen.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/camera/components/com.qti.node.hdr10phist.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/camera/components/com.qti.node.ml.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/camera/components/com.qti.node.mlinference.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/camera/components/com.qti.node.swec.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/camera/components/com.qti.node.swregistration.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/camera/components/com.qti.stats.cnndriver.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    },
+    {
+      "path": "/vendor/lib64/camera/plugins/com.xiaomi.plugin.anchor.so",
+      "bits": 64,
+      "rpc_needed": [
+        "libcdsprpc.so"
+      ]
+    }
+  ],
+  "consumer_counts": {
+    "32": 32,
+    "64": 103
+  }
+}

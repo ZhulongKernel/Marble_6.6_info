@@ -1,0 +1,12 @@
+Candidate SHA256: db76f7896ced2b1e43b334db5d567375da3893bf93d4d0bb0f45acd52ba37d1e
+Rollback SHA256 for recovery_a and recovery_b: 5af2485e67ac04310b1f285571509b1adc8af082524cfe9652747a4ac17c0724
+Partition size: 104857600
+Only changed ramdisk entry: system/etc/fstab.postinstall
+Original parser field counts: [(15, 1), (17, 5)]
+New parser field counts: [(17, 5)]
+Original Recovery public key SHA1: 2597c218aae470a130f61162feaae70afd97f011
+AVB variant: SHA256_RSA4096; flags=0; rollback_index=1
+Original properties, boot header outside ramdisk size, and all other ramdisk entries match.
+Verifying image /var/tmp/yarp-lf-dx7mu_gq/recovery.img using key at /var/tmp/marble-r18-rsa4096.sxx4g9/aosp-rsa4096-test.pem
+vbmeta: Successfully verified footer and SHA256_RSA4096 vbmeta struct in /var/tmp/yarp-lf-dx7mu_gq/recovery.img
+recovery: Successfully verified sha256 hash of /var/tmp/yarp-lf-dx7mu_gq/recovery.img for image of 52928512 bytes

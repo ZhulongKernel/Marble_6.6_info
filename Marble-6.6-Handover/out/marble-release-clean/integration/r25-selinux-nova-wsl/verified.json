@@ -1,0 +1,40 @@
+{
+  "package_sha256": "2ca2b14a48b25f38949afc8e03274582267511a14ba8e47d977cf692e60d68e0",
+  "images": {
+    "nova": {
+      "vendor_dlkm": {
+        "bytes": 310378496,
+        "sha256": "37bb5f41c496907c921df431021091921ca3ca029644ece1b5e167ca50581741"
+      },
+      "vendor": {
+        "bytes": 1619030016,
+        "sha256": "6f9b8be0b0a849d85bc4acb65ebbd3d06c6639cae78b6c03d86cb12a367f073d"
+      },
+      "dtbo": {
+        "bytes": 25165824,
+        "sha256": "f567e68638fbc6bd6e4aec5906fa891a93dc79c71f7b1d3966cceee15ef877c1"
+      },
+      "vendor_boot": {
+        "bytes": 100663296,
+        "sha256": "f83a9d1ccf3a677d3dd5cb7372ddea58b29e71b1c3e8b0c9fd326b17038d5864"
+      },
+      "boot": {
+        "bytes": 201326592,
+        "sha256": "41e6e665e1ca4f04a51addb885166a7d4beb9cb539e04c2e2870ec1b51e0578c"
+      },
+      "recovery": {
+        "bytes": 104857600,
+        "sha256": "755aa13c43e4b6329f41c177fd6b17efed1d9d9f3c50fc92da7a5386f2f4fd1c"
+      },
+      "vbmeta": {
+        "bytes": 131072,
+        "sha256": "71b909d6e8aa3b1f1cc6860cce09e4c4c769b3e0da86d83b2e382ca7d7de34c1"
+      }
+    }
+  },
+  "vbmeta_flags": 3,
+  "disabled_source_fixture": false,
+  "rom_profile": "hypert-os406-marble",
+  "clean_hypert_fixture": false,
+  "device_tested": false
+}

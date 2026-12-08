@@ -1,0 +1,26 @@
+Permissive
+mounted product firmware properties:
+c85453fcafeaa53e2647836ad7a954be22cc5501b03310a5e2aa36e6ed5b0c9a  /mnt/product/app/WebViewGoogle64/WebViewGoogle64.apk
+Android runtime mounts:
+tmpfs /apex tmpfs rw,seclabel,nosuid,nodev,noexec,relatime,size=7735884k,nr_inodes=1933971,mode=755 0 0
+tmpfs /linkerconfig tmpfs rw,seclabel,nosuid,nodev,noexec,relatime,size=7735884k,nr_inodes=1933971,mode=755 0 0
+/dev/block/dm-2 /mnt/product erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/dm-3 /mnt/system erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/dm-4 /mnt/system_ext erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/loop0 /apex/com.android.vndk.v32 ext4 ro,seclabel,relatime 0 0
+/dev/block/bootdevice/by-name/persist /mnt/vendor/persist ext4 rw,seclabel,nosuid,nodev,noatime 0 0
+/dev/block/loop1 /apex/com.android.runtime erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/apex:
+total 8
+drwxr-xr-x 6 system system  117 1970-01-01 00:00 com.android.runtime
+drwxr-xr-x 6 system system 4096 1970-01-01 00:00 com.android.vndk.v32
+
+/dev/dri:
+total 0
+crw-rw-rw- 1 root graphics 226,   0 2026-11-21 09:26 card0
+crw-rw-rw- 1 root graphics 226, 128 2026-11-21 09:26 renderD128
+running Android-related processes:
+zygote and render dependency files:
+-rw-r--r-- 1 root root  23564842 2009-01-01 00:00 /mnt/system/system/apex/com.android.art.capex
+-rwxr-xr-x 1 root shell    51856 2009-01-01 00:00 /mnt/system/system/bin/app_process64
+-rwxr-xr-x 1 root shell   485472 2009-01-01 00:00 /mnt/system/system/bin/surfaceflinger

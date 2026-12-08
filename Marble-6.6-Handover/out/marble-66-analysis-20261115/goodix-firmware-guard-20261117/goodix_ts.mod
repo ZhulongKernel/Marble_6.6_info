@@ -1,0 +1,10 @@
+../modules/qcom/opensource/touch-drivers/./goodix_berlin_driver/goodix_ts_core.o
+../modules/qcom/opensource/touch-drivers/./goodix_berlin_driver/goodix_brl_hw.o
+../modules/qcom/opensource/touch-drivers/./goodix_berlin_driver/goodix_cfg_bin.o
+../modules/qcom/opensource/touch-drivers/./goodix_berlin_driver/goodix_ts_utils.o
+../modules/qcom/opensource/touch-drivers/./goodix_berlin_driver/goodix_brl_fwupdate.o
+../modules/qcom/opensource/touch-drivers/./goodix_berlin_driver/goodix_ts_tools.o
+../modules/qcom/opensource/touch-drivers/./goodix_berlin_driver/goodix_ts_gesture.o
+../modules/qcom/opensource/touch-drivers/./goodix_berlin_driver/goodix_ts_inspect.o
+../modules/qcom/opensource/touch-drivers/./goodix_berlin_driver/goodix_brl_spi.o
+../modules/qcom/opensource/touch-drivers/./goodix_berlin_driver/goodix_brl_i2c.o

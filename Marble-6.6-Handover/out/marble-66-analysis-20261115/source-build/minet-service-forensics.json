@@ -1,0 +1,181 @@
+{
+  "status": "READ_ONLY_MINET_SERVICE_INITIALIZATION_FORENSICS",
+  "official_blob": {
+    "path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\stock\\selected\\bin\\minetd",
+    "sha256": "8b8a9616e6b9ed075b58941c3551cc2c7368cddf5fb0b1844b7ab8de72ecfb73",
+    "ELF": "AArch64",
+    "executed": false
+  },
+  "old_module": {
+    "path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\stock\\dlkm-files\\minet.ko",
+    "sha256": "5511962ebcfe04f6ab0edb17ca23f206143d4b3be9cb097152f089619f9df36c",
+    "vermagic": "5.10.160-gki-gd28eeb36ae86",
+    "loaded_or_reused": false,
+    "observed_metadata": "driver for minet; Pengtao He <hepengtao@xiaomi.com>; minet_uid app uid to monitor; rtnl-link-minet"
+  },
+  "exact_first_family": {
+    "name": "minet_genl",
+    "multicast_group": "minet_event",
+    "genl_ctrl_resolve_call_VA": "0x5278",
+    "argument_materialization": "ADRP X1,0x3000; ADD X1,X1,0x485",
+    "negative_return_branch_VA": "0x5280 ->0x52c0 ->0x5240 log/error ->0x5258 returns-1"
+  },
+  "second_family_not_reached_when_first_fails": {
+    "name": "miwill_genl",
+    "multicast_group": "miwill_event",
+    "call_VA": "0x79ec"
+  },
+  "main_error_to_exit255": {
+    "call_first_init_VA": "0x50e0 ->0x51d0",
+    "negative_test": "0x50e4 branches0x5168",
+    "error_literal": "minetd_nl_init err",
+    "cleanup_then_return_VA": "0x51c0 MOV W0,-1; RET0x51cc",
+    "scope": "Static path consistent with saved log sequence; no live binary hash or syscall-return errno captured"
+  },
+  "service_role_from_official_artifact": {
+    "init_rc": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\stock\\vendor-etc\\init\\minetd.rc",
+    "observed_startup": "class main; /vendor/bin/minetd; /dev/socket/minetd; /data/vendor/minetd; boot writes TCP rmem/wmem",
+    "embedded_interfaces": [
+      "UID selection",
+      "flow statistics start/get/stop",
+      "socket priority",
+      "TCP congestion selection",
+      "traffic interface selection",
+      "game-prediction setting",
+      "MiWill iptables/fwmark/route commands",
+      "BPF packet capture routines"
+    ],
+    "role_inference": "Xiaomi per-application network monitoring/control and MiWill-related userspace daemon; full product feature semantics not established by string presence alone"
+  },
+  "saved_runtime_errors": [
+    {
+      "path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\device-test\\suspend-shutdown-20261116-power\\logcat.txt",
+      "sha256": "9d2d93f99301cdaf9317655eb0d00dd40bde58635d57146b09ccb4ba0811547d",
+      "matching_error_lines": 44,
+      "examples": [
+        {
+          "line": 8047,
+          "text": "11-16 10:12:32.302 16802 16802 E minetd-ntlk: Failed to resolve netlink family."
+        },
+        {
+          "line": 8048,
+          "text": "11-16 10:12:32.302 16802 16802 E minetd-main: minetd_nl_init err"
+        },
+        {
+          "line": 12371,
+          "text": "11-16 10:12:37.305 17531 17531 E minetd-ntlk: Failed to resolve netlink family."
+        },
+        {
+          "line": 12372,
+          "text": "11-16 10:12:37.305 17531 17531 E minetd-main: minetd_nl_init err"
+        },
+        {
+          "line": 14993,
+          "text": "11-16 10:12:42.533 18006 18006 E minetd-ntlk: Failed to resolve netlink family."
+        },
+        {
+          "line": 14994,
+          "text": "11-16 10:12:42.533 18006 18006 E minetd-main: minetd_nl_init err"
+        }
+      ]
+    },
+    {
+      "path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\device-test\\current-observation-20261116\\logcat.txt",
+      "sha256": "0d4182fcf7b5695b8d6cd416cc3822c1f66cc132e4f135735764c573db4cb363",
+      "matching_error_lines": 78,
+      "examples": [
+        {
+          "line": 110,
+          "text": "11-16 10:24:49.273 32056 32056 E minetd-ntlk: Failed to resolve netlink family."
+        },
+        {
+          "line": 111,
+          "text": "11-16 10:24:49.273 32056 32056 E minetd-main: minetd_nl_init err"
+        },
+        {
+          "line": 1141,
+          "text": "11-16 10:24:54.268 32341 32341 E minetd-ntlk: Failed to resolve netlink family."
+        },
+        {
+          "line": 1142,
+          "text": "11-16 10:24:54.268 32341 32341 E minetd-main: minetd_nl_init err"
+        },
+        {
+          "line": 2281,
+          "text": "11-16 10:24:59.290 32628 32628 E minetd-ntlk: Failed to resolve netlink family."
+        },
+        {
+          "line": 2282,
+          "text": "11-16 10:24:59.290 32628 32628 E minetd-main: minetd_nl_init err"
+        }
+      ]
+    }
+  ],
+  "fixed_snapshot_counts": {
+    "minetd_start_observations": 672,
+    "exit255_observations": 672,
+    "property_read_AVC_observations": 671,
+    "median_restart_start_interval_seconds": 5.009769999999662,
+    "earliest_exit_example": {
+      "uptime": 4127.650169,
+      "file": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\saved-sleep-log-snapshot\\live-capture\\kernel.txt",
+      "line": 117,
+      "text": "[ 4127.650169] init: Service 'minetd' (pid 6720) exited with status 255"
+    },
+    "earliest_AVC_example": {
+      "uptime": 4127.638875,
+      "file": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\saved-sleep-log-snapshot\\live-capture\\kernel.txt",
+      "line": 115,
+      "text": "[ 4127.638875] type=1400 audit(1794799216.180:8303): avc:  denied  { read } for  comm=\"minetd\" name=\"u:object_r:vendor_system_prop:s0\" dev=\"tmpfs\" ino=552 scontext=u:r:minetd:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0"
+    }
+  },
+  "source_availability": {
+    "local_full_pinned_6_6_source_and_modules": "No matching minet source path/registration found; all441 modules lack minet",
+    "official_marble_commit": "48952ed36228217531482b39d5bef13e7fd808ec",
+    "official_repository": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource",
+    "official_reviewed_subtrees": [
+      {
+        "subtree": "drivers/mihw",
+        "entries": 2,
+        "truncated": false,
+        "matches": []
+      },
+      {
+        "subtree": "drivers/misc",
+        "entries": 555,
+        "truncated": false,
+        "matches": []
+      },
+      {
+        "subtree": "drivers/net",
+        "entries": 5305,
+        "truncated": false,
+        "matches": []
+      },
+      {
+        "subtree": "drivers/staging",
+        "entries": 2540,
+        "truncated": false,
+        "matches": []
+      },
+      {
+        "subtree": "net",
+        "entries": 1984,
+        "truncated": false,
+        "matches": []
+      }
+    ],
+    "conclusion_scope": "No minet-named implementation found in these non-truncated official subtrees; not proof no source exists anywhere",
+    "build_status": "No verified matching implementation available to compile; never substitute or load old5.10 KO"
+  },
+  "evidence_limits": [
+    "Generic Netlink family resolve failure is direct service-initialization evidence; missing named module/family is strongly consistent, but no saved resolver errno proves all possible causes excluded",
+    "SELinux vendor_system_prop read denial is separately observed; property denial alone is not demonstrated as the reason for exit255",
+    "No minetd-related missing-library link failure observed; main/init logs show this binary reached its own code",
+    "CIT SIG11/frameBufferCallback is a separate userspace failure",
+    "No evidence establishes minetd/flags_health_check/CIT as cause of sleep/wake failure",
+    "REA open_binary identified the artifact, but its Windows providers rejected ARM64 ELF; addresses/strings above are read-only LLVM/binutils evidence, not claimed REA decompilation"
+  ],
+  "frozen_build_or_stage_changed": false,
+  "phone_access": false
+}

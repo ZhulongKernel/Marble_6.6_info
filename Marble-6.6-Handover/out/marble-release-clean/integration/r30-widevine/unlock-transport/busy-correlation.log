@@ -1,0 +1,17 @@
+[32m[   10.257935] [33mQSEECOM[0m: __qseecom_process_reentrancy: App(11) gfmar is blocked on listener 10
+[32m[   10.258627] [33mQSEECOM[0m: __qseecom_scm_call2_locked_trace: QSEE128 phase=raw-exit pid=2772 smc=0x32000207 wire_id=1 ret=0 tz_result=2 reply_session=2 reply_data=10
+[32m[   14.079583] [33mQSEECOM[0m: __qseecom_scm_call2_locked_trace: QSEE128 phase=raw-exit pid=2772 smc=0x32000207 wire_id=125 ret=0 tz_result=2 reply_session=126 reply_data=10
+[32m[   14.104301] [33mQSEECOM[0m: __qseecom_scm_call2_locked_trace: QSEE128 phase=raw-exit pid=2772 smc=0x32000207 wire_id=126 ret=0 tz_result=2 reply_session=127 reply_data=10
+[32m[   46.046789] [33mQSEECOM[31m: __qseecom_scm_call2_locked_trace: Secure World has been busy for 30 seconds!
+[32m[   60.382821] [33mQSEECOM[31m: __qseecom_scm_call2_locked_trace: Secure World has been busy for 30 seconds!
+[32m[   76.766814] [33mQSEECOM[31m: __qseecom_scm_call2_locked_trace: Secure World has been busy for 30 seconds!
+[32m[  107.490817] [33mQSEECOM[31m: __qseecom_scm_call2_locked_trace: Secure World has been busy for 30 seconds!
+11-22 14:05:00.851  2205  7339 I LockSettingsService: Verifying lockscreen credential for user 0
+11-22 14:05:17.748   921   921 E QSEECOMAPI: Error::send command ioctl failed. ret = -1, errno = 16
+11-22 14:05:17.749   996  1028 I keystore2: system/security/keystore2/watchdog/src/lib.rs:265 - Watchdog complete for: ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:04:46.484 UTC Pending: 31.265169103s Overdue 30.765169311s for r#TRUSTED_ENVIRONMENT
+11-22 14:05:33.687  1003  1003 E QSEECOMAPI: Error::send command ioctl failed. ret = -1, errno = 16
+11-22 14:05:33.687  2744  2744 W libbinder.Binder: Binder transaction to android.service.gatekeeper.IGateKeeperService, function: verifyChallenge, code: 3, took 31209ms. Data bytes: 252 Reply bytes: 12 Flags: 48
+11-22 14:05:50.071   921   921 E QSEECOMAPI: Error::send command ioctl failed. ret = -1, errno = 16
+11-22 14:05:50.071   996  1027 I keystore2: system/security/keystore2/watchdog/src/lib.rs:265 - Watchdog complete for: ThreadId(11) KeystoreSecurityLevel::generate_key: calling IKeyMintDevice::generateKey Started: 11-22 06:04:50.994 UTC Pending: 59.076888362s Overdue 54.07688857s for r#TRUSTED_ENVIRONMENT
+11-22 14:06:20.795   921   921 E QSEECOMAPI: Error::send command ioctl failed. ret = -1, errno = 16
+11-22 14:06:20.795   996  1028 I keystore2: system/security/keystore2/watchdog/src/lib.rs:265 - Watchdog complete for: ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:05:19.357 UTC Pending: 61.437869768s Overdue 60.937870081s for r#TRUSTED_ENVIRONMENT

@@ -1,0 +1,36 @@
+00000000000ad124 <algo::frameBufferCallback(unsigned char*, int, int, int, int)>:
+   ad124: d503233f     	paciasp
+   ad128: d10203ff     	sub	sp, sp, #0x80
+   ad12c: a9037bfd     	stp	x29, x30, [sp, #0x30]
+   ad130: a90467fa     	stp	x26, x25, [sp, #0x40]
+   ad134: a9055ff8     	stp	x24, x23, [sp, #0x50]
+   ad138: a90657f6     	stp	x22, x21, [sp, #0x60]
+   ad13c: a9074ff4     	stp	x20, x19, [sp, #0x70]
+   ad140: 9100c3fd     	add	x29, sp, #0x30
+   ad144: d53bd05a     	mrs	x26, TPIDR_EL0
+   ad148: f9401748     	ldr	x8, [x26, #0x28]
+   ad14c: 2a0503f5     	mov	w21, w5
+   ad150: 2a0403f6     	mov	w22, w4
+   ad154: 2a0303f7     	mov	w23, w3
+   ad158: 2a0203f8     	mov	w24, w2
+   ad15c: aa0103f9     	mov	x25, x1
+   ad160: aa0003f3     	mov	x19, x0
+   ad164: f81f83a8     	stur	x8, [x29, #-0x8]
+   ad168: 94005c6a     	bl	0xc4310 <atrace_get_enabled_tags@plt>
+   ad16c: 37000a60     	tbnz	w0, #0x0, 0xad2b8 <algo::frameBufferCallback(unsigned char*, int, int, int, int)+0x194>
+   ad170: 910a6274     	add	x20, x19, #0x298
+   ad174: aa1403e0     	mov	x0, x20
+   ad178: 94005d12     	bl	0xc45c0 <pthread_mutex_lock@plt>
+   ad17c: 6f00e400     	movi	v0.2d, #0000000000000000
+   ad180: ad0003e0     	stp	q0, q0, [sp]
+   ad184: f9405a68     	ldr	x8, [x19, #0xb0]
+   ad188: f9414a60     	ldr	x0, [x19, #0x290]
+   ad18c: b85a0101     	ldur	w1, [x8, #-0x60]
+   ad190: 910003e8     	mov	x8, sp
+   ad194: 52800067     	mov	w7, #0x3                // =3
+   ad198: aa1903e2     	mov	x2, x25
+   ad19c: 2a1803e3     	mov	w3, w24
+   ad1a0: 2a1703e4     	mov	w4, w23
+   ad1a4: 2a1603e5     	mov	w5, w22
+   ad1a8: 2a1503e6     	mov	w6, w21
+   ad1ac: 94005d11     	bl	0xc45f0 <_ZN8parseRgb12parseRgbDataEiPhiiiii@plt>

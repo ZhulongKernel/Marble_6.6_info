@@ -1,0 +1,256 @@
+{
+  "status": "STATIC_CONFIG_AND_SOURCE_INTERFACES_PRESENT_RUNTIME_DECRYPTION_UNVERIFIED",
+  "config_comparison": {
+    "debug": {
+      "PRINTK": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "PRINTK_TIME": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "PRINTK_CALLER": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "IKCONFIG": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "IKCONFIG_PROC": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "KALLSYMS": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "KALLSYMS_ALL": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "PSTORE": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "PSTORE_CONSOLE": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "PSTORE_PMSG": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "PSTORE_RAM": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "DYNAMIC_DEBUG_CORE": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "DYNAMIC_DEBUG": {
+        "stock": "n",
+        "donor": "n"
+      }
+    },
+    "crypto": {
+      "FS_ENCRYPTION": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "FS_ENCRYPTION_ALGS": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "FS_ENCRYPTION_INLINE_CRYPT": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "BLK_INLINE_ENCRYPTION": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "BLK_INLINE_ENCRYPTION_FALLBACK": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "DM_CRYPT": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "DM_DEFAULT_KEY": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "SCSI_UFSHCD": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "SCSI_UFS_CRYPTO": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "F2FS_FS": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "F2FS_FS_COMPRESSION": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "EXT4_FS": {
+        "stock": "y",
+        "donor": "y"
+      }
+    },
+    "security": {
+      "CFI_CLANG": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "SHADOW_CALL_STACK": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "MODVERSIONS": {
+        "stock": "y",
+        "donor": "y"
+      },
+      "MODULE_SIG": {
+        "stock": "n",
+        "donor": "y"
+      },
+      "MODULE_SIG_PROTECT": {
+        "stock": "n",
+        "donor": "y"
+      },
+      "MODULE_SIG_FORCE": {
+        "stock": "n",
+        "donor": "n"
+      },
+      "SECURITY_SELINUX": {
+        "stock": "y",
+        "donor": "y"
+      }
+    }
+  },
+  "config_differences": {
+    "debug": {},
+    "crypto": {},
+    "security": {
+      "MODULE_SIG": {
+        "stock": "n",
+        "donor": "y"
+      },
+      "MODULE_SIG_PROTECT": {
+        "stock": "n",
+        "donor": "y"
+      }
+    }
+  },
+  "stock_fstab_data_line": "/dev/block/bootdevice/by-name/userdata                  /data                  f2fs    noatime,nosuid,nodev,discard,reserve_root=32768,resgid=1065,fsync_mode=nobarrier,inlinecrypt,gc_merge,compress_mode=user,compress_cache,age_extent_cache,atgc    latemount,wait,check,formattable,fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0,keydirectory=/metadata/vold/metadata_encryption,metadata_encryption=aes-256-xts:wrappedkey_v0,quota,reservedsize=128M,sysfs_path=/sys/devices/platform/soc/1d84000.ufshc,checkpoint=fs",
+  "stock_crypto_policy_tokens": {
+    "fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0": true,
+    "metadata_encryption=aes-256-xts:wrappedkey_v0": true,
+    "keydirectory=/metadata/vold/metadata_encryption": true,
+    "inlinecrypt": true
+  },
+  "pinned_source_interfaces": {
+    "include/linux/blk-crypto.h": {
+      "BLK_CRYPTO_KEY_TYPE_HW_WRAPPED": true,
+      "blk_crypto_derive_sw_secret": true
+    },
+    "drivers/md/dm-default-key.c": {
+      "wrappedkey_v0": true,
+      "BLK_CRYPTO_KEY_TYPE_HW_WRAPPED": true
+    },
+    "drivers/ufs/host/ufshcd-crypto-qti.c": {
+      "BLK_CRYPTO_KEY_TYPE_HW_WRAPPED": true,
+      "qcom_ice_derive_sw_secret": true
+    },
+    "drivers/soc/qcom/ice.c": {
+      "qcom_scm_derive_sw_secret": true,
+      "qcom_scm_is_available": true
+    },
+    "drivers/firmware/qcom_scm.c": {
+      "qcom_scm_derive_sw_secret": true
+    },
+    "drivers/ufs/host/ufs-qcom.c": {
+      "ufshcd_qti_hba_init_crypto_capabilities": true,
+      "ufs_crypto_probe_check": true
+    }
+  },
+  "donor_early_storage_module_chain": {
+    "qcom-scm.ko": {
+      "direct_load_line": 54,
+      "declared_dependencies": [
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    "tmecom-intf.ko": {
+      "direct_load_line": 84,
+      "declared_dependencies": []
+    },
+    "qcom_ice.ko": {
+      "direct_load_line": 61,
+      "declared_dependencies": [
+        "tmecom-intf.ko",
+        "qcom-scm.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    "ufshcd-crypto-qti.ko": {
+      "direct_load_line": 86,
+      "declared_dependencies": [
+        "qcom_ice.ko",
+        "tmecom-intf.ko",
+        "qcom-scm.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    },
+    "ufs-qcom.ko": {
+      "direct_load_line": 85,
+      "declared_dependencies": [
+        "ufshcd-crypto-qti.ko",
+        "qcom_ice.ko",
+        "tmecom-intf.ko",
+        "sched-walt.ko",
+        "socinfo.ko",
+        "clk-qcom.ko",
+        "gdsc-regulator.ko",
+        "debug-regulator.ko",
+        "proxy-consumer.ko",
+        "phy-qcom-ufs.ko",
+        "qcom_ipc_logging.ko",
+        "minidump.ko",
+        "smem.ko",
+        "debug_symbol.ko",
+        "qcom-scm.ko",
+        "gh_rm_drv.ko",
+        "gh_msgq.ko",
+        "gh_dbl.ko",
+        "gh_arm_drv.ko"
+      ]
+    }
+  },
+  "module_chain_limit": "dependency metadata/direct load order only; new-kernel ABI, signing trust and successful probe are not proved",
+  "pending": [
+    "exact compiled modules+symbol CRC/signing trust for SCM/ICE/UFS/QTI stack",
+    "board DT ICE/UFS phandles, reserved memory and probe/load ordering",
+    "original vendor keymaster/gatekeeper/TEE and metadata/data preservation",
+    "real stock-ROM Data unlock and encrypted-file I/O after explicit device-test handoff"
+  ],
+  "pstore_note": "CONFIG_PSTORE_RAM=y only provides driver; matched DT reserved-memory must be verified separately; no arbitrary address added",
+  "logging_policy": "retain existing pstore/printk time/caller/config symbols; do not globally flood dynamic debug or enable KSU debug by default"
+}

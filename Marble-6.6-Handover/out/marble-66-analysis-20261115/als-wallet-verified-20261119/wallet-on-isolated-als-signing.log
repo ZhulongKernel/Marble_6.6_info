@@ -1,0 +1,37 @@
+Verifying image <WSL_HOME>/marble-verified-20261119/signed-wallet-on-isolated-als/vendor.img using key at <WSL_HOME>/marble-verified-20261119/keys/avb-test-rsa2048.pem
+vbmeta: Successfully verified footer and SHA256_RSA2048 vbmeta struct in <WSL_HOME>/marble-verified-20261119/signed-wallet-on-isolated-als/vendor.img
+vendor: Successfully verified sha256 hashtree of <WSL_HOME>/marble-verified-20261119/signed-wallet-on-isolated-als/vendor.img for image of 1600561152 bytes
+recovery: Successfully verified sha256 hash of <WSL_HOME>/marble-verified-20261119/signed-wallet-on-isolated-als/recovery.img for image of 72339456 bytes
+vendor_dlkm: Successfully verified sha256 hashtree of <WSL_HOME>/marble-verified-20261119/signed-wallet-on-isolated-als/vendor_dlkm.img for image of 307662848 bytes
+vendor: Successfully verified sha256 hashtree of <WSL_HOME>/marble-verified-20261119/signed-wallet-on-isolated-als/vendor.img for image of 1600561152 bytes
+{
+  "category": "wallet_on_isolated_als",
+  "payload": {
+    "file": "vendor_a.img",
+    "sha256": "55a9aa17524c573a27ae7427a61b36854700cbd07a87f34a72b89f9619b1367e",
+    "size": 1615413248
+  },
+  "roots": {
+    "vbmeta_a.img": {
+      "sha256": "c67f1b0f32b4f814030b3c6746ea6a9789f57e48b27483f7bdb80a3bcb6743ca",
+      "changed_descriptors": [
+        "vendor"
+      ]
+    }
+  },
+  "baseline_hashes": {
+    "vbmeta_a.img": "f1fbdb787303f20f04480da4b88f24bcfb8bbecd9d22c0bc3b36022d5175d001",
+    "vendor_a.img": "e9f6ca3896f8e855f444d4f49ac0bfa8224758b6c5cae67db40831a7a7b6583f",
+    "vendor_dlkm_a.img": "4c4ab139c1cd0227ac388274997e177a775b51198a2479babfede845c023245e",
+    "recovery-skyward-marble-6.6-fastbootd-r16-OFFLINE.img": "f76aa2536903699d864394a938e4b0ace799d2fdfa098a7555ea8bd03a7fc5dc",
+    "vbmeta_system_a.img": "19257a52de8eafe1af783e2ca9e3a98e1a643533e567521bb5721939f9d0dcd5"
+  },
+  "same_key_as_isolated_als": true,
+  "public_key_sha1": "a1695ae0530c7515e7603e7794379c310f53c502",
+  "root_flags": 0,
+  "partition_resize": false,
+  "changed_hash_tree_fully_verified": true,
+  "same_vendor_dlkm_descriptor_and_hash_tree_verified": true,
+  "existing_vbmeta_system_signer_verified": true,
+  "existing_r16_payload_hash_verified": true
+}

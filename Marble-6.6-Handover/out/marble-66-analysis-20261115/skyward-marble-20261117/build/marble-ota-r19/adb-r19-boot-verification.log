@@ -1,0 +1,14 @@
+Recovery PID: 209
+Kernel: 6.6.144-4k-g225ffe72c6f3-dirty; slot: _a
+809662205528f46b1602d5989eab65355e072da01b4a195f1a149e0f0d0cb72e  /dev/block/by-name/recovery_a
+c67f1b0f32b4f814030b3c6746ea6a9789f57e48b27483f7bdb80a3bcb6743ca  /dev/block/by-name/vbmeta_a
+-rw------- 1 root root 33837 2026-11-19 13:23 /tmp/skyward-recovery.log
+Recovery log FD: /tmp/skyward-recovery.log
+[   11.540152] marble 0.3.1 recovery up, misc command "boot-recovery" args [], asking for Menu
+[   11.720156] APEX com.android.vndk.v32 uses a 41906176-byte RAM backing file
+[   12.982450] Marble USB after controller load: Ok(
+[   13.031421] APEX com.android.runtime uses a 11436032-byte RAM backing file
+[   13.250670] for the phone's keys: start /vendor/bin/hw/android.hardware.security.keymint-service-qti, as system in system drmrpc, ready with android.hardware.security.keymint.IKeyMintDevice/default, registering android.hardware.security.sharedsecret.ISharedSecret/default as well, registering android.hardware.security.secureclock.ISecureClock/default as well, registering android.hardware.security.keymint.IRemotelyProvisionedComponent/default as well
+N: Name="gpio-keys"
+N: Name="pmic_pwrkey"
+N: Name="pmic_resin"

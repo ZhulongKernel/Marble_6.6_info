@@ -1,0 +1,160 @@
+baseline private 2026-11-19T16:57:40.0894012+08:00
+camera_config_sha256=9452f87a668546c071d87630e76ccd95eda45de23d85541e881b765187844877
+lens=front started=11-19 16:57:38.000
+2133
+1399
+enumerated camera=0 facing=0 requested_usable=0
+enumerated camera=1 facing=1 requested_usable=1
+submitted camera=1 dimensions=640x480 format=34 usage=256 sequence=0
+GRAPH_DURING_PREVIEW
+  11-19 16:57:43 : Device 1 is open. Client instance dump:
+END_GRAPH_DURING_PREVIEW
+camera=1 facing=front 640x480 frames=0 span_seconds=0.000 max_gap_ms=0.0 ordered=1 device_error=0 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=0 partial=0 complete=0 failed=0 lost=0 consumer_events=0 acquired=0 hardware_buffers=0 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=124
+2133
+17324
+11-19 16:58:08.959  1399  3356 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1536 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display][0xb400007e8cc07b70] Invalid Gralloc buffer [0x0] to import
+11-19 16:58:08.959  1399  3356 E CamX    : [ERROR][MEMMGR ] camximagebuffermanager.cpp:898 BindBufferManagerImageBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display] Failed in binding imported buffer, result=CamxResultENoMore
+11-19 16:58:08.959  1399  1883 E CamX    : [ERROR][CORE   ] camxnode.cpp:7456 CSLFenceCallback() Node::RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1 : Type 65538 portId=8 Fence 37 signaled with failure 2 in node fence handler FOR 188
+11-19 16:58:08.960  1399  3354 E CamX    : [ERROR][CORE   ] camxpipeline.cpp:4192 SinkPortFenceErrorSignaled() RealTimeFeatureZSLPreviewRawForThirdPartyApp_0_cam_1 Reporting stream done for stream=5, sequenceId=187 Buffer type=0 handle=0x0
+11-19 16:58:08.960  1399  3354 E CamX    : [ERROR][CORE   ] camxsession.cpp:6774 InjectResult() Session 0xb400007aa6c62630 [RealTimeFeatureZSLPreviewRawForThirdPartyApp] Reporting a buffer error to the framework for streamIndex 5 SeqId: 187 <-> ReqId: 188
+11-19 16:58:08.965  1399  3354 E CHIUSECASE: [ERROR  ] chitargetbuffermanager.cpp:828 UpdateTarget() [InputMetaTargetBuffer_RealTime_RealTimeFeatureZSLPreviewRawForThirdPartyApp] Get buffer 187 failed! Buffer Error
+11-19 16:58:09.121  1399  3355 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1899 GetStreamBuffer() Can't get buffer for stream 0xb400007e4c8ac538 : (0, 6, 0) : (avail, pending, used),m_initialized, m_errorState,bufferListsize: (1, 0, 0) requestQueueSize: 1:
+11-19 16:58:09.121  1399  3355 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1478 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display] Failed to get buffer from stream buffer manager
+11-19 16:58:09.121  1399  3355 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1536 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display][0xb400007e8cc0bbd0] Invalid Gralloc buffer [0x0] to import
+11-19 16:58:09.121  1399  3355 E CamX    : [ERROR][MEMMGR ] camximagebuffermanager.cpp:898 BindBufferManagerImageBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display] Failed in binding imported buffer, result=CamxResultENoMore
+11-19 16:58:09.121  1399  1883 E CamX    : [ERROR][CORE   ] camxnode.cpp:7456 CSLFenceCallback() Node::RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1 : Type 65538 portId=8 Fence 39 signaled with failure 2 in node fence handler FOR 189
+11-19 16:58:09.124  1399  3353 E CamX    : [ERROR][CORE   ] camxpipeline.cpp:4192 SinkPortFenceErrorSignaled() RealTimeFeatureZSLPreviewRawForThirdPartyApp_0_cam_1 Reporting stream done for stream=5, sequenceId=188 Buffer type=0 handle=0x0
+11-19 16:58:09.124  1399  3353 E CamX    : [ERROR][CORE   ] camxsession.cpp:6774 InjectResult() Session 0xb400007aa6c62630 [RealTimeFeatureZSLPreviewRawForThirdPartyApp] Reporting a buffer error to the framework for streamIndex 5 SeqId: 188 <-> ReqId: 189
+11-19 16:58:09.265  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007e4c8ac538, 3, 6, 3) : (Stream, status, pending, num_buff_req)
+11-19 16:58:09.265  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007e4c8ac538
+11-19 16:58:09.265  1399  3355 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1899 GetStreamBuffer() Can't get buffer for stream 0xb400007e4c8ac538 : (0, 3, 0) : (avail, pending, used),m_initialized, m_errorState,bufferListsize: (1, 0, 0) requestQueueSize: 0:
+11-19 16:58:09.265  1399  3355 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1478 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display] Failed to get buffer from stream buffer manager
+11-19 16:58:09.266  1399  3355 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1536 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display][0xb400007e8cc0cf20] Invalid Gralloc buffer [0x0] to import
+11-19 16:58:09.266  1399  3355 E CamX    : [ERROR][MEMMGR ] camximagebuffermanager.cpp:898 BindBufferManagerImageBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display] Failed in binding imported buffer, result=CamxResultENoMore
+11-19 16:58:09.266  1399  1883 E CamX    : [ERROR][CORE   ] camxnode.cpp:7456 CSLFenceCallback() Node::RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1 : Type 65538 portId=8 Fence 41 signaled with failure 2 in node fence handler FOR 190
+11-19 16:58:09.266  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007e4c8ac538, 3, 3, 3) : (Stream, status, pending, num_buff_req)
+11-19 16:58:09.266  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007e4c8ac538
+11-19 16:58:09.266  1399  3354 E CamX    : [ERROR][CORE   ] camxpipeline.cpp:4192 SinkPortFenceErrorSignaled() RealTimeFeatureZSLPreviewRawForThirdPartyApp_0_cam_1 Reporting stream done for stream=5, sequenceId=189 Buffer type=0 handle=0x0
+11-19 16:58:09.266  1399  3354 E CamX    : [ERROR][CORE   ] camxsession.cpp:6774 InjectResult() Session 0xb400007aa6c62630 [RealTimeFeatureZSLPreviewRawForThirdPartyApp] Reporting a buffer error to the framework for streamIndex 5 SeqId: 189 <-> ReqId: 190
+11-19 16:58:09.267  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007e4c8ac538, 3, 6, 6) : (Stream, status, pending, num_buff_req)
+11-19 16:58:09.268  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007e4c8ac538
+11-19 16:58:09.268  1399  3353 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1899 GetStreamBuffer() Can't get buffer for stream 0xb400007e4c8ac538 : (0, 6, 0) : (avail, pending, used),m_initialized, m_errorState,bufferListsize: (1, 0, 0) requestQueueSize: 1:
+11-19 16:58:09.268  1399  3353 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1478 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display] Failed to get buffer from stream buffer manager
+11-19 16:58:09.268  1399  3353 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1536 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display][0xb400007e8cc04e60] Invalid Gralloc buffer [0x0] to import
+11-19 16:58:09.268  1399  3353 E CamX    : [ERROR][MEMMGR ] camximagebuffermanager.cpp:898 BindBufferManagerImageBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display] Failed in binding imported buffer, result=CamxResultENoMore
+11-19 16:58:09.268  1399  1883 E CamX    : [ERROR][CORE   ] camxnode.cpp:7456 CSLFenceCallback() Node::RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1 : Type 65538 portId=8 Fence 38 signaled with failure 2 in node fence handler FOR 191
+11-19 16:58:09.268  1399  3354 E CamX    : [ERROR][CORE   ] camxpipeline.cpp:4192 SinkPortFenceErrorSignaled() RealTimeFeatureZSLPreviewRawForThirdPartyApp_0_cam_1 Reporting stream done for stream=5, sequenceId=190 Buffer type=0 handle=0x0
+11-19 16:58:09.268  1399  3354 E CamX    : [ERROR][CORE   ] camxsession.cpp:6774 InjectResult() Session 0xb400007aa6c62630 [RealTimeFeatureZSLPreviewRawForThirdPartyApp] Reporting a buffer error to the framework for streamIndex 5 SeqId: 190 <-> ReqId: 191
+11-19 16:58:09.268  1399  3353 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1899 GetStreamBuffer() Can't get buffer for stream 0xb400007e4c8ac538 : (0, 6, 0) : (avail, pending, used),m_initialized, m_errorState,bufferListsize: (1, 0, 0) requestQueueSize: 0:
+11-19 16:58:09.268  1399  3353 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1478 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display] Failed to get buffer from stream buffer manager
+11-19 16:58:09.268  1399  3353 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1536 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display][0xb400007e8cc0a880] Invalid Gralloc buffer [0x0] to import
+11-19 16:58:09.268  1399  3353 E CamX    : [ERROR][MEMMGR ] camximagebuffermanager.cpp:898 BindBufferManagerImageBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display] Failed in binding imported buffer, result=CamxResultENoMore
+11-19 16:58:09.269  1399  1883 E CamX    : [ERROR][CORE   ] camxnode.cpp:7456 CSLFenceCallback() Node::RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1 : Type 65538 portId=8 Fence 40 signaled with failure 2 in node fence handler FOR 192
+11-19 16:58:09.269  1399  3354 E CamX    : [ERROR][CORE   ] camxpipeline.cpp:4192 SinkPortFenceErrorSignaled() RealTimeFeatureZSLPreviewRawForThirdPartyApp_0_cam_1 Reporting stream done for stream=5, sequenceId=191 Buffer type=0 handle=0x0
+11-19 16:58:09.269  1399  3354 E CamX    : [ERROR][CORE   ] camxsession.cpp:6774 InjectResult() Session 0xb400007aa6c62630 [RealTimeFeatureZSLPreviewRawForThirdPartyApp] Reporting a buffer error to the framework for streamIndex 5 SeqId: 191 <-> ReqId: 192
+11-19 16:58:09.270  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007e4c8ac538, 3, 6, 6) : (Stream, status, pending, num_buff_req)
+11-19 16:58:09.270  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007e4c8ac538
+11-19 16:58:09.271  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007e4c8ac538, 3, 6, 6) : (Stream, status, pending, num_buff_req)
+11-19 16:58:09.271  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007e4c8ac538
+11-19 16:58:09.272  1399  1797 I CamX    : [ DUMP][HAL    ] camxhaldevice.cpp:3276 LogRequest() Frame Number ## REQUEST_ERROR ## RESULT_ERROR ## BUFFER_ERROR ## Shutter ##  Metadata[Rcvd/Tot] ## Output[Rcvd/Tot(inErr)] ## Input ## S0[Rcvd/StatusOK/BufErrNotify](0xb400007e4c8ac538)[0] ## 
+11-19 16:58:09.273  1399  3358 E CHIUSECASE: [ERROR  ] chitargetbuffermanager.cpp:828 UpdateTarget() [InputMetaTargetBuffer_RealTime_RealTimeFeatureZSLPreviewRawForThirdPartyApp] Get buffer 190 failed! Buffer Error
+11-19 16:58:09.273  1399  3358 E CHIUSECASE: [ERROR  ] chitargetbuffermanager.cpp:828 UpdateTarget() [InputMetaTargetBuffer_RealTime_RealTimeFeatureZSLPreviewRawForThirdPartyApp] Get buffer 191 failed! Buffer Error
+11-19 16:58:09.273  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007e4c8ac538, 3, 6, 6) : (Stream, status, pending, num_buff_req)
+11-19 16:58:09.273  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007e4c8ac538
+11-19 16:58:09.275  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007e4c8ac538, 3, 6, 6) : (Stream, status, pending, num_buff_req)
+11-19 16:58:09.275  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007e4c8ac538
+11-19 16:58:09.275  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007e4c8ac538, 3, 6, 6) : (Stream, status, pending, num_buff_req)
+11-19 16:58:09.275  1399 17148 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007e4c8ac538
+11-19 16:58:09.277  1399  3355 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:2 result:1
+11-19 16:58:09.277  1399  3355 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:2 result:1
+11-19 16:58:09.277  1399  3355 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:6 result:1
+11-19 16:58:09.277  1399  3353 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:17 result:1
+11-19 16:58:09.277  1399  3355 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:6 result:1
+11-19 16:58:09.277  1399  3355 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:6 result:1
+11-19 16:58:09.277  1399  3355 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:6 result:1
+11-19 16:58:09.277  1399  3355 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:6 result:1
+11-19 16:58:09.277  1399  3355 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:6 result:1
+11-19 16:58:09.277  1399  3355 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:6 result:1
+11-19 16:58:09.279  2133  3982 I Camera3-Device: CameraServiceWatchdog watch close process
+11-19 16:58:09.437 17324 17324 I CamX    : [CORE_CFG][CORE   ] camxoverridesettingsfile.cpp:546 DumpData() isNCSFlushFenceJobEnabled (0x9e6a8883) = TRUE
+lens=back started=11-19 16:58:14.000
+2133
+17324
+enumerated camera=0 facing=0 requested_usable=1
+submitted camera=0 dimensions=640x480 format=34 usage=256 sequence=0
+GRAPH_DURING_PREVIEW
+  11-19 16:58:19 : Device 0 is open. Client instance dump:
+END_GRAPH_DURING_PREVIEW
+camera=0 facing=back 640x480 frames=0 span_seconds=0.000 max_gap_ms=0.0 ordered=1 device_error=0 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=0 partial=0 complete=0 failed=0 lost=0 consumer_events=0 acquired=0 hardware_buffers=0 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=124
+2133
+17694
+11-19 16:58:45.080 17324 17425 E CamX    : [ERROR][CORE   ] camxpipeline.cpp:4192 SinkPortFenceErrorSignaled() RealTimeFeatureZSLPreviewRawForThirdPartyApp_0_cam_0 Reporting stream done for stream=5, sequenceId=189 Buffer type=0 handle=0x0
+11-19 16:58:45.081 17324 17425 E CamX    : [ERROR][CORE   ] camxsession.cpp:6774 InjectResult() Session 0xb4000079b2ed1630 [RealTimeFeatureZSLPreviewRawForThirdPartyApp] Reporting a buffer error to the framework for streamIndex 5 SeqId: 189 <-> ReqId: 190
+11-19 16:58:45.082 17324 17429 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1899 GetStreamBuffer() Can't get buffer for stream 0xb400007d5c177bb8 : (0, 6, 0) : (avail, pending, used),m_initialized, m_errorState,bufferListsize: (1, 0, 0) requestQueueSize: 1:
+11-19 16:58:45.082 17324 17429 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1478 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam0_OutputPortId8_Display] Failed to get buffer from stream buffer manager
+11-19 16:58:45.082 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007d5c177bb8, 3, 6, 6) : (Stream, status, pending, num_buff_req)
+11-19 16:58:45.082 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007d5c177bb8
+11-19 16:58:45.082 17324 17429 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1536 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam0_OutputPortId8_Display][0xb400007cbc4cc150] Invalid Gralloc buffer [0x0] to import
+11-19 16:58:45.082 17324 17429 E CamX    : [ERROR][MEMMGR ] camximagebuffermanager.cpp:898 BindBufferManagerImageBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam0_OutputPortId8_Display] Failed in binding imported buffer, result=CamxResultENoMore
+11-19 16:58:45.082 17324 17427 E CHIUSECASE: [ERROR  ] chitargetbuffermanager.cpp:828 UpdateTarget() [InputMetaTargetBuffer_RealTime_RealTimeFeatureZSLPreviewRawForThirdPartyApp] Get buffer 189 failed! Buffer Error
+11-19 16:58:45.082 17324 17355 E CamX    : [ERROR][CORE   ] camxnode.cpp:7456 CSLFenceCallback() Node::RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam0 : Type 65538 portId=8 Fence 47 signaled with failure 2 in node fence handler FOR 191
+11-19 16:58:45.082 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007d5c177bb8, 3, 6, 6) : (Stream, status, pending, num_buff_req)
+11-19 16:58:45.083 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007d5c177bb8
+11-19 16:58:45.083 17324 17426 E CamX    : [ERROR][CORE   ] camxpipeline.cpp:4192 SinkPortFenceErrorSignaled() RealTimeFeatureZSLPreviewRawForThirdPartyApp_0_cam_0 Reporting stream done for stream=5, sequenceId=190 Buffer type=0 handle=0x0
+11-19 16:58:45.083 17324 17426 E CamX    : [ERROR][CORE   ] camxsession.cpp:6774 InjectResult() Session 0xb4000079b2ed1630 [RealTimeFeatureZSLPreviewRawForThirdPartyApp] Reporting a buffer error to the framework for streamIndex 5 SeqId: 190 <-> ReqId: 191
+11-19 16:58:45.083 17324 17426 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1899 GetStreamBuffer() Can't get buffer for stream 0xb400007d5c177bb8 : (0, 6, 0) : (avail, pending, used),m_initialized, m_errorState,bufferListsize: (1, 0, 0) requestQueueSize: 1:
+11-19 16:58:45.083 17324 17426 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1478 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam0_OutputPortId8_Display] Failed to get buffer from stream buffer manager
+11-19 16:58:45.083 17324 17426 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1536 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam0_OutputPortId8_Display][0xb400007cbc4d9c30] Invalid Gralloc buffer [0x0] to import
+11-19 16:58:45.083 17324 17426 E CamX    : [ERROR][MEMMGR ] camximagebuffermanager.cpp:898 BindBufferManagerImageBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam0_OutputPortId8_Display] Failed in binding imported buffer, result=CamxResultENoMore
+11-19 16:58:45.083 17324 17355 E CamX    : [ERROR][CORE   ] camxnode.cpp:7456 CSLFenceCallback() Node::RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam0 : Type 65538 portId=8 Fence 49 signaled with failure 2 in node fence handler FOR 192
+11-19 16:58:45.084 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007d5c177bb8, 3, 6, 6) : (Stream, status, pending, num_buff_req)
+11-19 16:58:45.084 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007d5c177bb8
+11-19 16:58:45.084 17324 17425 E CHIUSECASE: [ERROR  ] chitargetbuffermanager.cpp:828 UpdateTarget() [InputMetaTargetBuffer_RealTime_RealTimeFeatureZSLPreviewRawForThirdPartyApp] Get buffer 190 failed! Buffer Error
+11-19 16:58:45.084 17324 17429 E CamX    : [ERROR][CORE   ] camxpipeline.cpp:4192 SinkPortFenceErrorSignaled() RealTimeFeatureZSLPreviewRawForThirdPartyApp_0_cam_0 Reporting stream done for stream=5, sequenceId=191 Buffer type=0 handle=0x0
+11-19 16:58:45.084 17324 17429 E CamX    : [ERROR][CORE   ] camxsession.cpp:6774 InjectResult() Session 0xb4000079b2ed1630 [RealTimeFeatureZSLPreviewRawForThirdPartyApp] Reporting a buffer error to the framework for streamIndex 5 SeqId: 191 <-> ReqId: 192
+11-19 16:58:45.084 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007d5c177bb8, 3, 6, 6) : (Stream, status, pending, num_buff_req)
+11-19 16:58:45.084 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007d5c177bb8
+11-19 16:58:45.084 17324 17428 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1899 GetStreamBuffer() Can't get buffer for stream 0xb400007d5c177bb8 : (0, 6, 0) : (avail, pending, used),m_initialized, m_errorState,bufferListsize: (1, 0, 0) requestQueueSize: 1:
+11-19 16:58:45.084 17324 17428 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1478 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam0_OutputPortId8_Display] Failed to get buffer from stream buffer manager
+11-19 16:58:45.084 17324 17428 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1536 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam0_OutputPortId8_Display][0xb400007cbc4d95c0] Invalid Gralloc buffer [0x0] to import
+11-19 16:58:45.084 17324 17428 E CamX    : [ERROR][MEMMGR ] camximagebuffermanager.cpp:898 BindBufferManagerImageBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam0_OutputPortId8_Display] Failed in binding imported buffer, result=CamxResultENoMore
+11-19 16:58:45.084 17324 17355 E CamX    : [ERROR][CORE   ] camxnode.cpp:7456 CSLFenceCallback() Node::RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam0 : Type 65538 portId=8 Fence 46 signaled with failure 2 in node fence handler FOR 193
+11-19 16:58:45.085 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007d5c177bb8, 3, 6, 6) : (Stream, status, pending, num_buff_req)
+11-19 16:58:45.085 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007d5c177bb8
+11-19 16:58:45.085 17324 17425 E CHIUSECASE: [ERROR  ] chitargetbuffermanager.cpp:828 UpdateTarget() [InputMetaTargetBuffer_RealTime_RealTimeFeatureZSLPreviewRawForThirdPartyApp] Get buffer 191 failed! Buffer Error
+11-19 16:58:45.085 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007d5c177bb8, 3, 6, 6) : (Stream, status, pending, num_buff_req)
+11-19 16:58:45.085 17324 17429 E CamX    : [ERROR][CORE   ] camxpipeline.cpp:4192 SinkPortFenceErrorSignaled() RealTimeFeatureZSLPreviewRawForThirdPartyApp_0_cam_0 Reporting stream done for stream=5, sequenceId=192 Buffer type=0 handle=0x0
+11-19 16:58:45.085 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007d5c177bb8
+11-19 16:58:45.085 17324 17429 E CamX    : [ERROR][CORE   ] camxsession.cpp:6774 InjectResult() Session 0xb4000079b2ed1630 [RealTimeFeatureZSLPreviewRawForThirdPartyApp] Reporting a buffer error to the framework for streamIndex 5 SeqId: 192 <-> ReqId: 193
+11-19 16:58:45.087 17324 17425 E CHIUSECASE: [ERROR  ] chitargetbuffermanager.cpp:828 UpdateTarget() [InputMetaTargetBuffer_RealTime_RealTimeFeatureZSLPreviewRawForThirdPartyApp] Get buffer 192 failed! Buffer Error
+11-19 16:58:45.087 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007d5c177bb8, 3, 6, 6) : (Stream, status, pending, num_buff_req)
+11-19 16:58:45.087 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007d5c177bb8
+11-19 16:58:45.095 17324 17501 I CamX    : [ DUMP][HAL    ] camxhaldevice.cpp:3276 LogRequest() Frame Number ## REQUEST_ERROR ## RESULT_ERROR ## BUFFER_ERROR ## Shutter ##  Metadata[Rcvd/Tot] ## Output[Rcvd/Tot(inErr)] ## Input ## S0[Rcvd/StatusOK/BufErrNotify](0xb400007d5c177bb8)[0] ## 
+11-19 16:58:45.098 17324 17427 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:42 result:1
+11-19 16:58:45.098 17324 17425 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:3 result:1
+11-19 16:58:45.098 17324 17425 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:3 result:1
+11-19 16:58:45.098 17324 17425 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:15 result:1
+11-19 16:58:45.098 17324 17425 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:15 result:1
+11-19 16:58:45.098 17324 17425 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:15 result:1
+11-19 16:58:45.098 17324 17425 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:15 result:1
+11-19 16:58:45.098 17324 17425 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:15 result:1
+11-19 16:58:45.098 17324 17425 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:15 result:1
+11-19 16:58:45.098 17324 17425 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:15 result:1
+11-19 16:58:45.099 17324 17428 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:1 result:1
+11-19 16:58:45.099 17324 17428 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:1 result:1
+11-19 16:58:45.099 17324 17428 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:5 result:1
+11-19 16:58:45.099 17324 17428 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:5 result:1
+11-19 16:58:45.099 17324 17427 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:30 result:1
+11-19 16:58:45.099 17324 17428 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:5 result:1
+11-19 16:58:45.099 17324 17428 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:5 result:1
+11-19 16:58:45.099 17324 17428 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:5 result:1
+11-19 16:58:45.099 17324 17428 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:5 result:1
+11-19 16:58:45.099 17324 17428 E CamX    : [ERROR][CSL    ] camxcslhw.cpp:4126 CSLFenceSignalHW() Sync Signal() failed: hFence:5 result:1
+11-19 16:58:45.100 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1633 OnStreamBufferDone() Buffer ERROR Index 0 (0xb400007d5c177bb8, 3, 6, 6) : (Stream, status, pending, num_buff_req)
+11-19 16:58:45.100 17324 17559 E CHIUSECASE: [ERROR  ] chxstreambuffermanager.cpp:1677 OnStreamBufferDone() ERROR status 4 ps_status 3 index 0 stream 0xb400007d5c177bb8
+11-19 16:58:45.258 17694 17694 I CamX    : [CORE_CFG][CORE   ] camxoverridesettingsfile.cpp:546 DumpData() isNCSFlushFenceJobEnabled (0x9e6a8883) = TRUE
+temporary_files_removed=true

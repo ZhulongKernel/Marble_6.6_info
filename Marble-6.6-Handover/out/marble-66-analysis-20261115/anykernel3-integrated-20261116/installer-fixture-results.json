@@ -1,0 +1,288 @@
+{
+  "status": "PASS_MOCKED_RECOVERY_CONTROL_FLOW_ONLY",
+  "cases": [
+    {
+      "case": "yes",
+      "exit": 0,
+      "restore_checked": true,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": [
+        "backup",
+        "lptools:unmap:vendor_dlkm_a",
+        "lptools:resize:vendor_dlkm_a",
+        "lptools:map:vendor_dlkm_a",
+        "dd:vendor_dlkm_a",
+        "dd:recovery_a",
+        "dd:vbmeta_a"
+      ]
+    },
+    {
+      "case": "real_zip",
+      "exit": 0,
+      "restore_checked": true,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": [
+        "backup",
+        "lptools:unmap:vendor_dlkm_a",
+        "lptools:resize:vendor_dlkm_a",
+        "lptools:map:vendor_dlkm_a",
+        "dd:vendor_dlkm_a",
+        "dd:recovery_a",
+        "dd:vbmeta_a"
+      ]
+    },
+    {
+      "case": "yes",
+      "exit": 0,
+      "restore_checked": true,
+      "wrong_restore_serial": true,
+      "bad_restore_image": false,
+      "actions": [
+        "backup",
+        "lptools:unmap:vendor_dlkm_a",
+        "lptools:resize:vendor_dlkm_a",
+        "lptools:map:vendor_dlkm_a",
+        "dd:vendor_dlkm_a",
+        "dd:recovery_a",
+        "dd:vbmeta_a"
+      ]
+    },
+    {
+      "case": "yes",
+      "exit": 0,
+      "restore_checked": true,
+      "wrong_restore_serial": false,
+      "bad_restore_image": true,
+      "actions": [
+        "backup",
+        "lptools:unmap:vendor_dlkm_a",
+        "lptools:resize:vendor_dlkm_a",
+        "lptools:map:vendor_dlkm_a",
+        "dd:vendor_dlkm_a",
+        "dd:recovery_a",
+        "dd:vbmeta_a"
+      ]
+    },
+    {
+      "case": "no",
+      "exit": 0,
+      "restore_checked": false,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": [
+        "lptools:unmap:vendor_dlkm_a",
+        "lptools:resize:vendor_dlkm_a",
+        "lptools:map:vendor_dlkm_a",
+        "dd:vendor_dlkm_a",
+        "dd:recovery_a",
+        "dd:vbmeta_a"
+      ]
+    },
+    {
+      "case": "timeout",
+      "exit": 1,
+      "restore_checked": false,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": []
+    },
+    {
+      "case": "wrong_slot",
+      "exit": 1,
+      "restore_checked": false,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": []
+    },
+    {
+      "case": "wrong_sku",
+      "exit": 1,
+      "restore_checked": false,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": []
+    },
+    {
+      "case": "snapshot",
+      "exit": 1,
+      "restore_checked": false,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": []
+    },
+    {
+      "case": "no_space",
+      "exit": 1,
+      "restore_checked": false,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": []
+    },
+    {
+      "case": "no_dynamic_space",
+      "exit": 1,
+      "restore_checked": false,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": []
+    },
+    {
+      "case": "wrong_group",
+      "exit": 1,
+      "restore_checked": false,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": []
+    },
+    {
+      "case": "bad_source_recovery",
+      "exit": 1,
+      "restore_checked": false,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": []
+    },
+    {
+      "case": "bad_source_boot",
+      "exit": 1,
+      "restore_checked": false,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": []
+    },
+    {
+      "case": "backup_failure",
+      "exit": 1,
+      "restore_checked": false,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": [
+        "backup"
+      ]
+    },
+    {
+      "case": "partial_recovery",
+      "exit": 1,
+      "restore_checked": true,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": [
+        "backup",
+        "lptools:unmap:vendor_dlkm_a",
+        "lptools:resize:vendor_dlkm_a",
+        "lptools:map:vendor_dlkm_a",
+        "dd:vendor_dlkm_a",
+        "dd:recovery_a"
+      ]
+    },
+    {
+      "case": "corrupt_vendor_dlkm_a",
+      "exit": 1,
+      "restore_checked": false,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": []
+    },
+    {
+      "case": "corrupt_recovery_a",
+      "exit": 1,
+      "restore_checked": false,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": []
+    },
+    {
+      "case": "corrupt_vbmeta_a",
+      "exit": 1,
+      "restore_checked": false,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": []
+    },
+    {
+      "case": "fail_lptools:unmap:vendor_dlkm_a",
+      "exit": 1,
+      "restore_checked": true,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": [
+        "backup",
+        "lptools:unmap:vendor_dlkm_a"
+      ]
+    },
+    {
+      "case": "fail_lptools:resize:vendor_dlkm_a",
+      "exit": 1,
+      "restore_checked": true,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": [
+        "backup",
+        "lptools:unmap:vendor_dlkm_a",
+        "lptools:resize:vendor_dlkm_a"
+      ]
+    },
+    {
+      "case": "fail_lptools:map:vendor_dlkm_a",
+      "exit": 1,
+      "restore_checked": true,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": [
+        "backup",
+        "lptools:unmap:vendor_dlkm_a",
+        "lptools:resize:vendor_dlkm_a",
+        "lptools:map:vendor_dlkm_a"
+      ]
+    },
+    {
+      "case": "fail_dd:vendor_dlkm_a",
+      "exit": 1,
+      "restore_checked": true,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": [
+        "backup",
+        "lptools:unmap:vendor_dlkm_a",
+        "lptools:resize:vendor_dlkm_a",
+        "lptools:map:vendor_dlkm_a",
+        "dd:vendor_dlkm_a"
+      ]
+    },
+    {
+      "case": "fail_dd:recovery_a",
+      "exit": 1,
+      "restore_checked": true,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": [
+        "backup",
+        "lptools:unmap:vendor_dlkm_a",
+        "lptools:resize:vendor_dlkm_a",
+        "lptools:map:vendor_dlkm_a",
+        "dd:vendor_dlkm_a",
+        "dd:recovery_a"
+      ]
+    },
+    {
+      "case": "fail_dd:vbmeta_a",
+      "exit": 1,
+      "restore_checked": true,
+      "wrong_restore_serial": false,
+      "bad_restore_image": false,
+      "actions": [
+        "backup",
+        "lptools:unmap:vendor_dlkm_a",
+        "lptools:resize:vendor_dlkm_a",
+        "lptools:map:vendor_dlkm_a",
+        "dd:vendor_dlkm_a",
+        "dd:recovery_a",
+        "dd:vbmeta_a"
+      ]
+    }
+  ],
+  "device_write_tested": false,
+  "limitations": "regular simulated files, fake block tools, Recovery shell under QEMU"
+}

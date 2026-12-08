@@ -1,0 +1,338 @@
+os2-qti_battery_charger_main.ko
+typec_mode has 1 attributes
+  show callback at 0xdc18
+
+<WORKSPACE_ROOT>/out/marble-release-clean/integration/sleep-diag/charge-protocol/os2-qti_battery_charger_main.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+000000000000dc18 <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc18:      	bti	c
+    dc1c:      	b	0xdc1c <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc1c:  R_AARCH64_JUMP26	typec_mode_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc20 <fg1_cell1_vol_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc20:      	bti	c
+    dc24:      	b	0xdc24 <fg1_cell1_vol_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc24:  R_AARCH64_JUMP26	fg1_cell1_vol_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc28 <thermal_remove_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc28:      	bti	c
+    dc2c:      	b	0xdc2c <thermal_remove_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc2c:  R_AARCH64_JUMP26	thermal_remove_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc30 <master_smb1396_online_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc30:      	bti	c
+    dc34:      	b	0xdc34 <master_smb1396_online_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc34:  R_AARCH64_JUMP26	master_smb1396_online_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc38 <real_type_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc38:      	bti	c
+    dc3c:      	b	0xdc3c <real_type_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc3c:  R_AARCH64_JUMP26	real_type_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc40 <soc_decimal_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc40:      	bti	c
+    dc44:      	b	0xdc44 <soc_decimal_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc44:  R_AARCH64_JUMP26	soc_decimal_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc48 <cc_toggle_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc48:      	bti	c
+    dc4c:      	b	0xdc4c <cc_toggle_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc4c:  R_AARCH64_JUMP26	cc_toggle_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc50 <fg_vendor_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc50:      	bti	c
+    dc54:      	b	0xdc54 <fg_vendor_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc54:  R_AARCH64_JUMP26	fg_vendor_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc58 <current_deviation_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc58:      	bti	c
+    dc5c:      	b	0xdc5c <current_deviation_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc5c:  R_AARCH64_JUMP26	current_deviation_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc60 <mtbf_current_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc60:      	bti	c
+    dc64:      	b	0xdc64 <mtbf_current_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc64:  R_AARCH64_JUMP26	mtbf_current_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc68 <fake_soc_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc68:      	bti	c
+    dc6c:      	b	0xdc6c <fake_soc_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc6c:  R_AARCH64_JUMP26	fake_soc_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc70 <start_learn_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc70:      	bti	c
+    dc74:      	b	0xdc74 <start_learn_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc74:  R_AARCH64_JUMP26	start_learn_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc78 <chip_ok_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc78:      	bti	c
+
+vbus_disable has 1 attributes
+  show callback at 0xde30
+
+<WORKSPACE_ROOT>/out/marble-release-clean/integration/sleep-diag/charge-protocol/os2-qti_battery_charger_main.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+000000000000de30 <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de30:      	bti	c
+    de34:      	b	0xde34 <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de34:  R_AARCH64_JUMP26	vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de38 <fake_soh_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de38:      	bti	c
+    de3c:      	b	0xde3c <fake_soh_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de3c:  R_AARCH64_JUMP26	fake_soh_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de40 <slave_smb1396_iin_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de40:      	bti	c
+    de44:      	b	0xde44 <slave_smb1396_iin_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de44:  R_AARCH64_JUMP26	slave_smb1396_iin_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de48 <over_vol_duration_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de48:      	bti	c
+    de4c:      	b	0xde4c <over_vol_duration_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de4c:  R_AARCH64_JUMP26	over_vol_duration_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de50 <input_suspend_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de50:      	bti	c
+    de54:      	b	0xde54 <input_suspend_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de54:  R_AARCH64_JUMP26	input_suspend_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de58 <set_learn_power_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de58:      	bti	c
+    de5c:      	b	0xde5c <set_learn_power_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de5c:  R_AARCH64_JUMP26	set_learn_power_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de60 <pdo2_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de60:      	bti	c
+    de64:      	b	0xde64 <pdo2_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de64:  R_AARCH64_JUMP26	pdo2_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de68 <authentic_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de68:      	bti	c
+    de6c:      	b	0xde6c <authentic_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de6c:  R_AARCH64_JUMP26	authentic_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de70 <usb_typec_compliant_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de70:      	bti	c
+    de74:      	b	0xde74 <usb_typec_compliant_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de74:  R_AARCH64_JUMP26	usb_typec_compliant_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de78 <fastchg_mode_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de78:      	bti	c
+    de7c:      	b	0xde7c <fastchg_mode_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de7c:  R_AARCH64_JUMP26	fastchg_mode_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de80 <fg1_current_max_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de80:      	bti	c
+    de84:      	b	0xde84 <fg1_current_max_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de84:  R_AARCH64_JUMP26	fg1_current_max_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de88 <bq2597x_battery_present_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de88:      	bti	c
+    de8c:      	b	0xde8c <bq2597x_battery_present_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de8c:  R_AARCH64_JUMP26	bq2597x_battery_present_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de90 <average_current_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de90:      	bti	c
+
+  store callback at 0xe188
+
+<WORKSPACE_ROOT>/out/marble-release-clean/integration/sleep-diag/charge-protocol/os2-qti_battery_charger_main.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+000000000000e188 <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    e188:      	bti	c
+    e18c:      	b	0xe18c <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000e18c:  R_AARCH64_JUMP26	vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000e190 <shutdown_delay_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    e190:      	bti	c
+    e194:      	b	0xe194 <shutdown_delay_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000e194:  R_AARCH64_JUMP26	shutdown_delay_store$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000e198 <thermal_board_temp_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    e198:      	bti	c
+    e19c:      	b	0xe19c <thermal_board_temp_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000e19c:  R_AARCH64_JUMP26	thermal_board_temp_store$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000e1a0 <fake_cycle_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    e1a0:      	bti	c
+    e1a4:      	b	0xe1a4 <fake_cycle_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000e1a4:  R_AARCH64_JUMP26	fake_cycle_store$98471c6e1b6d322082788f7ed0a47a83
+
+reverse_chg_mode has 0 attributes
+reverse_chg_state has 0 attributes
+os3-qti_battery_charger_main.ko
+typec_mode has 1 attributes
+  show callback at 0xdc18
+
+<WORKSPACE_ROOT>/out/marble-release-clean/integration/sleep-diag/charge-protocol/os3-qti_battery_charger_main.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+000000000000dc18 <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc18:      	bti	c
+    dc1c:      	b	0xdc1c <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc1c:  R_AARCH64_JUMP26	typec_mode_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc20 <fg1_cell1_vol_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc20:      	bti	c
+    dc24:      	b	0xdc24 <fg1_cell1_vol_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc24:  R_AARCH64_JUMP26	fg1_cell1_vol_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc28 <thermal_remove_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc28:      	bti	c
+    dc2c:      	b	0xdc2c <thermal_remove_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc2c:  R_AARCH64_JUMP26	thermal_remove_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc30 <master_smb1396_online_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc30:      	bti	c
+    dc34:      	b	0xdc34 <master_smb1396_online_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc34:  R_AARCH64_JUMP26	master_smb1396_online_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc38 <real_type_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc38:      	bti	c
+    dc3c:      	b	0xdc3c <real_type_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc3c:  R_AARCH64_JUMP26	real_type_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc40 <soc_decimal_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc40:      	bti	c
+    dc44:      	b	0xdc44 <soc_decimal_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc44:  R_AARCH64_JUMP26	soc_decimal_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc48 <cc_toggle_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc48:      	bti	c
+    dc4c:      	b	0xdc4c <cc_toggle_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc4c:  R_AARCH64_JUMP26	cc_toggle_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc50 <fg_vendor_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc50:      	bti	c
+    dc54:      	b	0xdc54 <fg_vendor_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc54:  R_AARCH64_JUMP26	fg_vendor_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc58 <current_deviation_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc58:      	bti	c
+    dc5c:      	b	0xdc5c <current_deviation_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc5c:  R_AARCH64_JUMP26	current_deviation_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc60 <mtbf_current_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc60:      	bti	c
+    dc64:      	b	0xdc64 <mtbf_current_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc64:  R_AARCH64_JUMP26	mtbf_current_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc68 <fake_soc_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc68:      	bti	c
+    dc6c:      	b	0xdc6c <fake_soc_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc6c:  R_AARCH64_JUMP26	fake_soc_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc70 <start_learn_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc70:      	bti	c
+    dc74:      	b	0xdc74 <start_learn_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000dc74:  R_AARCH64_JUMP26	start_learn_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000dc78 <chip_ok_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    dc78:      	bti	c
+
+vbus_disable has 1 attributes
+  show callback at 0xde30
+
+<WORKSPACE_ROOT>/out/marble-release-clean/integration/sleep-diag/charge-protocol/os3-qti_battery_charger_main.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+000000000000de30 <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de30:      	bti	c
+    de34:      	b	0xde34 <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de34:  R_AARCH64_JUMP26	vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de38 <fake_soh_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de38:      	bti	c
+    de3c:      	b	0xde3c <fake_soh_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de3c:  R_AARCH64_JUMP26	fake_soh_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de40 <slave_smb1396_iin_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de40:      	bti	c
+    de44:      	b	0xde44 <slave_smb1396_iin_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de44:  R_AARCH64_JUMP26	slave_smb1396_iin_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de48 <over_vol_duration_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de48:      	bti	c
+    de4c:      	b	0xde4c <over_vol_duration_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de4c:  R_AARCH64_JUMP26	over_vol_duration_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de50 <input_suspend_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de50:      	bti	c
+    de54:      	b	0xde54 <input_suspend_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de54:  R_AARCH64_JUMP26	input_suspend_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de58 <set_learn_power_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de58:      	bti	c
+    de5c:      	b	0xde5c <set_learn_power_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de5c:  R_AARCH64_JUMP26	set_learn_power_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de60 <pdo2_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de60:      	bti	c
+    de64:      	b	0xde64 <pdo2_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de64:  R_AARCH64_JUMP26	pdo2_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de68 <authentic_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de68:      	bti	c
+    de6c:      	b	0xde6c <authentic_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de6c:  R_AARCH64_JUMP26	authentic_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de70 <usb_typec_compliant_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de70:      	bti	c
+    de74:      	b	0xde74 <usb_typec_compliant_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de74:  R_AARCH64_JUMP26	usb_typec_compliant_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de78 <fastchg_mode_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de78:      	bti	c
+    de7c:      	b	0xde7c <fastchg_mode_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de7c:  R_AARCH64_JUMP26	fastchg_mode_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de80 <fg1_current_max_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de80:      	bti	c
+    de84:      	b	0xde84 <fg1_current_max_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de84:  R_AARCH64_JUMP26	fg1_current_max_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de88 <bq2597x_battery_present_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de88:      	bti	c
+    de8c:      	b	0xde8c <bq2597x_battery_present_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000de8c:  R_AARCH64_JUMP26	bq2597x_battery_present_show$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000de90 <average_current_show$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    de90:      	bti	c
+
+  store callback at 0xe188
+
+<WORKSPACE_ROOT>/out/marble-release-clean/integration/sleep-diag/charge-protocol/os3-qti_battery_charger_main.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+000000000000e188 <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    e188:      	bti	c
+    e18c:      	b	0xe18c <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000e18c:  R_AARCH64_JUMP26	vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000e190 <shutdown_delay_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    e190:      	bti	c
+    e194:      	b	0xe194 <shutdown_delay_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000e194:  R_AARCH64_JUMP26	shutdown_delay_store$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000e198 <thermal_board_temp_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    e198:      	bti	c
+    e19c:      	b	0xe19c <thermal_board_temp_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000e19c:  R_AARCH64_JUMP26	thermal_board_temp_store$98471c6e1b6d322082788f7ed0a47a83
+
+000000000000e1a0 <fake_cycle_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt>:
+    e1a0:      	bti	c
+    e1a4:      	b	0xe1a4 <fake_cycle_store$98471c6e1b6d322082788f7ed0a47a83.cfi_jt+0x4>
+		000000000000e1a4:  R_AARCH64_JUMP26	fake_cycle_store$98471c6e1b6d322082788f7ed0a47a83
+
+reverse_chg_mode has 0 attributes
+reverse_chg_state has 0 attributes

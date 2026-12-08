@@ -1,0 +1,23 @@
+{
+  "original_sha256": "f66e4dc716bd1812bbfe3b98da3e34df0009d77f97e1701f50209976f7c28a56",
+  "candidate_sha256": "ddcf1414cae354e113f4f21b4198023dd9efd5ce6b9d28ec7e5a21f66b29cd9f",
+  "original_import_crcs_preserved": 722,
+  "new_imports_match_active_kernel": {
+    "compat_ptr_ioctl": "0x59d542c5"
+  },
+  "exported_symbols_preserved": 41,
+  "exported_crcs_unchanged": true,
+  "kcfi": {
+    "format": "ARM64 4-byte prefix at function-4 with $d/$x ELF mappings",
+    "typed_functions": 2619,
+    "entry_type_hashes": {
+      "init_module": "0x36b1c5a6",
+      "cleanup_module": "0xa540670c"
+    },
+    "runtime_cfi_get_offset": 4,
+    "runtime_validation": false
+  },
+  "module_signature_verified_with_active_certificate": true,
+  "stock_event_wire_format_tested": true,
+  "on_device_tested": false
+}

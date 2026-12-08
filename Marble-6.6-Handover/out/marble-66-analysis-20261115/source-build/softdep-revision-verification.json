@@ -1,0 +1,74 @@
+{
+  "status": "SOFTDEP_SOURCE_REVISION_COMPILED_MODINFO_NEGATIVE_CONTROLS_PASS",
+  "records": [
+    {
+      "module": "ipam.ko",
+      "old_sha256": "7b3bb04f91aa3f90c40b0bfb14fd87bc333cd9dfc118210e744e830777324dae",
+      "new_unsigned_sha256": "3f8b96765971d1a4772db41b4cb05b7b892bcb1a5552c22270142c8b573d0bf7",
+      "old_softdep": "pre: subsys-pil-tz\npre: qcom-arm-smmu-mod",
+      "new_softdep": "pre: arm_smmu",
+      "all_executable_sections_byte_identical": true,
+      "hard_dependencies_identical": true,
+      "new_build_path": "<WSL_HOME>/marble66-softdep-revision-20261116/modules/qcom/opensource/dataipa/drivers/platform/msm/ipa/ipam.ko"
+    },
+    {
+      "module": "msm_video.ko",
+      "old_sha256": "524a6bfdb621efa9ba20a0dfc711219b3ce2047be9a7a4f40630952dab523de0",
+      "new_unsigned_sha256": "1402430fcca736c168716b08fe709059dc5e4d8852437ba12b851da83962a734",
+      "old_softdep": "pre: subsys-pil-tz msm-mmrm",
+      "new_softdep": "pre: msm-mmrm",
+      "all_executable_sections_byte_identical": true,
+      "hard_dependencies_identical": true,
+      "new_build_path": "<WSL_HOME>/marble66-softdep-revision-20261116/modules/qcom/opensource/video-driver/msm_video.ko"
+    },
+    {
+      "module": "pinctrl-waipio.ko",
+      "old_sha256": "2bbc3ce3552ffc663b111c5120d36e269462196347c7c42a2b3dadd46a177b36",
+      "new_unsigned_sha256": "33459e00ba89bd6efdbd8d0f9f70117bd591c9c4b45ddbf449dd3a4efab5962f",
+      "old_softdep": "pre: qcom_tlmm_vm_irqchip",
+      "new_softdep": "",
+      "all_executable_sections_byte_identical": true,
+      "hard_dependencies_identical": true,
+      "new_build_path": "<WSL_HOME>/marble66-softdep-revision-20261116/pinctrl/pinctrl-waipio.ko"
+    }
+  ],
+  "negative_original_missing4": [
+    {
+      "owner": "ipam.ko",
+      "missing": "subsys-pil-tz"
+    },
+    {
+      "owner": "ipam.ko",
+      "missing": "qcom-arm-smmu-mod"
+    },
+    {
+      "owner": "msm_video.ko",
+      "missing": "subsys-pil-tz"
+    },
+    {
+      "owner": "pinctrl-waipio.ko",
+      "missing": "qcom_tlmm_vm_irqchip"
+    }
+  ],
+  "current_actual_missing": [],
+  "negative_actual_provider_removed": [
+    {
+      "owner": "ipam.ko",
+      "missing": "arm_smmu"
+    }
+  ],
+  "conditional_object_checks": {
+    "actual": "String dump of section '.modinfo':\n[     0] softdep=pre: arm_smmu",
+    "vm_enabled": "String dump of section '.modinfo':\n[     0] softdep=pre: qcom_tlmm_vm_irqchip\n[    22] softdep=pre: arm_smmu",
+    "legacy_mdt_disabled": "String dump of section '.modinfo':\n[     0] softdep=pre: subsys-pil-tz\n[    1b] softdep=pre: arm_smmu",
+    "legacy_smmu_disabled": "String dump of section '.modinfo':\n[     0] softdep=pre: qcom-arm-smmu-mod"
+  },
+  "all441_inputs": "<WSL_HOME>/marble66-softdep-revision-20261116/inputs-441",
+  "dt_evidence": "../final-kernel-pipeline/actual-tlmm-softdep-audit.json",
+  "no_new_forced_optional_order": true,
+  "pending": [
+    "All441 same-cert signature/CRC/provider/KCFI gate",
+    "Independent final metadata gate"
+  ],
+  "frozen_initial_build_and_stage_unchanged": true
+}

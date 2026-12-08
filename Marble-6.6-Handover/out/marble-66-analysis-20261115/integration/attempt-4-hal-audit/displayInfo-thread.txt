@@ -1,0 +1,257 @@
+00000000000b6030 <displayInfoManager::threadLoop()>:
+   b6030: d503233f     	paciasp
+   b6034: fc190fe8     	str	d8, [sp, #-0x70]!
+   b6038: a9017bfd     	stp	x29, x30, [sp, #0x10]
+   b603c: a9026ffc     	stp	x28, x27, [sp, #0x20]
+   b6040: a90367fa     	stp	x26, x25, [sp, #0x30]
+   b6044: a9045ff8     	stp	x24, x23, [sp, #0x40]
+   b6048: a90557f6     	stp	x22, x21, [sp, #0x50]
+   b604c: a9064ff4     	stp	x20, x19, [sp, #0x60]
+   b6050: 910043fd     	add	x29, sp, #0x10
+   b6054: d12443ff     	sub	sp, sp, #0x910
+   b6058: d53bd058     	mrs	x24, TPIDR_EL0
+   b605c: f9401708     	ldr	x8, [x24, #0x28]
+   b6060: aa0003f4     	mov	x20, x0
+   b6064: aa0003f3     	mov	x19, x0
+   b6068: 9112c3f9     	add	x25, sp, #0x4b0
+   b606c: f81d83a8     	stur	x8, [x29, #-0x28]
+   b6070: b8488e88     	ldr	w8, [x20, #0x88]!
+   b6074: 9105c3f6     	add	x22, sp, #0x170
+   b6078: 36f80368     	tbz	w8, #0x1f, 0xb60e4 <displayInfoManager::threadLoop()+0xb4>
+   b607c: 90fffae0     	adrp	x0, 0x12000
+   b6080: 91020000     	add	x0, x0, #0x80
+   b6084: 2a1f03e1     	mov	w1, wzr
+   b6088: 9400382e     	bl	0xc4140 <__open_2@plt>
+   b608c: b9411e69     	ldr	w9, [x19, #0x11c]
+   b6090: b9411a68     	ldr	w8, [x19, #0x118]
+   b6094: 5280016a     	mov	w10, #0xb               // =11
+   b6098: 91024275     	add	x21, x19, #0x90
+   b609c: b9008a60     	str	w0, [x19, #0x88]
+   b60a0: 79011a6a     	strh	w10, [x19, #0x8c]
+   b60a4: b9009669     	str	w9, [x19, #0x94]
+   b60a8: 37289328     	tbnz	w8, #0x5, 0xb730c <displayInfoManager::threadLoop()+0x12dc>
+   b60ac: 37309408     	tbnz	w8, #0x6, 0xb732c <displayInfoManager::threadLoop()+0x12fc>
+   b60b0: 37089508     	tbnz	w8, #0x1, 0xb7350 <displayInfoManager::threadLoop()+0x1320>
+   b60b4: 37209608     	tbnz	w8, #0x4, 0xb7374 <displayInfoManager::threadLoop()+0x1344>
+   b60b8: 37389708     	tbnz	w8, #0x7, 0xb7398 <displayInfoManager::threadLoop()+0x1368>
+   b60bc: 37409808     	tbnz	w8, #0x8, 0xb73bc <displayInfoManager::threadLoop()+0x138c>
+   b60c0: 37009908     	tbnz	w8, #0x0, 0xb73e0 <displayInfoManager::threadLoop()+0x13b0>
+   b60c4: 36600108     	tbz	w8, #0xc, 0xb60e4 <displayInfoManager::threadLoop()+0xb4>
+   b60c8: b9408a60     	ldr	w0, [x19, #0x88]
+   b60cc: 528880e1     	mov	w1, #0x4407             // =17415
+   b60d0: 52800188     	mov	w8, #0xc                // =12
+   b60d4: 72a80181     	movk	w1, #0x400c, lsl #16
+   b60d8: aa1503e2     	mov	x2, x21
+   b60dc: b9009a68     	str	w8, [x19, #0x98]
+   b60e0: 9400382c     	bl	0xc4190 <ioctl@plt>
+   b60e4: 911043e8     	add	x8, sp, #0x410
+   b60e8: 910ec3e9     	add	x9, sp, #0x3b0
+   b60ec: 910bc3eb     	add	x11, sp, #0x2f0
+   b60f0: 90fffaf0     	adrp	x16, 0x12000
+   b60f4: 910d43ea     	add	x10, sp, #0x350
+   b60f8: 9100716b     	add	x11, x11, #0x1c
+   b60fc: 3dc0b201     	ldr	q1, [x16, #0x2c0]
+   b6100: 91008115     	add	x21, x8, #0x20
+   b6104: 91007128     	add	x8, x9, #0x1c
+   b6108: f9003beb     	str	x11, [sp, #0x70]
+   b610c: 910a43eb     	add	x11, sp, #0x290
+   b6110: 9108c3ec     	add	x12, sp, #0x230
+   b6114: 910072ce     	add	x14, x22, #0x1c
+   b6118: f9001be8     	str	x8, [sp, #0x30]
+   b611c: 91007148     	add	x8, x10, #0x1c
+   b6120: f90013ee     	str	x14, [sp, #0x20]
+   b6124: 910443ee     	add	x14, sp, #0x110
+   b6128: f9003fe8     	str	x8, [sp, #0x78]
+   b612c: 91007169     	add	x9, x11, #0x1c
+   b6130: 91007188     	add	x8, x12, #0x1c
+   b6134: 9102c3ed     	add	x13, sp, #0xb0
+   b6138: 910743ef     	add	x15, sp, #0x1d0
+   b613c: 90fffaf1     	adrp	x17, 0x12000
+   b6140: a90527e8     	stp	x8, x9, [sp, #0x50]
+   b6144: 910071c8     	add	x8, x14, #0x1c
+   b6148: 3d801be1     	str	q1, [sp, #0x60]
+   b614c: 3dc0ba21     	ldr	q1, [x17, #0x2e0]
+   b6150: 910071a9     	add	x9, x13, #0x1c
+   b6154: f9000be8     	str	x8, [sp, #0x10]
+   b6158: 910071e8     	add	x8, x15, #0x1c
+   b615c: a903a7e8     	stp	x8, x9, [sp, #0x38]
+   b6160: 12800008     	mov	w8, #-0x1               // =-1
+   b6164: b900afe8     	str	w8, [sp, #0xac]
+   b6168: 12800008     	mov	w8, #-0x1               // =-1
+   b616c: 9104227c     	add	x28, x19, #0x108
+   b6170: 6f00e400     	movi	v0.2d, #0000000000000000
+   b6174: 12800016     	mov	w22, #-0x1              // =-1
+   b6178: 2f07e608     	movi	d8, #0xffffffff00000000
+   b617c: b90093e8     	str	w8, [sp, #0x90]
+   b6180: 12800008     	mov	w8, #-0x1               // =-1
+   b6184: 2914ffff     	stp	wzr, wzr, [sp, #0xa4]
+   b6188: b9001fff     	str	wzr, [sp, #0x1c]
+   b618c: b90097ff     	str	wzr, [sp, #0x94]
+   b6190: b9004fff     	str	wzr, [sp, #0x4c]
+   b6194: f9004fff     	str	xzr, [sp, #0x98]
+   b6198: b9000fff     	str	wzr, [sp, #0xc]
+   b619c: 3d8023e1     	str	q1, [sp, #0x80]
+   b61a0: 3c82c320     	stur	q0, [x25, #0x2c]
+   b61a4: 3d8137e0     	str	q0, [sp, #0x4d0]
+   b61a8: 3d8133e0     	str	q0, [sp, #0x4c0]
+   b61ac: 3d812fe0     	str	q0, [sp, #0x4b0]
+   b61b0: b900a3e8     	str	w8, [sp, #0xa0]
+   b61b4: f0fffad7     	adrp	x23, 0x11000
+   b61b8: 9116d6f7     	add	x23, x23, #0x5b5
+   b61bc: 1400000a     	b	0xb61e4 <displayInfoManager::threadLoop()+0x1b4>
+   b61c0: 94003800     	bl	0xc41c0 <__errno@plt>
+   b61c4: b9400000     	ldr	w0, [x0]
+   b61c8: 94003802     	bl	0xc41d0 <strerror@plt>
+   b61cc: f0fffac2     	adrp	x2, 0x11000
+   b61d0: aa0003e3     	mov	x3, x0
+   b61d4: 528000c0     	mov	w0, #0x6                // =6
+   b61d8: aa1703e1     	mov	x1, x23
+   b61dc: 91155442     	add	x2, x2, #0x555
+   b61e0: 94003708     	bl	0xc3e00 <__android_log_print@plt>
+   b61e4: 52800021     	mov	w1, #0x1                // =1
+   b61e8: 12800002     	mov	w2, #-0x1               // =-1
+   b61ec: aa1403e0     	mov	x0, x20
+   b61f0: 94003814     	bl	0xc4240 <poll@plt>
+   b61f4: 7100001f     	cmp	w0, #0x0
+   b61f8: 54fffe4d     	b.le	0xb61c0 <displayInfoManager::threadLoop()+0x190>
+   b61fc: 39423a68     	ldrb	w8, [x19, #0x8e]
+   b6200: 52800169     	mov	w9, #0xb                // =11
+   b6204: 6a09011f     	tst	w8, w9
+   b6208: 54fffd60     	b.eq	0xb61b4 <displayInfoManager::threadLoop()+0x184>
+   b620c: 9113e3e0     	add	x0, sp, #0x4f8
+   b6210: 52808002     	mov	w2, #0x400              // =1024
+   b6214: 2a1f03e1     	mov	w1, wzr
+   b6218: 9400371a     	bl	0xc3e80 <memset@plt>
+   b621c: b9400280     	ldr	w0, [x20]
+   b6220: 37f88440     	tbnz	w0, #0x1f, 0xb72a8 <displayInfoManager::threadLoop()+0x1278>
+   b6224: 9113e3e1     	add	x1, sp, #0x4f8
+   b6228: 52808002     	mov	w2, #0x400              // =1024
+   b622c: 940037f9     	bl	0xc4210 <read@plt>
+   b6230: aa0003fa     	mov	x26, x0
+   b6234: 9400383f     	bl	0xc4330 <_ZN7android19elapsedRealtimeNanoEv@plt>
+   b6238: 37f8019a     	tbnz	w26, #0x1f, 0xb6268 <displayInfoManager::threadLoop()+0x238>
+   b623c: 93407f49     	sxtw	x9, w26
+   b6240: f100313f     	cmp	x9, #0xc
+   b6244: 540001e2     	b.hs	0xb6280 <displayInfoManager::threadLoop()+0x250>
+   b6248: f0fffac2     	adrp	x2, 0x11000
+   b624c: 528000c0     	mov	w0, #0x6                // =6
+   b6250: 52800184     	mov	w4, #0xc                // =12
+   b6254: aa1703e1     	mov	x1, x23
+   b6258: 91045c42     	add	x2, x2, #0x117
+   b625c: 2a1a03e3     	mov	w3, w26
+   b6260: 940036e8     	bl	0xc3e00 <__android_log_print@plt>
+   b6264: 17ffffe0     	b	0xb61e4 <displayInfoManager::threadLoop()+0x1b4>
+   b6268: f0fffac2     	adrp	x2, 0x11000
+   b626c: 528000c0     	mov	w0, #0x6                // =6
+   b6270: aa1703e1     	mov	x1, x23
+   b6274: 9125a442     	add	x2, x2, #0x969
+   b6278: 940036e2     	bl	0xc3e00 <__android_log_print@plt>
+   b627c: 17ffffda     	b	0xb61e4 <displayInfoManager::threadLoop()+0x1b4>
+   b6280: aa0003fb     	mov	x27, x0
+   b6284: 7100075f     	cmp	w26, #0x1
+   b6288: 5400202b     	b.lt	0xb668c <displayInfoManager::threadLoop()+0x65c>
+   b628c: 2a1f03e8     	mov	w8, wzr
+   b6290: d1004139     	sub	x25, x9, #0x10
+   b6294: 9113e3ea     	add	x10, sp, #0x4f8
+   b6298: f90003f8     	str	x24, [sp]
+   b629c: b9002fff     	str	wzr, [sp, #0x2c]
+   b62a0: 93407d17     	sxtw	x23, w8
+   b62a4: eb17033f     	cmp	x25, x23
+   b62a8: 540012e3     	b.lo	0xb6504 <displayInfoManager::threadLoop()+0x4d4>
+   b62ac: 8b170158     	add	x24, x10, x23
+   b62b0: b9400308     	ldr	w8, [x24]
+   b62b4: 35001048     	cbnz	w8, 0xb64bc <displayInfoManager::threadLoop()+0x48c>
+   b62b8: b9400703     	ldr	w3, [x24, #0x4]
+   b62bc: 7100307f     	cmp	w3, #0xc
+   b62c0: 54000ee8     	b.hi	0xb649c <displayInfoManager::threadLoop()+0x46c>
+   b62c4: 90ffff2b     	adrp	x11, 0x9a000 <typeinfo name for std::exception+0x811c7>
+   b62c8: 9114f56b     	add	x11, x11, #0x53d
+   b62cc: 10000088     	adr	x8, 0xb62dc <displayInfoManager::threadLoop()+0x2ac>
+   b62d0: 38636969     	ldrb	w9, [x11, x3]
+   b62d4: 8b090908     	add	x8, x8, x9, lsl #2
+   b62d8: d61f0100     	br	x8
+   b62dc: d503249f     	bti	j
+   b62e0: b9400b08     	ldr	w8, [x24, #0x8]
+   b62e4: 121f7908     	and	w8, w8, #0xfffffffe
+   b62e8: 7100311f     	cmp	w8, #0xc
+   b62ec: 540004a0     	b.eq	0xb6380 <displayInfoManager::threadLoop()+0x350>
+   b62f0: b9400f08     	ldr	w8, [x24, #0xc]
+   b62f4: 7100011f     	cmp	w8, #0x0
+   b62f8: 1a9f17e8     	cset	w8, eq
+   b62fc: b900a3e8     	str	w8, [sp, #0xa0]
+   b6300: b9402fe8     	ldr	w8, [sp, #0x2c]
+   b6304: 32000108     	orr	w8, w8, #0x1
+   b6308: b9002fe8     	str	w8, [sp, #0x2c]
+   b630c: 1400006c     	b	0xb64bc <displayInfoManager::threadLoop()+0x48c>
+   b6310: d503249f     	bti	j
+   b6314: b9400b08     	ldr	w8, [x24, #0x8]
+   b6318: 121f7908     	and	w8, w8, #0xfffffffe
+   b631c: 7100311f     	cmp	w8, #0xc
+   b6320: 540009c1     	b.ne	0xb6458 <displayInfoManager::threadLoop()+0x428>
+   b6324: f0fffac1     	adrp	x1, 0x11000
+   b6328: f0fffac2     	adrp	x2, 0x11000
+   b632c: 528000c0     	mov	w0, #0x6                // =6
+   b6330: 9116d421     	add	x1, x1, #0x5b5
+   b6334: 912eac42     	add	x2, x2, #0xbab
+   b6338: 940036b2     	bl	0xc3e00 <__android_log_print@plt>
+   b633c: 1400005f     	b	0xb64b8 <displayInfoManager::threadLoop()+0x488>
+   b6340: d503249f     	bti	j
+   b6344: b9400b08     	ldr	w8, [x24, #0x8]
+   b6348: 121f7908     	and	w8, w8, #0xfffffffe
+   b634c: 7100311f     	cmp	w8, #0xc
+   b6350: 54000760     	b.eq	0xb643c <displayInfoManager::threadLoop()+0x40c>
+   b6354: b9400f08     	ldr	w8, [x24, #0xc]
+   b6358: b9000fe8     	str	w8, [sp, #0xc]
+   b635c: b9402fe8     	ldr	w8, [sp, #0x2c]
+   b6360: 321f0108     	orr	w8, w8, #0x2
+   b6364: b9002fe8     	str	w8, [sp, #0x2c]
+   b6368: 14000055     	b	0xb64bc <displayInfoManager::threadLoop()+0x48c>
+   b636c: d503249f     	bti	j
+   b6370: b9400b08     	ldr	w8, [x24, #0x8]
+   b6374: 121f7908     	and	w8, w8, #0xfffffffe
+   b6378: 7100311f     	cmp	w8, #0xc
+   b637c: 540007a1     	b.ne	0xb6470 <displayInfoManager::threadLoop()+0x440>
+   b6380: f0fffac1     	adrp	x1, 0x11000
+   b6384: f0fffac2     	adrp	x2, 0x11000
+   b6388: 528000c0     	mov	w0, #0x6                // =6
+   b638c: 9116d421     	add	x1, x1, #0x5b5
+   b6390: 9122c842     	add	x2, x2, #0x8b2
+   b6394: 9400369b     	bl	0xc3e00 <__android_log_print@plt>
+   b6398: 14000048     	b	0xb64b8 <displayInfoManager::threadLoop()+0x488>
+   b639c: d503249f     	bti	j
+   b63a0: b9400b08     	ldr	w8, [x24, #0x8]
+   b63a4: 121f7908     	and	w8, w8, #0xfffffffe
+   b63a8: 7100311f     	cmp	w8, #0xc
+   b63ac: 540006e1     	b.ne	0xb6488 <displayInfoManager::threadLoop()+0x458>
+   b63b0: f0fffac1     	adrp	x1, 0x11000
+   b63b4: f0fffac2     	adrp	x2, 0x11000
+   b63b8: 528000c0     	mov	w0, #0x6                // =6
+   b63bc: 9116d421     	add	x1, x1, #0x5b5
+   b63c0: 9100cc42     	add	x2, x2, #0x33
+   b63c4: 9400368f     	bl	0xc3e00 <__android_log_print@plt>
+   b63c8: 1400003c     	b	0xb64b8 <displayInfoManager::threadLoop()+0x488>
+   b63cc: d503249f     	bti	j
+   b63d0: b9400b08     	ldr	w8, [x24, #0x8]
+   b63d4: 121f7908     	and	w8, w8, #0xfffffffe
+   b63d8: 7100311f     	cmp	w8, #0xc
+   b63dc: 54000300     	b.eq	0xb643c <displayInfoManager::threadLoop()+0x40c>
+   b63e0: b9400f08     	ldr	w8, [x24, #0xc]
+   b63e4: f9004fe8     	str	x8, [sp, #0x98]
+   b63e8: b9402fe8     	ldr	w8, [sp, #0x2c]
+   b63ec: 321c0108     	orr	w8, w8, #0x10
+   b63f0: b9002fe8     	str	w8, [sp, #0x2c]
+   b63f4: 14000032     	b	0xb64bc <displayInfoManager::threadLoop()+0x48c>
+   b63f8: d503249f     	bti	j
+   b63fc: b9400b08     	ldr	w8, [x24, #0x8]
+   b6400: 121f7908     	and	w8, w8, #0xfffffffe
+   b6404: 7100311f     	cmp	w8, #0xc
+   b6408: 54000661     	b.ne	0xb64d4 <displayInfoManager::threadLoop()+0x4a4>
+   b640c: f0fffac1     	adrp	x1, 0x11000
+   b6410: f0fffac2     	adrp	x2, 0x11000
+   b6414: 528000c0     	mov	w0, #0x6                // =6
+   b6418: 9116d421     	add	x1, x1, #0x5b5
+   b641c: 91220c42     	add	x2, x2, #0x883
+   b6420: 94003678     	bl	0xc3e00 <__android_log_print@plt>
+   b6424: 14000025     	b	0xb64b8 <displayInfoManager::threadLoop()+0x488>
+   b6428: d503249f     	bti	j
+   b642c: b9400b08     	ldr	w8, [x24, #0x8]

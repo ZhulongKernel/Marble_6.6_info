@@ -1,0 +1,751 @@
+{
+  "scope": "stock actual 5.10 live FDT versus precomputed applicable donor DTB2+DTBO7; v6/v7 only add recovery dependency to donor DT. Not a captured 6.6 live FDT.",
+  "inputs": {
+    "device-readonly\\log-access-20261115T125034Z\\current-fdt.dtb": {
+      "size": 895736,
+      "sha256": "ebf05328f9a0878a228a293ca05fd369e337d2f7fd3f9f9b0339fdc6b9508d6f"
+    },
+    "integration\\dt\\pixel_vendor-2_pixel-dtbo-7.merged.dtb": {
+      "size": 859106,
+      "sha256": "4cd38e9da4611e0b68be92303003254204fa7d6067f2da57d32f848b43d48645"
+    }
+  },
+  "nodes": {
+    "/nq@28": {
+      "stock": {
+        "path": "/soc/i2c@a84000/nq@28",
+        "properties": {
+          "compatible": [
+            "qcom,sn-nci"
+          ],
+          "reg": [
+            40
+          ],
+          "qcom,sn-irq": {
+            "controller_compatible": [
+              "qcom,cape-pinctrl"
+            ],
+            "specifier": [
+              46,
+              0
+            ]
+          },
+          "qcom,sn-ven": {
+            "controller_compatible": [
+              "qcom,cape-pinctrl"
+            ],
+            "specifier": [
+              34,
+              0
+            ]
+          },
+          "qcom,sn-firm": {
+            "controller_compatible": [
+              "qcom,cape-pinctrl"
+            ],
+            "specifier": [
+              45,
+              0
+            ]
+          },
+          "qcom,sn-clkreq": {
+            "controller_compatible": [
+              "qcom,cape-pinctrl"
+            ],
+            "specifier": [
+              35,
+              0
+            ]
+          },
+          "qcom,sn-vdd-1p8-supply": {
+            "regulator-name": [
+              "pm8350_s10"
+            ],
+            "regulator-min-microvolt": [
+              1800000
+            ],
+            "regulator-max-microvolt": [
+              1800000
+            ]
+          },
+          "qcom,sn-vdd-1p8-voltage": [
+            1800000,
+            1800000
+          ],
+          "qcom,sn-vdd-1p8-current": [
+            157000
+          ],
+          "interrupt-parent": {
+            "controller_compatible": [
+              "qcom,cape-pinctrl"
+            ],
+            "specifier": []
+          },
+          "interrupts": [
+            "",
+            "",
+            "",
+            "."
+          ],
+          "interrupt-names": [
+            "nfc_irq"
+          ],
+          "pinctrl-names": [
+            "nfc_active",
+            "nfc_suspend"
+          ],
+          "pinctrl-0": [
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio46"
+                ],
+                "function": [
+                  "gpio"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio46"
+                ],
+                "drive-strength": [
+                  2
+                ],
+                "bias-pull-down": []
+              }
+            },
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio34",
+                  "gpio45",
+                  "gpio35"
+                ],
+                "function": [
+                  "gpio"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio34",
+                  "gpio45",
+                  "gpio35"
+                ],
+                "drive-strength": [
+                  2
+                ],
+                "bias-disable": []
+              }
+            }
+          ],
+          "pinctrl-1": [
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio46"
+                ],
+                "function": [
+                  "gpio"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio46"
+                ],
+                "drive-strength": [
+                  2
+                ],
+                "bias-pull-down": []
+              }
+            },
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio34",
+                  "gpio45",
+                  "gpio35"
+                ],
+                "function": [
+                  "gpio"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio34",
+                  "gpio45",
+                  "gpio35"
+                ],
+                "drive-strength": [
+                  2
+                ],
+                "bias-disable": []
+              }
+            }
+          ]
+        },
+        "bus_pinctrl": {
+          "pinctrl-names": [
+            "default",
+            "sleep"
+          ],
+          "pinctrl-0": [
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio32",
+                  "gpio33"
+                ],
+                "function": [
+                  "qup9"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio32",
+                  "gpio33"
+                ],
+                "drive-strength": [
+                  2
+                ],
+                "bias-pull-up": []
+              }
+            }
+          ],
+          "pinctrl-1": [
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio32",
+                  "gpio33"
+                ],
+                "function": [
+                  "gpio"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio32",
+                  "gpio33"
+                ],
+                "drive-strength": [
+                  2
+                ],
+                "bias-disable": []
+              }
+            }
+          ],
+          "qcom,clk-freq-out": [
+            1000000
+          ]
+        }
+      },
+      "candidate": {
+        "path": "/soc/qcom,qupv3_1_geni_se@ac0000/i2c@a84000/nq@28",
+        "properties": {
+          "pinctrl-1": [
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio46"
+                ],
+                "function": [
+                  "gpio"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio46"
+                ],
+                "drive-strength": [
+                  2
+                ],
+                "bias-pull-down": []
+              }
+            },
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio34",
+                  "gpio45",
+                  "gpio35"
+                ],
+                "function": [
+                  "gpio"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio34",
+                  "gpio45",
+                  "gpio35"
+                ],
+                "drive-strength": [
+                  2
+                ],
+                "bias-disable": []
+              }
+            }
+          ],
+          "pinctrl-0": [
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio46"
+                ],
+                "function": [
+                  "gpio"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio46"
+                ],
+                "drive-strength": [
+                  2
+                ],
+                "bias-pull-down": []
+              }
+            },
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio34",
+                  "gpio45",
+                  "gpio35"
+                ],
+                "function": [
+                  "gpio"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio34",
+                  "gpio45",
+                  "gpio35"
+                ],
+                "drive-strength": [
+                  2
+                ],
+                "bias-disable": []
+              }
+            }
+          ],
+          "pinctrl-names": [
+            "nfc_active",
+            "nfc_suspend"
+          ],
+          "interrupt-names": [
+            "nfc_irq"
+          ],
+          "interrupts": [
+            "",
+            "",
+            "",
+            "."
+          ],
+          "interrupt-parent": {
+            "controller_compatible": [
+              "qcom,waipio-pinctrl"
+            ],
+            "specifier": []
+          },
+          "qcom,sn-vdd-1p8-current": [
+            157000
+          ],
+          "qcom,sn-vdd-1p8-voltage": [
+            1800000,
+            1800000
+          ],
+          "qcom,sn-vdd-1p8-supply": {
+            "regulator-name": [
+              "pm8350_s10"
+            ],
+            "regulator-min-microvolt": [
+              1800000
+            ],
+            "regulator-max-microvolt": [
+              1800000
+            ]
+          },
+          "qcom,sn-clkreq": {
+            "controller_compatible": [
+              "qcom,waipio-pinctrl"
+            ],
+            "specifier": [
+              35,
+              0
+            ]
+          },
+          "qcom,sn-firm": {
+            "controller_compatible": [
+              "qcom,waipio-pinctrl"
+            ],
+            "specifier": [
+              45,
+              0
+            ]
+          },
+          "qcom,sn-ven": {
+            "controller_compatible": [
+              "qcom,waipio-pinctrl"
+            ],
+            "specifier": [
+              34,
+              0
+            ]
+          },
+          "qcom,sn-irq": {
+            "controller_compatible": [
+              "qcom,waipio-pinctrl"
+            ],
+            "specifier": [
+              46,
+              0
+            ]
+          },
+          "reg": [
+            40
+          ],
+          "compatible": [
+            "qcom,sn-nci"
+          ]
+        },
+        "bus_pinctrl": {
+          "qcom,clk-freq-out": [
+            1000000
+          ],
+          "pinctrl-names": [
+            "default",
+            "sleep"
+          ],
+          "pinctrl-0": [
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio32",
+                  "gpio33"
+                ],
+                "function": [
+                  "qup9"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio32",
+                  "gpio33"
+                ],
+                "drive-strength": [
+                  2
+                ],
+                "bias-pull-up": []
+              }
+            }
+          ],
+          "pinctrl-1": [
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio32",
+                  "gpio33"
+                ],
+                "function": [
+                  "gpio"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio32",
+                  "gpio33"
+                ],
+                "drive-strength": [
+                  2
+                ],
+                "bias-disable": []
+              }
+            }
+          ]
+        }
+      },
+      "resolved_property_differences": {
+        "interrupt-parent": {
+          "stock": {
+            "controller_compatible": [
+              "qcom,cape-pinctrl"
+            ],
+            "specifier": []
+          },
+          "candidate": {
+            "controller_compatible": [
+              "qcom,waipio-pinctrl"
+            ],
+            "specifier": []
+          }
+        },
+        "qcom,sn-clkreq": {
+          "stock": {
+            "controller_compatible": [
+              "qcom,cape-pinctrl"
+            ],
+            "specifier": [
+              35,
+              0
+            ]
+          },
+          "candidate": {
+            "controller_compatible": [
+              "qcom,waipio-pinctrl"
+            ],
+            "specifier": [
+              35,
+              0
+            ]
+          }
+        },
+        "qcom,sn-firm": {
+          "stock": {
+            "controller_compatible": [
+              "qcom,cape-pinctrl"
+            ],
+            "specifier": [
+              45,
+              0
+            ]
+          },
+          "candidate": {
+            "controller_compatible": [
+              "qcom,waipio-pinctrl"
+            ],
+            "specifier": [
+              45,
+              0
+            ]
+          }
+        },
+        "qcom,sn-irq": {
+          "stock": {
+            "controller_compatible": [
+              "qcom,cape-pinctrl"
+            ],
+            "specifier": [
+              46,
+              0
+            ]
+          },
+          "candidate": {
+            "controller_compatible": [
+              "qcom,waipio-pinctrl"
+            ],
+            "specifier": [
+              46,
+              0
+            ]
+          }
+        },
+        "qcom,sn-ven": {
+          "stock": {
+            "controller_compatible": [
+              "qcom,cape-pinctrl"
+            ],
+            "specifier": [
+              34,
+              0
+            ]
+          },
+          "candidate": {
+            "controller_compatible": [
+              "qcom,waipio-pinctrl"
+            ],
+            "specifier": [
+              34,
+              0
+            ]
+          }
+        }
+      },
+      "bus_pinctrl_equal": true
+    },
+    "/ir-spi@0": {
+      "stock": {
+        "path": "/soc/spi@a94000/ir-spi@0",
+        "properties": {
+          "compatible": [
+            "ir-spi"
+          ],
+          "reg": [
+            ""
+          ],
+          "spi-max-frequency": [
+            19200000
+          ],
+          "status": [
+            "ok"
+          ]
+        },
+        "bus_pinctrl": {
+          "pinctrl-names": [
+            "default",
+            "sleep"
+          ],
+          "pinctrl-0": [
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio48",
+                  "gpio49",
+                  "gpio50",
+                  "gpio51"
+                ],
+                "function": [
+                  "qup13"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio48",
+                  "gpio49",
+                  "gpio50",
+                  "gpio51"
+                ],
+                "drive-strength": [
+                  6
+                ],
+                "bias-disable": []
+              }
+            }
+          ],
+          "pinctrl-1": [
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio48",
+                  "gpio49",
+                  "gpio50",
+                  "gpio51"
+                ],
+                "function": [
+                  "gpio"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio48",
+                  "gpio49",
+                  "gpio50",
+                  "gpio51"
+                ],
+                "drive-strength": [
+                  6
+                ],
+                "bias-disable": []
+              }
+            }
+          ]
+        }
+      },
+      "candidate": {
+        "path": "/soc/qcom,qupv3_1_geni_se@ac0000/spi@a94000/ir-spi@0",
+        "properties": {
+          "status": [
+            "ok"
+          ],
+          "spi-max-frequency": [
+            19200000
+          ],
+          "reg": [
+            ""
+          ],
+          "compatible": [
+            "ir-spi-led"
+          ]
+        },
+        "bus_pinctrl": {
+          "pinctrl-names": [
+            "default",
+            "sleep"
+          ],
+          "pinctrl-0": [
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio48",
+                  "gpio49",
+                  "gpio50",
+                  "gpio51"
+                ],
+                "function": [
+                  "qup13"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio48",
+                  "gpio49",
+                  "gpio50",
+                  "gpio51"
+                ],
+                "drive-strength": [
+                  6
+                ],
+                "bias-disable": []
+              }
+            }
+          ],
+          "pinctrl-1": [
+            {
+              "/": {},
+              "/mux": {
+                "pins": [
+                  "gpio48",
+                  "gpio49",
+                  "gpio50",
+                  "gpio51"
+                ],
+                "function": [
+                  "gpio"
+                ]
+              },
+              "/config": {
+                "pins": [
+                  "gpio48",
+                  "gpio49",
+                  "gpio50",
+                  "gpio51"
+                ],
+                "drive-strength": [
+                  6
+                ],
+                "bias-disable": []
+              }
+            }
+          ]
+        }
+      },
+      "resolved_property_differences": {
+        "compatible": {
+          "stock": [
+            "ir-spi"
+          ],
+          "candidate": [
+            "ir-spi-led"
+          ]
+        }
+      },
+      "bus_pinctrl_equal": true
+    }
+  }
+}

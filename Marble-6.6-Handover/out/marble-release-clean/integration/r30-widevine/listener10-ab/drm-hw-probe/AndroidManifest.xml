@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.zeroarch.marble.drmprobe">
+    <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="35" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application android:label="Marble Widevine Test" />
+    <instrumentation android:name=".DrmProbe" android:targetPackage="org.zeroarch.marble.drmprobe" />
+</manifest>

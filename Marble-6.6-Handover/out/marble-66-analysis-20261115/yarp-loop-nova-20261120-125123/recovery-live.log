@@ -1,0 +1,37 @@
+I:TWFunc::Set_Brightness: Setting brightness control to 5
+I:TWFunc::Set_Brightness: Setting brightness control to 0
+Checking rebuilt vendor.img on read-only /dev/block/loop12
+Traceback (most recent call last):
+  File "/tmp/marble-install.pZcOy0/stage/stage.py", line 315, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/marble-install.pZcOy0/stage/stage.py", line 312, in main
+    stage(archive, config, spec, args.output, args.private, args.variant)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/marble-install.pZcOy0/stage/stage.py", line 227, in stage
+    recipes.fs_stage(components, base, recipe["filesystem"][name],
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     output, "mkfs.erofs", name, target(name))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/marble-install.pZcOy0/stage/recipes.py", line 196, in fs_stage
+    raise_if(mismatch, f"Filesystem verification failed: {sorted(mismatch)[:20]}")
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/marble-install.pZcOy0/stage/recipes.py", line 203, in raise_if
+    raise ValueError(explanation)
+ValueError: Filesystem verification failed: ['lib64/android.hardware.common-V2-ndk.so', 'lib64/libmarble_touch_compat.so', 'lib64/libmb_blfix.so', 'lib64/libmink_marble_66.so', 'lib64/libmrpc_heap.so', 'lib64/vendor.qti.hardware.dsp-V1-ndk.so']
+ERROR: Staging or AVB verification failed for the current ROM
+No partition image or logical layout was written.
+Updater 过程结束，错误: 1
+I:Install took 91 second(s).
+安装 Zip 刷机包“/sdcard/Marble-5.10-to-6.6-Dynamic-Skyward-r20-VOLUME-LOOP-OFFLINE.zip”时出错
+正在更新分区详情…
+I:Can't probe device /data/media/0
+I:Unable to mount '/storage'
+I:Actual block device: '/data/media/0', current file system: 'auto'
+I:Data backup size is 38.2 GB, free: 290 GB.
+…完成
+I:operation_end - status=1
+I:TWFunc::Set_Brightness: Setting brightness control to 420
+I:TWFunc::Set_Brightness: Setting brightness control to 5
+I:TWFunc::Set_Brightness: Setting brightness control to 0
+Terminated 

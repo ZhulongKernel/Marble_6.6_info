@@ -1,0 +1,1912 @@
+{
+  "status": "FROZEN_NEW_MAIN_ROOT_IMAGE_AND_441_MATCHED_SIGNED_MODULES_STATIC_PASS",
+  "frozen_utc": "2026-11-16T03:54:31.584630+00:00",
+  "linux_root": "<WSL_HOME>/marble66-root-build-20261116",
+  "stage": "<WSL_HOME>/marble66-root-build-20261116/staged-441",
+  "kernel_release": "6.6.144-4k-g225ffe72c6f3-dirty",
+  "kernel_commit": "225ffe72c6f3d2a285bb682b33157d9b85daf52b",
+  "toolchain_commit": "921f6da692b1ffc96a0daa7e741373f0089d40b0",
+  "clang_version": "r510928 /18.0.0",
+  "main_files": {
+    "<WSL_HOME>/marble66-root-build-20261116/build/arch/arm64/boot/Image": {
+      "sha256": "c8b4d097c9271ad9ece374a29942fe19e1b21dadee38ca2008c0f3f7ffffbfc0",
+      "bytes": 51079680
+    },
+    "<WSL_HOME>/marble66-root-build-20261116/build/Image.SukiSU-SuSFS-KPM": {
+      "sha256": "23d2222b853f5cfe3db9767b780fc7c8034dd1c9117ad50581888cec20341fb8",
+      "bytes": 51375728
+    },
+    "<WSL_HOME>/marble66-root-build-20261116/build/Image.SukiSU-SuSFS-KPM.kpm.json": {
+      "sha256": "6ae422ac1974643582294339122fdd58b891062b1cbc17c7ff5fe9fb8305d4a7",
+      "bytes": 751
+    },
+    "<WSL_HOME>/marble66-root-build-20261116/build/vmlinux": {
+      "sha256": "207aa717b26dd1bcd94dcc151719f715b08cca1e4d8c81f72cc36d136ae8cb9e",
+      "bytes": 192517632
+    },
+    "<WSL_HOME>/marble66-root-build-20261116/build/Module.symvers": {
+      "sha256": "9beccfe3e10496dbaa049f87b94d71109d722f876a52a1b29f4d7fdaa72cc1b8",
+      "bytes": 302916
+    },
+    "<WSL_HOME>/marble66-root-build-20261116/build/System.map": {
+      "sha256": "4276dbb100eabd1e643e2c875d9d18a00950ec3170dc3e08ea35a32d07af8750",
+      "bytes": 4740926
+    },
+    "<WSL_HOME>/marble66-root-build-20261116/build/.config": {
+      "sha256": "f2bf79b241805a1423f4cbe840bc32b60f36a2451d8051f1290a1e1c2b474d4f",
+      "bytes": 243475
+    },
+    "<WSL_HOME>/marble66-root-build-20261116/build/include/config/kernel.release": {
+      "sha256": "207171534e836b601f19a60cd51487f8abb77327fd9ecf9127342bf542f86322",
+      "bytes": 31
+    },
+    "<WSL_HOME>/marble66-root-build-20261116/build/modules.builtin": {
+      "sha256": "b4fe1a6abb56e813dac476e5bf30a1422a7216b5712dd0b387404fb8449e0b33",
+      "bytes": 21232
+    },
+    "<WSL_HOME>/marble66-root-build-20261116/build/modules.builtin.modinfo": {
+      "sha256": "f5c646fa5f60cb7c13ef451b35e7378a3999681884883d279a760fbde3916342",
+      "bytes": 142163
+    },
+    "<WSL_HOME>/marble66-root-build-20261116/build/modules.order": {
+      "sha256": "e137e8fca33b558212d20c8a0ac480c90b3b4380fa854910a6ede700bf162359",
+      "bytes": 11711
+    },
+    "<WSL_HOME>/marble66-root-build-20261116/build/certs/signing_key.x509": {
+      "sha256": "390ae2ce5b05f9cef460a454b383b16dc0fc89acdade92eae066012f6fefab67",
+      "bytes": 1324
+    },
+    "<WSL_HOME>/marble66-root-build-20261116/build/root-feature-gate.json": {
+      "sha256": "73b56758ef901c4a387097ec50d8814b2eb26aa0b7ea04fda2805eebd5d6a515",
+      "bytes": 2095
+    },
+    "<WSL_HOME>/marble66-root-build-20261116/build/build-history.log": {
+      "sha256": "8781f23c5da65ff4d3870f1a2a8b9439525c130cd89b7c4e365f0a1b55806136",
+      "bytes": 315749
+    }
+  },
+  "stage_files": {
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/6lowpan.ko": {
+      "sha256": "513fc3ca8b32711365e2a0f41cd5380f99d0b05c6e2164d9bf3289bc72080c1e",
+      "bytes": 941617
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/8021q.ko": {
+      "sha256": "0cad8317f5ac5661faa7f798b5766f7b0f2976cb070faa881f156b7af14f2b47",
+      "bytes": 859721
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/9pnet.ko": {
+      "sha256": "f3476fe46a1665821719004238f7a0233cf09e70f99695cfe980fe12f7a31e1a",
+      "bytes": 743177
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/9pnet_fd.ko": {
+      "sha256": "abf78844e0661bdcf45fefe63677eebc5624dc8ad8e5741fc4b5c16325c1fa2a",
+      "bytes": 374505
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/adsp_loader_dlkm.ko": {
+      "sha256": "3c942c00704b9dd1084de20c9435b0b07971c6d006551de6ea9482a840fe463e",
+      "bytes": 231417
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/adsp_sleepmon.ko": {
+      "sha256": "808556b37fe73ce36d8c816ec4640d29e4ee715c3bc557d0a785b02195ec35b1",
+      "bytes": 334921
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/altmode-glink.ko": {
+      "sha256": "dc83761c89920276a883e79405509c353ef4f10e89fc28e4af9fee1a1145e27e",
+      "bytes": 236921
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/aqc111.ko": {
+      "sha256": "736dabd1a30af0bc1d2169054a860e6bba36d84d3fed503017146a6d92a15109",
+      "bytes": 373873
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/arm_smmu.ko": {
+      "sha256": "22a93c4dd17ba980a5ff1b86116f32313dd075f9aea004a6398f9af8b781c6ab",
+      "bytes": 1257297
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/asix.ko": {
+      "sha256": "1ca14691d0c30e5ba0b902a19a1dcadf7d15da7cadc279ef5df1de061029e86c",
+      "bytes": 841409
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/atmel_mxt_ts.ko": {
+      "sha256": "a017bf471dc1427cda1ad8d220296d0d2d20aa2839fb4ba09fcb59dbbe638d10",
+      "bytes": 415625
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/audio_pkt_dlkm.ko": {
+      "sha256": "ae31afc1074723451d041e32d9af52972afa783f785164e4a83d23b3b0571458",
+      "bytes": 256145
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/audio_prm_dlkm.ko": {
+      "sha256": "6567eeb352a9371691b47cffc9913025884b326edcdad7ff33c68ca1413b55df",
+      "bytes": 217553
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/audpkt_ion_dlkm.ko": {
+      "sha256": "6da9a7d6dd8ea443cabe0d58af7ef98466fec75317ea03f5e26882f06ef72398",
+      "bytes": 267849
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/aw862xx_haptic.ko": {
+      "sha256": "ff2e5a24c8d4be5fe91747015a2cf96a3cceec3b4e8effbb21a3d651d74ab19d",
+      "bytes": 1182385
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/aw8697-haptic.ko": {
+      "sha256": "edd9eeb4a256e51b216070d5aacf1632d2f1b0f96a20b01433e19e2af0d18f75",
+      "bytes": 1233105
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/aw882xx_dlkm.ko": {
+      "sha256": "913d7048a0d2617d67d4045c7f3ba28d54e7d1c0a1b7e7d46546358a1f70cbb1",
+      "bytes": 1957705
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ax88179_178a.ko": {
+      "sha256": "c26f2670693c408fd37bf0f4fa455fef5e311e14b53b20775f9ed8e410e07eac",
+      "bytes": 422801
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/bam_dma.ko": {
+      "sha256": "42982073b1c77d3ac1f3f9b48e60fc621960db627fc8a745bd7ffc14d35cbdda",
+      "bytes": 337505
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/bcl_pmic5.ko": {
+      "sha256": "c282775fc1159aee80a6c6ba280d29d6d52996fa8249f88257c536d116a3038f",
+      "bytes": 384961
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/bcl_soc.ko": {
+      "sha256": "f84ba370a97f94724dead1d7bbdc5240b136c7b803111acecd6235dd0d2ef233",
+      "bytes": 217145
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/block2mtd.ko": {
+      "sha256": "74a463f96dd075263eae2dee1d8e350e6a7a654dc2ac5943e9bca825f43e8d4e",
+      "bytes": 260545
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/bluetooth.ko": {
+      "sha256": "ddda4b348a330e4e4940acafabe2899180a13992d71f83d65e219de397b9eaed",
+      "bytes": 7603289
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/boot_stats.ko": {
+      "sha256": "8e06944c9aa1dd7ae79b5b41c8eb826b4d48b164c7696faaf7afd45df57ca0d3",
+      "bytes": 192009
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/bsd_comp.ko": {
+      "sha256": "45e91d9dbd101429c10e692931d22e7443bfddcfb15fbeda974e93010a27e468",
+      "bytes": 197489
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/bt_fm_slim.ko": {
+      "sha256": "14a3da32fb65204dd0fa648abd9e7ff58c784025867adb4b0174c4f8cf42c975",
+      "bytes": 513201
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/btbcm.ko": {
+      "sha256": "6551790091066cf7daa2eaabcf3d61c858fe05f2124b62d20aaba97d887dcad4",
+      "bytes": 361673
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/btpower.ko": {
+      "sha256": "70239ccb1daf2dc75187132a306710e037a739c4a838193079cdc6cc9c963760",
+      "bytes": 481001
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/btqca.ko": {
+      "sha256": "f9d7e89f29236b70e7fa3b708b151d171784e3bf42f6d3f162ea0610cc8e4f29",
+      "bytes": 386505
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/btsdio.ko": {
+      "sha256": "38546610fcb470c24e59c721377ffb6e1591674408687457e91cec9bb6e8c569",
+      "bytes": 368553
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/bwmon.ko": {
+      "sha256": "c7ce1d0bb34a47549c7ea6cfc2b4229251854dab295a063d31537e24bf34e445",
+      "bytes": 352801
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/camcc-waipio.ko": {
+      "sha256": "6691458780b88f1731471032af998010370d006b4823465abd137b5c67fa6b43",
+      "bytes": 370257
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/camera.ko": {
+      "sha256": "d9ad10e884f666d9c2ffb025e5f77a032e1abc6eea0ff09b98450bbf94c09c74",
+      "bytes": 29410305
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/can-bcm.ko": {
+      "sha256": "d28fc6850f00574c051985c8668a63dec9669b1484d1c3023c54b695bf57f662",
+      "bytes": 386209
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/can-dev.ko": {
+      "sha256": "f8973f508014d2f2634d1e00b0d9c12ff4ef8a8229e4c31efb0e5511778f88be",
+      "bytes": 1532185
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/can-gw.ko": {
+      "sha256": "8ddc271c4906843bf6da4f759c4c0705f4ac8146d4715d967eae90d34357a1a5",
+      "bytes": 355081
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/can-raw.ko": {
+      "sha256": "e41ee5c4aede497440c6718dd1a5697d9f6b5c859fc760ea54e9276653bb9442",
+      "bytes": 386457
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/can.ko": {
+      "sha256": "efc124daa311e5ee73af148df78ad964caba59fcae412b2a310d66ec74ce4343",
+      "bytes": 513129
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cctrng.ko": {
+      "sha256": "e5ede8646570acb7f34e413c15423345609a27ceb20d957dea6e603bf040f4e3",
+      "bytes": 238161
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cdc-acm.ko": {
+      "sha256": "3da47b8ed75abae7f602cedae4bfc8e54a34e098bb5d7404ed6f0606c605b91f",
+      "bytes": 362593
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cdc_eem.ko": {
+      "sha256": "c8a345968b04828cb36064757afb06a9217a76d5e28d83c20edc44ffccff04a2",
+      "bytes": 300921
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cdc_ether.ko": {
+      "sha256": "9f331da7176126ee536113962255ec4da7b142d46b437d0eae12733ec1458623",
+      "bytes": 333177
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cdc_ncm.ko": {
+      "sha256": "993e1f36efa0a6bb96eaef3c2a063f9f91b1c2373d705fc8192b436b86ff900d",
+      "bytes": 410449
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cdsp-loader.ko": {
+      "sha256": "4a4cf71317afc1de2966bb399a89f8402abc92ffbc3d838fbf6da9dcd7366dc5",
+      "bytes": 211513
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cdsprm.ko": {
+      "sha256": "ab0961948d455424fad5076dcabfd33cc937768728acd13a438c7c0217fa7c52",
+      "bytes": 338761
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cfg80211.ko": {
+      "sha256": "add74a24ccef7b9f39693615407ba2ff49982078c7a6fba8514bf22fff9ca27d",
+      "bytes": 7502025
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/charger-ulog-glink.ko": {
+      "sha256": "b8e26f939014fe6703bfb41f1f85b742f35f349b27118c27eaad1e1ed1e06c16",
+      "bytes": 219201
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/chipreg.ko": {
+      "sha256": "89855af6da724614d9f57854c419a6ce7fd4cbac7c9de380f7eed5d0ece72142",
+      "bytes": 200561
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/clk-dummy.ko": {
+      "sha256": "b34600ebc47f359bc85579b9de1ff755da6fa2f2edb5c089e3240ace9a4f987d",
+      "bytes": 199585
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/clk-gate_test.ko": {
+      "sha256": "174f7a86387129c0d06f0d4ee010b40890bcdffaaa62e07f6447aa8e2b29fb9e",
+      "bytes": 263193
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/clk-qcom.ko": {
+      "sha256": "d39011b4176d0c2f86175b8bac65ae37c674e057e0caebc91feb8e5ace1452ee",
+      "bytes": 2783049
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/clk-rpmh.ko": {
+      "sha256": "73c9536e00f0a46f00bd8ee2a3d498f367e9ef0bf275475a5446cf12c868b5ec",
+      "bytes": 280145
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/clk_test.ko": {
+      "sha256": "2b3a98f5ec46514807cf69e0ac7d9b589359725417f5a483d02b99ceb12d1f29",
+      "bytes": 439849
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cmd-db.ko": {
+      "sha256": "d7239821eb7bcef97408cf75ea5bfff6551c2b5fe61a06b6edf46433784cdd7a",
+      "bytes": 205425
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cnss2.ko": {
+      "sha256": "f593815c9147465d88ef9dfdf6d510a787d9a02134e7807f6feadd3fdb40ba93",
+      "bytes": 3400137
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cnss_nl.ko": {
+      "sha256": "7e68648dbb2c8f70fe06e5cf8f4dba7336d2aae6d7a2f0deff4be9ecbafdb134",
+      "bytes": 234905
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cnss_plat_ipc_qmi_svc.ko": {
+      "sha256": "cea81532005f5b1c19dd914c7be09e9b9db723c23ac9dcdcb4bb1fe9a9067db4",
+      "bytes": 253169
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cnss_prealloc.ko": {
+      "sha256": "6a481e6344fd867dbbbeab51f2bf40dc010ac9f87a4fcf8d0af9a1d46570a27b",
+      "bytes": 242097
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cnss_utils.ko": {
+      "sha256": "063bb5be86cba11cf98dae8f34fa0f089863cfa89e98c53d39a576717c11b802",
+      "bytes": 299681
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/core_hang_detect.ko": {
+      "sha256": "edbfac948c79843a094936c13887460ea7ace773a6df9cf0454e849c59bf0d96",
+      "bytes": 204449
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/coresight-csr.ko": {
+      "sha256": "4379ebf2741db6d310a4c0995e8daa4a7ccad365498690c8842341426d4e7995",
+      "bytes": 312665
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/coresight-cti.ko": {
+      "sha256": "d002cd3b29815501f47e665cf85c26510329e5ad58c5b4882983fb29f83d8827",
+      "bytes": 677329
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/coresight-dummy.ko": {
+      "sha256": "9c9b3e096fe8c078603520396d59275d9776385b46d3f8f5d3afebe7038bf128",
+      "bytes": 261737
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/coresight-funnel.ko": {
+      "sha256": "c056505cb16b514862bdbdd73696f64afc12c8660d9df621cbe299576ed03f28",
+      "bytes": 309193
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/coresight-remote-etm.ko": {
+      "sha256": "2f27255c3b047b4c8ae88ebde6d5bfc063a382b6cb0cc694f5dda020de5709a4",
+      "bytes": 260769
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/coresight-replicator.ko": {
+      "sha256": "fc98e2970028fe69f9378f260b4c9e0789b291be8476c7c28833dab0bc9568e7",
+      "bytes": 313513
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/coresight-stm.ko": {
+      "sha256": "6dfaeddfc638fc2d206394bdb62142e528a22812f0a9ec226ae6bce20e516b72",
+      "bytes": 303153
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/coresight-tgu.ko": {
+      "sha256": "bba0036a3a68e5d707b6bac7cd198619e93edccda7939685de34eef12e0b4f46",
+      "bytes": 272609
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/coresight-tmc-sec.ko": {
+      "sha256": "0e3a6d9b3ad0c611995ba85268779df8d4274a05e09177a9d3be1da6fb165214",
+      "bytes": 290961
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/coresight-tmc.ko": {
+      "sha256": "f135a648dc2baa37ddf48e9db5549a64e32fcb61b27986f9120102b2de3be91f",
+      "bytes": 1072641
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/coresight-tpda.ko": {
+      "sha256": "1fa98ff970ed7db76e953c8ea6ea1cb972cf209fa57fb7dde4935c9018cd35dd",
+      "bytes": 285913
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/coresight-tpdm.ko": {
+      "sha256": "6bd6c1347daf41cddb1ca9475b64eabd6a7f51fa72d2aa76ef4a9072bd6f0b48",
+      "bytes": 462553
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/coresight.ko": {
+      "sha256": "a3a8601af62060e18e30c16843b1ea46976b8da204a5dc215d8ddd0e429fcc99",
+      "bytes": 1436097
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cpu_hotplug.ko": {
+      "sha256": "cefd63e2fbe0e9d6cd12b69916d4878f7a802f056dc9863259e6842f5e17f7b2",
+      "bytes": 214705
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cpu_voltage_cooling.ko": {
+      "sha256": "b0d865dc999bf8d51421dc1a465ba74d2ed0bdccc8b213d187287b614d8f392e",
+      "bytes": 221097
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cpucp_log.ko": {
+      "sha256": "c8792aa90787f1b8c9a743c67fc31d79edb6b532199d365983f22146d1d602ba",
+      "bytes": 284009
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cqhci.ko": {
+      "sha256": "67ea98c648ae1153c93403ef726ee236c0c0c7fb795e6a762842203fe477f6b9",
+      "bytes": 550553
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/cs35l41_dlkm.ko": {
+      "sha256": "b65cb14068bab54c9a80e2036a0aa7f6079b9958758d34616fe6f495c47db4c4",
+      "bytes": 1440065
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/dcc_v2.ko": {
+      "sha256": "f0abf0a8442255144728c96ea30a84858f2bbd65cd212672b15c1a2005af2f1c",
+      "bytes": 333489
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/dcvs_fp.ko": {
+      "sha256": "f052d68ee59f77c98b6a192508df430c2f71fa74d6215a683447abb237bd3a89",
+      "bytes": 202625
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ddr_cdev.ko": {
+      "sha256": "e1a4e2eb895f94ac8fd043083dab1300625737b8c53f01dd18a6c96c943aac25",
+      "bytes": 195993
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/debug-regulator.ko": {
+      "sha256": "e6f0deae951158c9694c106a9d01342703e7e4a498e485590c19c494e982de49",
+      "bytes": 313377
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/debug_symbol.ko": {
+      "sha256": "ad132287ff165a58804f6b39d0e6b4785d3d554e8f9aa10c4164bad9ed7a3578",
+      "bytes": 205041
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/debugcc-waipio.ko": {
+      "sha256": "e618786d56321298da6b2c1d1237765ab92b807ed222bd451d6e2ddaa0b1d05e",
+      "bytes": 232873
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/dev_addr_lists_test.ko": {
+      "sha256": "d34fb5b765c73a39d9f4c6babd1bfa0e2763e1adbbb2a798445e02a309455651",
+      "bytes": 291521
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/diag.ko": {
+      "sha256": "71d8e37d2ebc957b163ecda7b18794261794b377f95df9497daca48185a4e436",
+      "bytes": 293441
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/dispcc-waipio.ko": {
+      "sha256": "84da6a60824660348e563872b2895de05126d4f538b059de3e3a71541da5246b",
+      "bytes": 319353
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/drm_display_helper.ko": {
+      "sha256": "0e7a980d956d90e497b70d9151ca498e1ed68d15c5eabf0d3796a8e79b222f97",
+      "bytes": 989105
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/drm_dp_aux_bus.ko": {
+      "sha256": "3bd19b6e4c2c536248faf4cbc98d27b33328317dfd06a13819be8090a512d6ff",
+      "bytes": 263817
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/dwc3-msm.ko": {
+      "sha256": "33be7eeb174a5b603a6bb1eaec2bbab0192337e5e94f67058328fb9d4c52516a",
+      "bytes": 1129889
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ehset.ko": {
+      "sha256": "cc229e3461dd9de73375390ac5dd07fd3f44b6fcdfc9a154dde8272bc2c258fa",
+      "bytes": 201721
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/eud.ko": {
+      "sha256": "61fdc073d3d7c705347d14ab1801fa42f104bc6f40bbd4222dc3980a1c6d9af5",
+      "bytes": 270137
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ext4-inode-test.ko": {
+      "sha256": "84f566d7212ea6b5a23ed285c396439b49c38f515227753fe37871603e32a926",
+      "bytes": 212425
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/f_fs_ipc_log.ko": {
+      "sha256": "ff0b2a687e605bd832b8742457512a2499c943b808966577bc2cfba0dfd5cfe3",
+      "bytes": 307729
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/fan53555.ko": {
+      "sha256": "27f4f341337289e2c31d9effd5277971224fd83c7e812ceaab96497a03ed110e",
+      "bytes": 269761
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/fat_test.ko": {
+      "sha256": "8dd1ad36a70c4d9e75d7668092d307756e38f7bd131d979c172e1be679d6e829",
+      "bytes": 207473
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/fpc1540.ko": {
+      "sha256": "892807e79ec5a7c22fcf8e521d9fd158cfcca24ae48449eac6b53ad498c68753",
+      "bytes": 329265
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/frpc-adsprpc.ko": {
+      "sha256": "701d6fa4bb4d6955fe1fedb54fd71711076e7319bc8dbe90e38e930588788564",
+      "bytes": 1049233
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/fsa4480-i2c.ko": {
+      "sha256": "370d6678c0c5c239adea62e5b094bd7cf151386dcfb84542b18044c21f0460e1",
+      "bytes": 263409
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ftdi_sio.ko": {
+      "sha256": "3f3142d6149092bb38877a9597ea6fb0fa106108ee67ecbb4683617697651841",
+      "bytes": 481849
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/fts_touch_spi.ko": {
+      "sha256": "462f2cc298c82c3e2caa519191cd07baea90c577e9f0a20a7b39e75ef76e1c55",
+      "bytes": 1862929
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/gcc-waipio.ko": {
+      "sha256": "7127a14026a99e1be175ae1ba19bd4e0ed0a3fa06b9abce4a4f552f658be53b8",
+      "bytes": 385321
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/gdsc-regulator.ko": {
+      "sha256": "6d8a2c1bc085f2c68bf74f8aaa1d7a03369a20c12d14ccddbf7af7736b4cffad",
+      "bytes": 326609
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/gh_arm_drv.ko": {
+      "sha256": "6a5565fa7f4f8ba8d2c534c6f226cede53d0e0f8016ccca81248ac0f4aa077ed",
+      "bytes": 153593
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/gh_ctrl.ko": {
+      "sha256": "3e4dc1fc1f11f76699b51dabb0507ef3ecd3dca9998e2135bfba3120a424c1fb",
+      "bytes": 195849
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/gh_dbl.ko": {
+      "sha256": "a3c05fdbaf6d3575f71298de48e81f55e988be7497ba37915b31c5a75281512a",
+      "bytes": 144009
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/gh_irq_lend.ko": {
+      "sha256": "44361492b61bdb196594d81fbbb083a2da98e1d3411fe2aa9b25180eb71b0855",
+      "bytes": 127697
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/gh_mem_notifier.ko": {
+      "sha256": "1e264d1bdad037602825d51c9a07aa43d1f7481c47a35be8f161ff625371e377",
+      "bytes": 109729
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/gh_msgq.ko": {
+      "sha256": "4c66be63765a23f2cabf282fcf510b0f1eeae6a067fa5113bea3b06eecb39fe0",
+      "bytes": 146041
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/gh_rm_drv.ko": {
+      "sha256": "03b276bdc6d762a3af469bff6a3d6e73996a3d8e13ba8e61a7c843dad3687f79",
+      "bytes": 618561
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/gh_virt_wdt.ko": {
+      "sha256": "07ce438c9c90275b35580409c8d84983f6d073b101bd91a744cded6e8ed7ce54",
+      "bytes": 198313
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/glink_pkt.ko": {
+      "sha256": "7a1de15d939f826589dafacc7f8fb8b3dbafb237fcba8213e9ecd7d99a238375",
+      "bytes": 313505
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/glink_probe.ko": {
+      "sha256": "75781d27b2afb109dff772b030e86a385d39e2469ae2d1d1043388ef61f1cbb3",
+      "bytes": 211049
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/goodix_tee.ko": {
+      "sha256": "0abbfca4fae5b7c98bc6ac534fdf836cf14ea116299f92614d5085a2092d9cdc",
+      "bytes": 622761
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/goodix_ts.ko": {
+      "sha256": "6658c1b14f44178cbf8c7144965db350c0c4ad485a7289d34b658f3aeb4f8237",
+      "bytes": 1953529
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/governor_gpubw_mon.ko": {
+      "sha256": "15ce11f93099c4dd9e7473dd1d58d46ebfc3796dac1dbaef75f6cf6ecbb6306c",
+      "bytes": 199385
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/governor_msm_adreno_tz.ko": {
+      "sha256": "a479cab5779c0c937f2646c350ff678985322715f232192e0ddedd6c126d095e",
+      "bytes": 222521
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/gpr_dlkm.ko": {
+      "sha256": "68ea61a2767e3699cd7ff3ccdeeb9ecc57d1ccc372207272d67b1d1c6d28dcec",
+      "bytes": 247761
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/gpucc-waipio.ko": {
+      "sha256": "aba74d09a27c1701d934a281dc69d9c34510dda0266aaffee1579b95904fb472",
+      "bytes": 275769
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/gsim.ko": {
+      "sha256": "0f98fcee8279c037c777ff4dd5f667f21eb8da906c3b5e2032b95174dd1b7fa8",
+      "bytes": 1379089
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/gunyah_loader.ko": {
+      "sha256": "a60770d60164aa3e6379d77000741267abe5832225b839eb7c35ac28bd195873",
+      "bytes": 694097
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/gzvm.ko": {
+      "sha256": "b883da4b624f4967ba09f3d80c63712bb43d2536ddee403fa8378c508d39e762",
+      "bytes": 1290489
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/hci_uart.ko": {
+      "sha256": "b6d68e03d04d76ad2b6cda4825a60a0def0c43377c5f93ee9b3da9386064c1b4",
+      "bytes": 1689873
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/hdcp_qseecom_dlkm.ko": {
+      "sha256": "9f023b731373fd963b5cc82fe0b58eb2fe2ec9cf0ea69962a333db1517d3c34d",
+      "bytes": 380665
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/hdmi_dlkm.ko": {
+      "sha256": "f6be3c7ce9f858a385c9ffaa592ef4456b3ac427488ee6aa8bbe0c325112a9f7",
+      "bytes": 279905
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/heap_mem_ext_v01.ko": {
+      "sha256": "a78b8ca15d787bf4ff98c048cd4c800e29e6c98af2be53301db779fbc618dffc",
+      "bytes": 104273
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/hid-uclogic-test.ko": {
+      "sha256": "41e70ec2c06dceaa30c45dc9b8c5031a48cbb771e82bbf87b9c1e8540e0e8c5b",
+      "bytes": 455145
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/hidp.ko": {
+      "sha256": "b9699f6f7226617605eada7191bfd18d5ad74b64d3b2f133bca7469ea59f78f3",
+      "bytes": 696993
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/hung_task_enh.ko": {
+      "sha256": "d3edb0b9b260448d370177cf53774f479ce26e292c06ec70956e1e7ea5ab88ab",
+      "bytes": 191249
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/hvc_gunyah.ko": {
+      "sha256": "2930c14107aa596c8c6dd765a074a1b24ed02e29afbe6d5e072e1ebe5a16078c",
+      "bytes": 218881
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/hwid.ko": {
+      "sha256": "1394ebaf4e475534f0a8d1e890a0fc5aa2bc2cdba9a640db0d057f1454102752",
+      "bytes": 169561
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/hwmon.ko": {
+      "sha256": "2b8996f318ecebe08f3ad1e9b75be59f900fc3b325e4ef570e5c74ba8beaa814",
+      "bytes": 321505
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/i2c-msm-geni.ko": {
+      "sha256": "e7ddc182888c12c662727793941aa39b6b6c4cebfd314819253c48b6e00ab065",
+      "bytes": 514033
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/i3c-master-msm-geni.ko": {
+      "sha256": "9aa61dbb0456328306bd30d4d8f2208d4458ec43f6cf223768e511e175b4c64a",
+      "bytes": 555033
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/icc-bcm-voter.ko": {
+      "sha256": "69010c7c7ef9d5ab3c23bb992ee6b8e10f10540f02dfa170b96b27cf8a65237a",
+      "bytes": 267881
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/icc-debug.ko": {
+      "sha256": "1c4c719e43b8cdf63a8e218c697e3a7aee98d00490843daf4eb294f081c4fb66",
+      "bytes": 236809
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/icc-rpmh.ko": {
+      "sha256": "67ef9062efcc56e47a645091232eb2705662989392d240299aef13ee5348d9ff",
+      "bytes": 222033
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ieee802154.ko": {
+      "sha256": "bd0b157f532893e529f3cd3a7f0728c80c5d566038df58b5126aac34f1fd8edd",
+      "bytes": 1825529
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ieee802154_6lowpan.ko": {
+      "sha256": "ef28d853294af63c2ad92c255d90910fc0319fdd159159162a1ee2e18a105c4a",
+      "bytes": 942073
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ieee802154_socket.ko": {
+      "sha256": "ee0eee06f5b0a2dd2e53b8986ac22a704d292b8b708f0c95ea967fd339d708e4",
+      "bytes": 400385
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/iio-test-format.ko": {
+      "sha256": "92e4ef0a30176e98cf10abc15f21c0b33026e2a9a1c4ecad1d0f3014eb5f3ff0",
+      "bytes": 248241
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/input_test.ko": {
+      "sha256": "ca9254d0fa9e581a183909471f3a62c6fdc92b59889db08c47d289e8f66cbecb",
+      "bytes": 211673
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/iommu-logger.ko": {
+      "sha256": "a267189eb48aa31e22a10b25888ab6754c02a9e26d4137e7ab9eac1aceeb8a21",
+      "bytes": 202073
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ipam.ko": {
+      "sha256": "7b3bb04f91aa3f90c40b0bfb14fd87bc333cd9dfc118210e744e830777324dae",
+      "bytes": 20523929
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ipanetm.ko": {
+      "sha256": "84cacc2be225114a7840126a8261970a532afa4b9127fdbd487a895a972a7965",
+      "bytes": 107121
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ir-spi.ko": {
+      "sha256": "5149f83debb56967490c5c05b49de042ceb4525450d7834f49defc77b71f95f6",
+      "bytes": 253489
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/kheaders.ko": {
+      "sha256": "8ae138ad3a817a20cb6a4a9a6ac277fdd705281cc45501a841c6630cfe242e65",
+      "bytes": 4490137
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/kunit-example-test.ko": {
+      "sha256": "5ecce7a3bb90b4aa0433f4c73af5619d8ae95c7f8fdcbf2de91d79495e9cdf40",
+      "bytes": 194929
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/kunit-test.ko": {
+      "sha256": "7929bdd03c155a2e71bdc226c354212240a19917314bc42596f1d85c25a2fa62",
+      "bytes": 279617
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/kunit.ko": {
+      "sha256": "25505a5b09cc95fbd1988399c2885a18e466c7985c9996aabfe36aff134461cd",
+      "bytes": 657321
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/l2tp_core.ko": {
+      "sha256": "c481e16bfc1257a0d2724e8f06ac9c805f38923c429e7a1399051dba4b53ce78",
+      "bytes": 543729
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/l2tp_ppp.ko": {
+      "sha256": "d7a6dab58acfc5b4c447b9127ade98c27a2bf30356a14911e8267db28899c8b1",
+      "bytes": 426233
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/leds-qpnp-vibrator-ldo.ko": {
+      "sha256": "f2fc403a1f5cee57f72ecc46f26eed61d11d26090c6b2d51b5973e8014780f79",
+      "bytes": 221321
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/leds-qti-flash.ko": {
+      "sha256": "72da3411c444d48ab916ab177a13437bfc3bc7637a8b010443faafb2ea3042da",
+      "bytes": 318889
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/leds-qti-tri-led.ko": {
+      "sha256": "c1438066d21a282f153fc736613a0efcbde253f5e0fe0e460ee674afbcf2dfc0",
+      "bytes": 219961
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/lib_test.ko": {
+      "sha256": "b5594acddeb07b0bcbb4a3f60753af97c4a6b9901af7302daf643947f29c7d6a",
+      "bytes": 180457
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/libarc4.ko": {
+      "sha256": "e77d9b1efcef440978414885748c747154d3c00159d4ef8ed1d32419f1b53920",
+      "bytes": 100697
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/llcc-qcom.ko": {
+      "sha256": "912a111b8add7226b0d5b8444aef2ef00ca4094802bf189cbcfb56830c6be8c4",
+      "bytes": 276641
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/llcc_perfmon.ko": {
+      "sha256": "0d9f773de2fd3fe9090997f198fa31f2c42ff3daf9392faf4b084311784377a0",
+      "bytes": 293209
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/lontium-lt9611uxc.ko": {
+      "sha256": "1c0ba390e0b0cf04d5a7e6f3ef34a6c385b517caee04e2a6c1a7bcbdc21679d7",
+      "bytes": 369417
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/lpass_cdc_dlkm.ko": {
+      "sha256": "8289e2cec69fd8effbe961fbf9c8831656e4ee497dea6701527c648bfa43ef85",
+      "bytes": 869049
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/lpass_cdc_rx_macro_dlkm.ko": {
+      "sha256": "6bef895da2ae95058dd10e9b47d6a848c58ea1ab7c83368d423fcf49f951b9de",
+      "bytes": 584649
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/lpass_cdc_tx_macro_dlkm.ko": {
+      "sha256": "c0e12a28c4deb86207088d4474514566c639c8a140e9d55ac6d8753a52561469",
+      "bytes": 419657
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/lpass_cdc_va_macro_dlkm.ko": {
+      "sha256": "3c97927a0b18b970aabb4f6463efe8f70b3075e02e12e4466aca0d49acff57fb",
+      "bytes": 450481
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/lpass_cdc_wsa2_macro_dlkm.ko": {
+      "sha256": "33fa323ca66489c0a3ff129f77d845f629322698652012027841449441a73892",
+      "bytes": 460025
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/lpass_cdc_wsa_macro_dlkm.ko": {
+      "sha256": "51293c9570d39612ae77ce7e096666a1f7a8854c3482457de40273625b4c9e6d",
+      "bytes": 459857
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/lvstest.ko": {
+      "sha256": "a36bb0a40a18a3f367f2c52f8e36dffd0f395d74df39cd75474d9e96ab9bcd36",
+      "bytes": 232905
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/mac80211.ko": {
+      "sha256": "92f6026af17f4112fe5a405408e0c03ace6836a9cfd78672f6e9ca3d79940aa8",
+      "bytes": 13142289
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/mac802154.ko": {
+      "sha256": "7699bcbe4715853d0b7b356dde3cf2adcd50ef042ff5b9519be7cd1f55ad7457",
+      "bytes": 2302449
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/machine_dlkm.ko": {
+      "sha256": "addd6974cf45c3728b61973cb4d861689378d41ada3bc30dcece67d57bc5d9b3",
+      "bytes": 639033
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/macsec.ko": {
+      "sha256": "57e27e85dc000137e47b8cae3ef43131f333c8d461c1411c193d31224066cfb9",
+      "bytes": 598377
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/mbhc_dlkm.ko": {
+      "sha256": "9164618bb43acceac59024a099b1314a1685404be27dfe23ffe58aa235a3f88a",
+      "bytes": 728321
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/mdt_loader.ko": {
+      "sha256": "19ed901754465688ebe1252b2ca55ee6c0ff45014494bf21196cbb4e760ac154",
+      "bytes": 200673
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/mem-hooks.ko": {
+      "sha256": "09c33555b41eb37803b7fceaa7099edc06e5bd08423a0c7dac88c226e5c1a349",
+      "bytes": 102417
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/mem_buf.ko": {
+      "sha256": "6edd250dab82407e469e79fdac4aaa270bac69b9b4db34453123347cde5b8868",
+      "bytes": 222273
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/mem_buf_dev.ko": {
+      "sha256": "6944f439302272e2468d6039ecf2dc812148356c0ff58bf1f01e5d8becb0ed1a",
+      "bytes": 473505
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/memlat.ko": {
+      "sha256": "e396d50858da7536d7476b7da40611dc729f14ef9f98feb42c6dd4f20aa5f088",
+      "bytes": 318713
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/memory_dump_v2.ko": {
+      "sha256": "804171fbb61076fcaae7762c26a279c88ee7508a3617b84b57be392087c1e2eb",
+      "bytes": 264017
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/mhi.ko": {
+      "sha256": "b551e50067e27316d22794992e36384d0ff58cf1b5e92dcfca155b7184682c91",
+      "bytes": 1146233
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/mhi_dev_uci.ko": {
+      "sha256": "7dac606921d9eb54db11908e7b744e2f9e83143193aa2236986c8870344b3bed",
+      "bytes": 265681
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/mi_thermal_interface.ko": {
+      "sha256": "fa40fdf47f1642af482d6d12c8a31b52a5cc148ab648addb5cc31f8e2426a7e7",
+      "bytes": 335929
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/mii.ko": {
+      "sha256": "eeacab61b60a132c5b254e4baf1b0e359552290b4cea718e24110e2d6cebb361",
+      "bytes": 290625
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/minidump.ko": {
+      "sha256": "c91c5d231d8d20849304c8da495fa58dd9fa9e28916e8a8bc8889b4a07b7ee61",
+      "bytes": 478129
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/modules.alias": {
+      "sha256": "d7ff6afd6bd1367299f6f92654eeafce66d2c7db867b59b558d253e903b8037b",
+      "bytes": 126966
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/modules.alias.bin": {
+      "sha256": "1daf8e1acf94a5431c320237d4ccc1d1aa94196cb0808be40d2caa75d082af0e",
+      "bytes": 129197
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/modules.builtin": {
+      "sha256": "b4fe1a6abb56e813dac476e5bf30a1422a7216b5712dd0b387404fb8449e0b33",
+      "bytes": 21232
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/modules.builtin.alias.bin": {
+      "sha256": "b03d88fcb455532653ccaa1ccc97d6aa66648292045f8104c78d9fb6119f98fb",
+      "bytes": 26610
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/modules.builtin.bin": {
+      "sha256": "5ef2d327e867a3b59981b85c1ff75e2da83382633265b0d6fcc9d016806231aa",
+      "bytes": 24654
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/modules.builtin.modinfo": {
+      "sha256": "f5c646fa5f60cb7c13ef451b35e7378a3999681884883d279a760fbde3916342",
+      "bytes": 142163
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/modules.dep": {
+      "sha256": "ffbd412ff376f305a4d791e089448816a8010c318a11aa5dd2e558249efb9f3e",
+      "bytes": 42443
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/modules.dep.bin": {
+      "sha256": "6cc5c5be4de0d4e85f671ae1c70cd2d11c4c775915089de96672faa0a93bbc8a",
+      "bytes": 61708
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/modules.devname": {
+      "sha256": "d3df24670d61aabe9c8517530171326821797509a7c0d3ec7579d77aa714ece7",
+      "bytes": 97
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/modules.order": {
+      "sha256": "e137e8fca33b558212d20c8a0ac480c90b3b4380fa854910a6ede700bf162359",
+      "bytes": 11711
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/modules.softdep": {
+      "sha256": "12aed58c388654a29b441c03873148b99e4df59e5f9bd2c1e6f2f429d1088e8f",
+      "bytes": 795
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/modules.symbols": {
+      "sha256": "5f3e6ae9e93713549f0c1752f0e216cb54834719ae38ee867d1b3f9ceca7a638",
+      "bytes": 154378
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/modules.symbols.bin": {
+      "sha256": "decc1cb2f4ccd7694aafa6ee4a302ba49ed612ffd74f8a52d03f560f7bc91e65",
+      "bytes": 179419
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/modules.weakdep": {
+      "sha256": "a1fffe1059d8150b5d402b3f284f507025a8d4b5881810cb17b3fda8b8ab9304",
+      "bytes": 55
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm-eva.ko": {
+      "sha256": "6fcb2a108b5aca602112519a0e47b95d0c7b535b85f0bdbc0becd9b53a946d6d",
+      "bytes": 3505705
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm-mmrm.ko": {
+      "sha256": "d7550220286ad5e75232feb0f42b2267c82e7443e2a3f8e43e5df2eb8b2dbcb2",
+      "bytes": 770121
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm_dma_iommu_mapping.ko": {
+      "sha256": "d7c9d56fc9b9db3f1fe074a5cefb13af67f819aa87de11abd5122f40e86ebf11",
+      "bytes": 222297
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm_drm.ko": {
+      "sha256": "f66e4dc716bd1812bbfe3b98da3e34df0009d77f97e1701f50209976f7c28a56",
+      "bytes": 29531393
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm_ext_display.ko": {
+      "sha256": "0bd0679057dc7ae6bb09d369b6a53f33c135470352075fe4687bfd8e8e7e4351",
+      "bytes": 231689
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm_geni_serial.ko": {
+      "sha256": "a4096ff1beee934840afbe555ebb4a204ce630379c2b4d3fb796b56036eaad45",
+      "bytes": 618161
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm_gpi.ko": {
+      "sha256": "f40b463520197188dd93e06c4a5e5453b1aad878d6b714d05bb184e038745d3e",
+      "bytes": 467425
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm_kgsl.ko": {
+      "sha256": "bfabc234db7fbb3a8ee8a4e9b5dff7d76ddfb60ec882a209e8c05a16d959bfad",
+      "bytes": 17843649
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm_lmh_dcvs.ko": {
+      "sha256": "0256175167a6ab5974d04254d4a4a39d2fbbbc16e4cdfb238111a12056a73e98",
+      "bytes": 266401
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm_memshare.ko": {
+      "sha256": "3a0302286015a1c5477cdf2fc154cade7df87627b2d5c61c9de038941c63b40d",
+      "bytes": 265641
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm_performance.ko": {
+      "sha256": "68612befd7707d770996a4fe62b76ae8d3843551d485810d73b35f879758fecc",
+      "bytes": 290089
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm_qmp.ko": {
+      "sha256": "63905fc7d8c9e6f9724584d8c68ec2dac3674379054358303e15171f3f762132",
+      "bytes": 257041
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm_sharedmem.ko": {
+      "sha256": "cef59a4d5fda952df412d3999be262a2164ee14b7f9dabaf1e3aea2f0c1c5a7a",
+      "bytes": 208961
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm_show_epoch.ko": {
+      "sha256": "4cd109e8e4fa1368c5e1555cc7b8f6377a27ec35b2acd27d24336a11e9e8ed7c",
+      "bytes": 102329
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm_show_resume_irq.ko": {
+      "sha256": "d801e12d8334f4a0a7ce951478364f57f40a991679012cc49530b6e9de995e8d",
+      "bytes": 205497
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm_sysstats.ko": {
+      "sha256": "63f1fb3ceb7b79d7039c9d399668ee37137898fed492fbab0a43c82228661f08",
+      "bytes": 323201
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/msm_video.ko": {
+      "sha256": "524a6bfdb621efa9ba20a0dfc711219b3ce2047be9a7a4f40630952dab523de0",
+      "bytes": 6437345
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/mtd.ko": {
+      "sha256": "b0ee255d8518a42bbc81409b336d07442889c297d7fb139337c6ab8024b1bef7",
+      "bytes": 915409
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/mtd_blkdevs.ko": {
+      "sha256": "2d044dcd4864294ce07d1e25c1febcf7b2c0eaaa248db1a7995cade20ad05746",
+      "bytes": 257569
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/mtdblock.ko": {
+      "sha256": "c6f39a075b5dc9dd79752671a7a4ce6b722cf4fd2e60843e4671e17bda6c3325",
+      "bytes": 215865
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/mtdoops.ko": {
+      "sha256": "5265fc6dc165596c41ddf966f767b645450911631cf2043597e6a386ae0fd42e",
+      "bytes": 245513
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/nb7vpq904m.ko": {
+      "sha256": "399b882f131ff955606f4b6d299b09ff7a0fad1ef8734f482610b6b56d72dba4",
+      "bytes": 302569
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/nfc.ko": {
+      "sha256": "d4e6f3aad579c7e33dc72515b94d404ebd4f164ef48775ad604bb09503396e44",
+      "bytes": 1874345
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/nhc_dest.ko": {
+      "sha256": "ef4e41b86d1752464d77bdc821fc4aa291aa02e7654ce8dd47025e629c871300",
+      "bytes": 296729
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/nhc_fragment.ko": {
+      "sha256": "5fae86eb79d3400e7b15805c9cb903994fb56ffee94d1c33a94459510e9e3eaa",
+      "bytes": 296745
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/nhc_hop.ko": {
+      "sha256": "a4d1b7dacec5996e90d02e3d9325a65aefa48688deeed3b122584eb94d265fcc",
+      "bytes": 296729
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/nhc_ipv6.ko": {
+      "sha256": "51539a6a1195d865f3f50b230d9cd5434aff1e4cd238437581de3977ffb4a011",
+      "bytes": 296729
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/nhc_mobility.ko": {
+      "sha256": "d3ec4f29acac492a4867d98faa187e3061851d6afd79c06b0e1b6ba705922add",
+      "bytes": 296745
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/nhc_routing.ko": {
+      "sha256": "efb3a39a814f074b58aab9fb56870ad918a8a375943fc44b46095ff34da86204",
+      "bytes": 296737
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/nhc_udp.ko": {
+      "sha256": "20121630d3f0da9efa0c43d913a23832e9873d43f58c188fb9e166cf6a246363",
+      "bytes": 318969
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/nvmem_qcom-spmi-sdam.ko": {
+      "sha256": "36a47a472934bd65e911e6a27e47f34772bc44c7449fc96c90832850300cfa57",
+      "bytes": 197113
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/nvmem_qfprom.ko": {
+      "sha256": "de0ef61a2d472b2f71661544323748ea48e610bbb9ca3b18ca0ba8f131dd9893",
+      "bytes": 261953
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/nxp-nci.ko": {
+      "sha256": "bd8e08f3c286bf0ff27337c67a8070e02dc7952249b6666862ff16f09a535e34",
+      "bytes": 895801
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ofpart.ko": {
+      "sha256": "8b72209e0d29743104d16513f09f2ff7700e9ebde0ec7542af00aaacdef41837",
+      "bytes": 213873
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/open-dice.ko": {
+      "sha256": "b6b0f71d4161248a243ac8cb40cb558988f829253d620a9e2a8944e57c703a84",
+      "bytes": 199809
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/panel_event_notifier.ko": {
+      "sha256": "00cdb181300169a75896bc4d1a56d6c328c30478ca2a527a8819b4054aad5444",
+      "bytes": 185665
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/pci-msm-drv.ko": {
+      "sha256": "b7561f62ba6b2bc8a672b5a34d6f305d38ba6dce00b5b54ba0cdd32db5f195fc",
+      "bytes": 1125505
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/pdr_interface.ko": {
+      "sha256": "7d6c21f11ddff31cff393184a02a4896cbd62ae52f77ae960dfed7378ef20f62",
+      "bytes": 155689
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/phy-generic.ko": {
+      "sha256": "3a4e3587d5bc394d256ef154c4db088685774f48aa9bba0fedc5e0d3c4bbc455",
+      "bytes": 266801
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/phy-msm-snps-eusb2.ko": {
+      "sha256": "9d97ed801a3400bb2db936029846190d5e14e16eed7e532f7ec1f357cb45c158",
+      "bytes": 323913
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/phy-msm-snps-hs.ko": {
+      "sha256": "f94a65e58d67891ba5e6bd8e6e2947e4c625ea1cf3de79f99e9078dc475142e5",
+      "bytes": 320953
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/phy-msm-ssusb-qmp.ko": {
+      "sha256": "c8889ede6a3b8ed150ee525ec6fb3fd15d2afd8f90b725698a373cd8c1c9b293",
+      "bytes": 297585
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/phy-qcom-emu.ko": {
+      "sha256": "e65b617699f541d1d16fa72c64dc008997de55815e2601fe72f2b8e33c97cbe1",
+      "bytes": 204361
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/phy-qcom-ufs-qmp-v4-cape.ko": {
+      "sha256": "7d0508c2ad44ec962ab7d03ec93c31c339c904e36d586c235090569cb97b1e87",
+      "bytes": 252745
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/phy-qcom-ufs-qmp-v4-waipio.ko": {
+      "sha256": "aa060a63a75fdf87fb45ae694313f70dda3843eed048b9fc0865113f1f0afbd2",
+      "bytes": 253985
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/phy-qcom-ufs.ko": {
+      "sha256": "8bb258abaddeadbaa3b0f18933dd3f5ffb83b42ba03401d1a68f14dc4b7ab07a",
+      "bytes": 295097
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/pinctrl-msm.ko": {
+      "sha256": "75059ffbe53ce80c56d8b90f37fa95d91f904b032172810824026b8ed9878b69",
+      "bytes": 311337
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/pinctrl-spmi-gpio.ko": {
+      "sha256": "1a7611adfe89b5a4681e2c0685fa1d5dac744b62bf5c18438b84c0e77097fdc2",
+      "bytes": 283353
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/pinctrl-spmi-mpp.ko": {
+      "sha256": "98a74443f8175ba84cf704ddd4071725c9b01905ecd63b78568c4e9145a29e10",
+      "bytes": 249577
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/pinctrl-waipio.ko": {
+      "sha256": "2bbc3ce3552ffc663b111c5120d36e269462196347c7c42a2b3dadd46a177b36",
+      "bytes": 355017
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/pinctrl_lpi_dlkm.ko": {
+      "sha256": "b24c8d3c0b6fa566846fb938f1ed5f8a08bac846e19f8153f18bbbc00b9ca4f0",
+      "bytes": 272161
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/pm8941-pwrkey.ko": {
+      "sha256": "7c05b0952bc9f84ab3b231ee6da2caf688174d1e94bf762df298fce969ae34d2",
+      "bytes": 225337
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/pmic-pon-log.ko": {
+      "sha256": "b3bcda21aa4cc014282e0745d44519f977fb1c3bcb68edcd965217867f17e9ff",
+      "bytes": 221689
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/policy_engine.ko": {
+      "sha256": "a235f39d48dffc67ce0b2661a44a57a0d9806dab644c582fa30c89d90c980622",
+      "bytes": 209761
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ppp_deflate.ko": {
+      "sha256": "0b3319e061c4ae22af1104a446d64600e932a566c151168166bfd7fe798950cd",
+      "bytes": 196969
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ppp_generic.ko": {
+      "sha256": "b09bd851f78f3ae5c301e2061069985a8a5c65a5b3a99110ef2a1c17e26e21a8",
+      "bytes": 497321
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ppp_mppe.ko": {
+      "sha256": "d366c611f972b35196b7f2c3045d42e54268b9cd09d39ee85787e7abb56bafd3",
+      "bytes": 204345
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/pppox.ko": {
+      "sha256": "39d8a489a98ff99157152f3ac4709518c38832a7115dcea590f4d913c295f0ef",
+      "bytes": 304529
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/pps_core.ko": {
+      "sha256": "3779c4c2b1059b69f81a1d1081a5ec31948352a87dab6d500a9365a4c38fab3c",
+      "bytes": 411073
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/pptp.ko": {
+      "sha256": "b061b0ac16c78ff16cd9d8fe9c12a2f74758faa650545eb91e0025ab7fbf54d9",
+      "bytes": 369625
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/proxy-consumer.ko": {
+      "sha256": "1adf0f2ef90b96f681d844d109703199c732a383a7d71cc1437d08a7cfa74300",
+      "bytes": 241513
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ptp.ko": {
+      "sha256": "eefa113a6ad039c36abefd13db160299ccfca2dbd9064e610674a7c19bc39eb6",
+      "bytes": 612281
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ptp_kvm.ko": {
+      "sha256": "073b1f98336e0535a0f1446be0ef65f3e3443a58a4a842f150916b7e36d7ae60",
+      "bytes": 203569
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/pwm-qti-lpg.ko": {
+      "sha256": "9c0324ba16979c44048350af1d9cef074497610f751ffb0dc751ca33b3cca3e7",
+      "bytes": 289641
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/q6_dlkm.ko": {
+      "sha256": "7b53ec1034a0f4f2785c1b8e4971be26dd7bdab9ddb959052c8ca5d87d1150a0",
+      "bytes": 109089
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/q6_notifier_dlkm.ko": {
+      "sha256": "ee8405e42ee47a15ff8fe691552b0164a5b0a05f8974537b033ca6838bb143ce",
+      "bytes": 239937
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/q6_pdr_dlkm.ko": {
+      "sha256": "0cf43d59e69602f446335a06be7c5ba933c873d58fad4861e3ef7997444c75bb",
+      "bytes": 103665
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qca_cld3_qca6490.ko": {
+      "sha256": "3304a6bb6db6765510bdc9a4c40cca401d94395c8d39f1b34d54d1fda4011295",
+      "bytes": 249211913
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qce50_dlkm.ko": {
+      "sha256": "9868b35f34f31ecea52d23ef3757f6a7605e815e244bc08049d1a0b4df177252",
+      "bytes": 511617
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcedev-mod_dlkm.ko": {
+      "sha256": "f04144639607315d121db9a9d0f97ff7fe33eae8494ee212a3c94378d9af517e",
+      "bytes": 751465
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-amoled-regulator.ko": {
+      "sha256": "442c6d40b7112cf9742a37a65f00c707c8204be48a01673c1602add0ad92a465",
+      "bytes": 271297
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-cpufreq-hw-debug.ko": {
+      "sha256": "793c3f9f2a03ca2827f3fd4d1262c383ac2ed85fc21950cd0dfd126c5ca72e6b",
+      "bytes": 203273
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-cpufreq-hw.ko": {
+      "sha256": "192301c25fe1f3056786ab55bcd37f278c04b5cd117bfdd6e5f2042f5c86dfd9",
+      "bytes": 312217
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-dcvs.ko": {
+      "sha256": "bd23844eee97d36e1692544b22e6b6514a7f9110d01b29f9efd338c97f7a9eee",
+      "bytes": 642417
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-dload-mode.ko": {
+      "sha256": "ac903ae20ae1d79c218d66621c1a24365bd0138a7f3faee8f987282583729392",
+      "bytes": 208865
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-hv-haptics.ko": {
+      "sha256": "650d5d45dc3765fe9d2d4d37749545a4ca0fc2ccb005357667a3971ad3d3414b",
+      "bytes": 687625
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-i2c-pmic.ko": {
+      "sha256": "5a4f127d477dc49d018edc384500053120c932b56d1578f3b5801ec60ebbf05c",
+      "bytes": 278849
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-ipcc.ko": {
+      "sha256": "d0b627c0a6b0bc7c193bbf8a0ece5f4ccfd9196c1341e1aae093848b3efc0827",
+      "bytes": 219321
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-pdc.ko": {
+      "sha256": "751a44a6e862d5d1bd0b361c408bd02c829f4b6262ea0e3fe7a418229560cce6",
+      "bytes": 227601
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-pmu-lib.ko": {
+      "sha256": "734bd252480e5b315373d887021f53a4f20c00755d8388e4ffa6b5e75de08942",
+      "bytes": 316609
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-pon.ko": {
+      "sha256": "3ab6160aa2f206dbf3e7b13426622d37090d376e7c1bdbcba2ffaa9ced72c1a0",
+      "bytes": 193993
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-reboot-reason.ko": {
+      "sha256": "b27d81c8cff9dd7266a11130f9496f9e902f9400bb5b69fbf51e49d4ec5cc34d",
+      "bytes": 195441
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-rng.ko": {
+      "sha256": "14b6bef0f8b169defe33a8708e585b7688f548f06a9f1e1a226c8a1012b4e5ac",
+      "bytes": 209865
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-scm.ko": {
+      "sha256": "ea4ef4f574b2b6b2b9c38efe55871b041c9ca96d587d7d3842a2e1b5a176bab0",
+      "bytes": 718633
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-spmi-adc-tm5.ko": {
+      "sha256": "37155cdee268230655c826187ddfb38ebde454d0694f8ecb7ead41bf8275caac",
+      "bytes": 238305
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-spmi-adc5.ko": {
+      "sha256": "158951a959aeeb24855686599d87c63030f767148e73d142cc2214684663a7f6",
+      "bytes": 277217
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-spmi-pmic.ko": {
+      "sha256": "67bc07b7d31d6c90e89dedae423d17a7809d736897ecf0cc7799070ebb838979",
+      "bytes": 216609
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-spmi-temp-alarm.ko": {
+      "sha256": "92eb7f42cee03832f739459235558a557d7b4aec810b23a7c8510ccbb58d8eae",
+      "bytes": 219793
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom-vadc-common.ko": {
+      "sha256": "eb07afd9e008afac1a161a70ccb3cad8376f07da1d28e872dfa508ddf2952957",
+      "bytes": 150641
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_aoss.ko": {
+      "sha256": "6c065326bd0dd1792fdd4f55fdd3c98def5b8131b166e5918c188cb462f4f4f2",
+      "bytes": 240201
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_cpu_vendor_hooks.ko": {
+      "sha256": "e9d5fb058af1cd7ed29580a4718b411c538db100bd0318e36933eaf3b3ba069f",
+      "bytes": 200801
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_cpucp.ko": {
+      "sha256": "fe7a3b01062b6ee32be216c5fe218137a6fe481382e781d2bebaedf6214b72df",
+      "bytes": 217985
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_cpuss_sleep_stats.ko": {
+      "sha256": "7dd229ef8703d7751928c744dd54a252e443e6aa62a041524ecf40642cf65bee",
+      "bytes": 221329
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_dma_heaps.ko": {
+      "sha256": "7bc82b0d5e67e1b5132e0a4a537d814592d7941ebc921fc54395f7793b966151",
+      "bytes": 1169729
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_edac.ko": {
+      "sha256": "17ccb6dd55dcf6d830bb35e6711e37856c1105e6b1fb663d2e38351ffc4b6400",
+      "bytes": 209297
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_glink.ko": {
+      "sha256": "73d23b0ca2aec9ac9f7c5ce6de2dbb9388ab8f593ea0404fb6f924a41a9ff2e4",
+      "bytes": 589297
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_glink_smem.ko": {
+      "sha256": "3d23dffadae2996e801dd460df6cd6760af5c04e97da1eae83bcb3ff14224f86",
+      "bytes": 216081
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_glink_spss.ko": {
+      "sha256": "aeb42b0f7e55a31470dcafd962a490357d437c84a29282de2c41ead611ff48f8",
+      "bytes": 217417
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_hwspinlock.ko": {
+      "sha256": "a217215a9fb1ad4524e0f89c32939f5f1200b90e7df34131b4110c6ef1e2152b",
+      "bytes": 204065
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_ice.ko": {
+      "sha256": "56216d220ac03bac65bb6c878b6b5d9cd591292d709bb146d045c225ad55282b",
+      "bytes": 253809
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_iommu_debug.ko": {
+      "sha256": "2145261ab1338202e8a14a95dbbde9ccd9d16225e21f743d4bf4ca88ad8272f2",
+      "bytes": 435641
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_iommu_util.ko": {
+      "sha256": "867c44fdf5e97d006f6ccc570d83a765e2b0eb6941c7163c41cb12fe84ee3111",
+      "bytes": 949329
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_ipc_lite.ko": {
+      "sha256": "350fde22a701ad489606dc31bff24cfbc37d2db5ff111ea3164f19974e70c7fb",
+      "bytes": 189825
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_ipc_logging.ko": {
+      "sha256": "234e7599685749b5dca4188b9413d105e30e4497d74dfd0e4ef01e391bb930df",
+      "bytes": 351105
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_llcc_pmu.ko": {
+      "sha256": "1b5f6f633770965e51fcfca60e6f12d92eae6bdf969285a1cac5bad9cbb9c402",
+      "bytes": 241929
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_logbuf_vendor_hooks.ko": {
+      "sha256": "fe5caa1b673e70b39959668d94570b57a081fe8e7fed1bd044eb27b074443e2c",
+      "bytes": 107185
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_lpm.ko": {
+      "sha256": "4dff06da55441cdd6b289c4a5da930c3844bb063113c465887dca5224aca3d17",
+      "bytes": 605553
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_pd_mapper.ko": {
+      "sha256": "80a04b4ff21bf1d965594f0d8640dce82f28bc34673c888936eded3a377f2c3b",
+      "bytes": 232537
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_pdr_msg.ko": {
+      "sha256": "a8756e1fb060adf93a00ec1ef5f79d13e095862b2f3cf7c0bb298dc00b31f7c6",
+      "bytes": 107129
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_pil_info.ko": {
+      "sha256": "7dbf695f8e4a2d27d0062c79d4e35b39653c1cd9f32682e08d9c8fcf534a1aaa",
+      "bytes": 185641
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_pm8008-regulator.ko": {
+      "sha256": "588c07ef029994eca505402f9690e2cbc6e7a52131a0d07baecb7cbb381dc422",
+      "bytes": 311873
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_q6v5.ko": {
+      "sha256": "dea62b49096054ba46057fca1248f2f78269b74ad7202110248504fd4c45f8a9",
+      "bytes": 225721
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_q6v5_pas.ko": {
+      "sha256": "12b006a8bc5cf0233eda0aeca47a52833d77ba0c5e127974cc12ebed4df78c04",
+      "bytes": 405905
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_ramdump.ko": {
+      "sha256": "32e2ec82639c215a980a2bbd974b4e3f8fd03e6c9dfa20b5c626fc6ee27d439c",
+      "bytes": 213777
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_rpmh.ko": {
+      "sha256": "8b1fcd4ffd8baa11b422017ef8239095ce7c34878ba165fcc07b0db10a9e6373",
+      "bytes": 501753
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_smd.ko": {
+      "sha256": "834bdda506f112bd1f65f0eb581af9cfe4ae9b782bc58b52bf7221d7fb5fc804",
+      "bytes": 266985
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_soc_wdt.ko": {
+      "sha256": "4e06a3026a8523200c3d6537000e672af1bd8aedbd6c8f4282414056cea77f84",
+      "bytes": 194769
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_spss.ko": {
+      "sha256": "77242e00ddda1c60ac132233a993b84bcd443b15d736d3d9f7f51e9c0ece0b5d",
+      "bytes": 288921
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_stats.ko": {
+      "sha256": "688fb7dae53070a74ad05f9ef70c25ceb0111d408eb2045b381c4602353c358b",
+      "bytes": 269089
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_sysmon.ko": {
+      "sha256": "247a9cb1646e38ecbf11dbbe6dabd7d8e574c8fcd265e9f130a70cbe310b4173",
+      "bytes": 262433
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_tsens.ko": {
+      "sha256": "ce4ef49447aa1d3a3f39421cf235e5d1c03e46120fdf2e8e555087a53040c298",
+      "bytes": 664441
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qcom_wdt_core.ko": {
+      "sha256": "cb9ac3e4279e3d72d1773c2e5fe55d3bc69f6e7e9e5fee323be17ea5bdb37546",
+      "bytes": 288073
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qmi_helpers.ko": {
+      "sha256": "54a3296152a0ebc458e01a0343540c1d6ea70e3e3dbff1b737debef415353c14",
+      "bytes": 361929
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qnoc-qos.ko": {
+      "sha256": "9abd257490a236c4ca8a4a786f5d3a9dbf354633975e5ba7f675ccea1ccaec1e",
+      "bytes": 105585
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qnoc-waipio.ko": {
+      "sha256": "ea7aca6c9542b888003e8481c2ad0ef38664f76dcaef656bef3cdaecb4e9d051",
+      "bytes": 402297
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qpnp-pbs.ko": {
+      "sha256": "d17692c128f3ae5c23d7d8d179e3a7b2e1c77691c508ec108d7a06af6902c930",
+      "bytes": 214977
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qrtr-gunyah.ko": {
+      "sha256": "19e868c7198c65c496482facbd92bce16c70034ca0c32e9dba29538cf675886e",
+      "bytes": 248889
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qrtr-mhi.ko": {
+      "sha256": "ca376aa492da51d73a3be57a2c3d1ed3898cc07aa8e7fd9ba95d3a74d6299135",
+      "bytes": 327521
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qrtr-smd.ko": {
+      "sha256": "7c3260e8cf5115d006c266fab89be5418c22c2c48cf936b5211f1edf58c59ab1",
+      "bytes": 211977
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qrtr.ko": {
+      "sha256": "36e491dfcba6739609abb6dcc02576cfd0ab3e3430e33590597d179fd4cbbf32",
+      "bytes": 719529
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qsee_ipc_irq_bridge.ko": {
+      "sha256": "025833c7deb49095c4fe37157c436e30fc2aa69de2a6aec065797359d2c59a91",
+      "bytes": 244025
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qseecom_dlkm.ko": {
+      "sha256": "24f90d2f2fa67c30f8948cd50fa4f0ad40e9b9ab13701fcb7187657d5e12ecc4",
+      "bytes": 1032609
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qti-fixed-regulator.ko": {
+      "sha256": "7d40c8d3757a9c231107fae1e3833ace2410e520365d673024e73a5557991006",
+      "bytes": 249305
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qti-regmap-debugfs.ko": {
+      "sha256": "becbf533f5755ecd25c605990a1ab5c6366603868142858b654f9cc81d785d9c",
+      "bytes": 221721
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qti_amoled_ecm.ko": {
+      "sha256": "f70463ac3a768d7d0740c2b3d2867b42ae9960159183a01838f6c94b7350f611",
+      "bytes": 254537
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qti_battery_charger_main.ko": {
+      "sha256": "64dd0ab5a248c6d07b686b6167da4f54f3bf65d34127c4312ab09bfbd3fceeb6",
+      "bytes": 752025
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qti_battery_debug.ko": {
+      "sha256": "b8cfaf41aca54d047228e72d279f574efa9eb72166cadb65cd6ed5f6ddcf6f71",
+      "bytes": 233937
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qti_cpufreq_cdev.ko": {
+      "sha256": "76b6320769066a0197850a933bcedd2b3e4ed31a087e8047779a46124c835625",
+      "bytes": 219233
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qti_devfreq_cdev.ko": {
+      "sha256": "c069ade100243384c816812819696b6dff5e1295c75c2faed752c516f7c28a3c",
+      "bytes": 205497
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qti_pmic_glink.ko": {
+      "sha256": "d09105d0ca588608be84b27cd4419bfc60d1d7501798d231e83b662bda9bdb14",
+      "bytes": 256585
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qti_qmi_cdev.ko": {
+      "sha256": "e532611f10faa4acd0327523eef36cfaf0c31d54038b50ea9c42dd1bf70ca0f5",
+      "bytes": 241065
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qti_qmi_sensor_v2.ko": {
+      "sha256": "66a3784825a245b8793dd904c7ff4db1674a3e5aaa1553428ced9ab6feada3af",
+      "bytes": 298953
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qti_userspace_cdev.ko": {
+      "sha256": "471cc18b1bd411feec508043ad81966aa3361c9996b0283cf29b0ff3ca06dbbd",
+      "bytes": 193921
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/qts.ko": {
+      "sha256": "994b33666775dcb0d9b7ed19a72af0f902e7bc4ec7e73abe2512205fb7739a6c",
+      "bytes": 351353
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/r8152.ko": {
+      "sha256": "9c00074104fdd026a5d1b5ecf30a107d83bf22a3c448a61b82d67513047e4c29",
+      "bytes": 932465
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/r8153_ecm.ko": {
+      "sha256": "380a45dba9565b2af081bcef4ebfe799a8c41a9e8e1745a11f42768cdd86c7c9",
+      "bytes": 290985
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rdbg.ko": {
+      "sha256": "ce62a5f9864e34df0b8fd0eab58f854a6244e7591818b2c0dedc38ba72908c58",
+      "bytes": 248137
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/reboot-mode.ko": {
+      "sha256": "d000577e6c1e18a7323b63935f5b006f5472aebd441a8d6a222e8d99ed096043",
+      "bytes": 193689
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/redriver.ko": {
+      "sha256": "5cb80c5fc3f4c559c1c095c51ce53628117a1cdbc675149a88cc083144975b5e",
+      "bytes": 200665
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/regmap-kunit.ko": {
+      "sha256": "1d4f83104df2cd9967ea76f1d80bb7d6b4a84ed77820023cb5d7c7153f76ba76",
+      "bytes": 345081
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/regmap-ram.ko": {
+      "sha256": "17d108a8a8932b5da9deffe1fbf5fc34edb4bac33ab9f0e6e349f1207e214ae1",
+      "bytes": 192713
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/regmap-raw-ram.ko": {
+      "sha256": "14babc2aa96f517e64ae47927d827060fc1c89b3d6bb5eebec4ae95664e66775",
+      "bytes": 195513
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/repeater-i2c-eusb2.ko": {
+      "sha256": "5ceb7e25ac64a594197cd13e286e21c931c53da2b6d34f3d3266361996a8f1d9",
+      "bytes": 264281
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/repeater.ko": {
+      "sha256": "98411bcb7a239f0916329d37e732bd3839a8a908bc6f11a293a1729ced46d2ba",
+      "bytes": 201889
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rfcomm.ko": {
+      "sha256": "d89bbed2a0e6ff01fa484aaff720cc720bc66b98827a1e7549fb8ce4fe2f23f0",
+      "bytes": 1119817
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rfkill.ko": {
+      "sha256": "2e4515bafdba89c9ce1317891d62de60eb6aa172de743e94050d6869347942b6",
+      "bytes": 273249
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rmnet_aps.ko": {
+      "sha256": "9618475f6f1f6e3fdce5897266722aeabab0c13b2f56348a0ea8482f0ba276df",
+      "bytes": 498929
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rmnet_core.ko": {
+      "sha256": "84b265c79a932035ca6092c525d746976a3304deb84c0ddd509e8943c01a999b",
+      "bytes": 3895993
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rmnet_ctl.ko": {
+      "sha256": "8d71542c314674183638cf7517ebd986da75b46ad1719b0faa6cd8ece14b6803",
+      "bytes": 402633
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rmnet_mem.ko": {
+      "sha256": "51b52763c5fe4853606fb155ef48a854e8ca00fb1c68c4e2e97b792aa5439206",
+      "bytes": 602153
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rmnet_offload.ko": {
+      "sha256": "4a1cacd3dd249a33f30e42ffc5281ee71be3421977e8a23ab1100e4fbc89ed9f",
+      "bytes": 1093953
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rmnet_perf.ko": {
+      "sha256": "f1f40d47c41df062e2dcb60596a3526354b8a6859444ec559c434f5b0ec23a90",
+      "bytes": 776713
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rmnet_perf_tether.ko": {
+      "sha256": "0830f879a01e6673f59b8692b6949a52587fbc2328adab69d54245c5c8dcb674",
+      "bytes": 372865
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rmnet_sch.ko": {
+      "sha256": "3adc18cfecbac9efba20bef7fe958a489c1823bb8e32137247d479ed5973d011",
+      "bytes": 282377
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rmnet_shs.ko": {
+      "sha256": "7a284567eca1f9f88d3f55d6fdc10b977ab23552eb5af75095e97380a9fc1cad",
+      "bytes": 2423961
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rmnet_wlan.ko": {
+      "sha256": "bd0e31d894c4048331f9a87a47573401c042ac5522dce27756064d7da5f92a2b",
+      "bytes": 1060937
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rpmh-regulator.ko": {
+      "sha256": "4d25127c1d2152dd5d93aac9d26a5d46d783ce1214fa52f840df9e5cfd823faa",
+      "bytes": 307097
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rproc_qcom_common.ko": {
+      "sha256": "88ff4f90a4888e343b888a65c62dcc40c9abf7633a90f3fb433a0631cf89b365",
+      "bytes": 404929
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rq_stats.ko": {
+      "sha256": "30cd0f5394bac4433835c83d82c9843f0f4c1b8740e5e1c99fe604e823408654",
+      "bytes": 191953
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rtc-pm8xxx.ko": {
+      "sha256": "5f6dd7ae52857bc181b0558e52e68bee00ad7a54e15a20db9462e55137902ddb",
+      "bytes": 257409
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/rtl8150.ko": {
+      "sha256": "1b6c1c85573b8e29b19849ec98eb878cc98a5e2ed5de7447c54a79eb6c3a65bf",
+      "bytes": 351633
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/sched-walt.ko": {
+      "sha256": "77d5a3f6f975428416ff3d25b71082ee7ac905b3e99b8e84af07ebaeb38fcc12",
+      "bytes": 4701793
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/sdhci-msm.ko": {
+      "sha256": "9f69c2cc34c22ea5ff1912d50461e3ebb35efeee32cc23d52623608ad40519cd",
+      "bytes": 512665
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/sdpm_clk.ko": {
+      "sha256": "fbee356a3566fbdc448e758513eb3b9b96e8bd2f3d40cdc8d3007ac2b654b898",
+      "bytes": 242793
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/secure_buffer.ko": {
+      "sha256": "1c813771f1618761b508f6436f69871910e22f9d3a643529637eb6b3bde14808",
+      "bytes": 298977
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/sensors_ssc.ko": {
+      "sha256": "afa68bc98bd28117ab7c178db0df687a23a5e8b400ea2421e5e3c87d8a8e9206",
+      "bytes": 229505
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/sg.ko": {
+      "sha256": "c2ea99bc80f8d47d1dd5f1238df1cd6b0122cbc5b7092265fc57864cd640b99f",
+      "bytes": 401257
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/slcan.ko": {
+      "sha256": "4d08d8f17759b844858794dc573f5749020fd4d7e5fc5da71b096dcf51fcd99d",
+      "bytes": 565417
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/slhc.ko": {
+      "sha256": "961b58415e89712e2b67eabb281680a6054ea4c0609df67c2d796180a1c60e7a",
+      "bytes": 124905
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/slim-qcom-ngd-ctrl.ko": {
+      "sha256": "17b43e65588a164c9445224938949b33a8fa1e50bf05027146f77470e8599697",
+      "bytes": 544121
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/slimbus.ko": {
+      "sha256": "ea51f1752ed5b2aee7a856f4c39014f4650c0d4621b0b2f9e8512d0756c89902",
+      "bytes": 526217
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/smcinvoke_dlkm.ko": {
+      "sha256": "edadf469d787b6bba3c3e7036eeab84f222d39367109a08832fcc9c1c254ce32",
+      "bytes": 782793
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/smem.ko": {
+      "sha256": "1ed947955ee9ca76ad5c7bb83a1e8b2baadbcf87194adfa0e25050ca8acb7cbc",
+      "bytes": 231457
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/smp2p.ko": {
+      "sha256": "d1de65c8cc8700a82d74388a40063f01cd4ae3867ea39446e8a621cfe75a1c93",
+      "bytes": 240297
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/smp2p_sleepstate.ko": {
+      "sha256": "6d047a1ac36f632e9efe2ef98884adb50a8d32f97c056e7ea90078a786a432e1",
+      "bytes": 235809
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/snd-soc-hdmi-codec.ko": {
+      "sha256": "76d75991fe3e5090989cceb417fb3ccfee05ce802f331f32fa376d1ad7c3e084",
+      "bytes": 270321
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/snd-usb-audio-qmi.ko": {
+      "sha256": "cecc80373c49baf7276cb37ebf0360ef6a2fff060074c81df5af0a45ab9db72a",
+      "bytes": 366353
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/snd_event_dlkm.ko": {
+      "sha256": "e8e5b6c2c58d2575c58dbfb453b092a04b4434b1877154131e97852739824acd",
+      "bytes": 213881
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/soc-topology-test.ko": {
+      "sha256": "c4ee0b82130c06e9e90162cbf4889e66572b06ddab06ca996a33e4e414614089",
+      "bytes": 294697
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/soc-utils-test.ko": {
+      "sha256": "9240ac59ba2240cfc05e91367134d3aa9ebef726769b9ebbcccc7264d39fcc5f",
+      "bytes": 192753
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/socinfo.ko": {
+      "sha256": "6430569fa816d7a29485d8ce6dc6d99282a1ac2d9299c62354f10ae92289e955",
+      "bytes": 320025
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/spcom.ko": {
+      "sha256": "a79025697c4b3d972e349f7947c0015243a4cd9e8febfbe575e46342ded61004",
+      "bytes": 450889
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/spf_core_dlkm.ko": {
+      "sha256": "a280604ef70eb2d852a5cd23e915b21a0a30529b7bf24ba2303ee3302ddee5d4",
+      "bytes": 230153
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/spi-msm-geni.ko": {
+      "sha256": "b36d53ee0552f75047e8e7cbf1fbe862d5ea17fac8d3b2bfe066ce6138e9132a",
+      "bytes": 447849
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/spmi-pmic-arb-debug.ko": {
+      "sha256": "6ad52f5ee8621bcab252c7c92a3ed645ae73f6b1d86f9deaa611c070f1cd4a9e",
+      "bytes": 211505
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/spmi-pmic-arb.ko": {
+      "sha256": "5403c0279a698288e7c3df9f70581337d0042bc30bb04407bc88ee22f4e11718",
+      "bytes": 305601
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/sps_drv.ko": {
+      "sha256": "56581793fd5774d288c0c4e9cc780ec9942bdbc79e8c816c1a63d5b1ee9c1230",
+      "bytes": 1013705
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/spss_utils.ko": {
+      "sha256": "ea71775d2320ef96a850bbed6db05673bc16fcde7e8a346752cf16d8e6206e66",
+      "bytes": 299633
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/stm_console.ko": {
+      "sha256": "05372533b01445999e3da4cc6cdd63bce352daacab09ad6a6aac56c0004bac0d",
+      "bytes": 185513
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/stm_core.ko": {
+      "sha256": "8416343b0fc7a7ba53083a202633dbf1ca738cb1fc2fba342ded32a3bea7d47b",
+      "bytes": 376473
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/stm_ftrace.ko": {
+      "sha256": "781f27eb0f6b9ac682e7f002106d3c18af031997357c78d813342c7c94092cd0",
+      "bytes": 187329
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/stm_p_basic.ko": {
+      "sha256": "7d6649b576d45634d7fb12b6001be51e8ce3cf4193c851a8a736c6ea10ff8b4c",
+      "bytes": 184409
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/stm_p_ost.ko": {
+      "sha256": "e80fd1748685f942f0035ae66b034f9223d49cf0f93bc1e5cb36f95d273382ce",
+      "bytes": 193169
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/stmvl53l5.ko": {
+      "sha256": "cda1af34c2fbc72e1c0b9a4f37fde148a639538a7aa746444457dd10c6ad89b6",
+      "bytes": 700969
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/stub-regulator.ko": {
+      "sha256": "3bdc7dc1bd7f3dd5160ca78d9054e5acd95a473cca62b7bca969c43ece17cf26",
+      "bytes": 239649
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/stub_dlkm.ko": {
+      "sha256": "fc6188f97b502747649a4d7b007b31f2fa087ca15cea1402abf166f7289a2ce3",
+      "bytes": 228961
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/swr_ctrl_dlkm.ko": {
+      "sha256": "45b60a376a95ba681beed8d274a4026b96ae365fe8732d7d87d1160800bb95fd",
+      "bytes": 481193
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/swr_dlkm.ko": {
+      "sha256": "54f3621bde6c91ef5237900120c47a275f06fe4b50165deadb5b18816281fd05",
+      "bytes": 360369
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/swr_dmic_dlkm.ko": {
+      "sha256": "fcef9ab7ad3e8dbb1d313da2d240c95a0c3c6682e0d36a04ea5b3bf1788a653f",
+      "bytes": 336377
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/swr_haptics_dlkm.ko": {
+      "sha256": "58d461e8946f77bf36728b9e866ba6d9f4a84247d6440498cb9ca63dd93756a9",
+      "bytes": 315529
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/synaptics_tcm_core_module.ko": {
+      "sha256": "27330e683e0ee1c8008de504d90851b15d60e0128f25a43209f17980d3e8bc85",
+      "bytes": 769449
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/synaptics_tcm_reflash.ko": {
+      "sha256": "0f678390c2b4c08fdff0b2c99d336d60c1fa9fd82f1e5a9a050f002bda6f1d71",
+      "bytes": 346497
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/synaptics_tcm_spi.ko": {
+      "sha256": "58d4ce97fc1985aaaa5b78a615732a5ddb918287d4c095fd40418e604e57f888",
+      "bytes": 270369
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/sync_fence.ko": {
+      "sha256": "b7589b7afd81c56bf73ddcb38a8d95fe38af52b6424f18e812cf6b843ad269d2",
+      "bytes": 244249
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/synx-driver.ko": {
+      "sha256": "301ebd526bcc459b990cd5fb08d7921968af512849f2918aa7d83e26bceaf62d",
+      "bytes": 651433
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/sys_pm_vx.ko": {
+      "sha256": "59c42bb75492940c2a838ac640fbe9f7854366d3c00b3ca544b6e6bf77d48899",
+      "bytes": 243681
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/sysmon_subsystem_stats.ko": {
+      "sha256": "71ea32f161be00451fe8ae5f829f02e21e26f1ebfdc9a341c4e7541fdd9cdbf8",
+      "bytes": 233569
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/thermal_pause.ko": {
+      "sha256": "91988b53fd3d6ff0ff366b83b1f6b1613c02a04f3c1bcb41f441059a3e65d232",
+      "bytes": 265905
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/time_test.ko": {
+      "sha256": "2a2bac52af5188ba4382833a3586e91307b1d9b994894674f3cb41e1ed248542",
+      "bytes": 179409
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/tipc.ko": {
+      "sha256": "643bf51044f793bb03974244e2afa737557c83def50e9dde4eb48b6136beaf93",
+      "bytes": 5660785
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/tmecom-intf.ko": {
+      "sha256": "7b337aea72ccac438420b51cf78d2e3bb6af87f21c5603211e49503dfdfe6a20",
+      "bytes": 243105
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/tz_log_dlkm.ko": {
+      "sha256": "c8ed93e25cd70cf5bed455898a1f288541e60e746d5842fbfa3f8bdcc28fd753",
+      "bytes": 283993
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ucsi_qti_glink.ko": {
+      "sha256": "9f34b6eaa97ca3f58c6000aa5332e2cde0ccb908ae231e82e8bd0d9a840fd5e2",
+      "bytes": 262385
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ufs-qcom.ko": {
+      "sha256": "2c735f9f1e622e51f2a141e3e7dad0aa7e7c78fed348268f5cac54dae9d3f7f4",
+      "bytes": 779073
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/ufshcd-crypto-qti.ko": {
+      "sha256": "76f646ef64ece0ecfa99aebc374aa13936f934a944dfca9665c57e72e29aec2c",
+      "bytes": 297401
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/usb_bam.ko": {
+      "sha256": "94dba32140c4eb49666087e47d82bc6fb762c2e1a8a3ab0bc1cbdc01dc8504b2",
+      "bytes": 440881
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/usb_f_ccid.ko": {
+      "sha256": "3cdceb117baf280186ee9324b251f5f9b827ddc8f6180fb18257e84bd7dd2c96",
+      "bytes": 288185
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/usb_f_cdev.ko": {
+      "sha256": "b820a7b787d342a0799b5accc8a402fa3f6276a70ca4f32c3db4d38d36970408",
+      "bytes": 346737
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/usb_f_gsi.ko": {
+      "sha256": "d1794c1837069c1b6ee1c037f86464d9f84c3d1992c567e7f8449ea926533824",
+      "bytes": 850569
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/usb_f_qdss.ko": {
+      "sha256": "12413aa5e55658dda9649d6e0e9bf7e94b697b3836c795a559e7add0ddbcc879",
+      "bytes": 396857
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/usbmon.ko": {
+      "sha256": "6489a4297c00f5e10b8a491f8b512c5de271bc5cd9b3a32f22c074deb80107af",
+      "bytes": 615049
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/usbnet.ko": {
+      "sha256": "451382780e3f04f5f3ecc49b9142975bdef4211eb4e082744d58634741f578b7",
+      "bytes": 469601
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/usbserial.ko": {
+      "sha256": "2438df538003d538f738d8b16d495552c198e9a15d2ce16ef664612325ae51a6",
+      "bytes": 597073
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/vcan.ko": {
+      "sha256": "3bcc94f03d37897797babdae396e232a3495e2c07029675f0cfe5adfe63ef1f6",
+      "bytes": 324121
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/vcpu_stall_detector.ko": {
+      "sha256": "33d212a4d662916924ae0ae14777154c4c0b194510cc9c1669499e3cc902f40a",
+      "bytes": 209433
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/videocc-waipio.ko": {
+      "sha256": "73e7c2cb92cfe0461dc58ed62ac528d80df57e3e5be977677aad135c85f6a71b",
+      "bytes": 266009
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/virtio_balloon.ko": {
+      "sha256": "4a27386cda06e5a3959cc4f878462a0daf628d47557122dd2031228823e5963a",
+      "bytes": 304681
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/virtio_blk.ko": {
+      "sha256": "2ba92598259468ba27a5056c9e9e8cc20d6c7906f57787f1e9b16451336adb00",
+      "bytes": 305433
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/virtio_console.ko": {
+      "sha256": "9a76fe844cec1f2a65b64ea74d2353061f9508d8bb1e43799094ba50054d90f6",
+      "bytes": 331945
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/virtio_pci.ko": {
+      "sha256": "3c044c2108841a754e428451ca93cc3aa7fa3cd6659479a91d7f0171031cfc80",
+      "bytes": 463689
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/virtio_pci_legacy_dev.ko": {
+      "sha256": "3b12cbccb4cbe81bb05506bb4594c4a3bf9f589b25e5e061f4ba0f35b530f319",
+      "bytes": 215161
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/virtio_pci_modern_dev.ko": {
+      "sha256": "5a61776da7168dc95343853f177af761bf9007f0db43d4d83df4b2c7593ed604",
+      "bytes": 237097
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/vmw_vsock_virtio_transport.ko": {
+      "sha256": "c3b04b912461fee2eaccd065d8fe766a93c5fd78c2656bbe2d7973754816f5f0",
+      "bytes": 353801
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/wcd938x_dlkm.ko": {
+      "sha256": "636663a8b08614dc244a58a22b546fd951a58e51b4e0e8bdb4ff81ffa6c8f07b",
+      "bytes": 899377
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/wcd938x_slave_dlkm.ko": {
+      "sha256": "df487ca12fef8321761b466032117692cc99ec2f2aa3c2dde48bb18819bfb7f2",
+      "bytes": 222817
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/wcd9xxx_dlkm.ko": {
+      "sha256": "d5b18b4d21d0b68040b3105663b140804d6de4387d18f595987989e2f5438ede",
+      "bytes": 518753
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/wcd_core_dlkm.ko": {
+      "sha256": "3eacf13a788aedc6be9b77d362f6a5ac2cba19eb5fb003568ec93698a9bb660a",
+      "bytes": 645609
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/wl2866d.ko": {
+      "sha256": "9f5aa90f039deb3c9906b2044076affdfc7c540a961945a2380f0c635b4ed30e",
+      "bytes": 297217
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/wl2866d_ldo.ko": {
+      "sha256": "c0e0a35c7e6b9e08485cf906369c80c68fc95e719f028b30fa23c5d1c5078f51",
+      "bytes": 290953
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/wlan_firmware_service.ko": {
+      "sha256": "f8621945b71fe29de28db532d1b190800317f99ad031f896f2e5d8235efc58b1",
+      "bytes": 288977
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/wsa883x_dlkm.ko": {
+      "sha256": "71e592260726d12ca1f524f550acd5cd82a2774a6442ee3c3a901b46ef6ee814",
+      "bytes": 522145
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/wwan.ko": {
+      "sha256": "08fa080e2ae9c5b1280612b9b6d7a126b8c8d730b43c3ad9e7d65147bcfc0323",
+      "bytes": 348505
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/xhci-pci-renesas.ko": {
+      "sha256": "1298de19c44184981fddcbd1c20a4613b7ec423fb04ec67551f3fbf8f6485a43",
+      "bytes": 233289
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/xhci-pci.ko": {
+      "sha256": "f7a2470e2a5c00513affa2bf61fc7ceed317eae9b8bcbf0a1f1ab88cd6809156",
+      "bytes": 312633
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/xhci-sideband.ko": {
+      "sha256": "f74798e034fe1cf89319d205a41bb890f43745c872eb549985f2c62dd4511d61",
+      "bytes": 233521
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/xiaomi_touch.ko": {
+      "sha256": "58925311b64f468fcc172f64db6430d87750e9edd93a28fb66ddc46bb8a61eb5",
+      "bytes": 242113
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/zram.ko": {
+      "sha256": "9e45788ef29bb0f513594ccceb934bc8a80a1cc37dce16213f5a6a05b40b99dd",
+      "bytes": 471113
+    },
+    "lib/modules/6.6.144-4k-g225ffe72c6f3-dirty/zsmalloc.ko": {
+      "sha256": "d60ed2a4eace5c30a84816fa8b9469aeee7e113602a90b0edead7a3ed5baaa5f",
+      "bytes": 344609
+    },
+    "signed-module-gate.json": {
+      "sha256": "41a6ea6e0f656e61ef702248b20ea67d7fac4cbfa060659060313dd98179d137",
+      "bytes": 896221
+    }
+  },
+  "sign_gate_sha256": "41a6ea6e0f656e61ef702248b20ea67d7fac4cbfa060659060313dd98179d137",
+  "root_gate_sha256": "73b56758ef901c4a387097ec50d8814b2eb26aa0b7ea04fda2805eebd5d6a515",
+  "compiled_x509_occurrences_in_raw_and_kpm_images": {
+    "<WSL_HOME>/marble66-root-build-20261116/build/arch/arm64/boot/Image": 1,
+    "<WSL_HOME>/marble66-root-build-20261116/build/Image.SukiSU-SuSFS-KPM": 1
+  },
+  "kcfI_modules_with_functions": 439,
+  "pure_data_modules_without_function_targets": [
+    "heap_mem_ext_v01.ko",
+    "qcom_pdr_msg.ko"
+  ],
+  "NFC_dual_ABI_patch_applied": false,
+  "stage_policy": "Frozen initial stage; do not modify. Any later driver adaptation must use a new stage and rerun all gates. Private signing key remains local and is not exported.",
+  "pending": [
+    "Independent final image/provider/load-order gate",
+    "Boot/vendor_boot/vendor_dlkm/DT/AVB assembly and static acceptance",
+    "Real boot, stock Data decryption, HAL and SukiSU/SuSFS/KPM runtime acceptance"
+  ]
+}

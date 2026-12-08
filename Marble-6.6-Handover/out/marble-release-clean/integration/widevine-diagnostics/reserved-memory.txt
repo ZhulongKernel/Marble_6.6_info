@@ -1,0 +1,110 @@
+=== Stock vendor_boot DTB 0 + Marble DTBO 17 ===
+base=0 overlay=17 status=0 
+model=Qualcomm Technologies, Inc. Cape LTE Only SoC
+cdsp_secure_heap_region@80c00000
+  reg=00 00 00 00 80 c0 00 00 00 00 00 00 04 60 00 00
+  no-map=
+hyp_reserved_region@e0a00000
+  reg=00 00 00 00 e0 a0 00 00 00 00 00 00 00 10 00 00
+  no-map=
+trust_ui_vm_region@e0b00000
+  no-map=
+trust_ui_vm_qrtr@e55f3000
+  reg=00 00 00 00 e5 5f 30 00 00 00 00 00 00 00 90 00
+  no-map=
+trust_ui_vm_vblk0_ring@e55fc000
+  reg=00 00 00 00 e5 5f c0 00 00 00 00 00 00 00 40 00
+  no-map=
+trust_ui_vm_swiotlb@e5600000
+  reg=00 00 00 00 e5 60 00 00 00 00 00 00 00 10 00 00
+  no-map=
+tz_stat_region@e8800000
+  reg=00 00 00 00 e8 80 00 00 00 00 00 00 00 10 00 00
+  no-map=
+qtee_region@e9b00000
+  reg=00 00 00 00 e9 b0 00 00 00 00 00 00 00 50 00 00
+  no-map=
+qseecom_region
+  size=00 00 00 00 01 40 00 00
+  alignment=00 00 00 00 00 40 00 00
+  alloc-ranges=00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff
+  reusable=
+non_secure_display_region
+  size=00 00 00 00 0a 40 00 00
+  alignment=00 00 00 00 00 40 00 00
+  alloc-ranges=00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff
+  reusable=
+qseecom_ta_region
+  size=00 00 00 00 01 00 00 00
+  alignment=00 00 00 00 00 40 00 00
+  alloc-ranges=00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff
+  reusable=
+smcinvoke compatible=qcom,smcinvoke
+
+=== Running 6.6 ===
+cdsp_secure_heap_region@80c00000
+  reg= 00 00 00 00 80 c0 00 00 00 00 00 00 04 60 00 00
+  no-map=
+
+hyp_reserved_region@e0a00000
+  reg= 00 00 00 00 e0 a0 00 00 00 00 00 00 00 10 00 00
+  no-map=
+
+non_secure_display_region
+  size= 00 00 00 00 0a 40 00 00
+  alignment= 00 00 00 00 00 40 00 00
+  alloc-ranges= 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff
+  reusable=
+
+qseecom_region
+  size= 00 00 00 00 01 40 00 00
+  alignment= 00 00 00 00 00 40 00 00
+  alloc-ranges= 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff
+  reusable=
+
+qseecom_ta_region
+  size= 00 00 00 00 01 00 00 00
+  alignment= 00 00 00 00 00 40 00 00
+  alloc-ranges= 00 00 00 00 00 00 00 00 00 00 00 00 ff ff ff ff
+  reusable=
+
+qtee_region@e9b00000
+  reg= 00 00 00 00 e9 b0 00 00 00 00 00 00 00 50 00 00
+  no-map=
+
+trust_ui_vm_qrtr@e55f3000
+  reg= 00 00 00 00 e5 5f 30 00 00 00 00 00 00 00 90 00
+  no-map=
+
+trust_ui_vm_region@e0b00000
+  no-map=
+
+trust_ui_vm_swiotlb@e5600000
+  reg= 00 00 00 00 e5 60 00 00 00 00 00 00 00 10 00 00
+  no-map=
+
+trust_ui_vm_vblk0_ring@e55fc000
+  reg= 00 00 00 00 e5 5f c0 00 00 00 00 00 00 00 40 00
+  no-map=
+
+tz_stat_region@e8800000
+  reg= 00 00 00 00 e8 80 00 00 00 00 00 00 00 10 00 00
+  no-map=
+smcinvoke compatible=qcom,smcinvoke
+trace_cleanup=clean
+probe_cleanup=clean
+HAL status=running
+Enforcing
+
+=== Normalized comparison ===
+cdsp_secure_heap_region@80c00000 match
+hyp_reserved_region@e0a00000 match
+non_secure_display_region match
+qseecom_region match
+qseecom_ta_region match
+qtee_region@e9b00000 match
+trust_ui_vm_qrtr@e55f3000 match
+trust_ui_vm_region@e0b00000 match
+trust_ui_vm_swiotlb@e5600000 match
+trust_ui_vm_vblk0_ring@e55fc000 match
+tz_stat_region@e8800000 match

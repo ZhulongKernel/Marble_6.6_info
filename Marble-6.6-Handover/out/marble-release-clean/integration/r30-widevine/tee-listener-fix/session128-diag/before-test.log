@@ -1,0 +1,26 @@
+/tmp/marble-qsee-diag-test-xmthy6o7/listener.c: In function '__qseecom_process_reentrancy_blocked_on_listener':
+/tmp/marble-qsee-diag-test-xmthy6o7/listener.c:111:16: warning: missing initializer for field 'app_id' of 'struct qseecom_registered_app_list' [-Wmissing-field-initializers]
+  111 |         struct qseecom_registered_app_list dummy_app_entry = { {NULL} };
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/marble-qsee-diag-test-xmthy6o7/listener.c:22:14: note: 'app_id' declared here
+   22 |     unsigned app_id, blocked_on_listener_id;
+      |              ^~~~~~
+/tmp/marble-qsee-diag-test-xmthy6o7/listener.c: At top level:
+/tmp/marble-qsee-diag-test-xmthy6o7/listener.c:86:12: warning: 'qseecom_scm_continue' defined but not used [-Wunused-function]
+   86 | static int qseecom_scm_continue(const struct qseecom_continue_blocked_request_ireq *in,
+      |            ^~~~~~~~~~~~~~~~~~~~
+/tmp/marble-qsee-diag-test-xmthy6o7/listener.c:78:13: warning: 'pr_notice' defined but not used [-Wunused-function]
+   78 | static void pr_notice(const char *fmt, ...) {
+      |             ^~~~~~~~~
+/tmp/marble-qsee-diag-test-xmthy6o7/listener.c:76:28: warning: 'task' defined but not used [-Wunused-variable]
+   76 | static struct { int pid; } task = { 42 };
+      |                            ^~~~
+listener: /tmp/marble-qsee-diag-test-xmthy6o7/listener.c:253: main: Assertion `last && strstr(last, "phase=scm-enter")' failed.
+Traceback (most recent call last):
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-widevine/tee-listener-fix/session128-diag/test-diagnostics.py", line 71, in <module>
+    subprocess.run([binary], check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '[PosixPath('/tmp/marble-qsee-diag-test-xmthy6o7/listener')]' died with <Signals.SIGABRT: 6>.

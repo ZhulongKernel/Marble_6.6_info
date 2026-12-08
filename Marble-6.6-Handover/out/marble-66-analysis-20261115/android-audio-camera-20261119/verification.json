@@ -1,0 +1,47 @@
+{
+  "status": "PASS_OFFLINE_NOT_TESTED_ON_DEVICE",
+  "baseline_sha256": {
+    "boot_a": "a5cabaccd441e3a20712c8bdae99ce64bd9f476a48d0ca075c6ba52869945dda",
+    "vendor_boot_a": "931ac12c7004359dd999a9879c0ba830a6041feb604cb36c77e854ed5189567c",
+    "dtbo_a": "fa35b3b3b9299cd20afe52eef80be43ceb4629e0e26029a32e44c5dde1c0c5c3",
+    "recovery_a": "a23664a0aab3199e8a2b8c6abc1643122c13a0e66f1037e7ea51c27cc0f67838",
+    "vbmeta_a": "4a62cb3e6c35c198212eedc24408b180150abf4e0a5a2d7d956f6d19b89d1eb3",
+    "vbmeta_system_a": "19257a52de8eafe1af783e2ca9e3a98e1a643533e567521bb5721939f9d0dcd5",
+    "vendor_a": "f0c3b531d76f41ee25eda07e31bed4cff44a16672d2bb285b53d07abf3419f60",
+    "vendor_dlkm_a": "930ed18b8db022f9af7704af3c84919c8412eda2028b9dc0600874a1c6cee9ad"
+  },
+  "candidate_sha256": {
+    "vbmeta.img": "732decdd6cabc5dd76cda7759704631f6a21b3cd096cc21125faddfa3a09c9e3",
+    "vendor_dlkm.img": "853c6348dc15ce2c88000086121cc48041e2f07f57962dbc403fb44cbdc52719"
+  },
+  "partition_layout": {
+    "current_size": 309940224,
+    "growth_bytes": 1048576,
+    "group_free_bytes": 200957952,
+    "snapshot": "none"
+  },
+  "candidate_vendor_dlkm_size": 310988800,
+  "vendor_dlkm_tree_end": 309948416,
+  "changed_erofs_files": [
+    "lib/modules/camera.ko",
+    "lib/modules/machine_dlkm.ko",
+    "lib/modules/modules.dep"
+  ],
+  "module_sha256": {
+    "machine_dlkm.ko": "6adddfc25bfd266099482c5b8166735c756af73c78ff9337288bcdf8cd666142",
+    "camera.ko": "744cb9201c987ea545e8013adae710d3199c351809955417a2c792c4df54589e"
+  },
+  "android_root_signature_verified": true,
+  "android_avb_descriptors_changed": [
+    "vendor_dlkm"
+  ],
+  "android_avb_flags": 0,
+  "vendor_dlkm_full_hashtree_verified": true,
+  "vbmeta_system_signer_matches_chain": true,
+  "recovery_image_payload_hash_verified": true,
+  "recovery_chain_descriptor_unchanged": true,
+  "recovery_chain_descriptor_public_key_sha1": "2597c218aae470a130f61162feaae70afd97f011",
+  "recovery_image_unsigned": true,
+  "recovery_chain_cryptographically_valid": false,
+  "android_boot_and_hardware_verified": false
+}

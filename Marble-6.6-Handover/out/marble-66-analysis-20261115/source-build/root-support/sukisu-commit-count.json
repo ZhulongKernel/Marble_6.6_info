@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "f9aa2fec23c3f4a06a935f69dc04cb85b261e7f3",
+    "node_id": "C_kwDOOQuDBNoAKGY5YWEyZmVjMjNjM2Y0YTA2YTkzNWY2OWRjMDRjYjg1YjI2MWU3ZjM",
+    "commit": {
+      "author": {
+        "name": "shirkneko",
+        "email": "109797057+ShirkNeko@users.noreply.github.com",
+        "date": "2026-11-12T13:07:48Z"
+      },
+      "committer": {
+        "name": "shirkneko",
+        "email": "109797057+ShirkNeko@users.noreply.github.com",
+        "date": "2026-11-12T13:07:48Z"
+      },
+      "message": "kernel: Fix 3.10 build and compile out KPM/cpu_spoof below 5.10\n\nOld kernels were failing the unity build on APIs that only exist in\nnewer releases:\n\n- DECLARE_STATIC_KEY_TRUE/FALSE appeared in 4.11. Supply the\n  declarations for pre-4.11 trees so ksu_sig_fallback_key is visible\n  (struct static_key_false on 4.3-4.10, the ksu compat wrapper before).\n- kernel_param_ops.flags / KERNEL_PARAM_OPS_FL_NOARG only exist since\n  3.18; do not emit the .flags designator on older kernels.\n- filldir_t took an opaque void * before 3.19; make fb_actor match the\n  old actor signature instead of emitting an incompatible pointer.\n\nKPM and CPU spoof are only supported on 5.10+. Compile their headers\nand unity sources out below that regardless of CONFIG_KPM, skip their\nextension handler registration, and reflect the effective state in the\nKconfig help and Makefile output. cpu_spoof.c now relies on the single\nKSU_CAN_USE_CPU_SPOOF gate instead of its own 4.19 checks.",
+      "tree": {
+        "sha": "c246b10ea63e5d5a04807a2a273aad1ef5e988cf",
+        "url": "https://api.github.com/repos/SukiSU-Ultra/SukiSU-Ultra/git/trees/c246b10ea63e5d5a04807a2a273aad1ef5e988cf"
+      },
+      "url": "https://api.github.com/repos/SukiSU-Ultra/SukiSU-Ultra/git/commits/f9aa2fec23c3f4a06a935f69dc04cb85b261e7f3",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\niQIzBAABCgAdFiEEXcuwt6SvO/ukfRWsHH3UzoEGGMMFAmr1uiQACgkQHH3UzoEG\nGMMW5w//fETjrOIFPicO7fTx6ZFXNqdtGudA8hsiYi5xQFzw4hP6m48Rf1ZkxmeG\nPTauyf8sL78NVtf9ZMxyOAsTeBmOai8SPVSg3ghI5Y05Vg3oEsr3SugOQ4tYz7k2\nG7W1qc3ZFLJA+2exCbz1E7GAElZbwZjaN3s/SFCc1lmpY81eQAKrfm1LizijoMvy\nxiL6vEVe2rAUCVMKN9AcR4YehRSaAX4kJ3OT0uWKHK5imfYCxFtDsEPmHZMRcOhk\nYXv/5MF+1mWQ5T7n14HPO9AJA+QGleFJ82ZhzhthgP9e06u7L+dayz7wsUNMDsr+\nEOxvM+EOoe9b/yjiAqmn+Ds63wXB8ZCJlfYWiubPRdb5WnfkrwyWlIBB2jBDfJ8Y\nDqDKZ6s3EMYPoItW4GN0vjgSS1JDZqu/CVjQMfQynu0VLag5csakSqGYzdjZO9l6\nLblcA4PwUWW8bbff3ZH2xch+uUdUArwpQprz1FZYnc5jvNB6pBi034jne35RF8p+\neFT/zUWqVuF5Jt319B1GI7OGZxXd5w7deyV6ylYgQDBnzQRS6oS4AyqpzFbzZLiP\nN7JLxql0bJCHfQ9rrnogc7Uv+tcu4Jr0Yo++MF1P7uDHZ7XMd30uDfhzvM32PJ3X\nEw1NCS9rTpuaZXxXsrK83byr4I1NYCOjuaHuz2N+PUYtoCMQ21A=\n=1EsN\n-----END PGP SIGNATURE-----",
+        "payload": "tree c246b10ea63e5d5a04807a2a273aad1ef5e988cf\nparent ef7e3eaee8ebac9ad2b372beeb4a21253b46ae05\nauthor shirkneko <109797057+ShirkNeko@users.noreply.github.com> 1794488868 +0800\ncommitter shirkneko <109797057+ShirkNeko@users.noreply.github.com> 1794488868 +0800\n\nkernel: Fix 3.10 build and compile out KPM/cpu_spoof below 5.10\n\nOld kernels were failing the unity build on APIs that only exist in\nnewer releases:\n\n- DECLARE_STATIC_KEY_TRUE/FALSE appeared in 4.11. Supply the\n  declarations for pre-4.11 trees so ksu_sig_fallback_key is visible\n  (struct static_key_false on 4.3-4.10, the ksu compat wrapper before).\n- kernel_param_ops.flags / KERNEL_PARAM_OPS_FL_NOARG only exist since\n  3.18; do not emit the .flags designator on older kernels.\n- filldir_t took an opaque void * before 3.19; make fb_actor match the\n  old actor signature instead of emitting an incompatible pointer.\n\nKPM and CPU spoof are only supported on 5.10+. Compile their headers\nand unity sources out below that regardless of CONFIG_KPM, skip their\nextension handler registration, and reflect the effective state in the\nKconfig help and Makefile output. cpu_spoof.c now relies on the single\nKSU_CAN_USE_CPU_SPOOF gate instead of its own 4.19 checks.\n",
+        "verified_at": "2026-11-12T13:07:54Z"
+      }
+    },
+    "url": "https://api.github.com/repos/SukiSU-Ultra/SukiSU-Ultra/commits/f9aa2fec23c3f4a06a935f69dc04cb85b261e7f3",
+    "html_url": "https://github.com/SukiSU-Ultra/SukiSU-Ultra/commit/f9aa2fec23c3f4a06a935f69dc04cb85b261e7f3",
+    "comments_url": "https://api.github.com/repos/SukiSU-Ultra/SukiSU-Ultra/commits/f9aa2fec23c3f4a06a935f69dc04cb85b261e7f3/comments",
+    "author": {
+      "login": "ShirkNeko",
+      "id": 109797057,
+      "node_id": "U_kgDOBotewQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/109797057?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ShirkNeko",
+      "html_url": "https://github.com/ShirkNeko",
+      "followers_url": "https://api.github.com/users/ShirkNeko/followers",
+      "following_url": "https://api.github.com/users/ShirkNeko/following{/other_user}",
+      "gists_url": "https://api.github.com/users/ShirkNeko/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/ShirkNeko/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/ShirkNeko/subscriptions",
+      "organizations_url": "https://api.github.com/users/ShirkNeko/orgs",
+      "repos_url": "https://api.github.com/users/ShirkNeko/repos",
+      "events_url": "https://api.github.com/users/ShirkNeko/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/ShirkNeko/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "ShirkNeko",
+      "id": 109797057,
+      "node_id": "U_kgDOBotewQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/109797057?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/ShirkNeko",
+      "html_url": "https://github.com/ShirkNeko",
+      "followers_url": "https://api.github.com/users/ShirkNeko/followers",
+      "following_url": "https://api.github.com/users/ShirkNeko/following{/other_user}",
+      "gists_url": "https://api.github.com/users/ShirkNeko/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/ShirkNeko/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/ShirkNeko/subscriptions",
+      "organizations_url": "https://api.github.com/users/ShirkNeko/orgs",
+      "repos_url": "https://api.github.com/users/ShirkNeko/repos",
+      "events_url": "https://api.github.com/users/ShirkNeko/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/ShirkNeko/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "ef7e3eaee8ebac9ad2b372beeb4a21253b46ae05",
+        "url": "https://api.github.com/repos/SukiSU-Ultra/SukiSU-Ultra/commits/ef7e3eaee8ebac9ad2b372beeb4a21253b46ae05",
+        "html_url": "https://github.com/SukiSU-Ultra/SukiSU-Ultra/commit/ef7e3eaee8ebac9ad2b372beeb4a21253b46ae05"
+      }
+    ]
+  }
+]

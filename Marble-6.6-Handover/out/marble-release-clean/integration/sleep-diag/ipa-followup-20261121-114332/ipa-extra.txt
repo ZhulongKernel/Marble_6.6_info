@@ -1,0 +1,72 @@
+pstore
+total 0
+dr-xr-x---  2 system log  0 1970-09-21 18:03 .
+drwxr-xr-x 11 root   root 0 1970-01-01 08:00 ..
+sysfs wake counts
+wlan_roam_ho_wl 0 0 0 0 
+wlan_roam_preauth_wl 0 0 0 0 
+wlan_probe_req_wps_wl 0 0 0 0 
+wlan_sap_d3_wow_wake_lock 0 0 0 0 
+wlan_go_d3_wow_wake_lock 0 0 0 0 
+wlan_fw_rsp_wakelock 2 2 0 250 
+wlan_pno_wl 0 0 0 0 
+IPA_WS 74260 74260 122 24909 
+wlan 6 8 0 11301 
+IPA_CLIENT_APPS_LAN_CONS 35480 35480 39 3767337 
+rmnet_ctl 22670 22670 69 2445346 
+rmnet_ll 0 0 0 0 
+rmnet_ipa%d 31027 31029 19 5080693 
+IPA_CLIENT_APPS_WAN_COAL_CONS 2532 2534 1 600093 
+IPA_CLIENT_APPS_WAN_LOW_LAT_CONS 22981 22981 69 2374235 
+IPA_CLIENT_APPS_WAN_LOW_LAT_DATA_CONS 0 0 0 0 
+wlan_wow_wl 0 0 0 0 
+wlan_auth_req_wl 0 0 0 0 
+wlan_assoc_req_wl 0 0 0 0 
+wlan_deauth_rec_wl 0 0 0 0 
+wlan_disassoc_rec_wl 0 0 0 0 
+wlan_ap_assoc_lost_wl 0 0 0 0 
+wlan_auto_shutdown_wl 0 0 0 0 
+system suspend service
+
+----- Suspend Stats -----
+success: 0
+fail: 559
+failed_freeze: 134
+failed_prepare: 0
+failed_suspend: 305
+failed_suspend_late: 0
+failed_suspend_noirq: 0
+failed_resume: 0
+failed_resume_early: 0
+failed_resume_noirq: 0
+last_hw_sleep: 0
+total_hw_sleep: 0
+max_hw_sleep: 0
+
+Last Failures:
+    last_failed_dev: 
+    last_failed_errno: -16
+    last_failed_step: freeze
+----------
+
+
+Suspend Info:
+suspend attempts: 559
+failed suspends: 559
+short suspends: 0
+total suspend time: 0 ms
+short suspend time: 0 ms
+suspend overhead: 0 ms
+failed suspend overhead: 145116 ms
+new backoffs: 1
+backoff continuations: 558
+total sleep time between suspends: 33042300 ms
+suspend duration bins: [ 0 0 0 0 0 0 ]
+consecutive bad suspend bins: [ 0 0 0 0 0 ]
+max backoff continuations: 549
+new bad suspends: 1
+early recovery bad suspends: 0
+break even duration: 0 ms
+
+recent IPA names, last 300 seconds
+     90 IPA_CLIENT_TEST_CONS

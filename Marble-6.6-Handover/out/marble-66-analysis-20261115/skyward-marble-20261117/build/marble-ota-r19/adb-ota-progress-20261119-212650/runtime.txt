@@ -1,0 +1,38 @@
+== time and status ==
+Thu Nov 19 13:26:47 GMT 2026
+199.60 1439.29
+_a
+-rw------- 1 root root 39433 2026-11-19 13:24 /tmp/skyward-recovery.log
+-rw------- 1 root root 57384 2026-11-19 13:26 /tmp/skyward-update-engine.log
+== process and mount state ==
+  209     1 SL    recovery                    recovery
+  334     1 S     adbd                        adbd --root_seclabel=u:r:su:s0 --device_banner=recovery
+  430   209 R     update_engine_sideload      update_engine_sideload --payload=file:///sideload/package.zip --offset=4451 --headers=FILE_HASH=5+D+X2wkW9ECKQJqwscBDrd0Rgx1FJ6jUeqHKVtiHsE=?FILE_SIZE=6426820150?METADATA_HASH=Bzvbo/86ST8vlYKTVDXgyGxFkn55DE1SKpBNiZbKuEY=?METADATA_SIZE=246334? --status_fd=36
+  460   454 R     grep                        grep -E recovery|update_engine|snapuserd|postinstall|otapreopt|update-binary|lptools|sha256sum|zipstore|marble-tool
+25 22 0:22 /user /mnt/installer rw,nosuid,nodev,noexec,relatime shared:8 master:7 - tmpfs tmpfs rw,seclabel,size=7734568k,nr_inodes=1933642,mode=755,gid=1000
+49 1 254:7 / /data ro,nosuid,nodev,noatime shared:26 - f2fs /dev/block/dm-7 ro,lazytime,seclabel,background_gc=on,gc_merge,norecovery,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,noflush_merge,barrier,extent_cache,age_extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,reserve_node=0,resuid=0,resgid=1065,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,atgc,memory=normal,errors=continue,lookup_mode=perf
+35 1 259:1 / /metadata rw,nosuid,nodev,noatime shared:17 - ext4 /dev/block/bootdevice/by-name/metadata rw,seclabel,discard
+== pid 209: recovery ==
+State:	S (sleeping)
+PPid:	1
+Threads:	14
+do_sys_pollrchar: 2251469602
+wchar: 2023523372
+syscr: 86637
+syscw: 41312
+read_bytes: 2060793856
+write_bytes: 126976
+cancelled_write_bytes: 0
+
+== pid 430: update_engine_s ==
+State:	S (sleeping)
+PPid:	209
+Threads:	1
+0rchar: 1974124126
+wchar: 2857102620
+syscr: 121634
+syscw: 3408
+read_bytes: 450560
+write_bytes: 2857095168
+cancelled_write_bytes: 8192
+

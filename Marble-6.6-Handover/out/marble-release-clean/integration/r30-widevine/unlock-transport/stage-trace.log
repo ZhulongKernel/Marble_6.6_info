@@ -1,0 +1,24 @@
+Checking rebuilt before.img on read-only /dev/loop7
+PASS signed diagnostic module, 109 matching import CRCs
+Checking rebuilt vendor_dlkm.img on read-only /dev/loop5
+Verifying image /var/tmp/marble-unlock-trace-stage-3c5a_kxm/vendor_dlkm.img using embedded public key
+vbmeta: Successfully verified footer and NONE vbmeta struct in /var/tmp/marble-unlock-trace-stage-3c5a_kxm/vendor_dlkm.img
+vendor_dlkm: Successfully verified sha256 hashtree of /var/tmp/marble-unlock-trace-stage-3c5a_kxm/vendor_dlkm.img for image of 293171200 bytes
+Checking rebuilt vendor_dlkm.img on read-only /dev/loop7
+{
+  "target": "vendor_dlkm_a",
+  "file": "vendor_dlkm_a-qsee-unlock-trace.img",
+  "size": 310378496,
+  "sha256": "5584c0f9bc4a587606053a264257c5195d49d0d5f228107c1491e27fbda278e2",
+  "previous_sha256": "69928024d29922eb5c169acd4faa65ed611ce7fea2f52c190fd2bff108fb4540",
+  "vbmeta_sha256": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6",
+  "unchanged_vbmeta_flags": 3,
+  "changed_paths": [
+    "lib/modules/qseecom_dlkm.ko"
+  ],
+  "entries_verified": 458,
+  "old_module_sha256": "0a6d329b0f6676bc155d6ad090947b6da2421593d69159f8d76a60f45f86b953",
+  "module_sha256": "b088ef7e6effa7ab4ad2077fce62dff2d1ba5f91d58bafa81be47fd559693dbd",
+  "matched_import_crcs": 109,
+  "device_tested": false
+}

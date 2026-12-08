@@ -1,0 +1,43 @@
+{
+  "utc": "2026-11-15T11:32:29.796591+00:00",
+  "inputs": {
+    "test_touch_shim": "0ac2ad417ed4c4d5e19a2c4b41acee6e49b6169a3d4337603a28db801c49da48",
+    "android-loader/linker64": "b7d436c5196c1e79b78e8d09f1eccaab364e0d6b057b8e1af2ec6c3ff0a9d745",
+    "libmarble_touch_compat.so": "98738b7805bc2829c8004e7baa29d9d9b005504cc2b33457d302443a96396d1a",
+    "android_relro_probe.moved": "43927ce88cccbe78d01587d7a1214843f0631575e0f9ec48a86a0df38c03966a",
+    "android_relro_probe.protected": "66d0075e9ea38f5851284a0adb318a513a48105f1b45d91b747dd67b2e91e8ae",
+    "touch_ioctl_shim.c": "641c5933827897131f5ecb5af0d0549c4fb74be81f187bed517e7420d86ac241",
+    "test_touch_shim.c": "33c19e8c22fdf84f316bff694cf43a74a4c9d584f03122f25fd4ced5e0c1b4b1",
+    "android_shim_probe.c": "36a395b1b00c8da686d1dfd20058eec139d3b53b8ded76fa6d8dea9fdf7a4e3b"
+  },
+  "tests": {
+    "host_shim": {
+      "command": [
+        "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/hal-audit/test_touch_shim"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    },
+    "relro_control": {
+      "command": [
+        "qemu-aarch64",
+        "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/hal-audit/android-loader/linker64",
+        "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/hal-audit/android_relro_probe.moved"
+      ],
+      "exit_code": 72,
+      "expected": 72,
+      "passed": true
+    },
+    "relro_protected": {
+      "command": [
+        "qemu-aarch64",
+        "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/hal-audit/android-loader/linker64",
+        "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/hal-audit/android_relro_probe.protected"
+      ],
+      "exit_code": 0,
+      "expected": 0,
+      "passed": true
+    }
+  }
+}

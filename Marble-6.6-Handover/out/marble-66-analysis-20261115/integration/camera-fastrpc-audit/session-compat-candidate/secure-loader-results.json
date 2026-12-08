@@ -1,0 +1,29 @@
+{
+  "inputs": {
+    "/vendor/lib64/libadsprpc.so": "8d1b6d94809e54f0592bab85350d0b9bd437a3560cb5df9173e4354791a99ddd",
+    "/vendor/lib64/libcdsprpc.so": "b043faa34779c3c82264e3415a66b96db5ce55024d270ad80dc8bd55ac4107f7",
+    "/vendor/lib64/libsdsprpc.so": "fcd0aa04f243faaa7231e78fa2176d220ad1896f5a60d3e526b30e9084a0efe5",
+    "/vendor/lib64/libmrpc_heap.so": "6fbecb6ffdf7c2ab247fa6bfee47ab99db18eadec0e9cdb56eb514a8facf79a5",
+    "/vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so": "b9c0fd3e797881de57dc76735834d2eda73f6ab4cc45e9bbeee6cbb8e34b605b",
+    "/vendor/lib64/android.hardware.common-V2-ndk.so": "68171fb9c45d85e915b528c8954613ded3034ad7bf86530c2a478e2991e9057d",
+    "/vendor/lib64/libSnpeHtpV68Stub.so": "cc45768c13725a0f8dcdbc20587b2eeb7ede6c28bd11ac73ff098b8e14d0366f",
+    "/vendor/lib64/libSnpeHtpV69Stub.so": "e12616d1e6cceb62928f88d56666824b5107faae6b342348e15e3a7727cc89c7",
+    "/linkerconfig/ld.config.txt": "f5a0b287756a220d64bfbb34c8edc1f04c19da413432db1ab2b15686d094016a",
+    "/apex/com.android.runtime/bin/linker64": "b7d436c5196c1e79b78e8d09f1eccaab364e0d6b057b8e1af2ec6c3ff0a9d745"
+  },
+  "cases": {
+    "positive": {
+      "exit_code": 0,
+      "output": "AT_SECURE=1\nlibcdsprpc.so actual SPHAL RTLD_NOW export PASS\nlibadsprpc.so actual SPHAL RTLD_NOW export PASS\nlibsdsprpc.so actual SPHAL RTLD_NOW export PASS\nlibSnpeHtpV68Stub.so actual SPHAL RTLD_NOW export PASS\nlibSnpeHtpV69Stub.so actual SPHAL RTLD_NOW export PASS\nRPC_ACTUAL_SPHAL_NAMESPACE_PASS\n"
+    },
+    "libmrpc_heap.so": {
+      "exit_code": 71,
+      "output": "AT_SECURE=1\nlibcdsprpc.so: dlopen failed: library \"libmrpc_heap.so\" not found: needed by /vendor/lib64/libcdsprpc.so in namespace sphal\n"
+    },
+    "android.hardware.common-V2-ndk.so": {
+      "exit_code": 71,
+      "output": "AT_SECURE=1\nlibcdsprpc.so: dlopen failed: library \"android.hardware.common-V2-ndk.so\" not found: needed by /vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so in namespace sphal\n"
+    }
+  },
+  "limit": "actual Bionic secure namespace loading only; SELinux, DSP, camera service and firmware not emulated"
+}

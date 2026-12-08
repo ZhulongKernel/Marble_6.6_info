@@ -1,0 +1,73 @@
+--- MHI QRTR
+cnss_nl 24576 1 qca_cld3_qca6490,
+cnss2 454656 1 qca_cld3_qca6490,
+mhi 155648 1 cnss2,
+cnss_plat_ipc_qmi_svc 32768 1 cnss2,
+cnss_utils 28672 2 qca_cld3_qca6490,cnss2,
+cnss_prealloc 40960 2 qca_cld3_qca6490,cnss2,
+qrtr 65536 14 -
+lrwxrwxrwx 1 root root      0 2026-11-21 07:19 /sys/bus/mhi/devices/mhi_1103_00.01.00 -> ../../../devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00
+lrwxrwxrwx 1 root root      0 2026-11-21 07:19 /sys/bus/mhi/devices/mhi_1103_00.01.00_DIAG -> ../../../devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/mhi_1103_00.01.00_DIAG
+lrwxrwxrwx 1 root root      0 2026-11-21 07:19 /sys/bus/mhi/devices/mhi_1103_00.01.00_IPCR -> ../../../devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/mhi_1103_00.01.00_IPCR
+lrwxrwxrwx 1 root root      0 2026-11-21 07:19 /sys/bus/mhi/devices/mhi_1103_00.01.00_LOOPBACK -> ../../../devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/mhi_1103_00.01.00_LOOPBACK
+-rw-r--r-- 1 root root 248345 2009-01-01 00:00 /vendor_dlkm/lib/modules/qrtr-gunyah.ko
+-rw-r--r-- 1 root root 326881 2009-01-01 00:00 /vendor_dlkm/lib/modules/qrtr-mhi.ko
+-rw-r--r-- 1 root root 212121 2009-01-01 00:00 /vendor_dlkm/lib/modules/qrtr-smd.ko
+-rw-r--r-- 1 root root 719905 2026-05-08 15:05 /vendor_dlkm/lib/modules/qrtr.ko
+/sys/bus/mhi/devices/mhi_1103_00.01.00/uevent
+MODALIAS=mhi:mhi_1103_00.01.00
+/sys/bus/mhi/devices/mhi_1103_00.01.00_DIAG/uevent
+MODALIAS=mhi:DIAG
+/sys/bus/mhi/devices/mhi_1103_00.01.00_IPCR/uevent
+MODALIAS=mhi:IPCR
+/sys/bus/mhi/devices/mhi_1103_00.01.00_LOOPBACK/uevent
+MODALIAS=mhi:LOOPBACK
+--- boot and radio handoff
+[  134.157800] cnss_plat: CNSS Platform IPC QMI Service is started
+[  134.172745] msm_pcie_get_reg: PCIe: RC0: no mhi resource found.
+[  134.206742] cnss: Device id: 0x1103
+[  134.206753] cnss: could not find cx mode
+[  134.206762] cnss_prealloc: assign cnss pool for device id 0x1103 with force_prealloc:disabled
+[  134.206819] cnss_prealloc: created mempool cnss-pool-16k of min size 16 * 16384
+[  134.206931] cnss_prealloc: created mempool cnss-pool-32k of min size 22 * 32768
+[  134.207127] cnss_prealloc: created mempool cnss-pool-64k of min size 38 * 65536
+[  134.207252] cnss_prealloc: created mempool cnss-pool-128k of min size 10 * 131072
+[  134.207311] cnss_prealloc: created mempool cnss-pool-256k of min size 2 * 262144
+[  134.207326] cnss: Failed to get power ctrl mode, ret -22
+[  134.207330] cnss: Get power ctrl mode: 0
+[  134.207334] cnss: PMIC auto headroom not set, using default: 16
+[  134.207338] cnss: Wake voltage drop not set, using default: 30
+[  134.207340] cnss: Sleep voltage drop not set, using default: 10
+[  134.207700] cnss: Failed to get cpumask for wlan txrx interrupts
+[  134.208744] cnss: Get customer bdf filename error!
+[  134.208754] cnss: Device id: 0x1103
+[  134.377083] cnss_pci 0000:01:00.0: Adding to iommu group 11
+[  134.380964] cnss_pci 0000:01:00.0: assigned reserved memory node cnss_wlan_region
+[  134.381058] cnss_pci 0000:01:00.0: BAR 0 [mem 0x60400000-0x605fffff 64bit]: assigned
+[  134.381133] cnss_pci 0000:01:00.0: enabling device (0000 -> 0002)
+[  134.506455] cnss: Platform driver probed successfully.
+[  135.111911] cnss: WLAN register driver deferred for Calibration
+[  135.114106] skyward: loaded /vendor_dlkm/lib/modules/qmi_helpers.ko
+[  135.114122] skyward: loaded /vendor_dlkm/lib/modules/cnss_prealloc.ko
+[  135.114129] skyward: loaded /vendor_dlkm/lib/modules/cnss_utils.ko
+[  135.114193] skyward: loaded /vendor_dlkm/lib/modules/cnss_plat_ipc_qmi_svc.ko
+[  135.114253] skyward: loaded /vendor_dlkm/lib/modules/mhi.ko
+[  135.114440] skyward: loaded /vendor_dlkm/lib/modules/cnss2.ko
+[  135.114446] skyward: loaded /vendor_dlkm/lib/modules/cnss_prealloc.ko
+[  135.114452] skyward: loaded /vendor_dlkm/lib/modules/cnss_utils.ko
+[  135.114503] skyward: loaded /vendor_dlkm/lib/modules/qmi_helpers.ko
+[  135.114509] skyward: loaded /vendor_dlkm/lib/modules/cnss_plat_ipc_qmi_svc.ko
+[  135.114514] skyward: loaded /vendor_dlkm/lib/modules/cnss_nl.ko
+[  135.114520] skyward: loaded /vendor_dlkm/lib/modules/qmi_helpers.ko
+[  135.114543] skyward: loaded /vendor_dlkm/lib/modules/cnss_prealloc.ko
+[  135.114549] skyward: loaded /vendor_dlkm/lib/modules/cnss_utils.ko
+[  135.114610] skyward: loaded /vendor_dlkm/lib/modules/cnss_plat_ipc_qmi_svc.ko
+[  135.114666] skyward: loaded /vendor_dlkm/lib/modules/mhi.ko
+[  135.114704] skyward: loaded /vendor_dlkm/lib/modules/cnss2.ko
+[  135.114711] skyward: loaded /vendor_dlkm/lib/modules/cnss_nl.ko
+[  135.114831] cnss: Device id: 0x1103
+[  135.114963] type=1400 audit(1795245523.532:1311): avc: denied { open } for comm="wlan" path="/sys/devices/platform/soc/b0000000.qcom,cnss-qca6490/fs_ready" dev="sysfs" ino=94138 scontext=u:r:recovery:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  135.269647] mhi mhi_1103_00.01.00: Direct firmware load for qca6490/amss20.bin failed with error -2
+[  135.269662] mhi mhi_1103_00.01.00: Falling back to sysfs fallback for: qca6490/amss20.bin
+[  135.273349] ueventd: firmware: loading 'qca6490/amss20.bin' for '/devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/firmware/qca6490!amss20.bin'
+[  135.287014] ueventd: loading /devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/firmware/qca6490!amss20.bin took 13ms

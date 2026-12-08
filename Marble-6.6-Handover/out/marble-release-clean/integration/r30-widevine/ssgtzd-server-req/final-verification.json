@@ -1,0 +1,37 @@
+{
+  "Sha256": "fca202dc679fdcc529f01d90e41332fe25d81b30fc01d17b051da5f594680bcd",
+  "TestPassed": 38,
+  "SameNovaBoot": "b14e2678c2d9511d10326e040f144606f54f551add84102bf9a335d02fb59c4e",
+  "SameFixedHashes": [
+    "boot",
+    "vendor_boot",
+    "recovery",
+    "vbmeta",
+    "dtbo"
+  ],
+  "RebuiltDlkmHashDiffers": true,
+  "Overwrite": {
+    "r30-widevine-qseecom-session128-diag-nova-to-r30-session128-ssgtzd-server-req-ab-rootless": {
+      "writes": [
+        "vendor_dlkm",
+        "vendor",
+        "vendor_boot",
+        "boot",
+        "recovery"
+      ],
+      "retained_vbmeta": true,
+      "sizes_unchanged": true
+    },
+    "r30-session128-ssgtzd-server-req-ab-nova-to-r30-session128-ssgtzd-server-req-ab-rootless": {
+      "writes": [
+        "vendor_dlkm",
+        "vendor_boot",
+        "boot",
+        "recovery"
+      ],
+      "retained_vbmeta": true,
+      "sizes_unchanged": true
+    }
+  },
+  "DeviceTested": false
+}

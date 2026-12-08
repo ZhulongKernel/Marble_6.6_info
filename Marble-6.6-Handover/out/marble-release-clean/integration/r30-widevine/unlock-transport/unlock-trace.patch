@@ -1,0 +1,74 @@
+--- a/qseecom/qseecom.c
++++ b/qseecom/qseecom.c
+@@ -561,6 +561,7 @@
+ 					 struct qseecom_scm_desc *desc, bool trace)
+ {
+ 	int ret = 0;
++	bool busy_reported = false;
+ 	unsigned long tz_busy_timeout = msecs_to_jiffies(TZ_BUSY_TIMEOUT_MSECS);
+ 
+ 	if (!desc) {
+@@ -583,6 +584,12 @@
+ 		if (ret != -EBUSY && desc->ret[0] != -QSEE_RESULT_FAIL_APP_BUSY) {
+ 			break;
+ 		}
++		if (!busy_reported) {
++			pr_notice_ratelimited("QSEEUNLOCK phase=busy pid=%d comm=%s smc=%#x transport=%d tz=%lld refs=%d\n",
++					current->pid, current->comm, smc_id, ret,
++					(long long)desc->ret[0], qseecom.app_block_ref_cnt);
++			busy_reported = true;
++		}
+ 		if(qseecom.app_block_ref_cnt == 0){
+ 			mutex_unlock(&app_access_lock);
+ 			msleep(QSEECOM_SCM_EBUSY_WAIT_MS);
+@@ -612,6 +619,9 @@
+ 			}
+ 		}
+ 		if(tz_busy_timeout == 0){
++			pr_notice_ratelimited("QSEEUNLOCK phase=busy-timeout pid=%d comm=%s smc=%#x refs=%d\n",
++					current->pid, current->comm, smc_id,
++					qseecom.app_block_ref_cnt);
+ 			pr_err("Secure World has been busy for 30 seconds!");
+ 			ret = -EBUSY;
+ 			desc->ret[0] = -QSEE_RESULT_FAIL_APP_BUSY;
+@@ -1803,6 +1813,9 @@
+ 	list_add_tail(&new_entry->list, &qseecom.registered_listener_list_head);
+ 
+ 	data->listener.id = rcvd_lstnr.listener_id;
++	if (data->listener.id == 10)
++		pr_notice("QSEEUNLOCK phase=register listener=10 pid=%d comm=%s smcinvoke=%u\n",
++			  current->pid, current->comm, qseecom.smcinvoke_support);
+ 	pr_debug("Service %d is registered\n", rcvd_lstnr.listener_id);
+ 	return ret;
+ }
+@@ -4730,6 +4743,10 @@
+ 	}
+ 	mutex_unlock(&listener_access_lock);
+ 
++	if (data->listener.id == 10)
++		pr_notice_ratelimited("QSEEUNLOCK phase=receive-wait listener=10 pid=%d comm=%s\n",
++				      current->pid, current->comm);
++
+ 	while (1) {
+ 		if (wait_event_interruptible(this_lstnr->rcv_req_wq,
+ 				__qseecom_listener_has_rcvd_req(data,
+@@ -4746,6 +4763,9 @@
+ 			return -ENODEV;
+ 		}
+ 		mutex_lock(&listener_access_lock);
++		if (data->listener.id == 10)
++			pr_notice_ratelimited("QSEEUNLOCK phase=receive listener=10 pid=%d comm=%s\n",
++					      current->pid, current->comm);
+ 		this_lstnr->rcv_req_flag = 0;
+ 		mutex_unlock(&listener_access_lock);
+ 		break;
+@@ -5730,6 +5750,9 @@
+ 	this_lstnr = __qseecom_find_svc(data->listener.id);
+ 	if (this_lstnr == NULL)
+ 		return -EINVAL;
++	if (data->listener.id == 10)
++		pr_notice_ratelimited("QSEEUNLOCK phase=userspace-reply listener=10 pid=%d comm=%s\n",
++				      current->pid, current->comm);
+ 	qseecom.send_resp_flag = 1;
+ 	this_lstnr->send_resp_flag = 1;
+ 	wake_up_interruptible(&qseecom.send_resp_wq);

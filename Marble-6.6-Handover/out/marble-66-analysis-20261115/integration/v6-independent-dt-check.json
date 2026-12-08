@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "actual_vendor_boot_images_decoded": true,
+  "compressed_ramdisk_table_bootconfig_identical": true,
+  "boot_dtbo_recovery_same_files": true,
+  "DTBs": [
+    {
+      "base": 0,
+      "only_new_property": "/firmware/android/vbmeta/parts",
+      "value": "recovery",
+      "new_nodes": [
+        "/firmware/android",
+        "/firmware/android/vbmeta"
+      ],
+      "other_properties_preserved": true
+    },
+    {
+      "base": 1,
+      "only_new_property": "/firmware/android/vbmeta/parts",
+      "value": "recovery",
+      "new_nodes": [
+        "/firmware/android",
+        "/firmware/android/vbmeta"
+      ],
+      "other_properties_preserved": true
+    },
+    {
+      "base": 2,
+      "only_new_property": "/firmware/android/vbmeta/parts",
+      "value": "recovery",
+      "new_nodes": [
+        "/firmware/android",
+        "/firmware/android/vbmeta"
+      ],
+      "other_properties_preserved": true
+    },
+    {
+      "base": 3,
+      "only_new_property": "/firmware/android/vbmeta/parts",
+      "value": "recovery",
+      "new_nodes": [
+        "/firmware/android",
+        "/firmware/android/vbmeta"
+      ],
+      "other_properties_preserved": true
+    }
+  ]
+}

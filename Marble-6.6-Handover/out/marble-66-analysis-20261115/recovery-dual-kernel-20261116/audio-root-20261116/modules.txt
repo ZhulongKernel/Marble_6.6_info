@@ -1,0 +1,402 @@
+qca_cld3_qca6490 7917568 1 - Live 0x0000000000000000 (O)
+rmnet_shs 192512 0 - Live 0x0000000000000000 (O)
+rmnet_wlan 53248 0 - Live 0x0000000000000000 (O)
+rmnet_offload 28672 0 - Live 0x0000000000000000 (O)
+rmnet_perf_tether 20480 0 - Live 0x0000000000000000 (O)
+rmnet_perf 57344 0 - Live 0x0000000000000000 (O)
+rmnet_aps 36864 0 - Live 0x0000000000000000 (O)
+rmnet_core 299008 7 rmnet_shs,rmnet_wlan,rmnet_offload,rmnet_perf_tether,rmnet_perf,rmnet_aps, Live 0x0000000000000000 (O)
+rmnet_ctl 20480 1 rmnet_core, Live 0x0000000000000000 (O)
+ipanetm 16384 0 - Live 0x0000000000000000 (O)
+msm_drm 3203072 14 - Live 0x0000000000000000 (O)
+ipam 5210112 23 rmnet_core,rmnet_ctl,ipanetm, Live 0x0000000000000000 (O)
+qrtr_mhi 20480 0 - Live 0x0000000000000000
+sdhci_msm 77824 0 - Live 0x0000000000000000
+qcom_hv_haptics 131072 1 - Live 0x0000000000000000
+goodix_ts 163840 0 - Live 0x0000000000000000 (O)
+coresight_tmc 77824 0 - Live 0x0000000000000000
+qts 40960 1 goodix_ts, Live 0x0000000000000000 (O)
+usb_f_qdss 40960 7 coresight_tmc, Live 0x0000000000000000
+usb_f_gsi 126976 9 ipam, Live 0x0000000000000000
+stm_p_basic 12288 0 - Live 0x0000000000000000
+stm_ftrace 16384 0 - Live 0x0000000000000000
+goodix_tee 32768 3 - Live 0x0000000000000000
+wl2866d 28672 0 - Live 0x0000000000000000
+qcom_pd_mapper 28672 0 - Live 0x0000000000000000
+qsee_ipc_irq_bridge 24576 0 - Live 0x0000000000000000
+machine_dlkm 118784 0 - Live 0x0000000000000000 (O)
+qcom_pon 12288 0 - Live 0x0000000000000000
+qseecom_dlkm 184320 42 - Live 0x0000000000000000 (O)
+stub_dlkm 16384 1 - Live 0x0000000000000000 (O)
+qcom_edac 12288 0 - Live 0x0000000000000000
+qcom_spmi_adc_tm5 24576 0 - Live 0x0000000000000000
+msm_video 585728 0 - Live 0x0000000000000000 (O)
+slim_qcom_ngd_ctrl 69632 0 - Live 0x0000000000000000
+tz_log_dlkm 40960 0 - Live 0x0000000000000000 (O)
+qrtr_gunyah 20480 0 - Live 0x0000000000000000
+fpc1540 36864 0 - Live 0x0000000000000000
+videocc_waipio 20480 8 - Live 0x0000000000000000
+spmi_pmic_arb_debug 20480 0 - Live 0x0000000000000000
+qcom_pm8008_regulator 36864 0 - Live 0x0000000000000000
+wsa883x_dlkm 73728 1 machine_dlkm, Live 0x0000000000000000 (O)
+stmvl53l5 65536 0 - Live 0x0000000000000000
+swr_dmic_dlkm 28672 0 - Live 0x0000000000000000 (O)
+wcd938x_slave_dlkm 24576 0 - Live 0x0000000000000000 (O)
+i3c_master_msm_geni 77824 0 - Live 0x0000000000000000
+qcom_soc_wdt 16384 0 - Live 0x0000000000000000
+aw862xx_haptic 192512 0 - Live 0x0000000000000000
+mtdblock 20480 0 - Live 0x0000000000000000
+rq_stats 12288 0 [permanent], Live 0x0000000000000000
+sg 53248 0 - Live 0x0000000000000000
+i2c_msm_geni 73728 0 - Live 0x0000000000000000
+dwc3_msm 131072 4 msm_drm,usb_f_qdss,usb_f_gsi, Live 0x0000000000000000
+qcom_logbuf_vendor_hooks 12288 0 [permanent], Live 0x0000000000000000
+mtd_blkdevs 28672 1 mtdblock, Live 0x0000000000000000
+hdcp_qseecom_dlkm 61440 1 msm_drm, Live 0x0000000000000000 (O)
+msm_eva 315392 0 - Live 0x0000000000000000 (O)
+sensors_ssc 24576 0 - Live 0x0000000000000000
+sdpm_clk 20480 0 - Live 0x0000000000000000
+qcom_lpm 57344 0 [permanent], Live 0x0000000000000000
+usb_f_cdev 53248 7 - Live 0x0000000000000000
+wcd938x_dlkm 167936 3 machine_dlkm,swr_dmic_dlkm, Live 0x0000000000000000 (O)
+qcom_i2c_pmic 24576 0 - Live 0x0000000000000000
+msm_kgsl 1818624 41 - Live 0x0000000000000000 (O)
+qcom_spmi_adc5 45056 0 - Live 0x0000000000000000
+qti_qmi_sensor_v2 28672 0 - Live 0x0000000000000000
+sys_pm_vx 32768 0 - Live 0x0000000000000000
+qcom_spmi_temp_alarm 16384 0 - Live 0x0000000000000000
+qcom_vadc_common 36864 2 qcom_spmi_adc_tm5,qcom_spmi_adc5, Live 0x0000000000000000
+pm8941_pwrkey 20480 0 - Live 0x0000000000000000
+sysmon_subsystem_stats 28672 0 - Live 0x0000000000000000
+msm_memshare 32768 0 - Live 0x0000000000000000
+memlat 49152 0 - Live 0x0000000000000000
+pinctrl_lpi_dlkm 32768 7 - Live 0x0000000000000000 (O)
+msm_show_epoch 12288 0 [permanent], Live 0x0000000000000000
+msm_sharedmem 16384 1 - Live 0x0000000000000000
+pmic_pon_log 20480 0 - Live 0x0000000000000000
+msm_ext_display 28672 1 msm_drm,[permanent], Live 0x0000000000000000 (O)
+spcom 69632 0 - Live 0x0000000000000000 (O)
+q6_dlkm 20480 0 - Live 0x0000000000000000 (O)
+synx_driver 90112 1 msm_eva, Live 0x0000000000000000 (O)
+spss_utils 45056 0 - Live 0x0000000000000000 (O)
+policy_engine 24576 0 - Live 0x0000000000000000
+phy_qcom_emu 20480 0 - Live 0x0000000000000000
+phy_msm_snps_eusb2 32768 2 - Live 0x0000000000000000
+mtdoops 28672 1 pm8941_pwrkey, Live 0x0000000000000000
+snd_usb_audio_qmi 57344 0 - Live 0x0000000000000000
+leds_qpnp_vibrator_ldo 20480 0 - Live 0x0000000000000000
+pinctrl_spmi_gpio 32768 7 - Live 0x0000000000000000
+smp2p 28672 0 - Live 0x0000000000000000
+qcom_stats 40960 1 sys_pm_vx, Live 0x0000000000000000
+frpc_adsprpc 155648 1 msm_eva, Live 0x0000000000000000 (O)
+qti_battery_debug 24576 0 - Live 0x0000000000000000
+heap_mem_ext_v01 16384 1 msm_memshare, Live 0x0000000000000000
+gsim 299008 1 ipam, Live 0x0000000000000000 (O)
+fan53555 12288 0 - Live 0x0000000000000000
+qcom_cpufreq_hw_debug 20480 0 - Live 0x0000000000000000
+qcom_spss 28672 1 spss_utils, Live 0x0000000000000000
+usb_bam 147456 0 - Live 0x0000000000000000
+camera 6680576 26 - Live 0x0000000000000000 (O)
+gh_irq_lend 20480 2 msm_drm,qts, Live 0x0000000000000000
+drm_display_helper 131072 1 msm_drm, Live 0x0000000000000000
+qcom_ipc_lite 16384 1 synx_driver, Live 0x0000000000000000 (O)
+spi_msm_geni 61440 0 - Live 0x0000000000000000
+hdmi_dlkm 32768 0 - Live 0x0000000000000000 (O)
+xhci_sideband 20480 1 snd_usb_audio_qmi, Live 0x0000000000000000
+swr_haptics_dlkm 28672 1 - Live 0x0000000000000000 (O)
+cnss2 454656 1 qca_cld3_qca6490, Live 0x0000000000000000 (O)
+gpucc_waipio 28672 10 - Live 0x0000000000000000
+hung_task_enh 16384 0 - Live 0x0000000000000000
+debugcc_waipio 28672 0 [permanent], Live 0x0000000000000000
+sync_fence 28672 0 - Live 0x0000000000000000 (O)
+stm_console 12288 0 - Live 0x0000000000000000
+smcinvoke_dlkm 159744 85 hdcp_qseecom_dlkm, Live 0x0000000000000000 (O)
+usb_f_ccid 36864 2 - Live 0x0000000000000000
+ir_spi 12288 0 - Live 0x0000000000000000
+qcedev_mod_dlkm 94208 0 - Live 0x0000000000000000 (O)
+gh_mem_notifier 16384 2 msm_drm,qts, Live 0x0000000000000000
+wlan_firmware_service 102400 1 cnss2,[permanent], Live 0x0000000000000000 (O)
+qrtr_smd 16384 0 - Live 0x0000000000000000
+mhi_dev_uci 24576 0 - Live 0x0000000000000000
+stm_p_ost 16384 1 - Live 0x0000000000000000
+repeater_i2c_eusb2 20480 1 - Live 0x0000000000000000
+smp2p_sleepstate 16384 0 [permanent], Live 0x0000000000000000
+eud 32768 0 - Live 0x0000000000000000
+msm_sysstats 28672 1 msm_kgsl, Live 0x0000000000000000
+glink_pkt 40960 2 - Live 0x0000000000000000
+phy_msm_ssusb_qmp 32768 0 - Live 0x0000000000000000
+rmnet_sch 20480 0 - Live 0x0000000000000000 (O)
+phy_msm_snps_hs 36864 0 - Live 0x0000000000000000
+rdbg 28672 0 - Live 0x0000000000000000
+qti_userspace_cdev 12288 0 - Live 0x0000000000000000
+qti_qmi_cdev 24576 0 - Live 0x0000000000000000
+leds_qti_tri_led 16384 0 - Live 0x0000000000000000
+lpass_cdc_wsa_macro_dlkm 102400 0 - Live 0x0000000000000000 (O)
+qti_amoled_ecm 24576 0 - Live 0x0000000000000000
+mhi 155648 3 qrtr_mhi,cnss2,mhi_dev_uci, Live 0x0000000000000000
+qce50_dlkm 102400 1 qcedev_mod_dlkm, Live 0x0000000000000000 (O)
+mi_thermal_interface 32768 0 - Live 0x0000000000000000
+wcd9xxx_dlkm 45056 21 wcd938x_dlkm, Live 0x0000000000000000 (O)
+rmnet_mem 32768 2 rmnet_core,ipam, Live 0x0000000000000000 (O)
+qti_cpufreq_cdev 16384 0 - Live 0x0000000000000000
+qti_devfreq_cdev 16384 0 - Live 0x0000000000000000
+mbhc_dlkm 110592 1 wcd938x_dlkm, Live 0x0000000000000000 (O)
+hwmon 40960 1 qti_amoled_ecm, Live 0x0000000000000000
+lpass_cdc_va_macro_dlkm 81920 0 - Live 0x0000000000000000 (O)
+lpass_cdc_wsa2_macro_dlkm 102400 0 - Live 0x0000000000000000 (O)
+hvc_gunyah 24576 0 - Live 0x0000000000000000
+lpass_cdc_rx_macro_dlkm 151552 1 machine_dlkm, Live 0x0000000000000000 (O)
+fsa4480_i2c 24576 3 msm_drm,machine_dlkm,mbhc_dlkm, Live 0x0000000000000000
+swr_ctrl_dlkm 86016 4 lpass_cdc_wsa_macro_dlkm,lpass_cdc_va_macro_dlkm,lpass_cdc_wsa2_macro_dlkm,lpass_cdc_rx_macro_dlkm, Live 0x0000000000000000 (O)
+pwm_qti_lpg 45056 4 leds_qti_tri_led, Live 0x0000000000000000
+gunyah_loader 73728 3 qrtr_gunyah,gh_irq_lend,hvc_gunyah, Live 0x0000000000000000
+aw8697_haptic 200704 0 - Live 0x0000000000000000
+repeater 24576 3 dwc3_msm,phy_msm_snps_eusb2,repeater_i2c_eusb2, Live 0x0000000000000000
+nb7vpq904m 36864 0 - Live 0x0000000000000000
+nxp_nci 57344 1 - Live 0x0000000000000000 (O)
+pinctrl_spmi_mpp 24576 0 - Live 0x0000000000000000
+msm_performance 40960 1 msm_kgsl,[permanent], Live 0x0000000000000000
+msm_lmh_dcvs 20480 0 [permanent], Live 0x0000000000000000
+sps_drv 241664 2 usb_bam,qce50_dlkm, Live 0x0000000000000000
+mtd 94208 5 mtdblock,mtd_blkdevs,mtdoops, Live 0x0000000000000000
+swr_dlkm 45056 6 wsa883x_dlkm,swr_dmic_dlkm,wcd938x_slave_dlkm,wcd938x_dlkm,swr_haptics_dlkm,swr_ctrl_dlkm, Live 0x0000000000000000 (O)
+ucsi_qti_glink 28672 2 mbhc_dlkm,fsa4480_i2c, Live 0x0000000000000000
+qcom_amoled_regulator 24576 0 - Live 0x0000000000000000
+glink_probe 20480 0 - Live 0x0000000000000000
+qcom_glink_spss 20480 2 qcom_spss,glink_probe, Live 0x0000000000000000
+lpass_cdc_tx_macro_dlkm 90112 1 mbhc_dlkm, Live 0x0000000000000000 (O)
+msm_show_resume_irq 20480 0 - Live 0x0000000000000000
+lpass_cdc_dlkm 81920 7 machine_dlkm,lpass_cdc_wsa_macro_dlkm,lpass_cdc_va_macro_dlkm,lpass_cdc_wsa2_macro_dlkm,lpass_cdc_rx_macro_dlkm,lpass_cdc_tx_macro_dlkm, Live 0x0000000000000000 (O)
+governor_msm_adreno_tz 12288 0 - Live 0x0000000000000000
+leds_qti_flash 45056 1 camera, Live 0x0000000000000000
+nvmem_qfprom 24576 0 - Live 0x0000000000000000
+redriver 24576 2 dwc3_msm,nb7vpq904m, Live 0x0000000000000000
+pci_msm_drv 241664 2 cnss2,mhi, Live 0x0000000000000000
+wcd_core_dlkm 49152 8 machine_dlkm,wsa883x_dlkm,wcd938x_dlkm,lpass_cdc_wsa_macro_dlkm,mbhc_dlkm,lpass_cdc_va_macro_dlkm,lpass_cdc_wsa2_macro_dlkm,lpass_cdc_rx_macro_dlkm, Live 0x0000000000000000 (O)
+lontium_lt9611uxc 20480 0 - Live 0x0000000000000000
+aw882xx_dlkm 208896 0 - Live 0x0000000000000000 (O)
+cs35l41_dlkm 266240 0 - Live 0x0000000000000000 (O)
+msm_gpi 77824 4 i3c_master_msm_geni,i2c_msm_geni, Live 0x0000000000000000
+dcc_v2 45056 0 - Live 0x0000000000000000
+qti_battery_charger_main 143360 2 qcom_hv_haptics,leds_qti_flash, Live 0x0000000000000000
+core_hang_detect 12288 0 - Live 0x0000000000000000
+qpnp_pbs 24576 2 qcom_hv_haptics,pwm_qti_lpg, Live 0x0000000000000000
+lvstest 20480 0 - Live 0x0000000000000000
+coresight_funnel 28672 0 - Live 0x0000000000000000
+coresight_tpdm 86016 0 - Live 0x0000000000000000
+drm_dp_aux_bus 20480 0 - Live 0x0000000000000000
+coresight_replicator 28672 0 - Live 0x0000000000000000
+ddr_cdev 16384 0 - Live 0x0000000000000000
+coresight_tgu 24576 0 - Live 0x0000000000000000
+ehset 12288 0 - Live 0x0000000000000000
+cnss_utils 28672 2 qca_cld3_qca6490,cnss2, Live 0x0000000000000000 (O)
+cdsprm 57344 0 - Live 0x0000000000000000
+cnss_nl 24576 1 qca_cld3_qca6490, Live 0x0000000000000000 (O)
+audio_pkt_dlkm 28672 2 - Live 0x0000000000000000 (O)
+cnss_plat_ipc_qmi_svc 32768 1 cnss2, Live 0x0000000000000000 (O)
+governor_gpubw_mon 12288 0 - Live 0x0000000000000000
+coresight_dummy 20480 0 - Live 0x0000000000000000
+coresight_tpda 28672 0 - Live 0x0000000000000000
+cpu_voltage_cooling 20480 0 - Live 0x0000000000000000
+wl2866d_ldo 24576 1 camera, Live 0x0000000000000000
+coresight_stm 32768 1 - Live 0x0000000000000000
+msm_mmrm 49152 4 msm_drm,msm_video,msm_eva,camera, Live 0x0000000000000000 (O)
+cdsp_loader 20480 0 - Live 0x0000000000000000 (O)
+stm_core 40960 9 stm_p_basic,stm_ftrace,stm_console,stm_p_ost,coresight_stm, Live 0x0000000000000000
+coresight_remote_etm 12288 0 - Live 0x0000000000000000
+camcc_waipio 81920 125 - Live 0x0000000000000000
+altmode_glink 28672 1 msm_drm, Live 0x0000000000000000
+coresight_cti 57344 0 - Live 0x0000000000000000
+coresight_csr 36864 5 coresight_tmc,coresight_tpdm,coresight_dummy,coresight_stm,coresight_remote_etm, Live 0x0000000000000000
+fts_touch_spi 278528 0 - Live 0x0000000000000000
+qti_pmic_glink 28672 4 qti_battery_debug,ucsi_qti_glink,qti_battery_charger_main,altmode_glink, Live 0x0000000000000000
+coresight 94208 11 coresight_tmc,coresight_funnel,coresight_tpdm,coresight_replicator,coresight_tgu,coresight_dummy,coresight_tpda,coresight_stm,coresight_remote_etm,coresight_cti,coresight_csr, Live 0x0000000000000000
+bt_fm_slim 40960 1 - Live 0x0000000000000000 (O)
+xiaomi_touch 32768 2 goodix_ts,fts_touch_spi, Live 0x0000000000000000
+audio_prm_dlkm 24576 2 machine_dlkm,wcd9xxx_dlkm, Live 0x0000000000000000 (O)
+btpower 77824 1 bt_fm_slim, Live 0x0000000000000000 (O)
+bcl_soc 16384 0 - Live 0x0000000000000000
+panel_event_notifier 24576 9 msm_drm,goodix_ts,qts,fpc1540,qti_amoled_ecm,mi_thermal_interface,qti_battery_charger_main,fts_touch_spi,xiaomi_touch, Live 0x0000000000000000
+slimbus 40960 2 slim_qcom_ngd_ctrl,bt_fm_slim, Live 0x0000000000000000
+cnss_prealloc 40960 2 qca_cld3_qca6490,cnss2, Live 0x0000000000000000 (O)
+atmel_mxt_ts 45056 0 - Live 0x0000000000000000
+adsp_sleepmon 45056 1 - Live 0x0000000000000000
+bam_dma 36864 0 - Live 0x0000000000000000
+boot_stats 20480 0 - Live 0x0000000000000000
+audpkt_ion_dlkm 32768 4 machine_dlkm,audio_pkt_dlkm, Live 0x0000000000000000 (O)
+adsp_loader_dlkm 20480 0 - Live 0x0000000000000000 (O)
+spf_core_dlkm 24576 7 machine_dlkm,pinctrl_lpi_dlkm,swr_ctrl_dlkm,lpass_cdc_dlkm,audio_pkt_dlkm,audio_prm_dlkm,adsp_loader_dlkm, Live 0x0000000000000000 (O)
+gpr_dlkm 32768 3 audio_pkt_dlkm,audio_prm_dlkm,spf_core_dlkm, Live 0x0000000000000000 (O)
+snd_event_dlkm 24576 4 machine_dlkm,pinctrl_lpi_dlkm,lpass_cdc_dlkm,gpr_dlkm, Live 0x0000000000000000 (O)
+q6_notifier_dlkm 32768 3 pinctrl_lpi_dlkm,audio_prm_dlkm,gpr_dlkm, Live 0x0000000000000000 (O)
+qcom_q6v5_pas 65536 8 msm_kgsl,adsp_sleepmon, Live 0x0000000000000000
+qcom_pil_info 20480 1 qcom_q6v5_pas, Live 0x0000000000000000
+mdt_loader 16384 8 ipam,msm_video,msm_eva,msm_kgsl,qcom_spss,camera,gunyah_loader,qcom_q6v5_pas, Live 0x0000000000000000
+qcom_ramdump 24576 3 ipam,cnss2,qcom_q6v5_pas, Live 0x0000000000000000
+qcom_q6v5 24576 1 qcom_q6v5_pas, Live 0x0000000000000000
+qcom_sysmon 28672 3 qcom_spss,qcom_q6v5_pas,qcom_q6v5, Live 0x0000000000000000
+q6_pdr_dlkm 16384 1 q6_notifier_dlkm, Live 0x0000000000000000 (O)
+pdr_interface 28672 4 slim_qcom_ngd_ctrl,frpc_adsprpc,qti_pmic_glink,q6_pdr_dlkm, Live 0x0000000000000000
+rproc_qcom_common 40960 16 ipam,qcom_hv_haptics,qsee_ipc_irq_bridge,slim_qcom_ngd_ctrl,msm_memshare,spss_utils,qcom_spss,glink_probe,pci_msm_drv,qti_pmic_glink,adsp_sleepmon,q6_notifier_dlkm,qcom_q6v5_pas,qcom_q6v5,qcom_sysmon,pdr_interface, Live 0x0000000000000000
+qcom_smd 32768 1 rproc_qcom_common, Live 0x0000000000000000
+qcom_glink_smem 20480 2 glink_probe,rproc_qcom_common, Live 0x0000000000000000
+qcom_glink 65536 8 msm_memshare,qcom_spss,qrtr_smd,glink_pkt,glink_probe,qcom_glink_spss,rproc_qcom_common,qcom_glink_smem, Live 0x0000000000000000
+qcom_pdr_msg 16384 2 qcom_pd_mapper,pdr_interface, Live 0x0000000000000000
+qmi_helpers 32768 15 rmnet_core,ipam,qcom_pd_mapper,slim_qcom_ngd_ctrl,qti_qmi_sensor_v2,msm_memshare,snd_usb_audio_qmi,heap_mem_ext_v01,cnss2,wlan_firmware_service,qti_qmi_cdev,cnss_plat_ipc_qmi_svc,qcom_sysmon,pdr_interface,qcom_pdr_msg, Live 0x0000000000000000
+nfc 139264 0 - Live 0x0000000000000000
+mac802154 147456 0 - Live 0x0000000000000000
+ieee802154_socket 36864 0 - Live 0x0000000000000000
+ieee802154_6lowpan 36864 0 - Live 0x0000000000000000
+ieee802154 151552 3 mac802154,ieee802154_socket,ieee802154_6lowpan, Live 0x0000000000000000
+nhc_udp 16384 0 - Live 0x0000000000000000
+nhc_routing 12288 0 - Live 0x0000000000000000
+nhc_mobility 12288 0 - Live 0x0000000000000000
+nhc_ipv6 12288 0 - Live 0x0000000000000000
+nhc_hop 12288 0 - Live 0x0000000000000000
+nhc_fragment 12288 0 - Live 0x0000000000000000
+nhc_dest 12288 0 - Live 0x0000000000000000
+6lowpan 40960 8 ieee802154_6lowpan,nhc_udp,nhc_routing,nhc_mobility,nhc_ipv6,nhc_hop,nhc_fragment,nhc_dest, Live 0x0000000000000000
+9pnet_fd 28672 0 - Live 0x0000000000000000
+9pnet 94208 1 9pnet_fd, Live 0x0000000000000000
+diag 12288 0 - Live 0x0000000000000000
+tipc 385024 9 diag, Live 0x0000000000000000
+l2tp_ppp 32768 0 - Live 0x0000000000000000
+l2tp_core 69632 1 l2tp_ppp, Live 0x0000000000000000
+hidp 45056 0 - Live 0x0000000000000000
+rfcomm 110592 0 - Live 0x0000000000000000
+can 32768 0 - Live 0x0000000000000000
+8021q 40960 0 - Live 0x0000000000000000
+btsdio 24576 0 - Live 0x0000000000000000
+hci_uart 114688 0 - Live 0x0000000000000000
+btqca 32768 1 hci_uart, Live 0x0000000000000000
+btbcm 24576 1 hci_uart, Live 0x0000000000000000
+bluetooth 1007616 6 hidp,rfcomm,btsdio,hci_uart,btqca,btbcm, Live 0x0000000000000000
+ptp 40960 0 - Live 0x0000000000000000
+pps_core 32768 1 ptp, Live 0x0000000000000000
+ftdi_sio 69632 0 - Live 0x0000000000000000
+usbserial 61440 1 ftdi_sio, Live 0x0000000000000000
+cdc_acm 49152 0 - Live 0x0000000000000000
+usbmon 45056 0 - Live 0x0000000000000000
+xhci_pci 28672 0 - Live 0x0000000000000000
+xhci_pci_renesas 24576 1 xhci_pci, Live 0x0000000000000000
+r8153_ecm 12288 0 - Live 0x0000000000000000
+aqc111 28672 0 - Live 0x0000000000000000
+cdc_ncm 49152 0 - Live 0x0000000000000000
+cdc_eem 16384 0 - Live 0x0000000000000000
+cdc_ether 24576 2 r8153_ecm,cdc_ncm, Live 0x0000000000000000
+ax88179_178a 45056 0 - Live 0x0000000000000000
+asix 73728 0 - Live 0x0000000000000000
+usbnet 65536 7 r8153_ecm,aqc111,cdc_ncm,cdc_eem,cdc_ether,ax88179_178a,asix, Live 0x0000000000000000
+r8152 159744 1 r8153_ecm, Live 0x0000000000000000
+rtl8150 28672 0 - Live 0x0000000000000000
+wwan 32768 0 - Live 0x0000000000000000
+pptp 32768 0 - Live 0x0000000000000000
+pppox 20480 2 l2tp_ppp,pptp, Live 0x0000000000000000
+ppp_mppe 12288 0 - Live 0x0000000000000000
+ppp_deflate 12288 0 - Live 0x0000000000000000
+bsd_comp 12288 0 - Live 0x0000000000000000
+ppp_generic 45056 6 l2tp_ppp,pptp,pppox,ppp_mppe,ppp_deflate,bsd_comp, Live 0x0000000000000000
+slhc 24576 1 ppp_generic, Live 0x0000000000000000
+slcan 28672 0 - Live 0x0000000000000000
+vcan 16384 0 - Live 0x0000000000000000
+can_dev 49152 2 slcan,vcan, Live 0x0000000000000000
+mii 24576 4 ax88179_178a,asix,usbnet,r8152, Live 0x0000000000000000
+macsec 73728 0 - Live 0x0000000000000000
+vcpu_stall_detector 20480 0 - Live 0x0000000000000000
+open_dice 12288 0 - Live 0x0000000000000000
+zram 49152 2 - Live 0x0000000000000000
+virtio_blk 36864 0 - Live 0x0000000000000000
+virtio_console 40960 0 - Live 0x0000000000000000
+cctrng 28672 0 - Live 0x0000000000000000
+virtio_balloon 32768 0 - Live 0x0000000000000000
+virtio_pci 36864 0 - Live 0x0000000000000000
+virtio_pci_legacy_dev 24576 1 virtio_pci, Live 0x0000000000000000
+virtio_pci_modern_dev 32768 1 virtio_pci, Live 0x0000000000000000
+zsmalloc 45056 1 zram, Live 0x0000000000000000
+gzvm 61440 0 - Live 0x0000000000000000
+ufs_qcom 135168 1 - Live 0x0000000000000000
+ufshcd_crypto_qti 20480 1 ufs_qcom, Live 0x0000000000000000
+thermal_pause 24576 0 - Live 0x0000000000000000
+stub_regulator 12288 0 - Live 0x0000000000000000
+spmi_pmic_arb 45056 1 msm_drm, Live 0x0000000000000000
+rtc_pm8xxx 20480 1 - Live 0x0000000000000000
+rpmh_regulator 32768 112 - Live 0x0000000000000000
+reboot_mode 16384 1 qcom_pon, Live 0x0000000000000000
+qti_fixed_regulator 16384 0 - Live 0x0000000000000000
+qrtr 65536 589 qrtr_mhi,qrtr_gunyah,qrtr_smd, Live 0x0000000000000000
+qnoc_waipio 176128 0 [permanent], Live 0x0000000000000000
+qnoc_qos 16384 1 qnoc_waipio, Live 0x0000000000000000
+qcom_tsens 73728 0 - Live 0x0000000000000000
+qcom_dma_heaps 57344 165 msm_sysstats,[permanent], Live 0x0000000000000000
+qcom_cpucp 24576 1 - Live 0x0000000000000000
+qcom_cpu_vendor_hooks 16384 0 - Live 0x0000000000000000
+qcom_spmi_pmic 20480 0 - Live 0x0000000000000000
+qti_regmap_debugfs 24576 7 wsa883x_dlkm,wcd938x_dlkm,qcom_i2c_pmic,repeater_i2c_eusb2,fsa4480_i2c,lpass_cdc_dlkm,qcom_spmi_pmic, Live 0x0000000000000000
+qcom_rng 24576 0 - Live 0x0000000000000000
+qcom_reboot_reason 12288 0 - Live 0x0000000000000000
+qcom_pmu_lib 36864 2 memlat,msm_performance, Live 0x0000000000000000
+qcom_llcc_pmu 24576 1 qcom_pmu_lib, Live 0x0000000000000000
+qcom_ipcc 24576 10 [permanent], Live 0x0000000000000000
+qcom_dload_mode 20480 0 - Live 0x0000000000000000
+qcom_cpufreq_hw 36864 0 - Live 0x0000000000000000
+pinctrl_waipio 86016 22 - Live 0x0000000000000000 (O)
+pinctrl_msm 40960 83 msm_drm,sdhci_msm,qts,i3c_master_msm_geni,cnss2,nxp_nci,wcd_core_dlkm,btpower,pinctrl_waipio, Live 0x0000000000000000
+qcom_pdc 24576 0 [permanent], Live 0x0000000000000000
+phy_qcom_ufs_qmp_v4_cape 24576 1 - Live 0x0000000000000000
+phy_qcom_ufs 32768 2 ufs_qcom,phy_qcom_ufs_qmp_v4_cape, Live 0x0000000000000000
+phy_generic 16384 2 - Live 0x0000000000000000
+nvmem_qcom_spmi_sdam 16384 9 - Live 0x0000000000000000
+msm_qmp 32768 2 - Live 0x0000000000000000
+qcom_aoss 28672 112 msm_kgsl,sys_pm_vx,qcom_stats,qcom_spss,cnss2,btpower,qcom_q6v5,msm_qmp, Live 0x0000000000000000
+msm_geni_serial 114688 0 - Live 0x0000000000000000
+msm_dma_iommu_mapping 20480 2 msm_drm,qcom_dma_heaps, Live 0x0000000000000000
+memory_dump_v2 32768 1 cnss2, Live 0x0000000000000000
+mem_buf 16384 0 - Live 0x0000000000000000
+mem_buf_dev 61440 11 msm_drm,qseecom_dlkm,msm_video,msm_eva,msm_kgsl,frpc_adsprpc,camera,smcinvoke_dlkm,qcedev_mod_dlkm,qcom_dma_heaps,mem_buf, Live 0x0000000000000000
+secure_buffer 36864 4 msm_kgsl,gunyah_loader,qcom_dma_heaps,mem_buf_dev, Live 0x0000000000000000
+hwid 16384 4 machine_dlkm,camera,cnss2,fts_touch_spi, Live 0x0000000000000000
+mem_hooks 12288 0 [permanent], Live 0x0000000000000000
+mac80211 1069056 0 - Live 0x0000000000000000
+llcc_qcom 53248 5 msm_drm,msm_video,msm_eva,msm_kgsl,camera, Live 0x0000000000000000
+libarc4 16384 2 ppp_mppe,mac80211, Live 0x0000000000000000
+icc_rpmh 20480 1 qnoc_waipio, Live 0x0000000000000000
+icc_debug 16384 1 icc_rpmh, Live 0x0000000000000000
+icc_bcm_voter 28672 1 icc_rpmh,[permanent], Live 0x0000000000000000
+gh_virt_wdt 16384 0 - Live 0x0000000000000000
+qcom_wdt_core 28672 2 qcom_soc_wdt,gh_virt_wdt, Live 0x0000000000000000
+gh_ctrl 20480 0 - Live 0x0000000000000000
+gcc_waipio 94208 112 - Live 0x0000000000000000
+dispcc_waipio 53248 21 - Live 0x0000000000000000
+cqhci 45056 1 sdhci_msm, Live 0x0000000000000000
+qcom_ice 28672 4 sdhci_msm,ufs_qcom,ufshcd_crypto_qti,cqhci, Live 0x0000000000000000
+tmecom_intf 28672 2 tz_log_dlkm,qcom_ice, Live 0x0000000000000000
+cpu_hotplug 16384 0 - Live 0x0000000000000000
+clk_rpmh 53248 20 - Live 0x0000000000000000
+clk_dummy 20480 2 debugcc_waipio,gcc_waipio, Live 0x0000000000000000
+clk_qcom 212992 15 sdhci_msm,videocc_waipio,dwc3_msm,msm_kgsl,camera,gpucc_waipio,debugcc_waipio,pci_msm_drv,msm_mmrm,camcc_waipio,ufs_qcom,gcc_waipio,dispcc_waipio,clk_rpmh,clk_dummy, Live 0x0000000000000000
+gdsc_regulator 32768 60 clk_qcom, Live 0x0000000000000000
+debug_regulator 28672 6 qcom_pm8008_regulator,qcom_amoled_regulator,stub_regulator,rpmh_regulator,qti_fixed_regulator,gdsc_regulator, Live 0x0000000000000000
+proxy_consumer 24576 3 rpmh_regulator,qti_fixed_regulator,gdsc_regulator, Live 0x0000000000000000
+cfg80211 1150976 2 qca_cld3_qca6490,mac80211, Live 0x0000000000000000
+rfkill 36864 4 btpower,nfc,bluetooth,cfg80211, Live 0x0000000000000000
+bwmon 57344 0 - Live 0x0000000000000000
+sched_walt 516096 9 rmnet_shs,qcom_lpm,msm_performance,ufs_qcom,thermal_pause,bwmon,[permanent], Live 0x0000000000000000
+socinfo 53248 4 msm_kgsl,camera,icc_rpmh,sched_walt, Live 0x0000000000000000
+qcom_dcvs 69632 3 msm_kgsl,memlat,bwmon, Live 0x0000000000000000
+dcvs_fp 20480 1 qcom_dcvs, Live 0x0000000000000000
+qcom_rpmh 65536 5 msm_drm,rpmh_regulator,icc_bcm_voter,clk_rpmh,dcvs_fp,[permanent], Live 0x0000000000000000
+cmd_db 20480 7 msm_kgsl,cnss2,rpmh_regulator,icc_rpmh,clk_rpmh,dcvs_fp,qcom_rpmh,[permanent], Live 0x0000000000000000
+bcl_pmic5 36864 0 - Live 0x0000000000000000
+qcom_ipc_logging 32768 45 rmnet_ctl,ipanetm,msm_drm,ipam,sdhci_msm,usb_f_qdss,usb_f_gsi,qsee_ipc_irq_bridge,slim_qcom_ngd_ctrl,i3c_master_msm_geni,i2c_msm_geni,dwc3_msm,pmic_pon_log,spcom,snd_usb_audio_qmi,smp2p,gsim,spi_msm_geni,cnss2,mhi_dev_uci,glink_pkt,mhi,nxp_nci,sps_drv,ucsi_qti_glink,glink_probe,pci_msm_drv,msm_gpi,audio_pkt_dlkm,cnss_plat_ipc_qmi_svc,altmode_glink,qti_pmic_glink,bam_dma,qcom_glink_smem,qcom_glink,ufs_qcom,rpmh_regulator,qrtr,qcom_tsens,qcom_pdc,msm_qmp,qcom_aoss,msm_geni_serial,qcom_rpmh,bcl_pmic5, Live 0x0000000000000000
+minidump 45056 9 qcom_logbuf_vendor_hooks,msm_eva,cnss2,dcc_v2,ufs_qcom,qcom_dload_mode,memory_dump_v2,qcom_wdt_core,qcom_ipc_logging, Live 0x0000000000000000
+smem 28672 15 msm_drm,ipam,sysmon_subsystem_stats,smp2p,qcom_stats,rdbg,qcom_glink_spss,adsp_sleepmon,qcom_q6v5,rproc_qcom_common,qcom_smd,qcom_glink_smem,msm_qmp,socinfo,minidump, Live 0x0000000000000000
+qcom_hwspinlock 12288 1 - Live 0x0000000000000000
+debug_symbol 20480 2 qcom_logbuf_vendor_hooks,minidump,[permanent], Live 0x0000000000000000
+arm_smmu 151552 59 - Live 0x0000000000000000
+iommu_logger 16384 1 arm_smmu, Live 0x0000000000000000
+qcom_iommu_util 90112 7 msm_drm,ipam,coresight_tmc,msm_kgsl,camera,cnss2,arm_smmu,[permanent], Live 0x0000000000000000
+qcom_scm 94208 35 msm_drm,ipam,qseecom_dlkm,msm_video,tz_log_dlkm,qrtr_gunyah,hdcp_qseecom_dlkm,msm_eva,msm_kgsl,msm_memshare,msm_sharedmem,phy_msm_snps_eusb2,frpc_adsprpc,qcom_spss,camera,smcinvoke_dlkm,eud,phy_msm_snps_hs,gunyah_loader,governor_msm_adreno_tz,core_hang_detect,coresight_tpdm,audpkt_ion_dlkm,qcom_q6v5_pas,mdt_loader,qcom_dma_heaps,qcom_dload_mode,pinctrl_msm,qcom_pdc,memory_dump_v2,secure_buffer,qcom_wdt_core,qcom_ice,arm_smmu,qcom_iommu_util, Live 0x0000000000000000
+gh_rm_drv 106496 10 msm_drm,qts,qrtr_gunyah,gh_irq_lend,gh_mem_notifier,hvc_gunyah,gunyah_loader,secure_buffer,minidump,qcom_scm, Live 0x0000000000000000
+gh_msgq 28672 2 msm_drm,gh_rm_drv, Live 0x0000000000000000
+gh_dbl 28672 2 qrtr_gunyah,gh_rm_drv, Live 0x0000000000000000
+gh_arm_drv 16384 1 gh_rm_drv, Live 0x0000000000000000

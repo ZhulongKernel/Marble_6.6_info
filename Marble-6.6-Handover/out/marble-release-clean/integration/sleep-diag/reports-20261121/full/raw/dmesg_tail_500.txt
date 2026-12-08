@@ -1,0 +1,500 @@
+[  755.385862] init: Service 'tombstoned' (pid 21000) exited with status 1
+[  755.385915] init: Sending SIGKILL to service 'tombstoned' (pid 21000) process group...
+[  755.386578] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1058/pid_21000
+[  755.538961] Core dump to |/bin/false disabled
+[  755.542230] init: Untracked process (pid: 21026 name: (crash_dump64) ppid: 1 pgrp: 21025 state: Z) received SIGBUS from uid 10127 pid 21026
+[  755.542265] init: Untracked process (pid: 21026 name: (crash_dump64) ppid: 1 pgrp: 21025 state: Z) did not have an associated service entry and will not be reaped
+[  755.562117] init: Untracked process (pid: 21028 name: (.android.camera) ppid: 1 pgrp: 21028 state: Z) exited with status 0
+[  755.562153] init: Untracked process (pid: 21028 name: (.android.camera) ppid: 1 pgrp: 21028 state: Z) did not have an associated service entry and will not be reaped
+[  755.572091] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  755.573404] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  755.973900] init: starting service 'millet_monitor'...
+[  755.978479] init: failed write pid 21030 to memcg
+[  755.978892] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_21030
+[  755.982173] init: ... started service 'millet_monitor' has pid 21030
+[  755.982456] KernelSU: hook_manager: unmark 21030 exec /system_ext/bin/millet_monitor
+[  755.986811] init: starting service 'minetd'...
+[  755.987323] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[  755.990190] init: failed write pid 21031 to memcg
+[  755.990458] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_21031
+[  755.992884] KernelSU: hook_manager: unmark 21031 exec /vendor/bin/minetd
+[  755.992929] init: ... started service 'minetd' has pid 21031
+[  756.007301] millet_monitor: MILLET_USER: epoll monitor init
+[  756.008921] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[  756.008949] millet_monitor: MILLET_USER: shutting down, running=1
+[  756.008970] millet_monitor: MILLET_USER: millet exit
+[  756.011113] init: Service 'millet_monitor' (pid 21030) exited with status 0
+[  756.011149] init: Sending SIGKILL to service 'millet_monitor' (pid 21030) process group...
+[  756.011666] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_21030
+[  756.015022] init: Service 'minetd' (pid 21031) exited with status 255
+[  756.015047] init: Sending SIGKILL to service 'minetd' (pid 21031) process group...
+[  756.015532] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_21031
+[  756.015652] init: process with updatable components 'minetd' exited 4 times in 4 minutes
+[  756.017474] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)
+[  756.017824] init: starting service 'exec 163 (/system/bin/flags_health_check UPDATABLE_CRASHING)'...
+[  756.021531] init: failed write pid 21034 to memcg
+[  756.021790] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1000/pid_21034
+[  756.023874] init: ... started service 'exec 163 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 21034
+[  756.023916] init: SVC_EXEC service 'exec 163 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 21034 (uid 1000 gid 1000+0 context default) started; waiting...
+[  756.024150] KernelSU: hook_manager: unmark 21034 exec /system/bin/flags_health_check
+[  756.054492] init: Service 'exec 163 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21034) exited with status 0 waiting took 0.032000 seconds
+[  756.054532] init: Sending SIGKILL to service 'exec 163 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21034) process group...
+[  756.055250] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_21034
+[  756.700882] BATTERY_CHG: xm_batt_update_work: batt_update_work: batt_temp:28000 blank_state:1
+[  757.499599] binder: release 21059:21063 transaction 413461 out, still active
+[  757.615321] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  757.616038] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  757.621050] KernelSU: handle_setresuid from 0 to 10127
+[  757.651954] type=1400 audit(1795239716.731:4215): avc:  denied  { read } for  comm="binder:2880_E" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[  757.652084] type=1400 audit(1795239716.731:4216): avc:  denied  { read } for  comm="binder:2880_E" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[  757.652397] type=1400 audit(1795239716.731:4217): avc:  denied  { read } for  comm="binder:2880_E" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[  757.652477] type=1400 audit(1795239716.731:4218): avc:  denied  { read } for  comm="binder:2880_E" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[  757.652719] servicemanager: Caller(pid=2880,uid=1000,sid=u:r:system_server:s0) Since 'artd' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[  757.652813] servicemanager: Caller(pid=2880,uid=1000,sid=u:r:system_server:s0) Trying to trace 'artd'.
+[  757.654084] init: starting service 'artd'...
+[  757.657306] init: failed write pid 21094 to memcg
+[  757.657567] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1082/pid_21094
+[  757.660292] init: ... started service 'artd' has pid 21094
+[  757.660338] init: Control message: Processed ctl.interface_start for 'aidl/artd' from pid: 341 (/system/bin/servicemanager)
+[  757.661289] init: Service name: artd
+[  757.661305] init: Service PID: 21094
+[  757.661316] init: Service running: true
+[  757.661326] init: Service enabled: true
+[  757.661339] init: Service interfaces: aidl/artd
+[  757.661350] init: Service classes: core
+[  757.661366] init: Control message: Processed ctl.interface_trace for 'aidl/artd' from pid: 341 (/system/bin/servicemanager)
+[  757.664954] KernelSU: hook_manager: unmark 21094 exec /apex/com.android.art/bin/artd
+[  757.665189] init: Untracked process (pid: 21096 name: (zygiskd64) ppid: 1 pgrp: 0 state: Z) received SIGSEGV from uid 0 pid 21096
+[  757.665207] init: Untracked process (pid: 21096 name: (zygiskd64) ppid: 1 pgrp: 0 state: Z) did not have an associated service entry and will not be reaped
+[  757.707206] type=1400 audit(1795239716.783:4219): avc:  denied  { read } for  comm="artd" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:artd:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[  757.707327] type=1400 audit(1795239716.787:4220): avc:  denied  { read } for  comm="artd" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:artd:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[  757.723068] servicemanager: Notifying artd they do (previously: don't) have clients when service is guaranteed to be in use
+[  757.723377] libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0xb4000074a4c11790) with descriptor: '(not cached)'
+[  757.748779] audit: audit_lost=2991 audit_rate_limit=5 audit_backlog_limit=64
+[  757.748784] audit: rate limit exceeded
+[  758.091103] Core dump to |/bin/false disabled
+[  758.095176] init: Untracked process (pid: 21101 name: (crash_dump64) ppid: 1 pgrp: 21100 state: Z) received SIGBUS from uid 10127 pid 21101
+[  758.095234] init: Untracked process (pid: 21101 name: (crash_dump64) ppid: 1 pgrp: 21100 state: Z) did not have an associated service entry and will not be reaped
+[  758.119053] init: Untracked process (pid: 21103 name: (.android.camera) ppid: 1 pgrp: 21103 state: Z) exited with status 0
+[  758.119089] init: Untracked process (pid: 21103 name: (.android.camera) ppid: 1 pgrp: 21103 state: Z) did not have an associated service entry and will not be reaped
+[  758.128696] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  758.130056] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  758.550184] init: starting service 'tombstoned'...
+[  758.551061] init: Created socket '/dev/socket/tombstoned_crash', mode 666, user 1000, group 1000
+[  758.551573] init: Created socket '/dev/socket/tombstoned_intercept', mode 666, user 1000, group 1000
+[  758.552098] init: Created socket '/dev/socket/tombstoned_java_trace', mode 666, user 1000, group 1000
+[  758.556713] init: failed write pid 21111 to memcg
+[  758.557087] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1058/pid_21111
+[  758.560219] KernelSU: hook_manager: unmark 21111 exec /system/bin/tombstoned
+[  758.560225] init: ... started service 'tombstoned' has pid 21111
+[  758.610961] Core dump to |/bin/false disabled
+[  758.613495] Core dump to |/bin/false disabled
+[  758.613810] init: Untracked process (pid: 21108 name: (crash_dump64) ppid: 1 pgrp: 21106 state: Z) received SIGBUS from uid 1082 pid 21108
+[  758.613836] init: Untracked process (pid: 21108 name: (crash_dump64) ppid: 1 pgrp: 21106 state: Z) did not have an associated service entry and will not be reaped
+[  758.615351] init: Untracked process (pid: 21110 name: (binder:21094_2) ppid: 1 pgrp: 21110 state: Z) exited with status 0
+[  758.615369] init: Untracked process (pid: 21110 name: (binder:21094_2) ppid: 1 pgrp: 21110 state: Z) did not have an associated service entry and will not be reaped
+[  758.617006] binder: release 21094:21098 transaction 413924 in, still active
+[  758.617019] binder: send failed reply for transaction 413924 to 2880:5365
+[  758.617510] init: Service 'artd' (pid 21094) received SIGBUS from uid 1082 pid 21094 oneshot service took 0.960000 seconds in background
+[  758.617539] init: Sending SIGKILL to service 'artd' (pid 21094) process group...
+[  758.617549] servicemanager: A service was removed when there are clients
+[  758.618174] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1082/pid_21094
+[  758.618805] binder: 5365:2880 reply target not found
+[  758.618813] binder: 2880:5365 transaction reply to 0:0 failed 414047/29189/0, code 0 size 4-0 line 3287
+[  758.618824] binder: send failed reply for transaction 413461, target dead
+[  759.644740] binder: release 21066:21076 transaction 413483 out, still active
+[  760.011625] binder: 4718:2880 reply target not found
+[  760.011633] binder: 2880:4718 transaction reply to 0:0 failed 416229/29189/0, code 0 size 4-0 line 3287
+[  760.011638] binder: send failed reply for transaction 413483, target dead
+[  760.175895] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  760.176373] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  760.185164] KernelSU: handle_setresuid from 0 to 10127
+[  760.270798] scsi_io_completion_action: 59 callbacks suppressed
+[  760.270834] sd 0:0:0:0: [sda] tag#8 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  760.270867] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  760.270877] blk_print_req_error: 68 callbacks suppressed
+[  760.270884] I/O error, dev sda, sector 12354368 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  760.310754] sd 0:0:0:0: [sda] tag#6 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  760.310770] sd 0:0:0:0: [sda] tag#6 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  760.310775] I/O error, dev sda, sector 12354368 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  760.350754] sd 0:0:0:0: [sda] tag#10 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  760.350769] sd 0:0:0:0: [sda] tag#10 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  760.350772] I/O error, dev sda, sector 12354368 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  760.507390] init: Service 'tombstoned' (pid 21111) exited with status 1
+[  760.507553] init: Sending SIGKILL to service 'tombstoned' (pid 21111) process group...
+[  760.508925] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1058/pid_21111
+[  760.582929] sd 0:0:0:0: [sda] tag#8 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  760.582972] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x28 28 00 00 41 d1 0b 00 00 01 00
+[  760.582991] I/O error, dev sda, sector 34506840 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  760.584307] I/O error, dev loop39, sector 63384 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  760.622955] sd 0:0:0:0: [sda] tag#10 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  760.622983] sd 0:0:0:0: [sda] tag#10 CDB: opcode=0x28 28 00 00 41 d1 0b 00 00 01 00
+[  760.623001] I/O error, dev sda, sector 34506840 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  760.623137] I/O error, dev loop39, sector 63384 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  760.662910] sd 0:0:0:0: [sda] tag#8 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  760.662942] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x28 28 00 00 41 d1 0b 00 00 01 00
+[  760.662961] I/O error, dev sda, sector 34506840 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  760.664225] I/O error, dev loop39, sector 63384 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  760.664326] Core dump to |/bin/false disabled
+[  760.668052] init: Untracked process (pid: 21149 name: (crash_dump64) ppid: 1 pgrp: 21148 state: Z) received SIGBUS from uid 10127 pid 21149
+[  760.668112] init: Untracked process (pid: 21149 name: (crash_dump64) ppid: 1 pgrp: 21148 state: Z) did not have an associated service entry and will not be reaped
+[  760.697539] init: Untracked process (pid: 21151 name: (.android.camera) ppid: 1 pgrp: 21151 state: Z) exited with status 0
+[  760.697574] init: Untracked process (pid: 21151 name: (.android.camera) ppid: 1 pgrp: 21151 state: Z) did not have an associated service entry and will not be reaped
+[  760.709557] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  760.709905] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  760.983492] init: starting service 'millet_monitor'...
+[  760.993129] init: failed write pid 21153 to memcg
+[  760.993819] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_21153
+[  761.000273] KernelSU: hook_manager: unmark 21153 exec /system_ext/bin/millet_monitor
+[  761.000743] init: ... started service 'millet_monitor' has pid 21153
+[  761.001259] init: starting service 'minetd'...
+[  761.002195] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[  761.006244] init: failed write pid 21154 to memcg
+[  761.006571] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_21154
+[  761.010406] init: ... started service 'minetd' has pid 21154
+[  761.011723] KernelSU: hook_manager: unmark 21154 exec /vendor/bin/minetd
+[  761.033545] millet_monitor: MILLET_USER: epoll monitor init
+[  761.035641] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[  761.035655] millet_monitor: MILLET_USER: shutting down, running=1
+[  761.035663] millet_monitor: MILLET_USER: millet exit
+[  761.036586] init: Service 'millet_monitor' (pid 21153) exited with status 0
+[  761.036659] init: Sending SIGKILL to service 'millet_monitor' (pid 21153) process group...
+[  761.037717] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_21153
+[  761.040785] init: Service 'minetd' (pid 21154) exited with status 255
+[  761.040838] init: Sending SIGKILL to service 'minetd' (pid 21154) process group...
+[  761.041837] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_21154
+[  761.042026] init: process with updatable components 'minetd' exited 4 times in 4 minutes
+[  761.047043] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)
+[  761.047858] init: starting service 'exec 164 (/system/bin/flags_health_check UPDATABLE_CRASHING)'...
+[  761.056089] init: failed write pid 21157 to memcg
+[  761.056701] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1000/pid_21157
+[  761.060292] init: ... started service 'exec 164 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 21157
+[  761.060390] init: SVC_EXEC service 'exec 164 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 21157 (uid 1000 gid 1000+0 context default) started; waiting...
+[  761.062415] KernelSU: hook_manager: unmark 21157 exec /system/bin/flags_health_check
+[  761.105271] init: Service 'exec 164 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21157) exited with status 0 waiting took 0.048000 seconds
+[  761.105345] init: Sending SIGKILL to service 'exec 164 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21157) process group...
+[  761.106537] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_21157
+[  762.767609] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  762.768247] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  762.784372] KernelSU: handle_setresuid from 0 to 10127
+[  762.874877] sd 0:0:0:0: [sda] tag#10 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  762.874895] sd 0:0:0:0: [sda] tag#10 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  762.874901] I/O error, dev sda, sector 12354368 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  762.914760] sd 0:0:0:0: [sda] tag#4 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  762.914776] sd 0:0:0:0: [sda] tag#4 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  762.954758] sd 0:0:0:0: [sda] tag#8 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  762.954769] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  763.170965] sd 0:0:0:0: [sda] tag#10 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  763.171021] sd 0:0:0:0: [sda] tag#10 CDB: opcode=0x28 28 00 00 41 d1 0b 00 00 01 00
+[  763.252223] Core dump to |/bin/false disabled
+[  763.256413] init: Untracked process (pid: 21181 name: (crash_dump64) ppid: 1 pgrp: 21180 state: Z) received SIGBUS from uid 10127 pid 21181
+[  763.256473] init: Untracked process (pid: 21181 name: (crash_dump64) ppid: 1 pgrp: 21180 state: Z) did not have an associated service entry and will not be reaped
+[  763.287501] init: Untracked process (pid: 21183 name: (.android.camera) ppid: 1 pgrp: 21183 state: Z) exited with status 0
+[  763.287534] init: Untracked process (pid: 21183 name: (.android.camera) ppid: 1 pgrp: 21183 state: Z) did not have an associated service entry and will not be reaped
+[  763.296820] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  763.297250] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  763.559087] init: starting service 'tombstoned'...
+[  763.560246] init: Created socket '/dev/socket/tombstoned_crash', mode 666, user 1000, group 1000
+[  763.560765] init: Created socket '/dev/socket/tombstoned_intercept', mode 666, user 1000, group 1000
+[  763.561272] init: Created socket '/dev/socket/tombstoned_java_trace', mode 666, user 1000, group 1000
+[  763.565878] init: failed write pid 21186 to memcg
+[  763.566229] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1058/pid_21186
+[  763.568972] KernelSU: hook_manager: unmark 21186 exec /system/bin/tombstoned
+[  763.569112] init: ... started service 'tombstoned' has pid 21186
+[  765.357213] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  765.357577] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  765.371040] KernelSU: handle_setresuid from 0 to 10127
+[  765.454777] scsi_io_completion_action: 4 callbacks suppressed
+[  765.454799] sd 0:0:0:0: [sda] tag#8 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  765.454818] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  765.454824] blk_print_req_error: 10 callbacks suppressed
+[  765.454829] I/O error, dev sda, sector 12354368 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  765.494757] sd 0:0:0:0: [sda] tag#4 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  765.494773] sd 0:0:0:0: [sda] tag#4 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  765.494776] I/O error, dev sda, sector 12354368 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  765.534780] sd 0:0:0:0: [sda] tag#10 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  765.534800] sd 0:0:0:0: [sda] tag#10 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  765.534808] I/O error, dev sda, sector 12354368 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  765.663202] init: Service 'tombstoned' (pid 21186) exited with status 1
+[  765.663300] init: Sending SIGKILL to service 'tombstoned' (pid 21186) process group...
+[  765.664252] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1058/pid_21186
+[  765.738909] sd 0:0:0:0: [sda] tag#8 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  765.738955] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x28 28 00 00 41 d1 0b 00 00 01 00
+[  765.738974] I/O error, dev sda, sector 34506840 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  765.740443] I/O error, dev loop39, sector 63384 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  765.778886] sd 0:0:0:0: [sda] tag#10 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  765.778918] sd 0:0:0:0: [sda] tag#10 CDB: opcode=0x28 28 00 00 41 d1 0b 00 00 01 00
+[  765.778935] I/O error, dev sda, sector 34506840 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  765.779073] I/O error, dev loop39, sector 63384 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  765.819301] sd 0:0:0:0: [sda] tag#8 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  765.819329] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x28 28 00 00 41 d1 0b 00 00 01 00
+[  765.819344] I/O error, dev sda, sector 34506840 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  765.820226] I/O error, dev loop39, sector 63384 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  765.820864] Core dump to |/bin/false disabled
+[  765.825094] init: Untracked process (pid: 21209 name: (crash_dump64) ppid: 1 pgrp: 21208 state: Z) received SIGBUS from uid 10127 pid 21209
+[  765.825162] init: Untracked process (pid: 21209 name: (crash_dump64) ppid: 1 pgrp: 21208 state: Z) did not have an associated service entry and will not be reaped
+[  765.858574] init: Untracked process (pid: 21211 name: (.android.camera) ppid: 1 pgrp: 21211 state: Z) exited with status 0
+[  765.858601] init: Untracked process (pid: 21211 name: (.android.camera) ppid: 1 pgrp: 21211 state: Z) did not have an associated service entry and will not be reaped
+[  765.871233] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  765.872064] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  765.997742] init: starting service 'millet_monitor'...
+[  766.007510] init: failed write pid 21213 to memcg
+[  766.008184] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_21213
+[  766.014149] KernelSU: hook_manager: unmark 21213 exec /system_ext/bin/millet_monitor
+[  766.014907] init: ... started service 'millet_monitor' has pid 21213
+[  766.015387] init: starting service 'minetd'...
+[  766.016229] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[  766.021023] init: failed write pid 21214 to memcg
+[  766.021409] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_21214
+[  766.025790] init: ... started service 'minetd' has pid 21214
+[  766.026033] KernelSU: hook_manager: unmark 21214 exec /vendor/bin/minetd
+[  766.049892] millet_monitor: MILLET_USER: epoll monitor init
+[  766.051603] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[  766.051634] millet_monitor: MILLET_USER: shutting down, running=1
+[  766.051654] millet_monitor: MILLET_USER: millet exit
+[  766.053248] init: Service 'millet_monitor' (pid 21213) exited with status 0
+[  766.053284] init: Sending SIGKILL to service 'millet_monitor' (pid 21213) process group...
+[  766.053813] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_21213
+[  766.060252] init: Service 'minetd' (pid 21214) exited with status 255
+[  766.060279] init: Sending SIGKILL to service 'minetd' (pid 21214) process group...
+[  766.060829] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_21214
+[  766.060932] init: process with updatable components 'minetd' exited 4 times in 4 minutes
+[  766.062908] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)
+[  766.063365] init: starting service 'exec 165 (/system/bin/flags_health_check UPDATABLE_CRASHING)'...
+[  766.067731] init: failed write pid 21218 to memcg
+[  766.068026] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1000/pid_21218
+[  766.069973] init: ... started service 'exec 165 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 21218
+[  766.070038] init: SVC_EXEC service 'exec 165 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 21218 (uid 1000 gid 1000+0 context default) started; waiting...
+[  766.071246] KernelSU: hook_manager: unmark 21218 exec /system/bin/flags_health_check
+[  766.110969] init: Service 'exec 165 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21218) exited with status 0 waiting took 0.043000 seconds
+[  766.111052] init: Sending SIGKILL to service 'exec 165 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21218) process group...
+[  766.111873] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_21218
+[  767.924967] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  767.925308] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  767.936041] KernelSU: handle_setresuid from 0 to 10127
+[  768.022768] sd 0:0:0:0: [sda] tag#10 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  768.022782] sd 0:0:0:0: [sda] tag#10 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  768.022786] I/O error, dev sda, sector 12354368 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  768.062757] sd 0:0:0:0: [sda] tag#6 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  768.062772] sd 0:0:0:0: [sda] tag#6 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  768.102752] sd 0:0:0:0: [sda] tag#8 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  768.102763] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  768.306904] sd 0:0:0:0: [sda] tag#10 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  768.306957] sd 0:0:0:0: [sda] tag#10 CDB: opcode=0x28 28 00 00 41 d1 0b 00 00 01 00
+[  768.387004] Core dump to |/bin/false disabled
+[  768.390561] init: Untracked process (pid: 21242 name: (crash_dump64) ppid: 1 pgrp: 21240 state: Z) received SIGBUS from uid 10127 pid 21242
+[  768.390619] init: Untracked process (pid: 21242 name: (crash_dump64) ppid: 1 pgrp: 21240 state: Z) did not have an associated service entry and will not be reaped
+[  768.422317] init: Untracked process (pid: 21244 name: (.android.camera) ppid: 1 pgrp: 21244 state: Z) exited with status 0
+[  768.422353] init: Untracked process (pid: 21244 name: (.android.camera) ppid: 1 pgrp: 21244 state: Z) did not have an associated service entry and will not be reaped
+[  768.436783] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  768.438158] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  768.570085] init: starting service 'tombstoned'...
+[  768.572367] init: Created socket '/dev/socket/tombstoned_crash', mode 666, user 1000, group 1000
+[  768.573490] init: Created socket '/dev/socket/tombstoned_intercept', mode 666, user 1000, group 1000
+[  768.574603] init: Created socket '/dev/socket/tombstoned_java_trace', mode 666, user 1000, group 1000
+[  768.584478] init: failed write pid 21246 to memcg
+[  768.585153] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1058/pid_21246
+[  768.591293] KernelSU: hook_manager: unmark 21246 exec /system/bin/tombstoned
+[  768.591361] init: ... started service 'tombstoned' has pid 21246
+[  770.486555] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  770.487004] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  770.497396] KernelSU: handle_setresuid from 0 to 10127
+[  770.578743] scsi_io_completion_action: 2 callbacks suppressed
+[  770.578756] sd 0:0:0:0: [sda] tag#8 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  770.578769] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  770.578772] blk_print_req_error: 8 callbacks suppressed
+[  770.578774] I/O error, dev sda, sector 12354368 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  770.618760] sd 0:0:0:0: [sda] tag#4 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  770.618772] sd 0:0:0:0: [sda] tag#4 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  770.618775] I/O error, dev sda, sector 12354368 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  770.658779] sd 0:0:0:0: [sda] tag#10 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  770.658800] sd 0:0:0:0: [sda] tag#10 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  770.658807] I/O error, dev sda, sector 12354368 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  770.797804] init: Service 'tombstoned' (pid 21246) exited with status 1
+[  770.797884] init: Sending SIGKILL to service 'tombstoned' (pid 21246) process group...
+[  770.798956] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1058/pid_21246
+[  770.875163] sd 0:0:0:0: [sda] tag#8 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  770.875207] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x28 28 00 00 41 d1 0b 00 00 01 00
+[  770.875228] I/O error, dev sda, sector 34506840 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  770.876583] I/O error, dev loop39, sector 63384 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  770.915004] sd 0:0:0:0: [sda] tag#10 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  770.915043] sd 0:0:0:0: [sda] tag#10 CDB: opcode=0x28 28 00 00 41 d1 0b 00 00 01 00
+[  770.915059] I/O error, dev sda, sector 34506840 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  770.915257] I/O error, dev loop39, sector 63384 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  770.955069] sd 0:0:0:0: [sda] tag#8 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  770.955102] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x28 28 00 00 41 d1 0b 00 00 01 00
+[  770.955121] I/O error, dev sda, sector 34506840 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  770.956411] I/O error, dev loop39, sector 63384 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  770.956523] Core dump to |/bin/false disabled
+[  770.959877] init: Untracked process (pid: 21270 name: (crash_dump64) ppid: 1 pgrp: 21269 state: Z) received SIGBUS from uid 10127 pid 21270
+[  770.959931] init: Untracked process (pid: 21270 name: (crash_dump64) ppid: 1 pgrp: 21269 state: Z) did not have an associated service entry and will not be reaped
+[  770.990105] init: Untracked process (pid: 21272 name: (.android.camera) ppid: 1 pgrp: 21272 state: Z) exited with status 0
+[  770.990144] init: Untracked process (pid: 21272 name: (.android.camera) ppid: 1 pgrp: 21272 state: Z) did not have an associated service entry and will not be reaped
+[  771.002583] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  771.003134] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  771.008764] init: starting service 'millet_monitor'...
+[  771.013029] init: failed write pid 21274 to memcg
+[  771.013354] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_21274
+[  771.016202] KernelSU: hook_manager: unmark 21274 exec /system_ext/bin/millet_monitor
+[  771.016315] init: ... started service 'millet_monitor' has pid 21274
+[  771.021757] init: starting service 'minetd'...
+[  771.022346] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[  771.025797] init: failed write pid 21275 to memcg
+[  771.026104] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_21275
+[  771.029083] KernelSU: hook_manager: unmark 21275 exec /vendor/bin/minetd
+[  771.029443] init: ... started service 'minetd' has pid 21275
+[  771.045929] millet_monitor: MILLET_USER: epoll monitor init
+[  771.047755] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[  771.047781] millet_monitor: MILLET_USER: shutting down, running=1
+[  771.047799] millet_monitor: MILLET_USER: millet exit
+[  771.049600] init: Service 'millet_monitor' (pid 21274) exited with status 0
+[  771.049636] init: Sending SIGKILL to service 'millet_monitor' (pid 21274) process group...
+[  771.050185] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_21274
+[  771.054813] init: Service 'minetd' (pid 21275) exited with status 255
+[  771.054837] init: Sending SIGKILL to service 'minetd' (pid 21275) process group...
+[  771.055291] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_21275
+[  771.055380] init: process with updatable components 'minetd' exited 4 times in 4 minutes
+[  771.057211] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)
+[  771.057572] init: starting service 'exec 166 (/system/bin/flags_health_check UPDATABLE_CRASHING)'...
+[  771.061868] init: failed write pid 21278 to memcg
+[  771.062129] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1000/pid_21278
+[  771.063919] init: ... started service 'exec 166 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 21278
+[  771.063982] init: SVC_EXEC service 'exec 166 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 21278 (uid 1000 gid 1000+0 context default) started; waiting...
+[  771.065346] KernelSU: hook_manager: unmark 21278 exec /system/bin/flags_health_check
+[  771.101198] init: Service 'exec 166 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21278) exited with status 0 waiting took 0.039000 seconds
+[  771.101238] init: Sending SIGKILL to service 'exec 166 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21278) process group...
+[  771.101904] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_21278
+[  773.053134] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  773.053521] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  773.064879] KernelSU: handle_setresuid from 0 to 10127
+[  773.150765] sd 0:0:0:0: [sda] tag#10 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  773.150783] sd 0:0:0:0: [sda] tag#10 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  773.150787] I/O error, dev sda, sector 12354368 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  773.190751] sd 0:0:0:0: [sda] tag#8 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  773.190763] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  773.230749] sd 0:0:0:0: [sda] tag#10 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  773.230762] sd 0:0:0:0: [sda] tag#10 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  773.442911] sd 0:0:0:0: [sda] tag#8 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  773.442963] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x28 28 00 00 41 d1 0b 00 00 01 00
+[  773.523014] Core dump to |/bin/false disabled
+[  773.526419] init: Untracked process (pid: 21301 name: (crash_dump64) ppid: 1 pgrp: 21300 state: Z) received SIGBUS from uid 10127 pid 21301
+[  773.526457] init: Untracked process (pid: 21301 name: (crash_dump64) ppid: 1 pgrp: 21300 state: Z) did not have an associated service entry and will not be reaped
+[  773.556894] init: Untracked process (pid: 21303 name: (.android.camera) ppid: 1 pgrp: 21303 state: Z) exited with status 0
+[  773.556935] init: Untracked process (pid: 21303 name: (.android.camera) ppid: 1 pgrp: 21303 state: Z) did not have an associated service entry and will not be reaped
+[  773.571761] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  773.572136] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  773.585611] init: starting service 'tombstoned'...
+[  773.587124] init: Created socket '/dev/socket/tombstoned_crash', mode 666, user 1000, group 1000
+[  773.587882] init: Created socket '/dev/socket/tombstoned_intercept', mode 666, user 1000, group 1000
+[  773.588596] init: Created socket '/dev/socket/tombstoned_java_trace', mode 666, user 1000, group 1000
+[  773.594145] init: failed write pid 21305 to memcg
+[  773.594549] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1058/pid_21305
+[  773.598641] KernelSU: hook_manager: unmark 21305 exec /system/bin/tombstoned
+[  773.599015] init: ... started service 'tombstoned' has pid 21305
+[  774.879482] charge_logger: Write error: I/O error
+[  774.879569] charge_logger: Write error: -1[I/O error]
+[  774.884259] healthd: battery l=86 v=4339 t=28.0 h=2 st=2 c=-1084000 chg=a
+[  774.884300] healthd: battery l=86 v=4339 t=28.0 h=2 st=2 c=-1084000 chg=a
+[  774.904141] healthd: battery l=86 v=4339 t=28.0 h=2 st=2 c=-1084000 chg=a
+[  775.321914] type=1400 audit(1795239734.399:4241): avc:  denied  { read } for  comm="binder:2880_A" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[  775.369654] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  775.370017] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  775.379457] KernelSU: handle_setresuid from 0 to 10172
+[  775.602822] scsi_io_completion_action: 5 callbacks suppressed
+[  775.602847] sd 0:0:0:0: [sda] tag#4 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  775.602869] sd 0:0:0:0: [sda] tag#4 CDB: opcode=0x28 28 00 00 66 e4 5e 00 00 01 00
+[  775.602877] blk_print_req_error: 11 callbacks suppressed
+[  775.602882] I/O error, dev sda, sector 53945072 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  775.609998] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  775.610387] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  775.617435] KernelSU: handle_setresuid from 0 to 10127
+[  775.642865] sd 0:0:0:0: [sda] tag#8 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  775.642887] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x28 28 00 00 66 e4 5e 00 00 01 00
+[  775.642895] I/O error, dev sda, sector 53945072 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  775.686919] sd 0:0:0:0: [sda] tag#5 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  775.686952] sd 0:0:0:0: [sda] tag#5 CDB: opcode=0x28 28 00 00 66 e4 5f 00 00 01 00
+[  775.686961] I/O error, dev sda, sector 53945080 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  775.698799] sd 0:0:0:0: [sda] tag#11 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  775.698805] sd 0:0:0:0: [sda] tag#11 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  775.698808] I/O error, dev sda, sector 12354368 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  775.726835] sd 0:0:0:0: [sda] tag#9 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  775.726882] sd 0:0:0:0: [sda] tag#9 CDB: opcode=0x28 28 00 00 66 e4 5f 00 00 01 00
+[  775.726889] I/O error, dev sda, sector 53945080 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  775.730812] sd 0:0:0:0: [sda] tag#30 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  775.730816] sd 0:0:0:0: [sda] tag#30 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  775.730818] I/O error, dev sda, sector 12354368 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  775.762853] sd 0:0:0:0: [sda] tag#28 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  775.762867] sd 0:0:0:0: [sda] tag#28 CDB: opcode=0x28 28 00 00 66 e4 63 00 00 01 00
+[  775.762875] I/O error, dev sda, sector 53945112 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  775.762977] sd 0:0:0:0: [sda] tag#30 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  775.762980] sd 0:0:0:0: [sda] tag#30 CDB: opcode=0x28 28 00 00 17 90 68 00 00 01 00
+[  775.762982] I/O error, dev sda, sector 12354368 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  775.814881] sd 0:0:0:0: [sda] tag#8 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  775.814908] sd 0:0:0:0: [sda] tag#8 CDB: opcode=0x28 28 00 00 66 e4 63 00 00 01 00
+[  775.814916] I/O error, dev sda, sector 53945112 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  775.855051] sd 0:0:0:0: [sda] tag#4 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[  775.855104] sd 0:0:0:0: [sda] tag#4 CDB: opcode=0x28 28 00 00 66 e4 93 00 00 01 00
+[  775.855130] I/O error, dev sda, sector 53945496 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[  775.872346] init: Service 'tombstoned' (pid 21305) exited with status 1
+[  775.872400] init: Sending SIGKILL to service 'tombstoned' (pid 21305) process group...
+[  775.873107] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1058/pid_21305
+[  776.015072] init: starting service 'millet_monitor'...
+[  776.019689] init: failed write pid 21354 to memcg
+[  776.020054] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_21354
+[  776.023184] Core dump to |/bin/false disabled
+[  776.023498] KernelSU: hook_manager: unmark 21354 exec /system_ext/bin/millet_monitor
+[  776.023735] init: ... started service 'millet_monitor' has pid 21354
+[  776.025209] init: Untracked process (pid: 21351 name: (crash_dump64) ppid: 1 pgrp: 21350 state: Z) received SIGBUS from uid 10127 pid 21351
+[  776.025235] init: Untracked process (pid: 21351 name: (crash_dump64) ppid: 1 pgrp: 21350 state: Z) did not have an associated service entry and will not be reaped
+[  776.027423] init: starting service 'minetd'...
+[  776.027921] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[  776.032878] init: failed write pid 21355 to memcg
+[  776.033204] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_21355
+[  776.036172] init: ... started service 'minetd' has pid 21355
+[  776.037560] KernelSU: hook_manager: unmark 21355 exec /vendor/bin/minetd
+[  776.046271] init: Untracked process (pid: 21353 name: (.android.camera) ppid: 1 pgrp: 21353 state: Z) exited with status 0
+[  776.046308] init: Untracked process (pid: 21353 name: (.android.camera) ppid: 1 pgrp: 21353 state: Z) did not have an associated service entry and will not be reaped
+[  776.048165] millet_monitor: MILLET_USER: epoll monitor init
+[  776.049290] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[  776.049309] millet_monitor: MILLET_USER: shutting down, running=1
+[  776.049323] millet_monitor: MILLET_USER: millet exit
+[  776.051175] init: Service 'millet_monitor' (pid 21354) exited with status 0
+[  776.051189] init: Sending SIGKILL to service 'millet_monitor' (pid 21354) process group...
+[  776.051462] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_21354
+[  776.056924] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  776.057261] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  776.066840] init: Service 'minetd' (pid 21355) exited with status 255
+[  776.066876] init: Sending SIGKILL to service 'minetd' (pid 21355) process group...
+[  776.067444] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_21355
+[  776.067552] init: process with updatable components 'minetd' exited 4 times in 4 minutes
+[  776.070541] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)
+[  776.071056] init: starting service 'exec 167 (/system/bin/flags_health_check UPDATABLE_CRASHING)'...
+[  776.075453] init: failed write pid 21359 to memcg
+[  776.075724] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1000/pid_21359
+[  776.077700] init: ... started service 'exec 167 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 21359
+[  776.077756] init: SVC_EXEC service 'exec 167 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 21359 (uid 1000 gid 1000+0 context default) started; waiting...
+[  776.079153] KernelSU: hook_manager: unmark 21359 exec /system/bin/flags_health_check
+[  776.111280] init: Service 'exec 167 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21359) exited with status 0 waiting took 0.035000 seconds
+[  776.111323] init: Sending SIGKILL to service 'exec 167 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21359) process group...
+[  776.111976] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_21359
+[  777.081736] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  777.082100] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  777.183034] BATTERY_CHG: xm_batt_update_work: batt_update_work: batt_temp:28000 blank_state:1
+[  778.103604] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  778.103978] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  778.111067] KernelSU: handle_setresuid from 0 to 10127
+[  778.567439] Core dump to |/bin/false disabled
+[  778.571619] init: Untracked process (pid: 21398 name: (crash_dump64) ppid: 1 pgrp: 21397 state: Z) received SIGBUS from uid 10127 pid 21398
+[  778.571660] init: Untracked process (pid: 21398 name: (crash_dump64) ppid: 1 pgrp: 21397 state: Z) did not have an associated service entry and will not be reaped
+[  778.595611] init: Untracked process (pid: 21400 name: (.android.camera) ppid: 1 pgrp: 21400 state: Z) exited with status 0
+[  778.595641] init: Untracked process (pid: 21400 name: (.android.camera) ppid: 1 pgrp: 21400 state: Z) did not have an associated service entry and will not be reaped
+[  778.596700] init: starting service 'tombstoned'...
+[  778.597481] init: Created socket '/dev/socket/tombstoned_crash', mode 666, user 1000, group 1000
+[  778.598234] init: Created socket '/dev/socket/tombstoned_intercept', mode 666, user 1000, group 1000
+[  778.598588] init: Created socket '/dev/socket/tombstoned_java_trace', mode 666, user 1000, group 1000
+[  778.603375] init: failed write pid 21406 to memcg
+[  778.603668] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1058/pid_21406
+[  778.606352] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  778.607017] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[  778.608037] init: ... started service 'tombstoned' has pid 21406
+[  778.609471] KernelSU: hook_manager: unmark 21406 exec /system/bin/tombstoned

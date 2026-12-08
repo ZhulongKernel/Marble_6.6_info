@@ -1,0 +1,20 @@
+{
+  "status": "independent_existing_harness_replay",
+  "exit_code": 0,
+  "inputs_sha256": {
+    "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/consumerir.qcom.lirc-candidate.so": "21fbb7191c571f110ae919d39cd3a5d77b8fc0495c265d4ae00ec5c38566f596",
+    "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/ir_android_harness": "292fc2f7fa17317edac18604cd7ac4c15adc9fe4aee555e6e14eb6b135692677",
+    "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/consumerir_lirc.c": "3d51403203c020cc44b8634cf6f9335703320a188f45b0e46c38802908071417",
+    "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/ir_hal_abi.h": "e6bd97fdbb85c9f66ecad98cb0bb2f59a00b77e70b7379d5146b5c2a8d4c240f",
+    "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/ir_android_harness.c": "f4dbbd81e5431398f92657b929b896b5a8a0867f7fe84117915b40cf23dc12a5",
+    "/var/tmp/marble-ir-independent/rootfs/vendor/lib64/consumerir.qcom.so": "21fbb7191c571f110ae919d39cd3a5d77b8fc0495c265d4ae00ec5c38566f596",
+    "/var/tmp/marble-ir-independent/rootfs/apex/com.android.runtime/bin/linker64": "b7d436c5196c1e79b78e8d09f1eccaab364e0d6b057b8e1af2ec6c3ff0a9d745",
+    "/var/tmp/marble-ir-independent/rootfs/linkerconfig/ld.config.txt": "f5a0b287756a220d64bfbb34c8edc1f04c19da413432db1ab2b15686d094016a"
+  },
+  "output": "odd pattern / real HAL ABI / native LIRC sequence PASS\neven pattern / tail timing / invalid input / target kernel limits PASS\ndevice errors / missing capabilities / short-write fails closed PASS\nIR_ANDROID_EXACT_CANDIDATE_BOUNDARY_TESTS_PASS\n",
+  "device_or_image_writes": false,
+  "limits": [
+    "ioctl/write/open/close/sleep boundaries are mocked",
+    "No actual IR waveform, enforcing SELinux or entire HIDL service execution"
+  ]
+}

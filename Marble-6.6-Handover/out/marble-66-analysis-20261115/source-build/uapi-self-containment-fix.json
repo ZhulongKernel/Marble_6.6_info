@@ -1,0 +1,19 @@
+{
+  "status": "ACTUAL_MAIN_BUILD_PASSED",
+  "changes": [
+    {
+      "path": "include/uapi/media/ispv3_defs.h",
+      "before_sha256": "0401093779c1a1919ee32663005ef3ed89237fd5d504702ac64cb1e817a30316",
+      "after_sha256": "5d905bb6e2fe4318f1fe04902d8d60ebca1b3df93a095920c5d17adf509da4cc"
+    },
+    {
+      "path": "usr/include/Makefile",
+      "before_sha256": "1082b92576afae74d8c378cfab215bc3b6bdb3211b58f0092ca3a9b556b2eefd",
+      "after_sha256": "331312745acbb8fe0bae096fb55e1f2de585cdcb7d33005a9a3f5f02c6b47bce"
+    }
+  ],
+  "basis": "Same-width ISPV3 __u32/__s32/__u64; userspace time.h; retain its C90 header test with POSIX199309 feature macro. Broad videodev2 change was reverted.",
+  "aarch64_layout_report": "uapi-layout-verification.json",
+  "layout_values_identical": 37,
+  "security_config_unchanged": true
+}

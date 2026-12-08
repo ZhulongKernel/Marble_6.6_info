@@ -1,0 +1,40 @@
+{
+  "libSnpeHtpV68Stub.so": {
+    "sha256": "cc45768c13725a0f8dcdbc20587b2eeb7ede6c28bd11ac73ff098b8e14d0366f",
+    "relocations": [
+      "000000000006bea8  0000006000000401 R_AARCH64_GLOB_DAT     0000000000000000 remote_handle_control + 0",
+      "000000000006bfd0  0000024e00000401 R_AARCH64_GLOB_DAT     0000000000000000 remote_session_control + 0",
+      "000000000006b970  0000006000000402 R_AARCH64_JUMP_SLOT    0000000000000000 remote_handle_control + 0",
+      "000000000006bdb8  0000024e00000402 R_AARCH64_JUMP_SLOT    0000000000000000 remote_session_control + 0"
+    ],
+    "anchor": [
+      "   676: 00000000000176f8   128 FUNC    GLOBAL DEFAULT   10 stubLoadMemAllocFuncs"
+    ],
+    "needed": [
+      "libcdsprpc.so",
+      "liblog.so",
+      "libdl.so",
+      "libm.so",
+      "libc.so"
+    ]
+  },
+  "libSnpeHtpV69Stub.so": {
+    "sha256": "e12616d1e6cceb62928f88d56666824b5107faae6b342348e15e3a7727cc89c7",
+    "relocations": [
+      "000000000006bea8  0000006000000401 R_AARCH64_GLOB_DAT     0000000000000000 remote_handle_control + 0",
+      "000000000006bfd0  0000024e00000401 R_AARCH64_GLOB_DAT     0000000000000000 remote_session_control + 0",
+      "000000000006b970  0000006000000402 R_AARCH64_JUMP_SLOT    0000000000000000 remote_handle_control + 0",
+      "000000000006bdb8  0000024e00000402 R_AARCH64_JUMP_SLOT    0000000000000000 remote_session_control + 0"
+    ],
+    "anchor": [
+      "   676: 00000000000176f8   128 FUNC    GLOBAL DEFAULT   10 stubLoadMemAllocFuncs"
+    ],
+    "needed": [
+      "libcdsprpc.so",
+      "liblog.so",
+      "libdl.so",
+      "libm.so",
+      "libc.so"
+    ]
+  }
+}

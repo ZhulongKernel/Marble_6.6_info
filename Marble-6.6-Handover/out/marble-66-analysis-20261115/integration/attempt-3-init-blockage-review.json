@@ -1,0 +1,237 @@
+{
+  "status": "SECOND_STAGE_INIT_BLOCKED_ON_MODULE_READINESS_AFTER_STRICT_PRELOAD_EXIT1",
+  "utc": "2026-11-15T14:05:28.673365+00:00",
+  "scope": "Offline local log/image metadata analysis only; no phone access, image changes or new test.",
+  "source": {
+    "raw": "device-test\\attempt-3\\minidump-capture\\20261115T135245Z\\md_kmsg.bin",
+    "raw_bytes": 555212,
+    "raw_sha256": "a20d362fcc242b359b4903ea92a62c5dd2a7b68273a97a907bff043569527997",
+    "text": "device-test\\attempt-3\\minidump-capture\\20261115T135245Z\\kernel-log.txt",
+    "text_bytes": 561690,
+    "text_sha256": "e3bc424053e87da3c97456902cc12d3b37bbb9b8f949e846a391a7b7af30b07a"
+  },
+  "confirmed_progress": {
+    "recovery_a_in_wait_list_line": 4706,
+    "avb_handle_success_line": 4926,
+    "system_erofs_mount_success_line": 4937,
+    "switch_root_line": 4938,
+    "vendor_dlkm_erofs_mount_success_line": 4966,
+    "selinux_policy_loaded_line": 4988,
+    "second_stage_init_line": 5026,
+    "second_stage_time_seconds": 1.613073,
+    "no_kernel_panic_marker": true,
+    "last_kernel_time_seconds": 97.83193
+  },
+  "blocking_chain": {
+    "generic_preload": "/vendor/bin/modprobe -b -s -d /vendor_dlkm/lib/modules --all=/vendor_dlkm/lib/modules/modules.load.gki",
+    "new_wrapper_rule": "If generic preload result !=0, exit1 before original vendor loader and its ready setter.",
+    "blocklisted_load_failures": [
+      {
+        "line": 5727,
+        "text": "[    1.983497][  T287] modprobe: Failed to load module kheaders: No such file or directory"
+      },
+      {
+        "line": 5929,
+        "text": "[    2.038862][  T287] modprobe: Failed to load module ptp_kvm: File exists"
+      },
+      {
+        "line": 5980,
+        "text": "[    2.052032][  T287] modprobe: Failed to load module vmw_vsock_virtio_transport: File exists"
+      },
+      {
+        "line": 5989,
+        "text": "[    2.053248][  T287] modprobe: Failed to load module can-raw: File exists"
+      },
+      {
+        "line": 5992,
+        "text": "[    2.053330][  T287] modprobe: Failed to load module can-bcm: File exists"
+      },
+      {
+        "line": 5995,
+        "text": "[    2.053413][  T287] modprobe: Failed to load module can-gw: File exists"
+      }
+    ],
+    "vendor_modprobe_started_pid": 284,
+    "vendor_modprobe_exited_line": 6106,
+    "vendor_modprobe_exit_status": 1,
+    "vendor_modprobe_exit_seconds": 2.084758,
+    "last_action_line": 6172,
+    "last_action_source": "/vendor/etc/init/hw/init.qti.kernel.rc:49",
+    "first_command_in_action": "wait_for_prop vendor.all.modules.ready 1",
+    "first_command_source_line": 50,
+    "readiness_setter": "Original vendor_modprobe.sh line41; executes only after vendor module-load phase and wait.",
+    "conclusion": "Strict generic preload receives expected declared-blocklist failures, exits service before original vendor phase/readiness setter; subsequent init action queue waits for readiness. This is the best supported concrete blocker, not a PID1 crash or whole-kernel deadlock.",
+    "confidence_boundary": "No direct property-memory snapshot captured during failed boot; wait diagnosis is supported by exact rc/source control flow, service exit1, failed-module list and lack of later actions."
+  },
+  "generic_status": {
+    "gki_count": 79,
+    "blocklisted_count": 6,
+    "blocklisted_normalized_names": [
+      "can_bcm",
+      "can_gw",
+      "can_raw",
+      "kheaders",
+      "ptp_kvm",
+      "vmw_vsock_virtio_transport"
+    ],
+    "remaining_count": 73,
+    "remaining_successful_modprobe_loaded_count": 71,
+    "already_first_stage_loaded_names": [
+      "libarc4",
+      "rfkill"
+    ],
+    "all_remaining_have_current_log_success_evidence": true,
+    "additional_module_load_error_classes_found": [],
+    "zram_preserved_and_loaded_line": 5761
+  },
+  "not_the_blocker": [
+    {
+      "item": "UFS diagnostic exec pid306 exited127",
+      "evidence_lines": [
+        6160,
+        6164,
+        6167
+      ],
+      "reason": "It exited within5ms and later init action ran. Distinct from old PID1 exit127/panic."
+    },
+    {
+      "item": "hwinfo",
+      "evidence_lines": [
+        6488,
+        6489
+      ],
+      "reason": "Background oneshot exited0 at68s; not SVC_EXEC wait and not last action gate."
+    },
+    {
+      "item": "Coldboot",
+      "evidence_lines": [
+        6109,
+        6110
+      ],
+      "reason": "ro.cold_boot_done wait completed and ueventd coldboot finished."
+    },
+    {
+      "item": "Standalone /system AVB warning and ext4 fallback",
+      "evidence_lines": [
+        4926,
+        4927,
+        4928,
+        4929,
+        4934,
+        4937,
+        4938
+      ],
+      "reason": "Root AVB handle succeeded, verity table built, erofs mount succeeded and root switched. Warnings did not stop this boot."
+    },
+    {
+      "item": "Late UFS BER message",
+      "evidence_line": 6491,
+      "reason": "Not a captured UFS I/O fatal or panic; kernel continued to97.8s."
+    }
+  ],
+  "selinux": {
+    "mode": "Keep Enforcing; logs show permissive=0.",
+    "new_avc_count": 27,
+    "baseline_avc_count": 15,
+    "shared_pattern_count": 3,
+    "patterns": [
+      {
+        "permission": "find",
+        "comm": "",
+        "scontext": "u:r:lmkd:s0",
+        "tcontext": "u:object_r:default_android_service:s0",
+        "class": "service_manager",
+        "new_count": 17,
+        "baseline_count": 0
+      },
+      {
+        "permission": "set",
+        "comm": "",
+        "scontext": "u:r:vendor_init:s0",
+        "tcontext": "u:object_r:default_prop:s0",
+        "class": "property_service",
+        "new_count": 5,
+        "baseline_count": 5
+      },
+      {
+        "permission": "getattr",
+        "comm": "init",
+        "scontext": "u:r:vendor_init:s0",
+        "tcontext": "u:object_r:cgroup:s0",
+        "class": "file",
+        "new_count": 2,
+        "baseline_count": 0
+      },
+      {
+        "permission": "set",
+        "comm": "",
+        "scontext": "u:r:vendor_init:s0",
+        "tcontext": "u:object_r:build_prop:s0",
+        "class": "property_service",
+        "new_count": 1,
+        "baseline_count": 1
+      },
+      {
+        "permission": "set",
+        "comm": "",
+        "scontext": "u:r:vendor_init:s0",
+        "tcontext": "u:object_r:audio_prop:s0",
+        "class": "property_service",
+        "new_count": 1,
+        "baseline_count": 1
+      },
+      {
+        "permission": "read",
+        "comm": "lmkd",
+        "scontext": "u:r:lmkd:s0",
+        "tcontext": "u:object_r:vendor_camera_prop:s0",
+        "class": "file",
+        "new_count": 1,
+        "baseline_count": 0
+      }
+    ],
+    "normal_comparison": "Default_prop/build_prop/audio_prop set-denial patterns appear in completed normal5.10 boot. Two missing-linkerconfig warnings and schedtune-controller warning also occur in normal baseline.",
+    "remaining_concerns": "New lmkd perf-service find and camera-property read denials, vendor_init cgroup getattr denials and repeated cgroup command failures remain compatibility issues to assess after readiness gate. They are not proven cause of service exit1 or this property wait.",
+    "ready_property_policy": "stock vendor_property_contexts184 maps ready to vendor_modprobe_prop; vendor_sepolicy.cil6812 explicitly allows vendor_modprobe property_service set. No captured ready-property denial."
+  },
+  "recommended_minimal_correction": {
+    "name": "filter_declared_blocklisted_gki",
+    "only_content_change": "vendor_dlkm/lib/modules/modules.load.gki, remove existing blocklisted six after hyphen/underscore normalization while retaining order.",
+    "before_count": 79,
+    "after_count": 73,
+    "preserve": [
+      "all441 .ko files",
+      "modules.blocklist",
+      "strict preload failure handling",
+      "vendor_modprobe.sh",
+      "vendor load list/dependencies/softdeps",
+      "fstab and Data encryption policy",
+      "AVB verification/rollback",
+      "SELinux Enforcing"
+    ],
+    "dependency_gate": "integration/module-loader-v7-audit/review.json",
+    "hard_closure_pass": true,
+    "do_not_use": [
+      "||true",
+      "force vendor.all.modules.ready=1",
+      "remove blacklist or disable SELinux"
+    ]
+  },
+  "dependency_audit": {
+    "module_files": 441,
+    "elf_modinfo_depends_checked": 441,
+    "vendor_entries_after_blocklist": 243,
+    "vendor_hard_closure_files": 287,
+    "filtered_gki_hard_closure_files": 73,
+    "missing_hard_dependencies": [],
+    "hard_dependencies_blocklisted": [],
+    "first_vendor_module": "adsp_loader_dlkm",
+    "first_vendor_hard_closure_count": 21,
+    "preexisting_soft_dependency_gaps": [
+      "subsys_pil_tz",
+      "qcom_arm_smmu_mod"
+    ],
+    "soft_gap_boundary": "Do not call all softdeps/hardware ready. These existing donor names are outside current observed failed preload and unchanged by minimal fix."
+  },
+  "data_boundary": "No successful post-fs/Data mount/CE decryption or Android boot complete is proven for candidate. Parent reports restored original OS boot1/CEtrue and seven restored partition hashes match; recovery success is not candidate Data success."
+}

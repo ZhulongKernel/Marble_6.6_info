@@ -1,0 +1,51 @@
+cameraserver=17474
+enumerated camera=0 facing=0 requested_usable=0
+enumerated camera=1 facing=1 requested_usable=1
+submitted camera=1 dimensions=640x480 format=35 usage=3 sequence=0
+thread_stack_time=18:33:13.518405165
+"HwBinder:17474_" sysTid=17521
+    #00 pc 00000000000c428c  /apex/com.android.runtime/lib64/bionic/libc.so (__ioctl+12) (BuildId: 8db058ad276c2076beda792e0a15f378)
+    #01 pc 000000000006adfc  /apex/com.android.runtime/lib64/bionic/libc.so (ioctl+156) (BuildId: 8db058ad276c2076beda792e0a15f378)
+    #02 pc 000000000004cec0  /system/lib64/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+244) (BuildId: 8b89efe4f74b2adaa7d50b7f4541bfc6)
+    #03 pc 000000000004e23c  /system/lib64/libbinder.so (android::IPCThreadState::waitForResponse(android::Parcel*, int*)+136) (BuildId: 8b89efe4f74b2adaa7d50b7f4541bfc6)
+    #04 pc 000000000004df48  /system/lib64/libbinder.so (android::IPCThreadState::transact(int, unsigned int, android::Parcel const&, android::Parcel*, unsigned int)+188) (BuildId: 8b89efe4f74b2adaa7d50b7f4541bfc6)
+    #05 pc 0000000000063074  /system/lib64/libbinder.so (android::BpBinder::transact(unsigned int, android::Parcel const&, android::Parcel*, unsigned int)+220) (BuildId: 8b89efe4f74b2adaa7d50b7f4541bfc6)
+    #06 pc 00000000000f4984  /system/lib64/libgui.so (android::BpGraphicBufferProducer::dequeueBuffer(int*, android::sp<android::Fence>*, unsigned int, unsigned int, int, unsigned long, unsigned long*, android::FrameEventHistoryDelta*)+260) (BuildId: 61a46dc62a8b7d4143c736bbf2140ead)
+    #07 pc 000000000011dbdc  /system/lib64/libgui.so (android::Surface::dequeueBuffer(ANativeWindowBuffer**, int*)+472) (BuildId: 61a46dc62a8b7d4143c736bbf2140ead)
+    #08 pc 000000000020af74  /system/bin/cameraserver (android::camera3::Camera3OutputStream::getBufferLockedCommon(ANativeWindowBuffer**, int*)+1164) (BuildId: 27da03e716040af4925a6224b683fb82)
+    #09 pc 00000000002063a0  /system/bin/cameraserver (android::camera3::Camera3OutputStream::getBufferLocked(android::camera3::camera_stream_buffer*, std::__1::vector<unsigned long, std::__1::allocator<unsigned long>> const&)+132) (BuildId: 27da03e716040af4925a6224b683fb82)
+    #10 pc 00000000001fe758  /system/bin/cameraserver (android::camera3::Camera3Stream::getBuffer(android::camera3::camera_stream_buffer*, long, std::__1::vector<unsigned long, std::__1::allocator<unsigned long>> const&)+1000) (BuildId: 27da03e716040af4925a6224b683fb82)
+    #11 pc 000000000025af14  /system/bin/cameraserver (android::camera3::requestStreamBuffers(android::camera3::RequestBufferStates&, std::__1::vector<aidl::android::hardware::camera::device::BufferRequest, std::__1::allocator<aidl::android::hardware::camera::device::BufferRequest>> const&, std::__1::vector<aidl::android::hardware::camera::device::StreamBufferRet, std::__1::allocator<aidl::android::hardware::camera::device::StreamBufferRet>>*, aidl::android::hardware::camera::device::BufferRequestStatus*)+3012) (BuildId: 27da03e716040af4925a6224b683fb82)
+    #12 pc 0000000000248070  /system/bin/cameraserver (android::camera3::requestStreamBuffers(android::camera3::RequestBufferStates&, android::hardware::hidl_vec<android::hardware::camera::device::V3_5::BufferRequest> const&, std::__1::function<void (android::hardware::camera::device::V3_5::BufferRequestStatus, android::hardware::hidl_vec<android::hardware::camera::device::V3_5::StreamBufferRet> const&)>)+180) (BuildId: 27da03e716040af4925a6224b683fb82)
+    #13 pc 0000000000239bfc  /system/bin/cameraserver (virtual thunk to android::HidlCamera3Device::requestStreamBuffers(android::hardware::hidl_vec<android::hardware::camera::device::V3_5::BufferRequest> const&, std::__1::function<void (android::hardware::camera::device::V3_5::BufferRequestStatus, android::hardware::hidl_vec<android::hardware::camera::device::V3_5::StreamBufferRet> const&)>)+208) (BuildId: 27da03e716040af4925a6224b683fb82)
+    #14 pc 000000000002f6b4  /system/lib64/android.hardware.camera.device@3.5.so (android::hardware::camera::device::V3_5::BnHwCameraDeviceCallback::_hidl_requestStreamBuffers(android::hidl::base::V1_0::BnHwBase*, android::hardware::Parcel const&, android::hardware::Parcel*, std::__1::function<void (android::hardware::Parcel&)>) (.cfi)+448) (BuildId: f605140cb68b7296d6c6c4b2c5d6e567)
+    #15 pc 000000000002effc  /system/lib64/android.hardware.camera.device@3.5.so (android::hardware::camera::device::V3_5::BnHwCameraDeviceCallback::onTransact(unsigned int, android::hardware::Parcel const&, android::hardware::Parcel*, unsigned int, std::__1::function<void (android::hardware::Parcel&)>)+576) (BuildId: f605140cb68b7296d6c6c4b2c5d6e567)
+    #16 pc 000000000007ff1c  /system/lib64/libhidlbase.so (android::hardware::BHwBinder::transact(unsigned int, android::hardware::Parcel const&, android::hardware::Parcel*, unsigned int, std::__1::function<void (android::hardware::Parcel&)>)+164) (BuildId: 5025600c37fb573cc17071eda70de5b0)
+    #17 pc 000000000008401c  /system/lib64/libhidlbase.so (android::hardware::IPCThreadState::executeCommand(int)+1132) (BuildId: 5025600c37fb573cc17071eda70de5b0)
+    #18 pc 0000000000083a64  /system/lib64/libhidlbase.so (android::hardware::IPCThreadState::getAndExecuteCommand()+184) (BuildId: 5025600c37fb573cc17071eda70de5b0)
+    #19 pc 0000000000084548  /system/lib64/libhidlbase.so (android::hardware::IPCThreadState::joinThreadPool(bool)+96) (BuildId: 5025600c37fb573cc17071eda70de5b0)
+    #20 pc 000000000008d7f0  /system/lib64/libhidlbase.so (android::hardware::PoolThread::threadLoop()+28) (BuildId: 5025600c37fb573cc17071eda70de5b0)
+    #21 pc 000000000000ff7c  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+288) (BuildId: f12a3dc9c4ccea970f60923808fda230)
+    #22 pc 0000000000070294  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+196) (BuildId: 8db058ad276c2076beda792e0a15f378)
+    #23 pc 00000000000623b0  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+68) (BuildId: 8db058ad276c2076beda792e0a15f378)
+
+"C3Dev-1-ReqQueu" sysTid=18392
+    #00 pc 00000000000c428c  /apex/com.android.runtime/lib64/bionic/libc.so (__ioctl+12) (BuildId: 8db058ad276c2076beda792e0a15f378)
+    #01 pc 000000000006adfc  /apex/com.android.runtime/lib64/bionic/libc.so (ioctl+156) (BuildId: 8db058ad276c2076beda792e0a15f378)
+    #02 pc 00000000000838b8  /system/lib64/libhidlbase.so (android::hardware::IPCThreadState::talkWithDriver(bool)+276) (BuildId: 5025600c37fb573cc17071eda70de5b0)
+    #03 pc 0000000000084b28  /system/lib64/libhidlbase.so (android::hardware::IPCThreadState::waitForResponse(android::hardware::Parcel*, int*)+136) (BuildId: 5025600c37fb573cc17071eda70de5b0)
+    #04 pc 000000000008482c  /system/lib64/libhidlbase.so (android::hardware::IPCThreadState::transact(int, unsigned int, android::hardware::Parcel const&, android::hardware::Parcel*, unsigned int)+192) (BuildId: 5025600c37fb573cc17071eda70de5b0)
+    #05 pc 0000000000080c70  /system/lib64/libhidlbase.so (android::hardware::BpHwBinder::transact(unsigned int, android::hardware::Parcel const&, android::hardware::Parcel*, unsigned int, std::__1::function<void (android::hardware::Parcel&)>)+84) (BuildId: 5025600c37fb573cc17071eda70de5b0)
+    #06 pc 000000000003a25c  /system/lib64/android.hardware.camera.device@3.7.so (android::hardware::camera::device::V3_7::BpHwCameraDeviceSession::_hidl_processCaptureRequest_3_7(android::hardware::IInterface*, android::hardware::details::HidlInstrumentor*, android::hardware::hidl_vec<android::hardware::camera::device::V3_7::CaptureRequest> const&, android::hardware::hidl_vec<android::hardware::camera::device::V3_2::BufferCache> const&, std::__1::function<void (android::hardware::camera::common::V1_0::Status, unsigned int)>) (.cfi)+556) (BuildId: 52f8d02355346d8bb4310b3ad3a14f92)
+    #07 pc 0000000000039b10  /system/lib64/android.hardware.camera.device@3.7.so (android::hardware::camera::device::V3_7::BpHwCameraDeviceSession::processCaptureRequest_3_7(android::hardware::hidl_vec<android::hardware::camera::device::V3_7::CaptureRequest> const&, android::hardware::hidl_vec<android::hardware::camera::device::V3_2::BufferCache> const&, std::__1::function<void (android::hardware::camera::common::V1_0::Status, unsigned int)>)+164) (BuildId: 52f8d02355346d8bb4310b3ad3a14f92)
+    #08 pc 0000000000234248  /system/bin/cameraserver (android::HidlCamera3Device::HidlHalInterface::processBatchCaptureRequests(std::__1::vector<android::camera3::camera_capture_request*, std::__1::allocator<android::camera3::camera_capture_request*>>&, unsigned int*)+2468) (BuildId: 27da03e716040af4925a6224b683fb82)
+    #09 pc 00000000001f3298  /system/bin/cameraserver (android::Camera3Device::RequestThread::sendRequestsBatch()+764) (BuildId: 27da03e716040af4925a6224b683fb82)
+    #10 pc 00000000001ed0b8  /system/bin/cameraserver (android::Camera3Device::RequestThread::threadLoop()+3044) (BuildId: 27da03e716040af4925a6224b683fb82)
+    #11 pc 000000000000ff7c  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+288) (BuildId: f12a3dc9c4ccea970f60923808fda230)
+    #12 pc 0000000000070294  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+196) (BuildId: 8db058ad276c2076beda792e0a15f378)
+    #13 pc 00000000000623b0  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+68) (BuildId: 8db058ad276c2076beda792e0a15f378)
+
+camera=1 facing=front 640x480 frames=0 span_seconds=0.000 max_gap_ms=0.0 ordered=1 device_error=0 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=0 partial=0 complete=0 failed=0 lost=0 consumer_events=0 acquired=0 hardware_buffers=0 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=1
+measurement_complete=true

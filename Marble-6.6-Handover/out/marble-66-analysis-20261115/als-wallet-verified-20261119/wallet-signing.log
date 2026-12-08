@@ -1,0 +1,42 @@
+Verifying image <WSL_HOME>/marble-verified-20261119/signed-wallet/vendor.img using key at <WSL_HOME>/marble-verified-20261119/keys/avb-test-rsa2048.pem
+vbmeta: Successfully verified footer and SHA256_RSA2048 vbmeta struct in <WSL_HOME>/marble-verified-20261119/signed-wallet/vendor.img
+vendor: Successfully verified sha256 hashtree of <WSL_HOME>/marble-verified-20261119/signed-wallet/vendor.img for image of 1600561152 bytes
+recovery: Successfully verified sha256 hash of <WSL_HOME>/marble-verified-20261119/signed-wallet/recovery.img for image of 72339456 bytes
+vendor: Successfully verified sha256 hashtree of <WSL_HOME>/marble-verified-20261119/signed-wallet/vendor.img for image of 1600561152 bytes
+vendor: Successfully verified sha256 hashtree of <WSL_HOME>/marble-verified-20261119/signed-wallet/vendor.img for image of 1600561152 bytes
+vendor_dlkm: Successfully verified sha256 hashtree of <WSL_HOME>/marble-verified-20261119/signed-wallet/vendor_dlkm.img for image of 307662848 bytes
+{
+  "category": "wallet",
+  "payload": {
+    "file": "vendor_a.img",
+    "sha256": "db3f14bdff7a11d7655e2c6bce06be497816222dc4f7a555d630d350defdd936",
+    "size": 1615413248,
+    "original_size": 1615413248
+  },
+  "roots": {
+    "vbmeta_a.img": {
+      "sha256": "74f58b9f485e76ec9cac1f3ea386492a660af2da80d5adef45d58b3f5a76678b",
+      "changed_descriptors": [
+        "vendor"
+      ]
+    },
+    "vbmeta_after_als_a.img": {
+      "sha256": "817a7193912f6f4e3b21a6b0ef840d879e96445f7681c59db2cc7ec291855654",
+      "changed_descriptors": [
+        "vendor",
+        "vendor_dlkm"
+      ]
+    }
+  },
+  "baseline_root_public_key_sha1": "49f4858febd3ffb43efac2420c55782dfab35b11",
+  "candidate_root_public_key_sha1": "a1695ae0530c7515e7603e7794379c310f53c502",
+  "same_root_key": false,
+  "root_flags": 0,
+  "changed_hash_trees_fully_verified": true,
+  "unmodified_root_descriptors_preserved": true,
+  "existing_vbmeta_system_signer_verified": true,
+  "existing_r16_payload_hash_verified": true,
+  "existing_r16_unsigned_chain_preserved": true,
+  "dynamic_group_free_before_bytes": 199909376,
+  "bootloader_acceptance_tested": false
+}

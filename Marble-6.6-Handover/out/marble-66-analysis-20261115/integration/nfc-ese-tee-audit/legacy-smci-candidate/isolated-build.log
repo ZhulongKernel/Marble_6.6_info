@@ -1,0 +1,15 @@
+make: Entering directory '<WSL_HOME>/marble66-root-build-20261116/sm8450'
+make[1]: Entering directory '/var/tmp/marble-smci-legacy-kbuild/build'
+  CC [M]  /var/tmp/marble-smci-legacy-kbuild/securemsm-kernel/smcinvoke/compat/smcinvoke.o
+In file included from /var/tmp/marble-smci-legacy-kbuild/securemsm-kernel/smcinvoke/compat/smcinvoke.c:49:
+In file included from /var/tmp/marble-smci-legacy-kbuild/securemsm-kernel/linux/misc/qseecomi.h:11:
+/var/tmp/marble-smci-legacy-kbuild/securemsm-kernel/linux/misc/../../include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+1 warning generated.
+  LD [M]  /var/tmp/marble-smci-legacy-kbuild/securemsm-kernel/smcinvoke_dlkm.o
+  MODPOST /var/tmp/marble-smci-legacy-kbuild/securemsm-kernel/Module.symvers
+  LD [M]  /var/tmp/marble-smci-legacy-kbuild/securemsm-kernel/smcinvoke_dlkm.ko
+  BTF [M] /var/tmp/marble-smci-legacy-kbuild/securemsm-kernel/smcinvoke_dlkm.ko
+make[1]: Leaving directory '/var/tmp/marble-smci-legacy-kbuild/build'
+make: Leaving directory '<WSL_HOME>/marble66-root-build-20261116/sm8450'

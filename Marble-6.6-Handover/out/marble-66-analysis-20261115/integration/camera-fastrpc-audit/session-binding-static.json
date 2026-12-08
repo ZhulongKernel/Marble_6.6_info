@@ -1,0 +1,509 @@
+{
+  "stock/libadsprpc.so": {
+    "sha256": "5aad0db4516644c55adcb3d1921f81a1978eab309be0d0b8d28fad43b2a5bc87",
+    "needed": [
+      "libhidlbase.so",
+      "libhardware.so",
+      "libutils.so",
+      "vendor.qti.hardware.dsp@1.0.so",
+      "liblog.so",
+      "libc.so",
+      "libcutils.so",
+      "libdmabufheap.so",
+      "libvmmem.so",
+      "libc++.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "soname": [
+      "libadsprpc.so"
+    ],
+    "symbolic": false,
+    "flags": [
+      "0x000000000000001e (FLAGS)              BIND_NOW",
+      "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+    ],
+    "jump_slots": {
+      "remote_handle64_invoke": 406952,
+      "remote_handle_open": 406960,
+      "remote_handle_invoke": 406976,
+      "remote_session_control": 407352,
+      "remote_handle64_close": 407360,
+      "remote_handle64_open": 407920
+    },
+    "exports": {
+      "remote_session_control": {
+        "address": 398960,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_session_control"
+      },
+      "remote_handle_invoke": {
+        "address": 398912,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle_invoke"
+      },
+      "remote_handle64_open": {
+        "address": 398952,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_open"
+      },
+      "remote_handle64_close": {
+        "address": 399352,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_close"
+      },
+      "rpcmem_free": {
+        "address": 399192,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "rpcmem_free"
+      },
+      "remote_handle_open": {
+        "address": 398944,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle_open"
+      },
+      "remote_handle64_invoke": {
+        "address": 398920,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_invoke"
+      },
+      "rpcmem_alloc": {
+        "address": 399112,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "rpcmem_alloc"
+      }
+    }
+  },
+  "stock/libcdsprpc.so": {
+    "sha256": "16e1c5b4d523cb2a53c5859f2a75f4efdb310b9028ac7b1f39de72db9a0bc738",
+    "needed": [
+      "libhidlbase.so",
+      "libhardware.so",
+      "libutils.so",
+      "vendor.qti.hardware.dsp@1.0.so",
+      "liblog.so",
+      "libc.so",
+      "libcutils.so",
+      "libdmabufheap.so",
+      "libvmmem.so",
+      "libc++.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "soname": [
+      "libcdsprpc.so"
+    ],
+    "symbolic": false,
+    "flags": [
+      "0x000000000000001e (FLAGS)              BIND_NOW",
+      "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+    ],
+    "jump_slots": {
+      "remote_handle64_invoke": 398744,
+      "remote_handle_open": 398752,
+      "remote_handle_invoke": 398768,
+      "remote_session_control": 399136,
+      "remote_handle64_close": 399144,
+      "remote_handle64_open": 399712
+    },
+    "exports": {
+      "remote_session_control": {
+        "address": 390144,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_session_control"
+      },
+      "remote_handle_invoke": {
+        "address": 390096,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle_invoke"
+      },
+      "remote_handle64_open": {
+        "address": 390136,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_open"
+      },
+      "remote_handle64_close": {
+        "address": 390536,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_close"
+      },
+      "rpcmem_free": {
+        "address": 390376,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "rpcmem_free"
+      },
+      "remote_handle_open": {
+        "address": 390128,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle_open"
+      },
+      "remote_handle64_invoke": {
+        "address": 390104,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_invoke"
+      },
+      "rpcmem_alloc": {
+        "address": 390296,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "rpcmem_alloc"
+      }
+    }
+  },
+  "stock/libsdsprpc.so": {
+    "sha256": "39964fc1ebf22d4cd1c2231645df8db8e218726b6dd3f0e1819c19abd0779567",
+    "needed": [
+      "libhidlbase.so",
+      "libhardware.so",
+      "libutils.so",
+      "vendor.qti.hardware.dsp@1.0.so",
+      "liblog.so",
+      "libc.so",
+      "libcutils.so",
+      "libdmabufheap.so",
+      "libvmmem.so",
+      "libc++.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "soname": [
+      "libsdsprpc.so"
+    ],
+    "symbolic": false,
+    "flags": [
+      "0x000000000000001e (FLAGS)              BIND_NOW",
+      "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+    ],
+    "jump_slots": {
+      "remote_handle64_invoke": 406952,
+      "remote_handle_open": 406960,
+      "remote_handle_invoke": 406976,
+      "remote_session_control": 407352,
+      "remote_handle64_close": 407360,
+      "remote_handle64_open": 407920
+    },
+    "exports": {
+      "remote_session_control": {
+        "address": 398960,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_session_control"
+      },
+      "remote_handle_invoke": {
+        "address": 398912,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle_invoke"
+      },
+      "remote_handle64_open": {
+        "address": 398952,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_open"
+      },
+      "remote_handle64_close": {
+        "address": 399352,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_close"
+      },
+      "rpcmem_free": {
+        "address": 399192,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "rpcmem_free"
+      },
+      "remote_handle_open": {
+        "address": 398944,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle_open"
+      },
+      "remote_handle64_invoke": {
+        "address": 398920,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_invoke"
+      },
+      "rpcmem_alloc": {
+        "address": 399112,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "rpcmem_alloc"
+      }
+    }
+  },
+  "new/libadsprpc.so": {
+    "sha256": "8d1b6d94809e54f0592bab85350d0b9bd437a3560cb5df9173e4354791a99ddd",
+    "needed": [
+      "libhidlbase.so",
+      "libhardware.so",
+      "libutils.so",
+      "libbinder_ndk.so",
+      "vendor.qti.hardware.dsp-V1-ndk.so",
+      "liblog.so",
+      "libc.so",
+      "libcutils.so",
+      "libmrpc_heap.so",
+      "libvmmem.so",
+      "libc++.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "soname": [
+      "libadsprpc.so"
+    ],
+    "symbolic": false,
+    "flags": [
+      "0x000000000000001e (FLAGS)              BIND_NOW",
+      "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+    ],
+    "jump_slots": {
+      "remote_handle_invoke": 476576,
+      "remote_handle64_invoke": 476584,
+      "remote_handle_open": 476592,
+      "remote_handle64_open": 476600,
+      "remote_handle64_close": 476616,
+      "remote_session_control": 476624,
+      "rpcmem_alloc": 476952,
+      "rpcmem_free": 476992
+    },
+    "exports": {
+      "remote_handle_open": {
+        "address": 466016,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle_open"
+      },
+      "remote_handle64_close": {
+        "address": 466544,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_close"
+      },
+      "rpcmem_alloc": {
+        "address": 466352,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "rpcmem_alloc"
+      },
+      "rpcmem_free": {
+        "address": 466872,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "rpcmem_free"
+      },
+      "remote_session_control": {
+        "address": 466048,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_session_control"
+      },
+      "remote_handle64_invoke": {
+        "address": 465968,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_invoke"
+      },
+      "remote_handle_invoke": {
+        "address": 465952,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle_invoke"
+      },
+      "remote_handle64_open": {
+        "address": 466032,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_open"
+      }
+    }
+  },
+  "new/libcdsprpc.so": {
+    "sha256": "b76a26cd356204bf76b27d6e8deeed9803c1d4498828e0922950282085e8717d",
+    "needed": [
+      "libhidlbase.so",
+      "libhardware.so",
+      "libutils.so",
+      "libbinder_ndk.so",
+      "vendor.qti.hardware.dsp-V1-ndk.so",
+      "liblog.so",
+      "libc.so",
+      "libcutils.so",
+      "libmrpc_heap.so",
+      "libvmmem.so",
+      "libc++.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "soname": [
+      "libcdsprpc.so"
+    ],
+    "symbolic": false,
+    "flags": [
+      "0x000000000000001e (FLAGS)              BIND_NOW",
+      "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+    ],
+    "jump_slots": {
+      "remote_handle_invoke": 476576,
+      "remote_handle64_invoke": 476584,
+      "remote_handle_open": 476592,
+      "remote_handle64_open": 476600,
+      "remote_handle64_close": 476616,
+      "remote_session_control": 476624,
+      "rpcmem_alloc": 476952,
+      "rpcmem_free": 476992
+    },
+    "exports": {
+      "remote_handle_open": {
+        "address": 465920,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle_open"
+      },
+      "remote_handle64_close": {
+        "address": 466448,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_close"
+      },
+      "rpcmem_alloc": {
+        "address": 466256,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "rpcmem_alloc"
+      },
+      "rpcmem_free": {
+        "address": 466776,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "rpcmem_free"
+      },
+      "remote_session_control": {
+        "address": 465952,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_session_control"
+      },
+      "remote_handle64_invoke": {
+        "address": 465872,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_invoke"
+      },
+      "remote_handle_invoke": {
+        "address": 465856,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle_invoke"
+      },
+      "remote_handle64_open": {
+        "address": 465936,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_open"
+      }
+    }
+  },
+  "new/libsdsprpc.so": {
+    "sha256": "fcd0aa04f243faaa7231e78fa2176d220ad1896f5a60d3e526b30e9084a0efe5",
+    "needed": [
+      "libhidlbase.so",
+      "libhardware.so",
+      "libutils.so",
+      "libbinder_ndk.so",
+      "vendor.qti.hardware.dsp-V1-ndk.so",
+      "liblog.so",
+      "libc.so",
+      "libcutils.so",
+      "libmrpc_heap.so",
+      "libvmmem.so",
+      "libc++.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "soname": [
+      "libsdsprpc.so"
+    ],
+    "symbolic": false,
+    "flags": [
+      "0x000000000000001e (FLAGS)              BIND_NOW",
+      "0x000000006ffffffb (FLAGS_1)            Flags: NOW"
+    ],
+    "jump_slots": {
+      "remote_handle_invoke": 476576,
+      "remote_handle64_invoke": 476584,
+      "remote_handle_open": 476592,
+      "remote_handle64_open": 476600,
+      "remote_handle64_close": 476616,
+      "remote_session_control": 476624,
+      "rpcmem_alloc": 476952,
+      "rpcmem_free": 476992
+    },
+    "exports": {
+      "remote_handle_open": {
+        "address": 465936,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle_open"
+      },
+      "remote_handle64_close": {
+        "address": 466464,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_close"
+      },
+      "rpcmem_alloc": {
+        "address": 466272,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "rpcmem_alloc"
+      },
+      "rpcmem_free": {
+        "address": 466792,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "rpcmem_free"
+      },
+      "remote_session_control": {
+        "address": 465968,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_session_control"
+      },
+      "remote_handle64_invoke": {
+        "address": 465888,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_invoke"
+      },
+      "remote_handle_invoke": {
+        "address": 465872,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle_invoke"
+      },
+      "remote_handle64_open": {
+        "address": 465952,
+        "binding": "GLOBAL",
+        "visibility": "DEFAULT",
+        "name": "remote_handle64_open"
+      }
+    }
+  }
+}

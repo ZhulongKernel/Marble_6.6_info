@@ -1,0 +1,43 @@
+{
+  "rootless": {
+    "root_key_sha1": "45646e98a1df0aed181ac86842ddf07a557fec6e",
+    "chain": {
+      "recovery": {
+        "index_location": 1,
+        "key_sha1": "2597c218aae470a130f61162feaae70afd97f011",
+        "leaf_rollback_index": 1
+      },
+      "vbmeta_system": {
+        "index_location": 2,
+        "key_sha1": "b2a02f1e56e366d727a1a8e089762fe0b91bbc84",
+        "leaf_rollback_index": 1777593600
+      }
+    },
+    "AVB_flags": 0,
+    "verified_partitions": [
+      "boot",
+      "dtbo",
+      "mi_ext",
+      "odm",
+      "product",
+      "recovery",
+      "system",
+      "system_ext",
+      "vbmeta_system",
+      "vendor",
+      "vendor_boot",
+      "vendor_dlkm"
+    ],
+    "changed_descriptors": [
+      "boot",
+      "dtbo",
+      "recovery",
+      "vendor",
+      "vendor_boot",
+      "vendor_dlkm"
+    ],
+    "boot_ramdisk_unchanged": true,
+    "vendor_boot_non_module_entries_preserved": 8,
+    "vendor_boot_bootconfig_unchanged": true
+  }
+}

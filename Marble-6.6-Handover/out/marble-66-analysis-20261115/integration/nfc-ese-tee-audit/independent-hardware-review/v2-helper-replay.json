@@ -1,0 +1,30 @@
+{
+  "status": "PASS_V2_MODELED_RESOURCE_FIXTURES_PROTOCOL_LIFETIME_AND_PROGRESS_UNVERIFIED",
+  "author_input_sha256": {
+    "smcinvoke_legacy_abi.h": "48e4a6ac3551003e29ce96775070d166d8094ff2be1a6d6b7718584330a53dab",
+    "smcinvoke_legacy_resources.h": "cbc5747224a5cc940de8a604fbe297cb02b0f3540599d8c3d79c2a4575786ea4",
+    "smcinvoke_legacy_publish.h": "a639ab6f8b12b0a3e8bed84573f79aee976c77eaa90b32f75d518550fe362c54",
+    "smcinvoke_legacy_owner.h": "a1bb081540f3e2c53f83060df84462f5975be0313edcc941d9436cfb4e0c72b1",
+    "owner_test_kernel_model.h": "c85bfad24009c36ec8a304763f789afa31cf374960d5d93f7ef8e85e778580d4",
+    "test_legacy_abi.c": "1b4f8f511d6df585ef9d601ab242152029b646f2229a89fde4b53dc4ff9e9101",
+    "test_publication.c": "281ece26dcf78488abf1f3b794e1711754c0fcda1983397e9220eb4a7e9a0a59",
+    "test_marshal_generated.c": "252bfb4c42cfb28626b23b485efef3424266ba23cc8d61c001d1d3506549b3f2"
+  },
+  "candidate_source_sha256": "020a40ae0156ab11e44c33b4d3ec22676385832f3ff2bcc672c75db3c4f7bb77",
+  "unsigned_module_sha256": "fa6de49737d04af4ba9501cf3517d188a7b2d8965c8c01cca44f907b28637065",
+  "tests": {
+    "test_legacy_abi": {
+      "exit_code": 0,
+      "output": "LEGACY_AND_NATIVE_LAYOUT_ROUNDTRIP_CANARIES_FAULTS_BOUNDS_OVERFLOW_10000_CASES_PASS\nCALLBACK_FULL_EXTENT_AND_TABLE_PREFLIGHT_AND_17_PARTIAL_RESOURCE_ROLLBACKS_PASS\n"
+    },
+    "test_publication": {
+      "exit_code": 0,
+      "output": "NEGATIVE_COPY_HEADER_BEFORE_HASH_LOSES_CONCURRENT_RESPONSE_REPRODUCED\nEXACT_PUBLICATION_HELPER_200_REAL_PTHREAD_REENTRY_AND_COPY_FAULT_ROLLBACKS_PASS\n"
+    },
+    "test_marshal_generated": {
+      "exit_code": 0,
+      "output": "EXACT_MARSHALLERS_OWNER_WORKER_DUPLICATE_REFS_COPY_ALLOC_SHM_FAILURES_QUARANTINE_DEFERRED_FPUT_CAP4096_200_PTHREAD_RUNS_PASS\n"
+    }
+  },
+  "scope": "Exact generated marshallers and production helpers with modeled kernel/TEE boundaries; real host pthreads and ASan/UBSan. No secure-world execution. Does not prove prequeue callback ownership or quarantine recovery."
+}

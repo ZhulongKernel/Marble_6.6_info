@@ -1,0 +1,589 @@
+{
+  "status": "RUNTIME_BASIC_CAMERA_ACCEPTED_WITH_TWO_PERSISTENT_ORIGINAL_AI_BYPASSES",
+  "base": "candidate-v7-backlight-fix",
+  "images": {
+    "boot.img": {
+      "bytes": 201326592,
+      "sha256": "73be08f2278d30e17b4f26beabf3d55d5389817ff084d44c967be765e972b6d0"
+    },
+    "dtbo.img": {
+      "bytes": 25165824,
+      "sha256": "fa35b3b3b9299cd20afe52eef80be43ceb4629e0e26029a32e44c5dde1c0c5c3"
+    },
+    "mi_ext.img": {
+      "bytes": 196558848,
+      "sha256": "5f3379ae53bc055b0007bd67007dab929c6a96a601b3f60448a9ba0a6ba89a7d"
+    },
+    "odm.img": {
+      "bytes": 40873984,
+      "sha256": "d229e2368ce0569b084656c2f04c4adac5eb49d1ade04b829b7fdbf22cce9973"
+    },
+    "product.img": {
+      "bytes": 4694753280,
+      "sha256": "084aa0618f37c0b492ad369cc67fb5fa3322476cc231fa35cc313f6b18a24bf9"
+    },
+    "recovery.img": {
+      "bytes": 104857600,
+      "sha256": "5af2485e67ac04310b1f285571509b1adc8af082524cfe9652747a4ac17c0724"
+    },
+    "system.img": {
+      "bytes": 760135680,
+      "sha256": "9bfefd6b0349ae636e8331d1db190efbb9210c13a5d7fb930dac75601ed6d65e"
+    },
+    "system_ext.img": {
+      "bytes": 771301376,
+      "sha256": "716b6a64ccf7fb526f4c5de6837b826915f61348dc1624bd31e2dd1d4ef90ad1"
+    },
+    "vbmeta.img": {
+      "bytes": 8192,
+      "sha256": "55f7d0b190cab2b0e208eef7ec57055d0d4c901a1203e5970335dac15d98064f"
+    },
+    "vbmeta_system.img": {
+      "bytes": 4096,
+      "sha256": "a2e388e867bbf3618ae3eb0711bba0ceaf94174a3efd67b1017b660320cbca33"
+    },
+    "vendor.img": {
+      "bytes": 1615413248,
+      "sha256": "b635af29b54c6d3d8c6a2c44ac4ba307fbb4d086d703df61493f8396d36c0167"
+    },
+    "vendor_boot.img": {
+      "bytes": 100663296,
+      "sha256": "e9729bd2cce1a90be16507afdf595d964a1b2ded949643ae146a3ecebf20cad6"
+    },
+    "vendor_dlkm.img": {
+      "bytes": 33054720,
+      "sha256": "8677e75c951d22874be37a2aaebef99327fd0f8813d6e2b291d123072f659ecf"
+    }
+  },
+  "image_hash_verification_methods": {
+    "boot.img": "prior full SHA256 reused: same frozen inode and exact opened length",
+    "dtbo.img": "prior full SHA256 reused: same frozen inode and exact opened length",
+    "mi_ext.img": "prior full SHA256 reused: same frozen inode and exact opened length",
+    "odm.img": "prior full SHA256 reused: same frozen inode and exact opened length",
+    "product.img": "prior full SHA256 reused: same frozen inode and exact opened length",
+    "recovery.img": "prior full SHA256 reused: same frozen inode and exact opened length",
+    "system.img": "prior full SHA256 reused: same frozen inode and exact opened length",
+    "system_ext.img": "prior full SHA256 reused: same frozen inode and exact opened length",
+    "vbmeta.img": "recomputed final changed image SHA256",
+    "vbmeta_system.img": "prior full SHA256 reused: same frozen inode and exact opened length",
+    "vendor.img": "recomputed final changed image SHA256",
+    "vendor_boot.img": "prior full SHA256 reused: same frozen inode and exact opened length",
+    "vendor_dlkm.img": "prior full SHA256 reused: same frozen inode and exact opened length"
+  },
+  "avb_chain_verification": {
+    "root_lab_key_bound": true,
+    "all_chain_keys_bound_to_parent_descriptors": true,
+    "all_payload_descriptors_verified": true,
+    "nodes": [
+      {
+        "partition": "vbmeta",
+        "flags": 0,
+        "signature_valid": true,
+        "key_sha256": "5ecab19376ee4217eaf88e43bd6c7656271e6a02f5f0f5096a79c8e66c6c6120",
+        "parent_chain_rollback_location": null,
+        "rollback_index": 0,
+        "header_rollback_index_location": 0
+      },
+      {
+        "partition": "recovery",
+        "flags": 0,
+        "signature_valid": true,
+        "key_sha256": "7728e30f50bfa5cea165f473175a08803f6a8346642b5aa10913e9d9e6defef6",
+        "parent_chain_rollback_location": 1,
+        "rollback_index": 1,
+        "header_rollback_index_location": 0
+      },
+      {
+        "partition": "vbmeta_system",
+        "flags": 0,
+        "signature_valid": true,
+        "key_sha256": "c5d3c71bc70d58e3e0409ca9d9b34c0dbac1d2f09a5de948a4b8f090f1926965",
+        "parent_chain_rollback_location": 2,
+        "rollback_index": 1777593600,
+        "header_rollback_index_location": 0
+      }
+    ],
+    "changed_payload_descriptors_recomputed": [
+      "vendor"
+    ],
+    "unchanged_payloads_reused_from_frozen_verified_base": [
+      "boot",
+      "dtbo",
+      "vendor_boot",
+      "mi_ext",
+      "odm",
+      "vendor_dlkm",
+      "recovery",
+      "product",
+      "system",
+      "system_ext"
+    ],
+    "all_chain_descriptors_byte_identical": true,
+    "verification_did_not_disable_AVB": true
+  },
+  "vendor_filesystem_verification": {
+    "status": "PASS",
+    "actual_signed_image_mounted": true,
+    "all_inode_metadata_xattrs_capabilities_symlinks_and_payload_hashes_verified": true,
+    "base_entries": 5123,
+    "candidate_entries": 5126,
+    "changed_existing_payloads": [
+      "etc/selinux/vendor_file_contexts",
+      "etc/ueventd.rc",
+      "lib64/libadsprpc.so",
+      "lib64/libcdsprpc.so",
+      "lib64/libsdsprpc.so"
+    ],
+    "added_files": [
+      "lib64/libmrpc_heap.so",
+      "lib64/vendor.qti.hardware.dsp-V1-ndk.so",
+      "lib64/android.hardware.common-V2-ndk.so"
+    ],
+    "all_5123_original_inode_metadata_preserved": true,
+    "security_selinux_entries": 5126,
+    "capability_entries_preserved": 10,
+    "backlight_touch_shims_service_loader_and_all_other_vendor_payloads_unchanged": true,
+    "vendor_dlkm_same_frozen_base_inode": true,
+    "signed_final_image_remounted_and_all_inodes_rechecked": true
+  },
+  "file_context_lookup": {
+    "status": "PASS",
+    "actual_libselinux_selabel_lookup_raw": true,
+    "all_original_5123_vendor_path_lookup_results_unchanged": true,
+    "exact_new_paths": {
+      "/dev/fastrpc-adsp-secure": "u:object_r:vendor_xdsp_device:s0",
+      "/dev/fastrpc-cdsp-secure": "u:object_r:vendor_xdsp_device:s0",
+      "/dev/fastrpc-sdsp-secure": "u:object_r:vendor_xdsp_device:s0",
+      "/dev/fastrpc-cdsp": "u:object_r:vendor_qdsp_device:s0",
+      "/vendor/lib64/libmrpc_heap.so": "u:object_r:same_process_hal_file:s0",
+      "/vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so": "u:object_r:same_process_hal_file:s0",
+      "/vendor/lib64/android.hardware.common-V2-ndk.so": "u:object_r:same_process_hal_file:s0"
+    },
+    "old_adsprpc_device_rules_unchanged": true
+  },
+  "rpc_artifact_gate": {
+    "status": "offline_elf_subset_verified_not_integrated_runtime_unverified",
+    "created_utc": "2026-11-15T15:46:22.614544+00:00",
+    "image_or_device_writes": false,
+    "frozen_candidate_v7_modified": false,
+    "formal_release_ready": false,
+    "formal_release_blockers": [
+      "required SukiSU Ultra/SuSFS/KPM kernel and matching modules not supplied by this package",
+      "32-bit/MDSP compatibility absent",
+      "DSP, nonempty FD/Binder and camera runtime verification absent",
+      "node mapping and exact new-library label changes not integrated or image-verified"
+    ],
+    "artifact_scope": "three replaced vendor ARM64 RPC libraries plus three private/new ARM64 dependencies; no partition image",
+    "artifacts": {
+      "/vendor/lib64/libadsprpc.so": {
+        "size": 497592,
+        "sha256": "8d1b6d94809e54f0592bab85350d0b9bd437a3560cb5df9173e4354791a99ddd"
+      },
+      "/vendor/lib64/libcdsprpc.so": {
+        "size": 497592,
+        "sha256": "b76a26cd356204bf76b27d6e8deeed9803c1d4498828e0922950282085e8717d"
+      },
+      "/vendor/lib64/libsdsprpc.so": {
+        "size": 497600,
+        "sha256": "fcd0aa04f243faaa7231e78fa2176d220ad1896f5a60d3e526b30e9084a0efe5"
+      },
+      "/vendor/lib64/libmrpc_heap.so": {
+        "size": 3360,
+        "sha256": "6fbecb6ffdf7c2ab247fa6bfee47ab99db18eadec0e9cdb56eb514a8facf79a5"
+      },
+      "/vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so": {
+        "size": 85728,
+        "sha256": "b9c0fd3e797881de57dc76735834d2eda73f6ab4cc45e9bbeee6cbb8e34b605b"
+      },
+      "/vendor/lib64/android.hardware.common-V2-ndk.so": {
+        "size": 15096,
+        "sha256": "68171fb9c45d85e915b528c8954613ded3034ad7bf86530c2a478e2991e9057d"
+      }
+    },
+    "verification": {
+      "observed_command": "bash verify-prepared-rpc.sh",
+      "observed_exit_code": 0,
+      "actual_stock_android_linker_and_device_vendor_namespace": "PASS",
+      "all_three_together_and_each_independent_process_RTLD_NOW": "PASS",
+      "old_exports_including_versions_binding_type_visibility": "PASS",
+      "missing_bridge_and_common_negative_controls_expected_exit": 71,
+      "private_bridge_failure_errno_truncation_EINTR_contract": "PASS",
+      "NativeHandle_empty_fd_plus_three_integer_Parcel_roundtrip": "PASS",
+      "NativeHandle_nonempty_fd_Parcel": "NOT_VERIFIED_offline_Binder_driver_absent",
+      "actual_DSP_rpc_firmware_sessions_or_camera": "NOT_TESTED",
+      "actual_exported_sphal_namespace_system_entry_AT_SECURE_1": "PASS_actual_android_dlopen_ext_RTLD_NOW_all_3_and_two_missing_dependency_negative_controls",
+      "application_classloader_namespace_entrypoints": "NOT_TESTED_no_APK_or_ART_runtime",
+      "bridge_GNU_RELRO_BIND_NOW_nonexec_stack": "static_ELF_PASS",
+      "image_avb_chain_or_super": "NOT_APPLICABLE_no_image_created"
+    },
+    "direct_vendor_DT_NEEDED_consumer_count": {
+      "32": 32,
+      "64": 103
+    },
+    "consumer_inventory_scope": "Actual frozen v7 vendor ELF DT_NEEDED only; excludes runtime dlopen names, APK archives and other partitions.",
+    "kernel_uapi_evidence": {
+      "fixed_module_commit": "65014260f19ab34922f2a3a2069a90fc0191bf95",
+      "active_driver": "external frpc_adsprpc",
+      "legacy_getinfo_request": "0xc0045208",
+      "new_driver_and_donor_getinfo_request": "0xc01c520d",
+      "all_ioctl_operations_runtime_compatible": "NOT_PROVEN"
+    },
+    "node_open_flags": {
+      "value": "0x800",
+      "meaning": "O_RDONLY|O_NONBLOCK",
+      "not_chr_file_O_RDWR": true
+    },
+    "node_and_label_policy_review": "../fastrpc-permission-audit/review.json",
+    "required_new_library_label_review": {
+      "/vendor/lib64/libmrpc_heap.so": "same_process_hal_file exact path, pending integration validation",
+      "/vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so": "same_process_hal_file exact path, pending integration validation",
+      "/vendor/lib64/android.hardware.common-V2-ndk.so": "same_process_hal_file exact path, pending integration validation"
+    },
+    "evidence": {
+      "android-loader-test.log": {
+        "size": 358,
+        "sha256": "30ff0d1b05bf68d9bd115bbf67b08882a11a831e314ee80a585c217e84642ca2"
+      },
+      "bridge-host-test.log": {
+        "size": 104,
+        "sha256": "b9db50c99fd548dddf4886aa7320ac2eee2c761b1bd1ca014ef581d10cc7cb6c"
+      },
+      "android-sphal-secure.log": {
+        "size": 188,
+        "sha256": "2aaf4e2ae808fac1729cd378f54b00e6849ee1124353def9d84be4d50cb91ca9"
+      },
+      "android-single-libadsprpc.so.log": {
+        "size": 302,
+        "sha256": "fcd05848167801acdf93e2969ff78c07f56eb0f8174a6025d087025668b5418a"
+      },
+      "android-single-libcdsprpc.so.log": {
+        "size": 302,
+        "sha256": "ba41794f75ba67e016e321e485355fda02e16522a6ed054b1372ee10a5ef5ae8"
+      },
+      "android-single-libsdsprpc.so.log": {
+        "size": 302,
+        "sha256": "059f5b1460ced15781d66c73d234c24d812d1569c38fc7453df3a4b003b9a826"
+      },
+      "android-sphal-missing-libmrpc_heap.so.log": {
+        "size": 136,
+        "sha256": "d01e69c746262c0bb43af1f41816195c9351d92771e899dd21fc6f9a86014e4b"
+      },
+      "android-sphal-missing-android.hardware.common-V2-ndk.so.log": {
+        "size": 174,
+        "sha256": "a7b12738e7ab48c52f6f44bebb5cd3f07f740fdb661d3dd19188be52ecaea984"
+      },
+      "negative-libmrpc_heap.so.log": {
+        "size": 128,
+        "sha256": "1a3c943e4eb719a545dbbb4af330966514719a6afdc101565bb3b3a08f208444"
+      },
+      "negative-android.hardware.common-V2-ndk.so.log": {
+        "size": 166,
+        "sha256": "3398fbc73470270d1e26e573647ff7f7de733af6d6cb0b7d8104b22a2c851f92"
+      },
+      "android-loader-inputs.json": {
+        "size": 6211,
+        "sha256": "375f90204592192ea06a9d5ab51e23c2dca3e9f5defe29227db0ab2027866e87"
+      },
+      "rpc-dynstr-only-delta.json": {
+        "size": 1647,
+        "sha256": "715ff2fb8d0c5cb7280c01754ff030011d064b48436ea6d45f6ee94c48eda598"
+      },
+      "exports-final.json": {
+        "size": 34533,
+        "sha256": "d850ac82fb75343daae9790d149ce7be28c02b9982f716be12f4bdf3a8e61eef"
+      },
+      "stock-vendor-rpc-consumers.json": {
+        "size": 19099,
+        "sha256": "feeff5289ab962539c1975556b97a3cfe290d4d02cd35dd3e1e1928aacb51d13"
+      },
+      "android-parcel-fd-test-environment-limit.log": {
+        "size": 543,
+        "sha256": "20331adc8f65163bfdd6f95d534faa6547e19817900440313f4b64be0ce22943"
+      },
+      "rpc_heap_bridge.c": {
+        "size": 961,
+        "sha256": "3c9febf27ac86b9a1d08e3db53725c583ca680932a2e6332e61dae37e56ee50f"
+      },
+      "rpc_link_probe.c": {
+        "size": 3240,
+        "sha256": "f3e85b0c7ca19403c4de0467409ce3ac20428e5c885dc6ae62e000188137a156"
+      },
+      "rpc_sphal_probe.c": {
+        "size": 1560,
+        "sha256": "ac96e5bc1ce6395f5a519dcb4ec16761973dc2e2cf3d77804645e24d592f7fb5"
+      },
+      "run-sphal.sh": {
+        "size": 2118,
+        "sha256": "709f8d7335bf94d44201169644d6a3ab01ba05435b0c8c3f06cdfb0d4e2656c6"
+      },
+      "bridge-elf.txt": {
+        "size": 4414,
+        "sha256": "890d103bc0fbaab033247ce86c3e7a174cc19324e65023e1b99f779915900aeb"
+      }
+    },
+    "intermediate_models_not_release_gates": [
+      "recursive-closure.json",
+      "namespace-closure.json"
+    ],
+    "reproduce": [
+      "closure.sh (source extraction only if cache absent)",
+      "verify-prepared-rpc.sh",
+      "record-elf-evidence.sh",
+      "finalize-prepared.py"
+    ]
+  },
+  "narrow_permission_and_dsp_review": {
+    "status": "NARROW_RPC_NODE_AND_LIBRARY_LABEL_PLAN_PASS_DSP_SESSION_RUNTIME_PENDING",
+    "scope": "Offline candidate plan only; no phone, policy or image changed",
+    "exact_node_mapping": [
+      {
+        "path": "/dev/fastrpc-adsp-secure",
+        "type": "vendor_xdsp_device",
+        "mode": "0644",
+        "owner": "system",
+        "group": "system"
+      },
+      {
+        "path": "/dev/fastrpc-cdsp-secure",
+        "type": "vendor_xdsp_device",
+        "mode": "0644",
+        "owner": "system",
+        "group": "system"
+      },
+      {
+        "path": "/dev/fastrpc-sdsp-secure",
+        "type": "vendor_xdsp_device",
+        "mode": "0644",
+        "owner": "system",
+        "group": "system"
+      },
+      {
+        "path": "/dev/fastrpc-cdsp",
+        "type": "vendor_qdsp_device",
+        "mode": "0664",
+        "owner": "system",
+        "group": "system"
+      }
+    ],
+    "labels_reuse_existing_types": true,
+    "new_rpc_open_flags": "0x800 = O_RDONLY|O_NONBLOCK; no chr_file write requested",
+    "no_new_allow_rules_required_for_reviewed_domains": true,
+    "reviewed_domains": [
+      "hal_camera_default",
+      "hal_sensors_default",
+      "vendor_sensors",
+      "vendor_adsprpcd",
+      "vendor_cdsprpcd"
+    ],
+    "original_policy_evidence": {
+      "vendor_file_contexts359_361": "all original 3RPC libraries same_process_hal_file",
+      "vendor_file_contexts925": "/dev/adsprpc-smd vendor_qdsp_device",
+      "vendor_file_contexts993": "/dev/adsprpc-smd-secure vendor_xdsp_device",
+      "vendor_CIL4603": "camera -> vendor_xdsp_device ioctl read getattr lock map open watch watch_reads",
+      "vendor_CIL4982": "sensors -> vendor_xdsp_device ioctl read getattr lock map open watch watch_reads",
+      "vendor_CIL6274": "vendor_sensors -> vendor_xdsp_device same",
+      "vendor_CIL4136_4137_4227_4228": "RPC daemons both types read/ioctl/open",
+      "camera_qdsp": "base_typeattr_499 member hal_camera_default; allow reviewed in original report4579"
+    },
+    "extended_ioctl_permissions": "Prior complete platform/systemext/product/vendor CIL audit found no xperm tuple restricting qdsp/xdsp types or their attributes; original generic chr_file ioctl allows apply. This is static original policy, not live merged-policy execution. nr8 ABI mismatch is not solved by SELinux.",
+    "exact_new_library_contexts": {
+      "/vendor/lib64/libmrpc_heap.so": "u:object_r:same_process_hal_file:s0",
+      "/vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so": "u:object_r:same_process_hal_file:s0",
+      "/vendor/lib64/android.hardware.common-V2-ndk.so": "u:object_r:same_process_hal_file:s0"
+    },
+    "existing_replacements_contexts": "Retain existing same_process_hal_file for libadsprpc.so/libcdsprpc.so/libsdsprpc.so, root:root0644",
+    "stock_context_binary_cache": "No /vendor/etc/selinux/vendor_file_contexts.bin in actual original RO vendor; text input present",
+    "fragments": {
+      "candidate-file-contexts.fragment": {
+        "sha256": "a9754762196a936a437ce812781976d38f8b043b9d40eaecbcbb9deabdf1ae8a",
+        "applied": false
+      },
+      "candidate-ueventd.fragment": {
+        "sha256": "19b3f6c202f57838a2dda5371c3dbd856d5f4a5b98c3e0475cd693a25853bf90",
+        "applied": false
+      }
+    },
+    "DSP_evidence_file": "dsp-assets-review.json",
+    "firmware_state": "ADSP/CDSP/SDSP main firmwares up with RPMSG on6.6; shell files now captured and match actual /vendor/dsp/domain/shell fallback. Shell ABI and true DSP session remain pending.",
+    "must_still_verify": [
+      "Actual integrated vendor file-context lookup for all 7 precise paths plus unchanged old rules",
+      "Final 4 live device inodes type/mode/owner after uevent recreation or reboot",
+      "Nonempty FD Parcel (SPHAL AT_SECURE=1 entry now independently passed by builder)",
+      "User-PD shell selection, DSP session/invoke/mmap/FD, SNPE and repeated actual camera capture",
+      "32bit/MDSP users are outside 3ARM64 replacements, do not claim global RPC compatibility"
+    ],
+    "no_Data_keymint_metadata_or_firmware_change": true,
+    "camera_fixed_claim": false,
+    "aidl_and_shell_control_flow_review": "aidl-and-dsp-shell-review.json"
+  },
+  "changed_partition_images": [
+    "vendor.img",
+    "vbmeta.img"
+  ],
+  "unchanged_partition_image_count": 11,
+  "shared_immutable_images_from": "other 11 partition images hardlinked to frozen brightness base; never modify in place",
+  "changed_existing_vendor_payloads": [
+    "etc/selinux/vendor_file_contexts",
+    "etc/ueventd.rc",
+    "lib64/libadsprpc.so",
+    "lib64/libcdsprpc.so",
+    "lib64/libsdsprpc.so"
+  ],
+  "added_vendor_files": [
+    "lib64/libmrpc_heap.so",
+    "lib64/vendor.qti.hardware.dsp-V1-ndk.so",
+    "lib64/android.hardware.common-V2-ndk.so"
+  ],
+  "dynamic_group_max": 8589934592,
+  "dynamic_group_candidate_bytes": 8112091136,
+  "dynamic_group_free_bytes": 477843456,
+  "vendor_image_growth_vs_base_bytes": 188416,
+  "runtime_test_result": {
+    "attempt": 6,
+    "boot_completed": "1",
+    "original_CE_available": true,
+    "all_seven_live_partition_hashes_match": true,
+    "user_camera_result": "still first frame then disconnect",
+    "exact_node_DAC_and_labels_correct": true,
+    "sensorservice_hardware_sensors": 51,
+    "camera_failure": "Signed CDSP userPD established, later unsigned enable request returns5; SNPE runtime-check exception unwind SIGSEGV remains",
+    "evidence": "device-test/attempt-6/after-camera-failure",
+    "camera_fixed": false
+  },
+  "camera_fixed_claim": false,
+  "runtime_gates": [
+    "new device node owner/mode/SELinux type after boot",
+    "nonempty FD Binder parcel and DSP session/invoke/mmap",
+    "SNPE capability query, repeated camera preview/capture and sensor operation"
+  ],
+  "scope_limits": [
+    "only three ARM64 RPC replacements; original 32bit and MDSP libraries unchanged and compatibility not claimed",
+    "not the subsequent actual three-feature kernel rebuild"
+  ],
+  "required_features_not_included": [
+    "SukiSU Ultra",
+    "SuSFS",
+    "KPM"
+  ],
+  "backlight_fix_and_touch_shim_preserved": true,
+  "all_441_kernel_modules_unchanged": true,
+  "no_new_selinux_allow_or_permissive_changes": true,
+  "super_artifact": "NOT_GENERATED; never share old super after vendor replacement",
+  "recovery": "unchanged actual TWRP; no recovery write required",
+  "fstab_Data_Metadata_keymaster_gatekeeper_TEE": "unchanged",
+  "device_operation_by_builder": false,
+  "aidl_and_dsp_shell_source_binary_review": {
+    "status": "OFFLINE_DIRECT_NODE_AND_EXISTING_DSP_SHELL_PATHS_SUPPORTED_RUNTIME_DSP_CAMERA_PENDING",
+    "scope": "Read-only local binary/source/captured-log review; no phone access or image/SELinux policy modification.",
+    "created_utc": "2026-11-15T15:51:33.165970+00:00",
+    "evidence": {
+      "pixel-libadsprpc.so": {
+        "path": "integration/camera-fastrpc-audit/pixel-libadsprpc.so",
+        "bytes": 497592,
+        "sha256": "674b445a09743d2579d52b0aed81e5b05ee451dce217e98c27e776f7a8c6770e"
+      },
+      "pixel-libadsprpc.asm": {
+        "path": "integration/camera-fastrpc-audit/pixel-libadsprpc.asm",
+        "bytes": 3033951,
+        "sha256": "abdffdb5af0ef9080219c0ddb74e372efab4ca4239320e686e1ac5364f599322"
+      },
+      "pixel-libcdsprpc.so": {
+        "path": "integration/camera-fastrpc-audit/pixel-libcdsprpc.so",
+        "bytes": 497592,
+        "sha256": "87725158200c4cee3feb720a4ce0a9e70b24d4f08c17aa3b67b1988b00655699"
+      },
+      "pixel-libcdsprpc.asm": {
+        "path": "integration/camera-fastrpc-audit/pixel-libcdsprpc.asm",
+        "bytes": 3034143,
+        "sha256": "9d6de8547fb7ff9c54b3a059c2e438b198135286bb15e538b5688b1c87adea95"
+      },
+      "dsp-shell-inventory.txt": {
+        "path": "device-test/attempt-4/fastrpc-live/dsp-shell-inventory.txt",
+        "bytes": 735,
+        "sha256": "3ce25054b8def3d31bc2f5f677859d67eb2337c27238b15061134c734f12b790"
+      },
+      "android-sphal-secure.log": {
+        "path": "integration/camera-fastrpc-audit/android-sphal-secure.log",
+        "bytes": 188,
+        "sha256": "2aaf4e2ae808fac1729cd378f54b00e6849ee1124353def9d84be4d50cb91ca9"
+      }
+    },
+    "AIDL": {
+      "service_name": "vendor.qti.hardware.dsp.IDspService/default",
+      "binary_string_VA": "libadsprpc 0x1e749",
+      "required_on_successful_direct_node_open": false,
+      "adsprpc_secure_cdsp": "open(path VA0x78f4=/dev/fastrpc-cdsp-secure,flags0x800) at0x3aa34; fd>=0 branch0x3aa38 directly reaches function return0x3b5e0..0x3b60c, before AIDL code.",
+      "adsprpc_other_secure_nodes": "adsp/mdsp/sdsp secure open0x3abac and success0x3abb0 directly returns; nonsecure cdsp open0x3aaa0/success0x3aaa4 also bypasses AIDL.",
+      "actual_cdsprpc_independent_confirmation": "secure cdsp open0x3a9d0/success0x3a9d4\u21920x3b55c return; nonsecure cdsp open0x3aa3c/success0x3aa40 same; AIDL isDeclared0x3ad38/getService0x3ae6c only later failed-open route.",
+      "fallback_trigger_boundary": "AIDL is an alternative FD-acquisition path after particular direct-open failures, not a universal library-load/session prerequisite. Other errors may return immediately. Third fallback path differs by RPC library; do not generalize adsprpc/adsp fallback to cdsp.",
+      "isDeclared_false_adsprpc": "0x3adbc\u21920x3adc0\u21920x3b190 clears object+a4;0x3b39c/3b3a0\u21923b6d0 logs;3b738 and3b7a4 return fd=-1 through3b594. No HIDL getService fallback on this audited path.",
+      "declared_but_unavailable_adsprpc": "getService null0x3af40\u21923b1f4;fromBinder null3b00c\u21923b258; empty interface reaches error branch. Existing HIDL service is not a substitute for this AIDL interface.",
+      "observed_existing_HIDL": "vendor.qti.hardware.dsp@1.0::IDspService/dspservice PID1399",
+      "minimum_plan": "Map exactly the four present new FastRPC device paths to existing qdsp/xdsp types and original DAC, so reviewed camera/sensors/RPC daemons can use the direct O_RDONLY|O_NONBLOCK opens. Do not install a new AIDL service or broaden policy solely for this fallback.",
+      "limits": "This review proves the FD acquisition control flow, not all library paths or successful DSP session operations. Camera/SLPI domains must still pass live labels/DAC/ioctl/user-PD tests."
+    },
+    "shell_search": {
+      "libadsprpc_prefix_selection": "0x3c868..3c888 selects string VA0x25be8 fastrpc_shell_ or VA0x3ec2 fastrpc_shell_unsigned_;0x3c8e0..3c8f8 formats domain number with %d(VA0x20460);0x3c980..3c99c concatenates basename.",
+      "first_path": "0x3c9f0..3ca28 opens /usr/lib/dsp/<shell>. On failure0x3ca84..3caf0 tries /usr/lib/dsp/<domain>/<shell>.",
+      "vendor_path": "0x3cb4c..3cb84 opens /vendor/dsp/<shell>; failure0x3cbe0..3cc3c explicitly appends domain, slash, shell and opens /vendor/dsp/<domain>/<shell> in mode r (VA0x21ea9).",
+      "domain_table": "VA0x740f8 entries point to strings adsp(0x22316), mdsp(0x29d86), sdsp(0x2871a), cdsp(0xc92a).",
+      "captured_matching_files": [
+        "/vendor/dsp/adsp/fastrpc_shell_0",
+        "/vendor/dsp/cdsp/fastrpc_shell_3",
+        "/vendor/dsp/cdsp/fastrpc_shell_unsigned_3",
+        "/vendor/dsp/sdsp/fastrpc_shell_2"
+      ],
+      "missing_dsp_symlink_blocks_audited_path": false,
+      "no_firmware_partition_change_needed_for_path_presence": true,
+      "limits": "Captured inventory establishes names and parent directory type adsprpcd_file. Individual shell SHA/labels and their user-PD protocol/symbol compatibility were not captured. Existing shell search/path presence is not evidence of successful new RPC INIT/INVOKE/MMAP or camera frames."
+    },
+    "permissions": {
+      "file_contexts_fragment": "candidate-file-contexts.fragment",
+      "ueventd_fragment": "candidate-ueventd.fragment",
+      "review": "candidate-permission-and-dsp-gate.json",
+      "secure_three": "vendor_xdsp_device,system:system0644",
+      "nonsecure_cdsp": "vendor_qdsp_device,system:system0664",
+      "open_flags": "0x800 O_RDONLY|O_NONBLOCK, no chr_file write access requested",
+      "three_new_vendor_library_contexts": "same_process_hal_file at exact paths; retain same labels on three replaced libraries.",
+      "generic_ioctl_and_xperm_review": "ioctl-xperm-review.json; original combined CIL review found reviewed qdsp/xdsp tuples not limited by xperm; preserve enforcing and all policy rules."
+    },
+    "offline_loader_gate": "Actual original Android linker plus captured vendor namespace, actual exported SPHAL system entry at AT_SECURE=1, three independent RPC RTLD_NOW/export checks and missing-dependency negative controls PASS; see builder prepared-rpc-manifest.json. This is local loader evidence, not a device SELinux execution test.",
+    "remaining_runtime_gates": [
+      "Actual four FastRPC device inode labels/DAC and absence of relevant AVC denial",
+      "DSP secure/nonsecure user-PD initialization and shell ABI",
+      "Nonempty-FD/Binder Parcel on actual Binder driver where fallback is used",
+      "RPC ioctl/invoke/mmap/FD/SNPE and repeated camera capture",
+      "32-bit and MDSP callers outside the three ARM64 library replacement scope"
+    ],
+    "recommendation": "Proceed with isolated offline camera derivative using exact nodes/labels and these three ARM64 libraries/dependencies; preserve independent brightness candidate and rollback. Do not claim camera fixed before runtime acceptance.",
+    "camera_fixed": false,
+    "Data_keymint_firmware_or_security_changes": false
+  },
+  "runtime_optional_AI_downgrade_acceptance": {
+    "utc": "2026-11-15T16:24:27.962925+00:00",
+    "user_confirmed": [
+      "preview at least10s",
+      "photo capture",
+      "front camera"
+    ],
+    "provider_pid_unchanged_since_restart": "27883",
+    "original_CE_available": true,
+    "boot_completed": "1",
+    "boot_id": "e9960fea-0fc3-4143-802b-3a47200d36dc",
+    "backlight": "13",
+    "properties": {
+      "persist.vendor.camera.facesdk.fddisable": "1",
+      "persist.vendor.camera.aiscene.disable.function": "1"
+    },
+    "functional_limitations": [
+      "optional face detection disabled",
+      "AI scene classification disabled",
+      "underlying signed/unsigned DSP conflict and SNPE exception compatibility not fixed"
+    ],
+    "sensorservice_hardware_sensor_count": 51,
+    "all_seven_candidate_partitions_verified": true,
+    "no_data_format_or_wipe": true
+  },
+  "full_camera_HAL_compatibility": false,
+  "standalone_image_scope": "Image alone still triggers SNPE crash; current accepted device additionally uses the two recorded original supported persistent bypass properties"
+}

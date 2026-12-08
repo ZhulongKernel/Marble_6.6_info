@@ -1,0 +1,9 @@
+11-19 16:06:04.596 24398 24398 E CamX    : [ERROR][HAL    ] camxhal3.cpp:1663 GetNCSFlickerLuxData() m_pNCSSensorHandleFlickerLux ARG ERR =0x0
+11-19 16:06:04.625 24398  5197 E CamX    : [ERROR][IQMod  ] camxiqinterface.cpp:669 IQSetupTriggerData() Fail to get zoom ratio, pZoomRatioData is NULL
+11-19 16:06:04.733 24398 24487 E CamX    : [ERROR][SENSOR ] camxsensornode.cpp:288 SetSubDeviceHandle() Debug_params: cameraId=1 Subdevice: CSIPHY CSLhandle=0x770200 main CSLhandle0x770200 refCount=1
+11-19 16:06:04.744 24398  5176 E CamX    : [ERROR][IQMod  ] camxiqinterface.cpp:669 IQSetupTriggerData() Fail to get zoom ratio, pZoomRatioData is NULL
+11-19 16:06:05.015 24398 24486 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1478 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display] Failed to get buffer from stream buffer manager
+11-19 16:06:05.015 24398 24486 E CamX    : [ERROR][MEMMGR ] camximagebuffer.cpp:1536 BindImportedBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display][0xb400007a69bdf1b0] Invalid Gralloc buffer [0x0] to import
+11-19 16:06:05.015 24398 24486 E CamX    : [ERROR][MEMMGR ] camximagebuffermanager.cpp:898 BindBufferManagerImageBuffer() [RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1_OutputPortId8_Display] Failed in binding imported buffer, result=CamxResultENoMore
+11-19 16:06:05.015 24398 24431 E CamX    : [ERROR][CORE   ] camxnode.cpp:7456 CSLFenceCallback() Node::RealTimeFeatureZSLPreviewRawForThirdPartyApp_IPE0_cam1 : Type 65538 portId=8 Fence 10 signaled with failure 2 in node fence handler FOR 1
+11-19 16:06:05.015 24398 24489 E CamX    : [ERROR][CORE   ] camxpipeline.cpp:4192 SinkPortFenceErrorSignaled() RealTimeFeatureZSLPreviewRawForThirdPartyApp_0_cam_1 Reporting stream done for stream=5, sequenceId=0 Buffer type=0 handle=0x0

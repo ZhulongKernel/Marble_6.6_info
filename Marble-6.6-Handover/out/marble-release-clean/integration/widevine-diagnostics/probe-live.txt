@@ -1,0 +1,52 @@
+started=11-22 09:12:33.000 uptime=706.05 5190.23
+supported=true
+supports.video.mp4.hw_all=false
+probe_exit=137
+11-22 09:12:34.069 11904 11904 D AndroidRuntime: Calling main entry WidevineProbe
+11-22 09:12:34.112 11904 11904 I DrmHalHidl: found instance=clearkey version=android.hardware.drm@1.4::IDrmFactory
+11-22 09:12:34.112 11904 11904 I DrmHalHidl: found instance=wfdhdcp version=android.hardware.drm@1.3::IDrmFactory
+11-22 09:12:34.112 11904 11904 I DrmHalHidl: found instance=widevine version=android.hardware.drm@1.4::IDrmFactory
+11-22 09:12:34.115 11904 11904 W libbinder.ServiceManagerCppClient: Failed to registerForNotifications in waitForService for android.hardware.drm.IDrmFactory/widevine: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+11-22 09:12:34.115 11904 11904 E DrmUtils: not found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/widevine]
+11-22 09:12:34.115 11904 11904 E DrmHalAidl: Failed to create Factories
+11-22 09:12:34.118 11904 11904 W libbinder.ServiceManagerCppClient: Failed to registerForNotifications in waitForService for android.hardware.drm.IDrmFactory/widevine: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+11-22 09:12:34.118 11904 11904 E DrmUtils: not found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/widevine]
+11-22 09:12:34.118 11904 11904 E DrmHalAidl: Failed to create Factories
+11-22 09:12:34.119  1318  1318 I WVCdm   : [cdm_engine.cpp(951):IsSecurityLevelSupported] level = L1
+11-22 09:12:34.122  1318  1318 I WVCdm   : [file_utils.cpp(40):Exists] stat failed: ENOENT
+11-22 09:12:34.123  1318  1318 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(783):Initialize] Level 3 Build Info (v16): OEMCrypto Level3 Code 28917 Feb  2 2023 02:22:33
+11-22 09:12:34.123  1318 11918 I WVCdm   : [(0):] Level3 Library 28917 Feb  2 2023 02:22:33
+11-22 09:12:34.130  1318  1318 I WVCdm   : [oemcrypto_adapter_dynamic.cpp(797):Initialize] L3 Initialized. Trying L1.
+11-22 09:12:34.145  1318  1318 I QCOM-OEMCrypto: OEMCrypto_Initialize
+11-22 09:12:34.145  1318  1318 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 09:12:34.145  1318  1318 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 09:12:34.145  1318  1318 E QCOM-OEMCrypto: Error at load_license : 171
+11-22 09:12:34.145  1318  1318 I QCOM-OEMCrypto: License: Widevine: NO CPZ: NO
+11-22 09:12:34.145  1318  1318 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 09:12:34.145  1318  1318 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 09:12:34.145  1318  1318 E trusted_app_loader: TZCOM_ERROR(3):-1 at SMCInvokeInit : 170
+11-22 09:12:34.145  1318  1318 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 09:12:34.145  1318  1318 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 09:12:34.145  1318  1318 E trusted_app_loader: TZCOM_ERROR(3):-1 at SMCInvokeInit : 170
+11-22 09:12:34.145  1318  1318 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 09:12:34.145  1318  1318 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 09:12:34.145  1318  1318 E trusted_app_loader: TZCOM_ERROR(3):-1 at SMCInvokeInit : 170
+11-22 09:12:34.145  1318  1318 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 09:12:34.145  1318  1318 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 09:12:34.145  1318  1318 E trusted_app_loader: TZCOM_ERROR(3):-1 at SMCInvokeInit : 170
+11-22 09:12:34.146  1318  1318 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 09:12:34.146  1318  1318 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 09:12:34.146  1318  1318 E trusted_app_loader: TZCOM_ERROR(3):-1 at SMCInvokeInit : 170
+11-22 09:12:34.146  1318  1318 E QCOM-OEMCrypto: Error at load_trusted_app : 74
+11-22 09:12:34.146  1318  1318 E QCOM-OEMCrypto: Error at trusted_app_load : 146
+11-22 09:12:34.146  1318  1318 E QCOM-OEMCrypto: TA Result : 10 OEMCryptoResult : 1
+11-22 09:12:34.146  1318  1318 E QCOM-OEMCrypto: Error at _oecc01 : 396
+11-22 09:12:34.146  1318  1318 W WVCdm   : [oemcrypto_adapter_dynamic.cpp(893):LoadLevel1] Could not initialize L1. Falling back to L3: 1
+11-22 09:12:34.146  1318  1318 E WVCdm   : [oemcrypto_adapter_dynamic.cpp(834):Level1Terminate] L1 Terminate not needed
+11-22 09:12:34.148  1318  1318 I WVCdm   : [file_utils.cpp(40):Exists] stat failed: ENOENT
+11-22 09:12:34.148  1318  1318 E WVCdm   : [oemcrypto_adapter_dynamic.cpp(834):Level1Terminate] L1 Terminate not needed
+11-22 09:12:34.148  1318  1318 D WVCdm   : [crypto_session.cpp(398):CacheVersion] OEMCrypto version (default security level): 16.3
+11-22 09:12:34.148  1318  1318 D WVCdm   : [crypto_session.cpp(407):CacheVersion] OEMCrypto version (L3 security level): 16.3
+11-22 09:12:34.150  1318  1318 I WVCdm   : [(0):] L3 Terminate.
+11-22 09:12:34.151 11904 11904 E AndroidRuntime: 	at WidevineProbe.main(WidevineProbe.java:12)
+11-22 09:12:34.214 11904 11904 E AndroidRuntime: 	at WidevineProbe.main(WidevineProbe.java:12)

@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-widevine/verify.py", line 73, in <module>
+    main()
+    ~~~~^^
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-widevine/verify.py", line 61, in main
+    verify(argparse.Namespace(
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^
+        package=PACKAGE, base=ANALYSIS, output=HERE / (args.rom + ("-overwrite" if args.overwrite else "")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        os2_images=Path("<WSL_HOME>/marble-release-clean/os2-source-check/images") if args.rom == "os2" else None,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ))
+    ^^
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-standby-sixzone/cardzip/verify_candidate.py", line 182, in verify
+    path.stat().st_size == row['bytes'] and sha(path) == row['sha256'],
+                                            ~~~^^^^^^
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-standby-sixzone/cardzip/verify_candidate.py", line 25, in sha
+    return hashlib.file_digest(f, 'sha256').hexdigest()
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/hashlib.py", line 233, in file_digest
+    size = fileobj.readinto(buf)
+OSError: [Errno 12] Cannot allocate memory

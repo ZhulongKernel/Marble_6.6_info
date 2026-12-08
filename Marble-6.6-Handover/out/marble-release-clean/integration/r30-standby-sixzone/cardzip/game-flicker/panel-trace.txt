@@ -1,0 +1,17 @@
+enabled backlight
+enabled panel_cmd
+START wall=1795277966.870334571 uptime=5515.05 30030.57
+# tracer: nop
+#
+# entries-in-buffer/entries-written: 2/2   #P:8
+#
+#                                _-----=> irqs-off/BH-disabled
+#                               / _----=> need-resched
+#                              | / _---=> hardirq/softirq
+#                              || / _--=> preempt-depth
+#                              ||| / _-=> migrate-disable
+#                              |||| /     delay
+#           TASK-PID     CPU#  |||||  TIMESTAMP  FUNCTION
+#              | |         |   |||||     |         |
+          printf-30933   [006] .....  5515.003419: tracing_mark_write: START wall=1795277966.791294884 uptime=5514.97 30030.37
+          printf-12102   [007] .....  5580.116109: tracing_mark_write: END wall=1795278031.939088244 uptime=5580.10 30203.22

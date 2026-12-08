@@ -1,0 +1,74 @@
+{
+  "package_sha256": "71e3c08a9ec518c967314d51f3f607f55c52211599805d6faca2f3f50f813e99",
+  "images": {
+    "rootless": {
+      "vendor_dlkm": {
+        "bytes": 310378496,
+        "sha256": "6691cbf21f592e1010145038e475d4289f761fd107a359d0390cc0351edcf767"
+      },
+      "vendor": {
+        "bytes": 1619030016,
+        "sha256": "68ae4527534f764b568379a24ebb6afda4333ef16c255f36671f87666eff0fe4"
+      },
+      "dtbo": {
+        "bytes": 25165824,
+        "sha256": "c1ba2ff61f0f495dabd42d4f82cdfbb02334fc5ecfcc9973d1efdf41e0d4ec18"
+      },
+      "vendor_boot": {
+        "bytes": 100663296,
+        "sha256": "ca96dbbc9250308de233c4e2b8b64aaf2bcc4e4476c680d537d31736165473fb"
+      },
+      "boot": {
+        "bytes": 201326592,
+        "sha256": "c8f5b4547b43b635641d809b8d8ea47a73c22c4b845fc2e442a25e818d581e7a"
+      },
+      "recovery": {
+        "bytes": 104857600,
+        "sha256": "24d9b834839c85e9273a6327685904cf5c57073cec6008235eef1e993646af96"
+      },
+      "vbmeta": {
+        "bytes": 131072,
+        "sha256": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6"
+      }
+    },
+    "nova": {
+      "vendor_dlkm": {
+        "bytes": 310378496,
+        "sha256": "300ba169b7e5ea6dca75072dbe4a914c74d6e0c300768e6f4d34b4fef468940a"
+      },
+      "vendor": {
+        "bytes": 1619030016,
+        "sha256": "e92b83a85dbc9fc53cfe78e07f2e350ccb974853ba6107133a29443d8cf15db5"
+      },
+      "dtbo": {
+        "bytes": 25165824,
+        "sha256": "c1ba2ff61f0f495dabd42d4f82cdfbb02334fc5ecfcc9973d1efdf41e0d4ec18"
+      },
+      "vendor_boot": {
+        "bytes": 100663296,
+        "sha256": "ca96dbbc9250308de233c4e2b8b64aaf2bcc4e4476c680d537d31736165473fb"
+      },
+      "boot": {
+        "bytes": 201326592,
+        "sha256": "41e6e665e1ca4f04a51addb885166a7d4beb9cb539e04c2e2870ec1b51e0578c"
+      },
+      "recovery": {
+        "bytes": 104857600,
+        "sha256": "24d9b834839c85e9273a6327685904cf5c57073cec6008235eef1e993646af96"
+      },
+      "vbmeta": {
+        "bytes": 131072,
+        "sha256": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6"
+      }
+    }
+  },
+  "vbmeta_flags": 3,
+  "retained_vbmeta": [
+    "rootless",
+    "nova"
+  ],
+  "disabled_source_fixture": false,
+  "rom_profile": null,
+  "clean_hypert_fixture": true,
+  "device_tested": false
+}

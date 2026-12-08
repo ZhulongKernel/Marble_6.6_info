@@ -1,0 +1,11 @@
+{
+  "exit_code": 0,
+  "negative_without_lock": false,
+  "tested_elf_sha256": "21fbb7191c571f110ae919d39cd3a5d77b8fc0495c265d4ae00ec5c38566f596",
+  "candidate_sha256": "21fbb7191c571f110ae919d39cd3a5d77b8fc0495c265d4ae00ec5c38566f596",
+  "harness_source_sha256": "f5f55080cdfa37f36d0f05dd2d3b796207c4060fef7e103048187b017b1b20fd",
+  "output": "FIRST_TAIL_GAP_BLOCKS_SECOND_TRANSACTION_PASS\nREAL_BIONIC_PTHREAD_TWO_CARRIERS_NO_INTERLEAVING_PASS\n",
+  "real_runtime": "actual stock Android linker, Bionic pthread_create/join and candidate HMI callbacks",
+  "controlled_boundaries": "device open/ioctl/write/close, tail nanosleep gate, and sched_yield counter wrapping real AArch64 syscall124",
+  "limit": "same-process serialization verified; not cross-process, cancellation or real device scheduling/waveform"
+}

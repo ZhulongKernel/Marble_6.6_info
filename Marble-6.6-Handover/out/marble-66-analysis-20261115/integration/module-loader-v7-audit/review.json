@@ -1,0 +1,160 @@
+{
+  "recommendation": "filter_declared_blocklisted_gki",
+  "original_gki_entries": 79,
+  "filtered_gki_entries": 73,
+  "removed_declared_blocklisted_names": [
+    "can_bcm",
+    "can_gw",
+    "can_raw",
+    "kheaders",
+    "ptp_kvm",
+    "vmw_vsock_virtio_transport"
+  ],
+  "filtered_gki_order_preserved": true,
+  "filtered_gki_hard_closure_count": 73,
+  "filtered_gki_hard_closure_missing_files": [],
+  "filtered_gki_hard_closure_blocklisted": [],
+  "strict_preload_preserved": true,
+  "vendor_loader_bytes_preserved": true,
+  "all_441_module_files_preserved": true,
+  "modules_blocklist_preserved": true,
+  "vendor_hard_dependency_closure_pass": true,
+  "soft_dependency_caveat": {
+    "missing_legacy_names": [
+      "qcom_arm_smmu_mod",
+      "subsys_pil_tz"
+    ],
+    "scope": "Existing donor metadata; not introduced by filtering; do not claim universal softdep/hardware compatibility."
+  },
+  "remaining_generic_names": [
+    "gzvm",
+    "zsmalloc",
+    "libarc4",
+    "virtio_pci_modern_dev",
+    "virtio_pci_legacy_dev",
+    "virtio_pci",
+    "virtio_balloon",
+    "cctrng",
+    "virtio_console",
+    "virtio_blk",
+    "zram",
+    "open_dice",
+    "vcpu_stall_detector",
+    "macsec",
+    "mii",
+    "can_dev",
+    "vcan",
+    "slcan",
+    "ppp_generic",
+    "bsd_comp",
+    "ppp_deflate",
+    "ppp_mppe",
+    "pppox",
+    "pptp",
+    "slhc",
+    "wwan",
+    "rtl8150",
+    "r8152",
+    "asix",
+    "ax88179_178a",
+    "cdc_ether",
+    "cdc_eem",
+    "usbnet",
+    "cdc_ncm",
+    "aqc111",
+    "r8153_ecm",
+    "xhci_pci",
+    "xhci_pci_renesas",
+    "usbmon",
+    "cdc_acm",
+    "usbserial",
+    "ftdi_sio",
+    "ptp",
+    "pps_core",
+    "hci_uart",
+    "btsdio",
+    "btbcm",
+    "btqca",
+    "8021q",
+    "can",
+    "bluetooth",
+    "rfcomm",
+    "hidp",
+    "l2tp_core",
+    "l2tp_ppp",
+    "tipc",
+    "diag",
+    "rfkill",
+    "9pnet",
+    "9pnet_fd",
+    "6lowpan",
+    "nhc_dest",
+    "nhc_fragment",
+    "nhc_hop",
+    "nhc_ipv6",
+    "nhc_mobility",
+    "nhc_routing",
+    "nhc_udp",
+    "ieee802154_6lowpan",
+    "ieee802154",
+    "ieee802154_socket",
+    "mac802154",
+    "nfc"
+  ],
+  "metadata_before": {
+    "modules.dep": {
+      "bytes": 121959,
+      "sha256": "7dc7a1aeb077aebf214dcb36181ec2a780b458e35201be1ad9b5d3b68ef7887a"
+    },
+    "modules.load": {
+      "bytes": 3232,
+      "sha256": "14dc36320c49b92ddee1d9d4b9a1b131898275e51b5e667121e0df8aa8ebda7f"
+    },
+    "modules.load.gki": {
+      "bytes": 728,
+      "sha256": "84e04ad3fb6b3d16034334b40f51b485a0b0fb4ca70901acbfabae83b03c725a"
+    },
+    "modules.blocklist": {
+      "bytes": 1431,
+      "sha256": "5638fe1e09453e8e667be3105f1537ad57048ef469671df6698761d8dd53afbf"
+    },
+    "modules.softdep": {
+      "bytes": 852,
+      "sha256": "67013e13732e2e996f710014fade53dc3ce660d1503303585404b37fbeb5553a"
+    }
+  },
+  "filtered_gki_hard_closure_pass": true,
+  "gki_filtered_preload_dependency_closure_pass": true,
+  "removed_blocklisted_gki": [
+    "can_bcm",
+    "can_gw",
+    "can_raw",
+    "kheaders",
+    "ptp_kvm",
+    "vmw_vsock_virtio_transport"
+  ],
+  "before_count": 79,
+  "after_count": 73,
+  "elf_modinfo_depends_checked_modules": 441,
+  "runtime_log_corroboration": {
+    "non_blocklisted_successful_modprobe_loaded": 71,
+    "already_loaded_first_stage": [
+      "rfkill",
+      "libarc4"
+    ],
+    "all_73_have_success_evidence": true,
+    "other_modprobe_failed_entries": 0,
+    "no_unknown_symbol_or_invalid_module_marker_found": true
+  },
+  "status": "PASS_FINAL_SIGNED_PARTITION_REVIEW_RUNTIME_UNVERIFIED",
+  "actual_final_images_verified": true,
+  "actual_filesystem_review": "actual-filesystem.json",
+  "actual_crypto_lineage_review": "actual-avb-and-lineage.json",
+  "full_vendor_dlkm_hashtree_avbtool_verified": true,
+  "actual_final_image_sha256": {
+    "vendor_dlkm.img": "8677e75c951d22874be37a2aaebef99327fd0f8813d6e2b291d123072f659ecf",
+    "vbmeta.img": "d091f40dab4585a216b9c98af20863c410c818f62b5ceb6af44edc44ab160e7d"
+  },
+  "runtime_test_result": "NOT_RUN",
+  "updated_utc": "2026-11-15T14:10:14.575318+00:00"
+}

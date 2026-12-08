@@ -1,0 +1,18 @@
+98d4906f3b706e7cc0f5a1cbb57032ac7a8fa2064472a8942eafcfa7131e71a3  /dev/block/bootdevice/by-name/recovery_a
+modules = ["rfkill", "qrtr-mhi", "cnss2", "cnss_prealloc", "cnss_utils", "cnss_plat_ipc_qmi_svc", "cnss_nl", "qca_cld3_qca6490"]
+name = "wlan/qca_cld/qca6490/WCNSS_qcom_cfg.ini"
+path = "/vendor/etc/wifi/qca6490/WCNSS_qcom_cfg.ini"
+constant_pulse = true
+qcom_hv_haptics 131072 0 - Live 0x0000000000000000
+N: Name="qcom-hv-haptics"
+P: Phys=
+S: Sysfs=/devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-03/c42d000.qcom,spmi:qcom,pm8350b@3:qcom,hv-haptics@f000/input/input6
+U: Uniq=
+H: Handlers=event6 
+B: PROP=0
+B: EV=200001
+B: FF=120270000 0
+
+I: Bus=0000 Vendor=beef Product=dead Version=28bb
+root           198     1  463044  75076 do_sys_poll         0 S recovery
+[   13.083449] loaded /vendor_dlkm/lib/modules/qcom-hv-haptics.ko

@@ -1,0 +1,21 @@
+Result: Parcel(	
+0x00000000: 00000000 0000000c 00007530 00007530 '........0u..0u..'
+0x00000010: 000080e8 000080e8 00008ca0 00008ca0 '................'
+0x00000020: 00009470 00009470 00009c40 00009c40 'p...p...@...@...'
+0x00000030: 0000dac0 0000dac0                   '........        ')
+DRV_NAME=ir-spi
+DEV_NAME=IR SPI
+DM,FC    Y android.hardware.biometrics.fingerprint@2.1::IBiometricsFingerprint/default                            0/2        2355   
+DM,FC    Y android.hardware.bluetooth@1.0::IBluetoothHci/default                                                  0/1        1373   
+DM,FC    Y android.hardware.gnss@1.0::IGnss/default                                                               0/1        1385   
+DM,FC    Y android.hardware.gnss@1.1::IGnss/default                                                               0/1        1385   
+DM,FC    Y android.hardware.gnss@2.0::IGnss/default                                                               0/1        1385   
+DM,FC    Y android.hardware.gnss@2.1::IGnss/default                                                               0/1        1385   
+DM,FC    Y android.hardware.ir@1.0::IConsumerIr/default                                                           0/1        1397   
+DM,FC    Y com.fingerprints.extension@3.0::IFingerprintNavigation/default                                         0/2        2355   
+DM,FC    Y com.fingerprints.extension@3.0::IFingerprintSensorTest/default                                         0/2        2355   
+DM,FC    Y vendor.xiaomi.cit.bluetooth@1.0::IBluetoothService/default                                             0/2        2386   
+DM,FC    Y vendor.xiaomi.hardware.fingerprintextension@1.0::IXiaomiFingerprint/default                            0/2        2355   
+FC    ? android.hardware.bluetooth@1.0::IBluetoothHci/default                            N/A        1373   1373
+FC    ? android.hardware.gnss@2.1::IGnss/default                                         N/A        1385   1385
+FC    ? android.hardware.ir@1.0::IConsumerIr/default                                     N/A        1397   1397

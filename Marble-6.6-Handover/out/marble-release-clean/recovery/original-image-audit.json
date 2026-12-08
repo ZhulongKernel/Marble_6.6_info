@@ -1,0 +1,123 @@
+{
+  "r20_image_sha256": "2e2d4e5bbfc3a86f73ae1bd67d38cf8f004bb4600b67df300720709fdadff0a5",
+  "stock_image_sha256": "707cc936e55169fcfc208b4faa92bea27310067b1cfebd6d8965ba2ffe400303",
+  "kernel": {
+    "compressed_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "head": "",
+    "stock_equal": true,
+    "format": "absent"
+  },
+  "entries": {
+    "system/bin/recovery": {
+      "bytes": 8864896,
+      "sha256": "462c099211f77332bbb4abf8e85b2bdc35ec56bccec840a5c25f6726940ab48c",
+      "matches_stock_recovery_member": false,
+      "home_strings": [
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ab_glyph_rasterizer-0.1.10/src/raster.rs",
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/abootimg-oxide-0.5.2/src/standard.rs",
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/abootimg-oxide-0.5.2/src/standard.rsWhile parsing field 'ramdisk_size' in HeaderV0While parsing field 'ramdisk_addr' in HeaderV0While parsing field 'second_bootloader_size' in HeaderV0While parsing field '",
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/abootimg-oxide-0.5.2/src/version.rsV0V1V2While parsing field 'kernel_size' in HeaderV3While parsing field 'osversionpatch' in HeaderV3While parsing field 'header_size' in HeaderV3While parsing field 'heade",
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/abootimg-oxide-0.5.2/src/version.rsWhile parsing field 'header_version' in VendorHeader<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/abootimg-oxide-0.5.2/src/vendor.rsWhile par",
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aead-0.5.2/src/lib.rs",
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aes-0.8.4/src/soft/fixslice64.rs",
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aes-gcm-0.10.3/src/lib.rs"
+      ],
+      "n_unique_home_samples": 480,
+      "has_module_sig_trailer": null
+    },
+    "system/etc/copylib.txt": {
+      "bytes": 1560,
+      "sha256": "9f0b67dc951163f0bed62e26bb2a14b95b6f75ed533233263ccf984f06acf9e3",
+      "matches_stock_recovery_member": true,
+      "home_strings": [
+        "/home/work/mnt/miui_codes1/build_home_rom/out/target/product/marble/system/lib64/libcap.so",
+        "/home/work/mnt/miui_codes1/build_home_rom/out/target/product/marble/system/lib64/libsysutils.so"
+      ],
+      "n_unique_home_samples": 2,
+      "has_module_sig_trailer": null
+    },
+    "vendor/lib/modules/adsp_loader_dlkm.ko": {
+      "bytes": 293704,
+      "sha256": "63d68f3cf4e3191ad9d35393255337f510a2c67538dc99cd5f9c5ba7411dc61f",
+      "matches_stock_recovery_member": true,
+      "home_strings": [
+        "/home/work/mnt/miui_codes1/build_home_rom",
+        "/home/work/mnt/miui_codes1/build_home_rom/out/target/product/marble/obj/DLKM_OBJ/kernel_platform/msm-kernel"
+      ],
+      "n_unique_home_samples": 2,
+      "has_module_sig_trailer": false
+    },
+    "vendor/lib/modules/gpr_dlkm.ko": {
+      "bytes": 321440,
+      "sha256": "c0b584ca0c08bd405c469728e7cadbd3b9a6128c6fe02e1d8c58990b164a85e0",
+      "matches_stock_recovery_member": true,
+      "home_strings": [
+        "/home/work/mnt/miui_codes1/build_home_rom",
+        "/home/work/mnt/miui_codes1/build_home_rom/out/target/product/marble/obj/DLKM_OBJ/kernel_platform/msm-kernel"
+      ],
+      "n_unique_home_samples": 2,
+      "has_module_sig_trailer": false
+    },
+    "vendor/lib/modules/q6_notifier_dlkm.ko": {
+      "bytes": 312888,
+      "sha256": "7c20c48728553f5e026dcd725bf6d38fd01f5159eb029ff61caf7fbb9c165a8b",
+      "matches_stock_recovery_member": true,
+      "home_strings": [
+        "/home/work/mnt/miui_codes1/build_home_rom",
+        "/home/work/mnt/miui_codes1/build_home_rom/out/target/product/marble/obj/DLKM_OBJ/kernel_platform/msm-kernel"
+      ],
+      "n_unique_home_samples": 2,
+      "has_module_sig_trailer": false
+    },
+    "vendor/lib/modules/q6_pdr_dlkm.ko": {
+      "bytes": 136368,
+      "sha256": "b5c0cd275e47a399ed73b68adb401f7dfad3e4cafebea8d2e8521edf45143716",
+      "matches_stock_recovery_member": true,
+      "home_strings": [
+        "/home/work/mnt/miui_codes1/build_home_rom/out/target/product/marble/obj/DLKM_OBJ/kernel_platform/msm-kernel"
+      ],
+      "n_unique_home_samples": 1,
+      "has_module_sig_trailer": false
+    },
+    "vendor/lib/modules/snd_event_dlkm.ko": {
+      "bytes": 277048,
+      "sha256": "f45b0ace37ab6c4a523569d7e05f27f572c8553d57ad0a5225845de8a3c378c5",
+      "matches_stock_recovery_member": true,
+      "home_strings": [
+        "/home/work/mnt/miui_codes1/build_home_rom",
+        "/home/work/mnt/miui_codes1/build_home_rom/out/target/product/marble/obj/DLKM_OBJ/kernel_platform/msm-kernel"
+      ],
+      "n_unique_home_samples": 2,
+      "has_module_sig_trailer": false
+    },
+    "vendor/lib/modules/spf_core_dlkm.ko": {
+      "bytes": 302008,
+      "sha256": "e257558bcf066eee736cce9100652d00626d72045d5a6f089cc2153311345d60",
+      "matches_stock_recovery_member": true,
+      "home_strings": [
+        "/home/work/mnt/miui_codes1/build_home_rom",
+        "/home/work/mnt/miui_codes1/build_home_rom/out/target/product/marble/obj/DLKM_OBJ/kernel_platform/msm-kernel"
+      ],
+      "n_unique_home_samples": 2,
+      "has_module_sig_trailer": false
+    },
+    "skyward/system-init": {
+      "bytes": 1042008,
+      "sha256": "f6ec5468f53d5373901cf16bcfa8bb31c12e45a755bd9bdef107522f4c602b48",
+      "matches_stock_recovery_member": false,
+      "home_strings": [
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/abootimg-oxide-0.5.2/src/standard.rs",
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/abootimg-oxide-0.5.2/src/standard.rsWhile parsing field 'ramdisk_size' in HeaderV0While parsing field 'ramdisk_addr' in HeaderV0While parsing field 'second_bootloader_size' in HeaderV0While parsing field '",
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/abootimg-oxide-0.5.2/src/version.rsV0V1V2While parsing field 'kernel_size' in HeaderV3While parsing field 'osversionpatch' in HeaderV3While parsing field 'header_size' in HeaderV3While parsing field 'heade",
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anyhow-1.0.104/src/error.rs",
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anyhow-1.0.104/src/fmt.rs",
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cpio-0.4.1/src/newc.rs",
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lz4_flex-0.14.0/src/block/decompress_safe.rs",
+        "<WSL_HOME>/skyward-cargo/registry/src/index.crates.io-1949cf8c6b5b557f/lz4_flex-0.14.0/src/fastcpy.rs"
+      ],
+      "n_unique_home_samples": 32,
+      "has_module_sig_trailer": null
+    }
+  }
+}

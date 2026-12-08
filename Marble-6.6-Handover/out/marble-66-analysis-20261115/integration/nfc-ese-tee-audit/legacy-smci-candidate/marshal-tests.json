@@ -1,0 +1,27 @@
+{
+  "exit_code": 0,
+  "candidate_source_sha256": "e1e8d0d94a1cb48d165e4f83f483f9a52e393dc66e452558abfe771d02890fd3",
+  "extracted_functions_sha256": {
+    "get_fd_for_obj_pending": "e0fd4acfda29c81bfe2633a970fb358953c137dfd6a07fb357dc3a483153d2da",
+    "get_fd_for_obj": "594f76792983d10539cebad333ce46373493e5960415e3a8c11b1b073074ae30",
+    "get_uhandle_from_tzhandle": "4e48b148d091f8cece039366ddc2cad4cadf38b44d0dc7581f2321b9591c6b71",
+    "smci_get_uhandle_pending": "02cae58f1ef1cfd1bc85043857159e097574af04ceb73959d40e896e8189e3ce",
+    "marshal_in_tzcb_req": "1bacf89cb65fbdbf3e6ae2322369cf1fa9cab1080581f396074ab98d2d51d4ab",
+    "marshal_out_invoke_req": "d36bc38d008631509a90eb1e42993dc3bde20740ebc99258f74c6e682bfaf0c0"
+  },
+  "command": [
+    "clang-21",
+    "-O1",
+    "-g",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-Wno-unused-function",
+    "-fsanitize=address,undefined",
+    "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ese-tee-audit/legacy-smci-candidate/test_marshal_generated.c",
+    "-o",
+    "/var/tmp/marble-smci-marshal-test"
+  ],
+  "output": "EXACT_CALLBACK_AND_INVOKE_MARSHALLERS_LEGACY_FAULT_ROLLBACK_BORROWED_FD_NATIVE_SUCCESS_CANARIES_PASS\n",
+  "limits": "Exact production functions; kernel allocation/file/user-copy/memory-region/CB ref boundaries modeled, secure-world not executed. Both strides use pending resource mode; native NULL pending publication remains original and has known pre-existing failure cleanup limits."
+}

@@ -1,0 +1,16 @@
+Stock 5.10 module
+58c230b912768bdb4ca7c6e7f47da23c1548b984a331f726413cfbef74a01c1c  <WORKSPACE_ROOT>/out/marble-66-analysis-20261115/stock/dlkm-files/smcinvoke_mod.ko
+    7a08: 1400001b     	b	0x7a74 <smcinvoke_ioctl$0263c3f7c8c51ffeff9a1c0f675a73b7+0xf4>
+    7a0c: 52930069     	mov	w9, #0x9803             // =38915
+    7a10: 72b80089     	movk	w9, #0xc004, lsl #16
+    7a14: 6b09027f     	cmp	w19, w9
+    7a18: 540002a0     	b.eq	0x7a6c <smcinvoke_ioctl$0263c3f7c8c51ffeff9a1c0f675a73b7+0xec>
+    7a1c: 52930089     	mov	w9, #0x9804             // =38916
+Current 6.6 module from verified vendor_dlkm_a
+a3e5af0913c5fa7c62b0a2280fcade29ab57b48b78862c184100bd6143e2e8b3  ../smcinvoke_dlkm.ko
+    76c8: 540013e0     	b.eq	0x7944 <smcinvoke_ioctl+0x31c>
+    76cc: 52930068     	mov	w8, #0x9803             // =38915
+    76d0: 72b80208     	movk	w8, #0xc010, lsl #16
+    76d4: 6b0802df     	cmp	w22, w8
+    76d8: 5400c5c1     	b.ne	0x8f90 <smcinvoke_ioctl+0x1968>
+    76dc: 12800008     	mov	w8, #-0x1               // =-1

@@ -1,0 +1,37 @@
+{
+  "exit_code": 0,
+  "candidate_source_sha256": "020a40ae0156ab11e44c33b4d3ec22676385832f3ff2bcc672c75db3c4f7bb77",
+  "extracted_functions_sha256": {
+    "get_fd_for_obj_pending": "cb3f33b061e0cc9a37c69925c785109a3f0fe863b7f52383dab2c153abaecaee",
+    "get_fd_for_obj": "594f76792983d10539cebad333ce46373493e5960415e3a8c11b1b073074ae30",
+    "get_uhandle_from_tzhandle": "4e48b148d091f8cece039366ddc2cad4cadf38b44d0dc7581f2321b9591c6b71",
+    "smci_get_uhandle_pending": "02cae58f1ef1cfd1bc85043857159e097574af04ceb73959d40e896e8189e3ce",
+    "marshal_in_tzcb_req": "b1df0af394a0159866b2d8d3ee9e55992e7bfab59483b957af107676f552ac25",
+    "marshal_out_invoke_req": "03ed2406a710741dca197a52545150ebe1bca974b5ae81857885a17f512c519c"
+  },
+  "production_headers_sha256": {
+    "smcinvoke_legacy_abi.h": "48e4a6ac3551003e29ce96775070d166d8094ff2be1a6d6b7718584330a53dab",
+    "smcinvoke_legacy_resources.h": "cbc5747224a5cc940de8a604fbe297cb02b0f3540599d8c3d79c2a4575786ea4",
+    "smcinvoke_legacy_owner.h": "a1bb081540f3e2c53f83060df84462f5975be0313edcc941d9436cfb4e0c72b1"
+  },
+  "model_source_sha256": {
+    "test_marshal_prefix.c": "4eb1f89768dbea5e4a5efc495599b58b4f860bcc09ef8da8f527c6f01609f29a",
+    "owner_test_kernel_model.h": "c85bfad24009c36ec8a304763f789afa31cf374960d5d93f7ef8e85e778580d4",
+    "test_marshal_suffix.c": "89ff7cf736aac1b2e06ddc7f1ca32a457db76978664c6bbb245c49a12acf463d"
+  },
+  "command": [
+    "clang-21",
+    "-O1",
+    "-g",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-Wno-unused-function",
+    "-fsanitize=address,undefined",
+    "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ese-tee-audit/legacy-smci-v2-candidate/test_marshal_generated.c",
+    "-o",
+    "/var/tmp/marble-smci-marshal-test"
+  ],
+  "output": "EXACT_MARSHALLERS_OWNER_WORKER_DUPLICATE_REFS_COPY_ALLOC_SHM_FAILURES_QUARANTINE_DEFERRED_FPUT_CAP4096_200_PTHREAD_RUNS_PASS\n",
+  "limits": "Exact production functions; kernel allocation/file/user-copy/memory-region/CB ref boundaries modeled, secure-world not executed. Both strides use pending ownership mode; real pthread producer concurrency with the exact owner worker, deferred-fput boundary model and 4096-node limit. Native NULL pending publication remains original and has known pre-existing failure cleanup limits. Quarantine test teardown is a harness-only external resolution; production retains the owner and module reference."
+}

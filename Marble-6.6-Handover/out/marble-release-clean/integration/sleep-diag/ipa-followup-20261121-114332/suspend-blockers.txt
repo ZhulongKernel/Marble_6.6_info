@@ -1,0 +1,33 @@
+=== active wake locks and suspend blockers ===
+Wake Locks: size=2
+  PARTIAL_WAKE_LOCK                 'fiid-sync' DISABLED (uid=10311 isFrozen=false isAttributedUidCached=false pid=20339 pkg=com.github.android powerGroupId=0)
+  DOZE_WAKE_LOCK                    'dream:doze' ACQ=-20m55s447ms (uid=1000 isFrozen=false isAttributedUidCached=false pid=2378 pkg=android powerGroupId=0)
+
+Suspend Blockers: size=5
+  PowerManagerService.Booting: ref count=0 []
+  PowerManagerService.WakeLocks: ref count=0 []
+  PowerManagerService.Display: ref count=0 []
+  PowerManagerService.Broadcasts: ref count=0 []
+  PowerManagerService.WirelessChargerDetector: ref count=0 []
+
+Display Power: com.android.server.power.PowerManagerService$3@2e561f
+=== SystemSuspend wakeup reasons ===
+Wakeups:
+WakeupInfo{name: Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_LAN_CONS, count: 12}
+WakeupInfo{name: Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS rmnet_ipa867770170 rmnet_ctl IPA_CLIENT_APPS_LAN_CONS, count: 7}
+WakeupInfo{name: Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS rmnet_ctl, count: 47}
+WakeupInfo{name: Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_LAN_CONS IPA_WS, count: 1}
+WakeupInfo{name: Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS rmnet_ipa867770170 rmnet_ctl, count: 11}
+WakeupInfo{name: Abort: Pending Wakeup Sources: NETLINK, count: 400}
+WakeupInfo{name: Abort: Last active Wakeup Source: eventpoll, count: 66}
+WakeupInfo{name: Abort: Last active Wakeup Source: qrtr_ws, count: 2}
+WakeupInfo{name: Abort: Pending Wakeup Sources: userspace-abort, count: 1}
+WakeupInfo{name: Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS userspace-abort rmnet_ctl, count: 1}
+WakeupInfo{name: Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS, count: 2}
+WakeupInfo{name: Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS IPA_CLIENT_APPS_WAN_COAL_CONS rmnet_ctl IPA_WS, count: 1}
+WakeupInfo{name: Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS rmnet_ctl IPA_CLIENT_APPS_LAN_CONS, count: 6}
+WakeupInfo{name: Abort: Pending Wakeup Sources: rmnet_ipa867770170, count: 2}
+
+=== kernel net clients ===
+/sys/power/pm_debug_messages
+0

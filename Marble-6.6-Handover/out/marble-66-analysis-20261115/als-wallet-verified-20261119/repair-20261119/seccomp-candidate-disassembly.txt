@@ -1,0 +1,145 @@
+
+<WSL_HOME>/marble-repair-xFkjqa/out/vmlinux:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+ffffffc0801de69c <seccomp_filter_release>:
+ffffffc0801de69c: 39411008     	ldrb	w8, [x0, #0x44]
+ffffffc0801de6a0: 36100248     	tbz	w8, #0x2, 0xffffffc0801de6e8 <seccomp_filter_release+0x4c>
+ffffffc0801de6a4: d503233f     	paciasp
+ffffffc0801de6a8: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ffffffc0801de6ac: a9014ff4     	stp	x20, x19, [sp, #0x10]
+ffffffc0801de6b0: 910003fd     	mov	x29, sp
+ffffffc0801de6b4: aa0003f3     	mov	x19, x0
+ffffffc0801de6b8: f9444000     	ldr	x0, [x0, #0x880]
+ffffffc0801de6bc: 943b8be9     	bl	0xffffffc0810c1660 <_raw_spin_lock_irq>
+ffffffc0801de6c0: f9444260     	ldr	x0, [x19, #0x880]
+ffffffc0801de6c4: f9447a74     	ldr	x20, [x19, #0x8f0]
+ffffffc0801de6c8: f9047a7f     	str	xzr, [x19, #0x8f0]
+ffffffc0801de6cc: 943b8c41     	bl	0xffffffc0810c17d0 <_raw_spin_unlock_irq>
+ffffffc0801de6d0: aa1403e0     	mov	x0, x20
+ffffffc0801de6d4: 97ffffa8     	bl	0xffffffc0801de574 <seccomp_release_detached_filter>
+ffffffc0801de6d8: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+ffffffc0801de6dc: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ffffffc0801de6e0: d50323bf     	autiasp
+ffffffc0801de6e4: d65f03c0     	ret
+ffffffc0801de6e8: d4210000     	brk	#0x800
+ffffffc0801de6ec: d65f03c0     	ret
+
+
+<WSL_HOME>/marble-repair-xFkjqa/out/vmlinux:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+ffffffc0801de574 <seccomp_release_detached_filter>:
+ffffffc0801de574: d503233f     	paciasp
+ffffffc0801de578: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+ffffffc0801de57c: a90157f6     	stp	x22, x21, [sp, #0x10]
+ffffffc0801de580: a9024ff4     	stp	x20, x19, [sp, #0x20]
+ffffffc0801de584: 910003fd     	mov	x29, sp
+ffffffc0801de588: b4000700     	cbz	x0, 0xffffffc0801de668 <seccomp_release_detached_filter+0xf4>
+ffffffc0801de58c: aa0003f3     	mov	x19, x0
+ffffffc0801de590: 12800014     	mov	w20, #-0x1      // =-1
+ffffffc0801de594: 52800035     	mov	w21, #0x1       // =1
+ffffffc0801de598: aa0003f6     	mov	x22, x0
+ffffffc0801de59c: 14000003     	b	0xffffffc0801de5a8 <seccomp_release_detached_filter+0x34>
+ffffffc0801de5a0: f9404ad6     	ldr	x22, [x22, #0x90]
+ffffffc0801de5a4: b4000356     	cbz	x22, 0xffffffc0801de60c <seccomp_release_detached_filter+0x98>
+ffffffc0801de5a8: 910012c0     	add	x0, x22, #0x4
+ffffffc0801de5ac: 1400000f     	b	0xffffffc0801de5e8 <seccomp_release_detached_filter+0x74>
+ffffffc0801de5b0: b8740008     	ldaddl	w20, w8, [x0]
+ffffffc0801de5b4: 7100051f     	cmp	w8, #0x1
+ffffffc0801de5b8: 54000261     	b.ne	0xffffffc0801de604 <seccomp_release_detached_filter+0x90>
+ffffffc0801de5bc: d50339bf     	dmb	ishld
+ffffffc0801de5c0: aa1603e8     	mov	x8, x22
+ffffffc0801de5c4: f84e0d09     	ldr	x9, [x8, #0xe0]!
+ffffffc0801de5c8: eb08013f     	cmp	x9, x8
+ffffffc0801de5cc: 54fffea0     	b.eq	0xffffffc0801de5a0 <seccomp_release_detached_filter+0x2c>
+ffffffc0801de5d0: 910362c0     	add	x0, x22, #0xd8
+ffffffc0801de5d4: 52800061     	mov	w1, #0x3        // =3
+ffffffc0801de5d8: 52800022     	mov	w2, #0x1        // =1
+ffffffc0801de5dc: 52800203     	mov	w3, #0x10       // =16
+ffffffc0801de5e0: 97fcf4a0     	bl	0xffffffc08011b860 <__wake_up>
+ffffffc0801de5e4: 17ffffef     	b	0xffffffc0801de5a0 <seccomp_release_detached_filter+0x2c>
+ffffffc0801de5e8: f9800011     	prfm	pstl1strm, [x0]
+ffffffc0801de5ec: 885f7c08     	ldxr	w8, [x0]
+ffffffc0801de5f0: 4b150109     	sub	w9, w8, w21
+ffffffc0801de5f4: 880afc09     	stlxr	w10, w9, [x0]
+ffffffc0801de5f8: 35ffffaa     	cbnz	w10, 0xffffffc0801de5ec <seccomp_release_detached_filter+0x78>
+ffffffc0801de5fc: 7100051f     	cmp	w8, #0x1
+ffffffc0801de600: 54fffde0     	b.eq	0xffffffc0801de5bc <seccomp_release_detached_filter+0x48>
+ffffffc0801de604: 7100011f     	cmp	w8, #0x0
+ffffffc0801de608: 540003ad     	b.le	0xffffffc0801de67c <seccomp_release_detached_filter+0x108>
+ffffffc0801de60c: 12800014     	mov	w20, #-0x1      // =-1
+ffffffc0801de610: 52800035     	mov	w21, #0x1       // =1
+ffffffc0801de614: 1400000c     	b	0xffffffc0801de644 <seccomp_release_detached_filter+0xd0>
+ffffffc0801de618: b8740268     	ldaddl	w20, w8, [x19]
+ffffffc0801de61c: 7100051f     	cmp	w8, #0x1
+ffffffc0801de620: 54000201     	b.ne	0xffffffc0801de660 <seccomp_release_detached_filter+0xec>
+ffffffc0801de624: d50339bf     	dmb	ishld
+ffffffc0801de628: a9490276     	ldp	x22, x0, [x19, #0x90]
+ffffffc0801de62c: 9430cd9f     	bl	0xffffffc080e11ca8 <bpf_prog_destroy>
+ffffffc0801de630: aa1303e0     	mov	x0, x19
+ffffffc0801de634: 9404f265     	bl	0xffffffc08031afc8 <kfree>
+ffffffc0801de638: aa1603f3     	mov	x19, x22
+ffffffc0801de63c: b5fffed6     	cbnz	x22, 0xffffffc0801de614 <seccomp_release_detached_filter+0xa0>
+ffffffc0801de640: 1400000a     	b	0xffffffc0801de668 <seccomp_release_detached_filter+0xf4>
+ffffffc0801de644: f9800271     	prfm	pstl1strm, [x19]
+ffffffc0801de648: 885f7e68     	ldxr	w8, [x19]
+ffffffc0801de64c: 4b150109     	sub	w9, w8, w21
+ffffffc0801de650: 880afe69     	stlxr	w10, w9, [x19]
+ffffffc0801de654: 35ffffaa     	cbnz	w10, 0xffffffc0801de648 <seccomp_release_detached_filter+0xd4>
+ffffffc0801de658: 7100051f     	cmp	w8, #0x1
+ffffffc0801de65c: 54fffe40     	b.eq	0xffffffc0801de624 <seccomp_release_detached_filter+0xb0>
+ffffffc0801de660: 7100011f     	cmp	w8, #0x0
+ffffffc0801de664: 5400012d     	b.le	0xffffffc0801de688 <seccomp_release_detached_filter+0x114>
+ffffffc0801de668: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+ffffffc0801de66c: a94157f6     	ldp	x22, x21, [sp, #0x10]
+ffffffc0801de670: a8c37bfd     	ldp	x29, x30, [sp], #0x30
+ffffffc0801de674: d50323bf     	autiasp
+ffffffc0801de678: d65f03c0     	ret
+ffffffc0801de67c: 52800061     	mov	w1, #0x3        // =3
+ffffffc0801de680: 9415114b     	bl	0xffffffc080722bac <refcount_warn_saturate>
+ffffffc0801de684: 17ffffe2     	b	0xffffffc0801de60c <seccomp_release_detached_filter+0x98>
+ffffffc0801de688: aa1303e0     	mov	x0, x19
+ffffffc0801de68c: 52800061     	mov	w1, #0x3        // =3
+ffffffc0801de690: 94151147     	bl	0xffffffc080722bac <refcount_warn_saturate>
+ffffffc0801de694: 17fffff5     	b	0xffffffc0801de668 <seccomp_release_detached_filter+0xf4>
+
+
+<WSL_HOME>/marble-repair-xFkjqa/out/vmlinux:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+ffffffc080d2c9b4 <disable_seccomp>:
+ffffffc080d2c9b4: d503233f     	paciasp
+ffffffc080d2c9b8: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+ffffffc080d2c9bc: a9014ff4     	stp	x20, x19, [sp, #0x10]
+ffffffc080d2c9c0: 910003fd     	mov	x29, sp
+ffffffc080d2c9c4: d5384114     	mrs	x20, SP_EL0
+ffffffc080d2c9c8: b948ea88     	ldr	w8, [x20, #0x8e8]
+ffffffc080d2c9cc: 340001c8     	cbz	w8, 0xffffffc080d2ca04 <disable_seccomp+0x50>
+ffffffc080d2c9d0: f9444280     	ldr	x0, [x20, #0x880]
+ffffffc080d2c9d4: 940e5323     	bl	0xffffffc0810c1660 <_raw_spin_lock_irq>
+ffffffc080d2c9d8: f9447a93     	ldr	x19, [x20, #0x8f0]
+ffffffc080d2c9dc: 1400000e     	b	0xffffffc080d2ca14 <disable_seccomp+0x60>
+ffffffc080d2c9e0: 52810008     	mov	w8, #0x800      // =2048
+ffffffc080d2c9e4: f828129f     	stclr	x8, [x20]
+ffffffc080d2c9e8: b908ea9f     	str	wzr, [x20, #0x8e8]
+ffffffc080d2c9ec: f9047a9f     	str	xzr, [x20, #0x8f0]
+ffffffc080d2c9f0: b908ee9f     	str	wzr, [x20, #0x8ec]
+ffffffc080d2c9f4: f9444280     	ldr	x0, [x20, #0x880]
+ffffffc080d2c9f8: 940e5376     	bl	0xffffffc0810c17d0 <_raw_spin_unlock_irq>
+ffffffc080d2c9fc: aa1303e0     	mov	x0, x19
+ffffffc080d2ca00: 97d2c6dd     	bl	0xffffffc0801de574 <seccomp_release_detached_filter>
+ffffffc080d2ca04: a9414ff4     	ldp	x20, x19, [sp, #0x10]
+ffffffc080d2ca08: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+ffffffc080d2ca0c: d50323bf     	autiasp
+ffffffc080d2ca10: d65f03c0     	ret
+ffffffc080d2ca14: 52810008     	mov	w8, #0x800      // =2048
+ffffffc080d2ca18: f9800291     	prfm	pstl1strm, [x20]
+ffffffc080d2ca1c: c85f7e89     	ldxr	x9, [x20]
+ffffffc080d2ca20: 8a280129     	bic	x9, x9, x8
+ffffffc080d2ca24: c80a7e89     	stxr	w10, x9, [x20]
+ffffffc080d2ca28: 35ffffaa     	cbnz	w10, 0xffffffc080d2ca1c <disable_seccomp+0x68>
+ffffffc080d2ca2c: 17ffffef     	b	0xffffffc080d2c9e8 <disable_seccomp+0x34>

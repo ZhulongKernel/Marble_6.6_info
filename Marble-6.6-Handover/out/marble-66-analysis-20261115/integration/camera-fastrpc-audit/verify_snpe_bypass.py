@@ -1,0 +1,32 @@
+import pathlib,hashlib,json,struct
+r=pathlib.Path(r'<WORKSPACE_ROOT>\out\marble-66-analysis-20261115');d=r/'integration/camera-fastrpc-audit'
+def elf(p):
+ b=p.read_bytes();ph=struct.unpack_from('<Q',b,32)[0];es,n=struct.unpack_from('<HH',b,54);segs=[struct.unpack_from('<IIQQQQQQ',b,ph+i*es) for i in range(n)]
+ def data(va,n):
+  o=next(x[2]+va-x[3] for x in segs if x[0]==1 and x[3]<=va<x[3]+x[5]);return b[o:o+n]
+ return b,data
+b,f=elf(d/'stock-libXMFaceFocus.so');scene,g=elf(d/'stock-libcamera_scene.so')
+# Bind review to exact actual instruction bytes, and decode both branch destinations.
+assert f(0x68914,8).hex()=='00084039c0035fd6' # ldrb w0,[x0,#2]; ret
+assert f(0x612e0,4).hex()=='8d1d0094' # bl original isByPass
+w=struct.unpack('<I',f(0x612e4,4))[0];assert w==0x360001c0
+assert 0x612e4+(((w>>5)&0x3fff)<<2)==0x6131c
+w=struct.unpack('<I',f(0x61318,4))[0];assert w==0x14000098 and 0x61318+((w&0x3ffffff)<<2)==0x61578
+assert f(0x6157c,4).hex()=='f4031f2a' and f(0x61590,4).hex()=='e003142a' # original bypass return0
+assert g(0x5684,4).hex()=='1f050071' # compare global disable to1
+assert g(0x5688,4).hex()=='61010054' # not equal enters real model init
+assert b'persist.vendor.camera.facesdk.fddisable\0' in b
+assert g(0x1b48d,50).split(b'\0')[0]==b'persist.vendor.camera.aiscene.disable.function'
+assert g(0x1b3c4,50).split(b'\0')[0]==b'persist.vendor.camera.aiscene.disable.debug'
+log=r/'device-test/attempt-6/after-camera-failure/logcat.txt';lines=log.read_text(errors='replace').splitlines();selected=[]
+for i,line in enumerate(lines,1):
+ if '18363' in line and any(s in line for s in ['Created user PD on domain 3','Signed session already open','set_unsigned_pd_attribute failed','remote_session_control failed for request ID 2','Fatal signal 11','fastrpc_enable_kernel_optimizations']):selected.append({'line':i,'text':line})
+report={'status':'EXACT_STOCK_OPTIONAL_FEATURE_BYPASS_STATIC_PASS_DEVICE_TEST_PENDING','scope':'Offline review only; no phone or partition changes by reviewer','inputs':{p.name:{'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in [log,d/'stock-libXMFaceFocus.so',d/'stock-libcamera_scene.so',d/'XMFace-bypass-detect.asm',d/'XMFace-properties.asm',d/'XMFace-runtime.asm',d/'stock-camera-scene.asm']},'observed_failure':selected,'causality_boundary':'Created signed userPD on thread20465 precedes unsigned request error5 on thread20544 and same-thread SNPE unwind SIGSEGV by1ms. This supports session-mode conflict as trigger, not proof of the underlying RPC binding defect or full exception-ABI diagnosis. Kernel optimization EFAULT and remote 0x80000600 are prior distinct errors, not permission denials.','original_supported_controls':[{'property':'persist.vendor.camera.facesdk.fddisable','value':'1','reads':'XMFaceProp constructor0x68684..686c4 stores atoi !=0 in byte+2','gate':'XMFaceImp::detect0x61290→612e0 isByPass0x68914→tbz612e4;true logs and jumps61318→61578;6157c/61590 returns0 at615c4 before SNPE/model detection','cost':'FaceFocus optional detection disabled; no fabricated faces, fdfake remains unchanged','lifetime':'Property captured by per-instance constructor; camera provider service restart needed for a new instance, not phone reboot'},{'property':'persist.vendor.camera.aiscene.disable.function','value':'1','reads':'getter0xa820 reads literalVA0x1b48d;5948 calls getter and5960 stores to global35144 via GOT34f18','gate':'InitCameraSceneModel overloads55e4/5684/57f8 compare global to1 and return before real model initialization;5688 !=1 enters real SNPE path56b4..570c','cost':'AI scene classification disabled; do not claim AI runtime repaired','not_this_property':'persist.vendor.camera.aiscene.disable.debug controls logging global35140 only; do not use it as functional bypass'}],'CPU_fallback':{'original_function':'libXMFaceFocus0xa9d40 runtime string check cpu0/gpu1/dsp2; a9ed4 calls Snpe_Util_IsRuntimeAvailableCheckOption(runtime,2); false goesa9f1c GPU test thena9f48 CPU selection','why_not_reached':'Runtime availability check itself throws/crashes during unsigned-session rejection before returningfalse','supported_runtime_property_found':False,'rejected_shortcuts':['returning success for unsigned request without creating correct session','global false/success SNPE availability patch','marking stack executable or disabling CFI/SELinux','blind signed/unsigned reuse or close of another thread live session']},'offline_verification':{'exact_ELF_opcodes_and_literal_assertions':'PASS','actual_property_read_or_HAL_runtime_in_offline_environment':'NOT_TESTED','no_camera_fixed_claim':True},'parent_only_minimal_test':{'preconditions':'Preserve current sensor-beneficial RPC package and brightness; save old value/presence for both exact properties; complete log capture before service restart','actions':['Set facesdk.fddisable=1 and aiscene.disable.function=1 only','Restart existing vendor.camera-provider-2-7 service, not phone, with parent-exclusive device access','Capture new PID/logcat; verify FaceFocus bypass=1, scene disabled logs and absence of prior same-thread SNPE fatal','User verifies repeated basic photo/video/back+front and wake brightness; record lost optional face/scene features'],'failure':'Restore both saved values/presence using supported property handling and restart service; retain full logs; do not revert new RPC blindly because sensors improved','success_limit':'Basic camera workaround only, optional algorithms disabled; actual complete DSP/SNPE compatibility still unresolved'}}
+(d/'attempt6-snpe-bypass-review.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+(d/'attempt6-snpe-bypass-review.md').write_text('''本轮首帧崩溃来自 libXMFaceFocus，而非早先 libcamera_scene：同一相机进程线程20465先创建 signed CDSP userPD，线程20544请求 unsigned 被拒绝（error5），随后1ms内在 SNPE 异常展开中跳入不可执行栈页。会话模式冲突是直接触发线索；跨库状态/绑定和异常ABI的完整根因尚未闭合。
+
+原版库提供两项可选功能旁路：`persist.vendor.camera.facesdk.fddisable=1` 和 `persist.vendor.camera.aiscene.disable.function=1`。人脸detect入口真实分支在SNPE检测前返回；场景初始化各重载在实际建模前返回。`aiscene.disable.debug` 仅控制日志，不能替代功能开关。没有使用 fake 人脸开关，也不伪造DSP成功。
+
+精确二进制字节、分支目标和属性字符串的离线断言通过，脚本 `verify_snpe_bypass.py` 可复跑。这不是手机上的开关或拍摄验证。主代理如测试应先备份两属性旧值/是否存在、先采日志、只重启相机服务，保留现有RPC对传感器的收益和亮度修复；失败恢复旧值并保留日志。即便基本拍摄恢复，也只能称暂时禁用可选人脸/AI场景的降级方案，不能称完整HAL或DSP修复。
+''',encoding='utf8')
+print(report['status'])

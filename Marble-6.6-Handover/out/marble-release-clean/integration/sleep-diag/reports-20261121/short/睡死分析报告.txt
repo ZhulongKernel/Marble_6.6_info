@@ -1,0 +1,101 @@
+============================================================
+ Marble 6.6 内核「睡死一夜掉电」分析报告
+============================================================
+
+内核   : 6.6.144-4k-marble-r1
+         (#3 SMP PREEMPT Thu Nov 19 19:59:45 CST 2026)
+底包   : HyperT OS4.0.6.0 (marble / Android 17)
+现象   : 熄屏过夜后无法点亮，电量耗尽；
+         充电时短亮充电图标，随后又睡死无法充电
+证据源 : dmesg 完整导出（20,345 行，时间跨度 0 -> 273 秒）
+
+------------------------------------------------------------
+一、核心发现
+------------------------------------------------------------
+
+【发现 1】s2idle 从未成功驻留，每次都在 0.4 秒内被打断
+
+  [ 51.8] PM: suspend entry (s2idle)
+  [ 52.2] PM: suspend exit            <- 仅 0.4 秒
+  [ 52.4] PM: suspend entry
+  [ 52.7] PM: suspend exit            <- 仅 0.3 秒
+
+  打断者：
+    Pending Wakeup Sources: NETLINK  (x2)
+    Pending Wakeup Sources: [timerfd] (x1)
+
+【发现 2】IPA/网络子系统在 suspend 模式下发数据，并主动唤醒系统
+
+  [ 78.815] ipa-wan ipa3_wwan_xmit:1502
+            User swapper/7 sent data in suspend mode.
+  [ 78.815] ipa ipa_rmnet_ctl_xmit:509
+            User kworker/7:1 sent data in suspend mode.
+  [ 78.816] ipa ipa_tx_dp:2438
+            Client IPA_CLIENT_APPS_WAN_LOW_LAT_PROD woke up the system
+
+  IPA_CLIENT_APPS_WAN_LOW_LAT_PROD 客户端在 suspend 期间发数据并
+  主动唤醒系统 —— 5.10 上没有此行为（5.10 的 IPA 对 WAN 路径有
+  suspend 静默处理）。
+
+【发现 3】WiFi 芯片 (qca6490) 熄屏后持续收发组播/mDNS
+
+  qca6490 相关日志 223 行，其中 mDNS 组播帧 18 个
+  （_lyra-mdns._udp.local），时间戳贯穿 suspend 尝试之后。
+  WiFi 子系统未按预期关闭，或固件接口在 6.6 上行为不同。
+
+【发现 4】DRM 每 0.5 秒报错一次，显示子系统无法真正 idle
+
+  [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR*
+      invalid blob len 3104 exp 4648 feature 8
+
+  273 秒内出现 900 次。熄屏后 DRM 仍在处理色彩属性，
+  blob 长度与 feature 8 期望不匹配，说明 6.6 的 msm_drm
+  与用户空间色彩管理 (HWC) 版本不配套。
+
+------------------------------------------------------------
+二、问题链推导
+------------------------------------------------------------
+
+  DRM 持续报错 -> 系统认为还有显示事务 -> suspend 不干净
+  IPA/WiFi 在 suspend 期间活动 -> NETLINK 唤醒
+  -> s2idle 永远进不了深睡 -> SoC 整夜低功耗但未休眠
+  -> 8-10 小时持续耗电 -> 电池耗尽 -> 无法点亮
+
+------------------------------------------------------------
+三、建议排查方向（按优先级）
+------------------------------------------------------------
+
+  1. IPA suspend 路径：
+     ipa3_wwan_xmit / ipa_tx_dp 的 suspend 时数据策略，
+     对齐 5.10 marble 的 IPA 补丁
+     （IPA_CLIENT_APPS_WAN_LOW_LAT_PROD 应被 suspend 静默）
+
+  2. qca6490 驱动：
+     6.6 下 WiFi 的 runtime PM / suspend 挂钩是否完整，
+     mDNS 组播为何未被 pnvm/suspend 抑制
+
+  3. msm_drm sde_cp：
+     invalid blob len 3104 exp 4648 —— 色彩管理 blob 结构
+     在 6.6 与用户空间 HWC 间不匹配，需对齐 feature 8 的
+     blob 定义
+
+  4. system_suspend 服务：
+     日志中大量 system_suspend 域读 sysfs 被 SELinux deny
+     （active_count / last_change_ms 等），suspend 统计
+     不可读，可能掩盖真实唤醒源
+
+------------------------------------------------------------
+四、环境备注
+------------------------------------------------------------
+
+  - 设备已解锁、AVB 禁用（vbmeta flags=3）
+  - 驱动模块 543 个全部通过 recipe 校验（vendor_dlkm 正常加载）
+  - 崩溃无 pstore 记录 -> 非崩溃，是静默耗电
+  - 系统日志时间基准异常（1970/06-22），不影响内核时间戳
+
+------------------------------------------------------------
+五、附：日志清单
+------------------------------------------------------------
+
+  dmesg_full.txt    2.2 MB   （20,345 行，内核完整日志）
+  logcat_full.txt   383 KB   （Android 日志）

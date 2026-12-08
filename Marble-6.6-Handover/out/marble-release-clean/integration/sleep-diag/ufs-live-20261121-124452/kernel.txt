@@ -1,0 +1,1563 @@
+[ 1019.291413] KernelSU: sys_execve su found
+[ 1019.293345] KernelSU: ksu fd installed: 3 for pid 8889
+[ 1019.297292] type=1400 audit(1795236291.585:2734): avc:  denied  { syslog_read } for  comm="dmesg" scontext=u:r:shell:s0 tcontext=u:r:kernel:s0 tclass=system permissive=0
+[ 1019.313324] KernelSU: ksu fd released
+[ 1019.320514] KernelSU: newfstatat su->ksud!
+[ 1019.320530] KernelSU: faccessat su->ksud!
+[ 1019.321365] KernelSU: sys_execve su found
+[ 1019.323325] KernelSU: ksu fd installed: 3 for pid 8893
+[ 1019.344927] KernelSU: ksu fd released
+[ 1021.464370] init: starting service 'millet_monitor'...
+[ 1021.473694] init: failed write pid 8922 to memcg
+[ 1021.474171] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8922
+[ 1021.479726] init: ... started service 'millet_monitor' has pid 8922
+[ 1021.479994] init: starting service 'minetd'...
+[ 1021.480501] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1021.483418] init: failed write pid 8923 to memcg
+[ 1021.483654] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8923
+[ 1021.487862] init: ... started service 'minetd' has pid 8923
+[ 1021.493503] millet_monitor: MILLET_USER: epoll monitor init
+[ 1021.494235] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1021.494249] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1021.494255] millet_monitor: MILLET_USER: millet exit
+[ 1021.495305] init: Service 'millet_monitor' (pid 8922) exited with status 0
+[ 1026.483643] init: starting service 'millet_monitor'...
+[ 1026.493775] init: failed write pid 8927 to memcg
+[ 1026.494706] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8927
+[ 1026.499828] init: ... started service 'millet_monitor' has pid 8927
+[ 1026.500236] init: starting service 'minetd'...
+[ 1026.500814] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1026.504604] init: failed write pid 8928 to memcg
+[ 1026.504922] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8928
+[ 1026.507800] init: ... started service 'minetd' has pid 8928
+[ 1026.522209] millet_monitor: MILLET_USER: epoll monitor init
+[ 1026.523093] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1026.523108] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1026.523117] millet_monitor: MILLET_USER: millet exit
+[ 1026.524236] init: Service 'millet_monitor' (pid 8927) exited with status 0
+[ 1027.812973] healthd: battery l=100 v=4432 t=22.7 h=2 st=5 c=0 chg=u
+[ 1027.813054] healthd: battery l=100 v=4432 t=22.7 h=2 st=5 c=0 chg=u
+[ 1027.834381] healthd: battery l=100 v=4432 t=22.7 h=2 st=5 c=0 chg=u
+[ 1031.500991] init: starting service 'millet_monitor'...
+[ 1031.510802] init: failed write pid 8932 to memcg
+[ 1031.511301] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8932
+[ 1031.516231] init: ... started service 'millet_monitor' has pid 8932
+[ 1031.516638] init: starting service 'minetd'...
+[ 1031.517326] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1031.520718] init: failed write pid 8933 to memcg
+[ 1031.521025] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8933
+[ 1031.524287] init: ... started service 'minetd' has pid 8933
+[ 1031.532695] millet_monitor: MILLET_USER: epoll monitor init
+[ 1031.533427] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1031.533439] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1031.533446] millet_monitor: MILLET_USER: millet exit
+[ 1031.534150] init: Service 'millet_monitor' (pid 8932) exited with status 0
+[ 1033.186824] BATTERY_CHG: xm_batt_update_work: batt_update_work: batt_temp:22700 blank_state:1
+[ 1036.513361] init: starting service 'millet_monitor'...
+[ 1036.523753] init: failed write pid 8937 to memcg
+[ 1036.524533] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8937
+[ 1036.531535] init: ... started service 'millet_monitor' has pid 8937
+[ 1036.531753] init: starting service 'minetd'...
+[ 1036.532087] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1036.538796] init: failed write pid 8938 to memcg
+[ 1036.538991] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8938
+[ 1036.539872] init: ... started service 'minetd' has pid 8938
+[ 1036.545712] millet_monitor: MILLET_USER: epoll monitor init
+[ 1036.546357] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1036.546368] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1036.546375] millet_monitor: MILLET_USER: millet exit
+[ 1036.547211] init: Service 'millet_monitor' (pid 8937) exited with status 0
+[ 1041.529371] init: starting service 'millet_monitor'...
+[ 1041.536896] init: failed write pid 8942 to memcg
+[ 1041.537382] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8942
+[ 1041.543770] init: ... started service 'millet_monitor' has pid 8942
+[ 1041.544034] init: starting service 'minetd'...
+[ 1041.544522] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1041.548347] init: failed write pid 8943 to memcg
+[ 1041.548666] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8943
+[ 1041.551210] init: ... started service 'minetd' has pid 8943
+[ 1041.562710] millet_monitor: MILLET_USER: epoll monitor init
+[ 1041.563430] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1041.563443] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1041.563450] millet_monitor: MILLET_USER: millet exit
+[ 1041.564905] init: Service 'millet_monitor' (pid 8942) exited with status 0
+[ 1046.544293] init: starting service 'millet_monitor'...
+[ 1046.552993] init: failed write pid 8947 to memcg
+[ 1046.553430] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8947
+[ 1046.557412] init: ... started service 'millet_monitor' has pid 8947
+[ 1046.557820] init: starting service 'minetd'...
+[ 1046.558687] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1046.561978] init: failed write pid 8948 to memcg
+[ 1046.562236] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8948
+[ 1046.568006] init: ... started service 'minetd' has pid 8948
+[ 1046.580641] millet_monitor: MILLET_USER: epoll monitor init
+[ 1046.581774] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1046.581794] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1046.581807] millet_monitor: MILLET_USER: millet exit
+[ 1046.584036] init: Service 'millet_monitor' (pid 8947) exited with status 0
+[ 1051.560506] init: starting service 'millet_monitor'...
+[ 1051.568995] init: failed write pid 8952 to memcg
+[ 1051.569461] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8952
+[ 1051.575719] init: ... started service 'millet_monitor' has pid 8952
+[ 1051.576006] init: starting service 'minetd'...
+[ 1051.576490] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1051.579867] init: failed write pid 8953 to memcg
+[ 1051.580182] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8953
+[ 1051.583841] init: ... started service 'minetd' has pid 8953
+[ 1051.595355] millet_monitor: MILLET_USER: epoll monitor init
+[ 1051.596209] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1051.596224] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1051.596233] millet_monitor: MILLET_USER: millet exit
+[ 1051.597398] init: Service 'millet_monitor' (pid 8952) exited with status 0
+[ 1053.666231] BATTERY_CHG: xm_batt_update_work: batt_update_work: batt_temp:22600 blank_state:1
+[ 1056.578858] init: starting service 'millet_monitor'...
+[ 1056.585285] init: failed write pid 8957 to memcg
+[ 1056.585795] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8957
+[ 1056.590132] init: ... started service 'millet_monitor' has pid 8957
+[ 1056.590606] init: starting service 'minetd'...
+[ 1056.591232] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1056.594622] init: failed write pid 8958 to memcg
+[ 1056.594993] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8958
+[ 1056.597718] init: ... started service 'minetd' has pid 8958
+[ 1056.610573] millet_monitor: MILLET_USER: epoll monitor init
+[ 1056.611486] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1056.611502] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1056.611511] millet_monitor: MILLET_USER: millet exit
+[ 1056.613051] init: Service 'millet_monitor' (pid 8957) exited with status 0
+[ 1058.616730] KernelSU: newfstatat su->ksud!
+[ 1058.616754] KernelSU: faccessat su->ksud!
+[ 1058.618148] KernelSU: sys_execve su found
+[ 1058.620834] KernelSU: ksu fd installed: 3 for pid 8969
+[ 1058.642730] KernelSU: ksu fd released
+[ 1061.595601] init: starting service 'millet_monitor'...
+[ 1061.604030] init: failed write pid 8971 to memcg
+[ 1061.604681] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8971
+[ 1061.609564] init: ... started service 'millet_monitor' has pid 8971
+[ 1061.609956] init: starting service 'minetd'...
+[ 1061.610763] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1061.614682] init: failed write pid 8972 to memcg
+[ 1061.615109] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8972
+[ 1061.618167] init: ... started service 'minetd' has pid 8972
+[ 1061.628065] millet_monitor: MILLET_USER: epoll monitor init
+[ 1061.628839] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1061.628852] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1061.628859] millet_monitor: MILLET_USER: millet exit
+[ 1061.629512] init: Service 'millet_monitor' (pid 8971) exited with status 0
+[ 1066.611228] init: starting service 'millet_monitor'...
+[ 1066.618755] init: failed write pid 8976 to memcg
+[ 1066.619275] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8976
+[ 1066.624155] init: ... started service 'millet_monitor' has pid 8976
+[ 1066.624588] init: starting service 'minetd'...
+[ 1066.625172] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1066.628980] init: failed write pid 8977 to memcg
+[ 1066.629324] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8977
+[ 1066.632476] init: ... started service 'minetd' has pid 8977
+[ 1066.642532] millet_monitor: MILLET_USER: epoll monitor init
+[ 1066.643447] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1066.643463] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1066.643471] millet_monitor: MILLET_USER: millet exit
+[ 1066.644521] init: Service 'millet_monitor' (pid 8976) exited with status 0
+[ 1071.628046] init: starting service 'millet_monitor'...
+[ 1071.637671] init: failed write pid 8981 to memcg
+[ 1071.638294] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8981
+[ 1071.643280] init: ... started service 'millet_monitor' has pid 8981
+[ 1071.643676] init: starting service 'minetd'...
+[ 1071.644350] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1071.648316] init: failed write pid 8982 to memcg
+[ 1071.648606] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8982
+[ 1071.651944] init: ... started service 'minetd' has pid 8982
+[ 1071.666094] millet_monitor: MILLET_USER: epoll monitor init
+[ 1071.667014] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1071.667029] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1071.667037] millet_monitor: MILLET_USER: millet exit
+[ 1071.668012] init: Service 'millet_monitor' (pid 8981) exited with status 0
+[ 1074.146909] BATTERY_CHG: xm_batt_update_work: batt_update_work: batt_temp:22600 blank_state:1
+[ 1076.645142] init: starting service 'millet_monitor'...
+[ 1076.654063] init: failed write pid 8986 to memcg
+[ 1076.654890] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8986
+[ 1076.659447] init: ... started service 'millet_monitor' has pid 8986
+[ 1076.659870] init: starting service 'minetd'...
+[ 1076.660522] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1076.664165] init: failed write pid 8987 to memcg
+[ 1076.664462] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8987
+[ 1076.667644] init: ... started service 'minetd' has pid 8987
+[ 1076.681840] millet_monitor: MILLET_USER: epoll monitor init
+[ 1076.682637] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1076.682651] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1076.682659] millet_monitor: MILLET_USER: millet exit
+[ 1076.683714] init: Service 'millet_monitor' (pid 8986) exited with status 0
+[ 1081.660483] init: starting service 'millet_monitor'...
+[ 1081.669917] init: failed write pid 8991 to memcg
+[ 1081.670757] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8991
+[ 1081.675331] init: ... started service 'millet_monitor' has pid 8991
+[ 1081.675761] init: starting service 'minetd'...
+[ 1081.676468] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1081.680313] init: failed write pid 8992 to memcg
+[ 1081.680586] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8992
+[ 1081.683184] init: ... started service 'minetd' has pid 8992
+[ 1081.691538] millet_monitor: MILLET_USER: epoll monitor init
+[ 1081.692252] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1081.692265] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1081.692271] millet_monitor: MILLET_USER: millet exit
+[ 1081.693131] init: Service 'millet_monitor' (pid 8991) exited with status 0
+[ 1086.677659] init: starting service 'millet_monitor'...
+[ 1086.687442] init: failed write pid 8996 to memcg
+[ 1086.687929] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8996
+[ 1086.692413] init: ... started service 'millet_monitor' has pid 8996
+[ 1086.692841] init: starting service 'minetd'...
+[ 1086.693566] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1086.697189] init: failed write pid 8997 to memcg
+[ 1086.697464] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_8997
+[ 1086.699974] init: ... started service 'minetd' has pid 8997
+[ 1086.713589] millet_monitor: MILLET_USER: epoll monitor init
+[ 1086.714335] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1086.714348] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1086.714356] millet_monitor: MILLET_USER: millet exit
+[ 1086.715214] init: Service 'millet_monitor' (pid 8996) exited with status 0
+[ 1087.814096] healthd: battery l=100 v=4432 t=22.6 h=2 st=5 c=0 chg=u
+[ 1087.814170] healthd: battery l=100 v=4432 t=22.6 h=2 st=5 c=0 chg=u
+[ 1087.838075] healthd: battery l=100 v=4432 t=22.6 h=2 st=5 c=0 chg=u
+[ 1091.695605] init: starting service 'millet_monitor'...
+[ 1091.705130] init: failed write pid 9001 to memcg
+[ 1091.705628] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_9001
+[ 1091.711520] init: ... started service 'millet_monitor' has pid 9001
+[ 1091.711812] init: starting service 'minetd'...
+[ 1091.712245] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1091.715469] init: failed write pid 9002 to memcg
+[ 1091.715752] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_9002
+[ 1091.719251] init: ... started service 'minetd' has pid 9002
+[ 1091.724890] millet_monitor: MILLET_USER: epoll monitor init
+[ 1091.725574] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1091.725587] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1091.725593] millet_monitor: MILLET_USER: millet exit
+[ 1091.726185] init: Service 'millet_monitor' (pid 9001) exited with status 0
+[ 1093.834815] [GTP-INF][goodix_ts_resume:1939] Resume start
+[ 1093.834858] [GTP-INF][brl_reset:410] chip_reset
+[ 1093.835579] [drm:dsi_display_set_mode [msm_drm]] [msm-dsi-info]: mdp_transfer_time=0, hactive=1080, vactive=2400, fps=120, clk_rate=0
+[ 1093.836286] [drm:dsi_ctrl_isr_configure [msm_drm]] [msm-dsi-info]: dsi-ctrl-0: IRQ 341 registered
+[ 1093.857038] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1093.938624] [GTP-INF][goodix_ts_resume:1961] Canceled by module:Goodix_gsx_gesture
+[ 1093.939000] [GTP-INF][goodix_generic_noti_callback:2236] notify event type 0x4
+[ 1093.939023] [GTP-INF][goodix_ts_resume:2001] Resume end
+[ 1094.030053] screen_state_for_thermal_callback: On, screen_light = 1, 25426
+
+[ 1094.030079] screen_state_for_thermal_callback: screen_light = 1, so screen_state = 1, 25426
+
+[ 1094.030413] BATTERY_CHG: battery_psy_set_charge_current: set thermal-level: 0 num_thermal_levels: 16 
+[ 1094.031713] screen_state_for_charge_callback, primary blank_state = 0
+[ 1094.032503] BATTERY_CHG: battery_psy_set_charge_current: chg_type=SDP tl:=0  ffc:=0, pd_verifed:=0
+[ 1094.032214] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1094.039507] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1094.048025] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1094.056106] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1094.061883] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(908): QC_IMAGE_VERSION_STRING=video-firmware.2.4-4774f455582f669b4e1c6b24c4c991296de4479e
+[ 1094.061895] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(909): IMAGE_VARIANT_STRING=PROD
+[ 1094.061900] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(910): OEM_IMAGE_VERSION_STRING=hyd-lablnx446
+[ 1094.061903] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(911): BUILD_TIME: Aug  5 2024 20:04:05
+[ 1094.064533] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1094.623898] BATTERY_CHG: xm_batt_update_work: batt_update_work: batt_temp:22600 blank_state:0
+[ 1095.775066] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.hardware.uniperf.IUniperf/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1095.960993] type=1400 audit(1795236368.249:2735): avc:  denied  { read } for  comm="ndroid.systemui" name="u:object_r:last_boot_reason_prop:s0" dev="tmpfs" ino=269 scontext=u:r:system_app:s0 tcontext=u:object_r:last_boot_reason_prop:s0 tclass=file permissive=0
+[ 1095.982907] servicemanager: Caller(pid=1654,uid=1000,sid=u:r:surfaceflinger:s0) Found android.hardware.power.IPower/default in device VINTF manifest.
+[ 1095.989560] type=1400 audit(1795236368.277:2736): avc:  denied  { read } for  comm="ndroid.systemui" name="u:object_r:last_boot_reason_prop:s0" dev="tmpfs" ino=269 scontext=u:r:system_app:s0 tcontext=u:object_r:last_boot_reason_prop:s0 tclass=file permissive=0
+[ 1095.991477] type=1400 audit(1795236368.281:2737): avc:  denied  { read } for  comm="ndroid.systemui" name="u:object_r:last_boot_reason_prop:s0" dev="tmpfs" ino=269 scontext=u:r:system_app:s0 tcontext=u:object_r:last_boot_reason_prop:s0 tclass=file permissive=0
+[ 1096.279075] goodix_tee: unsupport cmd:0x40086709
+[ 1096.284187] goodix_tee: unsupport cmd:0x40086709
+[ 1096.708742] init: starting service 'millet_monitor'...
+[ 1096.716816] init: failed write pid 9060 to memcg
+[ 1096.717433] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_9060
+[ 1096.722118] init: ... started service 'millet_monitor' has pid 9060
+[ 1096.722751] init: starting service 'minetd'...
+[ 1096.723499] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1096.728145] init: failed write pid 9061 to memcg
+[ 1096.728465] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_9061
+[ 1096.731483] init: ... started service 'minetd' has pid 9061
+[ 1096.741887] millet_monitor: MILLET_USER: epoll monitor init
+[ 1096.742882] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1096.742894] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1096.742899] millet_monitor: MILLET_USER: millet exit
+[ 1096.745473] init: Service 'millet_monitor' (pid 9060) exited with status 0
+[ 1098.534006] servicemanager: Caller(pid=2419,uid=1000,sid=u:r:system_server:s0) Could not find android.hardware.weaver.IWeaver/default in the VINTF manifest. No alternative instances declared in VINTF.
+[ 1098.606711] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.hardware.uniperf.IUniperf/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1098.608272] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.hardware.uniperf.IUniperf/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1098.611405] type=1400 audit(1795236370.901:2738): avc:  denied  { open } for  comm="com.miui.home" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.miui.home
+[ 1098.611463] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.hardware.uniperf.IUniperf/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1098.612407] type=1400 audit(1795236370.901:2739): avc:  denied  { read } for  comm="com.miui.home" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0 app=com.miui.home
+[ 1098.613197] type=1400 audit(1795236370.901:2740): avc:  denied  { open } for  comm="com.miui.home" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.miui.home
+[ 1098.613290] type=1400 audit(1795236370.901:2741): avc:  denied  { read } for  comm="com.miui.home" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0 app=com.miui.home
+[ 1098.621329] type=1400 audit(1795236370.909:2742): avc:  denied  { open } for  comm="com.miui.home" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.miui.home
+[ 1098.621534] type=1400 audit(1795236370.909:2743): avc:  denied  { read } for  comm="com.miui.home" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0 app=com.miui.home
+[ 1098.622018] audit: audit_lost=2291 audit_rate_limit=5 audit_backlog_limit=64
+[ 1098.622022] audit: rate limit exceeded
+[ 1098.678949] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1098.679231] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1098.693095] [drm:sde_encoder_phys_wb_atomic_check:1201] [sde error][enc:32 wb:2] no out fb
+[ 1098.693105] [drm:_sde_encoder_atomic_check_phys_enc:1038] [sde error]enc32 mode unsupported, phys idx 0
+[ 1098.716497] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1098.718417] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1098.724818] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1098.733133] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1098.925144] SELinux: avc:  denied  { find } for pid=9129 uid=1000 name=vendor.qti.hardware.perf2.IPerf/default scontext=u:r:system_app:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1098.956037] servicemanager: Caller(pid=2419,uid=1000,sid=u:r:system_server:s0) Since 'apexservice' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[ 1098.956275] servicemanager: Caller(pid=2419,uid=1000,sid=u:r:system_server:s0) Trying to trace 'apexservice'.
+[ 1098.987831] apexd: Started. subcommand = (null)
+[ 1098.987909] apexd: File-backed mount is disabled: ro.boot.veritymode=
+[ 1098.988467] libbinder.BackendUnifiedServiceManager: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[ 1099.028291] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1099.028806] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1099.045744] SELinux: avc:  denied  { find } for pid=9085 uid=6110 name=vendor.xiaomi.hardware.aidl.mtdservice.IMTService/default scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1099.094904] SELinux: avc:  denied  { find } for pid=9085 uid=6110 name=vendor.xiaomi.hardware.aidl.mtdservice.IMTService/default scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1099.108474] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1099.109585] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1099.112687] SELinux: avc:  denied  { find } for pid=9085 uid=6110 name=vendor.xiaomi.hardware.aidl.mtdservice.IMTService/default scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1099.147011] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1099.180527] QSEECOM: qseecom_load_app: App with id 34 (cardapp) now loaded
+[ 1099.199462] QSEECOM: __qseecom_unload_app: App (34) is unloaded
+[ 1099.212653] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1099.255144] QSEECOM: qseecom_load_app: App with id 35 (cardapp) now loaded
+[ 1099.286590] QSEECOM: __qseecom_unload_app: App (35) is unloaded
+[ 1099.311103] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1099.336451] QSEECOM: qseecom_load_app: App with id 36 (cardapp) now loaded
+[ 1099.349641] QSEECOM: __qseecom_unload_app: App (36) is unloaded
+[ 1099.737694] type=1400 audit(1795236372.025:2767): avc:  denied  { read } for  comm="binder:2419_4" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1099.792762] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1099.833940] QSEECOM: qseecom_load_app: App with id 37 (cardapp) now loaded
+[ 1099.860377] QSEECOM: __qseecom_unload_app: App (37) is unloaded
+[ 1099.866899] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1099.895591] QSEECOM: qseecom_load_app: App with id 38 (cardapp) now loaded
+[ 1099.915768] QSEECOM: __qseecom_unload_app: App (38) is unloaded
+[ 1099.988492] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1100.021224] QSEECOM: qseecom_load_app: App with id 39 (cardapp) now loaded
+[ 1100.033569] QSEECOM: __qseecom_unload_app: App (39) is unloaded
+[ 1100.043369] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1100.043692] audit: audit_lost=2314 audit_rate_limit=5 audit_backlog_limit=64
+[ 1100.043695] audit: rate limit exceeded
+[ 1100.105047] libbinder.BpBinder: PerfMonitor binderTransact: time=1116ms interface=android.os.IVold code=73
+[ 1100.105054] libbinder.BpBinder: 
+[ 1100.105149] apexd: Scanning /system/apex for pre-installed ApexFiles
+[ 1100.105286] apexd: Found pre-installed APEX /system/apex/com.android.adbd.capex
+[ 1100.105289] apexd: Found pre-installed APEX /system/apex/com.android.adservices.capex
+[ 1100.105292] apexd: Found pre-installed APEX /system/apex/com.android.apex.cts.shim.apex
+[ 1100.105317] apexd: Found pre-installed APEX /system/apex/com.android.appsearch.capex
+[ 1100.105320] apexd: Found pre-installed APEX /system/apex/com.android.art.capex
+[ 1100.105323] apexd: Found pre-installed APEX /system/apex/com.android.bt.apex
+[ 1100.105326] apexd: Found pre-installed APEX /system/apex/com.android.configinfrastructure.capex
+[ 1100.105328] apexd: Found pre-installed APEX /system/apex/com.android.conscrypt.capex
+[ 1100.105331] apexd: Found pre-installed APEX /system/apex/com.android.crashrecovery.capex
+[ 1100.105336] apexd: Found pre-installed APEX /system/apex/com.android.devicelock.apex
+[ 1100.105339] apexd: Found pre-installed APEX /system/apex/com.android.extservices.capex
+[ 1100.105341] apexd: Found pre-installed APEX /system/apex/com.android.healthfitness.apex
+[ 1100.105347] apexd: Found pre-installed APEX /system/apex/com.android.i18n.apex
+[ 1100.105350] apexd: Found pre-installed APEX /system/apex/com.android.ipsec.capex
+[ 1100.105352] apexd: Found pre-installed APEX /system/apex/com.android.media.capex
+[ 1100.105354] apexd: Found pre-installed APEX /system/apex/com.android.media.swcodec.capex
+[ 1100.105357] apexd: Found pre-installed APEX /system/apex/com.android.mediaprovider.capex
+[ 1100.105360] apexd: Found pre-installed APEX /system/apex/com.android.neuralnetworks.capex
+[ 1100.105362] apexd: Found pre-installed APEX /system/apex/com.android.npumanager.capex
+[ 1100.105364] apexd: Found pre-installed APEX /system/apex/com.android.ondevicepersonalization.capex
+[ 1100.105367] apexd: Found pre-installed APEX /system/apex/com.android.os.statsd.apex
+[ 1100.105372] apexd: Found pre-installed APEX /system/apex/com.android.permission.capex
+[ 1100.105375] apexd: Found pre-installed APEX /system/apex/com.android.profiling.capex
+[ 1100.105377] apexd: Found pre-installed APEX /system/apex/com.android.resolv.capex
+[ 1100.105379] apexd: Found pre-installed APEX /system/apex/com.android.rkpd.apex
+[ 1100.105382] apexd: Found pre-installed APEX /system/apex/com.android.runtime.apex
+[ 1100.105384] apexd: Found pre-installed APEX /system/apex/com.android.scheduling.capex
+[ 1100.105386] apexd: Found pre-installed APEX /system/apex/com.android.sdkext.apex
+[ 1100.105389] apexd: Found pre-installed APEX /system/apex/com.android.telephonycore.capex
+[ 1100.105391] apexd: Found pre-installed APEX /system/apex/com.android.tethering.capex
+[ 1100.105396] apexd: Found pre-installed APEX /system/apex/com.android.tzdata.apex
+[ 1100.105399] apexd: Found pre-installed APEX /system/apex/com.android.uprobestats.capex
+[ 1100.105401] apexd: Found pre-installed APEX /system/apex/com.android.uwb.capex
+[ 1100.105479] apexd: Found pre-installed APEX /system/apex/com.android.virt.apex
+[ 1100.105483] apexd: Found pre-installed APEX /system/apex/com.android.webapp.capex
+[ 1100.105485] apexd: Found pre-installed APEX /system/apex/com.android.wifi.capex
+[ 1100.105488] apexd: Scanning /system_ext/apex for pre-installed ApexFiles
+[ 1100.105510] apexd: Found pre-installed APEX /system_ext/apex/com.android.art.compatible.apex
+[ 1100.105512] apexd: Found pre-installed APEX /system_ext/apex/com.android.compos.apex
+[ 1100.105523] apexd: Found pre-installed APEX /system_ext/apex/com.android.vndk.v30.apex
+[ 1100.105525] apexd: Found pre-installed APEX /system_ext/apex/com.android.vndk.v31.apex
+[ 1100.105527] apexd: Found pre-installed APEX /system_ext/apex/com.android.vndk.v32.apex
+[ 1100.105530] apexd: Found pre-installed APEX /system_ext/apex/com.android.vndk.v33.apex
+[ 1100.105532] apexd: Found pre-installed APEX /system_ext/apex/com.android.vndk.v34.apex
+[ 1100.105534] apexd: Scanning /product/apex for pre-installed ApexFiles
+[ 1100.105545] apexd: Found pre-installed APEX /product/apex/com.google.android.gmssystem.prodvic.apex
+[ 1100.105548] apexd: Scanning /vendor/apex for pre-installed ApexFiles
+[ 1100.105557] apexd: /vendor/apex does not exist. Skipping
+[ 1100.105562] apexd: Scanning /odm/apex for pre-installed ApexFiles
+[ 1100.105567] apexd: /odm/apex does not exist. Skipping
+[ 1100.105793] QSEECOM: qseecom_load_app: App with id 40 (cardapp) now loaded
+[ 1100.126650] apexd: Successfully scanned 44 preinstalled APEXes duration=21ms
+[ 1100.126669] apexd: Populating APEX database from mounts...
+[ 1100.127251] apexd: Found "/apex/com.android.virt@370399999" backed by file /system/apex/com.android.virt.apex
+[ 1100.127320] apexd: Found "/apex/com.android.vndk.v33@1" backed by file /system_ext/apex/com.android.vndk.v33.apex
+[ 1100.127368] apexd: Found "/apex/com.android.devicelock@1" backed by file /system/apex/com.android.devicelock.apex
+[ 1100.127537] apexd: Found "/apex/com.android.wifi@370399999" backed by file /data/apex/decompressed/com.android.wifi@370399999.decompressed.apex
+[ 1100.127585] apexd: Found "/apex/com.android.runtime@1" backed by file /system/apex/com.android.runtime.apex
+[ 1100.127636] apexd: Found "/apex/com.google.android.gmssystem@2632320" backed by file /product/apex/com.google.android.gmssystem.prodvic.apex
+[ 1100.127681] apexd: Found "/apex/com.android.vndk.v31@1" backed by file /system_ext/apex/com.android.vndk.v31.apex
+[ 1100.127725] apexd: Found "/apex/com.android.vndk.v30@1" backed by file /system_ext/apex/com.android.vndk.v30.apex
+[ 1100.127834] apexd: Found "/apex/com.android.uprobestats@370399999" backed by file /data/apex/decompressed/com.android.uprobestats@370399999.decompressed.apex
+[ 1100.127875] apexd: Found "/apex/com.android.rkpd@370399999" backed by file /system/apex/com.android.rkpd.apex
+[ 1100.127966] apexd: Found "/apex/com.android.scheduling@370399999" backed by file /data/apex/decompressed/com.android.scheduling@370399999.decompressed.apex
+[ 1100.128011] apexd: Found "/apex/com.android.i18n@1" backed by file /system/apex/com.android.i18n.apex
+[ 1100.128053] apexd: Found "/apex/com.android.sdkext@370399999" backed by file /system/apex/com.android.sdkext.apex
+[ 1100.129719] apexd: Found "/apex/com.android.ipsec@370399999" backed by file /data/apex/decompressed/com.android.ipsec@370399999.decompressed.apex
+[ 1100.129833] apexd: Found "/apex/com.android.media.swcodec@370399999" backed by file /data/apex/decompressed/com.android.media.swcodec@370399999.decompressed.apex
+[ 1100.129877] apexd: Found "/apex/com.android.os.statsd@370399999" backed by file /system/apex/com.android.os.statsd.apex
+[ 1100.129975] apexd: Found "/apex/com.android.ondevicepersonalization@370399999" backed by file /data/apex/decompressed/com.android.ondevicepersonalization@370399999.decompressed.apex
+[ 1100.130064] apexd: Found "/apex/com.android.mediaprovider@370399999" backed by file /data/apex/decompressed/com.android.mediaprovider@370399999.decompressed.apex
+[ 1100.130156] apexd: Found "/apex/com.android.permission@370399999" backed by file /data/apex/decompressed/com.android.permission@370399999.decompressed.apex
+[ 1100.130245] apexd: Found "/apex/com.android.media@370399999" backed by file /data/apex/decompressed/com.android.media@370399999.decompressed.apex
+[ 1100.130338] apexd: Found "/apex/com.android.neuralnetworks@370399999" backed by file /data/apex/decompressed/com.android.neuralnetworks@370399999.decompressed.apex
+[ 1100.130866] apexd: Found "/apex/com.android.uwb@370399999" backed by file /data/apex/decompressed/com.android.uwb@370399999.decompressed.apex
+[ 1100.130915] apexd: Found "/apex/com.android.vndk.v34@1" backed by file /system_ext/apex/com.android.vndk.v34.apex
+[ 1100.130962] apexd: Found "/apex/com.android.compos@3" backed by file /system_ext/apex/com.android.compos.apex
+[ 1100.131002] apexd: Found "/apex/com.android.tzdata@370399999" backed by file /system/apex/com.android.tzdata.apex
+[ 1100.131042] apexd: Found "/apex/com.android.art.compatible@340090000" backed by file /system_ext/apex/com.android.art.compatible.apex
+[ 1100.131084] apexd: Found "/apex/com.android.healthfitness@370399999" backed by file /system/apex/com.android.healthfitness.apex
+[ 1100.131185] apexd: Found "/apex/com.android.resolv@370399999" backed by file /data/apex/decompressed/com.android.resolv@370399999.decompressed.apex
+[ 1100.131275] apexd: Found "/apex/com.android.adbd@370399999" backed by file /data/apex/decompressed/com.android.adbd@370399999.decompressed.apex
+[ 1100.131319] apexd: Found "/apex/com.android.bt@370399999" backed by file /system/apex/com.android.bt.apex
+[ 1100.131360] apexd: Found "/apex/com.android.vndk.v32@1" backed by file /system_ext/apex/com.android.vndk.v32.apex
+[ 1100.131451] apexd: Found "/apex/com.android.appsearch@370399999" backed by file /data/apex/decompressed/com.android.appsearch@370399999.decompressed.apex
+[ 1100.131544] apexd: Found "/apex/com.android.webapp@370399999" backed by file /data/apex/decompressed/com.android.webapp@370399999.decompressed.apex
+[ 1100.131627] apexd: Found "/apex/com.android.profiling@370399999" backed by file /data/apex/decompressed/com.android.profiling@370399999.decompressed.apex
+[ 1100.131715] apexd: Found "/apex/com.android.conscrypt@370399999" backed by file /data/apex/decompressed/com.android.conscrypt@370399999.decompressed.apex
+[ 1100.131806] apexd: Found "/apex/com.android.npumanager@370399999" backed by file /data/apex/decompressed/com.android.npumanager@370399999.decompressed.apex
+[ 1100.131902] apexd: Found "/apex/com.android.extservices@370399999" backed by file /data/apex/decompressed/com.android.extservices@370399999.decompressed.apex
+[ 1100.131944] apexd: Found "/apex/com.android.apex.cts.shim@1" backed by file /system/apex/com.android.apex.cts.shim.apex
+[ 1100.132034] apexd: Found "/apex/com.android.configinfrastructure@370399999" backed by file /data/apex/decompressed/com.android.configinfrastructure@370399999.decompressed.apex
+[ 1100.132119] apexd: Found "/apex/com.android.adservices@370399999" backed by file /data/apex/decompressed/com.android.adservices@370399999.decompressed.apex
+[ 1100.132213] apexd: Found "/apex/com.android.telephonycore@370399999" backed by file /data/apex/decompressed/com.android.telephonycore@370399999.decompressed.apex
+[ 1100.132312] apexd: Found "/apex/com.android.crashrecovery@370399999" backed by file /data/apex/decompressed/com.android.crashrecovery@370399999.decompressed.apex
+[ 1100.132448] apexd: Found "/apex/com.android.art@370399999" backed by file /data/apex/decompressed/com.android.art@370399999.decompressed.apex
+[ 1100.132532] apexd: Found "/apex/com.android.tethering@370399999" backed by file /data/apex/decompressed/com.android.tethering@370399999.decompressed.apex
+[ 1100.132553] apexd: 44 packages restored.
+[ 1100.132581] libbinder.AidlLazyServiceRegistrar: Registering service apexservice
+[ 1100.134839] libbinder.AidlLazyServiceRegistrar: Trying to shut down the service. No clients in use for any service in process.
+[ 1100.136131] libbinder.AidlLazyServiceRegistrar: Failed to unregister service apexservice (Status(-5, EX_ILLEGAL_STATE): 'Can't unregister, known client.')
+[ 1100.136247] libbinder.AidlLazyServiceRegistrar: Process has 1 (of 1 available) client(s) in use after notification apexservice has clients: 1
+[ 1100.136653] apexd: destroyCeSnapshotsNotSpecified() received by ApexService user_id : 0 retain_rollback_ids : []
+[ 1100.147280] QSEECOM: __qseecom_unload_app: App (40) is unloaded
+[ 1100.177845] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1100.210387] QSEECOM: qseecom_load_app: App with id 41 (cardapp) now loaded
+[ 1100.234948] QSEECOM: __qseecom_unload_app: App (41) is unloaded
+[ 1100.256312] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1100.291679] QSEECOM: qseecom_load_app: App with id 42 (cardapp) now loaded
+[ 1100.329551] QSEECOM: __qseecom_unload_app: App (42) is unloaded
+[ 1100.346827] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1100.397798] QSEECOM: qseecom_load_app: App with id 43 (cardapp) now loaded
+[ 1100.422074] QSEECOM: __qseecom_unload_app: App (43) is unloaded
+[ 1100.467695] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1100.508719] QSEECOM: qseecom_load_app: App with id 44 (cardapp) now loaded
+[ 1100.535527] QSEECOM: __qseecom_unload_app: App (44) is unloaded
+[ 1100.623005] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1100.653952] QSEECOM: qseecom_load_app: App with id 45 (cardapp) now loaded
+[ 1100.764578] QSEECOM: __qseecom_unload_app: App (45) is unloaded
+[ 1100.789678] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1100.822583] QSEECOM: qseecom_load_app: App with id 46 (cardapp) now loaded
+[ 1100.863290] QSEECOM: __qseecom_unload_app: App (46) is unloaded
+[ 1100.883988] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1100.923575] QSEECOM: qseecom_load_app: App with id 47 (cardapp) now loaded
+[ 1100.961626] QSEECOM: __qseecom_unload_app: App (47) is unloaded
+[ 1100.972256] KernelSU: sys_execve su found
+[ 1100.972572] KernelSU: ksu fd installed: 3 for pid 10415
+[ 1100.988231] KernelSU: ksu fd released
+[ 1100.988980] KernelSU: sys_execve su found
+[ 1100.989140] KernelSU: ksu fd installed: 3 for pid 10426
+[ 1100.996998] type=1400 audit(1795236373.285:2776): avc:  denied  { read } for  comm="od.sogou.xiaomi" name="u:object_r:vendor_displayfeature_prop:s0" dev="tmpfs" ino=501 scontext=u:r:untrusted_app_34:s0:c180,c256,c512,c768 tcontext=u:object_r:vendor_displayfeature_prop:s0 tclass=file permissive=0 app=com.sohu.inputmethod.sogou.xiaomi
+[ 1101.004984] KernelSU: ksu fd released
+[ 1101.019118] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1101.036118] type=1400 audit(1795236373.321:2777): avc:  denied  { read } for  comm="binder:2419_8" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1101.046213] type=1400 audit(1795236373.329:2778): avc:  denied  { read } for  comm=".quicksearchbox" name="u:object_r:vendor_turbosched_prop:s0" dev="tmpfs" ino=606 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_turbosched_prop:s0 tclass=file permissive=0 app=com.android.quicksearchbox
+[ 1101.056404] QSEECOM: qseecom_load_app: App with id 48 (cardapp) now loaded
+[ 1101.078287] QSEECOM: __qseecom_unload_app: App (48) is unloaded
+[ 1101.103091] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1101.133827] QSEECOM: qseecom_load_app: App with id 49 (cardapp) now loaded
+[ 1101.165930] QSEECOM: __qseecom_unload_app: App (49) is unloaded
+[ 1101.219262] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1101.246126] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1101.249316] QSEECOM: qseecom_load_app: App with id 50 (cardapp) now loaded
+[ 1101.267933] QSEECOM: __qseecom_unload_app: App (50) is unloaded
+[ 1101.296597] type=1400 audit(1795236373.585:2779): avc:  denied  { read } for  comm="rsonalassistant" name="u:object_r:vendor_turbosched_prop:s0" dev="tmpfs" ino=606 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_turbosched_prop:s0 tclass=file permissive=0 app=com.miui.personalassistant
+[ 1101.344332] type=1400 audit(1795236373.633:2780): avc:  denied  { search } for  comm="wer:pushservice" name="mcd" dev="dm-51" ino=446 scontext=u:r:priv_app:s0:c512,c768 tcontext=u:object_r:mcd_data_file:s0 tclass=dir permissive=0 app=com.android.htmlviewer
+[ 1101.398687] audit: audit_lost=2318 audit_rate_limit=5 audit_backlog_limit=64
+[ 1101.398699] audit: rate limit exceeded
+[ 1101.495871] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1101.529911] QSEECOM: qseecom_load_app: App with id 51 (cardapp) now loaded
+[ 1101.543102] QSEECOM: __qseecom_unload_app: App (51) is unloaded
+[ 1101.560428] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1101.590666] QSEECOM: qseecom_load_app: App with id 52 (cardapp) now loaded
+[ 1101.626132] QSEECOM: __qseecom_unload_app: App (52) is unloaded
+[ 1101.739286] init: starting service 'millet_monitor'...
+[ 1101.756217] init: failed write pid 10836 to memcg
+[ 1101.756525] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_10836
+[ 1101.766997] init: ... started service 'millet_monitor' has pid 10836
+[ 1101.767338] init: starting service 'minetd'...
+[ 1101.767773] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1101.773850] init: failed write pid 10842 to memcg
+[ 1101.773987] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_10842
+[ 1101.778755] init: ... started service 'minetd' has pid 10842
+[ 1101.791256] init: Service 'minetd' (pid 10842) exited with status 255
+[ 1101.812873] millet_monitor: MILLET_USER: epoll monitor init
+[ 1101.813980] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1101.813993] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1101.813999] millet_monitor: MILLET_USER: millet exit
+[ 1102.023132] type=1400 audit(1795236374.313:2798): avc:  denied  { read } for  comm="e.security.miui" name="u:object_r:vendor_turbosched_prop:s0" dev="tmpfs" ino=606 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_turbosched_prop:s0 tclass=file permissive=0 app=com.lbe.security.miui
+[ 1102.116977] binder: 10811:10961 ioctl c0306201 6b112895b0 returned -11
+[ 1102.184444] type=1400 audit(1795236374.465:2799): avc:  denied  { search } for  comm="d.process.acore" name="mcd" dev="dm-51" ino=446 scontext=u:r:priv_app:s0:c512,c768 tcontext=u:object_r:mcd_data_file:s0 tclass=dir permissive=0 app=com.android.calllogbackup
+[ 1102.224455] type=1400 audit(1795236374.513:2800): avc:  denied  { read } for  comm="com.xiaomi.xmsf" name="u:object_r:vendor_turbosched_prop:s0" dev="tmpfs" ino=606 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_turbosched_prop:s0 tclass=file permissive=0 app=com.xiaomi.xmsf
+[ 1102.290980] binder: 10811:10811 ioctl c0306201 6b11289450 returned -11
+[ 1102.340642] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(908): QC_IMAGE_VERSION_STRING=video-firmware.2.4-4774f455582f669b4e1c6b24c4c991296de4479e
+[ 1102.340655] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(909): IMAGE_VARIANT_STRING=PROD
+[ 1102.340659] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(910): OEM_IMAGE_VERSION_STRING=hyd-lablnx446
+[ 1102.340663] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(911): BUILD_TIME: Aug  5 2024 20:04:05
+[ 1102.348656] type=1400 audit(1795236374.633:2801): avc:  denied  { read } for  comm=4E444B204D65646961436F6465635F name="u:object_r:vendor_mm_mi_prop:s0" dev="tmpfs" ino=539 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_mm_mi_prop:s0 tclass=file permissive=0 app=com.miui.miwallpaper
+[ 1102.408221] [GTP-INF][goodix_ts_suspend:1859] Suspend start
+[ 1102.408276] [GTP-INF][goodix_generic_noti_callback:2236] notify event type 0x3
+[ 1102.412710] libbinder.AidlLazyServiceRegistrar: Process has 0 (of 1 available) client(s) in use after notification apexservice has clients: 0
+[ 1102.412728] libbinder.AidlLazyServiceRegistrar: Trying to shut down the service. No clients in use for any service in process.
+[ 1102.413628] libbinder.AidlLazyServiceRegistrar: Unregistered all clients and exiting
+[ 1102.423780] type=1400 audit(1795236374.633:2802): avc:  denied  { read } for  comm=4E444B204D65646961436F6465635F name="u:object_r:vendor_mm_mi_prop:s0" dev="tmpfs" ino=539 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_mm_mi_prop:s0 tclass=file permissive=0 app=com.miui.miwallpaper
+[ 1102.450501] [GTP-INF][gsx_gesture_before_suspend:326] enter gesture mode, type[0x02]
+[ 1102.450561] [GTP-INF][goodix_ts_suspend:1882] Canceled by module:Goodix_gsx_gesture
+[ 1102.450574] [GTP-INF][goodix_ts_suspend:1914] Suspend end
+[ 1102.567213] screen_state_for_thermal_callback: Off, screen_light = 0, 25413
+
+[ 1102.567224] screen_state_for_thermal_callback: screen_light = 0, so screen_state = 0, 25413
+
+[ 1102.567997] BATTERY_CHG: battery_psy_set_charge_current: set thermal-level: 0 num_thermal_levels: 16 
+[ 1102.568948] screen_state_for_charge_callback, primary blank_state = 1
+[ 1102.572323] BATTERY_CHG: battery_psy_set_charge_current: chg_type=SDP tl:=0  ffc:=0, pd_verifed:=0
+[ 1102.640745] audit: audit_lost=2335 audit_rate_limit=5 audit_backlog_limit=64
+[ 1102.640757] audit: rate limit exceeded
+[ 1102.776638] NxpDrv: i2c_write: write failed ret(-107), maybe in standby
+[ 1102.776686] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1102.815419] QSEECOM: qseecom_load_app: App with id 53 (cardapp) now loaded
+[ 1102.830004] QSEECOM: __qseecom_unload_app: App (53) is unloaded
+[ 1103.093304] NxpDrv: i2c_write: irq high during write, wait
+[ 1103.198790] NxpDrv: i2c_write: irq high during write, wait
+[ 1103.689170] audit: audit_lost=2449 audit_rate_limit=5 audit_backlog_limit=64
+[ 1103.689176] audit: rate limit exceeded
+[ 1103.691488] healthd: battery l=100 v=4361 t=22.6 h=2 st=5 c=1248000 chg=u
+[ 1103.691515] healthd: battery l=100 v=4361 t=22.6 h=2 st=5 c=1248000 chg=u
+[ 1103.710705] healthd: battery l=100 v=4361 t=22.6 h=2 st=5 c=1248000 chg=u
+[ 1103.926644] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1104.043234] binder: 10811:11488 ioctl c0306201 6b11159900 returned -11
+[ 1104.142119] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1104.142290] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1104.239230] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1104.239353] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1104.548017] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1104.554693] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1104.621397] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1104.621512] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1104.680959] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1104.762483] audit: audit_lost=2736 audit_rate_limit=5 audit_backlog_limit=64
+[ 1104.762488] audit: rate limit exceeded
+[ 1104.859317] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1104.863833] BATTERY_CHG: xm_batt_update_work: batt_update_work: batt_temp:22600 blank_state:1
+[ 1104.885493] QSEECOM: qseecom_load_app: App with id 54 (cardapp) now loaded
+[ 1104.896953] QSEECOM: __qseecom_unload_app: App (54) is unloaded
+[ 1104.906097] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1104.931383] QSEECOM: qseecom_load_app: App with id 55 (cardapp) now loaded
+[ 1104.952062] QSEECOM: __qseecom_unload_app: App (55) is unloaded
+[ 1104.978712] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1105.001407] QSEECOM: qseecom_load_app: App with id 56 (cardapp) now loaded
+[ 1105.010312] QSEECOM: __qseecom_unload_app: App (56) is unloaded
+[ 1105.917225] audit: audit_lost=2748 audit_rate_limit=5 audit_backlog_limit=64
+[ 1105.917230] audit: rate limit exceeded
+[ 1106.610958] type=1400 audit(1795236378.885:3240): avc:  denied  { read } for  comm=".xiaomi.com/..." name="u:object_r:build_bootimage_prop:s0" dev="tmpfs" ino=108 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:build_bootimage_prop:s0 tclass=file permissive=0 app=com.xiaomi.xmsf
+[ 1106.757830] init: starting service 'millet_monitor'...
+[ 1106.762706] init: failed write pid 13135 to memcg
+[ 1106.762979] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_13135
+[ 1106.771994] init: ... started service 'millet_monitor' has pid 13135
+[ 1106.775058] init: starting service 'minetd'...
+[ 1106.775239] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1106.776607] init: failed write pid 13138 to memcg
+[ 1106.776721] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_13138
+[ 1106.779393] init: ... started service 'minetd' has pid 13138
+[ 1106.789867] binder: undelivered transaction 453012, process died.
+[ 1106.819087] millet_monitor: MILLET_USER: epoll monitor init
+[ 1106.820919] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1106.820949] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1106.820969] millet_monitor: MILLET_USER: millet exit
+[ 1106.823972] init: Service 'millet_monitor' (pid 13135) exited with status 0
+[ 1106.876579] type=1400 audit(1795236379.165:3241): avc:  denied  { read } for  comm="fication:remote" name="u:object_r:vendor_turbosched_prop:s0" dev="tmpfs" ino=606 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_turbosched_prop:s0 tclass=file permissive=0
+[ 1107.063328] type=1400 audit(1795236379.353:3242): avc:  denied  { read } for  comm="ui.powerinsight" name="u:object_r:vendor_wlan_chip_prop:s0" dev="tmpfs" ino=616 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_wlan_chip_prop:s0 tclass=file permissive=0 app=com.miui.powerinsight
+[ 1107.086657] type=1400 audit(1795236379.373:3243): avc:  denied  { read } for  comm="ui.powerinsight" name="u:object_r:vendor_turbosched_prop:s0" dev="tmpfs" ino=606 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_turbosched_prop:s0 tclass=file permissive=0 app=com.miui.powerinsight
+[ 1107.157442] type=1400 audit(1795236379.445:3244): avc:  denied  { search } for  comm="mhelper_service" name="mcd" dev="dm-51" ino=446 scontext=u:r:vendor_systemhelper_app:s0 tcontext=u:object_r:mcd_data_file:s0 tclass=dir permissive=0
+[ 1107.231768] audit: audit_lost=2757 audit_rate_limit=5 audit_backlog_limit=64
+[ 1107.231773] audit: rate limit exceeded
+[ 1107.604185] type=1400 audit(1795236379.893:3256): avc:  denied  { search } for  comm="roid.htmlviewer" name="mcd" dev="dm-51" ino=446 scontext=u:r:priv_app:s0:c512,c768 tcontext=u:object_r:mcd_data_file:s0 tclass=dir permissive=0 app=com.android.htmlviewer
+[ 1107.843926] type=1400 audit(1795236380.133:3257): avc:  denied  { search } for  comm="m.android.shell" name="mcd" dev="dm-51" ino=446 scontext=u:r:shell:s0 tcontext=u:object_r:mcd_data_file:s0 tclass=dir permissive=0
+[ 1108.035025] type=1400 audit(1795236380.321:3258): avc:  denied  { read } for  comm="iui.cloudbackup" name="u:object_r:vendor_turbosched_prop:s0" dev="tmpfs" ino=606 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_turbosched_prop:s0 tclass=file permissive=0 app=com.miui.cloudbackup
+[ 1108.535174] type=1400 audit(1795236380.821:3259): avc:  denied  { read } for  comm="miui.greenguard" name="u:object_r:vendor_turbosched_prop:s0" dev="tmpfs" ino=606 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_turbosched_prop:s0 tclass=file permissive=0 app=com.miui.greenguard
+[ 1108.719909] BATTERY_CHG: power_supply_read_temp: batt_thermal temp:226 ,delta:1070022 rc=0
+[ 1108.828692] type=1400 audit(1795236381.117:3260): avc:  denied  { read } for  comm="t:voice_trigger" name="u:object_r:vendor_turbosched_prop:s0" dev="tmpfs" ino=606 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_turbosched_prop:s0 tclass=file permissive=0 app=com.miui.voiceassist
+[ 1109.019978] SELinux: avc:  denied  { find } for pid=13206 uid=1000 name=vendor.xiaomi.hardware.mitrustedui.IMiTrustedUIListener/default scontext=u:r:vendor_systemhelper_app:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1109.068963] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1109.069342] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1109.111056] SELinux: avc:  denied  { find } for pid=13966 uid=10227 name=HyperOSCustFeatureResolve scontext=u:r:vendor_wlc_app:s0:c227,c256,c512,c768 tcontext=u:object_r:hyperos_cust_feature_resolve_service:s0 tclass=service_manager permissive=0
+[ 1109.111559] SELinux: avc:  denied  { find } for pid=13966 uid=10227 name=HyperOSCustFeatureResolve scontext=u:r:vendor_wlc_app:s0:c227,c256,c512,c768 tcontext=u:object_r:hyperos_cust_feature_resolve_service:s0 tclass=service_manager permissive=0
+[ 1109.121342] SELinux: avc:  denied  { find } for pid=13206 uid=1000 name=vendor.xiaomi.hardware.mitrustedui.IMiTrustedUIListener/default scontext=u:r:vendor_systemhelper_app:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1109.124950] SELinux: avc:  denied  { find } for pid=13966 uid=10227 name=HyperOSCustFeatureResolve scontext=u:r:vendor_wlc_app:s0:c227,c256,c512,c768 tcontext=u:object_r:hyperos_cust_feature_resolve_service:s0 tclass=service_manager permissive=0
+[ 1109.128317] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1109.128485] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1109.135057] SELinux: avc:  denied  { find } for pid=13966 uid=10227 name=vendor.qti.hardware.perf2.IPerf/default scontext=u:r:vendor_wlc_app:s0:c227,c256,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1109.290873] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1109.314552] QSEECOM: qseecom_load_app: App with id 57 (cardapp) now loaded
+[ 1109.318176] QSEECOM: __qseecom_unload_app: App (57) is unloaded
+[ 1109.335007] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1109.361634] QSEECOM: qseecom_load_app: App with id 58 (cardapp) now loaded
+[ 1109.370692] QSEECOM: __qseecom_unload_app: App (58) is unloaded
+[ 1109.494887] audit: audit_lost=2768 audit_rate_limit=5 audit_backlog_limit=64
+[ 1109.494901] audit: rate limit exceeded
+[ 1110.527941] audit: audit_lost=2779 audit_rate_limit=5 audit_backlog_limit=64
+[ 1110.527948] audit: rate limit exceeded
+[ 1111.448535] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1111.589600] NxpDrv: i2c_write: write failed ret(-107), maybe in standby
+[ 1111.622195] audit: audit_lost=2796 audit_rate_limit=5 audit_backlog_limit=64
+[ 1111.622287] audit: rate limit exceeded
+[ 1111.763876] init: starting service 'millet_monitor'...
+[ 1111.767533] init: failed write pid 14987 to memcg
+[ 1111.767818] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_14987
+[ 1111.771483] init: ... started service 'millet_monitor' has pid 14987
+[ 1111.776861] millet_monitor: MILLET_USER: epoll monitor init
+[ 1111.777932] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1111.777942] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1111.777947] millet_monitor: MILLET_USER: millet exit
+[ 1111.778091] init: starting service 'minetd'...
+[ 1111.779074] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1111.782157] init: failed write pid 14995 to memcg
+[ 1111.782419] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_14995
+[ 1111.787291] init: ... started service 'minetd' has pid 14995
+[ 1111.787917] init: Service 'millet_monitor' (pid 14987) exited with status 0
+[ 1111.868449] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1111.894822] QSEECOM: qseecom_load_app: App with id 59 (cardapp) now loaded
+[ 1111.926569] QSEECOM: __qseecom_unload_app: App (59) is unloaded
+[ 1111.944131] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1111.972513] QSEECOM: qseecom_load_app: App with id 60 (cardapp) now loaded
+[ 1111.986636] QSEECOM: __qseecom_unload_app: App (60) is unloaded
+[ 1112.214338] type=1400 audit(1795236384.501:3311): avc:  denied  { search } for  comm=50726F66696C65205361766572 name="0" dev="dm-51" ino=301 scontext=u:r:vendor_systemhelper_app:s0 tcontext=u:object_r:user_profile_root_file:s0:c512,c768 tclass=dir permissive=0
+[ 1112.238726] type=1107 audit(1795236384.525:3312): uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=persist.bluetooth.idmconnect.devicetype pid=9085 uid=6110 gid=6110 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:bluetooth_prop:s0 tclass=property_service permissive=0'
+[ 1112.313786] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1112.339890] QSEECOM: qseecom_load_app: App with id 61 (cardapp) now loaded
+[ 1112.358943] QSEECOM: __qseecom_unload_app: App (61) is unloaded
+[ 1112.363087] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1112.386276] QSEECOM: qseecom_load_app: App with id 62 (cardapp) now loaded
+[ 1112.398027] QSEECOM: __qseecom_unload_app: App (62) is unloaded
+[ 1112.399697] type=1400 audit(1795236384.689:3313): avc:  denied  { getopt } for  comm="FinalizerDaemon" path="/dev/socket/usap_pool_primary" scontext=u:r:vendor_wlc_app:s0:c227,c256,c512,c768 tcontext=u:r:zygote:s0 tclass=unix_stream_socket permissive=0 app=com.qualcomm.qti.workloadclassifier
+[ 1112.402144] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1112.429003] QSEECOM: qseecom_load_app: App with id 63 (cardapp) now loaded
+[ 1112.438173] QSEECOM: __qseecom_unload_app: App (63) is unloaded
+[ 1112.470486] [GTP-INF][goodix_ts_resume:1939] Resume start
+[ 1112.470506] [GTP-INF][brl_reset:410] chip_reset
+[ 1112.471181] [drm:dsi_display_set_mode [msm_drm]] [msm-dsi-info]: mdp_transfer_time=0, hactive=1080, vactive=2400, fps=120, clk_rate=0
+[ 1112.471493] [drm:dsi_ctrl_isr_configure [msm_drm]] [msm-dsi-info]: dsi-ctrl-0: IRQ 341 registered
+[ 1112.574549] [GTP-INF][goodix_ts_resume:1961] Canceled by module:Goodix_gsx_gesture
+[ 1112.574569] [GTP-INF][goodix_generic_noti_callback:2236] notify event type 0x4
+[ 1112.574690] [GTP-INF][goodix_ts_resume:2001] Resume end
+[ 1112.623290] type=1400 audit(1795236384.909:3314): avc:  denied  { read } for  comm="mfp-daemon" name="/" dev="dm-3" ino=58 scontext=u:r:vendor_mfp-daemon:s0 tcontext=u:object_r:rootfs:s0 tclass=dir permissive=0
+[ 1112.632274] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1112.656932] QSEECOM: qseecom_load_app: App with id 64 (cardapp) now loaded
+[ 1112.662638] QSEECOM: __qseecom_unload_app: App (64) is unloaded
+[ 1112.663137] screen_state_for_thermal_callback: On, screen_light = 1, 26249
+
+[ 1112.663145] screen_state_for_thermal_callback: screen_light = 1, so screen_state = 1, 26249
+
+[ 1112.663414] BATTERY_CHG: battery_psy_set_charge_current: set thermal-level: 0 num_thermal_levels: 16 
+[ 1112.663863] screen_state_for_charge_callback, primary blank_state = 0
+[ 1112.664019] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1112.665449] BATTERY_CHG: battery_psy_set_charge_current: chg_type=SDP tl:=0  ffc:=0, pd_verifed:=0
+[ 1112.666702] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1112.671979] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1112.680663] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1112.689145] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1112.697614] QSEECOM: qseecom_load_app: App with id 65 (cardapp) now loaded
+[ 1112.697313] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1112.708979] QSEECOM: __qseecom_unload_app: App (65) is unloaded
+[ 1112.813718] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1112.822065] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1112.843978] type=1400 audit(1795236385.133:3315): avc:  denied  { read } for  comm="FCS" name="temp_state" dev="tmpfs" ino=2060 scontext=u:r:system_app:s0 tcontext=u:object_r:device:s0 tclass=file permissive=0
+[ 1112.844115] audit: audit_lost=2803 audit_rate_limit=5 audit_backlog_limit=64
+[ 1112.844119] audit: rate limit exceeded
+[ 1112.902782] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1112.924870] QSEECOM: qseecom_load_app: App with id 66 (cardapp) now loaded
+[ 1112.932879] QSEECOM: __qseecom_unload_app: App (66) is unloaded
+[ 1112.937235] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1112.960545] QSEECOM: qseecom_load_app: App with id 67 (cardapp) now loaded
+[ 1112.965707] logd: logdr: UID=10198 GID=10198 PID=15254 n tail=0 logMask=4 pid=0 start=1795235162390000000ns deadline=0ns
+[ 1113.069563] QSEECOM: __qseecom_unload_app: App (67) is unloaded
+[ 1113.077852] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1113.102512] QSEECOM: qseecom_load_app: App with id 68 (cardapp) now loaded
+[ 1113.106255] QSEECOM: __qseecom_unload_app: App (68) is unloaded
+[ 1113.399785] type=1400 audit(1795236385.689:3335): avc:  denied  { getopt } for  comm="FinalizerDaemon" path="/dev/socket/usap_pool_primary" scontext=u:r:untrusted_app_34:s0:c29,c257,c512,c768 tcontext=u:r:zygote:s0 tclass=unix_stream_socket permissive=0 app=com.tencent.mm
+[ 1113.442269] type=1400 audit(1795236385.729:3336): avc:  denied  { read } for  comm="mfp-daemon" name="/" dev="dm-3" ino=58 scontext=u:r:vendor_mfp-daemon:s0 tcontext=u:object_r:rootfs:s0 tclass=dir permissive=0
+[ 1113.456867] type=1400 audit(1795236385.745:3337): avc:  denied  { open } for  comm="com.miui.home" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.miui.home
+[ 1113.459488] type=1400 audit(1795236385.745:3338): avc:  denied  { read } for  comm="com.miui.home" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0 app=com.miui.home
+[ 1113.606794] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(908): QC_IMAGE_VERSION_STRING=video-firmware.2.4-4774f455582f669b4e1c6b24c4c991296de4479e
+[ 1113.606807] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(909): IMAGE_VARIANT_STRING=PROD
+[ 1113.606812] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(910): OEM_IMAGE_VERSION_STRING=hyd-lablnx446
+[ 1113.606815] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(911): BUILD_TIME: Aug  5 2024 20:04:05
+[ 1113.624887] NxpDrv: i2c_write: write failed ret(-107), maybe in standby
+[ 1113.707441] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1113.715821] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1113.724228] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1113.732503] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1113.740894] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1113.802632] binder: 10811:10960 ioctl c0306201 6b1122b590 returned -11
+[ 1113.926516] audit: audit_lost=2840 audit_rate_limit=5 audit_backlog_limit=64
+[ 1113.926521] audit: rate limit exceeded
+[ 1114.131964] SELinux: avc:  denied  { find } for pid=9444 uid=1000 name=vendor.qti.hardware.perf2.IPerf/default scontext=u:r:system_app:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1114.163966] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1114.164085] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1114.443489] QSEECOM: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[ 1114.469650] QSEECOM: qseecom_load_app: App with id 69 (cardapp) now loaded
+[ 1114.481187] QSEECOM: __qseecom_unload_app: App (69) is unloaded
+[ 1115.204845] audit: audit_lost=2842 audit_rate_limit=5 audit_backlog_limit=64
+[ 1115.204851] audit: rate limit exceeded
+[ 1115.239715] [GTP-INF][goodix_ts_suspend:1859] Suspend start
+[ 1115.239736] [GTP-INF][goodix_generic_noti_callback:2236] notify event type 0x3
+[ 1115.258804] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1115.258941] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1115.264222] SELinux: avc:  denied  { find } for pid=13108 uid=10356 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1115.270388] SELinux: avc:  denied  { find } for pid=13108 uid=10356 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1115.282459] [GTP-INF][gsx_gesture_before_suspend:326] enter gesture mode, type[0x02]
+[ 1115.282483] [GTP-INF][goodix_ts_suspend:1882] Canceled by module:Goodix_gsx_gesture
+[ 1115.282488] [GTP-INF][goodix_ts_suspend:1914] Suspend end
+[ 1115.403254] screen_state_for_thermal_callback: Off, screen_light = 0, 26249
+
+[ 1115.403266] screen_state_for_thermal_callback: screen_light = 0, so screen_state = 0, 26249
+
+[ 1115.403626] BATTERY_CHG: battery_psy_set_charge_current: set thermal-level: 0 num_thermal_levels: 16 
+[ 1115.405285] screen_state_for_charge_callback, primary blank_state = 1
+[ 1115.406717] BATTERY_CHG: battery_psy_set_charge_current: chg_type=SDP tl:=0  ffc:=0, pd_verifed:=0
+[ 1115.434889] NxpDrv: i2c_write: write failed ret(-107), maybe in standby
+[ 1115.502621] binder: 10811:15343 ioctl c0306201 6b1115d900 returned -11
+[ 1115.529936] [GTP-INF][goodix_ts_resume:1939] Resume start
+[ 1115.530077] [GTP-INF][brl_reset:410] chip_reset
+[ 1115.530538] [drm:dsi_display_set_mode [msm_drm]] [msm-dsi-info]: mdp_transfer_time=0, hactive=1080, vactive=2400, fps=120, clk_rate=0
+[ 1115.530793] [drm:dsi_ctrl_isr_configure [msm_drm]] [msm-dsi-info]: dsi-ctrl-0: IRQ 341 registered
+[ 1115.544893] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1115.592268] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1115.592513] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1115.634534] [GTP-INF][goodix_ts_resume:1961] Canceled by module:Goodix_gsx_gesture
+[ 1115.634555] [GTP-INF][goodix_generic_noti_callback:2236] notify event type 0x4
+[ 1115.634557] [GTP-INF][goodix_ts_resume:2001] Resume end
+[ 1115.641984] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1115.642977] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1115.711296] binder: 10811:15349 ioctl c0306201 6b114fd900 returned -11
+[ 1115.717918] binder: 10811:10960 ioctl c0306201 6b114fd900 returned -11
+[ 1115.722715] screen_state_for_thermal_callback: On, screen_light = 1, 26249
+
+[ 1115.722725] screen_state_for_thermal_callback: screen_light = 1, so screen_state = 1, 26249
+
+[ 1115.722895] BATTERY_CHG: battery_psy_set_charge_current: set thermal-level: 0 num_thermal_levels: 16 
+[ 1115.723451] screen_state_for_charge_callback, primary blank_state = 0
+[ 1115.723622] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1115.723844] BATTERY_CHG: battery_psy_set_charge_current: chg_type=SDP tl:=0  ffc:=0, pd_verifed:=0
+[ 1115.731577] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1115.739891] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1115.750303] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1115.992922] binder: 10811:15349 ioctl c0306201 6b114fd900 returned -11
+[ 1116.768557] init: starting service 'millet_monitor'...
+[ 1116.769962] init: failed write pid 15712 to memcg
+[ 1116.770086] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_15712
+[ 1116.770848] init: ... started service 'millet_monitor' has pid 15712
+[ 1116.783282] millet_monitor: MILLET_USER: epoll monitor init
+[ 1116.783397] init: starting service 'minetd'...
+[ 1116.783605] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1116.785431] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1116.785442] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1116.785447] millet_monitor: MILLET_USER: millet exit
+[ 1116.786787] init: failed write pid 15728 to memcg
+[ 1116.786962] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_15728
+[ 1116.790079] init: ... started service 'minetd' has pid 15728
+[ 1116.790332] init: Service 'millet_monitor' (pid 15712) exited with status 0
+[ 1116.807686] binder: 10811:15349 ioctl c0306201 6b1122b250 returned -11
+[ 1116.808533] binder: 10811:15349 ioctl c0306201 6b1122b1d0 returned -11
+[ 1117.456095] binder: 10811:15343 ioctl c0306201 6b114fd900 returned -11
+[ 1117.821286] binder: 10811:15343 ioctl c0306201 6b1122b250 returned -11
+[ 1117.823194] binder: 10811:15343 ioctl c0306201 6b1122b1d0 returned -11
+[ 1118.108699] perf: interrupt took too long (2543 > 2500), lowering kernel.perf_event_max_sample_rate to 78500
+[ 1118.132183] perf: interrupt took too long (3216 > 3178), lowering kernel.perf_event_max_sample_rate to 62000
+[ 1118.152174] perf: interrupt took too long (4032 > 4020), lowering kernel.perf_event_max_sample_rate to 49500
+[ 1118.184446] perf: interrupt took too long (5046 > 5040), lowering kernel.perf_event_max_sample_rate to 39500
+[ 1118.244887] perf: interrupt took too long (6320 > 6307), lowering kernel.perf_event_max_sample_rate to 31500
+[ 1118.331114] perf: interrupt took too long (7910 > 7900), lowering kernel.perf_event_max_sample_rate to 25250
+[ 1118.601938] healthd: battery l=100 v=4374 t=23.1 h=2 st=5 c=551000 chg=u
+[ 1118.601997] healthd: battery l=100 v=4374 t=23.1 h=2 st=5 c=551000 chg=u
+[ 1118.642553] healthd: battery l=100 v=4374 t=23.1 h=2 st=5 c=551000 chg=u
+[ 1118.753105] type=1400 audit(1795236391.041:3377): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=129426 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+[ 1118.753262] type=1400 audit(1795236391.041:3378): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=129427 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+[ 1118.836845] binder: 10811:15349 ioctl c0306201 6b11227250 returned -11
+[ 1118.849667] binder: 10811:15343 ioctl c0306201 6b112271d0 returned -11
+[ 1119.011603] type=1400 audit(1795236391.301:3379): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=129426 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+[ 1119.011954] type=1400 audit(1795236391.301:3380): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=129427 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+[ 1119.257610] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(908): QC_IMAGE_VERSION_STRING=video-firmware.2.4-4774f455582f669b4e1c6b24c4c991296de4479e
+[ 1119.257626] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(909): IMAGE_VARIANT_STRING=PROD
+[ 1119.257634] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(910): OEM_IMAGE_VERSION_STRING=hyd-lablnx446
+[ 1119.257640] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(911): BUILD_TIME: Aug  5 2024 20:04:05
+[ 1119.263610] type=1400 audit(1795236391.553:3381): avc:  denied  { read } for  comm=4E444B204D65646961436F6465635F name="u:object_r:vendor_mm_mi_prop:s0" dev="tmpfs" ino=539 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_mm_mi_prop:s0 tclass=file permissive=0 app=com.miui.miwallpaper
+[ 1119.264371] type=1400 audit(1795236391.553:3382): avc:  denied  { read } for  comm=4E444B204D65646961436F6465635F name="u:object_r:vendor_mm_mi_prop:s0" dev="tmpfs" ino=539 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_mm_mi_prop:s0 tclass=file permissive=0 app=com.miui.miwallpaper
+[ 1119.306667] [GTP-INF][goodix_ts_suspend:1859] Suspend start
+[ 1119.306712] [GTP-INF][goodix_generic_noti_callback:2236] notify event type 0x3
+[ 1119.350804] [GTP-INF][gsx_gesture_before_suspend:326] enter gesture mode, type[0x02]
+[ 1119.350876] [GTP-INF][goodix_ts_suspend:1882] Canceled by module:Goodix_gsx_gesture
+[ 1119.350912] [GTP-INF][goodix_ts_suspend:1914] Suspend end
+[ 1119.476507] screen_state_for_thermal_callback: Off, screen_light = 0, 27309
+
+[ 1119.476566] screen_state_for_thermal_callback: screen_light = 0, so screen_state = 0, 27309
+
+[ 1119.477467] BATTERY_CHG: battery_psy_set_charge_current: set thermal-level: 0 num_thermal_levels: 16 
+[ 1119.479176] screen_state_for_charge_callback, primary blank_state = 1
+[ 1119.483124] BATTERY_CHG: battery_psy_set_charge_current: chg_type=SDP tl:=0  ffc:=0, pd_verifed:=0
+[ 1119.535124] NxpDrv: i2c_write: write failed ret(-107), maybe in standby
+[ 1119.542341] binder: 10811:15763 ioctl c0306201 6b11579900 returned -11
+[ 1119.706421] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1119.764346] binder: 10811:10960 ioctl c0306201 6b11227250 returned -11
+[ 1120.457645] binder: 10811:15349 ioctl c0306201 6b11579900 returned -11
+[ 1120.638206] perf: interrupt took too long (9894 > 9887), lowering kernel.perf_event_max_sample_rate to 20000
+[ 1120.773556] binder: 10811:15349 ioctl c0306201 6b11227250 returned -11
+[ 1120.776789] SELinux: avc:  denied  { find } for pid=13108 uid=10356 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1120.779922] binder: 10811:10960 ioctl c0306201 6b112271d0 returned -11
+[ 1120.791592] SELinux: avc:  denied  { find } for pid=13108 uid=10356 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1120.793371] SELinux: avc:  denied  { find } for pid=13108 uid=10356 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1120.801829] type=1400 audit(1795236393.085:3383): avc:  denied  { read } for  comm="binder:2419_B" name="real_type" dev="sysfs" ino=144241 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_sysfs_qcom_battery:s0 tclass=file permissive=0
+[ 1120.802141] type=1400 audit(1795236393.089:3384): avc:  denied  { read } for  comm="binder:2419_16" name="tx_adapter" dev="sysfs" ino=144345 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_sysfs_qcom_battery:s0 tclass=file permissive=0
+[ 1121.774956] init: starting service 'millet_monitor'...
+[ 1121.786391] init: failed write pid 15832 to memcg
+[ 1121.787579] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_15832
+[ 1121.795515] init: ... started service 'millet_monitor' has pid 15832
+[ 1121.796257] init: starting service 'minetd'...
+[ 1121.797465] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1121.805718] binder: 10811:15763 ioctl c0306201 6b11227250 returned -11
+[ 1121.805934] init: failed write pid 15833 to memcg
+[ 1121.806837] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_15833
+[ 1121.812424] binder: 10811:15343 ioctl c0306201 6b112271d0 returned -11
+[ 1121.813801] init: ... started service 'minetd' has pid 15833
+[ 1121.817201] millet_monitor: MILLET_USER: epoll monitor init
+[ 1121.818666] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1121.818691] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1121.818706] millet_monitor: MILLET_USER: millet exit
+[ 1121.819971] init: Service 'millet_monitor' (pid 15832) exited with status 0
+[ 1122.833612] binder: 10811:10960 ioctl c0306201 6b11227250 returned -11
+[ 1122.835305] type=1400 audit(1795236395.121:3385): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=129426 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+[ 1122.836944] type=1400 audit(1795236395.121:3386): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=129427 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+[ 1122.839323] binder: 10811:15343 ioctl c0306201 6b112271d0 returned -11
+[ 1123.021979] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1123.854219] binder: 10811:10960 ioctl c0306201 6b11227250 returned -11
+[ 1123.858861] binder: 10811:15343 ioctl c0306201 6b112271d0 returned -11
+[ 1124.804669] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1124.805143] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1124.880375] binder: 10811:10960 ioctl c0306201 6b11227250 returned -11
+[ 1124.885794] binder: 10811:10960 ioctl c0306201 6b112271d0 returned -11
+[ 1125.345282] BATTERY_CHG: xm_batt_update_work: batt_update_work: batt_temp:23300 blank_state:1
+[ 1125.903822] binder: 10811:15763 ioctl c0306201 6b11227250 returned -11
+[ 1125.910725] binder: 10811:15343 ioctl c0306201 6b112271d0 returned -11
+[ 1126.037942] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1126.038956] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1126.254375] type=1400 audit(1795236398.541:3387): avc:  denied  { read } for  comm="om.miui.gallery" name="stat" dev="proc" ino=4026532012 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.miui.gallery
+[ 1126.361581] SELinux: avc:  denied  { find } for pid=15918 uid=10293 name=vendor.xiaomi.hardware.aidlbgservice.IBGService/default scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1126.787112] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1126.788049] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1126.793025] init: starting service 'millet_monitor'...
+[ 1126.799400] init: failed write pid 15991 to memcg
+[ 1126.799845] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_15991
+[ 1126.804070] init: ... started service 'millet_monitor' has pid 15991
+[ 1126.807208] init: starting service 'minetd'...
+[ 1126.808074] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1126.813483] init: failed write pid 15993 to memcg
+[ 1126.813967] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_15993
+[ 1126.818404] init: ... started service 'minetd' has pid 15993
+[ 1126.828388] millet_monitor: MILLET_USER: epoll monitor init
+[ 1126.829929] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1126.829955] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1126.829970] millet_monitor: MILLET_USER: millet exit
+[ 1126.831504] init: Service 'millet_monitor' (pid 15991) exited with status 0
+[ 1126.895036] type=1400 audit(1795236399.181:3388): avc:  denied  { read } for  comm="ery:provideData" name="stat" dev="proc" ino=4026532012 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.miui.gallery
+[ 1126.930295] binder: 10811:15343 ioctl c0306201 6b11227250 returned -11
+[ 1126.931020] SELinux: avc:  denied  { find } for pid=15990 uid=10293 name=vendor.xiaomi.hardware.aidlbgservice.IBGService/default scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1126.934146] binder: 10811:10960 ioctl c0306201 6b112271d0 returned -11
+[ 1127.406611] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1127.407191] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1127.743486] type=1400 audit(1795236400.033:3389): avc:  denied  { read } for  comm="com.miui.notes" name="u:object_r:vendor_turbosched_prop:s0" dev="tmpfs" ino=606 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_turbosched_prop:s0 tclass=file permissive=0 app=com.miui.notes
+[ 1127.949949] binder: 10811:10960 ioctl c0306201 6b11227250 returned -11
+[ 1127.954965] binder: 10811:10960 ioctl c0306201 6b112271d0 returned -11
+[ 1128.975035] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1128.981672] binder: 10811:15763 ioctl c0306201 6b1122b1d0 returned -11
+[ 1130.001586] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1130.009084] binder: 10811:15763 ioctl c0306201 6b1122b1d0 returned -11
+[ 1131.035153] binder: 10811:15763 ioctl c0306201 6b1122b250 returned -11
+[ 1131.040004] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1131.807679] init: starting service 'millet_monitor'...
+[ 1131.817233] init: failed write pid 16185 to memcg
+[ 1131.817975] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16185
+[ 1131.825598] init: ... started service 'millet_monitor' has pid 16185
+[ 1131.826405] init: starting service 'minetd'...
+[ 1131.827947] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1131.836396] init: failed write pid 16186 to memcg
+[ 1131.837065] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16186
+[ 1131.843715] init: ... started service 'minetd' has pid 16186
+[ 1131.847233] millet_monitor: MILLET_USER: epoll monitor init
+[ 1131.849518] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1131.849551] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1131.849570] millet_monitor: MILLET_USER: millet exit
+[ 1131.851548] init: Service 'millet_monitor' (pid 16185) exited with status 0
+[ 1132.066006] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1132.085181] binder: 10811:15343 ioctl c0306201 6b1122b1d0 returned -11
+[ 1132.963311] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1133.104733] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1133.112346] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1133.452322] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1133.964934] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1134.134107] binder: 10811:15343 ioctl c0306201 6b1122b250 returned -11
+[ 1134.142019] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1134.837729] binder_alloc: 12603: binder_alloc_buf size 1056768 failed, no address space
+[ 1134.837749] binder_alloc: allocated: 1664 (num: 4 largest: 576), free: 1038720 (num: 2 largest: 1038272)
+[ 1134.837758] binder: cannot allocate buffer: no space left
+[ 1134.837766] binder: 6540:9643 transaction call to 12603:0 failed 547506/29201/-28, code 1 size 1056768-0 line 3558
+[ 1135.161420] binder: 10811:15343 ioctl c0306201 6b1122b250 returned -11
+[ 1135.169081] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1136.185991] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1136.192719] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1136.545508] BATTERY_CHG: power_supply_read_temp: batt_thermal temp:233 ,delta:17587 rc=0
+[ 1136.620931] type=1400 audit(1795236408.909:3390): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=129426 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+[ 1136.621237] type=1400 audit(1795236408.909:3391): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=129427 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+[ 1136.824897] init: starting service 'millet_monitor'...
+[ 1136.838191] init: failed write pid 16246 to memcg
+[ 1136.839278] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16246
+[ 1136.847018] init: ... started service 'millet_monitor' has pid 16246
+[ 1136.847814] init: starting service 'minetd'...
+[ 1136.849022] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1136.857575] init: failed write pid 16247 to memcg
+[ 1136.858239] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16247
+[ 1136.864945] init: ... started service 'minetd' has pid 16247
+[ 1136.871696] millet_monitor: MILLET_USER: epoll monitor init
+[ 1136.873139] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1136.873164] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1136.873180] millet_monitor: MILLET_USER: millet exit
+[ 1136.874804] init: Service 'millet_monitor' (pid 16246) exited with status 0
+[ 1137.214979] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1137.220583] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1138.251002] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1138.489451] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1139.273995] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1139.280890] binder: 10811:15763 ioctl c0306201 6b1122b1d0 returned -11
+[ 1140.300252] binder: 10811:15763 ioctl c0306201 6b1122b250 returned -11
+[ 1140.304513] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1141.318212] binder: 10811:15343 ioctl c0306201 6b1122b250 returned -11
+[ 1141.321464] binder: 10811:15343 ioctl c0306201 6b1122b1d0 returned -11
+[ 1141.839151] init: starting service 'millet_monitor'...
+[ 1141.842800] init: failed write pid 16311 to memcg
+[ 1141.843115] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16311
+[ 1141.846816] init: ... started service 'millet_monitor' has pid 16311
+[ 1141.858247] init: starting service 'minetd'...
+[ 1141.858788] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1141.862404] init: failed write pid 16312 to memcg
+[ 1141.863057] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16312
+[ 1141.873685] millet_monitor: MILLET_USER: epoll monitor init
+[ 1141.878851] init: ... started service 'minetd' has pid 16312
+[ 1141.880178] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1141.880211] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1141.880232] millet_monitor: MILLET_USER: millet exit
+[ 1141.881250] init: Service 'millet_monitor' (pid 16311) exited with status 0
+[ 1142.334852] binder: 10811:15349 ioctl c0306201 6b1122b250 returned -11
+[ 1142.339101] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1143.357039] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1143.362764] binder: 10811:15763 ioctl c0306201 6b1122b1d0 returned -11
+[ 1144.379523] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1144.386129] binder: 10811:15763 ioctl c0306201 6b1122b1d0 returned -11
+[ 1145.401150] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1145.405145] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1145.824163] BATTERY_CHG: xm_batt_update_work: batt_update_work: batt_temp:23700 blank_state:1
+[ 1146.426417] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1146.433270] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1146.851116] init: starting service 'millet_monitor'...
+[ 1146.856929] init: failed write pid 16320 to memcg
+[ 1146.857321] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16320
+[ 1146.863377] init: ... started service 'millet_monitor' has pid 16320
+[ 1146.863639] init: starting service 'minetd'...
+[ 1146.863914] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1146.865895] init: failed write pid 16321 to memcg
+[ 1146.866093] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16321
+[ 1146.867534] init: ... started service 'minetd' has pid 16321
+[ 1146.885118] millet_monitor: MILLET_USER: epoll monitor init
+[ 1146.887576] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1146.887614] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1146.887650] millet_monitor: MILLET_USER: millet exit
+[ 1146.889543] init: Service 'millet_monitor' (pid 16320) exited with status 0
+[ 1147.459262] binder: 10811:15763 ioctl c0306201 6b1122b250 returned -11
+[ 1147.464398] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1147.822312] healthd: battery l=100 v=4428 t=23.2 h=2 st=5 c=23000 chg=u
+[ 1147.822406] healthd: battery l=100 v=4428 t=23.2 h=2 st=5 c=23000 chg=u
+[ 1147.850321] healthd: battery l=100 v=4428 t=23.2 h=2 st=5 c=23000 chg=u
+[ 1148.483999] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1148.491992] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1149.516841] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1149.524283] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1150.553620] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1150.559227] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1150.870173] perf: interrupt took too long (12437 > 12367), lowering kernel.perf_event_max_sample_rate to 16000
+[ 1151.582749] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1151.586663] binder: 10811:15343 ioctl c0306201 6b1122b1d0 returned -11
+[ 1151.864408] init: starting service 'millet_monitor'...
+[ 1151.870085] init: failed write pid 16330 to memcg
+[ 1151.870558] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16330
+[ 1151.875472] init: ... started service 'millet_monitor' has pid 16330
+[ 1151.875755] init: starting service 'minetd'...
+[ 1151.876202] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1151.879465] init: failed write pid 16331 to memcg
+[ 1151.879779] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16331
+[ 1151.887256] init: ... started service 'minetd' has pid 16331
+[ 1151.898871] millet_monitor: MILLET_USER: epoll monitor init
+[ 1151.900314] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1151.900340] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1151.900358] millet_monitor: MILLET_USER: millet exit
+[ 1151.901817] init: Service 'millet_monitor' (pid 16330) exited with status 0
+[ 1152.612799] binder: 10811:15343 ioctl c0306201 6b1122b1d0 returned -11
+[ 1153.635502] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1153.643314] binder: 10811:15763 ioctl c0306201 6b1122b1d0 returned -11
+[ 1154.672520] binder: 10811:15763 ioctl c0306201 6b1122b1d0 returned -11
+[ 1155.696129] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1155.701125] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1155.870131] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1156.725153] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1156.730326] binder: 10811:15763 ioctl c0306201 6b1122b1d0 returned -11
+[ 1156.880885] init: starting service 'millet_monitor'...
+[ 1156.894220] init: failed write pid 16336 to memcg
+[ 1156.895303] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16336
+[ 1156.903530] init: ... started service 'millet_monitor' has pid 16336
+[ 1156.904193] init: starting service 'minetd'...
+[ 1156.905322] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1156.914060] init: failed write pid 16337 to memcg
+[ 1156.914968] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16337
+[ 1156.923378] init: ... started service 'minetd' has pid 16337
+[ 1156.924933] millet_monitor: MILLET_USER: epoll monitor init
+[ 1156.926305] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1156.926330] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1156.926346] millet_monitor: MILLET_USER: millet exit
+[ 1156.927905] init: Service 'millet_monitor' (pid 16336) exited with status 0
+[ 1157.753528] binder: 10811:15763 ioctl c0306201 6b1122b250 returned -11
+[ 1157.762894] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1158.786591] binder: 10811:15763 ioctl c0306201 6b1122b250 returned -11
+[ 1158.792063] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1159.816850] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1159.824122] binder: 10811:15763 ioctl c0306201 6b1122b1d0 returned -11
+[ 1159.919233] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1160.404494] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1160.850031] binder: 10811:15763 ioctl c0306201 6b1122b250 returned -11
+[ 1160.856458] binder: 10811:15763 ioctl c0306201 6b1122b1d0 returned -11
+[ 1161.879050] binder: 10811:10960 ioctl c0306201 6b11227250 returned -11
+[ 1161.887456] binder: 10811:15763 ioctl c0306201 6b112271d0 returned -11
+[ 1161.902988] init: starting service 'millet_monitor'...
+[ 1161.917043] init: failed write pid 16343 to memcg
+[ 1161.917924] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16343
+[ 1161.926752] init: ... started service 'millet_monitor' has pid 16343
+[ 1161.927543] init: starting service 'minetd'...
+[ 1161.928665] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1161.937737] init: failed write pid 16344 to memcg
+[ 1161.938614] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16344
+[ 1161.948451] init: ... started service 'minetd' has pid 16344
+[ 1161.949135] millet_monitor: MILLET_USER: epoll monitor init
+[ 1161.951445] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1161.951472] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1161.951488] millet_monitor: MILLET_USER: millet exit
+[ 1161.952743] init: Service 'millet_monitor' (pid 16343) exited with status 0
+[ 1162.026162] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1162.910763] binder: 10811:10960 ioctl c0306201 6b11227250 returned -11
+[ 1162.916859] binder: 10811:10960 ioctl c0306201 6b112271d0 returned -11
+[ 1163.152366] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1163.939719] binder: 10811:10960 ioctl c0306201 6b11227250 returned -11
+[ 1163.946001] binder: 10811:15349 ioctl c0306201 6b112271d0 returned -11
+[ 1164.398430] SELinux: avc:  denied  { find } for pid=6540 uid=10135 name=vendor.qti.hardware.perf2.IPerf/default scontext=u:r:gmscore_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1164.548699] type=1400 audit(1795236436.833:3392): avc:  denied  { read } for  comm="eduling.default" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1164.590353] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1164.591135] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1164.767646] type=1400 audit(1795236437.057:3393): avc:  denied  { read } for  comm="binder:2419_16" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1164.767882] type=1400 audit(1795236437.057:3394): avc:  denied  { read } for  comm="binder:2419_16" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1164.777645] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1164.781918] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1164.968059] binder: 10811:15349 ioctl c0306201 6b11227250 returned -11
+[ 1164.972857] binder: 10811:15763 ioctl c0306201 6b112271d0 returned -11
+[ 1165.519753] NxpDrv: i2c_write: write failed ret(-107), maybe in standby
+[ 1165.534622] [GTP-INF][goodix_ts_resume:1939] Resume start
+[ 1165.534690] [GTP-INF][brl_reset:410] chip_reset
+[ 1165.535812] [drm:dsi_display_set_mode [msm_drm]] [msm-dsi-info]: mdp_transfer_time=0, hactive=1080, vactive=2400, fps=120, clk_rate=0
+[ 1165.536562] [drm:dsi_ctrl_isr_configure [msm_drm]] [msm-dsi-info]: dsi-ctrl-0: IRQ 341 registered
+[ 1165.638576] [GTP-INF][goodix_ts_resume:1961] Canceled by module:Goodix_gsx_gesture
+[ 1165.638622] [GTP-INF][goodix_generic_noti_callback:2236] notify event type 0x4
+[ 1165.638630] [GTP-INF][goodix_ts_resume:2001] Resume end
+[ 1165.732466] screen_state_for_thermal_callback: On, screen_light = 1, 27322
+
+[ 1165.732497] screen_state_for_thermal_callback: screen_light = 1, so screen_state = 1, 27322
+
+[ 1165.732905] BATTERY_CHG: battery_psy_set_charge_current: set thermal-level: 0 num_thermal_levels: 16 
+[ 1165.733927] screen_state_for_charge_callback, primary blank_state = 0
+[ 1165.734262] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1165.735197] BATTERY_CHG: battery_psy_set_charge_current: chg_type=SDP tl:=0  ffc:=0, pd_verifed:=0
+[ 1165.741772] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1165.749917] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1165.758298] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1165.769147] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1165.773391] binder: 10811:10960 ioctl c0306201 6b1115b900 returned -11
+[ 1165.782623] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1165.785959] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(908): QC_IMAGE_VERSION_STRING=video-firmware.2.4-4774f455582f669b4e1c6b24c4c991296de4479e
+[ 1165.785974] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(909): IMAGE_VARIANT_STRING=PROD
+[ 1165.785981] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(910): OEM_IMAGE_VERSION_STRING=hyd-lablnx446
+[ 1165.785988] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(911): BUILD_TIME: Aug  5 2024 20:04:05
+[ 1165.881403] type=1400 audit(1795236438.169:3395): avc:  denied  { read } for  comm="binder:2419_1F" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1165.881638] servicemanager: Caller(pid=2419,uid=1000,sid=u:r:system_server:s0) Since 'artd' could not be found trying to start it as a lazy AIDL service. (if it's not configured to be a lazy service, it may be stuck starting or still starting).
+[ 1165.881797] servicemanager: Caller(pid=2419,uid=1000,sid=u:r:system_server:s0) Trying to trace 'artd'.
+[ 1165.881871] type=1400 audit(1795236438.169:3396): avc:  denied  { read } for  comm="binder:2419_1F" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1165.882341] type=1400 audit(1795236438.169:3397): avc:  denied  { read } for  comm="binder:2419_1F" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1165.882751] type=1400 audit(1795236438.169:3398): avc:  denied  { read } for  comm="binder:2419_1F" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1165.917224] type=1400 audit(1795236438.205:3399): avc:  denied  { read } for  comm="artd" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:artd:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1165.917574] type=1400 audit(1795236438.205:3400): avc:  denied  { read } for  comm="artd" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:artd:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1165.924138] servicemanager: Notifying artd they do (previously: don't) have clients when service is guaranteed to be in use
+[ 1165.924405] libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0xb40000726a04c530) with descriptor: '(not cached)'
+[ 1165.960116] audit: audit_lost=2848 audit_rate_limit=5 audit_backlog_limit=64
+[ 1165.960123] audit: rate limit exceeded
+[ 1165.987982] binder: 10811:10960 ioctl c0306201 6b11353250 returned -11
+[ 1165.993066] binder: 10811:16451 ioctl c0306201 6b113531d0 returned -11
+[ 1166.306843] BATTERY_CHG: xm_batt_update_work: batt_update_work: batt_temp:23700 blank_state:0
+[ 1166.766704] BATTERY_CHG: power_supply_read_temp: batt_thermal temp:237 ,delta:30221 rc=0
+[ 1166.912266] type=1400 audit(1795236439.201:3697): avc:  denied  { read } for  comm="m.xiaomi.market" name="market_download_limit" dev="tmpfs" ino=2062 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:device:s0 tclass=file permissive=0 app=com.xiaomi.market
+[ 1166.919298] init: starting service 'millet_monitor'...
+[ 1166.923540] init: failed write pid 16621 to memcg
+[ 1166.923665] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16621
+[ 1166.927936] init: ... started service 'millet_monitor' has pid 16621
+[ 1166.940487] init: starting service 'minetd'...
+[ 1166.941060] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1166.945414] millet_monitor: MILLET_USER: epoll monitor init
+[ 1166.952754] init: failed write pid 16625 to memcg
+[ 1166.953125] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16625
+[ 1166.953785] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1166.953796] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1166.953802] millet_monitor: MILLET_USER: millet exit
+[ 1166.958921] init: ... started service 'minetd' has pid 16625
+[ 1166.959760] init: Service 'millet_monitor' (pid 16621) exited with status 0
+[ 1167.005767] binder: 10811:16451 ioctl c0306201 6b11353250 returned -11
+[ 1167.010670] binder: 10811:16451 ioctl c0306201 6b113531d0 returned -11
+[ 1167.228988] NxpDrv: i2c_write: write failed ret(-107), maybe in standby
+[ 1167.236159] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1167.244848] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1167.252991] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+[ 1167.277802] binder: 10811:10960 ioctl c0306201 6b11575900 returned -11
+[ 1168.028158] binder: 10811:10960 ioctl c0306201 6b11353250 returned -11
+[ 1168.030206] binder: 10811:10960 ioctl c0306201 6b113531d0 returned -11
+[ 1169.038930] binder: 10811:15343 ioctl c0306201 6b11353250 returned -11
+[ 1169.040744] binder: 10811:15343 ioctl c0306201 6b113531d0 returned -11
+[ 1169.705600] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.hardware.uniperf.IUniperf/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1170.052412] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1170.055257] binder: 10811:15343 ioctl c0306201 6b1122b1d0 returned -11
+[ 1171.066738] binder: 10811:15343 ioctl c0306201 6b1122b250 returned -11
+[ 1171.075501] binder: 10811:15349 ioctl c0306201 6b1122b1d0 returned -11
+[ 1171.703289] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.hardware.uniperf.IUniperf/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1171.927297] init: starting service 'millet_monitor'...
+[ 1171.931898] init: failed write pid 16774 to memcg
+[ 1171.932229] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_16774
+[ 1171.937617] init: ... started service 'millet_monitor' has pid 16774
+[ 1171.945959] millet_monitor: MILLET_USER: epoll monitor init
+[ 1171.946825] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1171.946839] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1171.946846] millet_monitor: MILLET_USER: millet exit
+[ 1171.947572] init: Service 'millet_monitor' (pid 16774) exited with status 0
+[ 1171.947587] init: Sending SIGKILL to service 'millet_monitor' (pid 16774) process group...
+[ 1171.947917] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_16774
+[ 1171.953896] init: starting service 'minetd'...
+[ 1171.954188] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1171.957002] init: failed write pid 16776 to memcg
+[ 1172.091103] binder: 10811:15347 ioctl c0306201 6b1122b250 returned -11
+[ 1172.094091] binder: 10811:15347 ioctl c0306201 6b1122b1d0 returned -11
+[ 1172.657319] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.hardware.uniperf.IUniperf/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1172.970834] type=1400 audit(1795236445.257:3701): avc:  denied  { open } for  comm="sf-icon-rt" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.miui.home
+[ 1172.971261] type=1400 audit(1795236445.257:3702): avc:  denied  { read } for  comm="sf-icon-rt" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0 app=com.miui.home
+[ 1172.971625] type=1400 audit(1795236445.257:3703): avc:  denied  { open } for  comm="sf-icon-rt" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.miui.home
+[ 1172.971818] type=1400 audit(1795236445.257:3704): avc:  denied  { read } for  comm="sf-icon-rt" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0 app=com.miui.home
+[ 1172.975796] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(908): QC_IMAGE_VERSION_STRING=video-firmware.2.4-4774f455582f669b4e1c6b24c4c991296de4479e
+[ 1172.975808] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(909): IMAGE_VARIANT_STRING=PROD
+[ 1172.975814] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(910): OEM_IMAGE_VERSION_STRING=hyd-lablnx446
+[ 1172.975819] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(911): BUILD_TIME: Aug  5 2024 20:04:05
+[ 1173.000795] SELinux: avc:  denied  { find } for pid=4287 uid=10185 name=vendor.xiaomi.hardware.mediaeventgatherservice.IMediaGather/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1173.108808] binder: 10811:15347 ioctl c0306201 6b1122b250 returned -11
+[ 1173.110393] binder: 10811:11096 ioctl c0306201 6b1122b1d0 returned -11
+[ 1173.717105] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1173.717922] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1173.756837] type=1400 audit(1795236446.045:3705): avc:  denied  { open } for  comm="sf-icon-rt" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.miui.home
+[ 1173.757018] audit: audit_lost=3144 audit_rate_limit=5 audit_backlog_limit=64
+[ 1173.757023] audit: rate limit exceeded
+[ 1173.762681] type=1400 audit(1795236446.045:3706): avc:  denied  { read } for  comm="sf-icon-rt" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0 app=com.miui.home
+[ 1173.768501] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.hardware.uniperf.IUniperf/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1173.894483] SELinux: avc:  denied  { find } for pid=12158 uid=1000 name=vendor.xiaomi.hardware.micharge.IMiCharge/default scontext=u:r:system_app:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1174.122236] binder: 10811:15347 ioctl c0306201 6b1122b250 returned -11
+[ 1174.123382] binder: 10811:15343 ioctl c0306201 6b1122b1d0 returned -11
+[ 1174.230081] type=1400 audit(1795236446.517:3710): avc:  denied  { read } for  comm=".coolapk.market" name="cache" dev="dm-3" ino=102 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:cache_file:s0 tclass=lnk_file permissive=0 app=com.coolapk.market
+[ 1174.408015] type=1400 audit(1795236446.693:3711): avc:  denied  { read } for  comm="binder:2419_5" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1174.437638] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1174.437838] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1174.538645] type=1400 audit(1795236446.825:3712): avc:  denied  { read } for  comm="ZIDThreadPoolEx" name="tcp" dev="proc" ino=4026532035 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:proc_net_tcp_udp:s0 tclass=file permissive=0 app=com.coolapk.market
+[ 1174.663323] type=1400 audit(1795236446.953:3713): avc:  denied  { search } for  comm="Thread-20" name="net" dev="sysfs" ino=47047 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:sysfs_net:s0 tclass=dir permissive=0 app=com.coolapk.market
+[ 1174.711998] SELinux: avc:  denied  { find } for pid=15193 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1174.712161] SELinux: avc:  denied  { find } for pid=15193 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1174.802566] servicemanager: Caller(pid=15193,uid=10280,sid=u:r:untrusted_app_34:s0:c24,c257,c512,c768) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+[ 1174.804243] servicemanager: Caller(pid=15193,uid=10280,sid=u:r:untrusted_app_34:s0:c24,c257,c512,c768) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+[ 1174.859624] audit: audit_lost=3161 audit_rate_limit=5 audit_backlog_limit=64
+[ 1174.859630] audit: rate limit exceeded
+[ 1175.057525] binder: 10811:16451 ioctl c0306201 6b115db900 returned -11
+[ 1175.133927] binder: 10811:15343 ioctl c0306201 6b1122b250 returned -11
+[ 1175.135403] binder: 10811:16451 ioctl c0306201 6b1122b1d0 returned -11
+[ 1175.176498] binder: 10811:16451 ioctl c0306201 6b115db900 returned -11
+[ 1175.180994] binder: 10811:16451 ioctl c0306201 6b11572900 returned -11
+[ 1175.572910] binder: 10811:16451 ioctl c0306201 6b11572900 returned -11
+[ 1175.811344] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1175.821830] servicemanager: Isolated app with UID 99000 requested 'MiuiForceVkService', but the service is not allowed for isolated apps.
+[ 1175.827327] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1175.872546] servicemanager: Isolated app with UID 99000 requested 'miui.mqsas.MQSService', but the service is not allowed for isolated apps.
+[ 1175.882337] servicemanager: Isolated app with UID 99000 requested 'miuifont', but the service is not allowed for isolated apps.
+[ 1175.885907] servicemanager: Isolated app with UID 99000 requested 'network_management', but the service is not allowed for isolated apps.
+[ 1175.910802] audit: audit_lost=3168 audit_rate_limit=5 audit_backlog_limit=64
+[ 1175.910808] audit: rate limit exceeded
+[ 1176.154388] binder: 10811:15347 ioctl c0306201 6b1122b250 returned -11
+[ 1176.203559] binder: 10811:16451 ioctl c0306201 6b1122b1d0 returned -11
+[ 1176.543591] BATTERY_CHG: xm_batt_update_work: batt_update_work: batt_temp:23700 blank_state:0
+[ 1176.580014] page size migration: [15431 (1.ui)] madvise_vma_pad_pages:326: Invalid attempt to madvise padding on MAP_SHARED vma
+[ 1176.626876] page size migration: [15431 (1.ui)] madvise_vma_pad_pages:326: Invalid attempt to madvise padding on MAP_SHARED vma
+[ 1176.926592] audit: audit_lost=3206 audit_rate_limit=5 audit_backlog_limit=64
+[ 1176.926602] audit: rate limit exceeded
+[ 1176.934712] init: starting service 'millet_monitor'...
+[ 1176.936563] init: failed write pid 17466 to memcg
+[ 1176.937007] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_17466
+[ 1176.941552] init: ... started service 'millet_monitor' has pid 17466
+[ 1176.955333] millet_monitor: MILLET_USER: epoll monitor init
+[ 1176.956088] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1176.956100] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1176.956106] millet_monitor: MILLET_USER: millet exit
+[ 1176.957177] init: Service 'millet_monitor' (pid 17466) exited with status 0
+[ 1176.957186] init: Sending SIGKILL to service 'millet_monitor' (pid 17466) process group...
+[ 1176.957423] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_17466
+[ 1176.958113] init: starting service 'minetd'...
+[ 1176.958268] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1176.960030] init: failed write pid 17473 to memcg
+[ 1177.210090] binder: 10811:15347 ioctl c0306201 6b1122b1d0 returned -11
+[ 1177.406393] binder: 10811:15343 ioctl c0306201 6b115c7900 returned -11
+[ 1177.966757] audit: audit_lost=3256 audit_rate_limit=5 audit_backlog_limit=64
+[ 1177.966764] audit: rate limit exceeded
+[ 1178.254490] binder: 10811:16451 ioctl c0306201 6b1122b250 returned -11
+[ 1178.260995] binder: 10811:11096 ioctl c0306201 6b1122b1d0 returned -11
+[ 1178.511055] type=1400 audit(1795236450.765:3852): avc:  denied  { read } for  comm="Thread-58" name="cache" dev="dm-3" ino=102 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:cache_file:s0 tclass=lnk_file permissive=0 app=com.coolapk.market
+[ 1178.511203] type=1400 audit(1795236450.765:3853): avc:  denied  { read } for  comm="Thread-58" name="cache" dev="dm-3" ino=102 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:cache_file:s0 tclass=lnk_file permissive=0 app=com.coolapk.market
+[ 1178.511285] type=1400 audit(1795236450.765:3854): avc:  denied  { read } for  comm="Thread-58" name="cache" dev="dm-3" ino=102 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:cache_file:s0 tclass=lnk_file permissive=0 app=com.coolapk.market
+[ 1178.511377] type=1400 audit(1795236450.765:3855): avc:  denied  { read } for  comm="Thread-58" name="cache" dev="dm-3" ino=102 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:cache_file:s0 tclass=lnk_file permissive=0 app=com.coolapk.market
+[ 1178.511456] type=1400 audit(1795236450.769:3856): avc:  denied  { search } for  comm="Thread-58" name="vendor" dev="tmpfs" ino=2 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:mnt_vendor_file:s0 tclass=dir permissive=0 app=com.coolapk.market
+[ 1178.996459] audit: audit_lost=3280 audit_rate_limit=5 audit_backlog_limit=64
+[ 1178.996465] audit: rate limit exceeded
+[ 1179.074267] binder: 10811:15349 ioctl c0306201 6b1122b590 returned -11
+[ 1179.276256] binder: 10811:11096 ioctl c0306201 6b1122d250 returned -11
+[ 1179.277164] binder: 10811:11096 ioctl c0306201 6b1122d1d0 returned -11
+[ 1179.537303] type=1400 audit(1795236451.825:3877): avc:  denied  { search } for  comm="GDT_IO_THREAD" name="/" dev="cgroup" ino=1 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:cgroup:s0 tclass=dir permissive=0 app=com.coolapk.market
+[ 1179.550807] type=1400 audit(1795236451.833:3878): avc:  denied  { search } for  comm="GDT_IO_THREAD" name="/" dev="cgroup" ino=1 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:cgroup:s0 tclass=dir permissive=0 app=com.coolapk.market
+[ 1179.569961] type=1400 audit(1795236451.853:3879): avc:  granted  { execute } for  comm=".coolapk.market" path="/data/data/com.coolapk.market/files/pangle_p/com.byted.live.lite/version-211454/lib/libapminsighta.so" dev="dm-51" ino=17778 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c24,c257,c512,c768 tclass=file app=com.coolapk.market
+[ 1179.605829] type=1400 audit(1795236451.893:3880): avc:  denied  { search } for  comm="GDT_IO_THREAD" name="/" dev="cgroup" ino=1 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:cgroup:s0 tclass=dir permissive=0 app=com.coolapk.market
+[ 1180.020066] type=1400 audit(1795236452.309:3881): avc:  granted  { execute } for  comm="[GT]ColdPool#7" path="/data/data/com.tencent.mm/MicroMsg/AFFUDRPath/resource/udr/biz/ilinkres_dda186fa/HotWordSearchUtilNative_v2/4c2567465cc24e156acb61ce0e2c6446.udr" dev="dm-51" ino=39216 scontext=u:r:untrusted_app_34:s0:c29,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c29,c257,c512,c768 tclass=file app=com.tencent.mm
+[ 1180.181460] audit: audit_lost=3289 audit_rate_limit=5 audit_backlog_limit=64
+[ 1180.181466] audit: rate limit exceeded
+[ 1180.377094] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.hardware.uniperf.IUniperf/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1180.461296] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1180.461448] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1180.462907] binder: 10811:15349 ioctl c0306201 6b1122d250 returned -11
+[ 1180.468012] binder: 10811:15349 ioctl c0306201 6b1122d1d0 returned -11
+[ 1180.659641] binder: 10811:15349 ioctl c0306201 6b115c7900 returned -11
+[ 1181.485085] binder: 10811:15343 ioctl c0306201 6b11227250 returned -11
+[ 1181.486034] binder: 10811:15343 ioctl c0306201 6b112271d0 returned -11
+[ 1181.939364] init: starting service 'millet_monitor'...
+[ 1181.941594] init: failed write pid 18209 to memcg
+[ 1181.941800] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18209
+[ 1181.943766] init: ... started service 'millet_monitor' has pid 18209
+[ 1181.954156] millet_monitor: MILLET_USER: epoll monitor init
+[ 1181.955101] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1181.955117] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1181.955126] millet_monitor: MILLET_USER: millet exit
+[ 1181.955974] init: Service 'millet_monitor' (pid 18209) exited with status 0
+[ 1181.955986] init: Sending SIGKILL to service 'millet_monitor' (pid 18209) process group...
+[ 1181.956278] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_18209
+[ 1181.961172] init: starting service 'minetd'...
+[ 1181.961437] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1181.963670] init: failed write pid 18212 to memcg
+[ 1182.038086] audit: audit_lost=3318 audit_rate_limit=5 audit_backlog_limit=64
+[ 1182.038103] audit: rate limit exceeded
+[ 1182.495505] binder: 10811:15347 ioctl c0306201 6b11227250 returned -11
+[ 1182.497305] binder: 10811:15347 ioctl c0306201 6b112271d0 returned -11
+[ 1182.566620] SELinux: avc:  denied  { find } for pid=15193 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1182.566997] SELinux: avc:  denied  { find } for pid=15193 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1182.982395] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.hardware.uniperf.IUniperf/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1183.086851] binder: 10811:10960 ioctl c0306201 6b115c1900 returned -11
+[ 1183.511077] binder: 10811:10960 ioctl c0306201 6b11227250 returned -11
+[ 1183.511771] binder: 10811:10960 ioctl c0306201 6b112271d0 returned -11
+[ 1183.530390] type=1400 audit(1795236455.817:3938): avc:  denied  { read } for  comm="mars::18308" name="route" dev="proc" ino=4026532027 scontext=u:r:untrusted_app_34:s0:c29,c257,c512,c768 tcontext=u:object_r:proc_net:s0 tclass=file permissive=0 app=com.tencent.mm
+[ 1183.595831] type=1400 audit(1795236455.885:3939): avc:  denied  { bind } for  comm="ip" scontext=u:r:untrusted_app_34:s0:c29,c257,c512,c768 tcontext=u:r:untrusted_app_34:s0:c29,c257,c512,c768 tclass=netlink_route_socket permissive=0 app=com.tencent.mm
+[ 1183.697947] audit: audit_lost=3332 audit_rate_limit=5 audit_backlog_limit=64
+[ 1183.697961] audit: rate limit exceeded
+[ 1183.961182] type=1400 audit(1795236456.249:3946): avc:  denied  { read } for  comm="mars::18290" name="version" dev="proc" ino=4026532014 scontext=u:r:untrusted_app_34:s0:c29,c257,c512,c768 tcontext=u:object_r:proc_version:s0 tclass=file permissive=0 app=com.tencent.mm
+[ 1183.965248] type=1400 audit(1795236456.253:3947): avc:  denied  { read } for  comm="mars::18290" name="u:object_r:build_bootimage_prop:s0" dev="tmpfs" ino=108 scontext=u:r:untrusted_app_34:s0:c29,c257,c512,c768 tcontext=u:object_r:build_bootimage_prop:s0 tclass=file permissive=0 app=com.tencent.mm
+[ 1183.966166] type=1400 audit(1795236456.253:3948): avc:  denied  { getattr } for  comm="mars::18290" path="/dev/console" dev="tmpfs" ino=713 scontext=u:r:untrusted_app_34:s0:c29,c257,c512,c768 tcontext=u:object_r:console_device:s0 tclass=chr_file permissive=0 app=com.tencent.mm
+[ 1184.015566] type=1400 audit(1795236456.305:3949): avc:  granted  { execute } for  comm="mars::18290" path="/data/data/com.tencent.mm/tinker/patch-fcd0d3de/lib/lib/arm64-v8a/libmmv8.so" dev="dm-51" ino=332729 scontext=u:r:untrusted_app_34:s0:c29,c257,c512,c768 tcontext=u:object_r:app_data_file:s0:c29,c257,c512,c768 tclass=file app=com.tencent.mm
+[ 1184.234016] type=1400 audit(1795236456.521:3950): avc:  denied  { read } for  comm="mars::18338" name="route" dev="proc" ino=4026532027 scontext=u:r:untrusted_app_34:s0:c29,c257,c512,c768 tcontext=u:object_r:proc_net:s0 tclass=file permissive=0 app=com.tencent.mm
+[ 1184.475693] binder: 10811:11096 ioctl c0306201 6b11509900 returned -11
+[ 1184.518223] binder: 10811:16451 ioctl c0306201 6b11227250 returned -11
+[ 1184.518897] binder: 10811:16451 ioctl c0306201 6b112271d0 returned -11
+[ 1185.015179] type=1400 audit(1795236457.301:3956): avc:  denied  { read } for  comm="TaskSnapshotPer" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1185.528397] binder: 10811:16451 ioctl c0306201 6b11227250 returned -11
+[ 1185.528788] binder: 10811:16451 ioctl c0306201 6b112271d0 returned -11
+[ 1185.894551] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.hardware.uniperf.IUniperf/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1185.989762] type=1400 audit(1795236458.277:3957): avc:  denied  { read } for  comm=".coolapk.market" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.coolapk.market
+[ 1185.990179] type=1400 audit(1795236458.277:3958): avc:  denied  { read } for  comm=".coolapk.market" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.coolapk.market
+[ 1185.993635] binder: 10811:11096 ioctl c0306201 6b11509900 returned -11
+[ 1186.542721] binder: 10811:10960 ioctl c0306201 6b11227250 returned -11
+[ 1186.783355] BATTERY_CHG: xm_batt_update_work: batt_update_work: batt_temp:23900 blank_state:0
+[ 1186.946864] init: starting service 'millet_monitor'...
+[ 1186.950149] init: failed write pid 18440 to memcg
+[ 1186.950345] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18440
+[ 1186.952027] init: ... started service 'millet_monitor' has pid 18440
+[ 1186.963634] millet_monitor: MILLET_USER: epoll monitor init
+[ 1186.964399] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1186.964412] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1186.964414] init: starting service 'minetd'...
+[ 1186.964419] millet_monitor: MILLET_USER: millet exit
+[ 1186.964630] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1186.966837] init: failed write pid 18443 to memcg
+[ 1186.967017] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18443
+[ 1186.968449] init: ... started service 'minetd' has pid 18443
+[ 1186.968783] init: Service 'millet_monitor' (pid 18440) exited with status 0
+[ 1187.412579] servicemanager: Notifying artd they don't (previously: do) have clients when we now have no record of a client
+[ 1187.413359] servicemanager: Caller(pid=16512,uid=1082,sid=u:r:artd:s0) Unregistering artd
+[ 1187.413382] libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0xb40000726a04d870) with descriptor: '(not cached)'
+[ 1187.552659] binder: 10811:16451 ioctl c0306201 6b11227250 returned -11
+[ 1187.553753] binder: 10811:16451 ioctl c0306201 6b112271d0 returned -11
+[ 1187.817901] audit: audit_lost=3343 audit_rate_limit=5 audit_backlog_limit=64
+[ 1187.817915] audit: rate limit exceeded
+[ 1188.561414] binder: 10811:10960 ioctl c0306201 6b11227250 returned -11
+[ 1188.563358] binder: 10811:15349 ioctl c0306201 6b112271d0 returned -11
+[ 1188.713035] type=1400 audit(1795236461.001:3967): avc:  denied  { read } for  comm=".coolapk.market" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.coolapk.market
+[ 1188.716348] type=1400 audit(1795236461.001:3968): avc:  denied  { read } for  comm=".coolapk.market" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.coolapk.market
+[ 1188.734648] binder: 10811:15349 ioctl c0306201 6b11509900 returned -11
+[ 1188.824255] healthd: battery l=100 v=4406 t=24.0 h=2 st=5 c=253000 chg=u
+[ 1188.824268] healthd: battery l=100 v=4406 t=24.0 h=2 st=5 c=253000 chg=u
+[ 1188.832913] healthd: battery l=100 v=4406 t=24.0 h=2 st=5 c=253000 chg=u
+[ 1189.259078] type=1400 audit(1795236461.545:3969): avc:  denied  { read } for  comm="TaskSnapshotPer" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1189.418808] type=1400 audit(1795236461.709:3970): avc:  denied  { read } for  comm=".coolapk.market" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.coolapk.market
+[ 1189.420904] type=1400 audit(1795236461.709:3971): avc:  denied  { read } for  comm=".coolapk.market" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.coolapk.market
+[ 1189.431363] binder: 10811:15349 ioctl c0306201 6b11509900 returned -11
+[ 1189.576694] binder: 10811:15343 ioctl c0306201 6b11227250 returned -11
+[ 1189.577846] binder: 10811:15349 ioctl c0306201 6b112271d0 returned -11
+[ 1190.588293] binder: 10811:15349 ioctl c0306201 6b1122b1d0 returned -11
+[ 1191.526860] type=1400 audit(1795236463.813:3972): avc:  denied  { read } for  comm="TaskSnapshotPer" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1191.554715] [GTP-INF][goodix_ts_suspend:1859] Suspend start
+[ 1191.554759] [GTP-INF][goodix_generic_noti_callback:2236] notify event type 0x3
+[ 1191.598551] [GTP-INF][gsx_gesture_before_suspend:326] enter gesture mode, type[0x02]
+[ 1191.598645] [GTP-INF][goodix_ts_suspend:1882] Canceled by module:Goodix_gsx_gesture
+[ 1191.598661] [GTP-INF][goodix_ts_suspend:1914] Suspend end
+[ 1191.599626] binder: 10811:15343 ioctl c0306201 6b1122b250 returned -11
+[ 1191.601926] binder: 10811:15349 ioctl c0306201 6b1122b1d0 returned -11
+[ 1191.722229] screen_state_for_thermal_callback: Off, screen_light = 0, 28709
+
+[ 1191.722322] screen_state_for_thermal_callback: screen_light = 0, so screen_state = 0, 28709
+
+[ 1191.723875] BATTERY_CHG: battery_psy_set_charge_current: set thermal-level: 0 num_thermal_levels: 16 
+[ 1191.725370] screen_state_for_charge_callback, primary blank_state = 1
+[ 1191.727966] BATTERY_CHG: battery_psy_set_charge_current: chg_type=SDP tl:=0  ffc:=0, pd_verifed:=0
+[ 1191.743881] type=1400 audit(1795236464.033:3973): avc:  denied  { read } for  comm="binder:4743_B" name="u:object_r:keyguard_config_prop:s0" dev="tmpfs" ino=265 scontext=u:r:system_app:s0 tcontext=u:object_r:keyguard_config_prop:s0 tclass=file permissive=0
+[ 1191.772411] NxpDrv: i2c_write: write failed ret(-107), maybe in standby
+[ 1191.816788] type=1400 audit(1795236464.105:3974): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+[ 1191.856356] binder: 10811:16451 ioctl c0306201 6b1150a900 returned -11
+[ 1191.865986] binder: 10811:16451 ioctl c0306201 6b115c0900 returned -11
+[ 1191.906818] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1191.914877] type=1400 audit(1795236464.205:3975): avc:  denied  { open } for  comm="Thread-9" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.miui.miwallpaper
+[ 1191.915002] type=1400 audit(1795236464.205:3976): avc:  denied  { open } for  comm="Thread-9" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.miui.miwallpaper
+[ 1191.934761] binder: 10811:16451 ioctl c0306201 6b115c0900 returned -11
+[ 1191.944007] SELinux: avc:  denied  { find } for pid=4287 uid=10185 name=vendor.xiaomi.hardware.videoservice.IVideoService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1191.945136] audit: audit_lost=3344 audit_rate_limit=5 audit_backlog_limit=64
+[ 1191.945141] audit: rate limit exceeded
+[ 1191.946162] SELinux: avc:  denied  { find } for pid=4287 uid=10185 name=vendor.xiaomi.hardware.videoservice.IVideoService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1191.952591] init: starting service 'millet_monitor'...
+[ 1191.955595] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(908): QC_IMAGE_VERSION_STRING=video-firmware.2.4-4774f455582f669b4e1c6b24c4c991296de4479e
+[ 1191.955607] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(909): IMAGE_VARIANT_STRING=PROD
+[ 1191.955612] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(910): OEM_IMAGE_VERSION_STRING=hyd-lablnx446
+[ 1191.955616] msm_vidc:     fw: <VFW_E:HostDr:265d:62f6cfc0:00> VenusHostDriver_ParseC2Command(911): BUILD_TIME: Aug  5 2024 20:04:05
+[ 1191.960680] init: failed write pid 18533 to memcg
+[ 1191.961019] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18533
+[ 1191.961907] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1191.969290] init: ... started service 'millet_monitor' has pid 18533
+[ 1191.969452] init: starting service 'minetd'...
+[ 1191.969621] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1191.972726] init: failed write pid 18535 to memcg
+[ 1191.972860] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18535
+[ 1191.973612] init: ... started service 'minetd' has pid 18535
+[ 1191.985550] init: Service 'minetd' (pid 18535) exited with status 255
+[ 1191.993169] millet_monitor: MILLET_USER: epoll monitor init
+[ 1191.994172] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1191.994187] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1191.994196] millet_monitor: MILLET_USER: millet exit
+[ 1192.002414] msm_vidc: err : 637e0fc0: hevcD: msm_vidc_allow_s_fmt: type 9 not allowed in state START
+[ 1192.416238] binder: 10811:10960 ioctl c0306201 6b115c0900 returned -11
+[ 1192.711946] rmt_storage:INFO:rmt_storage_rw_iovec_cb: Write iovec request (req_h 0xa wr_count 4) received for /boot/modem_fs1
+[ 1192.712343] rmt_storage:INFO:rmt_storage_client_thread: Calling Write [offset=0, size=2621440, req_h 0xa, wr_count 4] for /boot/modem_fs1!
+[ 1192.769018] rmt_storage:INFO:rmt_storage_client_thread: Done Write (bytes = 2621440, req_h 0xa, wr_count 4) for /boot/modem_fs1!
+[ 1192.929592] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1192.973718] SELinux: avc:  denied  { find } for pid=13108 uid=10356 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1192.975409] binder: 10811:16451 ioctl c0306201 6b1122b250 returned -11
+[ 1192.981881] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1192.988613] BATTERY_CHG: power_supply_read_temp: batt_thermal temp:239 ,delta:16109 rc=0
+[ 1192.990507] SELinux: avc:  denied  { find } for pid=13108 uid=10356 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1192.991799] SELinux: avc:  denied  { find } for pid=13108 uid=10356 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1193.083211] binder: 10811:15347 ioctl c0306201 6b115c1900 returned -11
+[ 1193.777951] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1194.022612] binder: 10811:15349 ioctl c0306201 6b1122b250 returned -11
+[ 1194.026730] binder: 10811:15349 ioctl c0306201 6b1122b1d0 returned -11
+[ 1194.986765] type=1400 audit(1795236467.273:3987): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=129426 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+[ 1194.986961] type=1400 audit(1795236467.273:3988): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=129427 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+[ 1195.061959] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1195.068273] binder: 10811:15349 ioctl c0306201 6b1122b1d0 returned -11
+[ 1196.088224] binder: 10811:15347 ioctl c0306201 6b115c1900 returned -11
+[ 1196.093699] binder: 10811:15347 ioctl c0306201 6b1122b250 returned -11
+[ 1196.098048] binder: 10811:15347 ioctl c0306201 6b1122b1d0 returned -11
+[ 1196.968397] init: starting service 'millet_monitor'...
+[ 1196.973299] init: failed write pid 18577 to memcg
+[ 1196.973653] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18577
+[ 1196.979558] init: ... started service 'millet_monitor' has pid 18577
+[ 1196.979982] init: starting service 'minetd'...
+[ 1196.980386] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1196.988495] init: failed write pid 18578 to memcg
+[ 1196.988839] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18578
+[ 1196.992803] init: ... started service 'minetd' has pid 18578
+[ 1197.000465] millet_monitor: MILLET_USER: epoll monitor init
+[ 1197.001903] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1197.001927] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1197.001941] millet_monitor: MILLET_USER: millet exit
+[ 1197.003592] init: Service 'millet_monitor' (pid 18577) exited with status 0
+[ 1197.023497] BATTERY_CHG: xm_batt_update_work: batt_update_work: batt_temp:24200 blank_state:1
+[ 1197.132665] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1197.136756] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1198.151455] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1198.154499] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1199.172477] binder: 10811:15347 ioctl c0306201 6b1122b250 returned -11
+[ 1199.175217] binder: 10811:15347 ioctl c0306201 6b1122b1d0 returned -11
+[ 1200.056400] logd: logdr: UID=10198 GID=10198 PID=18596 n tail=0 logMask=4 pid=0 start=1795236385242000000ns deadline=0ns
+[ 1200.194375] binder: 10811:15347 ioctl c0306201 6b1122b250 returned -11
+[ 1200.198187] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1200.844478] type=1400 audit(1795236473.133:3989): avc:  denied  { read } for  comm="binder:2419_1F" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+[ 1200.904101] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1200.904526] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1201.228615] binder: 10811:15349 ioctl c0306201 6b1122b250 returned -11
+[ 1201.233981] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1201.982297] init: starting service 'millet_monitor'...
+[ 1201.986905] init: failed write pid 18654 to memcg
+[ 1201.987264] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18654
+[ 1201.992374] init: ... started service 'millet_monitor' has pid 18654
+[ 1201.993100] init: starting service 'minetd'...
+[ 1201.994274] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1202.000934] init: failed write pid 18655 to memcg
+[ 1202.001254] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18655
+[ 1202.007522] init: ... started service 'minetd' has pid 18655
+[ 1202.015646] millet_monitor: MILLET_USER: epoll monitor init
+[ 1202.017160] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1202.017197] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1202.017213] millet_monitor: MILLET_USER: millet exit
+[ 1202.018560] init: Service 'millet_monitor' (pid 18654) exited with status 0
+[ 1202.271636] binder: 10811:15349 ioctl c0306201 6b1122b250 returned -11
+[ 1202.278364] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1203.336244] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1203.343188] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1204.370130] binder: 10811:15347 ioctl c0306201 6b1122b250 returned -11
+[ 1204.378133] binder: 10811:15349 ioctl c0306201 6b1122b1d0 returned -11
+[ 1204.796761] EXT4-fs error (device sda30): ext4_lookup:1862: inode #12: comm RescueSpace: deleted inode referenced: 34
+[ 1204.798360] EXT4-fs error (device sda30): ext4_lookup:1862: inode #12: comm RescueSpace: deleted inode referenced: 34
+[ 1204.799452] EXT4-fs error (device sda30): ext4_lookup:1862: inode #12: comm RescueSpace: deleted inode referenced: 34
+[ 1205.413419] binder: 10811:10960 ioctl c0306201 6b1122b250 returned -11
+[ 1205.416685] binder: 10811:10960 ioctl c0306201 6b1122b1d0 returned -11
+[ 1205.740761] KernelSU: newfstatat su->ksud!
+[ 1205.740833] KernelSU: faccessat su->ksud!
+[ 1205.740910] KernelSU: sys_execve su found
+[ 1205.742031] KernelSU: ksu fd installed: 3 for pid 18666
+[ 1205.761137] KernelSU: ksu fd released
+[ 1206.437289] binder: 10811:16451 ioctl c0306201 6b1122b250 returned -11
+[ 1206.440577] binder: 10811:15349 ioctl c0306201 6b1122b1d0 returned -11
+[ 1206.890008] KernelSU: packages.list detected: 128
+[ 1206.890250] logd: start watching /data/system/packages.list ...
+[ 1206.893569] logd: ReadPackageList, total packages: 376
+[ 1206.919358] KernelSU: manager uid unchanged, skip search!
+[ 1206.992223] init: starting service 'millet_monitor'...
+[ 1207.000825] init: failed write pid 18675 to memcg
+[ 1207.001445] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18675
+[ 1207.007230] init: ... started service 'millet_monitor' has pid 18675
+[ 1207.007702] init: starting service 'minetd'...
+[ 1207.008468] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1207.013721] init: failed write pid 18676 to memcg
+[ 1207.014189] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18676
+[ 1207.018886] init: ... started service 'minetd' has pid 18676
+[ 1207.027009] millet_monitor: MILLET_USER: epoll monitor init
+[ 1207.028306] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1207.028329] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1207.028344] millet_monitor: MILLET_USER: millet exit
+[ 1207.029466] init: Service 'millet_monitor' (pid 18675) exited with status 0
+[ 1207.459308] binder: 10811:15349 ioctl c0306201 6b1122b250 returned -11
+[ 1207.468226] binder: 10811:15349 ioctl c0306201 6b1122b1d0 returned -11
+[ 1207.815017] healthd: battery l=100 v=4426 t=24.1 h=2 st=5 c=0 chg=u
+[ 1207.815127] healthd: battery l=100 v=4426 t=24.1 h=2 st=5 c=0 chg=u
+[ 1207.841272] healthd: battery l=100 v=4426 t=24.1 h=2 st=5 c=0 chg=u
+[ 1208.506266] binder: 10811:15349 ioctl c0306201 6b1122b250 returned -11
+[ 1208.513119] binder: 10811:16451 ioctl c0306201 6b1122b1d0 returned -11
+[ 1208.799105] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1209.553895] binder: 10811:15349 ioctl c0306201 6b1122b250 returned -11
+[ 1209.559129] binder: 10811:15347 ioctl c0306201 6b1122b1d0 returned -11
+[ 1209.656423] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[ 1210.598797] binder: 10811:15349 ioctl c0306201 6b1122b250 returned -11
+[ 1210.601950] binder: 10811:15349 ioctl c0306201 6b1122b1d0 returned -11
+[ 1211.633568] binder: 10811:15349 ioctl c0306201 6b1122b250 returned -11
+[ 1211.639063] binder: 10811:15349 ioctl c0306201 6b1122b1d0 returned -11
+[ 1212.004347] init: starting service 'millet_monitor'...
+[ 1212.010870] init: failed write pid 18679 to memcg
+[ 1212.011381] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18679
+[ 1212.016989] init: ... started service 'millet_monitor' has pid 18679
+[ 1212.017645] init: starting service 'minetd'...
+[ 1212.018622] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1212.023731] init: failed write pid 18680 to memcg
+[ 1212.024121] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18680
+[ 1212.027553] init: ... started service 'minetd' has pid 18680
+[ 1212.046073] millet_monitor: MILLET_USER: epoll monitor init
+[ 1212.048201] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1212.048235] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1212.048256] millet_monitor: MILLET_USER: millet exit
+[ 1212.050310] init: Service 'millet_monitor' (pid 18679) exited with status 0
+[ 1212.667235] binder: 10811:15349 ioctl c0306201 6b11227250 returned -11
+[ 1212.669963] binder: 10811:15349 ioctl c0306201 6b112271d0 returned -11
+[ 1213.684311] binder: 10811:15349 ioctl c0306201 6b11227250 returned -11
+[ 1213.686638] binder: 10811:15347 ioctl c0306201 6b112271d0 returned -11
+[ 1214.702242] binder: 10811:15349 ioctl c0306201 6b11227250 returned -11
+[ 1214.709362] binder: 10811:15347 ioctl c0306201 6b112271d0 returned -11
+[ 1215.749297] binder: 10811:15349 ioctl c0306201 6b11227250 returned -11
+[ 1215.755731] binder: 10811:16451 ioctl c0306201 6b112271d0 returned -11
+[ 1216.801457] binder: 10811:15349 ioctl c0306201 6b11227250 returned -11
+[ 1216.810839] binder: 10811:15349 ioctl c0306201 6b112271d0 returned -11
+[ 1217.018085] init: starting service 'millet_monitor'...
+[ 1217.022908] init: failed write pid 18689 to memcg
+[ 1217.023235] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18689
+[ 1217.029556] init: ... started service 'millet_monitor' has pid 18689
+[ 1217.030249] init: starting service 'minetd'...
+[ 1217.031663] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1217.039830] init: failed write pid 18690 to memcg
+[ 1217.040162] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18690
+[ 1217.044152] init: ... started service 'minetd' has pid 18690
+[ 1217.049769] millet_monitor: MILLET_USER: epoll monitor init
+[ 1217.051779] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1217.051814] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1217.051835] millet_monitor: MILLET_USER: millet exit
+[ 1217.053704] init: Service 'millet_monitor' (pid 18689) exited with status 0
+[ 1217.505096] BATTERY_CHG: xm_batt_update_work: batt_update_work: batt_temp:24500 blank_state:1
+[ 1217.845336] binder: 10811:15349 ioctl c0306201 6b11227250 returned -11
+[ 1217.852317] binder: 10811:16451 ioctl c0306201 6b112271d0 returned -11
+[ 1218.887750] binder: 10811:16451 ioctl c0306201 6b11227250 returned -11
+[ 1218.893490] binder: 10811:15347 ioctl c0306201 6b112271d0 returned -11
+[ 1219.931302] binder: 10811:15349 ioctl c0306201 6b11227250 returned -11
+[ 1219.936704] binder: 10811:15347 ioctl c0306201 6b112271d0 returned -11

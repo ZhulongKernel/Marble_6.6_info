@@ -1,0 +1,21 @@
+enabled power/suspend_resume
+enabled power/wakeup_source_activate
+enabled power/wakeup_source_deactivate
+enabled ufs/ufshcd_system_suspend
+enabled ufs/ufshcd_system_resume
+enabled ufs/ufshcd_runtime_suspend
+enabled ufs/ufshcd_runtime_resume
+enabled ufs/ufshcd_wl_suspend
+enabled ufs/ufshcd_wl_resume
+enabled ufs/ufshcd_wl_runtime_suspend
+enabled ufs/ufshcd_wl_runtime_resume
+enabled ufs/ufshcd_exception_event
+enabled ufs/ufshcd_profile_hibern8
+enabled ufs/ufshcd_uic_command
+enabled block/block_rq_error
+enabled scsi/scsi_dispatch_cmd_timeout
+enabled scsi/scsi_dispatch_cmd_error
+enabled return probe qcom_ice_resume
+enabled return probe ufs_qcom_resume
+enabled return probe ufshcd_uic_hibern8_exit
+armed

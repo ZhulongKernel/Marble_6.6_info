@@ -1,0 +1,9 @@
+{
+  "exit_code": 0,
+  "original_lib_sha256": "b4202c8ceb649a829f00d8d5bfd548de7bfbb42d9370056be77791e88b234c63",
+  "probe_source_sha256": "b5aa0ad1f9dfa2ce5c6e0a409dc0e123ffc52c10a0ee8028170856e27c6cb1dd",
+  "real_execution": "Original stock callback worker @0x75ac under Bionic/QEMU",
+  "controlled_boundaries": "Synthetic serverfd99 ACCEPT, getLocalObj/marshalRequestIn and test object dispatch/CFI; object method returns123. No real TEE, no production CFI changes.",
+  "output": "ORIGINAL_MINK_CALLBACK_WORKER_RELEASES_ACCEPTED_OI_AND_TARGET_AFTER_METHOD_ERROR_123_PASS\n",
+  "limits": "Shows accepted OI and target release after dispatched method failure. Does not establish remote OI ownership before ACCEPT or secure caller rollback on errors."
+}

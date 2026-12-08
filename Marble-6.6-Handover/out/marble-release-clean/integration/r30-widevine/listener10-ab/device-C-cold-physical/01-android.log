@@ -1,0 +1,992 @@
+2026-11-22T16:40:51.463+08:00 retrieving memory buffer and following
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:51): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=81646 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:52): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83408 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:53): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82608 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:54): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83158 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:55): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82908 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:56): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83358 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:57): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82558 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:58): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83108 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:59): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82858 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:60): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83308 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:61): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83058 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:62): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82808 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:63): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82733 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:64): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83258 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:65): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83008 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:66): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82758 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:67): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82683 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:68): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83233 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:69): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82983 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:70): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82633 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:71): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83183 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:72): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82933 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:73): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83383 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:74): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82583 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:75): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83133 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:76): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82883 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:77): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83333 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:78): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82533 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:79): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83083 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:80): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82833 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:81): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83283 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:82): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83033 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:83): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82783 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:84): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82708 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:85): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82658 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:86): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=83208 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+09-23 10:12:01.079   894   894 I auditd  : type=1400 audit(0.0:87): avc:  denied  { write } for  comm="binder:894_2" name="uevent" dev="sysfs" ino=82958 scontext=u:r:vold:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+11-22 16:40:50.747  2307  2802 I SystemConfig: Reading permissions from /system_ext/etc/permissions/com.qualcomm.qti.VENDORSSGTZD.xml
+11-22 16:40:50.826  2307  2307 D SystemServerTiming: StartWatchdog
+11-22 16:40:51.215  2307  2307 I PackageWatchdog: Updated health check state for package com.android.networkstack: INACTIVE -> PASSED
+11-22 16:40:51.302  2307  2307 E XQos    : Failed to open /dev/xr_fbt, errinfo: No such file or directory
+11-22 16:40:51.359  2307  2307 I Watchdog: Pausing HandlerChecker: main thread for reason: packagemanagermain. Pause count: 1
+11-22 16:40:51.401  2307  2307 W System.err: java.io.FileNotFoundException: /system/etc/install_app_filter.xml: open failed: ENOENT (No such file or directory)
+11-22 16:40:51.401  2307  2307 W System.err: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+11-22 16:40:51.429  2533  2533 E QTI_SDM_INFO: [qti_rmnet_peripheral.c:768] qti_file_open():Could not open device file. Errno 2 error msg=No such file or directory
+11-22 16:40:51.440  2307  3034 W ProcessCpuTracker: Failed to stat(/proc/3030): android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:40:51.798  2399  2399 E nv_mac  : Cannot set Read right to "/mnt/vendor/persist/bluetooth/.bt_nv.bin": Permission denied
+11-22 16:40:52.101  1730  3185 E tftp_server: pid=1730 tid=3185 tftp-server : ERR :[tftp_os_la.c, 70] open failed: [2] [No such file or directory]
+11-22 16:40:52.101  1730  3185 E tftp_server: pid=1730 tid=3185 tftp-server : ERR :[tftp_protocol.c, 1231] sending error-pkt. Code = 1, Msg = Err=2 String=No such file or directory
+11-22 16:40:52.102  1730  3186 E tftp_server: pid=1730 tid=3186 tftp-server : ERR :[tftp_os_la.c, 70] open failed: [2] [No such file or directory]
+11-22 16:40:52.102  1730  3186 E tftp_server: pid=1730 tid=3186 tftp-server : ERR :[tftp_protocol.c, 1231] sending error-pkt. Code = 1, Msg = Err=2 String=No such file or directory
+11-22 16:40:52.283  2307  2307 E PreinstallApp: Error occurs while read preinstalled PAI packages java.io.FileNotFoundException: /data/system/preinstallPAI.list: open failed: ENOENT (No such file or directory)
+11-22 16:40:52.430  2533  2533 E QTI_SDM_INFO: [qti_rmnet_peripheral.c:768] qti_file_open():Could not open device file. Errno 2 error msg=No such file or directory
+11-22 16:40:52.645  1745  1782 W lowirpcd: vendor/qcom/proprietary/adsprpc/src/apps_std_imp.c:1056: Warning: apps_std_fopen_with_env failed with 0x2 for .//lowi//lowi_lp.conf (No such file or directory)
+11-22 16:40:53.071   894   901 I vold    : handleDiskChanged Disk:254:53 changed
+11-22 16:40:53.071  1262  1262 E PerfInit: Unable to open /proc/sys/vm/swappiness: Permission denied
+11-22 16:40:53.261  3366  3366 E xtra-daemon: open failed: /target: No such file or directory
+11-22 16:40:53.405  1466  1466 E CamX    : [ERROR][NCS    ] camxncsintfqsee.cpp:960 ProbeSensor() Requesting AKM Hall probe, Waiting max for a 1 sec
+11-22 16:40:53.407  1466  3456 E CamX    : [ERROR][NCS    ] camxncsintfqsee.cpp:2712 SetupSensorLinkOnly() Ois_manager sensor is available: numSensors 1
+11-22 16:40:53.431  2533  2533 E QTI_SDM_INFO: [qti_rmnet_peripheral.c:768] qti_file_open():Could not open device file. Errno 2 error msg=No such file or directory
+11-22 16:40:53.530  2307  2307 I Watchdog: Resuming HandlerChecker: main thread for reason: packagemanagermain. Pause count: 0
+11-22 16:40:53.600  2307  2307 D SystemServerTiming: InitWatchdog
+11-22 16:40:53.625  2307  2307 I Watchdog: Pausing HandlerChecker: main thread for reason: idmap creation may be slow. Pause count: 1
+11-22 16:40:53.802  2307  2307 I Watchdog: Resuming HandlerChecker: main thread for reason: idmap creation may be slow. Pause count: 0
+11-22 16:40:53.926  2307  2307 I PackageWatchdog: Syncing state, reason: added new observer
+11-22 16:40:53.926  2307  2307 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+11-22 16:40:53.927  2307  3014 I PackageWatchdog: Saving observer state to file
+11-22 16:40:54.313  2307  2919 W ExtconUEventObserver: java.io.FileNotFoundException: /sys/class/extcon/extcon0/cable.1/name: open failed: EACCES (Permission denied)
+11-22 16:40:54.313  2307  2919 W ExtconUEventObserver: Caused by: android.system.ErrnoException: open failed: EACCES (Permission denied)
+11-22 16:40:54.313  2307  2919 W ExtconUEventObserver: java.io.FileNotFoundException: /sys/class/extcon/extcon0/cable.2/name: open failed: EACCES (Permission denied)
+11-22 16:40:54.313  2307  2919 W ExtconUEventObserver: Caused by: android.system.ErrnoException: open failed: EACCES (Permission denied)
+11-22 16:40:54.314  2307  2919 W ExtconUEventObserver: java.io.FileNotFoundException: /sys/class/extcon/extcon0/cable.0/name: open failed: EACCES (Permission denied)
+11-22 16:40:54.314  2307  2919 W ExtconUEventObserver: Caused by: android.system.ErrnoException: open failed: EACCES (Permission denied)
+11-22 16:40:54.315  2307  2919 W ExtconUEventObserver: java.io.FileNotFoundException: /sys/class/extcon/extcon3/cable.3/name: open failed: EACCES (Permission denied)
+11-22 16:40:54.315  2307  2919 W ExtconUEventObserver: Caused by: android.system.ErrnoException: open failed: EACCES (Permission denied)
+11-22 16:40:54.316  2307  2919 W ExtconUEventObserver: java.io.FileNotFoundException: /sys/class/extcon/extcon3/cable.1/name: open failed: EACCES (Permission denied)
+11-22 16:40:54.316  2307  2919 W ExtconUEventObserver: Caused by: android.system.ErrnoException: open failed: EACCES (Permission denied)
+11-22 16:40:54.316  2307  2919 W ExtconUEventObserver: java.io.FileNotFoundException: /sys/class/extcon/extcon3/cable.2/name: open failed: EACCES (Permission denied)
+11-22 16:40:54.316  2307  2919 W ExtconUEventObserver: Caused by: android.system.ErrnoException: open failed: EACCES (Permission denied)
+11-22 16:40:54.317  2307  2919 W ExtconUEventObserver: java.io.FileNotFoundException: /sys/class/extcon/extcon3/cable.0/name: open failed: EACCES (Permission denied)
+11-22 16:40:54.317  2307  2919 W ExtconUEventObserver: Caused by: android.system.ErrnoException: open failed: EACCES (Permission denied)
+11-22 16:40:54.319  2307  2919 W WindowManager: java.io.FileNotFoundException: /sys/class/extcon/extcon2/state: open failed: EACCES (Permission denied)
+11-22 16:40:54.319  2307  2919 W WindowManager: Caused by: android.system.ErrnoException: open failed: EACCES (Permission denied)
+11-22 16:40:54.321  1265  1265 D ThemeCompatibility: getVersion(): /data/system/theme_config/theme_compatibility.xml  java.io.FileNotFoundException: /data/system/theme_config/theme_compatibility.xml: open failed: ENOENT (No such file or directory)
+11-22 16:40:54.399  2033  2268 E bootanimation: DynamicFPS DF open fail: Permission denied
+11-22 16:40:54.432  2533  2533 E QTI_SDM_INFO: [qti_rmnet_peripheral.c:768] qti_file_open():Could not open device file. Errno 2 error msg=No such file or directory
+11-22 16:40:54.485  2307  2780 E PinnerService: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+11-22 16:40:54.522  3610  3610 W ziparchive: Unable to open '/product/overlay/CcmMiuiFrameworkResOverlay.apk': No such file or directory
+11-22 16:40:54.522  3610  3610 W ziparchive: Unable to open '/product/overlay/FrameworkExtResCustomizedRegionOverlay.apk': No such file or directory
+11-22 16:40:54.522  3610  3610 W ziparchive: Unable to open '/product/overlay/MiuiProcessResOverlay.apk': No such file or directory
+11-22 16:40:54.522  3610  3610 W ziparchive: Unable to open '/product/overlay/MiuiDefaultConfigOverlay.apk': No such file or directory
+11-22 16:40:54.586  2307  2780 E PinnerService: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+11-22 16:40:54.641  2307  2307 I Watchdog: Pausing HandlerChecker: main thread for reason: dexopt. Pause count: 1
+11-22 16:40:54.647  2307  2307 I Watchdog: Resuming HandlerChecker: main thread for reason: dexopt. Pause count: 0
+11-22 16:40:54.648  2307  2307 D SystemServerTiming: StartLockSettingsService
+11-22 16:40:54.648  2307  2307 I SystemServiceManager: Starting com.android.server.locksettings.LockSettingsService$Lifecycle
+11-22 16:40:54.708  2481  2481 E Adreno-GSL: <ioctl_kgsl_driver_entry:1033>: open(/dev/kgsl-3d0) failed: errno 13. Permission denied
+11-22 16:40:54.711   970  1726 W sscrpcd : vendor/qcom/proprietary/adsprpc/src/apps_std_imp.c:1056: Warning: apps_std_fopen_with_env failed with 0x2 for /sys/class/mi_display/disp-DSI-0/panel_info (No such file or directory)
+11-22 16:40:54.712   970  1726 W sscrpcd : vendor/qcom/proprietary/adsprpc/src/apps_std_imp.c:1056: Warning: apps_std_fopen_with_env failed with 0x2 for /sys/class/mi_display/disp-DSI-0/panel_info (No such file or directory)
+11-22 16:40:54.714   970  1726 W sscrpcd : vendor/qcom/proprietary/adsprpc/src/apps_std_imp.c:1056: Warning: apps_std_fopen_with_env failed with 0x2 for /sys/class/mi_display/disp-DSI-0/panel_info (No such file or directory)
+11-22 16:40:54.905  3708  3708 W ims_rtp_daemon: libminijail[3708]: failed to get path of fd 3: No such file or directory
+11-22 16:40:55.095  2278  2401 E misight : CreateDirectory mkdir /data/vendor/bsplog/touch failed, /data/vendor/bsplog/touch, err:Permission denied
+11-22 16:40:55.204  2307  3767 W AudioPowerSaveModeObserver: can't find file /sys/class/thermal/power_save/powersave_modejava.io.FileNotFoundException: /sys/class/thermal/power_save/powersave_mode: open failed: ENOENT (No such file or directory)
+11-22 16:40:55.204  2307  3767 W AudioPowerSaveModeObserver: can't find file /sys/class/thermal/power_save/power_leveljava.io.FileNotFoundException: /sys/class/thermal/power_save/power_level: open failed: ENOENT (No such file or directory)
+11-22 16:40:55.360  2307  2951 W MiuiCompatModePackages: java.io.FileNotFoundException: /data/system/cutout-mode.xml: open failed: ENOENT (No such file or directory)
+11-22 16:40:55.360  2307  2951 W MiuiCompatModePackages: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+11-22 16:40:55.360  2307  2951 W MiuiCompatModePackages: java.io.FileNotFoundException: /data/system/miui-specail-mode-v2.xml: open failed: ENOENT (No such file or directory)
+11-22 16:40:55.360  2307  2951 W MiuiCompatModePackages: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+11-22 16:40:55.361  2307  2951 W MiuiCompatModePackages: java.io.FileNotFoundException: /data/system/miui-packages-compat.xml: open failed: ENOENT (No such file or directory)
+11-22 16:40:55.361  2307  2951 W MiuiCompatModePackages: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+11-22 16:40:55.432  2533  2533 E QTI_SDM_INFO: [qti_rmnet_peripheral.c:768] qti_file_open():Could not open device file. Errno 2 error msg=No such file or directory
+11-22 16:40:55.516  2307  2307 W System.err: java.io.FileNotFoundException: /proc/mi_log/binder_delay: open failed: ENOENT (No such file or directory)
+11-22 16:40:55.517  2307  2307 W System.err: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+11-22 16:40:55.542  2307  2729 W SceneContextCollector: java.io.FileNotFoundException: /sys/class/devfreq/kgsl-busmon/max_freq: open failed: EACCES (Permission denied)
+11-22 16:40:55.542  2307  2729 W SceneContextCollector: Caused by: android.system.ErrnoException: open failed: EACCES (Permission denied)
+11-22 16:40:55.570  2307  3826 E picwatch: picwatch: init: Failed to create /mnt/rescue/pwlog/: Permission denied
+11-22 16:40:55.575  2307  2960 E HyperSentinel: Failed to write /proc/rss_monitor/enable: No such file or directory
+11-22 16:40:55.575  2307  2960 E HyperSentinel: Failed to write /proc/rss_monitor/rss_threshold: No such file or directory
+11-22 16:40:55.575  2307  2960 E HyperSentinel: Failed to write /proc/rss_monitor/time_threshold: No such file or directory
+11-22 16:40:55.575  2307  2960 E HyperSentinel: Failed to write /proc/rss_monitor/event_threshold: No such file or directory
+11-22 16:40:55.576  2307  3829 E HyperSentinel: RssNetlinkMonitor: CTRL error: No such file or directory
+11-22 16:40:55.795   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/nr_kdamonds,uid=0,gid=1000, mode=0660
+11-22 16:40:55.795   894  3875 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:55.795   894  3875 D vold    : /system/bin/chown
+11-22 16:40:55.795   894  3875 D vold    :     0:1000
+11-22 16:40:55.795   894  3875 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/nr_kdamonds
+11-22 16:40:55.801  2307  2307 I SystemServiceManager: Starting com.miui.server.keymint.SEUpdateMgmtService
+11-22 16:40:55.816   894  3875 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:55.816   894  3875 D vold    : /system/bin/chmod
+11-22 16:40:55.816   894  3875 D vold    :     0660
+11-22 16:40:55.816   894  3875 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/nr_kdamonds
+11-22 16:40:55.818  2307  3871 W CamOpt_Jni: open /dev/cam_opt failed Permission denied
+11-22 16:40:55.850   894   900 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/pid,uid=0,gid=1000, mode=0660
+11-22 16:40:55.851   894  3887 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:55.851   894  3887 D vold    : /system/bin/chown
+11-22 16:40:55.851   894  3887 D vold    :     0:1000
+11-22 16:40:55.851   894  3887 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/pid
+11-22 16:40:55.873   894  3887 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:55.873   894  3887 D vold    : /system/bin/chmod
+11-22 16:40:55.873   894  3887 D vold    :     0660
+11-22 16:40:55.873   894  3887 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/pid
+11-22 16:40:55.883   894  3893 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/state,uid=0,gid=1000, mode=0660
+11-22 16:40:55.883   894  3894 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:55.883   894  3894 D vold    : /system/bin/chown
+11-22 16:40:55.883   894  3894 D vold    :     0:1000
+11-22 16:40:55.883   894  3894 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/state
+11-22 16:40:55.892   894  3894 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:55.892   894  3894 D vold    : /system/bin/chmod
+11-22 16:40:55.892   894  3894 D vold    :     0660
+11-22 16:40:55.892   894  3894 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/state
+11-22 16:40:55.903  1741  1774 E sensors.qti: diag_mdlog_capture:321, fail to change permission on diag_odl_file, err = 2, No such file or directory
+11-22 16:40:55.904   894  3893 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/nr_contexts,uid=0,gid=1000, mode=0660
+11-22 16:40:55.904   894  3899 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:55.904   894  3899 D vold    : /system/bin/chown
+11-22 16:40:55.904   894  3899 D vold    :     0:1000
+11-22 16:40:55.904   894  3899 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/nr_contexts
+11-22 16:40:55.927   894  3899 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:55.927   894  3899 D vold    : /system/bin/chmod
+11-22 16:40:55.927   894  3899 D vold    :     0660
+11-22 16:40:55.927   894  3899 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/nr_contexts
+11-22 16:40:55.948   894  3906 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/sample_us,uid=0,gid=1000, mode=0660
+11-22 16:40:55.949   894  3910 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:55.949   894  3910 D vold    : /system/bin/chown
+11-22 16:40:55.949   894  3910 D vold    :     0:1000
+11-22 16:40:55.949   894  3910 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/sample_us
+11-22 16:40:55.973   894  3910 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:55.973   894  3910 D vold    : /system/bin/chmod
+11-22 16:40:55.973   894  3910 D vold    :     0660
+11-22 16:40:55.973   894  3910 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/sample_us
+11-22 16:40:55.997   894   899 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/aggr_us,uid=0,gid=1000, mode=0660
+11-22 16:40:55.997   894  3937 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:55.997   894  3937 D vold    : /system/bin/chown
+11-22 16:40:55.997   894  3937 D vold    :     0:1000
+11-22 16:40:55.997   894  3937 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/aggr_us
+11-22 16:40:56.012   894  3937 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.012   894  3937 D vold    : /system/bin/chmod
+11-22 16:40:56.012   894  3937 D vold    :     0660
+11-22 16:40:56.012   894  3937 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/aggr_us
+11-22 16:40:56.032   894   899 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/update_us,uid=0,gid=1000, mode=0660
+11-22 16:40:56.032   894  3976 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.032   894  3976 D vold    : /system/bin/chown
+11-22 16:40:56.032   894  3976 D vold    :     0:1000
+11-22 16:40:56.032   894  3976 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/update_us
+11-22 16:40:56.060   894  3976 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.060   894  3976 D vold    : /system/bin/chmod
+11-22 16:40:56.060   894  3976 D vold    :     0660
+11-22 16:40:56.060   894  3976 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/update_us
+11-22 16:40:56.070   894   899 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/nr_regions/min,uid=0,gid=1000, mode=0660
+11-22 16:40:56.071   894  4026 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.071   894  4026 D vold    : /system/bin/chown
+11-22 16:40:56.071   894  4026 D vold    :     0:1000
+11-22 16:40:56.071   894  4026 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/nr_regions/min
+11-22 16:40:56.088   894  4026 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.088   894  4026 D vold    : /system/bin/chmod
+11-22 16:40:56.088   894  4026 D vold    :     0660
+11-22 16:40:56.088   894  4026 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/nr_regions/min
+11-22 16:40:56.100  2307  2307 D SystemServerTiming: MakeLockSettingsServiceReady
+11-22 16:40:56.109  2307  2307 I LockSettingsService: Device doesn't implement AuthSecret HAL
+11-22 16:40:56.110  2307  2307 D SystemServerTiming: StartBootPhaseLockSettingsReady
+11-22 16:40:56.110  2307  2307 D SystemServerTiming: OnBootPhase_480_com.android.server.locksettings.LockSettingsService$Lifecycle
+11-22 16:40:56.115  2307  2307 D SystemServerTiming: OnBootPhase_480_com.miui.server.keymint.SEUpdateMgmtService
+11-22 16:40:56.120   894   899 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/nr_regions/max,uid=0,gid=1000, mode=0660
+11-22 16:40:56.120   894  4071 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.120   894  4071 D vold    : /system/bin/chown
+11-22 16:40:56.120   894  4071 D vold    :     0:1000
+11-22 16:40:56.120   894  4071 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/nr_regions/max
+11-22 16:40:56.149   894  4071 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.149   894  4071 D vold    : /system/bin/chmod
+11-22 16:40:56.149   894  4071 D vold    :     0660
+11-22 16:40:56.149   894  4071 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/nr_regions/max
+11-22 16:40:56.153   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup4/name (../../devices/platform/soc/1c00000.pcie/wakeup/wakeup4/name): Permission denied
+11-22 16:40:56.153   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup4/active_count (../../devices/platform/soc/1c00000.pcie/wakeup/wakeup4/active_count): Permission denied
+11-22 16:40:56.153   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup4/last_change_ms (../../devices/platform/soc/1c00000.pcie/wakeup/wakeup4/last_change_ms): Permission denied
+11-22 16:40:56.153   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup4/max_time_ms (../../devices/platform/soc/1c00000.pcie/wakeup/wakeup4/max_time_ms): Permission denied
+11-22 16:40:56.153   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup4/total_time_ms (../../devices/platform/soc/1c00000.pcie/wakeup/wakeup4/total_time_ms): Permission denied
+11-22 16:40:56.153   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup4/active_time_ms (../../devices/platform/soc/1c00000.pcie/wakeup/wakeup4/active_time_ms): Permission denied
+11-22 16:40:56.153   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup4/event_count (../../devices/platform/soc/1c00000.pcie/wakeup/wakeup4/event_count): Permission denied
+11-22 16:40:56.153   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup4/expire_count (../../devices/platform/soc/1c00000.pcie/wakeup/wakeup4/expire_count): Permission denied
+11-22 16:40:56.153   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup4/prevent_suspend_time_ms (../../devices/platform/soc/1c00000.pcie/wakeup/wakeup4/prevent_suspend_time_ms): Permission denied
+11-22 16:40:56.153   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup4/wakeup_count (../../devices/platform/soc/1c00000.pcie/wakeup/wakeup4/wakeup_count): Permission denied
+11-22 16:40:56.154  2307  4108 E ThermalBrightnessController-JNI: Could not add watch, reason: No such file or directory!
+11-22 16:40:56.160   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/nr_schemes,uid=0,gid=1000, mode=0660
+11-22 16:40:56.160   894  4112 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.160   894  4112 D vold    : /system/bin/chown
+11-22 16:40:56.160   894  4112 D vold    :     0:1000
+11-22 16:40:56.160   894  4112 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/nr_schemes
+11-22 16:40:56.162   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup2/active_count (../../devices/platform/soc/8c0000.qcom,qupv3_2_geni_se/894000.qcom,qup_uart/wakeup/wakeup2/active_count): Permission denied
+11-22 16:40:56.162   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup2/last_change_ms (../../devices/platform/soc/8c0000.qcom,qupv3_2_geni_se/894000.qcom,qup_uart/wakeup/wakeup2/last_change_ms): Permission denied
+11-22 16:40:56.162   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup2/max_time_ms (../../devices/platform/soc/8c0000.qcom,qupv3_2_geni_se/894000.qcom,qup_uart/wakeup/wakeup2/max_time_ms): Permission denied
+11-22 16:40:56.162   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup2/total_time_ms (../../devices/platform/soc/8c0000.qcom,qupv3_2_geni_se/894000.qcom,qup_uart/wakeup/wakeup2/total_time_ms): Permission denied
+11-22 16:40:56.163   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup2/active_time_ms (../../devices/platform/soc/8c0000.qcom,qupv3_2_geni_se/894000.qcom,qup_uart/wakeup/wakeup2/active_time_ms): Permission denied
+11-22 16:40:56.163   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup2/event_count (../../devices/platform/soc/8c0000.qcom,qupv3_2_geni_se/894000.qcom,qup_uart/wakeup/wakeup2/event_count): Permission denied
+11-22 16:40:56.163   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup2/expire_count (../../devices/platform/soc/8c0000.qcom,qupv3_2_geni_se/894000.qcom,qup_uart/wakeup/wakeup2/expire_count): Permission denied
+11-22 16:40:56.163   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup2/prevent_suspend_time_ms (../../devices/platform/soc/8c0000.qcom,qupv3_2_geni_se/894000.qcom,qup_uart/wakeup/wakeup2/prevent_suspend_time_ms): Permission denied
+11-22 16:40:56.164   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup2/wakeup_count (../../devices/platform/soc/8c0000.qcom,qupv3_2_geni_se/894000.qcom,qup_uart/wakeup/wakeup2/wakeup_count): Permission denied
+11-22 16:40:56.167   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup36/name (../../devices/virtual/misc/fastrpc-cdsp/wakeup36/name): Permission denied
+11-22 16:40:56.167   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup36/active_count (../../devices/virtual/misc/fastrpc-cdsp/wakeup36/active_count): Permission denied
+11-22 16:40:56.167   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup36/last_change_ms (../../devices/virtual/misc/fastrpc-cdsp/wakeup36/last_change_ms): Permission denied
+11-22 16:40:56.167   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup36/max_time_ms (../../devices/virtual/misc/fastrpc-cdsp/wakeup36/max_time_ms): Permission denied
+11-22 16:40:56.167   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup36/total_time_ms (../../devices/virtual/misc/fastrpc-cdsp/wakeup36/total_time_ms): Permission denied
+11-22 16:40:56.168   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup36/event_count (../../devices/virtual/misc/fastrpc-cdsp/wakeup36/event_count): Permission denied
+11-22 16:40:56.168   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup36/expire_count (../../devices/virtual/misc/fastrpc-cdsp/wakeup36/expire_count): Permission denied
+11-22 16:40:56.168   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup36/prevent_suspend_time_ms (../../devices/virtual/misc/fastrpc-cdsp/wakeup36/prevent_suspend_time_ms): Permission denied
+11-22 16:40:56.168   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup36/wakeup_count (../../devices/virtual/misc/fastrpc-cdsp/wakeup36/wakeup_count): Permission denied
+11-22 16:40:56.171   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup26/last_change_ms (../../devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/wakeup/wakeup26/last_change_ms): Permission denied
+11-22 16:40:56.171   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup26/max_time_ms (../../devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/wakeup/wakeup26/max_time_ms): Permission denied
+11-22 16:40:56.171   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup26/total_time_ms (../../devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/wakeup/wakeup26/total_time_ms): Permission denied
+11-22 16:40:56.172   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup26/active_time_ms (../../devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/wakeup/wakeup26/active_time_ms): Permission denied
+11-22 16:40:56.172   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup26/event_count (../../devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/wakeup/wakeup26/event_count): Permission denied
+11-22 16:40:56.172   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup26/expire_count (../../devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/wakeup/wakeup26/expire_count): Permission denied
+11-22 16:40:56.172   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup26/prevent_suspend_time_ms (../../devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/wakeup/wakeup26/prevent_suspend_time_ms): Permission denied
+11-22 16:40:56.172   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup26/wakeup_count (../../devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/wakeup/wakeup26/wakeup_count): Permission denied
+11-22 16:40:56.184   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup9/name (../../devices/platform/soc/ac0000.qcom,qupv3_1_geni_se/a84000.i2c/i2c-9/9-0028/wakeup/wakeup9/name): Permission denied
+11-22 16:40:56.184   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup9/active_count (../../devices/platform/soc/ac0000.qcom,qupv3_1_geni_se/a84000.i2c/i2c-9/9-0028/wakeup/wakeup9/active_count): Permission denied
+11-22 16:40:56.185   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup9/last_change_ms (../../devices/platform/soc/ac0000.qcom,qupv3_1_geni_se/a84000.i2c/i2c-9/9-0028/wakeup/wakeup9/last_change_ms): Permission denied
+11-22 16:40:56.185   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup9/max_time_ms (../../devices/platform/soc/ac0000.qcom,qupv3_1_geni_se/a84000.i2c/i2c-9/9-0028/wakeup/wakeup9/max_time_ms): Permission denied
+11-22 16:40:56.186   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup9/total_time_ms (../../devices/platform/soc/ac0000.qcom,qupv3_1_geni_se/a84000.i2c/i2c-9/9-0028/wakeup/wakeup9/total_time_ms): Permission denied
+11-22 16:40:56.186   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup9/active_time_ms (../../devices/platform/soc/ac0000.qcom,qupv3_1_geni_se/a84000.i2c/i2c-9/9-0028/wakeup/wakeup9/active_time_ms): Permission denied
+11-22 16:40:56.186   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup9/event_count (../../devices/platform/soc/ac0000.qcom,qupv3_1_geni_se/a84000.i2c/i2c-9/9-0028/wakeup/wakeup9/event_count): Permission denied
+11-22 16:40:56.187   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup9/expire_count (../../devices/platform/soc/ac0000.qcom,qupv3_1_geni_se/a84000.i2c/i2c-9/9-0028/wakeup/wakeup9/expire_count): Permission denied
+11-22 16:40:56.187   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup9/prevent_suspend_time_ms (../../devices/platform/soc/ac0000.qcom,qupv3_1_geni_se/a84000.i2c/i2c-9/9-0028/wakeup/wakeup9/prevent_suspend_time_ms): Permission denied
+11-22 16:40:56.187   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup9/wakeup_count (../../devices/platform/soc/ac0000.qcom,qupv3_1_geni_se/a84000.i2c/i2c-9/9-0028/wakeup/wakeup9/wakeup_count): Permission denied
+11-22 16:40:56.189   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup42/name (../../devices/virtual/misc/fastrpc-sdsp-secure/wakeup42/name): Permission denied
+11-22 16:40:56.189   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup42/active_count (../../devices/virtual/misc/fastrpc-sdsp-secure/wakeup42/active_count): Permission denied
+11-22 16:40:56.189   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup42/last_change_ms (../../devices/virtual/misc/fastrpc-sdsp-secure/wakeup42/last_change_ms): Permission denied
+11-22 16:40:56.189   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup42/max_time_ms (../../devices/virtual/misc/fastrpc-sdsp-secure/wakeup42/max_time_ms): Permission denied
+11-22 16:40:56.190   894  4112 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.190   894  4112 D vold    : /system/bin/chmod
+11-22 16:40:56.190   894  4112 D vold    :     0660
+11-22 16:40:56.190   894  4112 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/nr_schemes
+11-22 16:40:56.190   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup42/total_time_ms (../../devices/virtual/misc/fastrpc-sdsp-secure/wakeup42/total_time_ms): Permission denied
+11-22 16:40:56.190   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup42/active_time_ms (../../devices/virtual/misc/fastrpc-sdsp-secure/wakeup42/active_time_ms): Permission denied
+11-22 16:40:56.190   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup42/event_count (../../devices/virtual/misc/fastrpc-sdsp-secure/wakeup42/event_count): Permission denied
+11-22 16:40:56.190   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup42/expire_count (../../devices/virtual/misc/fastrpc-sdsp-secure/wakeup42/expire_count): Permission denied
+11-22 16:40:56.190   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup42/prevent_suspend_time_ms (../../devices/virtual/misc/fastrpc-sdsp-secure/wakeup42/prevent_suspend_time_ms): Permission denied
+11-22 16:40:56.191   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup42/wakeup_count (../../devices/virtual/misc/fastrpc-sdsp-secure/wakeup42/wakeup_count): Permission denied
+11-22 16:40:56.202   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup12/name (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup12/name): Permission denied
+11-22 16:40:56.202   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup12/active_count (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup12/active_count): Permission denied
+11-22 16:40:56.202   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup12/last_change_ms (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup12/last_change_ms): Permission denied
+11-22 16:40:56.203   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup12/max_time_ms (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup12/max_time_ms): Permission denied
+11-22 16:40:56.203   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup12/total_time_ms (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup12/total_time_ms): Permission denied
+11-22 16:40:56.203   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup12/active_time_ms (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup12/active_time_ms): Permission denied
+11-22 16:40:56.203   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup12/event_count (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup12/event_count): Permission denied
+11-22 16:40:56.203   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup12/expire_count (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup12/expire_count): Permission denied
+11-22 16:40:56.204   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup12/prevent_suspend_time_ms (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup12/prevent_suspend_time_ms): Permission denied
+11-22 16:40:56.204   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup12/wakeup_count (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup12/wakeup_count): Permission denied
+11-22 16:40:56.205   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup40/name (../../devices/virtual/misc/fastrpc-adsp-secure/wakeup40/name): Permission denied
+11-22 16:40:56.205   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup40/active_count (../../devices/virtual/misc/fastrpc-adsp-secure/wakeup40/active_count): Permission denied
+11-22 16:40:56.207   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup40/last_change_ms (../../devices/virtual/misc/fastrpc-adsp-secure/wakeup40/last_change_ms): Permission denied
+11-22 16:40:56.207   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup40/max_time_ms (../../devices/virtual/misc/fastrpc-adsp-secure/wakeup40/max_time_ms): Permission denied
+11-22 16:40:56.208   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup40/total_time_ms (../../devices/virtual/misc/fastrpc-adsp-secure/wakeup40/total_time_ms): Permission denied
+11-22 16:40:56.208   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup40/active_time_ms (../../devices/virtual/misc/fastrpc-adsp-secure/wakeup40/active_time_ms): Permission denied
+11-22 16:40:56.208   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup40/event_count (../../devices/virtual/misc/fastrpc-adsp-secure/wakeup40/event_count): Permission denied
+11-22 16:40:56.208   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup40/expire_count (../../devices/virtual/misc/fastrpc-adsp-secure/wakeup40/expire_count): Permission denied
+11-22 16:40:56.208   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup40/prevent_suspend_time_ms (../../devices/virtual/misc/fastrpc-adsp-secure/wakeup40/prevent_suspend_time_ms): Permission denied
+11-22 16:40:56.208   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup40/wakeup_count (../../devices/virtual/misc/fastrpc-adsp-secure/wakeup40/wakeup_count): Permission denied
+11-22 16:40:56.225   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup19/name (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-bark/wakeup/wakeup19/name): Permission denied
+11-22 16:40:56.226   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/sz/min,uid=0,gid=1000, mode=0660
+11-22 16:40:56.226   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup19/active_count (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-bark/wakeup/wakeup19/active_count): Permission denied
+11-22 16:40:56.226   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup19/last_change_ms (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-bark/wakeup/wakeup19/last_change_ms): Permission denied
+11-22 16:40:56.226   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup19/max_time_ms (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-bark/wakeup/wakeup19/max_time_ms): Permission denied
+11-22 16:40:56.226   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup19/total_time_ms (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-bark/wakeup/wakeup19/total_time_ms): Permission denied
+11-22 16:40:56.226   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup19/active_time_ms (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-bark/wakeup/wakeup19/active_time_ms): Permission denied
+11-22 16:40:56.226   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup19/event_count (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-bark/wakeup/wakeup19/event_count): Permission denied
+11-22 16:40:56.226   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup19/expire_count (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-bark/wakeup/wakeup19/expire_count): Permission denied
+11-22 16:40:56.226   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup19/prevent_suspend_time_ms (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-bark/wakeup/wakeup19/prevent_suspend_time_ms): Permission denied
+11-22 16:40:56.226   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup19/wakeup_count (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-bark/wakeup/wakeup19/wakeup_count): Permission denied
+11-22 16:40:56.227   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup37/name (../../devices/virtual/misc/fastrpc-cdsp-secure/wakeup37/name): Permission denied
+11-22 16:40:56.227   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup37/active_count (../../devices/virtual/misc/fastrpc-cdsp-secure/wakeup37/active_count): Permission denied
+11-22 16:40:56.227   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup37/last_change_ms (../../devices/virtual/misc/fastrpc-cdsp-secure/wakeup37/last_change_ms): Permission denied
+11-22 16:40:56.227   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup37/max_time_ms (../../devices/virtual/misc/fastrpc-cdsp-secure/wakeup37/max_time_ms): Permission denied
+11-22 16:40:56.227   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup37/total_time_ms (../../devices/virtual/misc/fastrpc-cdsp-secure/wakeup37/total_time_ms): Permission denied
+11-22 16:40:56.227   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup37/active_time_ms (../../devices/virtual/misc/fastrpc-cdsp-secure/wakeup37/active_time_ms): Permission denied
+11-22 16:40:56.227   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup37/event_count (../../devices/virtual/misc/fastrpc-cdsp-secure/wakeup37/event_count): Permission denied
+11-22 16:40:56.227   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup37/expire_count (../../devices/virtual/misc/fastrpc-cdsp-secure/wakeup37/expire_count): Permission denied
+11-22 16:40:56.227   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup37/prevent_suspend_time_ms (../../devices/virtual/misc/fastrpc-cdsp-secure/wakeup37/prevent_suspend_time_ms): Permission denied
+11-22 16:40:56.227   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup37/wakeup_count (../../devices/virtual/misc/fastrpc-cdsp-secure/wakeup37/wakeup_count): Permission denied
+11-22 16:40:56.227   894  4157 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.227   894  4157 D vold    : /system/bin/chown
+11-22 16:40:56.227   894  4157 D vold    :     0:1000
+11-22 16:40:56.227   894  4157 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/sz/min
+11-22 16:40:56.232   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup23/name (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-resin-bark/wakeup/wakeup23/name): Permission denied
+11-22 16:40:56.232   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup23/active_count (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-resin-bark/wakeup/wakeup23/active_count): Permission denied
+11-22 16:40:56.232   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup23/last_change_ms (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-resin-bark/wakeup/wakeup23/last_change_ms): Permission denied
+11-22 16:40:56.232   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup23/max_time_ms (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-resin-bark/wakeup/wakeup23/max_time_ms): Permission denied
+11-22 16:40:56.232   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup23/total_time_ms (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-resin-bark/wakeup/wakeup23/total_time_ms): Permission denied
+11-22 16:40:56.232   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup23/active_time_ms (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-resin-bark/wakeup/wakeup23/active_time_ms): Permission denied
+11-22 16:40:56.232   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup23/event_count (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-resin-bark/wakeup/wakeup23/event_count): Permission denied
+11-22 16:40:56.232   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup23/expire_count (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-resin-bark/wakeup/wakeup23/expire_count): Permission denied
+11-22 16:40:56.232   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup23/prevent_suspend_time_ms (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-resin-bark/wakeup/wakeup23/prevent_suspend_time_ms): Permission denied
+11-22 16:40:56.232   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup23/wakeup_count (../../devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-00/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300/c42d000.qcom,spmi:qcom,pmk8350@0:pon_hlos@1300:pwrkey-resin-bark/wakeup/wakeup23/wakeup_count): Permission denied
+11-22 16:40:56.232   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup8/name (../../devices/platform/soc/soc:fingerprint_goodix/wakeup/wakeup8/name): Permission denied
+11-22 16:40:56.232   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup8/active_count (../../devices/platform/soc/soc:fingerprint_goodix/wakeup/wakeup8/active_count): Permission denied
+11-22 16:40:56.232   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup8/last_change_ms (../../devices/platform/soc/soc:fingerprint_goodix/wakeup/wakeup8/last_change_ms): Permission denied
+11-22 16:40:56.232   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup8/max_time_ms (../../devices/platform/soc/soc:fingerprint_goodix/wakeup/wakeup8/max_time_ms): Permission denied
+11-22 16:40:56.233   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup8/total_time_ms (../../devices/platform/soc/soc:fingerprint_goodix/wakeup/wakeup8/total_time_ms): Permission denied
+11-22 16:40:56.233   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup8/active_time_ms (../../devices/platform/soc/soc:fingerprint_goodix/wakeup/wakeup8/active_time_ms): Permission denied
+11-22 16:40:56.233   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup8/event_count (../../devices/platform/soc/soc:fingerprint_goodix/wakeup/wakeup8/event_count): Permission denied
+11-22 16:40:56.233   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup8/expire_count (../../devices/platform/soc/soc:fingerprint_goodix/wakeup/wakeup8/expire_count): Permission denied
+11-22 16:40:56.233   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup8/prevent_suspend_time_ms (../../devices/platform/soc/soc:fingerprint_goodix/wakeup/wakeup8/prevent_suspend_time_ms): Permission denied
+11-22 16:40:56.233   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup8/wakeup_count (../../devices/platform/soc/soc:fingerprint_goodix/wakeup/wakeup8/wakeup_count): Permission denied
+11-22 16:40:56.235   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup11/active_count (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup11/active_count): Permission denied
+11-22 16:40:56.235   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup11/last_change_ms (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup11/last_change_ms): Permission denied
+11-22 16:40:56.235   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup11/max_time_ms (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup11/max_time_ms): Permission denied
+11-22 16:40:56.235   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup11/total_time_ms (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup11/total_time_ms): Permission denied
+11-22 16:40:56.235   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup11/active_time_ms (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup11/active_time_ms): Permission denied
+11-22 16:40:56.235   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup11/event_count (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup11/event_count): Permission denied
+11-22 16:40:56.235   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup11/expire_count (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup11/expire_count): Permission denied
+11-22 16:40:56.235   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup11/prevent_suspend_time_ms (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup11/prevent_suspend_time_ms): Permission denied
+11-22 16:40:56.235   953   955 E android.system.suspend-service: Error opening kernel wakelock stats for: wakeup11/wakeup_count (../../devices/platform/soc/soc:fingerprint_fpc/wakeup/wakeup11/wakeup_count): Permission denied
+11-22 16:40:56.253   894  4157 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.253   894  4157 D vold    : /system/bin/chmod
+11-22 16:40:56.253   894  4157 D vold    :     0660
+11-22 16:40:56.253   894  4157 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/sz/min
+11-22 16:40:56.271  2307  2307 D SystemServerTiming: OnBootPhase_500_com.android.server.locksettings.LockSettingsService$Lifecycle
+11-22 16:40:56.281   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/sz/max,uid=0,gid=1000, mode=0660
+11-22 16:40:56.284   894  4198 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.284   894  4198 D vold    : /system/bin/chown
+11-22 16:40:56.284   894  4198 D vold    :     0:1000
+11-22 16:40:56.284   894  4198 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/sz/max
+11-22 16:40:56.297   894  4198 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.297   894  4198 D vold    : /system/bin/chmod
+11-22 16:40:56.297   894  4198 D vold    :     0660
+11-22 16:40:56.297   894  4198 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/sz/max
+11-22 16:40:56.334   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/nr_accesses/min,uid=0,gid=1000, mode=0660
+11-22 16:40:56.337   894  4237 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.337   894  4237 D vold    : /system/bin/chown
+11-22 16:40:56.337   894  4237 D vold    :     0:1000
+11-22 16:40:56.337   894  4237 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/nr_accesses/min
+11-22 16:40:56.347   894  4237 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.347   894  4237 D vold    : /system/bin/chmod
+11-22 16:40:56.347   894  4237 D vold    :     0660
+11-22 16:40:56.347   894  4237 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/nr_accesses/min
+11-22 16:40:56.368   894   899 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/nr_accesses/max,uid=0,gid=1000, mode=0660
+11-22 16:40:56.368   894  4270 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.368   894  4270 D vold    : /system/bin/chown
+11-22 16:40:56.368   894  4270 D vold    :     0:1000
+11-22 16:40:56.368   894  4270 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/nr_accesses/max
+11-22 16:40:56.380   894  4270 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.381   894  4270 D vold    : /system/bin/chmod
+11-22 16:40:56.381   894  4270 D vold    :     0660
+11-22 16:40:56.381   894  4270 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/nr_accesses/max
+11-22 16:40:56.396   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/age/min,uid=0,gid=1000, mode=0660
+11-22 16:40:56.396   894  4287 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.396   894  4287 D vold    : /system/bin/chown
+11-22 16:40:56.396   894  4287 D vold    :     0:1000
+11-22 16:40:56.396   894  4287 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/age/min
+11-22 16:40:56.406   894  4287 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.406   894  4287 D vold    : /system/bin/chmod
+11-22 16:40:56.406   894  4287 D vold    :     0660
+11-22 16:40:56.406   894  4287 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/age/min
+11-22 16:40:56.426  2033  2268 E bootanimation: FrameInsert open fail: Permission denied
+11-22 16:40:56.435  2533  2533 E QTI_SDM_INFO: [qti_rmnet_peripheral.c:768] qti_file_open():Could not open device file. Errno 2 error msg=No such file or directory
+11-22 16:40:56.442   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/age/max,uid=0,gid=1000, mode=0660
+11-22 16:40:56.442   894  4327 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.442   894  4327 D vold    : /system/bin/chown
+11-22 16:40:56.442   894  4327 D vold    :     0:1000
+11-22 16:40:56.444   894  4327 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/age/max
+11-22 16:40:56.450  2307  2307 D SystemServerTiming: OnBootPhase_500_com.miui.server.keymint.SEUpdateMgmtService
+11-22 16:40:56.468   894  4327 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.468   894  4327 D vold    : /system/bin/chmod
+11-22 16:40:56.468   894  4327 D vold    :     0660
+11-22 16:40:56.468   894  4327 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/age/max
+11-22 16:40:56.506   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/action,uid=0,gid=1000, mode=0660
+11-22 16:40:56.506   894  4442 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.506   894  4442 D vold    : /system/bin/chown
+11-22 16:40:56.506   894  4442 D vold    :     0:1000
+11-22 16:40:56.506   894  4442 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/action
+11-22 16:40:56.540   894  4442 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.540   894  4442 D vold    : /system/bin/chmod
+11-22 16:40:56.540   894  4442 D vold    :     0660
+11-22 16:40:56.540   894  4442 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/action
+11-22 16:40:56.568   894   899 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/pid,uid=0,gid=1000, mode=0660
+11-22 16:40:56.568   894  4544 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.568   894  4544 D vold    : /system/bin/chown
+11-22 16:40:56.568   894  4544 D vold    :     0:1000
+11-22 16:40:56.568   894  4544 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/pid
+11-22 16:40:56.585   894  4544 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.585   894  4544 D vold    : /system/bin/chmod
+11-22 16:40:56.585   894  4544 D vold    :     0660
+11-22 16:40:56.585   894  4544 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/pid
+11-22 16:40:56.616   894  3893 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/state,uid=0,gid=1000, mode=0660
+11-22 16:40:56.616   894  4630 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.616   894  4630 D vold    : /system/bin/chown
+11-22 16:40:56.616   894  4630 D vold    :     0:1000
+11-22 16:40:56.616   894  4630 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/state
+11-22 16:40:56.643   894  4630 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.643   894  4630 D vold    : /system/bin/chmod
+11-22 16:40:56.643   894  4630 D vold    :     0660
+11-22 16:40:56.643   894  4630 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/state
+11-22 16:40:56.648  2307  2307 D SystemServerTiming: OnBootPhase_520_com.android.server.locksettings.LockSettingsService$Lifecycle
+11-22 16:40:56.660  2307  2307 D SystemServerTiming: OnBootPhase_520_com.miui.server.keymint.SEUpdateMgmtService
+11-22 16:40:56.671   894  3906 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/nr_contexts,uid=0,gid=1000, mode=0660
+11-22 16:40:56.671   894  4720 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.671   894  4720 D vold    : /system/bin/chown
+11-22 16:40:56.671   894  4720 D vold    :     0:1000
+11-22 16:40:56.671   894  4720 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/nr_contexts
+11-22 16:40:56.685   894  4720 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.685   894  4720 D vold    : /system/bin/chmod
+11-22 16:40:56.685   894  4720 D vold    :     0660
+11-22 16:40:56.685   894  4720 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/nr_contexts
+11-22 16:40:56.711   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/sample_us,uid=0,gid=1000, mode=0660
+11-22 16:40:56.712   894  4799 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.712   894  4799 D vold    : /system/bin/chown
+11-22 16:40:56.712   894  4799 D vold    :     0:1000
+11-22 16:40:56.712   894  4799 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/sample_us
+11-22 16:40:56.737   894  4799 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.737   894  4799 D vold    : /system/bin/chmod
+11-22 16:40:56.737   894  4799 D vold    :     0660
+11-22 16:40:56.737   894  4799 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/sample_us
+11-22 16:40:56.755   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/aggr_us,uid=0,gid=1000, mode=0660
+11-22 16:40:56.755   894  4877 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.755   894  4877 D vold    : /system/bin/chown
+11-22 16:40:56.755   894  4877 D vold    :     0:1000
+11-22 16:40:56.755   894  4877 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/aggr_us
+11-22 16:40:56.767   894  4877 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.767   894  4877 D vold    : /system/bin/chmod
+11-22 16:40:56.767   894  4877 D vold    :     0660
+11-22 16:40:56.767   894  4877 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/aggr_us
+11-22 16:40:56.791   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/update_us,uid=0,gid=1000, mode=0660
+11-22 16:40:56.792   894  4916 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.792   894  4916 D vold    : /system/bin/chown
+11-22 16:40:56.792   894  4916 D vold    :     0:1000
+11-22 16:40:56.792   894  4916 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/update_us
+11-22 16:40:56.819   894  4916 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.819   894  4916 D vold    : /system/bin/chmod
+11-22 16:40:56.819   894  4916 D vold    :     0660
+11-22 16:40:56.819   894  4916 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/update_us
+11-22 16:40:56.834   894  1000 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/nr_regions/min,uid=0,gid=1000, mode=0660
+11-22 16:40:56.834   894  4954 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.835   894  4954 D vold    : /system/bin/chown
+11-22 16:40:56.835   894  4954 D vold    :     0:1000
+11-22 16:40:56.835   894  4954 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/nr_regions/min
+11-22 16:40:56.859   894  4954 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.859   894  4954 D vold    : /system/bin/chmod
+11-22 16:40:56.859   894  4954 D vold    :     0660
+11-22 16:40:56.859   894  4954 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/nr_regions/min
+11-22 16:40:56.883   894   899 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/nr_regions/max,uid=0,gid=1000, mode=0660
+11-22 16:40:56.883   894  4985 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.883   894  4985 D vold    : /system/bin/chown
+11-22 16:40:56.883   894  4985 D vold    :     0:1000
+11-22 16:40:56.883   894  4985 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/nr_regions/max
+11-22 16:40:56.908   894  4985 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.908   894  4985 D vold    : /system/bin/chmod
+11-22 16:40:56.908   894  4985 D vold    :     0660
+11-22 16:40:56.908   894  4985 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/nr_regions/max
+11-22 16:40:56.923  2307  2307 D SystemServerTiming: OnBootPhase_550_com.android.server.locksettings.LockSettingsService$Lifecycle
+11-22 16:40:56.947   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/nr_schemes,uid=0,gid=1000, mode=0660
+11-22 16:40:56.947   894  5042 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.947   894  5042 D vold    : /system/bin/chown
+11-22 16:40:56.947   894  5042 D vold    :     0:1000
+11-22 16:40:56.947   894  5042 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/nr_schemes
+11-22 16:40:56.963   894  5042 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.964   894  5042 D vold    : /system/bin/chmod
+11-22 16:40:56.964   894  5042 D vold    :     0660
+11-22 16:40:56.964   894  5042 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/nr_schemes
+11-22 16:40:56.976   894  3893 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/sz/min,uid=0,gid=1000, mode=0660
+11-22 16:40:56.976   894  5053 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:56.976   894  5053 D vold    : /system/bin/chown
+11-22 16:40:56.976   894  5053 D vold    :     0:1000
+11-22 16:40:56.976   894  5053 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/sz/min
+11-22 16:40:56.989   894  5053 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:56.989   894  5053 D vold    : /system/bin/chmod
+11-22 16:40:56.989   894  5053 D vold    :     0660
+11-22 16:40:56.989   894  5053 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/sz/min
+11-22 16:40:57.000   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 16:40:57.000   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 16:40:57.000   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 1 records below.
+11-22 16:40:57.000   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) IKeystoreSecurityLevel::createOperation Started: 11-22 08:40:56.500 UTC Pending: 500.195208ms Overdue 195.834µs for r#TRUSTED_ENVIRONMENT
+11-22 16:40:57.000   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 16:40:57.014   894  3893 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/sz/max,uid=0,gid=1000, mode=0660
+11-22 16:40:57.014   894  5079 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.014   894  5079 D vold    : /system/bin/chown
+11-22 16:40:57.014   894  5079 D vold    :     0:1000
+11-22 16:40:57.014   894  5079 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/sz/max
+11-22 16:40:57.019  2307  2307 D SystemServerTiming: OnBootPhase_550_com.miui.server.keymint.SEUpdateMgmtService
+11-22 16:40:57.030   894  5079 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.030   894  5079 D vold    : /system/bin/chmod
+11-22 16:40:57.030   894  5079 D vold    :     0660
+11-22 16:40:57.030   894  5079 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/sz/max
+11-22 16:40:57.042   894   899 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/nr_accesses/min,uid=0,gid=1000, mode=0660
+11-22 16:40:57.043   894  5091 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.043   894  5091 D vold    : /system/bin/chown
+11-22 16:40:57.043   894  5091 D vold    :     0:1000
+11-22 16:40:57.043   894  5091 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/nr_accesses/min
+11-22 16:40:57.067   894  5091 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.067   894  5091 D vold    : /system/bin/chmod
+11-22 16:40:57.067   894  5091 D vold    :     0660
+11-22 16:40:57.067   894  5091 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/nr_accesses/min
+11-22 16:40:57.102   894  5103 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/nr_accesses/max,uid=0,gid=1000, mode=0660
+11-22 16:40:57.102   894  5119 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.102   894  5119 D vold    : /system/bin/chown
+11-22 16:40:57.102   894  5119 D vold    :     0:1000
+11-22 16:40:57.102   894  5119 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/nr_accesses/max
+11-22 16:40:57.131   894  5119 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.131   894  5119 D vold    : /system/bin/chmod
+11-22 16:40:57.131   894  5119 D vold    :     0660
+11-22 16:40:57.131   894  5119 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/nr_accesses/max
+11-22 16:40:57.157   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/age/min,uid=0,gid=1000, mode=0660
+11-22 16:40:57.157   894  5141 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.157   894  5141 D vold    : /system/bin/chown
+11-22 16:40:57.157   894  5141 D vold    :     0:1000
+11-22 16:40:57.157   894  5141 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/age/min
+11-22 16:40:57.181   894  5141 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.181   894  5141 D vold    : /system/bin/chmod
+11-22 16:40:57.181   894  5141 D vold    :     0660
+11-22 16:40:57.181   894  5141 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/age/min
+11-22 16:40:57.200   894   899 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/age/max,uid=0,gid=1000, mode=0660
+11-22 16:40:57.200   894  5171 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.200   894  5171 D vold    : /system/bin/chown
+11-22 16:40:57.200   894  5171 D vold    :     0:1000
+11-22 16:40:57.200   894  5171 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/age/max
+11-22 16:40:57.235   894  5171 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.237   894  5171 D vold    : /system/bin/chmod
+11-22 16:40:57.237   894  5171 D vold    :     0660
+11-22 16:40:57.237   894  5171 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/age/max
+11-22 16:40:57.259   894   899 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/action,uid=0,gid=1000, mode=0660
+11-22 16:40:57.260   894  5212 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.260   894  5212 D vold    : /system/bin/chown
+11-22 16:40:57.260   894  5212 D vold    :     0:1000
+11-22 16:40:57.260   894  5212 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/action
+11-22 16:40:57.273   894  5212 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.273   894  5212 D vold    : /system/bin/chmod
+11-22 16:40:57.273   894  5212 D vold    :     0660
+11-22 16:40:57.273   894  5212 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/action
+11-22 16:40:57.289   894  3893 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/pid,uid=0,gid=1000, mode=0660
+11-22 16:40:57.290   894  5234 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.290   894  5234 D vold    : /system/bin/chown
+11-22 16:40:57.290   894  5234 D vold    :     0:1000
+11-22 16:40:57.290   894  5234 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/pid
+11-22 16:40:57.302   894  5234 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.302   894  5234 D vold    : /system/bin/chmod
+11-22 16:40:57.302   894  5234 D vold    :     0660
+11-22 16:40:57.302   894  5234 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/pid
+11-22 16:40:57.333   894   899 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/state,uid=0,gid=1000, mode=0660
+11-22 16:40:57.333   894  5267 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.333   894  5267 D vold    : /system/bin/chown
+11-22 16:40:57.333   894  5267 D vold    :     0:1000
+11-22 16:40:57.333   894  5267 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/state
+11-22 16:40:57.350   894  5267 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.350   894  5267 D vold    : /system/bin/chmod
+11-22 16:40:57.350   894  5267 D vold    :     0660
+11-22 16:40:57.350   894  5267 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/state
+11-22 16:40:57.376   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 16:40:57.376   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 16:40:57.376   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 16:40:57.376   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) IKeystoreSecurityLevel::createOperation Started: 11-22 08:40:56.500 UTC Pending: 876.004375ms Overdue 376.004792ms for r#TRUSTED_ENVIRONMENT
+11-22 16:40:57.376   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 08:40:56.501 UTC Pending: 874.641979ms Overdue 374.642291ms for r#TRUSTED_ENVIRONMENT
+11-22 16:40:57.376   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 16:40:57.384   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/nr_contexts,uid=0,gid=1000, mode=0660
+11-22 16:40:57.384   894  5300 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.384   894  5300 D vold    : /system/bin/chown
+11-22 16:40:57.384   894  5300 D vold    :     0:1000
+11-22 16:40:57.384   894  5300 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/nr_contexts
+11-22 16:40:57.421   894  5300 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.421   894  5300 D vold    : /system/bin/chmod
+11-22 16:40:57.421   894  5300 D vold    :     0660
+11-22 16:40:57.421   894  5300 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/nr_contexts
+11-22 16:40:57.437  2533  2533 E QTI_SDM_INFO: [qti_rmnet_peripheral.c:768] qti_file_open():Could not open device file. Errno 2 error msg=No such file or directory
+11-22 16:40:57.438   894  1000 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/sample_us,uid=0,gid=1000, mode=0660
+11-22 16:40:57.439   894  5339 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.439   894  5339 D vold    : /system/bin/chown
+11-22 16:40:57.439   894  5339 D vold    :     0:1000
+11-22 16:40:57.439   894  5339 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/sample_us
+11-22 16:40:57.468   894  5339 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.468   894  5339 D vold    : /system/bin/chmod
+11-22 16:40:57.468   894  5339 D vold    :     0660
+11-22 16:40:57.468   894  5339 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/sample_us
+11-22 16:40:57.496   894  1000 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/aggr_us,uid=0,gid=1000, mode=0660
+11-22 16:40:57.496   894  5386 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.496   894  5386 D vold    : /system/bin/chown
+11-22 16:40:57.496   894  5386 D vold    :     0:1000
+11-22 16:40:57.496   894  5386 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/aggr_us
+11-22 16:40:57.519   894  5386 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.519   894  5386 D vold    : /system/bin/chmod
+11-22 16:40:57.519   894  5386 D vold    :     0660
+11-22 16:40:57.519   894  5386 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/aggr_us
+11-22 16:40:57.532   894  1000 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/update_us,uid=0,gid=1000, mode=0660
+11-22 16:40:57.537   894  5435 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.537   894  5435 D vold    : /system/bin/chown
+11-22 16:40:57.537   894  5435 D vold    :     0:1000
+11-22 16:40:57.537   894  5435 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/update_us
+11-22 16:40:57.563   894  5435 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.564   894  5435 D vold    : /system/bin/chmod
+11-22 16:40:57.564   894  5435 D vold    :     0660
+11-22 16:40:57.564   894  5435 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/update_us
+11-22 16:40:57.580   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/nr_regions/min,uid=0,gid=1000, mode=0660
+11-22 16:40:57.581   894  5494 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.581   894  5494 D vold    : /system/bin/chown
+11-22 16:40:57.581   894  5494 D vold    :     0:1000
+11-22 16:40:57.581   894  5494 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/nr_regions/min
+11-22 16:40:57.607   894  5494 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.607   894  5494 D vold    : /system/bin/chmod
+11-22 16:40:57.607   894  5494 D vold    :     0660
+11-22 16:40:57.607   894  5494 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/nr_regions/min
+11-22 16:40:57.620   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/nr_regions/max,uid=0,gid=1000, mode=0660
+11-22 16:40:57.620   894  5523 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.620   894  5523 D vold    : /system/bin/chown
+11-22 16:40:57.620   894  5523 D vold    :     0:1000
+11-22 16:40:57.620   894  5523 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/nr_regions/max
+11-22 16:40:57.643   894  5523 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.643   894  5523 D vold    : /system/bin/chmod
+11-22 16:40:57.643   894  5523 D vold    :     0660
+11-22 16:40:57.643   894  5523 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/nr_regions/max
+11-22 16:40:57.648  5403  5403 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:40:57.668   894  3893 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/nr_schemes,uid=0,gid=1000, mode=0660
+11-22 16:40:57.668   894  5534 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.668   894  5534 D vold    : /system/bin/chown
+11-22 16:40:57.668   894  5534 D vold    :     0:1000
+11-22 16:40:57.668   894  5534 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/nr_schemes
+11-22 16:40:57.676  5426  5426 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:40:57.679   894  5534 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.680   894  5534 D vold    : /system/bin/chmod
+11-22 16:40:57.680   894  5534 D vold    :     0660
+11-22 16:40:57.680   894  5534 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/nr_schemes
+11-22 16:40:57.694   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/sz/min,uid=0,gid=1000, mode=0660
+11-22 16:40:57.695   894  5558 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.695   894  5558 D vold    : /system/bin/chown
+11-22 16:40:57.695   894  5558 D vold    :     0:1000
+11-22 16:40:57.695   894  5558 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/sz/min
+11-22 16:40:57.708   894  5558 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.708   894  5558 D vold    : /system/bin/chmod
+11-22 16:40:57.708   894  5558 D vold    :     0660
+11-22 16:40:57.708   894  5558 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/sz/min
+11-22 16:40:57.724   894  3893 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/sz/max,uid=0,gid=1000, mode=0660
+11-22 16:40:57.724   894  5582 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.724   894  5582 D vold    : /system/bin/chown
+11-22 16:40:57.724   894  5582 D vold    :     0:1000
+11-22 16:40:57.724   894  5582 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/sz/max
+11-22 16:40:57.749   894  5582 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.749   894  5582 D vold    : /system/bin/chmod
+11-22 16:40:57.749   894  5582 D vold    :     0660
+11-22 16:40:57.749   894  5582 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/sz/max
+11-22 16:40:57.764   894   899 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/nr_accesses/min,uid=0,gid=1000, mode=0660
+11-22 16:40:57.764   894  5624 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.764   894  5624 D vold    : /system/bin/chown
+11-22 16:40:57.764   894  5624 D vold    :     0:1000
+11-22 16:40:57.764   894  5624 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/nr_accesses/min
+11-22 16:40:57.771  5426  5426 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:40:57.775   894  5624 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.775   894  5624 D vold    : /system/bin/chmod
+11-22 16:40:57.775   894  5624 D vold    :     0660
+11-22 16:40:57.775   894  5624 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/nr_accesses/min
+11-22 16:40:57.789   894   894 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/nr_accesses/max,uid=0,gid=1000, mode=0660
+11-22 16:40:57.789   894  5649 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.789   894  5649 D vold    : /system/bin/chown
+11-22 16:40:57.789   894  5649 D vold    :     0:1000
+11-22 16:40:57.789   894  5649 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/nr_accesses/max
+11-22 16:40:57.805   894  5649 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.805   894  5649 D vold    : /system/bin/chmod
+11-22 16:40:57.805   894  5649 D vold    :     0660
+11-22 16:40:57.805   894  5649 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/nr_accesses/max
+11-22 16:40:57.827   894   899 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/age/min,uid=0,gid=1000, mode=0660
+11-22 16:40:57.827   894  5671 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.827   894  5671 D vold    : /system/bin/chown
+11-22 16:40:57.827   894  5671 D vold    :     0:1000
+11-22 16:40:57.827   894  5671 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/age/min
+11-22 16:40:57.853   894  5671 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.853   894  5671 D vold    : /system/bin/chmod
+11-22 16:40:57.853   894  5671 D vold    :     0660
+11-22 16:40:57.853   894  5671 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/age/min
+11-22 16:40:57.866   894   899 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/age/max,uid=0,gid=1000, mode=0660
+11-22 16:40:57.866   894  5700 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.866   894  5700 D vold    : /system/bin/chown
+11-22 16:40:57.867   894  5700 D vold    :     0:1000
+11-22 16:40:57.867   894  5700 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/age/max
+11-22 16:40:57.891   894  5700 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.891   894  5700 D vold    : /system/bin/chmod
+11-22 16:40:57.891   894  5700 D vold    :     0660
+11-22 16:40:57.891   894  5700 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/age/max
+11-22 16:40:57.896  2307  2307 W ProcessCpuTracker: Failed to stat(/proc/5567): android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:40:57.896  2307  2307 W ProcessCpuTracker: Failed to stat(/proc/5637): android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:40:57.908  2307  2307 D SystemServerTiming: OnBootPhase_600_com.android.server.locksettings.LockSettingsService$Lifecycle
+11-22 16:40:57.926   894  3906 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/action,uid=0,gid=1000, mode=0660
+11-22 16:40:57.926   894  5754 W vold    : fixupSysfsFile - Chown ...
+11-22 16:40:57.927   894  5754 D vold    : /system/bin/chown
+11-22 16:40:57.927   894  5754 D vold    :     0:1000
+11-22 16:40:57.927   894  5754 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/action
+11-22 16:40:57.931  2307  5016 I ExtM    : init vold
+11-22 16:40:57.943   894  5754 W vold    : fixupSysfsFile - Chmod ...
+11-22 16:40:57.943   894  5754 D vold    : /system/bin/chmod
+11-22 16:40:57.943   894  5754 D vold    :     0660
+11-22 16:40:57.943   894  5754 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/action
+11-22 16:40:57.946  5426  5426 E XQos    : Failed to open /dev/xr_fbt, errinfo: No such file or directory
+11-22 16:40:58.114  2307  2307 D SystemServerTiming: OnBootPhase_600_com.miui.server.keymint.SEUpdateMgmtService
+11-22 16:40:58.165  2307  2307 I PackageWatchdog: Syncing state, reason: health check state enabled
+11-22 16:40:58.167  2307  3014 I PackageWatchdog: Saving observer state to file
+11-22 16:40:58.237  2307  2307 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.locksettings.LockSettingsService$Lifecycle
+11-22 16:40:58.247  2307  2307 D MidiService: onStartOrUnlockUser 0 matchDirectBootUnaware: false
+11-22 16:40:58.250  2307  2307 D SystemServerTimingAsync: ssm.onStartUser-0_com.miui.server.keymint.SEUpdateMgmtService
+11-22 16:40:58.344  2307  2954 I Watchdog: Interesting Java process com.android.bluetooth started. Pid 6007
+11-22 16:40:58.437  2533  2533 E QTI_SDM_INFO: [qti_rmnet_peripheral.c:768] qti_file_open():Could not open device file. Errno 2 error msg=No such file or directory
+11-22 16:40:58.591  2307  2954 I Watchdog: Interesting Java process com.android.phone started. Pid 6315
+11-22 16:40:58.643  6109  6109 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:40:58.728  6412  6412 W hyos_spawner: hyper_os_shell::namespace: Failed to read dir: No such file or directory (os error 2), path = "/product/priv-app/MiuiHome/lib/arm64"
+11-22 16:40:58.823  2307  2307 D SystemServerTiming: LockSettingsThirdPartyAppsStarted
+11-22 16:40:58.848  2307  2307 D SystemServerTiming: UpdateWatchdogTimeout
+11-22 16:40:58.848  2307  2307 I Watchdog: Watchdog timeout updated to 60000 millis
+11-22 16:40:59.017  1309  1406 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 16:40:59.025  1592  1592 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 16:40:59.025  1592  1592 E QCOM-OEMCrypto: ICPZLicense_check returned error : -99
+11-22 16:40:59.077  6412  6412 E hyper_launcher_app: : <com.miui.home-shared_preferences::shared_preferences:430>: [SharedPreferences] write_file_locked: File::create failed for "/data/user/0/com.miui.home/shared_prefs/one_track_pref.xml": No such file or directory (os error 2)
+11-22 16:40:59.085  6412  6660 E hyper_launcher_app: : <one_track_task-shared_preferences::shared_preferences:430>: [SharedPreferences] write_file_locked: File::create failed for "/data/user/0/com.miui.home/shared_prefs/one_track_pref.xml": No such file or directory (os error 2)
+11-22 16:40:59.089  6007  6007 E XQos    : Failed to open /dev/xr_fbt, errinfo: No such file or directory
+11-22 16:40:59.154  2307  2307 I PackageWatchdog: Syncing health check requests for packages: {}
+11-22 16:40:59.179   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 16:40:59.179   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 16:40:59.179   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 16:40:59.179   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) IKeystoreSecurityLevel::createOperation Started: 11-22 08:40:56.500 UTC Pending: 2.678596249s Overdue 2.178596718s for r#TRUSTED_ENVIRONMENT
+11-22 16:40:59.179   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 08:40:56.501 UTC Pending: 2.67723526s Overdue 2.177235572s for r#TRUSTED_ENVIRONMENT
+11-22 16:40:59.179   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 16:40:59.217  6529  6529 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:40:59.253  6378  6378 E XQos    : Failed to open /dev/xr_fbt, errinfo: No such file or directory
+11-22 16:40:59.437  2533  2533 E QTI_SDM_INFO: [qti_rmnet_peripheral.c:768] qti_file_open():Could not open device file. Errno 2 error msg=No such file or directory
+11-22 16:40:59.438  6315  6315 E CarrierIdProvider: read carrier list from ota pb failure: java.io.FileNotFoundException: /data/misc/carrierid/carrier_list.pb: open failed: ENOENT (No such file or directory)
+11-22 16:40:59.461  2307  2307 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+11-22 16:40:59.492  2307  2307 I PackageWatchdog: Syncing health check requests for packages: {}
+11-22 16:40:59.504  6315  6315 E XQos    : Failed to open /dev/xr_fbt, errinfo: No such file or directory
+11-22 16:40:59.507  2307  6663 D PackageWatchdog: Received supported packages [PackageConfig{com.android.networkstack, 86400000}]
+11-22 16:40:59.514  2307  5233 I ActivityManager: unbindService [ android.ext.services/.watchdog.ExplicitHealthCheckServiceImpl ] from PID:0
+11-22 16:40:59.526   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 16:40:59.526   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 16:40:59.526   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 16:40:59.526   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) IKeystoreSecurityLevel::createOperation Started: 11-22 08:40:56.500 UTC Pending: 3.025963853s Overdue 2.525964478s for r#TRUSTED_ENVIRONMENT
+11-22 16:40:59.526   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 08:40:56.501 UTC Pending: 3.024615416s Overdue 2.52461578s for r#TRUSTED_ENVIRONMENT
+11-22 16:40:59.526   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 16:40:59.543  2307  2953 E system_server: Failed to open CMA sysfs stats directory: /sys/kernel/mm/cma: No such file or directory
+11-22 16:40:59.724  1339  7014 E vendor.qti.bluetooth@1.0-bluetooth_address: Failed to open /mnt/vendor/persist/bluetooth/.bt_nv.bin: No such file or directory
+11-22 16:40:59.724  1339  7014 E vendor.qti.bluetooth@1.0-bluetooth_address: Failed to open /data/vendor/mac_addr/bt.mac: No such file or directory
+11-22 16:40:59.758  1339  7014 E vendor.qti.bluetooth@1.0-patch_dl_manager: /bt_firmware/image/hpbtfw21.tlv File Open Fail No such file or directory (2)
+11-22 16:40:59.820  6412  6860 I flutter : [Info]RemoteTransitionWatchDog ding visible: true
+11-22 16:41:00.026   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 16:41:00.026   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 16:41:00.026   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 16:41:00.026   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) IKeystoreSecurityLevel::createOperation Started: 11-22 08:40:56.500 UTC Pending: 3.525799061s Overdue 3.02579953s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:00.026   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 08:40:56.501 UTC Pending: 3.524436874s Overdue 3.024437186s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:00.026   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 16:41:00.053  1309  1432 D SmcInvoke_MinkDescriptor: cbthread[tid 507297340528] interrupted, continue 
+11-22 16:41:00.053  1309  1432 E SmcInvoke_MinkDescriptor: cbthread[tid 507297340528] exit
+11-22 16:41:00.054  1309  1431 D SmcInvoke_MinkDescriptor: cbthread[tid 507210259568] interrupted, continue 
+11-22 16:41:00.054  1309  1431 E SmcInvoke_MinkDescriptor: cbthread[tid 507210259568] exit
+11-22 16:41:00.054  1309  1430 D SmcInvoke_MinkDescriptor: cbthread[tid 507228101744] interrupted, continue 
+11-22 16:41:00.054  1309  1430 E SmcInvoke_MinkDescriptor: cbthread[tid 507228101744] exit
+11-22 16:41:00.054  1309  1429 D SmcInvoke_MinkDescriptor: cbthread[tid 507229166704] interrupted, continue 
+11-22 16:41:00.054  1309  1429 E SmcInvoke_MinkDescriptor: cbthread[tid 507229166704] exit
+11-22 16:41:00.189  1309  1423 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 16:41:00.189  1309  3244 D SmcInvoke_MinkDescriptor: cbthread[tid 507290950768] interrupted, continue 
+11-22 16:41:00.189  1309  3244 E SmcInvoke_MinkDescriptor: cbthread[tid 507290950768] exit
+11-22 16:41:00.189  1309  3243 D SmcInvoke_MinkDescriptor: cbthread[tid 507292015728] interrupted, continue 
+11-22 16:41:00.189  1309  3243 E SmcInvoke_MinkDescriptor: cbthread[tid 507292015728] exit
+11-22 16:41:00.191  1309  3242 D SmcInvoke_MinkDescriptor: cbthread[tid 507293080688] interrupted, continue 
+11-22 16:41:00.191  1309  3242 E SmcInvoke_MinkDescriptor: cbthread[tid 507293080688] exit
+11-22 16:41:00.192  1309  3240 D SmcInvoke_MinkDescriptor: cbthread[tid 507298405488] interrupted, continue 
+11-22 16:41:00.192  1309  3240 E SmcInvoke_MinkDescriptor: cbthread[tid 507298405488] exit
+11-22 16:41:00.229   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 16:41:00.229   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 16:41:00.229   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 16:41:00.229   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) IKeystoreSecurityLevel::createOperation Started: 11-22 08:40:56.500 UTC Pending: 3.729314999s Overdue 3.229315416s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:00.229   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 08:40:56.501 UTC Pending: 3.727952811s Overdue 3.227953123s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:00.229   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 16:41:00.231   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 16:41:00.231   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 16:41:00.231   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 16:41:00.231   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) IKeystoreSecurityLevel::createOperation Started: 11-22 08:40:56.500 UTC Pending: 3.731386665s Overdue 3.231387134s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:00.231   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 08:40:56.501 UTC Pending: 3.73002328s Overdue 3.230023592s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:00.231   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 16:41:00.238   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 16:41:00.238   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 16:41:00.238   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 16:41:00.238   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) IKeystoreSecurityLevel::createOperation Started: 11-22 08:40:56.500 UTC Pending: 3.737492447s Overdue 3.237492864s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:00.238   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 08:40:56.501 UTC Pending: 3.736129478s Overdue 3.23612979s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:00.238   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 16:41:00.318  6412  6861 E LB      : fail to open file: Permission denied
+11-22 16:41:00.318  6412  6861 E LB      : fail to open node: No such file or directory
+11-22 16:41:00.318  6412  6861 E LB      : fail to open node: No such file or directory
+11-22 16:41:00.354  6330  6776 E XQos    : Failed to open /dev/xr_fbt, errinfo: No such file or directory
+11-22 16:41:00.372  1339  7014 E vendor.qti.bluetooth@1.0-patch_dl_manager: /bt_firmware/image/hpnv21g.b00 File Open Fail No such file or directory (2)
+11-22 16:41:00.372  1339  7014 E vendor.qti.bluetooth@1.0-patch_dl_manager: /vendor/bt_firmware/image/hpnv21g.b00 File Opening from alternate path: Fail No such file or directory (2)
+11-22 16:41:00.372  1339  7014 E vendor.qti.bluetooth@1.0-patch_dl_manager: /bt_firmware/image/hpnv21g.bin File Open Fail No such file or directory (2)
+11-22 16:41:00.437  2533  2533 E QTI_SDM_INFO: [qti_rmnet_peripheral.c:785] qti_file_open():Could not open device file. Abort. Errno 2 error msg=No such file or directory
+11-22 16:41:00.438  7300  7300 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:41:00.819  1721  7575 E surfaceflinger: FrameInsert open fail: No such file or directory
+11-22 16:41:01.130  5426  6840 E LB      : fail to open file: Permission denied
+11-22 16:41:01.130  5426  6840 E LB      : fail to open node: No such file or directory
+11-22 16:41:01.130  5426  6840 E LB      : fail to open node: No such file or directory
+11-22 16:41:01.339  5245  5245 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:41:01.636  7564  7564 E XQos    : Failed to open /dev/xr_fbt, errinfo: No such file or directory
+11-22 16:41:01.663  5245  5245 E XQos    : Failed to open /dev/xr_fbt, errinfo: No such file or directory
+11-22 16:41:01.871  1730  8088 E tftp_server: pid=1730 tid=8088 tftp-server : ERR :[tftp_os_la.c, 70] open failed: [2] [No such file or directory]
+11-22 16:41:01.872  1730  8088 E tftp_server: pid=1730 tid=8088 tftp-server : ERR :[tftp_protocol.c, 1231] sending error-pkt. Code = 1, Msg = Err=2 String=No such file or directory
+11-22 16:41:02.007  5245  8157 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:41:02.339  5248  5248 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:41:02.359  2307  3847 I SmartPower: android.ext.services/10362(6529): background->idle(3452ms) R(service end android.ext.services/.watchdog.ExplicitHealthCheckServiceImpl) adj=905
+11-22 16:41:02.561  8230  8230 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:41:02.654  8230  8230 E SQLiteDatabase: android.database.sqlite.SQLiteCantOpenDatabaseException: Cannot open database [unable to open database file (code 14 SQLITE_CANTOPEN): No such file or directory] '/data/user/0/vendor.qti.bluetooth.xpan/databases/xpan.db' with flags 0x10000000: Directory /data/user/0/vendor.qti.bluetooth.xpan/databases doesn't exist
+11-22 16:41:02.654  8230  8230 E SQLiteDatabase: Caused by: android.database.sqlite.SQLiteCantOpenDatabaseException: unable to open database file (code 14 SQLITE_CANTOPEN): No such file or directory
+11-22 16:41:02.654  8230  8230 E SQLiteOpenHelper: android.database.sqlite.SQLiteCantOpenDatabaseException: Cannot open database [unable to open database file (code 14 SQLITE_CANTOPEN): No such file or directory] '/data/user/0/vendor.qti.bluetooth.xpan/databases/xpan.db' with flags 0x10000000: Directory /data/user/0/vendor.qti.bluetooth.xpan/databases doesn't exist
+11-22 16:41:02.654  8230  8230 E SQLiteOpenHelper: Caused by: android.database.sqlite.SQLiteCantOpenDatabaseException: unable to open database file (code 14 SQLITE_CANTOPEN): No such file or directory
+11-22 16:41:02.655  8230  8230 E SQLiteDatabase: android.database.sqlite.SQLiteCantOpenDatabaseException: Cannot open database [unable to open database file (code 14 SQLITE_CANTOPEN): No such file or directory] '/data/user/0/vendor.qti.bluetooth.xpan/databases/xpan.db' with flags 0x10000001: Directory /data/user/0/vendor.qti.bluetooth.xpan/databases doesn't exist
+11-22 16:41:02.655  8230  8230 E SQLiteDatabase: Caused by: android.database.sqlite.SQLiteCantOpenDatabaseException: unable to open database file (code 14 SQLITE_CANTOPEN): No such file or directory
+11-22 16:41:02.655  8230  8230 E XpanReceiver: read db failed after reboot! android.database.sqlite.SQLiteCantOpenDatabaseException: Cannot open database [unable to open database file (code 14 SQLITE_CANTOPEN): No such file or directory] '/data/user/0/vendor.qti.bluetooth.xpan/databases/xpan.db' with flags 0x10000001: Directory /data/user/0/vendor.qti.bluetooth.xpan/databases doesn't exist
+11-22 16:41:03.015  6412  6860 I flutter : [Info]RemoteTransitionWatchDog ding visible: false
+11-22 16:41:03.263  8569  8569 E XQos    : Failed to open /dev/xr_fbt, errinfo: No such file or directory
+11-22 16:41:04.268  9554  9554 E XQos    : Failed to open /dev/xr_fbt, errinfo: No such file or directory
+11-22 16:41:04.291  6315  9817 D FiveGPowerController: read power save state failedjava.io.FileNotFoundException: /sys/class/thermal/power_save/powersave_mode: open failed: ENOENT (No such file or directory)
+11-22 16:41:04.292  6315  9817 D FiveGPowerController: read power level state failedjava.io.FileNotFoundException: /sys/class/thermal/power_save/power_level: open failed: ENOENT (No such file or directory)
+11-22 16:41:04.420  9791  9791 W ContextImpl: android.system.ErrnoException: mkdir failed: ENOENT (No such file or directory)
+11-22 16:41:04.420  9791  9791 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:41:04.531   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 16:41:04.531   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 16:41:04.531   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 16:41:04.531   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) IKeystoreSecurityLevel::createOperation Started: 11-22 08:40:56.500 UTC Pending: 8.031196924s Overdue 7.53119755s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:04.531   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 08:40:56.501 UTC Pending: 8.029850414s Overdue 7.529850882s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:04.531   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 16:41:05.238   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 16:41:05.238   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 16:41:05.238   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 4 records below.
+11-22 16:41:05.238   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) IKeystoreSecurityLevel::createOperation Started: 11-22 08:40:56.500 UTC Pending: 8.737518747s Overdue 8.237519164s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:05.238   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 08:40:56.501 UTC Pending: 8.736154632s Overdue 8.236154996s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:05.238   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(10) IKeystoreSecurityLevel::generateKey Started: 11-22 08:41:00.237 UTC Pending: 5.000461092s Overdue 461.508µs for r#TRUSTED_ENVIRONMENT
+11-22 16:41:05.238   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(10) KeystoreSecurityLevel::generate_key: calling IKeyMintDevice::generateKey Started: 11-22 08:41:00.237 UTC Pending: 5.000117237s Overdue 117.394µs for r#TRUSTED_ENVIRONMENT
+11-22 16:41:05.238   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 16:41:05.563  7481  7485 E SwapNativeService: fail to get userdata start: Permission denied
+11-22 16:41:06.369   968   975 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 16:41:06.371   968   975 E trusted_app_loader: TZCOM_ERROR(4):-99 at SMCInvokeInit : 227
+11-22 16:41:06.573  1592  1592 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 16:41:06.573  1592  1592 E QCOM-OEMCrypto: ICPZLicense_check returned error : -99
+11-22 16:41:06.573  1592  1592 I QCOM-OEMCrypto: License: Widevine: NO CPZ: NO
+11-22 16:41:06.775  2307  2921 I Watchdog: Pausing of HandlerChecker: monitor thread for reason: vold#commitChanges might be slow. Pause end time: 56334
+11-22 16:41:06.775  2307  2921 I Watchdog: Pausing of HandlerChecker: display thread for reason: vold#commitChanges might be slow. Pause end time: 56334
+11-22 16:41:06.776   894   899 I vold    : AIDL IBootControl not available, falling back to HIDL.
+11-22 16:41:06.778   894   899 I vold    : Using HIDL version 1.2 of IBootControl
+11-22 16:41:06.848  6330  8096 E BitmapFactory: Unable to decode file: java.io.FileNotFoundException: /product/media/theme/miui_mod_icons/dynamic/android/2.png: open failed: ENOENT (No such file or directory)
+11-22 16:41:07.183  2307  2921 I UserController.UserState: User 0 state changed from BOOTING to RUNNING_LOCKED
+11-22 16:41:07.185  2307  2921 D UserController: maybeUnlockUser: userId = 0
+11-22 16:41:07.186  2307  2921 D LockSettingsService: Not unlocking CE storage for user 0 yet because user is secured
+11-22 16:41:07.189   938   944 E BootMonitor: remove path /mnt/rescue/boot_flag failed! info: No such file or directory (clearBootCount)
+11-22 16:41:07.191  2307  3667 D LockSettingsService: loadStateForBootState
+11-22 16:41:07.338  6330  7366 E LB      : fail to open node: No such file or directory
+11-22 16:41:07.338  6330  7366 E LB      : fail to open node: No such file or directory
+11-22 16:41:07.413  1443  1567 D QSEECOMAPI: QSEECom_get_handle sb_length = 0x400
+11-22 16:41:07.471 13134 13134 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:41:07.527 13134 13134 E XQos    : Failed to open /dev/xr_fbt, errinfo: No such file or directory
+11-22 16:41:07.561  8434  8434 W ContextImpl: android.system.ErrnoException: mkdir failed: ENOENT (No such file or directory)
+11-22 16:41:07.562  8434  8434 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:41:07.577  2176  2176 E update_engine: [ERROR:snapshot.cpp(4747)] Read merge_stats file failed: No such file or directory
+11-22 16:41:07.690   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 16:41:07.690   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 16:41:07.690   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 4 records below.
+11-22 16:41:07.690   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) IKeystoreSecurityLevel::createOperation Started: 11-22 08:40:56.500 UTC Pending: 11.190243225s Overdue 10.690243694s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:07.690   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 08:40:56.501 UTC Pending: 11.188881298s Overdue 10.688881662s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:07.690   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(10) IKeystoreSecurityLevel::generateKey Started: 11-22 08:41:00.237 UTC Pending: 7.453188799s Overdue 2.453189216s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:07.690   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(10) KeystoreSecurityLevel::generate_key: calling IKeyMintDevice::generateKey Started: 11-22 08:41:00.237 UTC Pending: 7.452845882s Overdue 2.452846091s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:07.690   957   993 I keystore2: system/security/keystore2/watchdog/src/lib.rs:249 - Severe timeout reported: IKeystoreSecurityLevel::createOperation (pending: 11.190233433s)
+11-22 16:41:07.690   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 16:41:07.798 11328 11328 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:41:07.977 13435 13435 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:41:08.307  5245  8105 W FileUtils: android.system.ErrnoException: chmod failed: ENOENT (No such file or directory)
+11-22 16:41:08.649 14205 14205 E XQos    : Failed to open /dev/xr_fbt, errinfo: No such file or directory
+11-22 16:41:09.014  6330  7366 E ndroid.systemui: FrameInsert open fail: No such file or directory
+11-22 16:41:09.102 14855 14855 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:41:09.972  9791 15986 W ContextImpl: android.system.ErrnoException: mkdir failed: ENOENT (No such file or directory)
+11-22 16:41:09.975  9791 15986 W ContextImpl: android.system.ErrnoException: mkdir failed: ENOENT (No such file or directory)
+11-22 16:41:13.947   968   975 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 16:41:13.948   968   975 E trusted_app_loader: TZCOM_ERROR(4):-99 at SMCInvokeInit : 227
+11-22 16:41:14.209  1592  1592 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 16:41:14.209  1592 12622 D SmcInvoke_MinkDescriptor: cbthread[tid 504523234384] interrupted, continue 
+11-22 16:41:14.209  1592 12622 E SmcInvoke_MinkDescriptor: cbthread[tid 504523234384] exit
+11-22 16:41:14.210  1592 12621 D SmcInvoke_MinkDescriptor: cbthread[tid 504524299344] interrupted, continue 
+11-22 16:41:14.210  1592 12621 E SmcInvoke_MinkDescriptor: cbthread[tid 504524299344] exit
+11-22 16:41:14.210  1592 12620 D SmcInvoke_MinkDescriptor: cbthread[tid 504525364304] interrupted, continue 
+11-22 16:41:14.210  1592 12620 E SmcInvoke_MinkDescriptor: cbthread[tid 504525364304] exit
+11-22 16:41:14.210  1592 12619 D SmcInvoke_MinkDescriptor: cbthread[tid 504526429264] interrupted, continue 
+11-22 16:41:14.210  1592 12619 E SmcInvoke_MinkDescriptor: cbthread[tid 504526429264] exit
+11-22 16:41:14.210  1592  1592 E trusted_app_loader: TZCOM_ERROR(3):-99 at SMCInvokeInit : 170
+11-22 16:41:15.008   938   946 E HypSys-FileEventListener: [addWatching] addWatching for /sdcard/diag_logs failed! error: No such file or directory
+11-22 16:41:15.008   938   946 E HypSys-FileEventListener: [FileEventListener] add file watch failed! path: /sdcard/diag_logs, error: No such file or directory
+11-22 16:41:15.008   938   946 E HypSys-FileEventListener: [addWatching] addWatching for /sdcard/ramdump failed! error: No such file or directory
+11-22 16:41:15.008   938   946 E HypSys-FileEventListener: [FileEventListener] add file watch failed! path: /sdcard/ramdump, error: No such file or directory
+11-22 16:41:21.637   968   975 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 16:41:21.638   968   975 E trusted_app_loader: TZCOM_ERROR(4):-99 at SMCInvokeInit : 227
+11-22 16:41:21.869  1592  1592 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 16:41:21.869  1592 21027 D SmcInvoke_MinkDescriptor: cbthread[tid 504523234384] interrupted, continue 
+11-22 16:41:21.869  1592 21027 E SmcInvoke_MinkDescriptor: cbthread[tid 504523234384] exit
+11-22 16:41:21.869  1592 21026 D SmcInvoke_MinkDescriptor: cbthread[tid 504524299344] interrupted, continue 
+11-22 16:41:21.869  1592 21026 E SmcInvoke_MinkDescriptor: cbthread[tid 504524299344] exit
+11-22 16:41:21.870  1592 21025 D SmcInvoke_MinkDescriptor: cbthread[tid 504525364304] interrupted, continue 
+11-22 16:41:21.870  1592 21025 E SmcInvoke_MinkDescriptor: cbthread[tid 504525364304] exit
+11-22 16:41:21.870  1592 21024 D SmcInvoke_MinkDescriptor: cbthread[tid 504526429264] interrupted, continue 
+11-22 16:41:21.870  1592 21024 E SmcInvoke_MinkDescriptor: cbthread[tid 504526429264] exit
+11-22 16:41:21.870  1592  1592 E trusted_app_loader: TZCOM_ERROR(3):-99 at SMCInvokeInit : 170
+11-22 16:41:29.229   968   975 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 16:41:29.230   968   975 E trusted_app_loader: TZCOM_ERROR(4):-99 at SMCInvokeInit : 227
+11-22 16:41:29.477  1592  1592 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 16:41:29.477  1592 31153 D SmcInvoke_MinkDescriptor: cbthread[tid 504489679952] interrupted, continue 
+11-22 16:41:29.477  1592 31153 E SmcInvoke_MinkDescriptor: cbthread[tid 504489679952] exit
+11-22 16:41:29.478  1592 31152 D SmcInvoke_MinkDescriptor: cbthread[tid 504507522128] interrupted, continue 
+11-22 16:41:29.478  1592 31152 E SmcInvoke_MinkDescriptor: cbthread[tid 504507522128] exit
+11-22 16:41:29.478  1592 31151 D SmcInvoke_MinkDescriptor: cbthread[tid 504525364304] interrupted, continue 
+11-22 16:41:29.478  1592 31151 E SmcInvoke_MinkDescriptor: cbthread[tid 504525364304] exit
+11-22 16:41:29.478  1592 31150 D SmcInvoke_MinkDescriptor: cbthread[tid 504526429264] interrupted, continue 
+11-22 16:41:29.478  1592 31150 E SmcInvoke_MinkDescriptor: cbthread[tid 504526429264] exit
+11-22 16:41:29.478  1592  1592 E trusted_app_loader: TZCOM_ERROR(3):-99 at SMCInvokeInit : 170
+11-22 16:41:36.517   968   975 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 16:41:36.519   968   975 E trusted_app_loader: TZCOM_ERROR(4):-99 at SMCInvokeInit : 227
+11-22 16:41:36.773  1592  1592 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 16:41:36.773  1592 12859 D SmcInvoke_MinkDescriptor: cbthread[tid 504489679952] interrupted, continue 
+11-22 16:41:36.773  1592 12859 E SmcInvoke_MinkDescriptor: cbthread[tid 504489679952] exit
+11-22 16:41:36.773  1592 12858 D SmcInvoke_MinkDescriptor: cbthread[tid 504507522128] interrupted, continue 
+11-22 16:41:36.773  1592 12858 E SmcInvoke_MinkDescriptor: cbthread[tid 504507522128] exit
+11-22 16:41:36.774  1592 12857 D SmcInvoke_MinkDescriptor: cbthread[tid 504525364304] interrupted, continue 
+11-22 16:41:36.774  1592 12857 E SmcInvoke_MinkDescriptor: cbthread[tid 504525364304] exit
+11-22 16:41:36.774  1592 12856 D SmcInvoke_MinkDescriptor: cbthread[tid 504526429264] interrupted, continue 
+11-22 16:41:36.774  1592 12856 E SmcInvoke_MinkDescriptor: cbthread[tid 504526429264] exit
+11-22 16:41:36.774  1592  1592 E trusted_app_loader: TZCOM_ERROR(3):-99 at SMCInvokeInit : 170
+11-22 16:41:37.691   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 16:41:37.691   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 16:41:37.691   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 4 records below.
+11-22 16:41:37.691   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) IKeystoreSecurityLevel::createOperation Started: 11-22 08:40:56.500 UTC Pending: 41.190712068s Overdue 40.690712745s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:37.691   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(8) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 08:40:56.501 UTC Pending: 41.18937087s Overdue 40.689371286s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:37.691   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(10) IKeystoreSecurityLevel::generateKey Started: 11-22 08:41:00.237 UTC Pending: 37.453693111s Overdue 32.453693527s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:37.691   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(10) KeystoreSecurityLevel::generate_key: calling IKeyMintDevice::generateKey Started: 11-22 08:41:00.237 UTC Pending: 37.453363892s Overdue 32.453364153s for r#TRUSTED_ENVIRONMENT
+11-22 16:41:37.691   957   993 I keystore2: system/security/keystore2/watchdog/src/lib.rs:251 - Severe timeout skipped: IKeystoreSecurityLevel::createOperation (already reported today)
+11-22 16:41:37.691   957   993 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 16:41:41.702   880   880 E QSEECOMAPI: Error::send command ioctl failed. ret = -1, errno = 16
+11-22 16:41:41.702   880   880 E KeyMasterHalDevice: keymint_begin_operation
+11-22 16:41:41.702   880   880 E KeyMasterHalDevice: ret: -16
+11-22 16:41:41.702   880   880 W libbinder.Binder: Binder transaction to android.hardware.security.keymint.IKeyMintDevice, function: UNKNOWN_FUNCTION_NAME, code: 10, took 45199ms. Data bytes: 404 Reply bytes: 20 Flags: 48
+11-22 16:41:44.209  1592  1592 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 16:41:44.209  1592 23239 D SmcInvoke_MinkDescriptor: cbthread[tid 504506457168] interrupted, continue 
+11-22 16:41:44.209  1592 23239 E SmcInvoke_MinkDescriptor: cbthread[tid 504506457168] exit
+11-22 16:41:44.210  1592 23238 D SmcInvoke_MinkDescriptor: cbthread[tid 504507522128] interrupted, continue 
+11-22 16:41:44.210  1592 23238 E SmcInvoke_MinkDescriptor: cbthread[tid 504507522128] exit
+11-22 16:41:44.210  1592 23237 D SmcInvoke_MinkDescriptor: cbthread[tid 504525364304] interrupted, continue 
+11-22 16:41:44.210  1592 23237 E SmcInvoke_MinkDescriptor: cbthread[tid 504525364304] exit
+11-22 16:41:44.210  1592 23236 D SmcInvoke_MinkDescriptor: cbthread[tid 504526429264] interrupted, continue 
+11-22 16:41:44.210  1592 23236 E SmcInvoke_MinkDescriptor: cbthread[tid 504526429264] exit
+11-22 16:41:44.211  1592  1592 E trusted_app_loader: TZCOM_ERROR(3):-99 at SMCInvokeInit : 170
+11-22 16:41:44.211  1592  1592 E QCOM-OEMCrypto: Error at load_trusted_app : 74
+11-22 16:41:44.211  1592  1592 E QCOM-OEMCrypto: Error at trusted_app_load : 146
+11-22 16:41:44.211  1592  1592 E QCOM-OEMCrypto: TA Result : 10 OEMCryptoResult : 1
+11-22 16:41:44.211  1592  1592 E QCOM-OEMCrypto: Error at _oecc01 : 396
+11-22 16:41:44.211  1592  1592 E WVLib   : initializate oemcrypto fail
+11-22 16:41:44.211  1592  1592 D MTService: This device support widevine l1, but keybox check error
+11-22 16:41:44.214  1592  1592 D QSEECOMAPI: QSEECom_get_handle sb_length = 0x8080
+11-22 16:41:55.472 23706 23706 W ContextImpl: android.system.ErrnoException: mkdir failed: ENOENT (No such file or directory)
+11-22 16:41:55.473 23706 23706 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+11-22 16:42:55.090  2130  2130 I adbd    : adbd service requested 'shell,v2,TERM=dumb,raw:pidof fidoca; getprop sys.boot.reason; cat /proc/uptime; su -c "test ! -e /sys/kernel/tracing/instances/marble_cold_cb && echo trace_cleaned"'
+11-22 16:42:55.090  2130  2130 I adbd    : in ShellService: pidof fidoca; getprop sys.boot.reason; cat /proc/uptime; su -c "test ! -e /sys/kernel/tracing/instances/marble_cold_cb && echo trace_cleaned"
+11-22 16:43:55.425 12514 12514 W ContextImpl: android.system.ErrnoException: stat failed: ENOENT (No such file or directory)
+2026-11-22T16:45:51.409+08:00 stream_exit=1

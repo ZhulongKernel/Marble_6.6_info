@@ -1,0 +1,280 @@
+
+--- trace buffer ---
+# tracer: nop
+#
+# entries-in-buffer/entries-written: 266/266   #P:8
+#
+#                                _-----=> irqs-off/BH-disabled
+#                               / _----=> need-resched
+#                              | / _---=> hardirq/softirq
+#                              || / _--=> preempt-depth
+#                              ||| / _-=> migrate-disable
+#                              |||| /     delay
+#           TASK-PID     CPU#  |||||  TIMESTAMP  FUNCTION
+#              | |         |   |||||     |         |
+   kworker/u16:5-6515    [000] d..1.  4254.312106: wakeup_source_deactivate: rmnet_ipa%d state=0x32e20003
+   kworker/u16:1-6448    [002] d..1.  4254.344169: wakeup_source_deactivate: rmnet_ctl state=0x32e30002
+   kworker/u16:1-6448    [002] d..1.  4254.344221: wakeup_source_deactivate: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS state=0x32e40001
+          <idle>-0       [000] d.h4.  4254.345386: wakeup_source_activate: IPA_WS state=0x32e40002
+          <idle>-0       [000] d.s3.  4254.345401: wakeup_source_activate: IPA_CLIENT_APPS_LAN_CONS state=0x32e40003
+          <idle>-0       [000] dNs3.  4254.345478: wakeup_source_deactivate: IPA_WS state=0x32e50002
+   kworker/u17:0-6568    [000] d..1.  4254.346272: wakeup_source_activate: 894000.qcom,qup_uart state=0x32e50003
+ bluetooth@1.0-s-5362    [003] d..1.  4254.356938: wakeup_source_activate: hal_bluetooth_lock state=0x32e50004
+   loc-mq-thread-3413    [002] D.s2.  4254.359451: wakeup_source_activate: qrtr_ws state=0x32e50005
+   loc-mq-thread-3413    [002] D.s2.  4254.359458: wakeup_source_deactivate: qrtr_ws state=0x32e60004
+          printf-7456    [006] .....  4254.367814: tracing_mark_write: MARBLE BASELINE wall=1795239526.606037341 uptime=4254.32 30551.11 boot=ee7fbfdf-770b-4e91-8bb5-9c5d8476ffbf
+              sh-7457    [003] D.s9.  4254.396245: wakeup_source_activate: rmnet_ipa%d state=0x32e60005
+          printf-7463    [005] .....  4254.439628: tracing_mark_write: MARBLE BASELINE /sys/class/power_supply/usb/online=1
+   kworker/u16:0-24779   [003] d..1.  4254.444153: wakeup_source_deactivate: IPA_CLIENT_APPS_LAN_CONS state=0x32e70004
+          printf-7467    [007] .....  4254.508942: tracing_mark_write: MARBLE BASELINE /sys/class/power_supply/wireless/online=0
+   POSIX timer 0-5132    [002] d..1.  4254.547969: wakeup_source_deactivate: hal_bluetooth_lock state=0x32e80003
+          printf-7472    [006] .....  4254.569664: tracing_mark_write: MARBLE BASELINE /sys/class/power_supply/usb/voltage_now=4686000
+   kworker/u16:1-6448    [001] d..1.  4254.596353: wakeup_source_deactivate: rmnet_ipa%d state=0x32e90002
+          <idle>-0       [000] d.h4.  4254.597479: wakeup_source_activate: IPA_WS state=0x32e90003
+          <idle>-0       [000] d.s3.  4254.597498: wakeup_source_activate: IPA_CLIENT_APPS_LAN_CONS state=0x32e90004
+          <idle>-0       [000] dNs3.  4254.597576: wakeup_source_deactivate: IPA_WS state=0x32ea0003
+          printf-7476    [006] .....  4254.615636: tracing_mark_write: MARBLE BASELINE /sys/class/power_supply/usb/current_now=500000
+          printf-7482    [006] .....  4254.647683: tracing_mark_write: MARBLE BASELINE /sys/class/power_supply/usb/usb_type=Unknown [SDP] DCP CDP ACA C PD PD_DRP PD_PPS BrickID
+          <idle>-0       [002] DNsa.  4254.684317: wakeup_source_activate: rmnet_ipa%d state=0x32ea0004
+          printf-7487    [004] .....  4254.687997: tracing_mark_write: MARBLE BASELINE /sys/class/power_supply/battery/status=Full
+   kworker/u16:1-6448    [001] d..1.  4254.696273: wakeup_source_deactivate: IPA_CLIENT_APPS_LAN_CONS state=0x32eb0003
+          <idle>-0       [000] d.h4.  4254.741076: wakeup_source_activate: IPA_WS state=0x32eb0004
+          <idle>-0       [000] d.s3.  4254.741101: wakeup_source_activate: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS state=0x32eb0005
+          <idle>-0       [000] DNs5.  4254.741212: wakeup_source_activate: rmnet_ctl state=0x32eb0006
+          <idle>-0       [000] dNs3.  4254.741265: wakeup_source_deactivate: IPA_WS state=0x32ec0005
+          printf-7491    [004] .....  4254.758447: tracing_mark_write: MARBLE BASELINE /sys/class/power_supply/battery/current_now=821000
+   kworker/u16:0-24779   [002] d..1.  4254.784238: wakeup_source_deactivate: rmnet_ipa%d state=0x32ed0004
+          printf-7496    [006] .....  4254.838460: tracing_mark_write: MARBLE BASELINE /sys/class/typec/port0/power_role=source [sink]
+   kworker/u16:0-24779   [003] d..1.  4254.840194: wakeup_source_deactivate: rmnet_ctl state=0x32ee0003
+   kworker/u16:0-24779   [003] d..1.  4254.840420: wakeup_source_deactivate: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS state=0x32ef0002
+          <idle>-0       [000] d.h4.  4254.841683: wakeup_source_activate: IPA_WS state=0x32ef0003
+          <idle>-0       [000] d.s3.  4254.841701: wakeup_source_activate: IPA_CLIENT_APPS_LAN_CONS state=0x32ef0004
+          <idle>-0       [000] dNs3.  4254.841774: wakeup_source_deactivate: IPA_WS state=0x32f00003
+          printf-7501    [005] .....  4254.895389: tracing_mark_write: MARBLE BASELINE /sys/class/typec/port0/data_role=host [device]
+          printf-7505    [006] .....  4254.929292: tracing_mark_write: MARBLE BASELINE /sys/power/suspend_stats/success=0
+ Foregro-rker #1-6392    [003] DNsa.  4254.940291: wakeup_source_activate: rmnet_ipa%d state=0x32f00004
+   kworker/u16:0-24779   [002] d..1.  4254.941284: wakeup_source_deactivate: IPA_CLIENT_APPS_LAN_CONS state=0x32f10003
+     kworker/3:0-29670   [003] d..1.  4254.981616: wakeup_source_deactivate: 894000.qcom,qup_uart state=0x32f20002
+   kworker/u17:1-30627   [001] .....  4254.987126: ufshcd_uic_command: send_req: 1d84000.ufshc: cmd: 0x18, arg1: 0x0, arg2: 0x0, arg3: 0x0
+          printf-7509    [000] d.h1.  4254.987546: ufshcd_uic_command: complete_rsp: 1d84000.ufshc: cmd: 0x18, arg1: 0x0, arg2: 0x0, arg3: 0x0
+   kworker/u17:1-30627   [001] .....  4254.987563: ufshcd_profile_hibern8: 1d84000.ufshc: exit: took 448 usecs, err 0
+   kworker/u17:1-30627   [001] .....  4254.987569: hibern8: (ufshcd_ungate_work+0xe0/0x130 <- ufshcd_uic_hibern8_exit) rc=0
+   kworker/u17:1-30627   [001] .....  4255.000110: ufshcd_uic_command: send_req: 1d84000.ufshc: cmd: 0x17, arg1: 0x0, arg2: 0x0, arg3: 0x0
+          <idle>-0       [000] dnh2.  4255.000156: ufshcd_uic_command: complete_rsp: 1d84000.ufshc: cmd: 0x17, arg1: 0x0, arg2: 0x0, arg3: 0x0
+   kworker/u17:1-30627   [001] .....  4255.000168: ufshcd_profile_hibern8: 1d84000.ufshc: enter: took 70 usecs, err 0
+   kworker/u17:1-30627   [002] d..1.  4255.001904: wakeup_source_activate: 894000.qcom,qup_uart state=0x32f20003
+ bluetooth@1.0-s-5362    [002] d..1.  4255.012382: wakeup_source_activate: hal_bluetooth_lock state=0x32f20004
+          printf-7510    [005] .....  4255.014060: tracing_mark_write: MARBLE BASELINE /sys/power/suspend_stats/fail=27
+   kworker/u16:1-6448    [001] d..1.  4255.040152: wakeup_source_deactivate: rmnet_ipa%d state=0x32f30003
+              sh-7457    [000] d.h4.  4255.041275: wakeup_source_activate: IPA_WS state=0x32f30004
+              sh-7457    [000] d.s3.  4255.041291: wakeup_source_activate: IPA_CLIENT_APPS_LAN_CONS state=0x32f30005
+              sh-7457    [000] d.s3.  4255.041386: wakeup_source_deactivate: IPA_WS state=0x32f40004
+          printf-7515    [004] .....  4255.078640: tracing_mark_write: MARBLE BASELINE /sys/power/suspend_stats/last_failed_errno=-16
+   kworker/u16:0-24779   [002] d..1.  4255.144400: wakeup_source_deactivate: IPA_CLIENT_APPS_LAN_CONS state=0x32f50003
+          printf-7520    [006] .....  4255.153187: tracing_mark_write: MARBLE BASELINE /sys/power/suspend_stats/last_failed_step=freeze
+   kworker/u16:1-6448    [003] d..1.  4255.198258: wakeup_source_activate: rmnet_ipa%d state=0x32f50004
+   POSIX timer 0-5132    [002] d..1.  4255.203659: wakeup_source_deactivate: hal_bluetooth_lock state=0x32f60003
+          printf-7524    [005] .....  4255.207766: tracing_mark_write: MARBLE BASELINE /sys/kernel/wakeup_reasons/last_resume_reason=Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS rmnet_ipa-1730601158 rmnet_ctl IPA_WS 
+          printf-7529    [005] .....  4255.245323: tracing_mark_write: MARBLE BASELINE /sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc/power/runtime_status=active
+          <idle>-0       [000] d.h4.  4255.250095: wakeup_source_activate: IPA_WS state=0x32f60004
+          <idle>-0       [000] d.s3.  4255.250115: wakeup_source_activate: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS state=0x32f60005
+          <idle>-0       [000] DNs5.  4255.250183: wakeup_source_activate: rmnet_ctl state=0x32f60006
+          <idle>-0       [000] dNs3.  4255.250231: wakeup_source_deactivate: IPA_WS state=0x32f70005
+   kworker/u16:1-6448    [003] d..1.  4255.300240: wakeup_source_deactivate: rmnet_ipa%d state=0x32f80004
+          printf-7534    [006] .....  4255.330344: tracing_mark_write: MARBLE BASELINE /sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc/power/runtime_suspended_time=0
+   kworker/u16:0-24779   [001] d..1.  4255.348327: wakeup_source_deactivate: rmnet_ctl state=0x32f90003
+   kworker/u16:0-24779   [001] d..1.  4255.348374: wakeup_source_deactivate: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS state=0x32fa0002
+          <idle>-0       [000] d.h4.  4255.349575: wakeup_source_activate: IPA_WS state=0x32fa0003
+          <idle>-0       [000] d.s3.  4255.349591: wakeup_source_activate: IPA_CLIENT_APPS_LAN_CONS state=0x32fa0004
+          <idle>-0       [000] dNs3.  4255.349667: wakeup_source_deactivate: IPA_WS state=0x32fb0003
+          printf-7538    [006] .....  4255.351837: tracing_mark_write: MARBLE BASELINE /sys/class/typec/port0-partner=present
+          printf-7544    [005] .....  4255.367935: tracing_mark_write: MARBLE BASELINE   AC powered: false
+          printf-7547    [004] .....  4255.378532: tracing_mark_write: MARBLE BASELINE   USB powered: true
+          printf-7549    [005] .....  4255.406956: tracing_mark_write: MARBLE BASELINE   Wireless powered: false
+          printf-7554    [004] .....  4255.437106: tracing_mark_write: MARBLE BASELINE   Dock powered: false
+   kworker/u16:0-24779   [003] d..1.  4255.450834: wakeup_source_deactivate: IPA_CLIENT_APPS_LAN_CONS state=0x32fc0002
+   kworker/u16:1-6448    [001] d..1.  4255.454290: wakeup_source_activate: rmnet_ipa%d state=0x32fc0003
+          printf-7557    [004] .....  4255.465921: tracing_mark_write: MARBLE BASELINE   Max charging voltage: 5000000
+          printf-7564    [004] .....  4255.494827: tracing_mark_write: MARBLE BASELINE   Charge counter: 5083000
+          printf-7570    [006] .....  4255.508273: tracing_mark_write: MARBLE BASELINE   status: 5
+          printf-7572    [004] .....  4255.518663: tracing_mark_write: MARBLE BASELINE   voltage: 4398
+          printf-7573    [006] .....  4255.532379: tracing_mark_write: MARBLE BASELINE   mWakefulness=Awake
+   kworker/u16:1-6448    [001] d..1.  4255.552312: wakeup_source_deactivate: rmnet_ipa%d state=0x32fd0002
+          printf-7574    [000] d.h3.  4255.553223: wakeup_source_activate: IPA_WS state=0x32fd0003
+          printf-7574    [000] d.s2.  4255.553241: wakeup_source_activate: IPA_CLIENT_APPS_LAN_CONS state=0x32fd0004
+          printf-7574    [000] d.s2.  4255.553317: wakeup_source_deactivate: IPA_WS state=0x32fe0003
+          printf-7574    [006] .....  4255.559970: tracing_mark_write: MARBLE BASELINE   mIsPowered=true
+          printf-7576    [004] .....  4255.589631: tracing_mark_write: MARBLE BASELINE   mStayOn=true
+          printf-7579    [004] .....  4255.617339: tracing_mark_write: MARBLE BASELINE   mProximityPositive=false
+     kworker/2:2-30054   [002] d..1.  4255.623882: wakeup_source_deactivate: 894000.qcom,qup_uart state=0x32ff0002
+          printf-7580    [005] .....  4255.631564: tracing_mark_write: MARBLE BASELINE   mHoldingWakeLockSuspendBlocker=true
+   kworker/u16:0-24779   [003] d..1.  4255.657311: wakeup_source_deactivate: IPA_CLIENT_APPS_LAN_CONS state=0x33000001
+          printf-7581    [006] .....  4255.663659: tracing_mark_write: MARBLE BASELINE   mHoldingDisplaySuspendBlocker=true
+          printf-7583    [004] .....  4255.689540: tracing_mark_write: MARBLE BASELINE Wake Locks: size=3
+          printf-7584    [004] .....  4255.705845: tracing_mark_write: MARBLE BASELINE   PARTIAL_WAKE_LOCK                 '*job*r/com.android.vending/com.google.android.finsky.scheduler.process.mainimpl.PhoneskyJobServiceMain' DISABLED (uid=1000 isFrozen=false isAttributedUidCached=false pid=2419 pkg=android ws=WorkSource{ chains=WorkChain{(10121), (1000, JobScheduler)}} powerGroupId=0)
+   kworker/u16:1-6448    [000] d..1.  4255.710452: wakeup_source_activate: rmnet_ipa%d state=0x33000002
+   kworker/u17:1-30627   [001] .....  4255.710615: ufshcd_uic_command: send_req: 1d84000.ufshc: cmd: 0x18, arg1: 0x0, arg2: 0x0, arg3: 0x0
+          <idle>-0       [000] d.h2.  4255.711030: ufshcd_uic_command: complete_rsp: 1d84000.ufshc: cmd: 0x18, arg1: 0x0, arg2: 0x0, arg3: 0x0
+   kworker/u17:1-30627   [001] .....  4255.711046: ufshcd_profile_hibern8: 1d84000.ufshc: exit: took 442 usecs, err 0
+   kworker/u17:1-30627   [001] .....  4255.711052: hibern8: (ufshcd_ungate_work+0xe0/0x130 <- ufshcd_uic_hibern8_exit) rc=0
+          printf-7585    [006] .....  4255.720248: tracing_mark_write: MARBLE BASELINE   SCREEN_BRIGHT_WAKE_LOCK           'WindowManager/displayId:0' ON_AFTER_RELEASE ACQ=-2m0s982ms (uid=1000 isFrozen=false isAttributedUidCached=false pid=2419 pkg=android ws=WorkSource{10321 com.antutu.benchmark.full} powerGroupId=0)
+   kworker/u17:1-30627   [001] .....  4255.728076: ufshcd_uic_command: send_req: 1d84000.ufshc: cmd: 0x17, arg1: 0x0, arg2: 0x0, arg3: 0x0
+     rcu_preempt-16      [000] d.h2.  4255.728133: ufshcd_uic_command: complete_rsp: 1d84000.ufshc: cmd: 0x17, arg1: 0x0, arg2: 0x0, arg3: 0x0
+   kworker/u17:1-30627   [001] .....  4255.728152: ufshcd_profile_hibern8: 1d84000.ufshc: enter: took 89 usecs, err 0
+          printf-7586    [004] .....  4255.734255: tracing_mark_write: MARBLE BASELINE   PARTIAL_WAKE_LOCK                 'AudioMix' ACQ=-1m59s784ms LONG (uid=1041 isFrozen=false isAttributedUidCached=false pkg=audioserver ws=WorkSource{ chains=WorkChain{(10321), (1041)}} powerGroupId=-1)
+          printf-7587    [006] .....  4255.761501: tracing_mark_write: MARBLE BASELINE Suspend Blockers: size=5
+          printf-7612    [004] .....  4255.775987: tracing_mark_write: MARBLE BASELINE   PowerManagerService.Booting: ref count=0 []
+          <idle>-0       [000] d.h4.  4255.781522: wakeup_source_activate: IPA_WS state=0x33000003
+          <idle>-0       [000] d.s3.  4255.781544: wakeup_source_activate: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS state=0x33000004
+          <idle>-0       [000] D.s5.  4255.781619: wakeup_source_activate: rmnet_ctl state=0x33000005
+          <idle>-0       [000] d.s3.  4255.781691: wakeup_source_deactivate: IPA_WS state=0x33010004
+   kworker/u17:1-30627   [003] d..1.  4255.803150: wakeup_source_activate: 894000.qcom,qup_uart state=0x33010005
+          printf-7613    [004] .....  4255.805983: tracing_mark_write: MARBLE BASELINE   PowerManagerService.WakeLocks: ref count=1 [unknown: (11-21 13:36:46.714)]
+   kworker/u16:0-24779   [003] d..1.  4255.812201: wakeup_source_deactivate: rmnet_ipa%d state=0x33020004
+ bluetooth@1.0-s-5362    [003] d..1.  4255.813717: wakeup_source_activate: hal_bluetooth_lock state=0x33020005
+ composer-servic-1539    [000] d.h4.  4255.816603: wakeup_source_activate: IPA_WS state=0x33020006
+     ksoftirqd/0-15      [000] d.s2.  4255.816938: wakeup_source_activate: IPA_CLIENT_APPS_WAN_COAL_CONS state=0x33020007
+     ksoftirqd/0-15      [000] d.s2.  4255.817007: wakeup_source_deactivate: IPA_WS state=0x33030006
+ Backgro-rker #1-6396    [005] D.s9.  4255.817388: wakeup_source_activate: rmnet_ipa%d state=0x33030007
+          <idle>-0       [000] d.h4.  4255.821403: wakeup_source_activate: IPA_WS state=0x33030008
+          <idle>-0       [000] d.s3.  4255.821454: wakeup_source_deactivate: IPA_WS state=0x33040007
+          printf-7614    [006] .....  4255.822075: tracing_mark_write: MARBLE BASELINE   PowerManagerService.Display: ref count=1 [holding display: (11-21 13:35:45.669)]
+          <idle>-0       [000] d.h4.  4255.827485: wakeup_source_activate: IPA_WS state=0x33040008
+          <idle>-0       [000] dNs3.  4255.827588: wakeup_source_deactivate: IPA_WS state=0x33050007
+          printf-7615    [007] .....  4255.836794: tracing_mark_write: MARBLE BASELINE   PowerManagerService.Broadcasts: ref count=0 []
+          printf-7617    [005] .....  4255.848223: tracing_mark_write: MARBLE BASELINE   PowerManagerService.WirelessChargerDetector: ref count=0 []
+          printf-7618    [004] .....  4255.871484: tracing_mark_write: MARBLE BASELINE   mIsPowered=true
+   kworker/u16:0-24779   [002] d..1.  4255.880147: wakeup_source_deactivate: rmnet_ctl state=0x33060006
+   kworker/u16:0-24779   [002] d..1.  4255.880166: wakeup_source_deactivate: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS state=0x33070005
+          printf-7619    [004] .....  4255.897723: tracing_mark_write: MARBLE BASELINE mWakefulness=1
+          printf-7620    [006] .....  4255.911591: tracing_mark_write: MARBLE BASELINE suspend attempts: 27
+          <idle>-0       [000] d.h4.  4255.929530: wakeup_source_activate: IPA_WS state=0x33070006
+          <idle>-0       [000] d.s3.  4255.929581: wakeup_source_deactivate: IPA_WS state=0x33080005
+          printf-7622    [006] .....  4255.938310: tracing_mark_write: MARBLE BASELINE failed suspends: 27
+          printf-7623    [004] .....  4255.953304: tracing_mark_write: MARBLE BASELINE total suspend time: 0 ms
+          printf-7624    [005] .....  4255.966311: tracing_mark_write: MARBLE BASELINE active suspend lock: PowerManagerService.WakeLocks     2419  Native 
+          printf-7625    [006] .....  4255.997461: tracing_mark_write: MARBLE BASELINE active suspend lock: PowerManagerService.Display       2419  Native 
+   POSIX timer 0-5132    [000] d..1.  4256.004997: wakeup_source_deactivate: hal_bluetooth_lock state=0x33090004
+          printf-7626    [004] .....  4256.021632: tracing_mark_write: MARBLE BASELINE active suspend lock: PowerManager.SuspendLockout       2419  Native 
+          printf-7628    [004] .....  4256.048793: tracing_mark_write: MARBLE BASELINE active suspend lock: a600000.ssusb                      ---  Kernel 
+          printf-7629    [006] .....  4256.063695: tracing_mark_write: MARBLE BASELINE active suspend lock: rmnet_ipa%d                        ---  Kernel 
+   kworker/u16:1-6448    [003] d..1.  4256.116197: wakeup_source_deactivate: rmnet_ipa%d state=0x330a0003
+   kworker/u16:1-6448    [003] d..1.  4256.116256: wakeup_source_deactivate: IPA_CLIENT_APPS_WAN_COAL_CONS state=0x330b0002
+          <idle>-0       [000] d.h4.  4256.117422: wakeup_source_activate: IPA_WS state=0x330b0003
+          <idle>-0       [000] d.s3.  4256.117444: wakeup_source_activate: IPA_CLIENT_APPS_LAN_CONS state=0x330b0004
+          <idle>-0       [000] dNs3.  4256.117524: wakeup_source_deactivate: IPA_WS state=0x330c0003
+   kworker/u16:0-24779   [003] d..1.  4256.219776: wakeup_source_deactivate: IPA_CLIENT_APPS_LAN_CONS state=0x330d0002
+   kworker/u16:0-24779   [003] d..1.  4256.222007: wakeup_source_activate: rmnet_ipa%d state=0x330d0003
+          <idle>-0       [000] d.h4.  4256.249482: wakeup_source_activate: IPA_WS state=0x330d0004
+          <idle>-0       [000] d.s3.  4256.249506: wakeup_source_activate: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS state=0x330d0005
+          <idle>-0       [000] DNs5.  4256.249585: wakeup_source_activate: rmnet_ctl state=0x330d0006
+          <idle>-0       [000] dNs3.  4256.249656: wakeup_source_deactivate: IPA_WS state=0x330e0005
+          <idle>-0       [000] d.h4.  4256.255600: wakeup_source_activate: IPA_WS state=0x330e0006
+          <idle>-0       [000] d.s3.  4256.255622: wakeup_source_activate: IPA_CLIENT_APPS_WAN_COAL_CONS state=0x330e0007
+          <idle>-0       [000] dNs3.  4256.255680: wakeup_source_deactivate: IPA_WS state=0x330f0006
+          printf-7639    [004] .....  4256.287999: tracing_mark_write: MARBLE RECONNECTED wall=1795239528.509708903 uptime=4256.24 30560.96 boot=ee7fbfdf-770b-4e91-8bb5-9c5d8476ffbf
+   kworker/u16:1-6448    [001] d..1.  4256.348234: wakeup_source_deactivate: rmnet_ctl state=0x33100005
+   kworker/u16:1-6448    [001] d..1.  4256.348301: wakeup_source_deactivate: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS state=0x33110004
+   kworker/u16:0-24779   [000] d..1.  4256.352254: wakeup_source_deactivate: IPA_CLIENT_APPS_WAN_COAL_CONS state=0x33120003
+          printf-7647    [005] .....  4256.379490: tracing_mark_write: MARBLE RECONNECTED /sys/class/power_supply/usb/online=1
+   kworker/u16:1-6448    [001] d..1.  4256.420332: wakeup_source_deactivate: rmnet_ipa%d state=0x33130002
+       FastMixer-2317    [000] d.h3.  4256.421494: wakeup_source_activate: IPA_WS state=0x33130003
+     ksoftirqd/0-15      [000] d.s2.  4256.421593: wakeup_source_activate: IPA_CLIENT_APPS_LAN_CONS state=0x33130004
+     ksoftirqd/0-15      [000] d.s2.  4256.421687: wakeup_source_deactivate: IPA_WS state=0x33140003
+     kworker/3:0-29670   [003] d..1.  4256.429247: wakeup_source_deactivate: 894000.qcom,qup_uart state=0x33150002
+          printf-7651    [006] .....  4256.431764: tracing_mark_write: MARBLE RECONNECTED /sys/class/power_supply/wireless/online=0
+          <idle>-0       [002] Dnsa.  4256.476260: wakeup_source_activate: rmnet_ipa%d state=0x33150003
+   kworker/u16:0-24779   [002] d..1.  4256.520133: wakeup_source_deactivate: IPA_CLIENT_APPS_LAN_CONS state=0x33160002
+          printf-7656    [005] .....  4256.521440: tracing_mark_write: MARBLE RECONNECTED /sys/class/power_supply/usb/voltage_now=4687000
+          printf-7660    [004] .....  4256.566449: tracing_mark_write: MARBLE RECONNECTED /sys/class/power_supply/usb/current_now=500000
+   kworker/u16:0-24779   [002] dn.1.  4256.576171: wakeup_source_deactivate: rmnet_ipa%d state=0x33170001
+         rcuop/4-53      [000] D.h3.  4256.577313: wakeup_source_activate: IPA_WS state=0x33170002
+         rcuop/4-53      [000] d.s3.  4256.577334: wakeup_source_activate: IPA_CLIENT_APPS_LAN_CONS state=0x33170003
+         rcuop/4-53      [000] d.s3.  4256.577480: wakeup_source_deactivate: IPA_WS state=0x33180002
+          printf-7664    [004] .....  4256.600209: tracing_mark_write: MARBLE RECONNECTED /sys/class/power_supply/usb/usb_type=Unknown [SDP] DCP CDP ACA C PD PD_DRP PD_PPS BrickID
+   kworker/u16:5-6515    [003] d..1.  4256.681026: wakeup_source_deactivate: IPA_CLIENT_APPS_LAN_CONS state=0x33190001
+          printf-7669    [005] .....  4256.689562: tracing_mark_write: MARBLE RECONNECTED /sys/class/power_supply/battery/status=Full
+          <idle>-0       [000] d.h4.  4256.725183: wakeup_source_activate: IPA_WS state=0x33190002
+     ksoftirqd/2-35      [002] d.s2.  4256.725518: wakeup_source_activate: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS state=0x33190003
+     ksoftirqd/2-35      [002] D.s4.  4256.725582: wakeup_source_activate: rmnet_ctl state=0x33190004
+     ksoftirqd/2-35      [002] d.s2.  4256.725611: wakeup_source_deactivate: IPA_WS state=0x331a0003
+          printf-7674    [004] .....  4256.749069: tracing_mark_write: MARBLE RECONNECTED /sys/class/power_supply/battery/current_now=709000
+          printf-7680    [005] .....  4256.821688: tracing_mark_write: MARBLE RECONNECTED /sys/class/typec/port0/power_role=source [sink]
+   kworker/u16:5-6515    [000] d..1.  4256.824133: wakeup_source_deactivate: rmnet_ctl state=0x331b0002
+   kworker/u16:5-6515    [000] d..1.  4256.824188: wakeup_source_deactivate: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS state=0x331c0001
+          <idle>-0       [000] d.h4.  4256.825399: wakeup_source_activate: IPA_WS state=0x331c0002
+          <idle>-0       [000] d.s3.  4256.825415: wakeup_source_activate: IPA_CLIENT_APPS_LAN_CONS state=0x331c0003
+          <idle>-0       [000] dNs3.  4256.825482: wakeup_source_deactivate: IPA_WS state=0x331d0002
+          printf-7684    [006] .....  4256.854549: tracing_mark_write: MARBLE RECONNECTED /sys/class/typec/port0/data_role=host [device]
+          printf-7689    [005] .....  4256.917260: tracing_mark_write: MARBLE RECONNECTED /sys/power/suspend_stats/success=0
+   kworker/u16:5-6515    [000] d..1.  4256.928089: wakeup_source_deactivate: IPA_CLIENT_APPS_LAN_CONS state=0x331e0001
+          printf-7693    [004] .....  4256.962040: tracing_mark_write: MARBLE RECONNECTED /sys/power/suspend_stats/fail=27
+   kworker/u16:5-6515    [001] d..1.  4256.989502: wakeup_source_activate: rmnet_ipa%d state=0x331e0002
+          printf-7711    [004] .....  4257.040520: tracing_mark_write: MARBLE RECONNECTED /sys/power/suspend_stats/last_failed_errno=-16
+          printf-7720    [005] .....  4257.070683: tracing_mark_write: MARBLE RECONNECTED /sys/power/suspend_stats/last_failed_step=freeze
+   kworker/u16:0-24779   [003] d..1.  4257.092156: wakeup_source_deactivate: rmnet_ipa%d state=0x331f0001
+          <idle>-0       [000] d.h4.  4257.093330: wakeup_source_activate: IPA_WS state=0x331f0002
+          <idle>-0       [000] dNs3.  4257.093358: wakeup_source_activate: IPA_CLIENT_APPS_LAN_CONS state=0x331f0003
+          <idle>-0       [000] dNs3.  4257.093438: wakeup_source_deactivate: IPA_WS state=0x33200002
+          printf-7724    [005] .....  4257.110611: tracing_mark_write: MARBLE RECONNECTED /sys/kernel/wakeup_reasons/last_resume_reason=Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS rmnet_ipa-1730601158 rmnet_ctl IPA_WS 
+          printf-7729    [004] .....  4257.181434: tracing_mark_write: MARBLE RECONNECTED /sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc/power/runtime_status=active
+   kworker/u16:0-24779   [001] d..1.  4257.195532: wakeup_source_deactivate: IPA_CLIENT_APPS_LAN_CONS state=0x33210001
+   kworker/u16:5-6515    [002] d..1.  4257.215842: wakeup_source_activate: rmnet_ipa%d state=0x33210002
+          printf-7734    [006] .....  4257.254120: tracing_mark_write: MARBLE RECONNECTED /sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc/power/runtime_suspended_time=0
+          printf-7736    [004] .....  4257.279907: tracing_mark_write: MARBLE RECONNECTED /sys/class/typec/port0-partner=present
+   kworker/u16:0-24779   [002] d..1.  4257.316226: wakeup_source_deactivate: rmnet_ipa%d state=0x33220001
+          <idle>-0       [000] d.h4.  4257.317405: wakeup_source_activate: IPA_WS state=0x33220002
+          <idle>-0       [000] d.s3.  4257.317426: wakeup_source_activate: IPA_CLIENT_APPS_LAN_CONS state=0x33220003
+          <idle>-0       [000] dNs3.  4257.317520: wakeup_source_deactivate: IPA_WS state=0x33230002
+          printf-7744    [004] .....  4257.336202: tracing_mark_write: MARBLE RECONNECTED   AC powered: false
+          printf-7747    [006] .....  4257.346696: tracing_mark_write: MARBLE RECONNECTED   USB powered: true
+          printf-7748    [004] .....  4257.356543: tracing_mark_write: MARBLE RECONNECTED   Wireless powered: false
+          printf-7750    [006] .....  4257.367275: tracing_mark_write: MARBLE RECONNECTED   Dock powered: false
+          printf-7751    [006] .....  4257.384338: tracing_mark_write: MARBLE RECONNECTED   Max charging voltage: 5000000
+         dumpsys-7749    [000] dnH6.  4257.405216: wakeup_source_activate: IPA_WS state=0x33230003
+     ksoftirqd/0-15      [000] d.s2.  4257.405337: wakeup_source_activate: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS state=0x33230004
+     ksoftirqd/0-15      [000] D.s4.  4257.405424: wakeup_source_activate: rmnet_ctl state=0x33230005
+     ksoftirqd/0-15      [000] d.s2.  4257.405502: wakeup_source_deactivate: IPA_WS state=0x33240004
+          printf-7756    [005] .....  4257.407719: tracing_mark_write: MARBLE RECONNECTED   Charge counter: 5083000
+   kworker/u16:0-24779   [001] d..1.  4257.416091: wakeup_source_deactivate: IPA_CLIENT_APPS_LAN_CONS state=0x33250003
+          printf-7758    [004] .....  4257.419781: tracing_mark_write: MARBLE RECONNECTED   status: 5
+          printf-7760    [004] .....  4257.439725: tracing_mark_write: MARBLE RECONNECTED   voltage: 4398
+          printf-7765    [005] .....  4257.451011: tracing_mark_write: MARBLE RECONNECTED   mWakefulness=Awake
+          printf-7768    [006] .....  4257.461519: tracing_mark_write: MARBLE RECONNECTED   mIsPowered=true
+          printf-7769    [005] .....  4257.475036: tracing_mark_write: MARBLE RECONNECTED   mStayOn=true
+          printf-7771    [006] .....  4257.484935: tracing_mark_write: MARBLE RECONNECTED   mProximityPositive=false
+          printf-7772    [004] .....  4257.495217: tracing_mark_write: MARBLE RECONNECTED   mHoldingWakeLockSuspendBlocker=true
+          <idle>-0       [003] DNsa.  4257.500253: wakeup_source_activate: rmnet_ipa%d state=0x33250004
+   kworker/u16:0-24779   [002] d..1.  4257.508171: wakeup_source_deactivate: rmnet_ctl state=0x33260003
+   kworker/u16:0-24779   [002] d..1.  4257.508189: wakeup_source_deactivate: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS state=0x33270002
+          printf-7773    [006] .....  4257.510466: tracing_mark_write: MARBLE RECONNECTED   mHoldingDisplaySuspendBlocker=true
+          printf-7777    [005] .....  4257.523899: tracing_mark_write: MARBLE RECONNECTED Wake Locks: size=3
+          printf-7779    [006] .....  4257.536524: tracing_mark_write: MARBLE RECONNECTED   PARTIAL_WAKE_LOCK                 '*job*r/com.android.vending/com.google.android.finsky.scheduler.process.mainimpl.PhoneskyJobServiceMain' DISABLED (uid=1000 isFrozen=false isAttributedUidCached=false pid=2419 pkg=android ws=WorkSource{ chains=WorkChain{(10121), (1000, JobScheduler)}} powerGroupId=0)
+          printf-7780    [004] .....  4257.548761: tracing_mark_write: MARBLE RECONNECTED   SCREEN_BRIGHT_WAKE_LOCK           'WindowManager/displayId:0' ON_AFTER_RELEASE ACQ=-2m2s965ms (uid=1000 isFrozen=false isAttributedUidCached=false pid=2419 pkg=android ws=WorkSource{10321 com.antutu.benchmark.full} powerGroupId=0)
+          printf-7782    [004] .....  4257.560191: tracing_mark_write: MARBLE RECONNECTED   PARTIAL_WAKE_LOCK                 'AudioMix' ACQ=-2m1s767ms LONG (uid=1041 isFrozen=false isAttributedUidCached=false pkg=audioserver ws=WorkSource{ chains=WorkChain{(10321), (1041)}} powerGroupId=-1)
+          printf-7783    [006] .....  4257.585044: tracing_mark_write: MARBLE RECONNECTED Suspend Blockers: size=5
+          printf-7784    [005] .....  4257.599658: tracing_mark_write: MARBLE RECONNECTED   PowerManagerService.Booting: ref count=0 []
+   kworker/u16:5-6515    [002] d..1.  4257.604297: wakeup_source_deactivate: rmnet_ipa%d state=0x33280001
+         rcuop/3-45      [000] D.h4.  4257.605493: wakeup_source_activate: IPA_WS state=0x33280002
+         rcuop/3-45      [000] d.s3.  4257.605512: wakeup_source_activate: IPA_CLIENT_APPS_LAN_CONS state=0x33280003
+         rcuop/3-45      [000] d.s3.  4257.605603: wakeup_source_deactivate: IPA_WS state=0x33290002
+          printf-7785    [004] .....  4257.626130: tracing_mark_write: MARBLE RECONNECTED   PowerManagerService.WakeLocks: ref count=1 [unknown: (11-21 13:36:46.714)]
+          printf-7786    [006] .....  4257.644999: tracing_mark_write: MARBLE RECONNECTED   PowerManagerService.Display: ref count=1 [holding display: (11-21 13:35:45.669)]
+          printf-7787    [005] .....  4257.657290: tracing_mark_write: MARBLE RECONNECTED   PowerManagerService.Broadcasts: ref count=0 []
+          printf-7788    [004] .....  4257.669772: tracing_mark_write: MARBLE RECONNECTED   PowerManagerService.WirelessChargerDetector: ref count=0 []
+          printf-7789    [004] .....  4257.701090: tracing_mark_write: MARBLE RECONNECTED   mIsPowered=true
+   kworker/u16:0-24779   [001] d..1.  4257.708481: wakeup_source_deactivate: IPA_CLIENT_APPS_LAN_CONS state=0x332a0001
+          printf-7790    [004] .....  4257.718788: tracing_mark_write: MARBLE RECONNECTED mWakefulness=1
+   kworker/u16:0-24779   [000] d..1.  4257.727821: wakeup_source_activate: rmnet_ipa%d state=0x332a0002
+          printf-7791    [005] .....  4257.745410: tracing_mark_write: MARBLE RECONNECTED suspend attempts: 27
+          printf-7793    [005] .....  4257.755634: tracing_mark_write: MARBLE RECONNECTED failed suspends: 27
+          printf-7794    [004] .....  4257.782715: tracing_mark_write: MARBLE RECONNECTED total suspend time: 0 ms
+          printf-7795    [005] .....  4257.799794: tracing_mark_write: MARBLE RECONNECTED active suspend lock: PowerManagerService.WakeLocks     2419  Native 
+   kworker/u16:5-6515    [001] d..1.  4257.828236: wakeup_source_deactivate: rmnet_ipa%d state=0x332b0001
+          <idle>-0       [000] d.h4.  4257.829511: wakeup_source_activate: IPA_WS state=0x332b0002
+          <idle>-0       [000] d.s3.  4257.829539: wakeup_source_activate: IPA_CLIENT_APPS_LAN_CONS state=0x332b0003
+          <idle>-0       [000] dNs3.  4257.829677: wakeup_source_deactivate: IPA_WS state=0x332c0002
+          printf-7796    [004] .....  4257.831501: tracing_mark_write: MARBLE RECONNECTED active suspend lock: PowerManagerService.Display       2419  Native 
+          printf-7798    [005] .....  4257.847192: tracing_mark_write: MARBLE RECONNECTED active suspend lock: PowerManager.SuspendLockout       2419  Native 
+          printf-7799    [004] .....  4257.873557: tracing_mark_write: MARBLE RECONNECTED active suspend lock: a600000.ssusb                      ---  Kernel 
+          printf-7800    [005] .....  4257.889787: tracing_mark_write: MARBLE RECONNECTED active suspend lock: rmnet_ipa%d                        ---  Kernel 

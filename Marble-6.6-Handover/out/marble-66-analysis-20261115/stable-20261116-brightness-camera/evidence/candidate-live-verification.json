@@ -1,0 +1,47 @@
+{
+  "utc": "2026-11-15T16:14:35.747560+00:00",
+  "candidate": "candidate-v7-backlight-camera-rpc",
+  "partitions": {
+    "boot_a": {
+      "sha256": "73be08f2278d30e17b4f26beabf3d55d5389817ff084d44c967be765e972b6d0",
+      "bytes": 201326592,
+      "matches_candidate": true
+    },
+    "vendor_boot_a": {
+      "sha256": "e9729bd2cce1a90be16507afdf595d964a1b2ded949643ae146a3ecebf20cad6",
+      "bytes": 100663296,
+      "matches_candidate": true
+    },
+    "dtbo_a": {
+      "sha256": "fa35b3b3b9299cd20afe52eef80be43ceb4629e0e26029a32e44c5dde1c0c5c3",
+      "bytes": 25165824,
+      "matches_candidate": true
+    },
+    "vendor_a": {
+      "sha256": "b635af29b54c6d3d8c6a2c44ac4ba307fbb4d086d703df61493f8396d36c0167",
+      "bytes": 1615413248,
+      "matches_candidate": true
+    },
+    "vendor_dlkm_a": {
+      "sha256": "8677e75c951d22874be37a2aaebef99327fd0f8813d6e2b291d123072f659ecf",
+      "bytes": 33054720,
+      "matches_candidate": true
+    },
+    "vbmeta_a": {
+      "sha256": "38b62e0e4473bff994a2e87a3637eafb6028b883ca20d743ce1eabeee11419ac",
+      "bytes": 131072,
+      "matches_candidate": true
+    },
+    "vbmeta_system_a": {
+      "sha256": "19257a52de8eafe1af783e2ca9e3a98e1a643533e567521bb5721939f9d0dcd5",
+      "bytes": 131072,
+      "matches_candidate": true
+    }
+  },
+  "kernel": "6.6.144-android15-8-g225ffe72c6f3-4k",
+  "boot_completed": "1",
+  "ce_available": "true",
+  "crypto_state": "encrypted",
+  "crypto_type": "file",
+  "boot_id": "e9960fea-0fc3-4143-802b-3a47200d36dc"
+}

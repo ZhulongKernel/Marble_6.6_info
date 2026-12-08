@@ -1,0 +1,375 @@
+[11941.594416] type=1400 audit(1794835892.853:17272): avc:  denied  { open } for  comm="binder:892_3" path="/sys/devices/virtual/misc/fastrpc-cdsp/wakeup36" dev="sysfs" ino=139530 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+[11941.603951] type=1400 audit(1794835892.861:17277): avc:  denied  { open } for  comm="binder:892_3" path="/sys/devices/virtual/misc/fastrpc-sdsp-secure/wakeup39" dev="sysfs" ino=139882 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+[12038.886007] type=1400 audit(1794835990.145:17308): avc:  denied  { open } for  comm="binder:892_3" path="/sys/devices/virtual/misc/fastrpc-cdsp/wakeup36" dev="sysfs" ino=139530 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+[12038.891438] type=1400 audit(1794835990.149:17313): avc:  denied  { open } for  comm="binder:892_3" path="/sys/devices/virtual/misc/fastrpc-sdsp-secure/wakeup39" dev="sysfs" ino=139882 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+[12600.344507] type=1400 audit(1794836551.605:17492): avc:  denied  { open } for  comm="binder:892_4" path="/sys/devices/virtual/misc/fastrpc-cdsp/wakeup36" dev="sysfs" ino=139530 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+[13066.236399] type=1400 audit(1794837017.497:17613): avc:  denied  { open } for  comm="binder:892_5" path="/sys/devices/virtual/misc/fastrpc-cdsp/wakeup36" dev="sysfs" ino=139530 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+[13649.564747] type=1400 audit(1794837600.825:17775): avc:  denied  { open } for  comm="binder:892_3" path="/sys/devices/virtual/misc/fastrpc-cdsp/wakeup36" dev="sysfs" ino=139530 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+[13649.570617] type=1400 audit(1794837600.829:17780): avc:  denied  { open } for  comm="binder:892_3" path="/sys/devices/virtual/misc/fastrpc-sdsp-secure/wakeup39" dev="sysfs" ino=139882 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+[13649.571918] type=1400 audit(1794837600.829:17781): avc:  denied  { open } for  comm="binder:892_3" path="/sys/devices/virtual/misc/fastrpc-cdsp-secure/wakeup37" dev="sysfs" ino=139545 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+[14138.869602] type=1400 audit(1794838090.129:17984): avc:  denied  { open } for  comm="binder:892_5" path="/sys/devices/virtual/misc/fastrpc-cdsp/wakeup36" dev="sysfs" ino=139530 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+[14400.358895] type=1400 audit(1794838351.617:18216): avc:  denied  { open } for  comm="binder:892_2" path="/sys/devices/virtual/misc/fastrpc-cdsp/wakeup36" dev="sysfs" ino=139530 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+[14400.362622] type=1400 audit(1794838351.621:18221): avc:  denied  { open } for  comm="binder:892_2" path="/sys/devices/virtual/misc/fastrpc-sdsp-secure/wakeup39" dev="sysfs" ino=139882 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+[14400.363445] type=1400 audit(1794838351.621:18222): avc:  denied  { open } for  comm="binder:892_2" path="/sys/devices/virtual/misc/fastrpc-cdsp-secure/wakeup37" dev="sysfs" ino=139545 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=dir permissive=0
+[14871.022108] synx: [sess: 34049] session created umd-client-1289
+[14871.095336] msm_cvp: sess: Opening cvp instance: 0000000000000000
+[14871.097042] msm_cvp:  pwr: cvp (eva) powered on
+[14871.099724] msm_cvp:   fw: <CFW_E:HostDr:--------:-> VenusHostDriver_SetSysProperty(595): QC_IMAGE_VERSION_STRING=EVA.FIRMWARE.3.0-46
+[14871.099737] msm_cvp:   fw: <CFW_E:HostDr:--------:-> VenusHostDriver_SetSysProperty(595): QC_IMAGE_VERSION_STRING=EVA.FIRMWARE.3.0-46
+[14871.102258] synx: [sess: 51714] session created cvp-kernel-client
+[14871.178876] servicemanager: Caller(pid=1998,uid=1047,sid=u:r:cameraserver:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+[14871.237820] servicemanager: Caller(pid=1998,uid=1047,sid=u:r:cameraserver:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+[14871.272411] CAM_INFO: CAM-ISP: __cam_isp_ctx_sof_in_epoch: 3167 First SOF in EPCR ctx:0 frame_id:1 next substate EPOCH
+[14871.325453] synx: [sess: 34049] invalid bind ops for 0
+[14871.328796] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[11]
+[14871.335760] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4945 Last request id to flush is 5, ctx_id:0
+[14871.336111] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4961 Stop HW complete. Reset HW next.
+[14871.337097] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14871.337182] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14871.337214] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.337226] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.337236] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.337245] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.337261] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.337272] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.337280] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.337572] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[32]
+[14871.338186] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[53]
+[14871.338342] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[74]
+[14871.338526] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[95]
+[14871.388456] msm_cvp: sess: Stop session: 0000000000000000 session_id = 25813321
+[14871.389152] msm_cvp: sess: Closed cvp instance: 0000000000000000 session_id = 0
+[14871.389160] synx: [sess: 51714] session destroyed cvp-kernel-client, uid: 51714
+[14871.441468] msm_cvp: sess: Opening cvp instance: 0000000000000000
+[14871.441838] msm_cvp:   fw: <CFW_E:HostDr:--------:-> VenusHostDriver_SetSysProperty(595): QC_IMAGE_VERSION_STRING=EVA.FIRMWARE.3.0-46
+[14871.443127] synx: [sess: 27394] session created cvp-kernel-client
+[14871.605860] CAM_INFO: CAM-ISP: __cam_isp_ctx_sof_in_epoch: 3167 First SOF in EPCR ctx:1 frame_id:1 next substate EPOCH
+[14871.659360] synx: [sess: 34049] invalid bind ops for 0
+[14871.662495] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[11]
+[14871.665395] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4945 Last request id to flush is 10, ctx_id:1
+[14871.665787] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4961 Stop HW complete. Reset HW next.
+[14871.666253] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14871.666284] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14871.666309] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.666319] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.666328] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.666355] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.666379] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.666390] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.666400] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.666790] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[32]
+[14871.666961] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[53]
+[14871.667307] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[74]
+[14871.667473] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[95]
+[14871.705073] msm_cvp: sess: Stop session: 0000000000000000 session_id = -740031414
+[14871.705690] msm_cvp: sess: Closed cvp instance: 0000000000000000 session_id = 0
+[14871.705698] synx: [sess: 27394] session destroyed cvp-kernel-client, uid: 27394
+[14871.752638] msm_cvp: sess: Opening cvp instance: 0000000000000000
+[14871.752979] msm_cvp:   fw: <CFW_E:HostDr:--------:-> VenusHostDriver_SetSysProperty(595): QC_IMAGE_VERSION_STRING=EVA.FIRMWARE.3.0-46
+[14871.754524] synx: [sess: 26114] session created cvp-kernel-client
+[14871.913232] CAM_INFO: CAM-ISP: __cam_isp_ctx_sof_in_epoch: 3167 First SOF in EPCR ctx:2 frame_id:1 next substate EPOCH
+[14871.967393] synx: [sess: 34049] invalid bind ops for 0
+[14871.970406] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[11]
+[14871.972284] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4945 Last request id to flush is 15, ctx_id:2
+[14871.972541] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4961 Stop HW complete. Reset HW next.
+[14871.973145] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14871.973171] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14871.973187] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.973196] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.973205] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.973212] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.973220] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.973228] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.973236] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14871.973655] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[32]
+[14871.973851] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[53]
+[14871.974103] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[74]
+[14871.974429] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[95]
+[14872.013091] msm_cvp: sess: Stop session: 0000000000000000 session_id = -1284210870
+[14872.013690] msm_cvp: sess: Closed cvp instance: 0000000000000000 session_id = 0
+[14872.013696] synx: [sess: 26114] session destroyed cvp-kernel-client, uid: 26114
+[14872.052513] msm_cvp: sess: Opening cvp instance: 0000000000000000
+[14872.053007] msm_cvp:   fw: <CFW_E:HostDr:--------:-> VenusHostDriver_SetSysProperty(595): QC_IMAGE_VERSION_STRING=EVA.FIRMWARE.3.0-46
+[14872.054690] synx: [sess: 47362] session created cvp-kernel-client
+[14872.216052] CAM_INFO: CAM-ISP: __cam_isp_ctx_sof_in_epoch: 3167 First SOF in EPCR ctx:3 frame_id:1 next substate EPOCH
+[14872.269461] synx: [sess: 34049] invalid bind ops for 0
+[14872.271825] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[11]
+[14872.275260] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4945 Last request id to flush is 20, ctx_id:3
+[14872.275506] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4961 Stop HW complete. Reset HW next.
+[14872.276220] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14872.276252] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14872.276269] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.276277] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.276285] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.276292] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.276301] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.276308] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.276317] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.276985] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[32]
+[14872.277539] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[53]
+[14872.277726] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[74]
+[14872.278194] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[95]
+[14872.319686] msm_cvp: sess: Stop session: 0000000000000000 session_id = 105251145
+[14872.320336] msm_cvp: sess: Closed cvp instance: 0000000000000000 session_id = 0
+[14872.320345] synx: [sess: 47362] session destroyed cvp-kernel-client, uid: 47362
+[14872.364832] msm_cvp: sess: Opening cvp instance: 0000000000000000
+[14872.365170] msm_cvp:   fw: <CFW_E:HostDr:--------:-> VenusHostDriver_SetSysProperty(595): QC_IMAGE_VERSION_STRING=EVA.FIRMWARE.3.0-46
+[14872.366457] synx: [sess: 21506] session created cvp-kernel-client
+[14872.529107] CAM_INFO: CAM-ISP: __cam_isp_ctx_sof_in_epoch: 3167 First SOF in EPCR ctx:4 frame_id:1 next substate EPOCH
+[14872.583484] synx: [sess: 34049] invalid bind ops for 0
+[14872.585994] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[11]
+[14872.588552] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4945 Last request id to flush is 25, ctx_id:4
+[14872.588831] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4961 Stop HW complete. Reset HW next.
+[14872.589178] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14872.589209] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14872.589243] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.589252] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.589261] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.589271] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.589280] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.589289] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.589297] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.589998] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[32]
+[14872.590464] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[53]
+[14872.590657] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[74]
+[14872.590920] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[95]
+[14872.632417] msm_cvp: sess: Stop session: 0000000000000000 session_id = -995325304
+[14872.633143] msm_cvp: sess: Closed cvp instance: 0000000000000000 session_id = 0
+[14872.633153] synx: [sess: 21506] session destroyed cvp-kernel-client, uid: 21506
+[14872.672808] msm_cvp: sess: Opening cvp instance: 0000000000000000
+[14872.673126] msm_cvp:   fw: <CFW_E:HostDr:--------:-> VenusHostDriver_SetSysProperty(595): QC_IMAGE_VERSION_STRING=EVA.FIRMWARE.3.0-46
+[14872.674624] synx: [sess: 44546] session created cvp-kernel-client
+[14872.837447] CAM_INFO: CAM-ISP: __cam_isp_ctx_sof_in_epoch: 3167 First SOF in EPCR ctx:5 frame_id:1 next substate EPOCH
+[14872.892398] synx: [sess: 34049] invalid bind ops for 0
+[14872.898569] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[11]
+[14872.905856] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4945 Last request id to flush is 30, ctx_id:5
+[14872.906158] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4961 Stop HW complete. Reset HW next.
+[14872.907999] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14872.908080] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14872.908111] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.908164] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.908186] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.908208] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.908229] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.908249] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.908269] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14872.909076] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[32]
+[14872.909554] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[53]
+[14872.909931] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[74]
+[14872.911003] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[95]
+[14872.962390] msm_cvp: sess: Stop session: 0000000000000000 session_id = -416743926
+[14872.963198] msm_cvp: sess: Closed cvp instance: 0000000000000000 session_id = 0
+[14872.963203] synx: [sess: 44546] session destroyed cvp-kernel-client, uid: 44546
+[14873.021307] msm_cvp: sess: Opening cvp instance: 0000000000000000
+[14873.021755] msm_cvp:   fw: <CFW_E:HostDr:--------:-> VenusHostDriver_SetSysProperty(595): QC_IMAGE_VERSION_STRING=EVA.FIRMWARE.3.0-46
+[14873.023375] synx: [sess: 55298] session created cvp-kernel-client
+[14873.186974] CAM_INFO: CAM-ISP: __cam_isp_ctx_sof_in_epoch: 3167 First SOF in EPCR ctx:6 frame_id:1 next substate EPOCH
+[14873.243307] synx: [sess: 34049] invalid bind ops for 0
+[14873.249812] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[11]
+[14873.256351] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4945 Last request id to flush is 35, ctx_id:6
+[14873.256651] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4961 Stop HW complete. Reset HW next.
+[14873.257631] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14873.257707] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14873.257760] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.257792] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.257814] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.257834] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.257869] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.257890] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.257925] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.259817] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[32]
+[14873.260389] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[53]
+[14873.261298] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[74]
+[14873.262021] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[95]
+[14873.328692] msm_cvp: sess: Stop session: 0000000000000000 session_id = 1716051337
+[14873.329575] msm_cvp: sess: Closed cvp instance: 0000000000000000 session_id = 0
+[14873.329598] synx: [sess: 55298] session destroyed cvp-kernel-client, uid: 55298
+[14873.387727] msm_cvp: sess: Opening cvp instance: 0000000000000000
+[14873.388341] msm_cvp:   fw: <CFW_E:HostDr:--------:-> VenusHostDriver_SetSysProperty(595): QC_IMAGE_VERSION_STRING=EVA.FIRMWARE.3.0-46
+[14873.392423] synx: [sess: 63746] session created cvp-kernel-client
+[14873.562696] CAM_INFO: CAM-ISP: __cam_isp_ctx_sof_in_epoch: 3167 First SOF in EPCR ctx:7 frame_id:1 next substate EPOCH
+[14873.615833] synx: [sess: 34049] invalid bind ops for 0
+[14873.619970] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[11]
+[14873.623730] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4945 Last request id to flush is 40, ctx_id:7
+[14873.624157] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4961 Stop HW complete. Reset HW next.
+[14873.625227] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14873.625288] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14873.625319] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.625340] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.625378] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.625396] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.625413] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.625429] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.625446] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.625769] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[32]
+[14873.626352] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[53]
+[14873.627064] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[74]
+[14873.627273] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[95]
+[14873.685204] msm_cvp: sess: Stop session: 0000000000000000 session_id = 1102477065
+[14873.685957] msm_cvp: sess: Closed cvp instance: 0000000000000000 session_id = 0
+[14873.685977] synx: [sess: 63746] session destroyed cvp-kernel-client, uid: 63746
+[14873.735974] msm_cvp: sess: Opening cvp instance: 0000000000000000
+[14873.736337] msm_cvp:   fw: <CFW_E:HostDr:--------:-> VenusHostDriver_SetSysProperty(595): QC_IMAGE_VERSION_STRING=EVA.FIRMWARE.3.0-46
+[14873.737755] synx: [sess: 10498] session created cvp-kernel-client
+[14873.903942] CAM_INFO: CAM-ISP: __cam_isp_ctx_sof_in_epoch: 3167 First SOF in EPCR ctx:0 frame_id:1 next substate EPOCH
+[14873.958579] synx: [sess: 34049] invalid bind ops for 0
+[14873.964074] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[11]
+[14873.969307] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4945 Last request id to flush is 45, ctx_id:0
+[14873.969664] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4961 Stop HW complete. Reset HW next.
+[14873.970678] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14873.970740] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14873.970774] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.970794] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.970832] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.970850] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.970868] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.970886] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.970904] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14873.971524] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[32]
+[14873.971868] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[53]
+[14873.973453] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[74]
+[14873.974067] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[95]
+[14874.047498] msm_cvp: sess: Stop session: 0000000000000000 session_id = 341516873
+[14874.048359] msm_cvp: sess: Closed cvp instance: 0000000000000000 session_id = 0
+[14874.048382] synx: [sess: 10498] session destroyed cvp-kernel-client, uid: 10498
+[14874.101307] msm_cvp: sess: Opening cvp instance: 0000000000000000
+[14874.101664] msm_cvp:   fw: <CFW_E:HostDr:--------:-> VenusHostDriver_SetSysProperty(595): QC_IMAGE_VERSION_STRING=EVA.FIRMWARE.3.0-46
+[14874.102881] synx: [sess: 18434] session created cvp-kernel-client
+[14874.241845] CAM_INFO: CAM-ISP: __cam_isp_ctx_sof_in_epoch: 3167 First SOF in EPCR ctx:1 frame_id:1 next substate EPOCH
+[14874.297117] synx: [sess: 34049] invalid bind ops for 0
+[14874.303967] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[11]
+[14874.310532] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4945 Last request id to flush is 50, ctx_id:1
+[14874.310913] CAM_INFO: CAM-ISP: __cam_isp_ctx_flush_req_in_top_state: 4961 Stop HW complete. Reset HW next.
+[14874.311824] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14874.311897] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[86]
+[14874.311944] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14874.311986] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14874.312037] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14874.312086] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14874.312108] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14874.312161] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14874.312180] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_IFE0_cam0_Por[87]
+[14874.313212] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[32]
+[14874.314091] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[53]
+[14874.314372] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[74]
+[14874.315036] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRaw_EVA0_cam0_Por[95]
+[14874.375559] msm_cvp: sess: Stop session: 0000000000000000 session_id = 2123981705
+[14874.376403] msm_cvp: sess: Closed cvp instance: 0000000000000000 session_id = 0
+[14874.376425] synx: [sess: 18434] session destroyed cvp-kernel-client, uid: 18434
+[14874.421324] msm_cvp: sess: Opening cvp instance: 0000000000000000
+[14874.421675] msm_cvp:   fw: <CFW_E:HostDr:--------:-> VenusHostDriver_SetSysProperty(595): QC_IMAGE_VERSION_STRING=EVA.FIRMWARE.3.0-46
+[14874.423538] synx: [sess: 23810] session created cvp-kernel-client
+[14874.527195] CAM_INFO: CAM-ISP: __cam_isp_ctx_sof_in_epoch: 3167 First SOF in EPCR ctx:2 frame_id:1 next substate EPOCH
+[14874.582084] synx: [sess: 34049] invalid bind ops for 0
+[14875.605278] msm_cvp: sess: Closed cvp instance: 0000000000000000 session_id = 0
+[14875.605297] synx: [sess: 23810] session destroyed cvp-kernel-client, uid: 23810
+[14875.605328] synx: [sess: 34049] session destroyed umd-client-1289, uid: 34049
+[14875.610857] CAM_ERR: CAM-SYNC: cam_sync_signal: 215 Error: accessing an uninitialized sync obj = [64]
+[14875.610861] CAM_ERR: CAM-SYNC: cam_sync_signal: 215 Error: accessing an uninitialized sync obj = [65]
+[14875.610864] CAM_ERR: CAM-SYNC: cam_sync_signal: 215 Error: accessing an uninitialized sync obj = [65]
+[14875.610866] CAM_ERR: CAM-SYNC: cam_sync_signal: 215 Error: accessing an uninitialized sync obj = [65]
+[14875.610869] CAM_ERR: CAM-SYNC: cam_sync_signal: 215 Error: accessing an uninitialized sync obj = [66]
+[14875.610871] CAM_ERR: CAM-SYNC: cam_sync_signal: 215 Error: accessing an uninitialized sync obj = [66]
+[14875.610874] CAM_ERR: CAM-SYNC: cam_sync_signal: 215 Error: accessing an uninitialized sync obj = [66]
+[14875.610877] CAM_ERR: CAM-SYNC: cam_sync_signal: 215 Error: accessing an uninitialized sync obj = [66]
+[14875.610879] CAM_ERR: CAM-SYNC: cam_sync_signal: 215 Error: accessing an uninitialized sync obj = [66]
+[14875.610882] CAM_ERR: CAM-SYNC: cam_sync_signal: 215 Error: accessing an uninitialized sync obj = [66]
+[14875.610884] CAM_ERR: CAM-SYNC: cam_sync_signal: 215 Error: accessing an uninitialized sync obj = [66]
+[14875.610887] CAM_ERR: CAM-SYNC: cam_sync_signal: 215 Error: accessing an uninitialized sync obj = [66]
+[14875.610889] CAM_ERR: CAM-SYNC: cam_sync_signal: 215 Error: accessing an uninitialized sync obj = [67]
+[14875.610892] CAM_ERR: CAM-SYNC: cam_sync_signal: 215 Error: accessing an uninitialized sync obj = [68]
+[14875.610894] CAM_ERR: CAM-SYNC: cam_sync_signal: 215 Error: accessing an uninitialized sync obj = [69]
+[14875.610897] CAM_ERR: CAM-ISP: __cam_isp_ctx_release_dev_in_top_state: 5841 releasing hw
+[14875.651086] init: Service 'vendor.camera-provider-2-7' (pid 1289) received signal 6 from uid 1047 pid 1289
+[14875.651127] init: Sending signal 9 to service 'vendor.camera-provider-2-7' (pid 1289) process group...
+[14875.653594] init: starting service 'vendor.camera-provider-2-7'...
+[14875.674997] init: ... started service 'vendor.camera-provider-2-7' has pid 30008
+[14875.681991] KernelSU: susfs: mark no sucompat checks for pid: '30008', exec: '/vendor/bin/hw/vendor.qti.camera.provider@2.7-service_64'
+[14875.685853] type=1400 audit(1794838826.945:18447): avc:  denied  { read } for  comm="vendor.qti.came" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=552 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[14875.704138] type=1400 audit(1794838826.961:18448): avc:  denied  { open } for  comm=".android.camera" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=455 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.android.camera
+[14875.704464] type=1400 audit(1794838826.965:18449): avc:  denied  { open } for  comm=".android.camera" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=455 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.android.camera
+[14875.872882] init: Service 'vendor.camera-provider-2-7' (pid 30008) received signal 6 from uid 1047 pid 30008
+[14875.872899] init: Sending signal 9 to service 'vendor.camera-provider-2-7' (pid 30008) process group...
+[14878.691409] msm_cvp:  pwr: cvp (eva) power collapsed
+[14880.673300] init: starting service 'vendor.camera-provider-2-7'...
+[14880.680264] KernelSU: susfs: mark no sucompat checks for pid: '30159', exec: '/vendor/bin/hw/vendor.qti.camera.provider@2.7-service_64'
+[14880.680717] init: ... started service 'vendor.camera-provider-2-7' has pid 30159
+[14880.687718] type=1400 audit(1794838831.945:18489): avc:  denied  { read } for  comm="vendor.qti.came" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=552 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[14880.821355] type=1400 audit(1794838832.077:18490): avc:  denied  { search } for  comm="vendor.qti.came" name="tmp" dev="dm-53" ino=106 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:shell_data_file:s0 tclass=dir permissive=0
+[14880.821776] type=1400 audit(1794838832.081:18491): avc:  denied  { search } for  comm="vendor.qti.came" name="data" dev="dm-53" ino=6491 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:system_data_file:s0:c512,c768 tclass=dir permissive=0
+[14880.851668] CAM_INFO: CAM-MEM: cam_mem_mgr_get_dma_heaps: 559 Heaps : system=0000000000000000, system_uncached=0000000000000000, camera=0000000000000000, camera-uncached=0000000000000000, secure_display=0000000000000000
+[14880.858345] ueventd: firmware: loading 'CAMERA_ICP.mdt' for '/devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.mdt'
+[14880.858626] ueventd: found /vendor/firmware/CAMERA_ICP.mdt for /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.mdt
+[14880.861060] ueventd: loading /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.mdt took 2ms
+[14880.883428] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b01 failed with error -2
+[14880.883445] cam-lx7 ac01000.qcom,lx7: Falling back to sysfs fallback for: CAMERA_ICP.b01
+[14880.887322] ueventd: firmware: loading 'CAMERA_ICP.b01' for '/devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b01'
+[14880.887599] ueventd: found /vendor/firmware/CAMERA_ICP.b01 for /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b01
+[14880.887741] ueventd: loading /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b01 took 0ms
+[14880.888036] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b02 failed with error -2
+[14880.888051] cam-lx7 ac01000.qcom,lx7: Falling back to sysfs fallback for: CAMERA_ICP.b02
+[14880.890947] ueventd: firmware: loading 'CAMERA_ICP.b02' for '/devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b02'
+[14880.891158] ueventd: found /vendor/firmware/CAMERA_ICP.b02 for /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b02
+[14880.896773] ueventd: loading /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b02 took 5ms
+[14880.896989] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b03 failed with error -2
+[14880.896999] cam-lx7 ac01000.qcom,lx7: Falling back to sysfs fallback for: CAMERA_ICP.b03
+[14880.900324] ueventd: firmware: loading 'CAMERA_ICP.b03' for '/devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b03'
+[14880.900565] ueventd: found /vendor/firmware/CAMERA_ICP.b03 for /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b03
+[14880.900676] ueventd: loading /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b03 took 0ms
+[14880.900956] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b04 failed with error -2
+[14880.900964] cam-lx7 ac01000.qcom,lx7: Falling back to sysfs fallback for: CAMERA_ICP.b04
+[14880.903788] ueventd: firmware: loading 'CAMERA_ICP.b04' for '/devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b04'
+[14880.903997] ueventd: found /vendor/firmware/CAMERA_ICP.b04 for /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b04
+[14880.904097] ueventd: loading /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b04 took 0ms
+[14880.904460] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b05 failed with error -2
+[14880.904470] cam-lx7 ac01000.qcom,lx7: Falling back to sysfs fallback for: CAMERA_ICP.b05
+[14880.906703] ueventd: firmware: loading 'CAMERA_ICP.b05' for '/devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b05'
+[14880.906873] ueventd: found /vendor/firmware/CAMERA_ICP.b05 for /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b05
+[14880.906950] ueventd: loading /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b05 took 0ms
+[14880.907456] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b06 failed with error -2
+[14880.907466] cam-lx7 ac01000.qcom,lx7: Falling back to sysfs fallback for: CAMERA_ICP.b06
+[14880.909924] ueventd: firmware: loading 'CAMERA_ICP.b06' for '/devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b06'
+[14880.910108] ueventd: found /vendor/firmware/CAMERA_ICP.b06 for /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b06
+[14880.910195] ueventd: loading /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b06 took 0ms
+[14880.910315] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b07 failed with error -2
+[14880.910323] cam-lx7 ac01000.qcom,lx7: Falling back to sysfs fallback for: CAMERA_ICP.b07
+[14880.912382] ueventd: firmware: loading 'CAMERA_ICP.b07' for '/devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b07'
+[14880.912538] ueventd: found /vendor/firmware/CAMERA_ICP.b07 for /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b07
+[14880.912640] ueventd: loading /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b07 took 0ms
+[14880.913122] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b08 failed with error -2
+[14880.913131] cam-lx7 ac01000.qcom,lx7: Falling back to sysfs fallback for: CAMERA_ICP.b08
+[14880.915128] ueventd: firmware: loading 'CAMERA_ICP.b08' for '/devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b08'
+[14880.915296] ueventd: found /vendor/firmware/CAMERA_ICP.b08 for /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b08
+[14880.921417] ueventd: loading /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b08 took 6ms
+[14880.925645] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b09 failed with error -2
+[14880.925654] cam-lx7 ac01000.qcom,lx7: Falling back to sysfs fallback for: CAMERA_ICP.b09
+[14880.929470] ueventd: firmware: loading 'CAMERA_ICP.b09' for '/devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b09'
+[14880.929659] ueventd: found /vendor/firmware/CAMERA_ICP.b09 for /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b09
+[14880.930829] ueventd: loading /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b09 took 1ms
+[14880.931524] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b17 failed with error -2
+[14880.931536] cam-lx7 ac01000.qcom,lx7: Falling back to sysfs fallback for: CAMERA_ICP.b17
+[14880.934386] ueventd: firmware: loading 'CAMERA_ICP.b17' for '/devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b17'
+[14880.934614] ueventd: found /vendor/firmware/CAMERA_ICP.b17 for /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b17
+[14880.935064] ueventd: loading /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b17 took 0ms
+[14880.935821] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b18 failed with error -2
+[14880.935833] cam-lx7 ac01000.qcom,lx7: Falling back to sysfs fallback for: CAMERA_ICP.b18
+[14880.939031] ueventd: firmware: loading 'CAMERA_ICP.b18' for '/devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b18'
+[14880.939291] ueventd: found /vendor/firmware/CAMERA_ICP.b18 for /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b18
+[14880.939791] ueventd: loading /devices/platform/soc/ac01000.qcom,lx7/firmware/CAMERA_ICP.b18 took 0ms
+[14881.368973] type=1400 audit(1794838832.625:18492): avc:  denied  { read } for  comm="RxCachedThreadS" name="libmialgoengine.so" dev="dm-10" ino=47402727 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.android.camera
+[14881.386890] init: service 'vendor.camera-provider-2-7' requested start, but it is already running (flags: 4)
+[14881.754647] type=1400 audit(1794838833.013:18498): avc:  denied  { open } for  comm=".android.camera" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=455 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.android.camera
+[14881.755103] type=1400 audit(1794838833.013:18499): avc:  denied  { open } for  comm=".android.camera" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=455 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.android.camera
+[14881.759844] type=1400 audit(1794838833.017:18500): avc:  denied  { open } for  comm=".android.camera" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=455 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.android.camera
+[14881.760661] type=1400 audit(1794838833.017:18501): avc:  denied  { open } for  comm=".android.camera" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=455 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.android.camera
+[14882.396814] init: service 'vendor.camera-provider-2-7' requested start, but it is already running (flags: 4)
+[14883.617191] type=1400 audit(1794838834.877:18518): avc:  denied  { open } for  comm=".android.camera" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=455 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.android.camera
+[14883.617498] type=1400 audit(1794838834.877:18519): avc:  denied  { open } for  comm=".android.camera" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=455 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.android.camera
+[14885.809286] type=1400 audit(1794838837.069:18555): avc:  denied  { read } for  comm="vendor.qti.came" name="u:object_r:system_prop:s0" dev="tmpfs" ino=369 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:system_prop:s0 tclass=file permissive=0
+[14885.809898] type=1400 audit(1794838837.069:18556): avc:  denied  { read } for  comm="vendor.qti.came" name="u:object_r:system_prop:s0" dev="tmpfs" ino=369 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:system_prop:s0 tclass=file permissive=0
+[14885.810056] type=1400 audit(1794838837.069:18557): avc:  denied  { read } for  comm="vendor.qti.came" name="u:object_r:system_prop:s0" dev="tmpfs" ino=369 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:system_prop:s0 tclass=file permissive=0
+[14885.810221] type=1400 audit(1794838837.069:18558): avc:  denied  { read } for  comm="vendor.qti.came" name="u:object_r:system_prop:s0" dev="tmpfs" ino=369 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:system_prop:s0 tclass=file permissive=0
+[14885.810398] type=1400 audit(1794838837.069:18559): avc:  denied  { read } for  comm="vendor.qti.came" name="u:object_r:system_prop:s0" dev="tmpfs" ino=369 scontext=u:r:hal_camera_default:s0 tcontext=u:object_r:system_prop:s0 tclass=file permissive=0
+[14887.639963] type=1400 audit(1794838838.897:18563): avc:  denied  { read } for  comm="RxCachedThreadS" name="libmialgoengine.so" dev="dm-10" ino=47402727 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0 app=com.android.camera
+[14947.558356] init: processing action (persist.sys.camera.cameraservice.uid_idle=1) from (/system/etc/init/cameraserver.rc:2)
+[14947.565409] init: Command 'exec_background /system/bin/micompactmemory ${persist.vendor.camera.provider.pid} anon' action=persist.sys.camera.cameraservice.uid_idle=1 (/system/etc/init/cameraserver.rc:3) took 6ms and failed: Could not start exec background service: Cannot find '/system/bin/micompactmemory': No such file or directory

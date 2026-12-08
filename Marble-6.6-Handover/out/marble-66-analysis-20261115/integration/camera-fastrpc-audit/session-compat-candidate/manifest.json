@@ -1,0 +1,34 @@
+{
+  "status": "offline_candidate_not_integrated_not_device_accepted",
+  "image_or_device_writes": false,
+  "scope": "CDSP cmd2 already-open unsigned/signed mode conflict only",
+  "input": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\integration\\camera-fastrpc-audit\\prepared-rpc\\libcdsprpc.so",
+  "input_sha256": "b76a26cd356204bf76b27d6e8deeed9803c1d4498828e0922950282085e8717d",
+  "output_sha256": "b043faa34779c3c82264e3415a66b96db5ce55024d270ad80dc8bd55ac4107f7",
+  "size": 497592,
+  "patches": [
+    {
+      "virtual_address": "0x45f94",
+      "file_offset": "0x45f94",
+      "old": "a4008052",
+      "new": "c4018052",
+      "purpose": "conflict diagnostic argument"
+    },
+    {
+      "virtual_address": "0x45fa0",
+      "file_offset": "0x45fa0",
+      "old": "b5008052",
+      "new": "d5018052",
+      "purpose": "conflict return value"
+    }
+  ],
+  "changed_byte_offsets": [
+    "0x45f94",
+    "0x45f95",
+    "0x45fa0",
+    "0x45fa1"
+  ],
+  "unmodified": "all guard branches, comparisons, state stores, other errors, code layout, program/section headers, exports, dynamic tags, dependencies, RELRO, unwind metadata",
+  "source_contract": "stock-libcdsprpc.so unsigned helper 0x39c3c conflict returns14; caller V68/V69 allow14; donor helper 0x45de8 conflict returns5",
+  "risk": "Error semantics return to stock only; this does not create an unsigned PD or prove SNPE compatibility with an existing signed session. Full camera recovery unverified."
+}

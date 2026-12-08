@@ -1,0 +1,36 @@
+{
+  "standby": {
+    "byte_changes": 2,
+    "idempotent": true,
+    "invalid_cases_rejected": 3
+  },
+  "cwb": {
+    "no_output_clone_accepted": true,
+    "no_output_standalone_rejected": true,
+    "valid_output_checks_retained": true,
+    "no_output_clone_route_disabled": true,
+    "no_output_clone_continues_to_completion_handling": true,
+    "hardware_tested": false
+  },
+  "sixzone": {
+    "tested_combinations": 24,
+    "legacy_size": 3104,
+    "current_size": 4648
+  },
+  "module": {
+    "baseline_sha256": "eb194a23816fe08ed74a62b9763260aac6085889d07b15daabe6b605bdccbf40",
+    "candidate_sha256": "8085a4fae6632a35f60fe1cb1c751662782792c64e7a95fcb61b0fe87ca618e9",
+    "imports_verified": 723,
+    "strong_imports_verified": 722,
+    "kcfi_functions": 2619,
+    "verified_against": [
+      "rootless-cold01",
+      "nova-cold01"
+    ],
+    "packaged_kernels_containing_signer": {
+      "rootless": "7067a98c2517bc72144bebf683aed4b6d4c60a64305844601423d7fac3e13d1a",
+      "nova": "301600a1d4c86fa626928ac1e8c260232f9e2a8cea50f99c6bf65cd516f92e89"
+    },
+    "signer_verified": true
+  }
+}

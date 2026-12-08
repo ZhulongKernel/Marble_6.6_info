@@ -1,0 +1,107 @@
+{
+  "status": "BLOCKED_UNCLAIMED_SECURE_REMOTE_REFS_DO_NOT_INTEGRATE",
+  "candidate_source_sha256": "e1e8d0d94a1cb48d165e4f83f483f9a52e393dc66e452558abfe771d02890fd3",
+  "inputs": {
+    "source/smcinvoke/compat/smcinvoke.c": {
+      "sha256": "e1e8d0d94a1cb48d165e4f83f483f9a52e393dc66e452558abfe771d02890fd3",
+      "bytes": 98042
+    },
+    "smcinvoke_legacy_abi.h": {
+      "sha256": "d131e0ca851ab7aced2baf4eb6d236b11ef5c0aad7699a097053ca6af64f5744",
+      "bytes": 5892
+    },
+    "smcinvoke_legacy_resources.h": {
+      "sha256": "a92e0025b96e106ebed12b447fd8361cc3c49fa74d15cf019e7e391585de96f0",
+      "bytes": 663
+    },
+    "smcinvoke_legacy_publish.h": {
+      "sha256": "a639ab6f8b12b0a3e8bed84573f79aee976c77eaa90b32f75d518550fe362c54",
+      "bytes": 1001
+    },
+    "legacy-smcinvoke.patch": {
+      "sha256": "d2de7f60f8a4b61417a01efec4694ed8e578543a78b0743f6e9007dc3c4af98a",
+      "bytes": 23472
+    }
+  },
+  "review_scope": [
+    "legacy/native header and 16/24-byte argument conversion",
+    "user pointer arithmetic/table/payload bounds",
+    "pending fd reservation and installation lifetime",
+    "callback publication order and shared-lock re-entry",
+    "copy/allocation failure rollback",
+    "existing context/op/credential/native UAPI guards"
+  ],
+  "active_findings": [
+    {
+      "id": "SMCI-REMOTE-OWNERSHIP-001",
+      "priority": "blocking resource-lifetime review issue",
+      "source_functions": {
+        "get_fd_for_obj_pending": 1372,
+        "marshal_out_invoke_req": 1861,
+        "process_invoke_req": 2827,
+        "release_tzhandles": 1019
+      },
+      "trigger": "Secure invoke succeeds and returns remote OO; a BO user-copy fault occurs before OO conversion, or allocation/FD reservation fails during OO conversion.",
+      "observed_source_behavior": "Only successfully created file/CB-ref records enter pending. Failure rollback fputs those records but neither the current unconverted remote handle nor the remaining remote OO handles have an owner/release record. tz_acked has already transferred responsibility and clears the separate input-local release list. release_tzhandles handles only local CB/MEM handles.",
+      "impact": "Unclaimed secure remote references can remain after an ioctl failure. The current local FD/allocation counters do not establish secure reference balance. Exact secure-world runtime resource exhaustion was not executed.",
+      "required_resolution": [
+        "Document fixed transport OI/OO transfer ownership; audit callback OI as well as invoke OO.",
+        "Track each ownership slot, including duplicate numeric handles representing distinct references, before any copy/allocation failure can skip it.",
+        "Do not double-release handles already owned by pending files; run potentially reentrant secure cleanup outside the global mutex.",
+        "Retain ownership on release OOM/EBUSY/failure and exercise retry/worker lifetime, rather than dropping the record.",
+        "Add ledger failures at BO-before-OO, first/middle/last object allocation and final-header copy; verify all ownership domains, not only host FD counters."
+      ],
+      "validation": "Static source path confirmed; author independently acknowledged. No secure-world device execution."
+    }
+  ],
+  "closed_findings": [
+    {
+      "id": "SMCI-CALLBACK-PUBLISH-RACE",
+      "closed_in_sha256": "e1e8d0d94a1cb48d165e4f83f483f9a52e393dc66e452558abfe771d02890fd3",
+      "basis": "New exact publication helper serializes hash registration, final-header copy and fd_install with find_cbtxn same mutex; rollback releases after unlock. Independent ASan/UBSan helper tests reproduced old-order loss and passed current pthread re-entry/fault cases.",
+      "limit": "Modeled kernel hash/refcount/file/copy boundaries, not a running kernel concurrency proof."
+    }
+  ],
+  "supported_checks": [
+    "Legacy fixed 24/48/4-byte headers and 16-byte args validated against saved shipped-MINK probe; native 24-byte args remain distinct.",
+    "Callback address+length and argument-table preflight rejects wrap/short tables; legacy outputs zero reserved bytes and reject lossy cb-server/txn conversions.",
+    "Reserved FDs remain unpublished until all legacy copies succeed; no close-by-number after publication and borrowed MEM-region FDs are not put on pending rollback.",
+    "Publisher holds server transaction reference and drops global mutex before fput/CB rollback wake path.",
+    "Context type, rootenv op restrictions, caller credential/context/FD validation and secure-world command transport remain in owning paths; no SELinux/permissive edits."
+  ],
+  "limits": [
+    "Native ACK size8 versus existing size4 handler issue remains intentionally unfixed.",
+    "Some native error-return normalization and extra native callback bounds checks occur; do not claim every failure return byte-identical to baseline.",
+    "Existing native release paths can themselves fail under allocation/TEE failure; passing host counters is not an absolute secure-lifetime guarantee.",
+    "No signed final module, main-kernel integration, phone operation or NFC copy acceptance performed by this reviewer."
+  ],
+  "independent_helper_replay": {
+    "status": "PASS_EXISTING_HELPER_TESTS_DO_NOT_COVER_UNCLAIMED_SECURE_REFS",
+    "author_input_sha256": {
+      "smcinvoke_legacy_abi.h": "d131e0ca851ab7aced2baf4eb6d236b11ef5c0aad7699a097053ca6af64f5744",
+      "smcinvoke_legacy_resources.h": "a92e0025b96e106ebed12b447fd8361cc3c49fa74d15cf019e7e391585de96f0",
+      "smcinvoke_legacy_publish.h": "a639ab6f8b12b0a3e8bed84573f79aee976c77eaa90b32f75d518550fe362c54",
+      "test_legacy_abi.c": "a266bdb11bbd69cce723bc648db78bad4c25e98ad9757d6831eb2d4d807f6c5f",
+      "test_publication.c": "c4bff5ce417af6502ddf4d904808459348985ea16d083310ba799239722da5a3",
+      "test_marshal_generated.c": "29c4ff880d88aa4e57bca3765c17da3f8c370722052e2791b690a797f8f0ca79"
+    },
+    "candidate_source_sha256": "e1e8d0d94a1cb48d165e4f83f483f9a52e393dc66e452558abfe771d02890fd3",
+    "tests": {
+      "test_legacy_abi": {
+        "exit_code": 0,
+        "output": "LEGACY_AND_NATIVE_LAYOUT_ROUNDTRIP_CANARIES_FAULTS_BOUNDS_OVERFLOW_10000_CASES_PASS\nCALLBACK_FULL_EXTENT_AND_TABLE_PREFLIGHT_AND_17_PARTIAL_RESOURCE_ROLLBACKS_PASS\n"
+      },
+      "test_publication": {
+        "exit_code": 0,
+        "output": "NEGATIVE_COPY_HEADER_BEFORE_HASH_LOSES_CONCURRENT_RESPONSE_REPRODUCED\nEXACT_PUBLICATION_HELPER_200_REAL_PTHREAD_REENTRY_AND_COPY_FAULT_ROLLBACKS_PASS\n"
+      },
+      "test_marshal_generated": {
+        "exit_code": 0,
+        "output": "EXACT_CALLBACK_AND_INVOKE_MARSHALLERS_LEGACY_FAULT_ROLLBACK_BORROWED_FD_NATIVE_SUCCESS_CANARIES_PASS\n"
+      }
+    },
+    "limit": "Exact helper/function fixtures and model boundaries; no secure-world execution; passed tests do not resolve missing unclaimed remote OO/OI reference ownership."
+  },
+  "reviewer_wrote_author_source": false,
+  "integrate_into_primary_candidate": false
+}

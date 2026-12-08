@@ -1,0 +1,13 @@
+configured
+/dev/block/dm-0 /odm erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/dm-1 /mnt/product erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/dm-2 /mnt/system erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/dm-3 /mnt/system_ext erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/dm-4 /vendor erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/dm-5 /vendor_dlkm erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/dm-6 /mnt/mi_ext erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/loop0 /apex/com.android.vndk.v32 ext4 ro,seclabel,relatime 0 0
+/dev/block/loop1 /apex/com.android.runtime ext4 ro,seclabel,relatime,norecovery 0 0
+lrw-r--r-- 1 system system      23 1970-01-01 00:00 /apex/com.android.runtime/lib64/libc++.so -> /system/lib64/libc++.so
+-rw-r--r-- 1 root   root   1103760 2009-01-01 00:00 /mnt/system/system/lib64/libc++.so
+-rw-r--r-- 1 root   root    720728 1970-01-01 00:00 /system/lib64/libc++.so

@@ -1,0 +1,15 @@
+--- a/crates/skyward-pack/src/main.rs
++++ b/crates/skyward-pack/src/main.rs
+@@ -238,6 +238,12 @@
+     const INIT: &str = "system/etc/init/hw/init.rc";
+     rd.mkdir("apex/com.android.runtime")?;
+     rd.link("system/bin/bootstrap/linker64", "/apex/com.android.runtime/bin/linker64")?;
++    // Fastbootd starts before vendor is mounted. Keep the stock read-only
++    // firmware entry with the recovery so this path can resolve the active slot.
++    const FSTAB: &str = "system/etc/recovery.fstab";
++    let mut fstab = rd.find(FSTAB).context("stock Marble Recovery has no fstab")?.data.clone();
++    fstab.extend_from_slice(b"\n/dev/block/bootdevice/by-name/modem /vendor/firmware_mnt vfat ro,shortname=lower,uid=1000,gid=1000,dmask=227,fmask=337,context=u:object_r:firmware_file:s0 wait,slotselect\n");
++    rd.replace(FSTAB, fstab)?;
+     let entry = rd.find(INIT).context("stock Recovery has no init.rc")?;
+     let init = std::str::from_utf8(&entry.data).context("read stock Recovery init.rc")?;
+     anyhow::ensure!(

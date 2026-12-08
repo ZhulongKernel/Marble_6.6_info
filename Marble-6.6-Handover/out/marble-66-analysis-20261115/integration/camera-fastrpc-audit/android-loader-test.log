@@ -1,0 +1,9 @@
+libadsprpc.so RTLD_NOW PASS
+libcdsprpc.so RTLD_NOW PASS
+libsdsprpc.so RTLD_NOW PASS
+private bridge preserves actual Android ioctl failure/errno under QEMU PASS
+creating local Parcel
+created local Parcel
+writing local NativeHandle
+reading local NativeHandle
+stock CommonV2 NativeHandle Parcel empty-fds+3-ints roundtrip PASS (nonempty fd needs Binder driver)

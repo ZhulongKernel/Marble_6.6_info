@@ -1,0 +1,152 @@
+green
+locked
+enforcing
+20e766e9a93386f1ea520bdb08cc70571c011733e2efa3c9e56b482eb685aac1
+Slot 0:
+Metadata version: 10.2
+Metadata size: 1552 bytes
+Metadata max size: 65536 bytes
+Metadata slot count: 3
+Header flags: virtual_ab_device
+Partition table:
+------------------------
+  Name: odm_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 79831 linear super 2048
+------------------------
+  Name: odm_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly
+  Extents:
+------------------------
+  Name: product_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 9169439 linear super 81920
+------------------------
+  Name: product_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly
+  Extents:
+------------------------
+  Name: system_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 1484639 linear super 9252864
+------------------------
+  Name: system_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly
+  Extents:
+------------------------
+  Name: system_ext_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 1506447 linear super 10737664
+------------------------
+  Name: system_ext_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly
+  Extents:
+------------------------
+  Name: vendor_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 3154727 linear super 12244992
+    3154728 .. 3154767 linear super 81880
+    3154768 .. 3155103 linear super 9251360
+------------------------
+  Name: vendor_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly
+  Extents:
+------------------------
+  Name: vendor_dlkm_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 57743 linear super 15460352
+    57744 .. 62095 linear super 15456000
+    62096 .. 63743 linear super 15518096
+    63744 .. 605351 linear super 15903648
+    605352 .. 606519 linear super 9251696
+    606520 .. 606679 linear super 10737504
+    606680 .. 607399 linear super 12244112
+------------------------
+  Name: vendor_dlkm_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly
+  Extents:
+------------------------
+  Name: mi_ext_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 383903 linear super 15519744
+------------------------
+  Name: mi_ext_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly
+  Extents:
+------------------------
+Super partition layout:
+------------------------
+super: 2048 .. 81880: odm_a (79832 sectors)
+super: 81880 .. 81920: vendor_a (40 sectors)
+super: 81920 .. 9251360: product_a (9169440 sectors)
+super: 9251360 .. 9251696: vendor_a (336 sectors)
+super: 9251696 .. 9252864: vendor_dlkm_a (1168 sectors)
+super: 9252864 .. 10737504: system_a (1484640 sectors)
+super: 10737504 .. 10737664: vendor_dlkm_a (160 sectors)
+super: 10737664 .. 12244112: system_ext_a (1506448 sectors)
+super: 12244112 .. 12244832: vendor_dlkm_a (720 sectors)
+super: 12244992 .. 15399720: vendor_a (3154728 sectors)
+super: 15456000 .. 15460352: vendor_dlkm_a (4352 sectors)
+super: 15460352 .. 15518096: vendor_dlkm_a (57744 sectors)
+super: 15518096 .. 15519744: vendor_dlkm_a (1648 sectors)
+super: 15519744 .. 15903648: mi_ext_a (383904 sectors)
+super: 15903648 .. 16445256: vendor_dlkm_a (541608 sectors)
+------------------------
+Block device table:
+------------------------
+  Partition name: super
+  First sector: 2048
+  Size: 9663676416 bytes
+  Flags: none
+------------------------
+Group table:
+------------------------
+  Name: default
+  Maximum size: 0 bytes
+  Flags: none
+------------------------
+  Name: qti_dynamic_partitions_a
+  Maximum size: 8589934592 bytes
+  Flags: none
+------------------------
+  Name: qti_dynamic_partitions_b
+  Maximum size: 8589934592 bytes
+  Flags: none
+------------------------
+---------------
+Snapshot state:
+---------------
+Update state: none
+Using snapuserd: 0
+Using userspace snapshots: 0
+Using io_uring: 0
+Using o_direct: 0
+Cow op merge size (0 for uncapped): 0
+Worker thread count: 0
+Using XOR compression: 0
+Current slot: _a
+Boot indicator: booting from unknown slot
+Rollback indicator: No such file or directory
+Forward merge indicator: No such file or directory
+Source build fingerprint: 

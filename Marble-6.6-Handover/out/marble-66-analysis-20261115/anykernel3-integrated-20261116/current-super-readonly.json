@@ -1,0 +1,103 @@
+{
+ "enabled": true,
+ "partitions": [
+  {
+   "name": "odm",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "40873984",
+   "fs_size": "23371776",
+   "fs_used": "23371776",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "product",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "4694753280",
+   "fs_size": "4606767104",
+   "fs_used": "4606767104",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "system",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "760135680",
+   "fs_size": "745816064",
+   "fs_used": "745816064",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "system_ext",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "771301376",
+   "fs_size": "756768768",
+   "fs_used": "756768768",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "vendor",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "1615413248",
+   "fs_size": "1602777088",
+   "fs_used": "1602777088",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "vendor_dlkm",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "309940224",
+   "fs_size": "307503104",
+   "fs_used": "307503104",
+   "fs_type": "erofs"
+  },
+  {
+   "name": "mi_ext",
+   "group_name": "qti_dynamic_partitions",
+   "is_dynamic": true,
+   "size": "196558848",
+   "fs_size": "193470464",
+   "fs_used": "193470464",
+   "fs_type": "erofs"
+  }
+ ],
+ "groups": [
+  {
+   "name": "qti_dynamic_partitions",
+   "maximum_size": "8589934592"
+  }
+ ],
+ "block_devices": [
+  {
+   "name": "super",
+   "size": "9663676416",
+   "block_size": "4096",
+   "alignment": "4096"
+  }
+ ],
+ "super_device": {
+  "name": "super",
+  "used_size": "8388976640",
+  "total_size": "9663676416"
+ }
+}
+---------------
+Snapshot state:
+---------------
+Update state: none
+Using snapuserd: 0
+Using userspace snapshots: 0
+Using io_uring: 0
+Using o_direct: 0
+Cow op merge size (0 for uncapped): 0
+Worker thread count: 0
+Using XOR compression: 0
+Current slot: _a
+Boot indicator: booting from unknown slot
+Rollback indicator: No such file or directory
+Forward merge indicator: No such file or directory
+Source build fingerprint: 

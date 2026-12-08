@@ -1,0 +1,457 @@
+{
+  "minor_version": 0,
+  "block_size": 4096,
+  "incremental": false,
+  "security_patch_level": "2025-11-01",
+  "max_timestamp": 1765877047,
+  "partitions": [
+    {
+      "name": "abl",
+      "size": 204800,
+      "sha256": "9dc150c7f684051aadf588df35b113b1fc6a3c5044caf5dcfb90a1c19839c53b",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "aop",
+      "size": 237568,
+      "sha256": "8c26cb2927a61ff21895fb25d3ab88c5aa767aa799793cff8ef734948e8d3a1c",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "aop_config",
+      "size": 16384,
+      "sha256": "d5def1e49d02871ad0f43818131dfe2eae41fedcc0cc5badc190bc1c42c7f1bc",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "bluetooth",
+      "size": 2240512,
+      "sha256": "695048c354c75c52d68ef92ad0a37beda2ff89f8813c58470f89e1a1df3c6172",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 2
+      }
+    },
+    {
+      "name": "boot",
+      "size": 201326592,
+      "sha256": "f1bf4bd5c9b20a91a5da6d3377cc29cc079d0a63ccbc31b4bc07638aae35bc95",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_BZ": 72,
+        "REPLACE_XZ": 24
+      }
+    },
+    {
+      "name": "cpucp",
+      "size": 159744,
+      "sha256": "9f8eb0e074e6016ffa445c676c9c03195d62ee24f5e94d43ed7642aaf66fe784",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "devcfg",
+      "size": 57344,
+      "sha256": "9327c6e10e51dc4f39d97927d0a3919cfd0973e2da477ba1cf14098fb6f9b190",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "dsp",
+      "size": 67108864,
+      "sha256": "e44091efa28d068b5620eac4679e3721f3b269372f28044472aad2bbc0d74cc6",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_BZ": 5,
+        "REPLACE_XZ": 27
+      }
+    },
+    {
+      "name": "dtbo",
+      "size": 24117248,
+      "sha256": "a53144da6ae9d72ddb00c05f72e4b011c63db917db87eaeef50a27759442373b",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_BZ": 3,
+        "REPLACE_XZ": 9
+      }
+    },
+    {
+      "name": "featenabler",
+      "size": 98304,
+      "sha256": "dbbf4dfdfa85d3fe6f1b8ac88554a39e19dc2fd2094085c9de58f5d28d3376da",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "hyp",
+      "size": 1257472,
+      "sha256": "fd556350852683516238aff5543d638dcb7ab5e1f65727b0381dbb86764a4967",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "imagefv",
+      "size": 6299648,
+      "sha256": "2b0c0f2e5e13e7636355130374a35ef39e15aefcb1ec1bd758e29a028659f330",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_BZ": 2,
+        "REPLACE_XZ": 2
+      }
+    },
+    {
+      "name": "keymaster",
+      "size": 372736,
+      "sha256": "f5e1217e27de1c121609c55bd2863e644867313e2bb3e974f47f4baa1d1f9b0e",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "modem",
+      "size": 275025920,
+      "sha256": "65af1669894db4413520b77525d6a66fb8370e8fe7484ad47da3c450e3d0f32b",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE": 2,
+        "REPLACE_BZ": 6,
+        "REPLACE_XZ": 124
+      }
+    },
+    {
+      "name": "odm",
+      "size": 40873984,
+      "sha256": "d214c5dd57cba52e2c5f501a021d8141b6d62755ec05cfae92153b24284bafaf",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_BZ": 8,
+        "REPLACE_XZ": 12
+      }
+    },
+    {
+      "name": "product",
+      "size": 4624969728,
+      "sha256": "0e457ca6de16aae1d6a176bf919eb9e31b2dab869f6274e71c7bf39e141604b3",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE": 215,
+        "REPLACE_BZ": 34,
+        "REPLACE_XZ": 1957
+      }
+    },
+    {
+      "name": "qupfw",
+      "size": 53248,
+      "sha256": "8a0b06d8c36577c215624913a5db6995f9cdfee7544e6858e97ad75276b07504",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "recovery",
+      "size": 104857600,
+      "sha256": "9b4a6a6a66402ca5bdd2f0f8c4e217ddadc8255fa45ec78d8d41a82afd5ef93f",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_BZ": 38,
+        "REPLACE_XZ": 12
+      }
+    },
+    {
+      "name": "shrm",
+      "size": 65536,
+      "sha256": "4c4e267cc244d229894a0c572ffa11df4cce3f502025087a7ee806721b27578c",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "system",
+      "size": 771657728,
+      "sha256": "b0e9aa09f3418c1eb2d1c89bff2cdc430e9210237cdde60c56d1ad5d6066df86",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE": 15,
+        "REPLACE_BZ": 1,
+        "REPLACE_XZ": 352
+      }
+    },
+    {
+      "name": "system_ext",
+      "size": 627777536,
+      "sha256": "657969bfe32acfebf8737122be2d43f608f538b9db9d0718657e03477f538207",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE": 4,
+        "REPLACE_BZ": 1,
+        "REPLACE_XZ": 295
+      }
+    },
+    {
+      "name": "tz",
+      "size": 3911680,
+      "sha256": "11afa1e39a909003b130dbabe0e354ca5348db21cb29153ce7152e6d19e0e2c6",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 2
+      }
+    },
+    {
+      "name": "uefi",
+      "size": 2760704,
+      "sha256": "0fecb8703f0f9f9984e952b1ccd7c16321d48ff58469001a171a222a9ff8edfd",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 2
+      }
+    },
+    {
+      "name": "uefisecapp",
+      "size": 176128,
+      "sha256": "ca9e20b9f28320627d6effca79fd55e7ca1d2e815a855566c9886b53a4b42b0b",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "vbmeta",
+      "size": 8192,
+      "sha256": "86e9cce442d349d9dce48948fb8716f5bfdfdf822dbc7e3aa455b64be9575a93",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "vbmeta_system",
+      "size": 4096,
+      "sha256": "ddde23942380f9cda112e3def9e6764a1436c0e5e37b26fc468b7a154c9681d5",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "vendor",
+      "size": 1645318144,
+      "sha256": "644c13294b9545ff451047d281794f937e8fab980e5ca970def61b9b6ec508ee",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE": 22,
+        "REPLACE_BZ": 20,
+        "REPLACE_XZ": 743
+      }
+    },
+    {
+      "name": "vendor_boot",
+      "size": 100663296,
+      "sha256": "90e0502b859055d04c0b932a0282fcf9428b38323181cda1eed509a130057615",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_BZ": 33,
+        "REPLACE_XZ": 15
+      }
+    },
+    {
+      "name": "vendor_dlkm",
+      "size": 29560832,
+      "sha256": "408357f9dbb283be18914d746d1583b556bd2564619980932ad66631540975fb",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 15
+      }
+    },
+    {
+      "name": "xbl",
+      "size": 1093632,
+      "sha256": "e16a15542b140fd3641b73da99823a658d2932bdfca837c393b3f82efffbad54",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "xbl_config",
+      "size": 114688,
+      "sha256": "f35de44a23ee0861fc0457537d7cc4e9a1c90697a60904c78a90c3ee083f3c86",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "xbl_ramdump",
+      "size": 872448,
+      "sha256": "c1dce2ee4916d6c9e27eeb5ffe9f28bcd643df4500bbeed912882c307f84b5c2",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE_XZ": 1
+      }
+    },
+    {
+      "name": "mi_ext",
+      "size": 203309056,
+      "sha256": "485955e90d6d538bc4a434b39c053067da32da8c50d586c997141b5dc291afec",
+      "source_size": null,
+      "source_sha256": null,
+      "reads_source": false,
+      "hash_tree": false,
+      "fec": false,
+      "operations": {
+        "REPLACE": 22,
+        "REPLACE_BZ": 8,
+        "REPLACE_XZ": 67
+      }
+    }
+  ]
+}

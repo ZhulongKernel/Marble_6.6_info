@@ -1,0 +1,87 @@
+['getvar', 'product']
+product: marble
+Finished. Total time: 0.003s
+
+['getvar', 'current-slot']
+current-slot: a
+Finished. Total time: 0.004s
+
+['getvar', 'unlocked']
+unlocked: yes
+Finished. Total time: 0.002s
+
+['getvar', 'is-userspace']
+is-userspace: no
+Finished. Total time: 0.004s
+
+['flash', 'boot_a', '<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\stable-20261116-brightness-camera\\original\\boot_a.img']
+Sending 'boot_a' (196608 KB)                       OKAY [  4.181s]
+Writing 'boot_a'                                   OKAY [  0.351s]
+Finished. Total time: 4.561s
+
+['flash', 'vendor_boot_a', '<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\stable-20261116-brightness-camera\\original\\vendor_boot_a.img']
+Sending 'vendor_boot_a' (98304 KB)                 OKAY [  2.098s]
+Writing 'vendor_boot_a'                            OKAY [  0.180s]
+Finished. Total time: 2.304s
+
+['flash', 'dtbo_a', '<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\stable-20261116-brightness-camera\\original\\dtbo_a.img']
+Sending 'dtbo_a' (24576 KB)                        OKAY [  0.524s]
+Writing 'dtbo_a'                                   OKAY [  0.042s]
+Finished. Total time: 0.591s
+
+['flash', 'vbmeta_system_a', '<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\stable-20261116-brightness-camera\\original\\vbmeta_system_a.img']
+Sending 'vbmeta_system_a' (128 KB)                 OKAY [  0.004s]
+Writing 'vbmeta_system_a'                          OKAY [  0.002s]
+Finished. Total time: 0.036s
+
+['flash', 'vbmeta_a', '<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\stable-20261116-brightness-camera\\original\\vbmeta_a.img']
+Sending 'vbmeta_a' (128 KB)                        OKAY [  0.004s]
+Writing 'vbmeta_a'                                 OKAY [  0.002s]
+Finished. Total time: 0.032s
+
+['getvar', 'is-userspace']
+< waiting for <DEVICE_SERIAL_1>>
+is-userspace: yes
+Finished. Total time: 0.000s
+
+['getvar', 'product']
+product: marble
+Finished. Total time: 0.000s
+
+['getvar', 'current-slot']
+current-slot: a
+Finished. Total time: 0.000s
+
+['getvar', 'snapshot-update-status']
+snapshot-update-status: none
+Finished. Total time: 0.002s
+
+['resize-logical-partition', 'vendor_dlkm_a', '29564928']
+Resizing 'vendor_dlkm_a'                           OKAY [  0.002s]
+Finished. Total time: 0.005s
+
+['flash', 'vendor_dlkm_a', '<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\stable-20261116-brightness-camera\\original\\vendor_dlkm_a.img']
+Resizing 'vendor_dlkm_a'                           OKAY [  0.002s]
+Sending 'vendor_dlkm_a' (28872 KB)                 OKAY [  0.629s]
+Writing 'vendor_dlkm_a'                            OKAY [  0.142s]
+Finished. Total time: 0.778s
+
+['flash', 'vendor_a', '<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\stable-20261116-brightness-camera\\original\\vendor_a.img']
+Resizing 'vendor_a'                                OKAY [  0.002s]
+Invalid sparse file format at header magic
+Sending sparse 'vendor_a' 1/7 (262140 KB)          OKAY [  5.742s]
+Writing 'vendor_a'                                 OKAY [  0.308s]
+Sending sparse 'vendor_a' 2/7 (262140 KB)          OKAY [  5.764s]
+Writing 'vendor_a'                                 OKAY [  0.265s]
+Sending sparse 'vendor_a' 3/7 (262140 KB)          OKAY [  5.751s]
+Writing 'vendor_a'                                 OKAY [  0.308s]
+Sending sparse 'vendor_a' 4/7 (262140 KB)          OKAY [  5.776s]
+Writing 'vendor_a'                                 OKAY [  0.308s]
+Sending sparse 'vendor_a' 5/7 (262140 KB)          OKAY [  5.741s]
+Writing 'vendor_a'                                 OKAY [  0.306s]
+Sending sparse 'vendor_a' 6/7 (262140 KB)          OKAY [  5.760s]
+Writing 'vendor_a'                                 OKAY [  0.256s]
+Sending sparse 'vendor_a' 7/7 (16936 KB)           OKAY [  0.371s]
+Writing 'vendor_a'                                 OKAY [  0.053s]
+Finished. Total time: 38.401s
+

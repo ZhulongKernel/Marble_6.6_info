@@ -1,0 +1,70 @@
+{
+  "modules": {
+    "pm-stock/ufs-qcom.ko": {
+      "sha256": "42151583292869cc28b9dcfddcf9c78400cbb2165a62c1366194d790d632eb45",
+      "release": "6.6.144-4k-marble-r1 SMP preempt mod_unload modversions aarch64",
+      "imports": 218,
+      "additional_imports": [],
+      "typed_functions": 135,
+      "placements": [
+        "vendor_boot",
+        "vendor_dlkm"
+      ],
+      "signed": true
+    },
+    "pm-stock/qcom_ice.ko": {
+      "sha256": "da4a7c7ee2229d327744d88c0d958053a945e77187cb1bcb03c94601c3fce95b",
+      "release": "6.6.144-4k-marble-r1 SMP preempt mod_unload modversions aarch64",
+      "imports": 55,
+      "additional_imports": [],
+      "typed_functions": 15,
+      "placements": [
+        "vendor_boot",
+        "vendor_dlkm"
+      ],
+      "signed": true
+    },
+    "pm-level2/ufs-qcom.ko": {
+      "sha256": "b524520136aff060cbe9f3f26515f578804594a9abddb5c07193bf24cbfabc1c",
+      "release": "6.6.144-4k-marble-r1 SMP preempt mod_unload modversions aarch64",
+      "imports": 220,
+      "additional_imports": [
+        "of_device_is_compatible",
+        "of_find_node_opts_by_path"
+      ],
+      "typed_functions": 135,
+      "placements": [
+        "vendor_boot",
+        "vendor_dlkm"
+      ],
+      "signed": true
+    },
+    "pm-level2/qcom_ice.ko": {
+      "sha256": "da4a7c7ee2229d327744d88c0d958053a945e77187cb1bcb03c94601c3fce95b",
+      "release": "6.6.144-4k-marble-r1 SMP preempt mod_unload modversions aarch64",
+      "imports": 55,
+      "additional_imports": [],
+      "typed_functions": 15,
+      "placements": [
+        "vendor_boot",
+        "vendor_dlkm"
+      ],
+      "signed": true
+    }
+  },
+  "embedded_trust": {
+    "rootless": {
+      "certificate_sha256": "390ae2ce5b05f9cef460a454b383b16dc0fc89acdade92eae066012f6fefab67",
+      "system_certificate_list_bytes": 1324,
+      "module_cert_bytes": 1324,
+      "compiled_trust_list_exact_match": true
+    },
+    "nova": {
+      "certificate_sha256": "390ae2ce5b05f9cef460a454b383b16dc0fc89acdade92eae066012f6fefab67",
+      "system_certificate_list_bytes": 1324,
+      "module_cert_bytes": 1324,
+      "compiled_trust_list_exact_match": true
+    }
+  },
+  "device_tested": false
+}

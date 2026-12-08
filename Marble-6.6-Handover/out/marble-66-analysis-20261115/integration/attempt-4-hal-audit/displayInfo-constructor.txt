@@ -1,0 +1,144 @@
+00000000000b58f0 <displayInfoManager::displayInfoManager(requestDisplayInfo)>:
+   b58f0: d503233f     	paciasp
+   b58f4: a9bc7bfd     	stp	x29, x30, [sp, #-0x40]!
+   b58f8: a9015ff8     	stp	x24, x23, [sp, #0x10]
+   b58fc: a90257f6     	stp	x22, x21, [sp, #0x20]
+   b5900: a9034ff4     	stp	x20, x19, [sp, #0x30]
+   b5904: 910003fd     	mov	x29, sp
+   b5908: 91002033     	add	x19, x1, #0x8
+   b590c: aa0203f7     	mov	x23, x2
+   b5910: aa0103f5     	mov	x21, x1
+   b5914: 52800022     	mov	w2, #0x1                // =1
+   b5918: aa1303e1     	mov	x1, x19
+   b591c: aa0003f4     	mov	x20, x0
+   b5920: 52800038     	mov	w24, #0x1               // =1
+   b5924: 94003a57     	bl	0xc4280 <_ZN7android6ThreadC2Eb@plt>
+   b5928: f94002a8     	ldr	x8, [x21]
+   b592c: aa1403f6     	mov	x22, x20
+   b5930: 6f00e400     	movi	v0.2d, #0000000000000000
+   b5934: f9000288     	str	x8, [x20]
+   b5938: f9400ea9     	ldr	x9, [x21, #0x18]
+   b593c: f85e8108     	ldur	x8, [x8, #-0x18]
+   b5940: f8286a89     	str	x9, [x20, x8]
+   b5944: f8090edf     	str	xzr, [x22, #0x90]!
+   b5948: 9101e2c8     	add	x8, x22, #0x78
+   b594c: aa1603f5     	mov	x21, x22
+   b5950: f8070ea8     	str	x8, [x21, #0x70]!
+   b5954: a907fedf     	stp	xzr, xzr, [x22, #0x78]
+   b5958: 381f42d8     	sturb	w24, [x22, #-0xc]
+   b595c: f81f82df     	stur	xzr, [x22, #-0x8]
+   b5960: ad0082c0     	stp	q0, q0, [x22, #0x10]
+   b5964: ad0182c0     	stp	q0, q0, [x22, #0x30]
+   b5968: ad0282c0     	stp	q0, q0, [x22, #0x50]
+   b596c: b9000adf     	str	wzr, [x22, #0x8]
+   b5970: b0fffae0     	adrp	x0, 0x12000
+   b5974: 91020000     	add	x0, x0, #0x80
+   b5978: 2a1f03e1     	mov	w1, wzr
+   b597c: 940039f1     	bl	0xc4140 <__open_2@plt>
+   b5980: b9008a80     	str	w0, [x20, #0x88]
+   b5984: 37f805c0     	tbnz	w0, #0x1f, 0xb5a3c <displayInfoManager::displayInfoManager(requestDisplayInfo)+0x14c>
+   b5988: 52800168     	mov	w8, #0xb                // =11
+   b598c: d360fee9     	lsr	x9, x23, #32
+   b5990: f9008e97     	str	x23, [x20, #0x118]
+   b5994: 79011a88     	strh	w8, [x20, #0x8c]
+   b5998: b9009689     	str	w9, [x20, #0x94]
+   b599c: 36280117     	tbz	w23, #0x5, 0xb59bc <displayInfoManager::displayInfoManager(requestDisplayInfo)+0xcc>
+   b59a0: 528000a8     	mov	w8, #0x5                // =5
+   b59a4: b9009a88     	str	w8, [x20, #0x98]
+   b59a8: 528880e1     	mov	w1, #0x4407             // =17415
+   b59ac: 72a80181     	movk	w1, #0x400c, lsl #16
+   b59b0: aa1603e2     	mov	x2, x22
+   b59b4: 940039f7     	bl	0xc4190 <ioctl@plt>
+   b59b8: b9411a97     	ldr	w23, [x20, #0x118]
+   b59bc: 36300137     	tbz	w23, #0x6, 0xb59e0 <displayInfoManager::displayInfoManager(requestDisplayInfo)+0xf0>
+   b59c0: b9408a80     	ldr	w0, [x20, #0x88]
+   b59c4: 528000c8     	mov	w8, #0x6                // =6
+   b59c8: b9009a88     	str	w8, [x20, #0x98]
+   b59cc: 528880e1     	mov	w1, #0x4407             // =17415
+   b59d0: 72a80181     	movk	w1, #0x400c, lsl #16
+   b59d4: aa1603e2     	mov	x2, x22
+   b59d8: 940039ee     	bl	0xc4190 <ioctl@plt>
+   b59dc: b9411a97     	ldr	w23, [x20, #0x118]
+   b59e0: 36080137     	tbz	w23, #0x1, 0xb5a04 <displayInfoManager::displayInfoManager(requestDisplayInfo)+0x114>
+   b59e4: b9408a80     	ldr	w0, [x20, #0x88]
+   b59e8: 52800028     	mov	w8, #0x1                // =1
+   b59ec: b9009a88     	str	w8, [x20, #0x98]
+   b59f0: 528880e1     	mov	w1, #0x4407             // =17415
+   b59f4: 72a80181     	movk	w1, #0x400c, lsl #16
+   b59f8: aa1603e2     	mov	x2, x22
+   b59fc: 940039e5     	bl	0xc4190 <ioctl@plt>
+   b5a00: b9411a97     	ldr	w23, [x20, #0x118]
+   b5a04: 36200137     	tbz	w23, #0x4, 0xb5a28 <displayInfoManager::displayInfoManager(requestDisplayInfo)+0x138>
+   b5a08: b9408a80     	ldr	w0, [x20, #0x88]
+   b5a0c: 52800088     	mov	w8, #0x4                // =4
+   b5a10: b9009a88     	str	w8, [x20, #0x98]
+   b5a14: 528880e1     	mov	w1, #0x4407             // =17415
+   b5a18: 72a80181     	movk	w1, #0x400c, lsl #16
+   b5a1c: aa1603e2     	mov	x2, x22
+   b5a20: 940039dc     	bl	0xc4190 <ioctl@plt>
+   b5a24: b9411a97     	ldr	w23, [x20, #0x118]
+   b5a28: 373801d7     	tbnz	w23, #0x7, 0xb5a60 <displayInfoManager::displayInfoManager(requestDisplayInfo)+0x170>
+   b5a2c: 374002d7     	tbnz	w23, #0x8, 0xb5a84 <displayInfoManager::displayInfoManager(requestDisplayInfo)+0x194>
+   b5a30: 370003d7     	tbnz	w23, #0x0, 0xb5aa8 <displayInfoManager::displayInfoManager(requestDisplayInfo)+0x1b8>
+   b5a34: 376004b7     	tbnz	w23, #0xc, 0xb5ac8 <displayInfoManager::displayInfoManager(requestDisplayInfo)+0x1d8>
+   b5a38: 1400002b     	b	0xb5ae4 <displayInfoManager::displayInfoManager(requestDisplayInfo)+0x1f4>
+   b5a3c: 90fffae1     	adrp	x1, 0x11000
+   b5a40: b0fffae2     	adrp	x2, 0x12000
+   b5a44: b0fffae3     	adrp	x3, 0x12000
+   b5a48: 9116d421     	add	x1, x1, #0x5b5
+   b5a4c: 91077842     	add	x2, x2, #0x1de
+   b5a50: 91020063     	add	x3, x3, #0x80
+   b5a54: 528000c0     	mov	w0, #0x6                // =6
+   b5a58: 940038ea     	bl	0xc3e00 <__android_log_print@plt>
+   b5a5c: 14000022     	b	0xb5ae4 <displayInfoManager::displayInfoManager(requestDisplayInfo)+0x1f4>
+   b5a60: b9408a80     	ldr	w0, [x20, #0x88]
+   b5a64: 528000e8     	mov	w8, #0x7                // =7
+   b5a68: b9009a88     	str	w8, [x20, #0x98]
+   b5a6c: 528880e1     	mov	w1, #0x4407             // =17415
+   b5a70: 72a80181     	movk	w1, #0x400c, lsl #16
+   b5a74: aa1603e2     	mov	x2, x22
+   b5a78: 940039c6     	bl	0xc4190 <ioctl@plt>
+   b5a7c: b9411a97     	ldr	w23, [x20, #0x118]
+   b5a80: 3647fd97     	tbz	w23, #0x8, 0xb5a30 <displayInfoManager::displayInfoManager(requestDisplayInfo)+0x140>
+   b5a84: b9408a80     	ldr	w0, [x20, #0x88]
+   b5a88: 52800108     	mov	w8, #0x8                // =8
+   b5a8c: b9009a88     	str	w8, [x20, #0x98]
+   b5a90: 528880e1     	mov	w1, #0x4407             // =17415
+   b5a94: 72a80181     	movk	w1, #0x400c, lsl #16
+   b5a98: aa1603e2     	mov	x2, x22
+   b5a9c: 940039bd     	bl	0xc4190 <ioctl@plt>
+   b5aa0: b9411a97     	ldr	w23, [x20, #0x118]
+   b5aa4: 3607fc97     	tbz	w23, #0x0, 0xb5a34 <displayInfoManager::displayInfoManager(requestDisplayInfo)+0x144>
+   b5aa8: b9408a80     	ldr	w0, [x20, #0x88]
+   b5aac: b9009a9f     	str	wzr, [x20, #0x98]
+   b5ab0: 528880e1     	mov	w1, #0x4407             // =17415
+   b5ab4: 72a80181     	movk	w1, #0x400c, lsl #16
+   b5ab8: aa1603e2     	mov	x2, x22
+   b5abc: 940039b5     	bl	0xc4190 <ioctl@plt>
+   b5ac0: b9411a97     	ldr	w23, [x20, #0x118]
+   b5ac4: 36600117     	tbz	w23, #0xc, 0xb5ae4 <displayInfoManager::displayInfoManager(requestDisplayInfo)+0x1f4>
+   b5ac8: b9408a80     	ldr	w0, [x20, #0x88]
+   b5acc: 52800188     	mov	w8, #0xc                // =12
+   b5ad0: b9009a88     	str	w8, [x20, #0x98]
+   b5ad4: 528880e1     	mov	w1, #0x4407             // =17415
+   b5ad8: 72a80181     	movk	w1, #0x400c, lsl #16
+   b5adc: aa1603e2     	mov	x2, x22
+   b5ae0: 940039ac     	bl	0xc4190 <ioctl@plt>
+   b5ae4: a9434ff4     	ldp	x20, x19, [sp, #0x30]
+   b5ae8: a94257f6     	ldp	x22, x21, [sp, #0x20]
+   b5aec: a9415ff8     	ldp	x24, x23, [sp, #0x10]
+   b5af0: a8c47bfd     	ldp	x29, x30, [sp], #0x40
+   b5af4: d50323bf     	autiasp
+   b5af8: d65f03c0     	ret
+   b5afc: f9408681     	ldr	x1, [x20, #0x108]
+   b5b00: aa0003f6     	mov	x22, x0
+   b5b04: aa1503e0     	mov	x0, x21
+   b5b08: 94003bb6     	bl	0xc49e0 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_8functionIFv11displayInfoEEEEENS_19__map_value_compareIS7_SC_NS_4lessIS7_EELb1EEENS5_ISC_EEE7destroyEPNS_11__tree_nodeISC_PvEE@plt>
+   b5b0c: aa1403e0     	mov	x0, x20
+   b5b10: aa1303e1     	mov	x1, x19
+   b5b14: 940039df     	bl	0xc4290 <_ZN7android6ThreadD2Ev@plt>
+   b5b18: aa1603e0     	mov	x0, x22
+   b5b1c: 94003895     	bl	0xc3d70 <_Unwind_Resume@plt>
+   b5b20: d503245f     	bti	c
+   b5b24: f9400401     	ldr	x1, [x0, #0x8]
+   b5b28: 14003bae     	b	0xc49e0 <_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_8functionIFv11displayInfoEEEEENS_19__map_value_compareIS7_SC_NS_4lessIS7_EELb1EEENS5_ISC_EEE7destroyEPNS_11__tree_nodeISC_PvEE@plt>

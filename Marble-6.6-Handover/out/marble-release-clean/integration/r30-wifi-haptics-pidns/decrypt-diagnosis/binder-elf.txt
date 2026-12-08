@@ -1,0 +1,11 @@
+=== android-libbinder.so ===
+   760: 000000000008900c   200 FUNC    GLOBAL DEFAULT   17 _ZN7android7BBinder21setTransactionCodeMapEPKNS_19TransactionCodeDataE@@LIBBINDER
+=== android-libbinder_ndk.so ===
+ 0x0000000000000001 (NEEDED)             Shared library: [libbinder.so]
+    14: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND _ZN7android7BBinder21setTransactionCodeMapEPKNS_19TransactionCodeDataE@LIBBINDER (13)
+=== vndk32-libbinder.so ===
+symbol absent
+=== keymint-service-qti ===
+ 0x0000000000000001 (NEEDED)             Shared library: [libbinder_ndk.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libhidlbase.so]
+symbol absent

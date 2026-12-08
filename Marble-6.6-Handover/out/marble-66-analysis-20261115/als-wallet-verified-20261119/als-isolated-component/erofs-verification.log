@@ -1,0 +1,18 @@
+Verifying image <WSL_HOME>/marble-verified-20261119/isolated-als/als-erofs/vendor_dlkm.img using embedded public key
+vbmeta: Successfully verified footer and NONE vbmeta struct in <WSL_HOME>/marble-verified-20261119/isolated-als/als-erofs/vendor_dlkm.img
+vendor_dlkm: Successfully verified sha256 hashtree of <WSL_HOME>/marble-verified-20261119/isolated-als/als-erofs/vendor_dlkm.img for image of 307662848 bytes
+{
+  "image": "vendor_dlkm-als-OFFLINE-UNSIGNED.img",
+  "sha256": "35818d7ff0d358e9afcceda2052dc796ed87ede92743efc88f8e4a095c52b1d1",
+  "partition_size_bytes": 310988800,
+  "diff_from_baseline": [
+    "lib/modules/msm_drm.ko"
+  ],
+  "camera_sha256": "744cb9201c987ea545e8013adae710d3199c351809955417a2c792c4df54589e",
+  "audio_machine_sha256": "6adddfc25bfd266099482c5b8166735c756af73c78ff9337288bcdf8cd666142",
+  "original_recovery_and_vbmeta_verified_before_build": true,
+  "hashtree_verified": true,
+  "image_avb_authentication": "NONE, offline only",
+  "avb_root_replaced": false,
+  "device_writes": false
+}

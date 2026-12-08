@@ -1,0 +1,165 @@
+{
+  "scope": "Actual isolated Android namespace test inputs; not candidate image contents or DSP hardware execution",
+  "input_files": {
+    "apex/com.android.runtime/bin/linker64": {
+      "size": 2277864,
+      "sha256": "b7d436c5196c1e79b78e8d09f1eccaab364e0d6b057b8e1af2ec6c3ff0a9d745"
+    },
+    "apex/com.android.vndk.v32/lib64/libbase.so": {
+      "size": 242976,
+      "sha256": "6580d0165d851ad56c9ca2f59d1011700602bb7c4c1eb42a679d6b885d83a94e"
+    },
+    "apex/com.android.vndk.v32/lib64/libc++.so": {
+      "size": 700400,
+      "sha256": "285024670e5fee2eee2492b166df6e6cd2e0d2a53c8f9e4e82eb0ba565599533"
+    },
+    "apex/com.android.vndk.v32/lib64/libcutils.so": {
+      "size": 69528,
+      "sha256": "9f0d9b689afab0c331053a7c5826959e964145a6376399d01a289ea51f3ae0e8"
+    },
+    "apex/com.android.vndk.v32/lib64/libdmabufheap.so": {
+      "size": 83296,
+      "sha256": "8d71d27028cb96cadd2f2c889778977f41fcc0a03fb13aa2f958d8a784eba61a"
+    },
+    "apex/com.android.vndk.v32/lib64/libhardware.so": {
+      "size": 10744,
+      "sha256": "c3c4b84de7b81ad9d63bf9dde8549700d4004eee284773932042633010a0ac9d"
+    },
+    "apex/com.android.vndk.v32/lib64/libhidlbase.so": {
+      "size": 698808,
+      "sha256": "601b68f30df5668d3ed5f93f5d60dd2c03ec1e1b1b99a68cd0ea5e5f4df9dd5f"
+    },
+    "apex/com.android.vndk.v32/lib64/libprocessgroup.so": {
+      "size": 334944,
+      "sha256": "255c4ceaf678d3f08320311abefb25819f14f78aa604c8850fce13ae4c0666ad"
+    },
+    "apex/com.android.vndk.v32/lib64/libutils.so": {
+      "size": 108560,
+      "sha256": "4e79345702a63bd6ccfab277028060d8cfc11fc9bcfdf85629b4b59a82b1a009"
+    },
+    "linkerconfig/ld.config.txt": {
+      "size": 243835,
+      "sha256": "f5a0b287756a220d64bfbb34c8edc1f04c19da413432db1ab2b15686d094016a"
+    },
+    "qemu": {
+      "size": 7108312,
+      "sha256": "e1dc1eb07f2c205a22ac489240578d14d396d767a35bb3734a5ef12f1848ed20"
+    },
+    "system/lib64/ld-android.so": {
+      "size": 9560,
+      "sha256": "f148b69a50224d5d3769dca16d94cc8b44eaa063c35fed42365fee8ee504b380"
+    },
+    "system/lib64/libapexsupport.so": {
+      "size": 216424,
+      "sha256": "9abdb830e25e81645cd9419c75785fcec25502991157909bcb17546c90088432"
+    },
+    "system/lib64/libbase.so": {
+      "size": 228496,
+      "sha256": "5999723af40d7f3f5ea8faecd39705872f704902c0112fa780c28afa011f00ad"
+    },
+    "system/lib64/libbinder.so": {
+      "size": 779936,
+      "sha256": "9165be28a6c04941fba4a1762aee7fd21f99da352dff2bbfc95a5413bc2c6bb0"
+    },
+    "system/lib64/libbinder_ndk.so": {
+      "size": 145160,
+      "sha256": "11b588cbb63f31d3a40ea14dabbde6fd7c1e36efe55e538c6b0b4cc2645b9c57"
+    },
+    "system/lib64/libc++.so": {
+      "size": 1103760,
+      "sha256": "d675f3d902a3391c9509138be538fc14640bc2419c826a4f27dd40d36ee46c87"
+    },
+    "system/lib64/libc.so": {
+      "size": 1187872,
+      "sha256": "fbec6160da8345e628b90851afd36043397e57520559c55d5aec5d06642db450"
+    },
+    "system/lib64/libcgrouprc.so": {
+      "size": 18992,
+      "sha256": "8242db8101e1179a35b4035de1a5348e2d6fc0d493a0093df4e13e302074c2b4"
+    },
+    "system/lib64/libcutils.so": {
+      "size": 106248,
+      "sha256": "3fb099157f2389501aa6c1a83e630a8fad25e34b7227708aca42b2d8ec6e4ef3"
+    },
+    "system/lib64/libdl.so": {
+      "size": 17992,
+      "sha256": "2c1e97683c3ab05e4c241e7aaccefbffc5b7e97385577deba8e07bf461414e11"
+    },
+    "system/lib64/libdl_android.so": {
+      "size": 10096,
+      "sha256": "93840ac35be2035c1c67939b70ba190a8863cb71cc7c617e21d893b685e26e67"
+    },
+    "system/lib64/liblog.so": {
+      "size": 81912,
+      "sha256": "2e99d484a213ec0396918475634bc1df71d10b530a5632f2aa1b8125f6740e05"
+    },
+    "system/lib64/liblzma.so": {
+      "size": 159192,
+      "sha256": "f10405b3ba2fc7ae203e179c5010d0e2f463630194d822725ae4d7241b00c02a"
+    },
+    "system/lib64/libm.so": {
+      "size": 232808,
+      "sha256": "38b42079c65806f306620eb187fecc161e54a5af5617e32aa1622b87763f50e6"
+    },
+    "system/lib64/libunwindstack.so": {
+      "size": 746448,
+      "sha256": "fdfffd3805238e887a0c353d71edb7d480f9142ad19996b8716963c0d2146152"
+    },
+    "system/lib64/libutils.so": {
+      "size": 118464,
+      "sha256": "1cc9c735f3f62bb9252c056bc96f8f8ea576532644a0f4211263f4932ac62b2d"
+    },
+    "system/lib64/libutilscallstack.so": {
+      "size": 31768,
+      "sha256": "deefe84ccfb8a5bec4b3daaf830956eb7c9a36164997cc2540ba994a9029a4b8"
+    },
+    "system/lib64/libvndksupport.so": {
+      "size": 14488,
+      "sha256": "3af358074dfeee3b27c81b18660cbd744912ccd60286499d04178c990a2c3d36"
+    },
+    "system/lib64/libz.so": {
+      "size": 105192,
+      "sha256": "460289e7cd3a4b0387181d43776e54748efbfbd76b377e68e139356ddd09b675"
+    },
+    "vendor/bin/rpc_link_probe": {
+      "size": 6040,
+      "sha256": "c7a6810dc4adb636469992d7a6b4dcb330949890948a70e5f2364513fc8dfa10"
+    },
+    "vendor/bin/rpc_single_probe": {
+      "size": 5672,
+      "sha256": "80e9fc3c1252dbe22021907e13542d15395521bcfc636f8921e4bf2bd5677bd1"
+    },
+    "vendor/lib64/android.hardware.common-V2-ndk.so": {
+      "size": 15096,
+      "sha256": "68171fb9c45d85e915b528c8954613ded3034ad7bf86530c2a478e2991e9057d"
+    },
+    "vendor/lib64/libadsprpc.so": {
+      "size": 497592,
+      "sha256": "8d1b6d94809e54f0592bab85350d0b9bd437a3560cb5df9173e4354791a99ddd"
+    },
+    "vendor/lib64/libcdsprpc.so": {
+      "size": 497592,
+      "sha256": "b76a26cd356204bf76b27d6e8deeed9803c1d4498828e0922950282085e8717d"
+    },
+    "vendor/lib64/libmrpc_heap.so": {
+      "size": 3360,
+      "sha256": "6fbecb6ffdf7c2ab247fa6bfee47ab99db18eadec0e9cdb56eb514a8facf79a5"
+    },
+    "vendor/lib64/libsdsprpc.so": {
+      "size": 497600,
+      "sha256": "fcd0aa04f243faaa7231e78fa2176d220ad1896f5a60d3e526b30e9084a0efe5"
+    },
+    "vendor/lib64/libvmmem.so": {
+      "size": 28064,
+      "sha256": "0d95b87347448850731260da6c0c3279ff58ea4a95cff100813d48edce4f6dac"
+    },
+    "vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so": {
+      "size": 85728,
+      "sha256": "b9c0fd3e797881de57dc76735834d2eda73f6ab4cc45e9bbeee6cbb8e34b605b"
+    }
+  },
+  "tools": {
+    "clang": "Ubuntu clang version 21.1.8 (6ubuntu1)",
+    "qemu": "qemu-aarch64 version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.2)"
+  }
+}

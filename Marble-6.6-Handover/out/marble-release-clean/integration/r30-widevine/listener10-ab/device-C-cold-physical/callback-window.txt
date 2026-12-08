@@ -1,0 +1,40 @@
+boot_id=b731d416-073b-4cb3-8f6e-66039de48434
+capture_start_uptime=63.10 129.94
+ssgtzd tid=1351 ioctl=0xc0309802 fd=0x4
+ssgtzd tid=1352 ioctl=0xc0309802 fd=0x4
+ssgtzd tid=1353 ioctl=0xc0309802 fd=0x4
+ssgtzd tid=1354 ioctl=0xc0309802 fd=0x4
+ssgtzd tid=1387 ioctl=0xc0309802 fd=0xa
+ssgtzd tid=1388 ioctl=0xc0309802 fd=0xa
+ssgtzd tid=1390 ioctl=0xc0309802 fd=0xa
+ssgtzd tid=1391 ioctl=0xc0309802 fd=0xa
+ssgtzd tid=1409 ioctl=0xc0309802 fd=0x15
+ssgtzd tid=1410 ioctl=0xc0309802 fd=0x15
+ssgtzd tid=1411 ioctl=0xc0309802 fd=0x15
+ssgtzd tid=1412 ioctl=0xc0309802 fd=0x15
+ssgtzd tid=1416 ioctl=0xc0309802 fd=0x14
+ssgtzd tid=1417 ioctl=0xc0309802 fd=0x14
+ssgtzd tid=1418 ioctl=0xc0309802 fd=0x14
+ssgtzd tid=1419 ioctl=0xc0309802 fd=0x14
+capture_end_uptime=72.36 156.96
+# tracer: nop
+#
+# entries-in-buffer/entries-written: 9/9   #P:8
+#
+#                                _-----=> irqs-off/BH-disabled
+#                               / _----=> need-resched
+#                              | / _---=> hardirq/softirq
+#                              || / _--=> preempt-depth
+#                              ||| / _-=> migrate-disable
+#                              |||| /     delay
+#           TASK-PID     CPU#  |||||  TIMESTAMP  FUNCTION
+#              | |         |   |||||     |         |
+         mtd@1.3-1592    [003] .....    63.770671: smcinvoke_ioctl: cmd=0xc0189801 ret=-16
+         mtd@1.3-23239   [004] .....    63.770959: process_accept_req_ret: pid=0x5ac7 tgid=0x638 ret=-512
+         mtd@1.3-23239   [004] .....    63.770970: smcinvoke_ioctl: cmd=0xc0309802 ret=-512
+         mtd@1.3-23238   [002] .....    63.771358: process_accept_req_ret: pid=0x5ac6 tgid=0x638 ret=-512
+         mtd@1.3-23238   [002] .....    63.771360: smcinvoke_ioctl: cmd=0xc0309802 ret=-512
+         mtd@1.3-23237   [003] .....    63.771668: process_accept_req_ret: pid=0x5ac5 tgid=0x638 ret=-512
+         mtd@1.3-23237   [003] .....    63.771670: smcinvoke_ioctl: cmd=0xc0309802 ret=-512
+         mtd@1.3-23236   [003] .....    63.772135: process_accept_req_ret: pid=0x5ac4 tgid=0x638 ret=-512
+         mtd@1.3-23236   [003] .....    63.772137: smcinvoke_ioctl: cmd=0xc0309802 ret=-512

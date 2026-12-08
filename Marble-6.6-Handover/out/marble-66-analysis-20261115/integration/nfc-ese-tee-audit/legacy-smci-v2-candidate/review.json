@@ -1,0 +1,53 @@
+{
+  "status": "AUTHOR_OFFLINE_VALIDATION_COMPLETE_INDEPENDENT_REVIEW_AND_KERNEL_RUNTIME_GATES_OPEN",
+  "integration_allowed": false,
+  "phone_modified": false,
+  "frozen_images_modified": false,
+  "shared_build_tree_modified": false,
+  "source_sha256": "020a40ae0156ab11e44c33b4d3ec22676385832f3ff2bcc672c75db3c4f7bb77",
+  "headers_sha256": {
+    "smcinvoke_legacy_abi.h": "48e4a6ac3551003e29ce96775070d166d8094ff2be1a6d6b7718584330a53dab",
+    "smcinvoke_legacy_resources.h": "cbc5747224a5cc940de8a604fbe297cb02b0f3540599d8c3d79c2a4575786ea4",
+    "smcinvoke_legacy_publish.h": "a639ab6f8b12b0a3e8bed84573f79aee976c77eaa90b32f75d518550fe362c54",
+    "smcinvoke_legacy_owner.h": "a1bb081540f3e2c53f83060df84462f5975be0313edcc941d9436cfb4e0c72b1"
+  },
+  "patch_sha256": "905ffd529e1815ae8dd505b6b1f04e7859e2343c946b9cb73d632c9593f2cbc9",
+  "unsigned_module_sha256": "fa6de49737d04af4ba9501cf3517d188a7b2d8965c8c01cca44f907b28637065",
+  "evidence_sha256": {
+    "README.md": "40d5861631a8171e67dcad324e99f0a5133f03f72f40acb6a7bef45c4262c9d4",
+    "manifest.json": "e37d891dc05d02529ab59d40ab77bb604598b791c14fba47df6d3032ed7250b6",
+    "legacy-smcinvoke.patch": "905ffd529e1815ae8dd505b6b1f04e7859e2343c946b9cb73d632c9593f2cbc9",
+    "isolated-build.json": "15a441f4faf5fa8cfca9a8ef6e2348345cbfb208f1f51dc7c39e1cd2cfa894d4",
+    "isolated-build.log": "3c18243ad0a9d7a1c8baba1e6be977fa115ec1c98473641ae3d8c9dc1582ac5e",
+    "compiled-elf-verification.json": "6e07101ae2686e1a049a056daa42d6a4251921fd657482d7eebd3029052083cd",
+    "compiled-ioctl-dispatch.asm": "891a4682ff6f74b9d6c25eae365f75be63fb645b9c5315eb1c578365f0705609",
+    "patch-verification.json": "21f4d0a754fa402d20b0023814a72b9838e61b5db4ab7fadc275b070b87b3748",
+    "host-tests.json": "1af0e89b5b837ec28bfd2bebdd26d7e685bac4be96212fed8f48966341fdef8b",
+    "marshal-tests.json": "34e4f3998756e720438d10388cc18faa683e02dc8d6753b42d02ab062b5585aa",
+    "marshal-tests.log": "bbe365d5fb7c899631ec61d31041f937dadeddc24ec60ebb8bb1096d6a71a6ba",
+    "prepare-phase-test.json": "36789a9c8865f62f578c7997f5e9723fb4cb5e340cba8e0b93a93e54892c920a",
+    "v1-secure-ref-negative.json": "ff0504855dceb65950925ca911a6655d0b40e51014c63faa63afa9d6ee30df4b",
+    "unsigned-smcinvoke_dlkm.ko": "fa6de49737d04af4ba9501cf3517d188a7b2d8965c8c01cca44f907b28637065"
+  },
+  "observations": {
+    "actual_original_android_mink_execution": "Old ioctl c0189801/arg16 and ENOTTY -> Object -96, nonzero backend123 unchanged; V1 original-mink-probe.json",
+    "real_isolated_kernel_module_build": true,
+    "import_crcs_match_count": 110,
+    "publication_real_pthread_runs": 200,
+    "owner_queue_real_pthread_runs": 200,
+    "actual_secure_world_executed": false,
+    "actual_running_kernel_executed": false
+  },
+  "unresolved_gates": [
+    "independent complete lifecycle and native/legacy coexistence review",
+    "fixed Object/transport source or actual secure-world confirmation of each OO/OI ref transfer",
+    "full running-kernel allocation/user-copy/fput/callback/process-shutdown fault and concurrency checks",
+    "4096-node backlog/quarantine backpressure may prevent cleanup ACCEPT callback: no liveness claim",
+    "quarantine retains owner and module reference, no blind resend or claim of release success",
+    "native ACK size8/handler-size4 pre-existing incompatibility remains separate",
+    "final kernel provider/CRC/signature/trust and image provenance closure",
+    "phone origin/failing invocation and actual eSE/wallet recovery unverified"
+  ],
+  "ownership_failure_policy": "Only SHM OOM before prepare is retried. After entering prepare every result except ret0+acked+secure-result0 is retained in quarantine; bounded to 4096 nodes across all owner states. Duplicate handles tracked per slot.",
+  "security_semantics": "Input credential/handle validation and SCM dispatch functions unchanged per patch-verification; no permission, guard, TA or success-status bypass."
+}

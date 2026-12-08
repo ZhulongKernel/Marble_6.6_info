@@ -1,0 +1,174 @@
+{
+  "device": "marble",
+  "verified_os": "OS3.0.5.0.VMRCNXM",
+  "android": 15,
+  "slot": "_a",
+  "recovery": "Skyward r16",
+  "kernel_release": "6.6.144-4k-g225ffe72c6f3-dirty",
+  "package_ready": false,
+  "baseline": {
+    "boot_a": {
+      "backup": "../../kpm-comparison-20261116/control-no-kpm-v2/boot.img",
+      "bytes": 201326592,
+      "sha256": "a5cabaccd441e3a20712c8bdae99ce64bd9f476a48d0ca075c6ba52869945dda"
+    },
+    "vendor_boot_a": {
+      "backup": "../../recovery-dual-kernel-20261116/pretest-backup-20261116/vendor_boot_a.img",
+      "bytes": 100663296,
+      "sha256": "931ac12c7004359dd999a9879c0ba830a6041feb604cb36c77e854ed5189567c"
+    },
+    "dtbo_a": {
+      "backup": "../../stable-20261116-brightness-camera/stable/dtbo_a.img",
+      "bytes": 25165824,
+      "sha256": "fa35b3b3b9299cd20afe52eef80be43ceb4629e0e26029a32e44c5dde1c0c5c3"
+    },
+    "recovery_a": {
+      "backup": "../rollback/recovery-skyward-marble-6.6-fastbootd-r16-OFFLINE.img",
+      "bytes": 104857600,
+      "sha256": "f76aa2536903699d864394a938e4b0ace799d2fdfa098a7555ea8bd03a7fc5dc"
+    },
+    "vbmeta_a": {
+      "backup": "../wallet-on-isolated-als-signed/vbmeta_a.img",
+      "bytes": 131072,
+      "sha256": "c67f1b0f32b4f814030b3c6746ea6a9789f57e48b27483f7bdb80a3bcb6743ca"
+    },
+    "vbmeta_system_a": {
+      "backup": "../rollback/vbmeta_system_a.img",
+      "bytes": 131072,
+      "sha256": "19257a52de8eafe1af783e2ca9e3a98e1a643533e567521bb5721939f9d0dcd5"
+    },
+    "vendor_a": {
+      "backup": "../wallet-on-isolated-als-signed/vendor_a.img",
+      "bytes": 1615413248,
+      "sha256": "55a9aa17524c573a27ae7427a61b36854700cbd07a87f34a72b89f9619b1367e"
+    },
+    "vendor_dlkm_a": {
+      "backup": "../als-isolated-signed/vendor_dlkm_a.img",
+      "bytes": 310988800,
+      "sha256": "4c4ab139c1cd0227ac388274997e177a775b51198a2479babfede845c023245e"
+    }
+  },
+  "candidates": {
+    "seccomp": {
+      "images": {
+        "boot_a.img": {
+          "sha256": "561e3d5b2a26241852937165ba2481c0cd29393d66d02585b37b9d539f61eb5c",
+          "bytes": 201326592,
+          "path": "seccomp-boot-offline/boot_a.img"
+        },
+        "vbmeta_a.img": {
+          "sha256": "a2928aab1365378ea6fc247803560b22bbda5f0cce35496b3e35f894e92510d2",
+          "bytes": 131072,
+          "path": "seccomp-boot-offline/vbmeta_a.img"
+        }
+      },
+      "rollback": [
+        "boot_a",
+        "vbmeta_a"
+      ],
+      "device_tested": false,
+      "requires_independent_test": true,
+      "temporary_boot_test": {
+        "outcome": "BOOT_AND_DECRYPT_PASS_MATCHED_TRIGGER_PASS",
+        "exact_build_id": "e64e318a5956de26bb688bc42218b1610c82c000",
+        "boot_completed": true,
+        "user_storage_unlocked": true,
+        "seccomp_warning_count": 0,
+        "original_trigger_observed": true,
+        "baseline_boot_and_vbmeta_hashes_unchanged": true,
+        "flashed": false,
+        "evidence": "seccomp-live-test.log",
+        "original_build_recovered": true,
+        "recovery_r16_unchanged": true,
+        "restoration_evidence": "seccomp-live-restored-verified.txt",
+        "baseline_warnings": 3,
+        "candidate_warnings": 0,
+        "launches_per_kernel": 3,
+        "matched_trigger_evidence": "buffer-seccomp-followup/seccomp-candidate-runtime.txt",
+        "camera_matrix": {
+          "private_front": 340,
+          "private_back": 353,
+          "yuv_front": 354,
+          "yuv_back": 354,
+          "lost_buffers": 0,
+          "original_camera_config_verified": true,
+          "recovery_r16_sha256_verified": true,
+          "log": "next-kernel-variants/seccomp-camera-temporary-boot.log"
+        }
+      },
+      "one_click_integration_allowed": false
+    },
+    "camera_framework_buffers": {
+      "images": {
+        "vendor_a.img": {
+          "sha256": "683e56ff25310b54e63f580d0268b8f7051768fab61844568199ad2ae068e206",
+          "bytes": 1615413248,
+          "path": "camera-vendor-offline/vendor_a.img"
+        },
+        "vbmeta_a.img": {
+          "sha256": "84f8cd907b4c889debfbdebcd037e48fc812df2d2b60e3ff5333eca5dfe1f073",
+          "bytes": 131072,
+          "path": "camera-vendor-offline/vbmeta_a.img"
+        }
+      },
+      "rollback": [
+        "vendor_a",
+        "vbmeta_a"
+      ],
+      "device_tested": false,
+      "requires_independent_test": true,
+      "runtime_config_test": {
+        "scope": "temporary config bind mount, exact candidate file",
+        "outcome": "FAIL_PREVIEW_NO_FRAMES",
+        "camera2_private_frames": {
+          "rear": 0,
+          "front": 0
+        },
+        "camera_service_pids_stable": true,
+        "full_vendor_image_flashed": false,
+        "stock_config_restored_and_hash_verified": true,
+        "evidence": "camera-live-canary.log"
+      },
+      "one_click_integration_allowed": false,
+      "superseded_reason": "Original standalone probe did not run a Binder thread pool. Exact baseline passes with corrected diagnostic.",
+      "status": "RETIRED_NO_VENDOR_CHANGE_NEEDED_FOR_VERIFIED_CASES"
+    }
+  },
+  "combined_vbmeta_required_for_combined_install": true,
+  "requires_backup_choice_before_install": true,
+  "never_write": [
+    "userdata",
+    "metadata",
+    "misc",
+    "abl",
+    "xbl",
+    "gpt",
+    "recovery"
+  ],
+  "build_provenance": {
+    "android_base": "Official HyperOS OS3.0.5.0.VMRCNXM",
+    "kernel": "Local Marble 6.6.144 build",
+    "vendor": "Marble compatibility changes over the HyperOS vendor base",
+    "top_level_vbmeta": "Local test key",
+    "recovery": "Skyward r16",
+    "record": "buffer-seccomp-followup/春秋检测与构建来源核对.md"
+  },
+  "camera_baseline_retest": {
+    "format": "640x480 12s per test",
+    "private_front": 353,
+    "private_back": 353,
+    "yuv_front": 353,
+    "yuv_back": 354,
+    "camera_errors": 0,
+    "service_restarts": 0,
+    "combined_candidate_tested": true,
+    "source": "buffer-seccomp-followup/camera-boundaries-with-binder.cpp",
+    "private_log": "buffer-seccomp-followup/camera-fixed-private.txt",
+    "yuv_log": "buffer-seccomp-followup/camera-fixed-yuv.txt"
+  },
+  "next_kernel_variants": {
+    "rootless": "next-kernel-variants/rootless-boot-offline/verification.json",
+    "nova": "next-kernel-variants/nova-boot-offline/verification.json",
+    "source_and_runtime": "next-kernel-variants/编译与实机验收.md"
+  }
+}

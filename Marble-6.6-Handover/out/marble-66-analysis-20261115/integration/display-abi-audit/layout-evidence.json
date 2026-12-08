@@ -1,0 +1,31 @@
+{
+  "source_commit": "65014260f19ab34922f2a3a2069a90fc0191bf95",
+  "feature8": "SDE_CP_CRTC_DSPP_SIXZONE",
+  "property": "SDE_DSPP_PA_SIXZONE_V{1|2}; exact active major not yet independently resolved",
+  "struct": "drm_msm_sixzone",
+  "observed_blob_bytes": 3104,
+  "required_current_bytes": 4648,
+  "current_struct_size_ctypes_host_c_layout": 4648,
+  "current_offsets": {
+    "flags": 0,
+    "threshold": 8,
+    "adjust_p0": 12,
+    "adjust_p1": 16,
+    "sat_hold": 20,
+    "val_hold": 24,
+    "curve": 28,
+    "sat_adjust_p0": 3100,
+    "sat_adjust_p1": 3104,
+    "curve_p2": 3108
+  },
+  "legacy_without_new_fields_size_hypothesis": 3104,
+  "legacy_stock_header_verified": false,
+  "added_fields": [
+    "sat_adjust_p0",
+    "sat_adjust_p1",
+    "curve_p2[384]"
+  ],
+  "blind_padding_safe": false,
+  "reason": "3104 includes 4 bytes hypothetical legacy tail padding; new sat_adjust_p0 starts offset3100. reg_dmav4_setup_dspp_sixzone code consumes extra fields; active hardware path and zero defaults/flags semantics require proof before any conversion.",
+  "black_screen_causation": "not proven"
+}

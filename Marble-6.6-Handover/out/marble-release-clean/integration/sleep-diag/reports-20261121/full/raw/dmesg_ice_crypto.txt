@@ -1,0 +1,40 @@
+[    0.000000] ITS@0x0000000017140000: Devices Table too large, reduce ids 32->19
+[    0.000000] ITS@0x0000000017140000: Devices too large, reduce ITS pages 1024->256
+[    0.000000] ITS@0x0000000017140000: allocated 131072 Devices @86400000 (indirect, esz 8, psz 4K, shr 1)
+[    0.013660] EFI services will not be available.
+[    0.104324] usbcore: registered new device driver usb
+[    0.154411] tun: Universal TUN/TAP device driver, 1.6
+[    0.154986] device-mapper: uevent: version 1.0.3
+[    0.155007] device-mapper: ioctl: 4.48.0-ioctl (2023-03-01) initialised: dm-devel@redhat.com
+[    0.158108] input device check on
+[    0.166988] IPsec XFRM device driver
+[    0.178654] ALSA device list:
+[    0.465624] init: Loading module /lib/modules/qcom_ice.ko with args ''
+[    0.469897] init: Loaded kernel module /lib/modules/qcom_ice.ko
+[    0.738918] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-mxclvl: Failed to create device link (0x180) with 17a00000.rsc:drv@2:rpmh-regulator-mmcxlvl
+[    0.790072] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    0.873376] ufshcd-qcom 1d84000.ufshc: Found QC Inline Crypto Engine (ICE) v3.2.1
+[    0.876236] init: bool android::init::BlockDevInitializer::InitDevices(std::set<std::string>): partition(s) not found in /sys, waiting for their uevent(s): metadata, recovery_a, super, vbmeta_a, vbmeta_system_a
+[    0.989636] init: [libfs_mgr]Created logical partition mi_ext_a on device /dev/block/dm-0
+[    0.989744] init: [libfs_mgr]Created logical partition odm_a on device /dev/block/dm-1
+[    0.989839] init: [libfs_mgr]Created logical partition product_a on device /dev/block/dm-2
+[    0.989933] init: [libfs_mgr]Created logical partition system_a on device /dev/block/dm-3
+[    0.990023] init: [libfs_mgr]Created logical partition system_ext_a on device /dev/block/dm-4
+[    0.990114] init: [libfs_mgr]Created logical partition vendor_a on device /dev/block/dm-5
+[    0.990261] init: [libfs_mgr]Created logical partition vendor_dlkm_a on device /dev/block/dm-6
+[    0.992855] erofs: (device dm-3): initialized per-cpu workers successfully.
+[    0.992860] erofs: (device dm-3): mounted with root inode @ nid 58.
+[    0.993713] erofs: (device dm-4): mounted with root inode @ nid 43.
+[    0.994207] erofs: (device dm-2): mounted with root inode @ nid 40.
+[    0.994787] erofs: (device dm-5): mounted with root inode @ nid 36.
+[    0.995618] erofs: (device dm-6): mounted with root inode @ nid 36.
+[    0.997033] erofs: (device dm-1): mounted with root inode @ nid 39.
+[    0.997568] erofs: (device dm-0): mounted with root inode @ nid 38.
+[    1.080328] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[    1.925573] init: [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+[    1.929810] audit: type=1107 audit(91476088.575:4): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.adb.secure pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:build_prop:s0 tclass=property_service permissive=0'
+[    1.929881] audit: type=1107 audit(91476088.575:5): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.rom.zone pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0'
+[    1.929896] audit: type=1107 audit(91476088.575:6): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.build.recovery.version.release pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0'
+[    1.929933] audit: type=1107 audit(91476088.575:7): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=persist.backup.ntpServer pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0'
+[    1.930060] audit: type=1107 audit(91476088.575:8): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.qc.sdk.audio.ssr pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0'
+[    1.930074] audit: type=1107 audit(91476088.575:9): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=u:r:init:s0 msg='avc:  denied  { set } for property=ro.qc.sdk.audio.fluencetype pid=1 uid=0 gid=0 scontext=u:r:vendor_init:s0 tcontext=u:object_r:default_prop:s0 tclass=property_service permissive=0'

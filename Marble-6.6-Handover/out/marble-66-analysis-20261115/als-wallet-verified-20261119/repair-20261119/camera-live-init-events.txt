@@ -1,0 +1,34 @@
+11-19 16:42:21.145 12619 12619 I CamX    : [CORE_CFG][CORE   ] camxoverridesettingsfile.cpp:546 DumpData() halBufferMgrMode (0x9200cef0) = 0
+11-19 16:42:26.177 12843 12843 I CamX    : [CORE_CFG][CORE   ] camxoverridesettingsfile.cpp:546 DumpData() halBufferMgrMode (0x9200cef0) = 0
+11-19 16:42:31.178 13034 13034 I CamX    : [CORE_CFG][CORE   ] camxoverridesettingsfile.cpp:546 DumpData() #halBufferMgrMode (0x9223cef0) = 0
+11-19 16:42:36.188 13397 13397 I CamX    : [CORE_CFG][CORE   ] camxoverridesettingsfile.cpp:546 DumpData() #halBufferMgrMode (0x9223cef0) = 0
+[ 4306.044817] init: starting service 'vendor.camera-provider-2-7'...
+[ 4306.049731] init: failed write pid 12619 to memcg
+[ 4306.050842] init: failed to write pid to files: couldn't write 12619 to /sys/kernel/reserve_pool/pid: No such file or directory
+[ 4306.052630] init: ... started service 'vendor.camera-provider-2-7' has pid 12619
+[ 4306.052638] KernelSU: susfs: mark no sucompat checks for pid: '12619', exec: '/vendor/bin/hw/vendor.qti.camera.provider@2.7-service_64'
+[ 4310.399398] init: Service 'vendor.camera-provider-2-7' (pid 12619) received signal 13 from uid 1047 pid 12619
+[ 4310.399491] init: Sending signal 9 to service 'vendor.camera-provider-2-7' (pid 12619) process group...
+[ 4310.400947] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1047/pid_12619
+[ 4311.051879] init: starting service 'vendor.camera-provider-2-7'...
+[ 4311.061229] init: failed write pid 12843 to memcg
+[ 4311.063135] init: failed to write pid to files: couldn't write 12843 to /sys/kernel/reserve_pool/pid: No such file or directory
+[ 4311.067021] init: ... started service 'vendor.camera-provider-2-7' has pid 12843
+[ 4311.067364] KernelSU: susfs: mark no sucompat checks for pid: '12843', exec: '/vendor/bin/hw/vendor.qti.camera.provider@2.7-service_64'
+[ 4311.894973] init: Sending signal 9 to service 'vendor.camera-provider-2-7' (pid 12843) process group...
+[ 4311.950631] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1047/pid_12843
+[ 4311.951875] init: Control message: Processed ctl.restart for 'vendor.camera-provider-2-7' from pid: 12961 (setprop ctl.restart vendor.camera-provider-2-7)
+[ 4311.953119] init: Service 'vendor.camera-provider-2-7' (pid 12843) received signal 9 from uid 1047 pid 12843
+[ 4311.953172] init: Sending signal 9 to service 'vendor.camera-provider-2-7' (pid 12843) process group...
+[ 4311.953619] libprocessgroup: Failed to write 1 to /sys/fs/cgroup/uid_1047/pid_12843/cgroup.kill: No such file or directory
+[ 4311.953718] libprocessgroup: Failed to open /sys/fs/cgroup/uid_1047/pid_12843/cgroup.procs: No such file or directory
+[ 4316.063892] init: starting service 'vendor.camera-provider-2-7'...
+[ 4316.073451] init: failed write pid 13034 to memcg
+[ 4316.075367] init: failed to write pid to files: couldn't write 13034 to /sys/kernel/reserve_pool/pid: No such file or directory
+[ 4316.078590] KernelSU: susfs: mark no sucompat checks for pid: '13034', exec: '/vendor/bin/hw/vendor.qti.camera.provider@2.7-service_64'
+[ 4316.079152] init: ... started service 'vendor.camera-provider-2-7' has pid 13034
+[ 4320.597895] init: Service 'vendor.camera-provider-2-7' (pid 13034) received signal 13 from uid 1047 pid 13034
+[ 4320.597929] init: Sending signal 9 to service 'vendor.camera-provider-2-7' (pid 13034) process group...
+[ 4320.598696] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1047/pid_13034
+[ 4321.076823] init: starting service 'vendor.camera-provider-2-7'...
+[ 4321.091666] init: ... started service 'vendor.camera-provider-2-7' has pid 13397

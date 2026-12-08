@@ -1,0 +1,1802 @@
+{
+  "stock": {
+    "boot": {
+      "path": "stock\\boot.img",
+      "file_size": 201326592,
+      "header_version": 4,
+      "header_size": 1584,
+      "header_sha256": "18994796d0961dab8993c43e83a22efe8bbb54e990207f40f1dc6860cd58bbdd",
+      "header_page_sha256": "9705a637485a03ff6a806e2b49ff4bab848d1b0f91d99fff96427cad0790e70a",
+      "reserved_words": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_size": 46854828,
+      "ramdisk_size": 1380093,
+      "os_version_raw": 402653593,
+      "os_version": "12.0.0",
+      "os_patch_level": "2025-09",
+      "cmdline": "",
+      "boot_signature_size": 4096,
+      "kernel": {
+        "offset": 4096,
+        "size": 46854828,
+        "end": 46858924,
+        "sha256": "42c827b562da776539da12ef90e7755495b1ebd33fe16d6257e299a0530fb801",
+        "prefix_hex": "4d5a0091ffff911400000000000000000000a902000000000a0000000000000000000000000000000000000000000000000000000000000041524d6440000000"
+      },
+      "ramdisk": {
+        "offset": 46862336,
+        "size": 1380093,
+        "end": 48242429,
+        "sha256": "9cce5e72d95d18a7947697b41b34cee1bde57dd93a22152e70146126f2053ac6",
+        "prefix_hex": "02214c18f50e1500e0303730373031303030343933653001005f34316564300100032f313001002314650900e964656275675f72616d6469736b007c001f317c"
+      },
+      "boot_signature": {
+        "offset": 48242688,
+        "size": 4096,
+        "end": 48246784,
+        "sha256": "d63cd8c52b27b85068a2e02dacaf0fc9abcf29fbda94262bcb3a54b54c70ce06",
+        "prefix_hex": "415642300000000100000000000000000000024000000000000004c0000000020000000000000000000000000000002000000000000000200000000000000200"
+      },
+      "payload_end": 48246784,
+      "arm64_Image_header": {
+        "compression": "none",
+        "decompressed_file_size": 46854828,
+        "text_offset": 0,
+        "image_size": 44630016,
+        "flags": 10,
+        "page_size_encoding": 1,
+        "endianness_bit": 0,
+        "placement_bit": 1,
+        "magic": "41524d64",
+        "decompressed_sha256": "42c827b562da776539da12ef90e7755495b1ebd33fe16d6257e299a0530fb801"
+      }
+    },
+    "vendor_boot": {
+      "path": "stock\\vendor_boot.img",
+      "file_size": 100663296,
+      "header_version": 4,
+      "page_size": 4096,
+      "header_size": 2128,
+      "header_sha256": "564926d03712f88a4119684a3faaba813c4c65fd9232f164f2f2bf520609a3c2",
+      "header_page_sha256": "f71320a785b4e3cd7b87609245adf7373edd28bb859c56cb4f735d6097f85030",
+      "kernel_addr": 32768,
+      "ramdisk_addr": 16777216,
+      "tags_addr": 256,
+      "dtb_addr": 32505856,
+      "product_name": "",
+      "vendor_cmdline": "video=vfb:640x400,bpp=32,memsize=3072000 disable_dma32=on swinfo.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user mtdoops.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user bootconfig",
+      "vendor_ramdisk_size": 23773587,
+      "dtb_size": 6675213,
+      "table_size": 108,
+      "table_entries": 1,
+      "table_entry_size": 108,
+      "table_size_matches_entries": true,
+      "bootconfig_size": 85,
+      "components": {
+        "vendor_ramdisk": {
+          "offset": 4096,
+          "size": 23773587,
+          "end": 23777683,
+          "sha256": "2c4a4c937171ce150493ea92d6d3f4bad530dfabaf5aae288377a3cf8daebe92",
+          "prefix_hex": "02214c18eabc2200e0303730373031303030343933653001005f34316564300100032f3130010023143409006961766200000074000154004f38316134740012"
+        },
+        "dtb": {
+          "offset": 23781376,
+          "size": 6675213,
+          "end": 30456589,
+          "sha256": "4f61675722e69c5b1e01533db80da73fb64c6461552f22065e808db590df2093",
+          "prefix_hex": "d00dfeed000755c0000000380006ace4000000280000001100000010000000000000a8dc0006acac000000000000000000000000000000000000000100000000"
+        },
+        "ramdisk_table": {
+          "offset": 30457856,
+          "size": 108,
+          "end": 30457964,
+          "sha256": "91007c5e45d4147704f36b057965f522b83da9b5fa1e324f40d253f410712814",
+          "prefix_hex": "93c16a01000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "bootconfig": {
+          "offset": 30461952,
+          "size": 85,
+          "end": 30462037,
+          "sha256": "fbab70e49b81a2c679a7802d8e27712323ed79a2a7116bab037cf29b5198cba6",
+          "prefix_hex": "616e64726f6964626f6f742e68617264776172653d71636f6d0a616e64726f6964626f6f742e6d656d63673d310a616e64726f6964626f6f742e757362636f6e"
+        }
+      },
+      "entries": [
+        {
+          "size": 23773587,
+          "offset": 0,
+          "type": 1,
+          "name": "",
+          "board_id": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "entry_raw_sha256": "91007c5e45d4147704f36b057965f522b83da9b5fa1e324f40d253f410712814",
+          "fragment": {
+            "offset": 4096,
+            "size": 23773587,
+            "end": 23777683,
+            "sha256": "2c4a4c937171ce150493ea92d6d3f4bad530dfabaf5aae288377a3cf8daebe92",
+            "prefix_hex": "02214c18eabc2200e0303730373031303030343933653001005f34316564300100032f3130010023143409006961766200000074000154004f38316134740012"
+          },
+          "range_in_total_ramdisk": true
+        }
+      ],
+      "bootconfig_text": "androidboot.hardware=qcom\nandroidboot.memcg=1\nandroidboot.usbcontroller=a600000.dwc3\n",
+      "dtb_blobs": [
+        {
+          "relative_offset": 0,
+          "size": 480704,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "8a2ee9c9513d0505004f7a6e97da3ede861b5a22404d31ed2d089c5d42f45073"
+        },
+        {
+          "relative_offset": 480704,
+          "size": 480692,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "352ce18d510dad2218cad480f6103b8a8cbd8c0172ed662557a4f110a9f823a6"
+        },
+        {
+          "relative_offset": 961396,
+          "size": 480740,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "a22c31bb1d153bb03a54adace09afc722179e63380cf5c5f4105efa28986cf80"
+        },
+        {
+          "relative_offset": 1442136,
+          "size": 437903,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "ead0b74bd7ec219fd1dc415151bb26d3d9f49e8c3375833fa45dd1d27d5f31ad"
+        },
+        {
+          "relative_offset": 1880039,
+          "size": 437866,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "6b63e847cda6724958166edd74731d8aa266b0f625672748b335d3ea15dd899e"
+        },
+        {
+          "relative_offset": 2317905,
+          "size": 437999,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "599eb1f609b9b5a15ff484b65284db05fc6079748944fbff52b46a8a38bcff86"
+        },
+        {
+          "relative_offset": 2755904,
+          "size": 437890,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "527b26ea8d4d7aed214bee5dbc35e021a90e97d40bc4aa4d7a4eea260bf10979"
+        },
+        {
+          "relative_offset": 3193794,
+          "size": 478082,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "26820cfaf088017ee1447d8e64088739bebb365dcf77f8141e64aaaf2a6fd969"
+        },
+        {
+          "relative_offset": 3671876,
+          "size": 502106,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "62bb7d20e55ffd9aa17f1213cd54d1f23a24bdc97a56f35395471ceef9a6d205"
+        },
+        {
+          "relative_offset": 4173982,
+          "size": 498935,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "ab453afb2c7a566fd194835ceffa98ab55a3716fa92c89dbcb18bd86732aca92"
+        },
+        {
+          "relative_offset": 4672917,
+          "size": 500768,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "dd77c883b664c7216e7943bb633177fb8ed78ce0537c81ffc49ab0b8b88a64ab"
+        },
+        {
+          "relative_offset": 5173685,
+          "size": 500352,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "24e6eea29d94f9cbacb1d5c36c3f94e659ff902e1663ff84a0eaa3a983032454"
+        },
+        {
+          "relative_offset": 5674037,
+          "size": 500796,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "09c27b36cccc4f8f1a2428c563bfe5900f804b3eb087e93a96d31884ae61530f"
+        },
+        {
+          "relative_offset": 6174833,
+          "size": 500380,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "28b679b5058530eff7611f9315f9d753fc1696d4e6d6818c12b8b2b119d7152d"
+        }
+      ],
+      "dtb_consumed_bytes": 6675213,
+      "dtb_remaining_nonzero_bytes": 0,
+      "payload_end": 30466048,
+      "header_padding_nonzero_bytes": 0
+    }
+  },
+  "pixel": {
+    "boot": {
+      "path": "pixel\\boot.img",
+      "file_size": 201326592,
+      "header_version": 4,
+      "header_size": 1584,
+      "header_sha256": "5baf412551910c2b3c0a7ca96b05c285d161449ed45611af35e7432cd66cf768",
+      "header_page_sha256": "7914d9c2a9cc4416ca79c91dc075f97e9ba7a52b51956aa4ef0b42bca90c68c2",
+      "reserved_words": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_size": 37263872,
+      "ramdisk_size": 2824553,
+      "os_version_raw": 570425771,
+      "os_version": "17.0.0",
+      "os_patch_level": "2026-11",
+      "cmdline": "",
+      "boot_signature_size": 0,
+      "kernel": {
+        "offset": 4096,
+        "size": 37263872,
+        "end": 37267968,
+        "sha256": "24c16d27941b62d6bf6b3feee74d66734c7f53f6cbeb9a6aff0db7819e431ae0",
+        "prefix_hex": "4d5a40fa19407514000000000000000000004502000000000a0000000000000000000000000000000000000000000000000000000000000041524d6440000000"
+      },
+      "ramdisk": {
+        "offset": 37269504,
+        "size": 2824553,
+        "end": 40094057,
+        "sha256": "cc95133318f7e59f39f417f7bc5e6a9a907dada7f0f8d3cc9e54fae3fe5b5e4c",
+        "prefix_hex": "02214c1861192b00e0303730373031303030343933653001005f34316564300100032f313001002314650900e964656275675f72616d6469736b007c001f317c"
+      },
+      "boot_signature": null,
+      "payload_end": 40095744,
+      "arm64_Image_header": {
+        "compression": "none",
+        "decompressed_file_size": 37263872,
+        "text_offset": 0,
+        "image_size": 38076416,
+        "flags": 10,
+        "page_size_encoding": 1,
+        "endianness_bit": 0,
+        "placement_bit": 1,
+        "magic": "41524d64",
+        "decompressed_sha256": "24c16d27941b62d6bf6b3feee74d66734c7f53f6cbeb9a6aff0db7819e431ae0"
+      }
+    },
+    "vendor_boot": {
+      "path": "pixel\\vendor_boot.img",
+      "file_size": 100663296,
+      "header_version": 4,
+      "page_size": 4096,
+      "header_size": 2128,
+      "header_sha256": "1236edb93b97db90dd6552e68e9f9eb0e31cfa5cd12310adbddc479711883587",
+      "header_page_sha256": "d93efcaa3d8f5ee407192372d678a7eac98ae8fe2022e04849292a6ee4a30db3",
+      "kernel_addr": 32768,
+      "ramdisk_addr": 16777216,
+      "tags_addr": 256,
+      "dtb_addr": 32505856,
+      "product_name": "",
+      "vendor_cmdline": "disable_dma32=on log_buf_len=1M printk.devkmsg=on scsi_mod.scan=sync bootconfig",
+      "vendor_ramdisk_size": 6113113,
+      "dtb_size": 2004900,
+      "table_size": 216,
+      "table_entries": 2,
+      "table_entry_size": 108,
+      "table_size_matches_entries": true,
+      "bootconfig_size": 159,
+      "components": {
+        "vendor_ramdisk": {
+          "offset": 4096,
+          "size": 6113113,
+          "end": 6117209,
+          "sha256": "4718df705c1f3222973954a71907f01cc4e2091b65751a24576f403bffe01eaf",
+          "prefix_hex": "02214c1862832e00e0303730373031303030343933653001005f34316564300100032f31300100222431340a00f90766697273745f73746167655f72616d6469"
+        },
+        "dtb": {
+          "offset": 6119424,
+          "size": 2004900,
+          "end": 8124324,
+          "sha256": "9a30728cdf6f49ad0098665270fe58047b8ba70f44272e68176aa8fd9702d630",
+          "prefix_hex": "d00dfeed000788f7000000380006dd38000000280000001100000010000000000000abbf0006dd00000000000000000000000000000000000000000100000000"
+        },
+        "ramdisk_table": {
+          "offset": 8126464,
+          "size": 216,
+          "end": 8126680,
+          "sha256": "fff05373c5fcf481b09301e950d713cbc53357977ee170e278e4e4c3236fea6b",
+          "prefix_hex": "6a832e00000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "bootconfig": {
+          "offset": 8130560,
+          "size": 159,
+          "end": 8130719,
+          "sha256": "62bff469bd7f9a1808abcefdac59058652746d7271951ff30a89c61c760545e7",
+          "prefix_hex": "616e64726f6964626f6f742e68617264776172653d71636f6d0a616e64726f6964626f6f742e6c6f61645f6d6f64756c65735f706172616c6c656c3d70657266"
+        }
+      },
+      "entries": [
+        {
+          "size": 3048298,
+          "offset": 0,
+          "type": 1,
+          "name": "",
+          "board_id": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "entry_raw_sha256": "915c8652b3df1e71a06f3c5eeec6fee6f714c09b22e8be14bde1fb720679130f",
+          "fragment": {
+            "offset": 4096,
+            "size": 3048298,
+            "end": 3052394,
+            "sha256": "5644a5a7f3d65cf433acfe26e2443998882c04455d25dfc107d4a7e51f90e21c",
+            "prefix_hex": "02214c1862832e00e0303730373031303030343933653001005f34316564300100032f31300100222431340a00f90766697273745f73746167655f72616d6469"
+          },
+          "range_in_total_ramdisk": true
+        },
+        {
+          "size": 3064815,
+          "offset": 3048298,
+          "type": 3,
+          "name": "dlkm",
+          "board_id": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "entry_raw_sha256": "deacdb74eaf4c9e2ce4d36b882d848eeccc3f49830217ad7b00c7aa9c785eeba",
+          "fragment": {
+            "offset": 3052394,
+            "size": 3064815,
+            "end": 6117209,
+            "sha256": "843fe457f3f20907769a09eadb602c7ddf70279573a84cfab50510345ca5bbd1",
+            "prefix_hex": "02214c18ce122600e0303730373031303030343933653001005f34316564300100032f313001002314340900696c696200000074001f31740044176374008c2f"
+          },
+          "range_in_total_ramdisk": true
+        }
+      ],
+      "bootconfig_text": "androidboot.hardware=qcom\nandroidboot.load_modules_parallel=performance\nandroidboot.memcg=1\nandroidboot.serialconsole=0\nandroidboot.usbcontroller=a600000.dwc3\n",
+      "dtb_blobs": [
+        {
+          "relative_offset": 0,
+          "size": 493815,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "7776020578be5ed9656c857e934ef6382a3be56bbdac474c5876384a061ad9bc"
+        },
+        {
+          "relative_offset": 493815,
+          "size": 490609,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "39ace676042021e37aa6a3cf1dcd7a27ee1379a9af15ba3a5268f2847b514d90"
+        },
+        {
+          "relative_offset": 984424,
+          "size": 510446,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "3b3c7b2a82e187e242042bbf112185ac2cce979d9ff1f326b33916e016adcc6c"
+        },
+        {
+          "relative_offset": 1494870,
+          "size": 510030,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "2f6895a2e6d684c82de70ef3565241976490dd82cd057e6cea5346a774ef00ab"
+        }
+      ],
+      "dtb_consumed_bytes": 2004900,
+      "dtb_remaining_nonzero_bytes": 0,
+      "payload_end": 8134656,
+      "header_padding_nonzero_bytes": 0
+    }
+  },
+  "device_backup": {
+    "boot": {
+      "path": "device-readonly\\boot-backups\\20261115T114714Z\\boot_a.img",
+      "file_size": 201326592,
+      "header_version": 4,
+      "header_size": 1584,
+      "header_sha256": "c878f098f1f61138a948dbf8362ddeb6a8e0003d866e3bd0664f017522187c59",
+      "header_page_sha256": "095de4d1645a5c212d5ea0fe7fdf68e5bb126b1087fc2d82cd75bc86a25911c4",
+      "reserved_words": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_size": 41012384,
+      "ramdisk_size": 1380093,
+      "os_version_raw": 402653593,
+      "os_version": "12.0.0",
+      "os_patch_level": "2025-09",
+      "cmdline": "",
+      "boot_signature_size": 4096,
+      "kernel": {
+        "offset": 4096,
+        "size": 41012384,
+        "end": 41016480,
+        "sha256": "9c52d9ece7e8f813b0a8c0efe3225c18078501f67e8159e071963cd59219b561",
+        "prefix_hex": "4d5a0091ff9b9b14000000000000000000006b02000000000a0000000000000000000000000000000000000000000000000000000000000041524d6440000000"
+      },
+      "ramdisk": {
+        "offset": 41017344,
+        "size": 1380093,
+        "end": 42397437,
+        "sha256": "9cce5e72d95d18a7947697b41b34cee1bde57dd93a22152e70146126f2053ac6",
+        "prefix_hex": "02214c18f50e1500e0303730373031303030343933653001005f34316564300100032f313001002314650900e964656275675f72616d6469736b007c001f317c"
+      },
+      "boot_signature": {
+        "offset": 42397696,
+        "size": 4096,
+        "end": 42401792,
+        "sha256": "d63cd8c52b27b85068a2e02dacaf0fc9abcf29fbda94262bcb3a54b54c70ce06",
+        "prefix_hex": "415642300000000100000000000000000000024000000000000004c0000000020000000000000000000000000000002000000000000000200000000000000200"
+      },
+      "payload_end": 42401792,
+      "arm64_Image_header": {
+        "compression": "none",
+        "decompressed_file_size": 41012384,
+        "text_offset": 0,
+        "image_size": 40566784,
+        "flags": 10,
+        "page_size_encoding": 1,
+        "endianness_bit": 0,
+        "placement_bit": 1,
+        "magic": "41524d64",
+        "decompressed_sha256": "9c52d9ece7e8f813b0a8c0efe3225c18078501f67e8159e071963cd59219b561"
+      }
+    },
+    "vendor_boot": {
+      "path": "device-readonly\\boot-backups\\20261115T114714Z\\vendor_boot_a.img",
+      "file_size": 100663296,
+      "header_version": 4,
+      "page_size": 4096,
+      "header_size": 2128,
+      "header_sha256": "9b00f468ac4f125d2cd5f0e2410e9f6a41df5659d0ea0a64a3a84f4da9c1b9a2",
+      "header_page_sha256": "ae0d767f85ee1dd2b09d670be3b859e6bef8ef9e96619c936bf93d6907e970a7",
+      "kernel_addr": 32768,
+      "ramdisk_addr": 16777216,
+      "tags_addr": 256,
+      "dtb_addr": 32505856,
+      "product_name": "",
+      "vendor_cmdline": "video=vfb:640x400,bpp=32,memsize=3072000 disable_dma32=on swinfo.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user mtdoops.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user bootconfig",
+      "vendor_ramdisk_size": 21900136,
+      "dtb_size": 478407,
+      "table_size": 108,
+      "table_entries": 1,
+      "table_entry_size": 108,
+      "table_size_matches_entries": true,
+      "bootconfig_size": 85,
+      "components": {
+        "vendor_ramdisk": {
+          "offset": 4096,
+          "size": 21900136,
+          "end": 21904232,
+          "sha256": "fe7470c82715aa30b8da3d2adab17e61ad535622e098caa92612b7b6499072ad",
+          "prefix_hex": "02214c187c8d2200703037303730313001003041344107005f34314544300100038f32364144354246302000042f314638000414340900696176620000007400"
+        },
+        "dtb": {
+          "offset": 21905408,
+          "size": 478407,
+          "end": 22383815,
+          "sha256": "d3e91bd27d3ce77a672c6bad970433bc8ff27053cd73d9c5f780353a20b86a05",
+          "prefix_hex": "d00dfeed00074cc7000000380006a39c000000280000001100000010000000000000a92b0006a364000000000000000000000000000000000000000100000000"
+        },
+        "ramdisk_table": {
+          "offset": 22384640,
+          "size": 108,
+          "end": 22384748,
+          "sha256": "b24afcf7fc97dd8913e23f68c23a76538842982735b79e0288593c3f73cbb6ce",
+          "prefix_hex": "682b4e01000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "bootconfig": {
+          "offset": 22388736,
+          "size": 85,
+          "end": 22388821,
+          "sha256": "fbab70e49b81a2c679a7802d8e27712323ed79a2a7116bab037cf29b5198cba6",
+          "prefix_hex": "616e64726f6964626f6f742e68617264776172653d71636f6d0a616e64726f6964626f6f742e6d656d63673d310a616e64726f6964626f6f742e757362636f6e"
+        }
+      },
+      "entries": [
+        {
+          "size": 21900136,
+          "offset": 0,
+          "type": 1,
+          "name": "",
+          "board_id": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "entry_raw_sha256": "b24afcf7fc97dd8913e23f68c23a76538842982735b79e0288593c3f73cbb6ce",
+          "fragment": {
+            "offset": 4096,
+            "size": 21900136,
+            "end": 21904232,
+            "sha256": "fe7470c82715aa30b8da3d2adab17e61ad535622e098caa92612b7b6499072ad",
+            "prefix_hex": "02214c187c8d2200703037303730313001003041344107005f34314544300100038f32364144354246302000042f314638000414340900696176620000007400"
+          },
+          "range_in_total_ramdisk": true
+        }
+      ],
+      "bootconfig_text": "androidboot.hardware=qcom\nandroidboot.memcg=1\nandroidboot.usbcontroller=a600000.dwc3\n",
+      "dtb_blobs": [
+        {
+          "relative_offset": 0,
+          "size": 478407,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "d3e91bd27d3ce77a672c6bad970433bc8ff27053cd73d9c5f780353a20b86a05"
+        }
+      ],
+      "dtb_consumed_bytes": 478407,
+      "dtb_remaining_nonzero_bytes": 0,
+      "payload_end": 22392832,
+      "header_padding_nonzero_bytes": 0
+    }
+  },
+  "candidate": {
+    "boot": {
+      "path": "candidate-v4-device\\boot.img",
+      "file_size": 201326592,
+      "header_version": 4,
+      "header_size": 1584,
+      "header_sha256": "d8d6444e463116c769510fa4b0ca9341e7ec59a598b52e236226535c0afbf4dc",
+      "header_page_sha256": "28c2dc19108aa96db82f41b2cf1eaf7e3c5906b201d7137342241a5887e6227e",
+      "reserved_words": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel_size": 37263872,
+      "ramdisk_size": 1380093,
+      "os_version_raw": 402653593,
+      "os_version": "12.0.0",
+      "os_patch_level": "2025-09",
+      "cmdline": "loglevel=7 ignore_loglevel printk.time=1 initcall_debug log_buf_len=4M",
+      "boot_signature_size": 0,
+      "kernel": {
+        "offset": 4096,
+        "size": 37263872,
+        "end": 37267968,
+        "sha256": "24c16d27941b62d6bf6b3feee74d66734c7f53f6cbeb9a6aff0db7819e431ae0",
+        "prefix_hex": "4d5a40fa19407514000000000000000000004502000000000a0000000000000000000000000000000000000000000000000000000000000041524d6440000000"
+      },
+      "ramdisk": {
+        "offset": 37269504,
+        "size": 1380093,
+        "end": 38649597,
+        "sha256": "9cce5e72d95d18a7947697b41b34cee1bde57dd93a22152e70146126f2053ac6",
+        "prefix_hex": "02214c18f50e1500e0303730373031303030343933653001005f34316564300100032f313001002314650900e964656275675f72616d6469736b007c001f317c"
+      },
+      "boot_signature": null,
+      "payload_end": 38649856,
+      "arm64_Image_header": {
+        "compression": "none",
+        "decompressed_file_size": 37263872,
+        "text_offset": 0,
+        "image_size": 38076416,
+        "flags": 10,
+        "page_size_encoding": 1,
+        "endianness_bit": 0,
+        "placement_bit": 1,
+        "magic": "41524d64",
+        "decompressed_sha256": "24c16d27941b62d6bf6b3feee74d66734c7f53f6cbeb9a6aff0db7819e431ae0"
+      }
+    },
+    "vendor_boot": {
+      "path": "candidate-v4-device\\vendor_boot.img",
+      "file_size": 100663296,
+      "header_version": 4,
+      "page_size": 4096,
+      "header_size": 2128,
+      "header_sha256": "88496f3596f87550d3aa77a3a30d1272b419727c5db37150ca685426b71cc031",
+      "header_page_sha256": "1ccebbfa79b3d1ad8f2db9932f59e59c34804db2f3838dc2159225e60561dc22",
+      "kernel_addr": 32768,
+      "ramdisk_addr": 16777216,
+      "tags_addr": 256,
+      "dtb_addr": 32505856,
+      "product_name": "",
+      "vendor_cmdline": "video=vfb:640x400,bpp=32,memsize=3072000 disable_dma32=on swinfo.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user mtdoops.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user bootconfig",
+      "vendor_ramdisk_size": 2555180,
+      "dtb_size": 2004900,
+      "table_size": 108,
+      "table_entries": 1,
+      "table_entry_size": 108,
+      "table_size_matches_entries": true,
+      "bootconfig_size": 85,
+      "components": {
+        "vendor_ramdisk": {
+          "offset": 4096,
+          "size": 2555180,
+          "end": 2559276,
+          "sha256": "826ebdd100df2651f116ea0395ea59edc23feb610b2e11d47ce3216060e339af",
+          "prefix_hex": "1f8b08000000000002ffec7d775c9357f7f8f3248c2480b29783a0ad85880ac87494b014141789abdab2359169000527606b51b415abd58a03b58360b56ab595"
+        },
+        "dtb": {
+          "offset": 2560000,
+          "size": 2004900,
+          "end": 4564900,
+          "sha256": "9a30728cdf6f49ad0098665270fe58047b8ba70f44272e68176aa8fd9702d630",
+          "prefix_hex": "d00dfeed000788f7000000380006dd38000000280000001100000010000000000000abbf0006dd00000000000000000000000000000000000000000100000000"
+        },
+        "ramdisk_table": {
+          "offset": 4567040,
+          "size": 108,
+          "end": 4567148,
+          "sha256": "534642f739d744f8cf5f8cd76348163e680409c9ea801b4e9211101fcffaf7fa",
+          "prefix_hex": "2cfd2600000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "bootconfig": {
+          "offset": 4571136,
+          "size": 85,
+          "end": 4571221,
+          "sha256": "fbab70e49b81a2c679a7802d8e27712323ed79a2a7116bab037cf29b5198cba6",
+          "prefix_hex": "616e64726f6964626f6f742e68617264776172653d71636f6d0a616e64726f6964626f6f742e6d656d63673d310a616e64726f6964626f6f742e757362636f6e"
+        }
+      },
+      "entries": [
+        {
+          "size": 2555180,
+          "offset": 0,
+          "type": 1,
+          "name": "",
+          "board_id": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "entry_raw_sha256": "534642f739d744f8cf5f8cd76348163e680409c9ea801b4e9211101fcffaf7fa",
+          "fragment": {
+            "offset": 4096,
+            "size": 2555180,
+            "end": 2559276,
+            "sha256": "826ebdd100df2651f116ea0395ea59edc23feb610b2e11d47ce3216060e339af",
+            "prefix_hex": "1f8b08000000000002ffec7d775c9357f7f8f3248c2480b29783a0ad85880ac87494b014141789abdab2359169000527606b51b415abd58a03b58360b56ab595"
+          },
+          "range_in_total_ramdisk": true
+        }
+      ],
+      "bootconfig_text": "androidboot.hardware=qcom\nandroidboot.memcg=1\nandroidboot.usbcontroller=a600000.dwc3\n",
+      "dtb_blobs": [
+        {
+          "relative_offset": 0,
+          "size": 493815,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "7776020578be5ed9656c857e934ef6382a3be56bbdac474c5876384a061ad9bc"
+        },
+        {
+          "relative_offset": 493815,
+          "size": 490609,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "39ace676042021e37aa6a3cf1dcd7a27ee1379a9af15ba3a5268f2847b514d90"
+        },
+        {
+          "relative_offset": 984424,
+          "size": 510446,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "3b3c7b2a82e187e242042bbf112185ac2cce979d9ff1f326b33916e016adcc6c"
+        },
+        {
+          "relative_offset": 1494870,
+          "size": 510030,
+          "version": 17,
+          "last_comp_version": 16,
+          "boot_cpuid_phys": 0,
+          "sha256": "2f6895a2e6d684c82de70ef3565241976490dd82cd057e6cea5346a774ef00ab"
+        }
+      ],
+      "dtb_consumed_bytes": 2004900,
+      "dtb_remaining_nonzero_bytes": 0,
+      "payload_end": 4575232,
+      "header_padding_nonzero_bytes": 0
+    }
+  },
+  "differences_from_candidate": {
+    "stock": {
+      "boot": {
+        "arm64_Image_header": {
+          "base": {
+            "compression": "none",
+            "decompressed_file_size": 46854828,
+            "text_offset": 0,
+            "image_size": 44630016,
+            "flags": 10,
+            "page_size_encoding": 1,
+            "endianness_bit": 0,
+            "placement_bit": 1,
+            "magic": "41524d64",
+            "decompressed_sha256": "42c827b562da776539da12ef90e7755495b1ebd33fe16d6257e299a0530fb801"
+          },
+          "candidate": {
+            "compression": "none",
+            "decompressed_file_size": 37263872,
+            "text_offset": 0,
+            "image_size": 38076416,
+            "flags": 10,
+            "page_size_encoding": 1,
+            "endianness_bit": 0,
+            "placement_bit": 1,
+            "magic": "41524d64",
+            "decompressed_sha256": "24c16d27941b62d6bf6b3feee74d66734c7f53f6cbeb9a6aff0db7819e431ae0"
+          }
+        },
+        "boot_signature": {
+          "base": {
+            "offset": 48242688,
+            "size": 4096,
+            "end": 48246784,
+            "sha256": "d63cd8c52b27b85068a2e02dacaf0fc9abcf29fbda94262bcb3a54b54c70ce06",
+            "prefix_hex": "415642300000000100000000000000000000024000000000000004c0000000020000000000000000000000000000002000000000000000200000000000000200"
+          },
+          "candidate": null
+        },
+        "boot_signature_size": {
+          "base": 4096,
+          "candidate": 0
+        },
+        "cmdline": {
+          "base": "",
+          "candidate": "loglevel=7 ignore_loglevel printk.time=1 initcall_debug log_buf_len=4M"
+        },
+        "header_page_sha256": {
+          "base": "9705a637485a03ff6a806e2b49ff4bab848d1b0f91d99fff96427cad0790e70a",
+          "candidate": "28c2dc19108aa96db82f41b2cf1eaf7e3c5906b201d7137342241a5887e6227e"
+        },
+        "header_sha256": {
+          "base": "18994796d0961dab8993c43e83a22efe8bbb54e990207f40f1dc6860cd58bbdd",
+          "candidate": "d8d6444e463116c769510fa4b0ca9341e7ec59a598b52e236226535c0afbf4dc"
+        },
+        "kernel": {
+          "base": {
+            "offset": 4096,
+            "size": 46854828,
+            "end": 46858924,
+            "sha256": "42c827b562da776539da12ef90e7755495b1ebd33fe16d6257e299a0530fb801",
+            "prefix_hex": "4d5a0091ffff911400000000000000000000a902000000000a0000000000000000000000000000000000000000000000000000000000000041524d6440000000"
+          },
+          "candidate": {
+            "offset": 4096,
+            "size": 37263872,
+            "end": 37267968,
+            "sha256": "24c16d27941b62d6bf6b3feee74d66734c7f53f6cbeb9a6aff0db7819e431ae0",
+            "prefix_hex": "4d5a40fa19407514000000000000000000004502000000000a0000000000000000000000000000000000000000000000000000000000000041524d6440000000"
+          }
+        },
+        "kernel_size": {
+          "base": 46854828,
+          "candidate": 37263872
+        },
+        "path": {
+          "base": "stock\\boot.img",
+          "candidate": "candidate-v4-device\\boot.img"
+        },
+        "payload_end": {
+          "base": 48246784,
+          "candidate": 38649856
+        },
+        "ramdisk": {
+          "base": {
+            "offset": 46862336,
+            "size": 1380093,
+            "end": 48242429,
+            "sha256": "9cce5e72d95d18a7947697b41b34cee1bde57dd93a22152e70146126f2053ac6",
+            "prefix_hex": "02214c18f50e1500e0303730373031303030343933653001005f34316564300100032f313001002314650900e964656275675f72616d6469736b007c001f317c"
+          },
+          "candidate": {
+            "offset": 37269504,
+            "size": 1380093,
+            "end": 38649597,
+            "sha256": "9cce5e72d95d18a7947697b41b34cee1bde57dd93a22152e70146126f2053ac6",
+            "prefix_hex": "02214c18f50e1500e0303730373031303030343933653001005f34316564300100032f313001002314650900e964656275675f72616d6469736b007c001f317c"
+          }
+        }
+      },
+      "vendor_boot": {
+        "components": {
+          "base": {
+            "vendor_ramdisk": {
+              "offset": 4096,
+              "size": 23773587,
+              "end": 23777683,
+              "sha256": "2c4a4c937171ce150493ea92d6d3f4bad530dfabaf5aae288377a3cf8daebe92",
+              "prefix_hex": "02214c18eabc2200e0303730373031303030343933653001005f34316564300100032f3130010023143409006961766200000074000154004f38316134740012"
+            },
+            "dtb": {
+              "offset": 23781376,
+              "size": 6675213,
+              "end": 30456589,
+              "sha256": "4f61675722e69c5b1e01533db80da73fb64c6461552f22065e808db590df2093",
+              "prefix_hex": "d00dfeed000755c0000000380006ace4000000280000001100000010000000000000a8dc0006acac000000000000000000000000000000000000000100000000"
+            },
+            "ramdisk_table": {
+              "offset": 30457856,
+              "size": 108,
+              "end": 30457964,
+              "sha256": "91007c5e45d4147704f36b057965f522b83da9b5fa1e324f40d253f410712814",
+              "prefix_hex": "93c16a01000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "bootconfig": {
+              "offset": 30461952,
+              "size": 85,
+              "end": 30462037,
+              "sha256": "fbab70e49b81a2c679a7802d8e27712323ed79a2a7116bab037cf29b5198cba6",
+              "prefix_hex": "616e64726f6964626f6f742e68617264776172653d71636f6d0a616e64726f6964626f6f742e6d656d63673d310a616e64726f6964626f6f742e757362636f6e"
+            }
+          },
+          "candidate": {
+            "vendor_ramdisk": {
+              "offset": 4096,
+              "size": 2555180,
+              "end": 2559276,
+              "sha256": "826ebdd100df2651f116ea0395ea59edc23feb610b2e11d47ce3216060e339af",
+              "prefix_hex": "1f8b08000000000002ffec7d775c9357f7f8f3248c2480b29783a0ad85880ac87494b014141789abdab2359169000527606b51b415abd58a03b58360b56ab595"
+            },
+            "dtb": {
+              "offset": 2560000,
+              "size": 2004900,
+              "end": 4564900,
+              "sha256": "9a30728cdf6f49ad0098665270fe58047b8ba70f44272e68176aa8fd9702d630",
+              "prefix_hex": "d00dfeed000788f7000000380006dd38000000280000001100000010000000000000abbf0006dd00000000000000000000000000000000000000000100000000"
+            },
+            "ramdisk_table": {
+              "offset": 4567040,
+              "size": 108,
+              "end": 4567148,
+              "sha256": "534642f739d744f8cf5f8cd76348163e680409c9ea801b4e9211101fcffaf7fa",
+              "prefix_hex": "2cfd2600000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "bootconfig": {
+              "offset": 4571136,
+              "size": 85,
+              "end": 4571221,
+              "sha256": "fbab70e49b81a2c679a7802d8e27712323ed79a2a7116bab037cf29b5198cba6",
+              "prefix_hex": "616e64726f6964626f6f742e68617264776172653d71636f6d0a616e64726f6964626f6f742e6d656d63673d310a616e64726f6964626f6f742e757362636f6e"
+            }
+          }
+        },
+        "dtb_blobs": {
+          "base": [
+            {
+              "relative_offset": 0,
+              "size": 480704,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "8a2ee9c9513d0505004f7a6e97da3ede861b5a22404d31ed2d089c5d42f45073"
+            },
+            {
+              "relative_offset": 480704,
+              "size": 480692,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "352ce18d510dad2218cad480f6103b8a8cbd8c0172ed662557a4f110a9f823a6"
+            },
+            {
+              "relative_offset": 961396,
+              "size": 480740,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "a22c31bb1d153bb03a54adace09afc722179e63380cf5c5f4105efa28986cf80"
+            },
+            {
+              "relative_offset": 1442136,
+              "size": 437903,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "ead0b74bd7ec219fd1dc415151bb26d3d9f49e8c3375833fa45dd1d27d5f31ad"
+            },
+            {
+              "relative_offset": 1880039,
+              "size": 437866,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "6b63e847cda6724958166edd74731d8aa266b0f625672748b335d3ea15dd899e"
+            },
+            {
+              "relative_offset": 2317905,
+              "size": 437999,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "599eb1f609b9b5a15ff484b65284db05fc6079748944fbff52b46a8a38bcff86"
+            },
+            {
+              "relative_offset": 2755904,
+              "size": 437890,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "527b26ea8d4d7aed214bee5dbc35e021a90e97d40bc4aa4d7a4eea260bf10979"
+            },
+            {
+              "relative_offset": 3193794,
+              "size": 478082,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "26820cfaf088017ee1447d8e64088739bebb365dcf77f8141e64aaaf2a6fd969"
+            },
+            {
+              "relative_offset": 3671876,
+              "size": 502106,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "62bb7d20e55ffd9aa17f1213cd54d1f23a24bdc97a56f35395471ceef9a6d205"
+            },
+            {
+              "relative_offset": 4173982,
+              "size": 498935,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "ab453afb2c7a566fd194835ceffa98ab55a3716fa92c89dbcb18bd86732aca92"
+            },
+            {
+              "relative_offset": 4672917,
+              "size": 500768,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "dd77c883b664c7216e7943bb633177fb8ed78ce0537c81ffc49ab0b8b88a64ab"
+            },
+            {
+              "relative_offset": 5173685,
+              "size": 500352,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "24e6eea29d94f9cbacb1d5c36c3f94e659ff902e1663ff84a0eaa3a983032454"
+            },
+            {
+              "relative_offset": 5674037,
+              "size": 500796,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "09c27b36cccc4f8f1a2428c563bfe5900f804b3eb087e93a96d31884ae61530f"
+            },
+            {
+              "relative_offset": 6174833,
+              "size": 500380,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "28b679b5058530eff7611f9315f9d753fc1696d4e6d6818c12b8b2b119d7152d"
+            }
+          ],
+          "candidate": [
+            {
+              "relative_offset": 0,
+              "size": 493815,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "7776020578be5ed9656c857e934ef6382a3be56bbdac474c5876384a061ad9bc"
+            },
+            {
+              "relative_offset": 493815,
+              "size": 490609,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "39ace676042021e37aa6a3cf1dcd7a27ee1379a9af15ba3a5268f2847b514d90"
+            },
+            {
+              "relative_offset": 984424,
+              "size": 510446,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "3b3c7b2a82e187e242042bbf112185ac2cce979d9ff1f326b33916e016adcc6c"
+            },
+            {
+              "relative_offset": 1494870,
+              "size": 510030,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "2f6895a2e6d684c82de70ef3565241976490dd82cd057e6cea5346a774ef00ab"
+            }
+          ]
+        },
+        "dtb_consumed_bytes": {
+          "base": 6675213,
+          "candidate": 2004900
+        },
+        "dtb_size": {
+          "base": 6675213,
+          "candidate": 2004900
+        },
+        "entries": {
+          "base": [
+            {
+              "size": 23773587,
+              "offset": 0,
+              "type": 1,
+              "name": "",
+              "board_id": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "entry_raw_sha256": "91007c5e45d4147704f36b057965f522b83da9b5fa1e324f40d253f410712814",
+              "fragment": {
+                "offset": 4096,
+                "size": 23773587,
+                "end": 23777683,
+                "sha256": "2c4a4c937171ce150493ea92d6d3f4bad530dfabaf5aae288377a3cf8daebe92",
+                "prefix_hex": "02214c18eabc2200e0303730373031303030343933653001005f34316564300100032f3130010023143409006961766200000074000154004f38316134740012"
+              },
+              "range_in_total_ramdisk": true
+            }
+          ],
+          "candidate": [
+            {
+              "size": 2555180,
+              "offset": 0,
+              "type": 1,
+              "name": "",
+              "board_id": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "entry_raw_sha256": "534642f739d744f8cf5f8cd76348163e680409c9ea801b4e9211101fcffaf7fa",
+              "fragment": {
+                "offset": 4096,
+                "size": 2555180,
+                "end": 2559276,
+                "sha256": "826ebdd100df2651f116ea0395ea59edc23feb610b2e11d47ce3216060e339af",
+                "prefix_hex": "1f8b08000000000002ffec7d775c9357f7f8f3248c2480b29783a0ad85880ac87494b014141789abdab2359169000527606b51b415abd58a03b58360b56ab595"
+              },
+              "range_in_total_ramdisk": true
+            }
+          ]
+        },
+        "header_page_sha256": {
+          "base": "f71320a785b4e3cd7b87609245adf7373edd28bb859c56cb4f735d6097f85030",
+          "candidate": "1ccebbfa79b3d1ad8f2db9932f59e59c34804db2f3838dc2159225e60561dc22"
+        },
+        "header_sha256": {
+          "base": "564926d03712f88a4119684a3faaba813c4c65fd9232f164f2f2bf520609a3c2",
+          "candidate": "88496f3596f87550d3aa77a3a30d1272b419727c5db37150ca685426b71cc031"
+        },
+        "path": {
+          "base": "stock\\vendor_boot.img",
+          "candidate": "candidate-v4-device\\vendor_boot.img"
+        },
+        "payload_end": {
+          "base": 30466048,
+          "candidate": 4575232
+        },
+        "vendor_ramdisk_size": {
+          "base": 23773587,
+          "candidate": 2555180
+        }
+      }
+    },
+    "pixel": {
+      "boot": {
+        "cmdline": {
+          "base": "",
+          "candidate": "loglevel=7 ignore_loglevel printk.time=1 initcall_debug log_buf_len=4M"
+        },
+        "header_page_sha256": {
+          "base": "7914d9c2a9cc4416ca79c91dc075f97e9ba7a52b51956aa4ef0b42bca90c68c2",
+          "candidate": "28c2dc19108aa96db82f41b2cf1eaf7e3c5906b201d7137342241a5887e6227e"
+        },
+        "header_sha256": {
+          "base": "5baf412551910c2b3c0a7ca96b05c285d161449ed45611af35e7432cd66cf768",
+          "candidate": "d8d6444e463116c769510fa4b0ca9341e7ec59a598b52e236226535c0afbf4dc"
+        },
+        "os_patch_level": {
+          "base": "2026-11",
+          "candidate": "2025-09"
+        },
+        "os_version": {
+          "base": "17.0.0",
+          "candidate": "12.0.0"
+        },
+        "os_version_raw": {
+          "base": 570425771,
+          "candidate": 402653593
+        },
+        "path": {
+          "base": "pixel\\boot.img",
+          "candidate": "candidate-v4-device\\boot.img"
+        },
+        "payload_end": {
+          "base": 40095744,
+          "candidate": 38649856
+        },
+        "ramdisk": {
+          "base": {
+            "offset": 37269504,
+            "size": 2824553,
+            "end": 40094057,
+            "sha256": "cc95133318f7e59f39f417f7bc5e6a9a907dada7f0f8d3cc9e54fae3fe5b5e4c",
+            "prefix_hex": "02214c1861192b00e0303730373031303030343933653001005f34316564300100032f313001002314650900e964656275675f72616d6469736b007c001f317c"
+          },
+          "candidate": {
+            "offset": 37269504,
+            "size": 1380093,
+            "end": 38649597,
+            "sha256": "9cce5e72d95d18a7947697b41b34cee1bde57dd93a22152e70146126f2053ac6",
+            "prefix_hex": "02214c18f50e1500e0303730373031303030343933653001005f34316564300100032f313001002314650900e964656275675f72616d6469736b007c001f317c"
+          }
+        },
+        "ramdisk_size": {
+          "base": 2824553,
+          "candidate": 1380093
+        }
+      },
+      "vendor_boot": {
+        "bootconfig_size": {
+          "base": 159,
+          "candidate": 85
+        },
+        "bootconfig_text": {
+          "base": "androidboot.hardware=qcom\nandroidboot.load_modules_parallel=performance\nandroidboot.memcg=1\nandroidboot.serialconsole=0\nandroidboot.usbcontroller=a600000.dwc3\n",
+          "candidate": "androidboot.hardware=qcom\nandroidboot.memcg=1\nandroidboot.usbcontroller=a600000.dwc3\n"
+        },
+        "components": {
+          "base": {
+            "vendor_ramdisk": {
+              "offset": 4096,
+              "size": 6113113,
+              "end": 6117209,
+              "sha256": "4718df705c1f3222973954a71907f01cc4e2091b65751a24576f403bffe01eaf",
+              "prefix_hex": "02214c1862832e00e0303730373031303030343933653001005f34316564300100032f31300100222431340a00f90766697273745f73746167655f72616d6469"
+            },
+            "dtb": {
+              "offset": 6119424,
+              "size": 2004900,
+              "end": 8124324,
+              "sha256": "9a30728cdf6f49ad0098665270fe58047b8ba70f44272e68176aa8fd9702d630",
+              "prefix_hex": "d00dfeed000788f7000000380006dd38000000280000001100000010000000000000abbf0006dd00000000000000000000000000000000000000000100000000"
+            },
+            "ramdisk_table": {
+              "offset": 8126464,
+              "size": 216,
+              "end": 8126680,
+              "sha256": "fff05373c5fcf481b09301e950d713cbc53357977ee170e278e4e4c3236fea6b",
+              "prefix_hex": "6a832e00000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "bootconfig": {
+              "offset": 8130560,
+              "size": 159,
+              "end": 8130719,
+              "sha256": "62bff469bd7f9a1808abcefdac59058652746d7271951ff30a89c61c760545e7",
+              "prefix_hex": "616e64726f6964626f6f742e68617264776172653d71636f6d0a616e64726f6964626f6f742e6c6f61645f6d6f64756c65735f706172616c6c656c3d70657266"
+            }
+          },
+          "candidate": {
+            "vendor_ramdisk": {
+              "offset": 4096,
+              "size": 2555180,
+              "end": 2559276,
+              "sha256": "826ebdd100df2651f116ea0395ea59edc23feb610b2e11d47ce3216060e339af",
+              "prefix_hex": "1f8b08000000000002ffec7d775c9357f7f8f3248c2480b29783a0ad85880ac87494b014141789abdab2359169000527606b51b415abd58a03b58360b56ab595"
+            },
+            "dtb": {
+              "offset": 2560000,
+              "size": 2004900,
+              "end": 4564900,
+              "sha256": "9a30728cdf6f49ad0098665270fe58047b8ba70f44272e68176aa8fd9702d630",
+              "prefix_hex": "d00dfeed000788f7000000380006dd38000000280000001100000010000000000000abbf0006dd00000000000000000000000000000000000000000100000000"
+            },
+            "ramdisk_table": {
+              "offset": 4567040,
+              "size": 108,
+              "end": 4567148,
+              "sha256": "534642f739d744f8cf5f8cd76348163e680409c9ea801b4e9211101fcffaf7fa",
+              "prefix_hex": "2cfd2600000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "bootconfig": {
+              "offset": 4571136,
+              "size": 85,
+              "end": 4571221,
+              "sha256": "fbab70e49b81a2c679a7802d8e27712323ed79a2a7116bab037cf29b5198cba6",
+              "prefix_hex": "616e64726f6964626f6f742e68617264776172653d71636f6d0a616e64726f6964626f6f742e6d656d63673d310a616e64726f6964626f6f742e757362636f6e"
+            }
+          }
+        },
+        "entries": {
+          "base": [
+            {
+              "size": 3048298,
+              "offset": 0,
+              "type": 1,
+              "name": "",
+              "board_id": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "entry_raw_sha256": "915c8652b3df1e71a06f3c5eeec6fee6f714c09b22e8be14bde1fb720679130f",
+              "fragment": {
+                "offset": 4096,
+                "size": 3048298,
+                "end": 3052394,
+                "sha256": "5644a5a7f3d65cf433acfe26e2443998882c04455d25dfc107d4a7e51f90e21c",
+                "prefix_hex": "02214c1862832e00e0303730373031303030343933653001005f34316564300100032f31300100222431340a00f90766697273745f73746167655f72616d6469"
+              },
+              "range_in_total_ramdisk": true
+            },
+            {
+              "size": 3064815,
+              "offset": 3048298,
+              "type": 3,
+              "name": "dlkm",
+              "board_id": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "entry_raw_sha256": "deacdb74eaf4c9e2ce4d36b882d848eeccc3f49830217ad7b00c7aa9c785eeba",
+              "fragment": {
+                "offset": 3052394,
+                "size": 3064815,
+                "end": 6117209,
+                "sha256": "843fe457f3f20907769a09eadb602c7ddf70279573a84cfab50510345ca5bbd1",
+                "prefix_hex": "02214c18ce122600e0303730373031303030343933653001005f34316564300100032f313001002314340900696c696200000074001f31740044176374008c2f"
+              },
+              "range_in_total_ramdisk": true
+            }
+          ],
+          "candidate": [
+            {
+              "size": 2555180,
+              "offset": 0,
+              "type": 1,
+              "name": "",
+              "board_id": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "entry_raw_sha256": "534642f739d744f8cf5f8cd76348163e680409c9ea801b4e9211101fcffaf7fa",
+              "fragment": {
+                "offset": 4096,
+                "size": 2555180,
+                "end": 2559276,
+                "sha256": "826ebdd100df2651f116ea0395ea59edc23feb610b2e11d47ce3216060e339af",
+                "prefix_hex": "1f8b08000000000002ffec7d775c9357f7f8f3248c2480b29783a0ad85880ac87494b014141789abdab2359169000527606b51b415abd58a03b58360b56ab595"
+              },
+              "range_in_total_ramdisk": true
+            }
+          ]
+        },
+        "header_page_sha256": {
+          "base": "d93efcaa3d8f5ee407192372d678a7eac98ae8fe2022e04849292a6ee4a30db3",
+          "candidate": "1ccebbfa79b3d1ad8f2db9932f59e59c34804db2f3838dc2159225e60561dc22"
+        },
+        "header_sha256": {
+          "base": "1236edb93b97db90dd6552e68e9f9eb0e31cfa5cd12310adbddc479711883587",
+          "candidate": "88496f3596f87550d3aa77a3a30d1272b419727c5db37150ca685426b71cc031"
+        },
+        "path": {
+          "base": "pixel\\vendor_boot.img",
+          "candidate": "candidate-v4-device\\vendor_boot.img"
+        },
+        "payload_end": {
+          "base": 8134656,
+          "candidate": 4575232
+        },
+        "table_entries": {
+          "base": 2,
+          "candidate": 1
+        },
+        "table_size": {
+          "base": 216,
+          "candidate": 108
+        },
+        "vendor_cmdline": {
+          "base": "disable_dma32=on log_buf_len=1M printk.devkmsg=on scsi_mod.scan=sync bootconfig",
+          "candidate": "video=vfb:640x400,bpp=32,memsize=3072000 disable_dma32=on swinfo.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user mtdoops.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user bootconfig"
+        },
+        "vendor_ramdisk_size": {
+          "base": 6113113,
+          "candidate": 2555180
+        }
+      }
+    },
+    "device_backup": {
+      "boot": {
+        "arm64_Image_header": {
+          "base": {
+            "compression": "none",
+            "decompressed_file_size": 41012384,
+            "text_offset": 0,
+            "image_size": 40566784,
+            "flags": 10,
+            "page_size_encoding": 1,
+            "endianness_bit": 0,
+            "placement_bit": 1,
+            "magic": "41524d64",
+            "decompressed_sha256": "9c52d9ece7e8f813b0a8c0efe3225c18078501f67e8159e071963cd59219b561"
+          },
+          "candidate": {
+            "compression": "none",
+            "decompressed_file_size": 37263872,
+            "text_offset": 0,
+            "image_size": 38076416,
+            "flags": 10,
+            "page_size_encoding": 1,
+            "endianness_bit": 0,
+            "placement_bit": 1,
+            "magic": "41524d64",
+            "decompressed_sha256": "24c16d27941b62d6bf6b3feee74d66734c7f53f6cbeb9a6aff0db7819e431ae0"
+          }
+        },
+        "boot_signature": {
+          "base": {
+            "offset": 42397696,
+            "size": 4096,
+            "end": 42401792,
+            "sha256": "d63cd8c52b27b85068a2e02dacaf0fc9abcf29fbda94262bcb3a54b54c70ce06",
+            "prefix_hex": "415642300000000100000000000000000000024000000000000004c0000000020000000000000000000000000000002000000000000000200000000000000200"
+          },
+          "candidate": null
+        },
+        "boot_signature_size": {
+          "base": 4096,
+          "candidate": 0
+        },
+        "cmdline": {
+          "base": "",
+          "candidate": "loglevel=7 ignore_loglevel printk.time=1 initcall_debug log_buf_len=4M"
+        },
+        "header_page_sha256": {
+          "base": "095de4d1645a5c212d5ea0fe7fdf68e5bb126b1087fc2d82cd75bc86a25911c4",
+          "candidate": "28c2dc19108aa96db82f41b2cf1eaf7e3c5906b201d7137342241a5887e6227e"
+        },
+        "header_sha256": {
+          "base": "c878f098f1f61138a948dbf8362ddeb6a8e0003d866e3bd0664f017522187c59",
+          "candidate": "d8d6444e463116c769510fa4b0ca9341e7ec59a598b52e236226535c0afbf4dc"
+        },
+        "kernel": {
+          "base": {
+            "offset": 4096,
+            "size": 41012384,
+            "end": 41016480,
+            "sha256": "9c52d9ece7e8f813b0a8c0efe3225c18078501f67e8159e071963cd59219b561",
+            "prefix_hex": "4d5a0091ff9b9b14000000000000000000006b02000000000a0000000000000000000000000000000000000000000000000000000000000041524d6440000000"
+          },
+          "candidate": {
+            "offset": 4096,
+            "size": 37263872,
+            "end": 37267968,
+            "sha256": "24c16d27941b62d6bf6b3feee74d66734c7f53f6cbeb9a6aff0db7819e431ae0",
+            "prefix_hex": "4d5a40fa19407514000000000000000000004502000000000a0000000000000000000000000000000000000000000000000000000000000041524d6440000000"
+          }
+        },
+        "kernel_size": {
+          "base": 41012384,
+          "candidate": 37263872
+        },
+        "path": {
+          "base": "device-readonly\\boot-backups\\20261115T114714Z\\boot_a.img",
+          "candidate": "candidate-v4-device\\boot.img"
+        },
+        "payload_end": {
+          "base": 42401792,
+          "candidate": 38649856
+        },
+        "ramdisk": {
+          "base": {
+            "offset": 41017344,
+            "size": 1380093,
+            "end": 42397437,
+            "sha256": "9cce5e72d95d18a7947697b41b34cee1bde57dd93a22152e70146126f2053ac6",
+            "prefix_hex": "02214c18f50e1500e0303730373031303030343933653001005f34316564300100032f313001002314650900e964656275675f72616d6469736b007c001f317c"
+          },
+          "candidate": {
+            "offset": 37269504,
+            "size": 1380093,
+            "end": 38649597,
+            "sha256": "9cce5e72d95d18a7947697b41b34cee1bde57dd93a22152e70146126f2053ac6",
+            "prefix_hex": "02214c18f50e1500e0303730373031303030343933653001005f34316564300100032f313001002314650900e964656275675f72616d6469736b007c001f317c"
+          }
+        }
+      },
+      "vendor_boot": {
+        "components": {
+          "base": {
+            "vendor_ramdisk": {
+              "offset": 4096,
+              "size": 21900136,
+              "end": 21904232,
+              "sha256": "fe7470c82715aa30b8da3d2adab17e61ad535622e098caa92612b7b6499072ad",
+              "prefix_hex": "02214c187c8d2200703037303730313001003041344107005f34314544300100038f32364144354246302000042f314638000414340900696176620000007400"
+            },
+            "dtb": {
+              "offset": 21905408,
+              "size": 478407,
+              "end": 22383815,
+              "sha256": "d3e91bd27d3ce77a672c6bad970433bc8ff27053cd73d9c5f780353a20b86a05",
+              "prefix_hex": "d00dfeed00074cc7000000380006a39c000000280000001100000010000000000000a92b0006a364000000000000000000000000000000000000000100000000"
+            },
+            "ramdisk_table": {
+              "offset": 22384640,
+              "size": 108,
+              "end": 22384748,
+              "sha256": "b24afcf7fc97dd8913e23f68c23a76538842982735b79e0288593c3f73cbb6ce",
+              "prefix_hex": "682b4e01000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "bootconfig": {
+              "offset": 22388736,
+              "size": 85,
+              "end": 22388821,
+              "sha256": "fbab70e49b81a2c679a7802d8e27712323ed79a2a7116bab037cf29b5198cba6",
+              "prefix_hex": "616e64726f6964626f6f742e68617264776172653d71636f6d0a616e64726f6964626f6f742e6d656d63673d310a616e64726f6964626f6f742e757362636f6e"
+            }
+          },
+          "candidate": {
+            "vendor_ramdisk": {
+              "offset": 4096,
+              "size": 2555180,
+              "end": 2559276,
+              "sha256": "826ebdd100df2651f116ea0395ea59edc23feb610b2e11d47ce3216060e339af",
+              "prefix_hex": "1f8b08000000000002ffec7d775c9357f7f8f3248c2480b29783a0ad85880ac87494b014141789abdab2359169000527606b51b415abd58a03b58360b56ab595"
+            },
+            "dtb": {
+              "offset": 2560000,
+              "size": 2004900,
+              "end": 4564900,
+              "sha256": "9a30728cdf6f49ad0098665270fe58047b8ba70f44272e68176aa8fd9702d630",
+              "prefix_hex": "d00dfeed000788f7000000380006dd38000000280000001100000010000000000000abbf0006dd00000000000000000000000000000000000000000100000000"
+            },
+            "ramdisk_table": {
+              "offset": 4567040,
+              "size": 108,
+              "end": 4567148,
+              "sha256": "534642f739d744f8cf5f8cd76348163e680409c9ea801b4e9211101fcffaf7fa",
+              "prefix_hex": "2cfd2600000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "bootconfig": {
+              "offset": 4571136,
+              "size": 85,
+              "end": 4571221,
+              "sha256": "fbab70e49b81a2c679a7802d8e27712323ed79a2a7116bab037cf29b5198cba6",
+              "prefix_hex": "616e64726f6964626f6f742e68617264776172653d71636f6d0a616e64726f6964626f6f742e6d656d63673d310a616e64726f6964626f6f742e757362636f6e"
+            }
+          }
+        },
+        "dtb_blobs": {
+          "base": [
+            {
+              "relative_offset": 0,
+              "size": 478407,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "d3e91bd27d3ce77a672c6bad970433bc8ff27053cd73d9c5f780353a20b86a05"
+            }
+          ],
+          "candidate": [
+            {
+              "relative_offset": 0,
+              "size": 493815,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "7776020578be5ed9656c857e934ef6382a3be56bbdac474c5876384a061ad9bc"
+            },
+            {
+              "relative_offset": 493815,
+              "size": 490609,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "39ace676042021e37aa6a3cf1dcd7a27ee1379a9af15ba3a5268f2847b514d90"
+            },
+            {
+              "relative_offset": 984424,
+              "size": 510446,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "3b3c7b2a82e187e242042bbf112185ac2cce979d9ff1f326b33916e016adcc6c"
+            },
+            {
+              "relative_offset": 1494870,
+              "size": 510030,
+              "version": 17,
+              "last_comp_version": 16,
+              "boot_cpuid_phys": 0,
+              "sha256": "2f6895a2e6d684c82de70ef3565241976490dd82cd057e6cea5346a774ef00ab"
+            }
+          ]
+        },
+        "dtb_consumed_bytes": {
+          "base": 478407,
+          "candidate": 2004900
+        },
+        "dtb_size": {
+          "base": 478407,
+          "candidate": 2004900
+        },
+        "entries": {
+          "base": [
+            {
+              "size": 21900136,
+              "offset": 0,
+              "type": 1,
+              "name": "",
+              "board_id": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "entry_raw_sha256": "b24afcf7fc97dd8913e23f68c23a76538842982735b79e0288593c3f73cbb6ce",
+              "fragment": {
+                "offset": 4096,
+                "size": 21900136,
+                "end": 21904232,
+                "sha256": "fe7470c82715aa30b8da3d2adab17e61ad535622e098caa92612b7b6499072ad",
+                "prefix_hex": "02214c187c8d2200703037303730313001003041344107005f34314544300100038f32364144354246302000042f314638000414340900696176620000007400"
+              },
+              "range_in_total_ramdisk": true
+            }
+          ],
+          "candidate": [
+            {
+              "size": 2555180,
+              "offset": 0,
+              "type": 1,
+              "name": "",
+              "board_id": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "entry_raw_sha256": "534642f739d744f8cf5f8cd76348163e680409c9ea801b4e9211101fcffaf7fa",
+              "fragment": {
+                "offset": 4096,
+                "size": 2555180,
+                "end": 2559276,
+                "sha256": "826ebdd100df2651f116ea0395ea59edc23feb610b2e11d47ce3216060e339af",
+                "prefix_hex": "1f8b08000000000002ffec7d775c9357f7f8f3248c2480b29783a0ad85880ac87494b014141789abdab2359169000527606b51b415abd58a03b58360b56ab595"
+              },
+              "range_in_total_ramdisk": true
+            }
+          ]
+        },
+        "header_page_sha256": {
+          "base": "ae0d767f85ee1dd2b09d670be3b859e6bef8ef9e96619c936bf93d6907e970a7",
+          "candidate": "1ccebbfa79b3d1ad8f2db9932f59e59c34804db2f3838dc2159225e60561dc22"
+        },
+        "header_sha256": {
+          "base": "9b00f468ac4f125d2cd5f0e2410e9f6a41df5659d0ea0a64a3a84f4da9c1b9a2",
+          "candidate": "88496f3596f87550d3aa77a3a30d1272b419727c5db37150ca685426b71cc031"
+        },
+        "path": {
+          "base": "device-readonly\\boot-backups\\20261115T114714Z\\vendor_boot_a.img",
+          "candidate": "candidate-v4-device\\vendor_boot.img"
+        },
+        "payload_end": {
+          "base": 22392832,
+          "candidate": 4575232
+        },
+        "vendor_ramdisk_size": {
+          "base": 21900136,
+          "candidate": 2555180
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,657 @@
+{
+  "status": "READ_ONLY_SAVED_EVIDENCE_AUDIT",
+  "evidence_directory": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\device-test\\sleep-diagnostics-20261116",
+  "analysis_snapshot_directory": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\saved-sleep-log-snapshot",
+  "kernel_inputs": {
+    "live-capture\\kernel.txt": {
+      "sha256": "d5f21f7c3a5b809773cab3838387c64d5eadf1c24ac8d0dd719909dee4d196d1",
+      "lines": 27901,
+      "uptime_range": [
+        4126.8415,
+        6179.505189
+      ],
+      "flag_service_start_count": 676,
+      "flag_service_exit_status_counts": {
+        "0": 676
+      },
+      "flag_service_examples": [
+        {
+          "line": 122,
+          "text": "[ 4127.655266] init: starting service 'exec 1467 (/system/bin/flags_health_check UPDATABLE_CRASHING)'..."
+        },
+        {
+          "line": 157,
+          "text": "[ 4128.169723] init: starting service 'exec 1468 (/system/bin/flags_health_check UPDATABLE_CRASHING)'..."
+        },
+        {
+          "line": 128,
+          "text": "[ 4127.678795] init: Service 'exec 1467 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 6724) exited with status 0 waiting took 0.021000 seconds"
+        },
+        {
+          "line": 162,
+          "text": "[ 4128.200345] init: Service 'exec 1468 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 7005) exited with status 0 waiting took 0.026000 seconds"
+        },
+        {
+          "line": 27870,
+          "text": "[ 6171.457075] init: Service 'exec 2141 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21197) exited with status 0 waiting took 0.040000 seconds"
+        },
+        {
+          "line": 27895,
+          "text": "[ 6176.464337] init: Service 'exec 2142 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21324) exited with status 0 waiting took 0.039000 seconds"
+        }
+      ],
+      "markers": {
+        "suspend_markers": {
+          "count": 0,
+          "examples": []
+        },
+        "kernel_fault_markers": {
+          "count": 0,
+          "examples": []
+        },
+        "updatable_crash_context": {
+          "count": 4056,
+          "examples": [
+            {
+              "line": 121,
+              "text": "[ 4127.655094] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)"
+            },
+            {
+              "line": 122,
+              "text": "[ 4127.655266] init: starting service 'exec 1467 (/system/bin/flags_health_check UPDATABLE_CRASHING)'..."
+            },
+            {
+              "line": 124,
+              "text": "[ 4127.658414] init: ... started service 'exec 1467 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 6724"
+            },
+            {
+              "line": 125,
+              "text": "[ 4127.658429] init: SVC_EXEC service 'exec 1467 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 6724 (uid 1000 gid 1000+0 context default) started; waiting..."
+            },
+            {
+              "line": 128,
+              "text": "[ 4127.678795] init: Service 'exec 1467 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 6724) exited with status 0 waiting took 0.021000 seconds"
+            },
+            {
+              "line": 129,
+              "text": "[ 4127.678837] init: Sending signal 9 to service 'exec 1467 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 6724) process group..."
+            },
+            {
+              "line": 156,
+              "text": "[ 4128.169299] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)"
+            },
+            {
+              "line": 157,
+              "text": "[ 4128.169723] init: starting service 'exec 1468 (/system/bin/flags_health_check UPDATABLE_CRASHING)'..."
+            },
+            {
+              "line": 27890,
+              "text": "[ 6176.426855] init: ... started service 'exec 2142 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 21324"
+            },
+            {
+              "line": 27891,
+              "text": "[ 6176.426906] init: SVC_EXEC service 'exec 2142 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 21324 (uid 1000 gid 1000+0 context default) started; waiting..."
+            },
+            {
+              "line": 27895,
+              "text": "[ 6176.464337] init: Service 'exec 2142 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21324) exited with status 0 waiting took 0.039000 seconds"
+            },
+            {
+              "line": 27896,
+              "text": "[ 6176.464373] init: Sending signal 9 to service 'exec 2142 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21324) process group..."
+            }
+          ]
+        }
+      }
+    },
+    "live-capture-reconnected\\kernel.txt": {
+      "sha256": "8a007c66663e13d3dbe6791c7b76f808c4d25a8176542dc9d8578bf41d9ec9a7",
+      "lines": 28696,
+      "uptime_range": [
+        4778.845713,
+        7492.494142
+      ],
+      "flag_service_start_count": 764,
+      "flag_service_exit_status_counts": {
+        "0": 764
+      },
+      "flag_service_examples": [
+        {
+          "line": 12,
+          "text": "[ 4778.883168] init: starting service 'exec 1702 (/system/bin/flags_health_check UPDATABLE_CRASHING)'..."
+        },
+        {
+          "line": 61,
+          "text": "[ 4782.509350] init: starting service 'exec 1703 (/system/bin/flags_health_check UPDATABLE_CRASHING)'..."
+        },
+        {
+          "line": 19,
+          "text": "[ 4778.912432] init: Service 'exec 1702 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 25768) exited with status 0 waiting took 0.025000 seconds"
+        },
+        {
+          "line": 68,
+          "text": "[ 4782.534143] init: Service 'exec 1703 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 26021) exited with status 0 waiting took 0.020000 seconds"
+        },
+        {
+          "line": 28645,
+          "text": "[ 7489.421723] init: Service 'exec 2464 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 20821) exited with status 0 waiting took 0.030000 seconds"
+        },
+        {
+          "line": 28693,
+          "text": "[ 7492.489993] init: Service 'exec 2465 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21019) exited with status 0 waiting took 0.041000 seconds"
+        }
+      ],
+      "markers": {
+        "suspend_markers": {
+          "count": 0,
+          "examples": []
+        },
+        "kernel_fault_markers": {
+          "count": 0,
+          "examples": []
+        },
+        "updatable_crash_context": {
+          "count": 4584,
+          "examples": [
+            {
+              "line": 11,
+              "text": "[ 4778.882800] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)"
+            },
+            {
+              "line": 12,
+              "text": "[ 4778.883168] init: starting service 'exec 1702 (/system/bin/flags_health_check UPDATABLE_CRASHING)'..."
+            },
+            {
+              "line": 14,
+              "text": "[ 4778.888607] init: ... started service 'exec 1702 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 25768"
+            },
+            {
+              "line": 15,
+              "text": "[ 4778.888657] init: SVC_EXEC service 'exec 1702 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 25768 (uid 1000 gid 1000+0 context default) started; waiting..."
+            },
+            {
+              "line": 19,
+              "text": "[ 4778.912432] init: Service 'exec 1702 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 25768) exited with status 0 waiting took 0.025000 seconds"
+            },
+            {
+              "line": 20,
+              "text": "[ 4778.912463] init: Sending signal 9 to service 'exec 1702 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 25768) process group..."
+            },
+            {
+              "line": 60,
+              "text": "[ 4782.508899] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)"
+            },
+            {
+              "line": 61,
+              "text": "[ 4782.509350] init: starting service 'exec 1703 (/system/bin/flags_health_check UPDATABLE_CRASHING)'..."
+            },
+            {
+              "line": 28688,
+              "text": "[ 7492.451236] init: ... started service 'exec 2465 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 21019"
+            },
+            {
+              "line": 28689,
+              "text": "[ 7492.451307] init: SVC_EXEC service 'exec 2465 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 21019 (uid 1000 gid 1000+0 context default) started; waiting..."
+            },
+            {
+              "line": 28693,
+              "text": "[ 7492.489993] init: Service 'exec 2465 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21019) exited with status 0 waiting took 0.041000 seconds"
+            },
+            {
+              "line": 28694,
+              "text": "[ 7492.490068] init: Sending signal 9 to service 'exec 2465 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21019) process group..."
+            }
+          ]
+        }
+      }
+    },
+    "live-recovery-1154\\kernel-snapshot.txt": {
+      "sha256": "a2aad4449a520a81430ece63804eea3ac2f1b313ee0dabcf1dffef1e2ffd2431",
+      "lines": 18092,
+      "uptime_range": [
+        4763.889179,
+        6213.961201
+      ],
+      "flag_service_start_count": 453,
+      "flag_service_exit_status_counts": {
+        "0": 453
+      },
+      "flag_service_examples": [
+        {
+          "line": 33,
+          "text": "[ 4766.688170] init: starting service 'exec 1697 (/system/bin/flags_health_check UPDATABLE_CRASHING)'..."
+        },
+        {
+          "line": 65,
+          "text": "[ 4768.859952] init: starting service 'exec 1698 (/system/bin/flags_health_check UPDATABLE_CRASHING)'..."
+        },
+        {
+          "line": 40,
+          "text": "[ 4766.711800] init: Service 'exec 1697 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 25134) exited with status 0 waiting took 0.019000 seconds"
+        },
+        {
+          "line": 72,
+          "text": "[ 4768.893327] init: Service 'exec 1698 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 25223) exited with status 0 waiting took 0.029000 seconds"
+        },
+        {
+          "line": 18058,
+          "text": "[ 6206.527185] init: Service 'exec 2148 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 22147) exited with status 0 waiting took 0.040000 seconds"
+        },
+        {
+          "line": 18084,
+          "text": "[ 6211.536596] init: Service 'exec 2149 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 22273) exited with status 0 waiting took 0.040000 seconds"
+        }
+      ],
+      "markers": {
+        "suspend_markers": {
+          "count": 0,
+          "examples": []
+        },
+        "kernel_fault_markers": {
+          "count": 0,
+          "examples": []
+        },
+        "updatable_crash_context": {
+          "count": 2718,
+          "examples": [
+            {
+              "line": 32,
+              "text": "[ 4766.687795] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)"
+            },
+            {
+              "line": 33,
+              "text": "[ 4766.688170] init: starting service 'exec 1697 (/system/bin/flags_health_check UPDATABLE_CRASHING)'..."
+            },
+            {
+              "line": 35,
+              "text": "[ 4766.694261] init: ... started service 'exec 1697 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 25134"
+            },
+            {
+              "line": 36,
+              "text": "[ 4766.694310] init: SVC_EXEC service 'exec 1697 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 25134 (uid 1000 gid 1000+0 context default) started; waiting..."
+            },
+            {
+              "line": 40,
+              "text": "[ 4766.711800] init: Service 'exec 1697 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 25134) exited with status 0 waiting took 0.019000 seconds"
+            },
+            {
+              "line": 41,
+              "text": "[ 4766.711832] init: Sending signal 9 to service 'exec 1697 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 25134) process group..."
+            },
+            {
+              "line": 64,
+              "text": "[ 4768.859647] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)"
+            },
+            {
+              "line": 65,
+              "text": "[ 4768.859952] init: starting service 'exec 1698 (/system/bin/flags_health_check UPDATABLE_CRASHING)'..."
+            },
+            {
+              "line": 18079,
+              "text": "[ 6211.498386] init: ... started service 'exec 2149 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 22273"
+            },
+            {
+              "line": 18080,
+              "text": "[ 6211.498439] init: SVC_EXEC service 'exec 2149 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 22273 (uid 1000 gid 1000+0 context default) started; waiting..."
+            },
+            {
+              "line": 18084,
+              "text": "[ 6211.536596] init: Service 'exec 2149 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 22273) exited with status 0 waiting took 0.040000 seconds"
+            },
+            {
+              "line": 18085,
+              "text": "[ 6211.536630] init: Sending signal 9 to service 'exec 2149 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 22273) process group..."
+            }
+          ]
+        }
+      }
+    }
+  },
+  "power_inputs": {
+    "live-capture\\power-trace.txt": {
+      "sha256": "84c8f77e52aadf5556420e5d091babe6d7f7a3680d7884785dd68db37896f322",
+      "lines": 26971,
+      "trace_time_range": [
+        5264.18702,
+        6181.962597
+      ],
+      "event_counts": {
+        "wakeup_source_deactivate": 13487,
+        "wakeup_source_activate": 13484
+      },
+      "activation_counts_not_duration": [
+        [
+          "IPA_WS",
+          4011
+        ],
+        [
+          "IPA_CLIENT_APPS_LAN_CONS",
+          2221
+        ],
+        [
+          "rmnet_ipa%d",
+          1821
+        ],
+        [
+          "IPA_CLIENT_APPS_WAN_LOW_LAT_CONS",
+          1301
+        ],
+        [
+          "rmnet_ctl",
+          1289
+        ],
+        [
+          "qrtr_ws",
+          1120
+        ],
+        [
+          "eventpoll",
+          414
+        ],
+        [
+          "hal_bluetooth_lock",
+          307
+        ],
+        [
+          "894000.qcom,qup_uart",
+          272
+        ],
+        [
+          "[timerfd]",
+          162
+        ],
+        [
+          "smp2p-sleepstate",
+          142
+        ],
+        [
+          "IPA_CLIENT_APPS_WAN_COAL_CONS",
+          111
+        ]
+      ],
+      "suspend_resume_events": []
+    },
+    "live-capture-reconnected\\power-trace.txt": {
+      "sha256": "4473a5a3dbf94f277a4d4520cd293d19d4c16e8ee996f788ef42d72901ff32f5",
+      "lines": 27279,
+      "trace_time_range": [
+        6183.751104,
+        7492.341395
+      ],
+      "event_counts": {
+        "wakeup_source_deactivate": 13640,
+        "wakeup_source_activate": 13639
+      },
+      "activation_counts_not_duration": [
+        [
+          "IPA_WS",
+          4181
+        ],
+        [
+          "IPA_CLIENT_APPS_LAN_CONS",
+          2015
+        ],
+        [
+          "IPA_CLIENT_APPS_WAN_LOW_LAT_CONS",
+          1382
+        ],
+        [
+          "rmnet_ipa%d",
+          1372
+        ],
+        [
+          "rmnet_ctl",
+          1354
+        ],
+        [
+          "qrtr_ws",
+          1163
+        ],
+        [
+          "eventpoll",
+          709
+        ],
+        [
+          "hal_bluetooth_lock",
+          238
+        ],
+        [
+          "[timerfd]",
+          213
+        ],
+        [
+          "894000.qcom,qup_uart",
+          188
+        ],
+        [
+          "IPA_CLIENT_APPS_WAN_COAL_CONS",
+          178
+        ],
+        [
+          "NETLINK",
+          158
+        ]
+      ],
+      "suspend_resume_events": []
+    },
+    "live-recovery-1154\\power-snapshot.txt": {
+      "sha256": "7ac6bbf193559889967a3bfc81dc271f03b34c7edb36d6ba794f84a8d2276b0c",
+      "lines": 412,
+      "trace_time_range": [
+        6183.751104,
+        6214.212361
+      ],
+      "event_counts": {
+        "wakeup_source_deactivate": 200,
+        "wakeup_source_activate": 200
+      },
+      "activation_counts_not_duration": [
+        [
+          "IPA_WS",
+          69
+        ],
+        [
+          "IPA_CLIENT_APPS_LAN_CONS",
+          35
+        ],
+        [
+          "IPA_CLIENT_APPS_WAN_LOW_LAT_CONS",
+          24
+        ],
+        [
+          "rmnet_ctl",
+          24
+        ],
+        [
+          "rmnet_ipa%d",
+          19
+        ],
+        [
+          "eventpoll",
+          12
+        ],
+        [
+          "[timerfd]",
+          4
+        ],
+        [
+          "IPA_CLIENT_APPS_WAN_COAL_CONS",
+          2
+        ],
+        [
+          "mhi0",
+          2
+        ],
+        [
+          "state=0xedda0002",
+          1
+        ],
+        [
+          "state=0xeddb0003",
+          1
+        ],
+        [
+          "state=0xedde0002",
+          1
+        ]
+      ],
+      "suspend_resume_events": []
+    }
+  },
+  "deduplication": "Kernel lines stripped of ANSI and deduplicated exact line text across overlapping captures; counts are observations within saved windows, not whole-boot totals",
+  "unique_flag_starts": 999,
+  "unique_flag_exits": 999,
+  "unique_flag_exit_status_counts": {
+    "0": 999
+  },
+  "flag_exit_wait_seconds": {
+    "min": 0.01,
+    "median": 0.027,
+    "max": 0.06
+  },
+  "unique_nonzero_or_signal_service_counts": [
+    [
+      "minetd exit=255",
+      672
+    ],
+    [
+      "citsensor-hal-2-0 signal=11",
+      423
+    ]
+  ],
+  "service_failure_examples": {
+    "minetd exit=255": {
+      "file": "live-capture\\kernel.txt",
+      "line": 117,
+      "uptime": 4127.650169,
+      "text": "[ 4127.650169] init: Service 'minetd' (pid 6720) exited with status 255"
+    },
+    "citsensor-hal-2-0 signal=11": {
+      "file": "live-capture\\kernel.txt",
+      "line": 152,
+      "uptime": 4128.167601,
+      "text": "[ 4128.167601] init: Service 'citsensor-hal-2-0' (pid 6721) received signal 11 from uid 1000 pid 6721"
+    }
+  },
+  "updatable_crash_context_examples": [
+    {
+      "file": "live-capture\\kernel.txt",
+      "line": 121,
+      "uptime": 4127.655094,
+      "text": "[ 4127.655094] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)"
+    },
+    {
+      "file": "live-capture\\kernel.txt",
+      "line": 122,
+      "uptime": 4127.655266,
+      "text": "[ 4127.655266] init: starting service 'exec 1467 (/system/bin/flags_health_check UPDATABLE_CRASHING)'..."
+    },
+    {
+      "file": "live-capture\\kernel.txt",
+      "line": 124,
+      "uptime": 4127.658414,
+      "text": "[ 4127.658414] init: ... started service 'exec 1467 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 6724"
+    },
+    {
+      "file": "live-capture\\kernel.txt",
+      "line": 125,
+      "uptime": 4127.658429,
+      "text": "[ 4127.658429] init: SVC_EXEC service 'exec 1467 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 6724 (uid 1000 gid 1000+0 context default) started; waiting..."
+    },
+    {
+      "file": "live-capture\\kernel.txt",
+      "line": 128,
+      "uptime": 4127.678795,
+      "text": "[ 4127.678795] init: Service 'exec 1467 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 6724) exited with status 0 waiting took 0.021000 seconds"
+    },
+    {
+      "file": "live-capture\\kernel.txt",
+      "line": 129,
+      "uptime": 4127.678837,
+      "text": "[ 4127.678837] init: Sending signal 9 to service 'exec 1467 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 6724) process group..."
+    },
+    {
+      "file": "live-capture\\kernel.txt",
+      "line": 156,
+      "uptime": 4128.169299,
+      "text": "[ 4128.169299] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)"
+    },
+    {
+      "file": "live-capture\\kernel.txt",
+      "line": 157,
+      "uptime": 4128.169723,
+      "text": "[ 4128.169723] init: starting service 'exec 1468 (/system/bin/flags_health_check UPDATABLE_CRASHING)'..."
+    },
+    {
+      "file": "live-capture\\kernel.txt",
+      "line": 159,
+      "uptime": 4128.1764,
+      "text": "[ 4128.176400] init: ... started service 'exec 1468 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 7005"
+    },
+    {
+      "file": "live-capture\\kernel.txt",
+      "line": 160,
+      "uptime": 4128.176464,
+      "text": "[ 4128.176464] init: SVC_EXEC service 'exec 1468 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 7005 (uid 1000 gid 1000+0 context default) started; waiting..."
+    },
+    {
+      "file": "live-capture\\kernel.txt",
+      "line": 162,
+      "uptime": 4128.200345,
+      "text": "[ 4128.200345] init: Service 'exec 1468 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 7005) exited with status 0 waiting took 0.026000 seconds"
+    },
+    {
+      "file": "live-capture\\kernel.txt",
+      "line": 163,
+      "uptime": 4128.200364,
+      "text": "[ 4128.200364] init: Sending signal 9 to service 'exec 1468 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 7005) process group..."
+    },
+    {
+      "file": "live-capture-reconnected\\kernel.txt",
+      "line": 28685,
+      "uptime": 7492.442712,
+      "text": "[ 7492.442712] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)"
+    },
+    {
+      "file": "live-capture-reconnected\\kernel.txt",
+      "line": 28686,
+      "uptime": 7492.443612,
+      "text": "[ 7492.443612] init: starting service 'exec 2465 (/system/bin/flags_health_check UPDATABLE_CRASHING)'..."
+    },
+    {
+      "file": "live-capture-reconnected\\kernel.txt",
+      "line": 28688,
+      "uptime": 7492.451236,
+      "text": "[ 7492.451236] init: ... started service 'exec 2465 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 21019"
+    },
+    {
+      "file": "live-capture-reconnected\\kernel.txt",
+      "line": 28689,
+      "uptime": 7492.451307,
+      "text": "[ 7492.451307] init: SVC_EXEC service 'exec 2465 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 21019 (uid 1000 gid 1000+0 context default) started; waiting..."
+    },
+    {
+      "file": "live-capture-reconnected\\kernel.txt",
+      "line": 28693,
+      "uptime": 7492.489993,
+      "text": "[ 7492.489993] init: Service 'exec 2465 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21019) exited with status 0 waiting took 0.041000 seconds"
+    },
+    {
+      "file": "live-capture-reconnected\\kernel.txt",
+      "line": 28694,
+      "uptime": 7492.490068,
+      "text": "[ 7492.490068] init: Sending signal 9 to service 'exec 2465 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 21019) process group..."
+    }
+  ],
+  "kernel_suspend_marker_count": 0,
+  "kernel_suspend_marker_examples": [],
+  "kernel_fault_marker_count": 0,
+  "kernel_fault_marker_examples": [],
+  "limits": [
+    "Original capture files were still appending; analysis uses one local byte snapshot per file, not a globally simultaneous device sample",
+    "Overlapping saved windows and truncated trace buffers do not cover every sleep or failed wake",
+    "Repeated flags_health_check execution is supported; no causation of sleep failure follows",
+    "Activation counts are not lock hold times or power measurements",
+    "No phone commands, no frozen build/stage edits"
+  ]
+}

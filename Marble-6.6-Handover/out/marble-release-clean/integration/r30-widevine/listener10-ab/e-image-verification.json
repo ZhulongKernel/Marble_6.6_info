@@ -1,0 +1,27 @@
+{
+  "variant": "E",
+  "file": "vendor_dlkm_a-r30-listener10-E.img",
+  "sha256": "e4c54978987a180f504fba97bd7e4de105fb2de5048b09e5378f9f9d3ae86fcf",
+  "bytes": 310378496,
+  "base_image_sha256": "59d8c48e66f1511295df0e3eb6041e73c8eb0421d40b209be72e1ef478e63b46",
+  "module_sha256": "b54ea41c388c9d09d387c66d1406f0c580f65196390f561b233866190b2fa9db",
+  "qseecom_sha256": "77d2e20ea713dea57df8c0bb3206ee6809236d1b007f0ed639b1db29fa0b5c70",
+  "import_crcs": {
+    "lib/modules/smcinvoke_dlkm.ko": 105,
+    "lib/modules/qseecom_dlkm.ko": 109
+  },
+  "provider_export_crc": "0x3eb297e8",
+  "inventory_entries": 458,
+  "changed_paths": [
+    "lib/modules/smcinvoke_dlkm.ko",
+    "lib/modules/qseecom_dlkm.ko",
+    "lib/modules/modules.dep"
+  ],
+  "dependency_rows": [
+    "/vendor_dlkm/lib/modules/smcinvoke_dlkm.ko",
+    "/vendor_dlkm/lib/modules/msm_drm.ko",
+    "/vendor_dlkm/lib/modules/hdcp_qseecom_dlkm.ko"
+  ],
+  "existing_vbmeta_flags": 3,
+  "unchanged_vbmeta_sha256": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6"
+}

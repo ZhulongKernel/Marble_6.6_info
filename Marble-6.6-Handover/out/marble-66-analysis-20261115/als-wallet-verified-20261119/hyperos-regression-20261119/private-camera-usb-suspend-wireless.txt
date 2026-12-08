@@ -1,0 +1,55 @@
+boot_completed=1
+data_unlocked=true
+boot_reason=reboot,fastboot
+uptime=8233.40
+camera_watchdog_since_test
+11-19 16:06:24.659 24322  5586 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 5586 (CameraServiceWa), pid 24322 (cameraserver)
+11-19 16:06:24.787  5796  5796 F DEBUG   : Abort message: 'CameraServiceWatchdog triggering abort during flush'
+11-19 16:06:45.506  5805  6311 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 6311 (CameraServiceWa), pid 5805 (cameraserver)
+11-19 16:06:45.631  6480  6480 F DEBUG   : Abort message: 'CameraServiceWatchdog triggering abort during flush'
+camera_framework_since_test
+11-19 16:06:16.635 24322 24348 I Camera3-Device: flush: Camera 1: Flushing all requests
+11-19 16:06:16.635 24322 24348 I Camera3-Device: flush: mExpectedInflightDuration=8000000000, maxExpectedDuration=8000, InflightDuration=8000000000
+11-19 16:06:16.636 24322 24348 W Camera3-Device: flush: flush while still submitting requests!!
+11-19 16:06:16.641 24322 24348 W Camera3-Device: flush: request thread failed to finish submiting one request within timeout! FORCE to FLUSH!
+11-19 16:06:24.818  8023  8222 D DigestGenerator: digest=============/system/bin/cameraserverAbort message: 'CameraServiceWatchdog triggering abort during flush'
+11-19 16:06:37.483  5805  5805 I Camera3-Device: flush: Camera 0: Flushing all requests
+11-19 16:06:37.483  5805  5805 I Camera3-Device: flush: mExpectedInflightDuration=8000000000, maxExpectedDuration=8000, InflightDuration=8000000000
+11-19 16:06:37.483  5805  5805 W Camera3-Device: flush: flush while still submitting requests!!
+11-19 16:06:37.489  5805  5805 W Camera3-Device: flush: request thread failed to finish submiting one request within timeout! FORCE to FLUSH!
+11-19 16:06:45.671  8023  8222 D DigestGenerator: digest=============/system/bin/cameraserverAbort message: 'CameraServiceWatchdog triggering abort during flush'
+USB_kernel
+[  436.626112] msm-dwc3 a600000.ssusb: Not in LPM after disconnect, forcing suspend...
+[  735.050168] msm-dwc3 a600000.ssusb: Not in LPM after disconnect, forcing suspend...
+[  798.150224] msm-dwc3 a600000.ssusb: Not in LPM after disconnect, forcing suspend...
+usb_framework:
+      current_functions_applied=true
+      connected=true
+      configured=true
+      host_connected=false
+        connected=true
+suspend_stats
+success=60
+fail=18
+failed_freeze=14
+failed_suspend=2
+failed_suspend_noirq=0
+failed_resume=0
+failed_resume_noirq=0
+last_failed_dev=alarmtimer.0.auto
+last_failed_errno=-16
+last_failed_step=freeze
+mem_sleep=[s2idle] deep
+pstore_entries=0
+suspend_edges
+[  157.639717] PM: suspend exit
+[  157.743898] PM: suspend entry (s2idle)
+[  158.208739] PM: suspend exit
+[  158.310139] PM: suspend entry (s2idle)
+[  158.657138] PM: suspend exit
+[  158.759576] PM: suspend entry (s2idle)
+[  159.031373] PM: suspend exit
+[  159.132853] PM: suspend entry (s2idle)
+[  159.514912] PM: suspend exit
+[  159.617008] PM: suspend entry (s2idle)
+[  160.000599] PM: suspend exit

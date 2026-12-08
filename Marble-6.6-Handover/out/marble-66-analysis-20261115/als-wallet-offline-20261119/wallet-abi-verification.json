@@ -1,0 +1,39 @@
+{
+  "live_driver_sha256": "edadf469d787b6bba3c3e7036eeab84f222d39367109a08832fcc9c1c254ce32",
+  "stock_user_commands": [
+    "0xc0049803",
+    "0xc0049804",
+    "0xc0189801",
+    "0xc0309802"
+  ],
+  "native_user_commands": [
+    "0xc0089804",
+    "0xc0109803",
+    "0xc0209801",
+    "0xc0389802"
+  ],
+  "wallet_reported_result": "0xffff0000 (GPQeSE-HAL, TEEC_OpenSession)",
+  "confirmed_offline_mechanism": "Stock legacy /dev/smcinvoke requests lack matching 6.6 dispatch entries. The unmodified stock user library converts ENOTTY into an Object error.",
+  "isolated_vendor_pair": {
+    "vendor/lib64/hw/vendor.qti.hardware.qteeconnector@1.0-impl.so": "71124334caffb630934692e823fd45af09326f69c7cc1c506d63b398c8084511",
+    "vendor/lib64/libmink_marble_66.so": "c5b6624a779069dac5cc03e9b0de53b368e8bc585ffb9310f5fa6ee4476669f1"
+  },
+  "modified_dynamic_string_offsets": {
+    "connector_needed": "0x9679",
+    "private_soname": "0x1ed4"
+  },
+  "secure_session_hardware_tested": false,
+  "ready_for_device_install": false,
+  "driver_observed_constants": [
+    "0xc0089804",
+    "0xc0109803",
+    "0xc0209800",
+    "0xc0209801",
+    "0xc0389802",
+    "0xc06498ff"
+  ],
+  "active_driver_matches_all_four_native_requests": true,
+  "offline_arm64_secure_namespace_loaded": true,
+  "offline_controlled_error_paths_preserved": true,
+  "real_secure_session_status": "unverified"
+}

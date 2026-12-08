@@ -1,0 +1,32 @@
+{
+  "category": "isolated_als",
+  "payloads": {
+    "vendor": {
+      "file": "vendor_a.img",
+      "sha256": "e9f6ca3896f8e855f444d4f49ac0bfa8224758b6c5cae67db40831a7a7b6583f",
+      "size": 1615413248
+    },
+    "vendor_dlkm": {
+      "file": "vendor_dlkm_a.img",
+      "sha256": "4c4ab139c1cd0227ac388274997e177a775b51198a2479babfede845c023245e",
+      "size": 310988800
+    }
+  },
+  "roots": {
+    "vbmeta_a.img": {
+      "sha256": "f1fbdb787303f20f04480da4b88f24bcfb8bbecd9d22c0bc3b36022d5175d001",
+      "changed_descriptors": [
+        "vendor",
+        "vendor_dlkm"
+      ]
+    }
+  },
+  "baseline_root_public_key_sha1": "49f4858febd3ffb43efac2420c55782dfab35b11",
+  "candidate_root_public_key_sha1": "a1695ae0530c7515e7603e7794379c310f53c502",
+  "root_flags": 0,
+  "partition_resize": false,
+  "changed_hash_trees_fully_verified": true,
+  "existing_vbmeta_system_signer_verified": true,
+  "existing_r16_unsigned_chain_preserved": true,
+  "bootloader_acceptance_tested": false
+}

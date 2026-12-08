@@ -1,0 +1,121 @@
+{
+  "status": "experimental binary adaptation; not full HAL or runtime validation",
+  "service_original_sha256": "c69ec2a201f0db9bd940b290e60a8af19ff069ae1287f5c37bd8762723f6f520",
+  "service_patched_sha256": "00fc664ab24c28f7d4736eb6e11904451a426aa02153c239e3c6229da6c6fc73",
+  "shim_sha256": "98738b7805bc2829c8004e7baa29d9d9b005504cc2b33457d302443a96396d1a",
+  "dependency_order": [
+    "libmarble_touch_compat.so",
+    "liblog.so",
+    "libcutils.so",
+    "libhidlbase.so",
+    "libbinder.so",
+    "libhardware.so",
+    "libhidltransport.so",
+    "libutils.so",
+    "vendor.xiaomi.hw.touchfeature@1.0.so",
+    "libc++.so",
+    "libc.so",
+    "libm.so",
+    "libdl.so"
+  ],
+  "unchanged_sections": [
+    ".text",
+    ".plt",
+    ".rela.dyn",
+    ".relr.dyn",
+    ".rela.plt",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".gnu.hash",
+    ".data.rel.ro",
+    ".got",
+    ".got.plt",
+    ".preinit_array",
+    ".init_array",
+    ".fini_array"
+  ],
+  "load_alignment_and_no_wx": "PASS",
+  "got_relro": "preserved",
+  "dynamic_relro": "PASS: dedicated second RELRO protects new metadata segment0x10000..0x12000; original RELRO unchanged",
+  "loader": {
+    "live_AT_SECURE": 1,
+    "LD_PRELOAD": "ignored; rejected design",
+    "measured_tests": {
+      "utc": "2026-11-15T11:32:29.796591+00:00",
+      "inputs": {
+        "test_touch_shim": "0ac2ad417ed4c4d5e19a2c4b41acee6e49b6169a3d4337603a28db801c49da48",
+        "android-loader/linker64": "b7d436c5196c1e79b78e8d09f1eccaab364e0d6b057b8e1af2ec6c3ff0a9d745",
+        "libmarble_touch_compat.so": "98738b7805bc2829c8004e7baa29d9d9b005504cc2b33457d302443a96396d1a",
+        "android_relro_probe.moved": "43927ce88cccbe78d01587d7a1214843f0631575e0f9ec48a86a0df38c03966a",
+        "android_relro_probe.protected": "66d0075e9ea38f5851284a0adb318a513a48105f1b45d91b747dd67b2e91e8ae",
+        "touch_ioctl_shim.c": "641c5933827897131f5ecb5af0d0549c4fb74be81f187bed517e7420d86ac241",
+        "test_touch_shim.c": "33c19e8c22fdf84f316bff694cf43a74a4c9d584f03122f25fd4ced5e0c1b4b1",
+        "android_shim_probe.c": "36a395b1b00c8da686d1dfd20058eec139d3b53b8ded76fa6d8dea9fdf7a4e3b"
+      },
+      "tests": {
+        "host_shim": {
+          "command": [
+            "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/hal-audit/test_touch_shim"
+          ],
+          "exit_code": 0,
+          "expected": 0,
+          "passed": true
+        },
+        "relro_control": {
+          "command": [
+            "qemu-aarch64",
+            "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/hal-audit/android-loader/linker64",
+            "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/hal-audit/android_relro_probe.moved"
+          ],
+          "exit_code": 72,
+          "expected": 72,
+          "passed": true
+        },
+        "relro_protected": {
+          "command": [
+            "qemu-aarch64",
+            "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/hal-audit/android-loader/linker64",
+            "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/hal-audit/android_relro_probe.protected"
+          ],
+          "exit_code": 0,
+          "expected": 0,
+          "passed": true
+        }
+      }
+    },
+    "namespace": "live vendor namespace permits /vendor/lib64",
+    "on_device_SELinux_map_readlink": "not tested"
+  },
+  "firmware": {
+    "goodix_firmware_TM.bin": {
+      "bytes": 223744,
+      "sha256": "97786dd7f3014a0da2c822a3d875466bd793210398d67be3bb24fa0c72db964a",
+      "identical": true,
+      "pid": "9916R",
+      "version": "00800294"
+    },
+    "goodix_firmware_TM_Second.bin": {
+      "bytes": 223744,
+      "sha256": "97786dd7f3014a0da2c822a3d875466bd793210398d67be3bb24fa0c72db964a",
+      "identical": true,
+      "pid": "9916R",
+      "version": "00800294"
+    },
+    "goodix_cfg_group_TM.bin": {
+      "bytes": 1429,
+      "sha256": "580371a8454eec5425106b9b7a9edb73b7b9ef95eba4173fe748b3195791f9d2",
+      "identical": true
+    },
+    "goodix_cfg_group_TM_Second.bin": {
+      "bytes": 1429,
+      "sha256": "9755d23ca873edba91fc2ffe457fd7b09622faaf3643151b36ca299ff6a101e0",
+      "identical": true
+    }
+  },
+  "fingerprint": {
+    "core_ioctl_numbers": "official libgf_hal disassembly matches new gf_spi.h",
+    "gap": "official gf_hal_send_key_event uses0x40086709; stock driver implements it; Pixel driver omits SUPPORT_NAV_EVENT path",
+    "unproven": "TEE transport, netlink notifications, power sequencing and actual authentication not runtime validated"
+  },
+  "scope": "shim supports only primary-id0 doubletap14 and singletap21; all other unsized T ioctls reject on verified touch fd"
+}

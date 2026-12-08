@@ -1,0 +1,33 @@
+{
+  "status": "PASS_SIGNED_PARTITION_CRYPTO_AND_LINEAGE",
+  "root_signatures_v6_v7_valid": true,
+  "v7_vendor_dlkm_signature_valid": true,
+  "signature_method": "Independent RSA exponent65537 PKCS1v1.5 DigestInfo+stored SHA256 check",
+  "root_key_unchanged": true,
+  "root_key_sha256": "5ecab19376ee4217eaf88e43bd6c7656271e6a02f5f0f5096a79c8e66c6c6120",
+  "root_flags": 0,
+  "vendor_dlkm_flags": 0,
+  "rollback_index_and_location_unchanged": true,
+  "only_root_descriptor_changed": "vendor_dlkm hashtree descriptor; byte-matches new signed image descriptor",
+  "all_recovery_and_vbmeta_system_chain_descriptors_byte_identical": true,
+  "same_immutable_files_as_v6": [
+    "boot.img",
+    "dtbo.img",
+    "mi_ext.img",
+    "odm.img",
+    "product.img",
+    "recovery.img",
+    "system.img",
+    "system_ext.img",
+    "vbmeta_system.img",
+    "vendor.img",
+    "vendor_boot.img"
+  ],
+  "vendor_and_loader_unchanged_by_same_inode": true,
+  "vendor_boot_DT_bootconfig_CPIO_unchanged_by_same_inode": true,
+  "final_image_sha256": {
+    "vendor_dlkm.img": "8677e75c951d22874be37a2aaebef99327fd0f8813d6e2b291d123072f659ecf",
+    "vbmeta.img": "d091f40dab4585a216b9c98af20863c410c818f62b5ceb6af44edc44ab160e7d"
+  },
+  "super_not_independently_readback_here": true
+}

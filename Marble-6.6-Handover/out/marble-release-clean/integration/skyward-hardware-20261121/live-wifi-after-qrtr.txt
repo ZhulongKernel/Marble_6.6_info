@@ -1,0 +1,134 @@
+--- interfaces and MHI binding
+dummy0
+erspan0
+gre0
+gretap0
+ifb0
+ifb1
+ip6_vti0
+ip6gre0
+ip6tnl0
+ip_vti0
+lo
+sit0
+tunl0
+qca_cld3_qca6490 7917568 0 - Live 0x0000000000000000 (O)
+cnss2 454656 1 qca_cld3_qca6490, Live 0x0000000000000000 (O)
+qrtr_mhi 20480 0 - Live 0x0000000000000000
+mhi 155648 2 cnss2,qrtr_mhi, Live 0x0000000000000000
+qcom_hv_haptics 131072 0 - Live 0x0000000000000000
+--- mode and state
+root           217     1  485576  78732 do_sys_poll         0 S recovery
+--- driver and supplicant
+[    0.000000] OF: reserved mem: initialized node cnss_wlan_region, compatible id shared-dma-pool
+[    0.000000] OF: reserved mem: 0x00000000f7800000..0x00000000f97fffff (32768 KiB) map reusable cnss_wlan_region
+[   10.978065] qnoc-waipio soc:interconnect@1: sync_state() pending due to b0000000.qcom,cnss-qca6490
+[   10.978068] qnoc-waipio 19100000.interconnect: sync_state() pending due to b0000000.qcom,cnss-qca6490
+[   10.978071] qnoc-waipio 16c0000.interconnect: sync_state() pending due to b0000000.qcom,cnss-qca6490
+[   10.978441] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-smpb10: sync_state() pending due to soc:bt_qca6490
+[   10.978444] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-smpb10: sync_state() pending due to b0000000.qcom,cnss-qca6490
+[   10.978450] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-smpb11: sync_state() pending due to soc:bt_qca6490
+[   10.978452] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-smpb11: sync_state() pending due to b0000000.qcom,cnss-qca6490
+[   10.978455] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-smpb12: sync_state() pending due to soc:bt_qca6490
+[   10.978458] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-smpb12: sync_state() pending due to b0000000.qcom,cnss-qca6490
+[   10.978495] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-smpc1: sync_state() pending due to soc:bt_qca6490
+[   10.978498] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-smpc1: sync_state() pending due to b0000000.qcom,cnss-qca6490
+[   10.978580] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-smpe2: sync_state() pending due to b0000000.qcom,cnss-qca6490
+[   10.978583] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-smpe3: sync_state() pending due to soc:bt_qca6490
+[   10.978585] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-smpe3: sync_state() pending due to b0000000.qcom,cnss-qca6490
+[   10.978588] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-ldoe7: sync_state() pending due to soc:bt_qca6490
+[   10.978591] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-ldoe7: sync_state() pending due to b0000000.qcom,cnss-qca6490
+[  246.444968] cnss_plat: CNSS Platform IPC QMI Service is started
+[  246.470917] cnss: Device id: 0x1103
+[  246.470923] cnss: could not find cx mode
+[  246.470930] cnss_prealloc: assign cnss pool for device id 0x1103 with force_prealloc:disabled
+[  246.470966] cnss_prealloc: created mempool cnss-pool-16k of min size 16 * 16384
+[  246.471006] cnss_prealloc: created mempool cnss-pool-32k of min size 22 * 32768
+[  246.471105] cnss_prealloc: created mempool cnss-pool-64k of min size 38 * 65536
+[  246.471159] cnss_prealloc: created mempool cnss-pool-128k of min size 10 * 131072
+[  246.471188] cnss_prealloc: created mempool cnss-pool-256k of min size 2 * 262144
+[  246.471193] cnss: Failed to get power ctrl mode, ret -22
+[  246.471195] cnss: Get power ctrl mode: 0
+[  246.471197] cnss: PMIC auto headroom not set, using default: 16
+[  246.471199] cnss: Wake voltage drop not set, using default: 30
+[  246.471200] cnss: Sleep voltage drop not set, using default: 10
+[  246.471323] cnss: Failed to get cpumask for wlan txrx interrupts
+[  246.471902] cnss: Get customer bdf filename error!
+[  246.471910] cnss: Device id: 0x1103
+[  246.655563] cnss_pci 0000:01:00.0: Adding to iommu group 11
+[  246.659476] cnss_pci 0000:01:00.0: assigned reserved memory node cnss_wlan_region
+[  246.659576] cnss_pci 0000:01:00.0: BAR 0 [mem 0x60400000-0x605fffff 64bit]: assigned
+[  246.659663] cnss_pci 0000:01:00.0: enabling device (0000 -> 0002)
+[  246.784653] cnss: Platform driver probed successfully.
+[  247.306181] qca_cld3_qca6490: Loading driver v2.0.9.25F +PANIC_ON_BUG
+[  247.311614] cnss: WLAN register driver deferred for Calibration
+[  247.313422] skyward: loaded /vendor_dlkm/lib/modules/wlan_firmware_service.ko
+[  247.313429] skyward: loaded /vendor_dlkm/lib/modules/cnss_prealloc.ko
+[  247.313437] skyward: loaded /vendor_dlkm/lib/modules/cnss_utils.ko
+[  247.313509] skyward: loaded /vendor_dlkm/lib/modules/cnss_plat_ipc_qmi_svc.ko
+[  247.313619] skyward: loaded /vendor_dlkm/lib/modules/cnss2.ko
+[  247.313626] skyward: loaded /vendor_dlkm/lib/modules/cnss_prealloc.ko
+[  247.313632] skyward: loaded /vendor_dlkm/lib/modules/cnss_utils.ko
+[  247.313739] skyward: loaded /vendor_dlkm/lib/modules/cnss_plat_ipc_qmi_svc.ko
+[  247.313745] skyward: loaded /vendor_dlkm/lib/modules/cnss_nl.ko
+[  247.313758] skyward: loaded /vendor_dlkm/lib/modules/wlan_firmware_service.ko
+[  247.313764] skyward: loaded /vendor_dlkm/lib/modules/cnss_prealloc.ko
+[  247.313770] skyward: loaded /vendor_dlkm/lib/modules/cnss_utils.ko
+[  247.313859] skyward: loaded /vendor_dlkm/lib/modules/cnss_plat_ipc_qmi_svc.ko
+[  247.313953] skyward: loaded /vendor_dlkm/lib/modules/cnss2.ko
+[  247.313958] skyward: loaded /vendor_dlkm/lib/modules/cnss_nl.ko
+[  247.313976] skyward: loaded /vendor_dlkm/lib/modules/qca_cld3_qca6490.ko
+[  247.314313] cnss: Device id: 0x1103
+[  247.314378] type=1400 audit(1795247376.740:1224): avc: denied { open } for comm="wlan" path="/sys/devices/platform/soc/b0000000.qcom,cnss-qca6490/fs_ready" dev="sysfs" ino=94438 scontext=u:r:recovery:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  247.479575] mhi mhi_1103_00.01.00: Direct firmware load for qca6490/amss20.bin failed with error -2
+[  247.479593] mhi mhi_1103_00.01.00: Falling back to sysfs fallback for: qca6490/amss20.bin
+[  247.482705] ueventd: firmware: loading 'qca6490/amss20.bin' for '/devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/firmware/qca6490!amss20.bin'
+[  247.501627] ueventd: loading /devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/firmware/qca6490!amss20.bin took 19ms
+[  248.263924] cnss: QMI WLFW service connected, state: 0x42c00009
+[  248.298330] cnss: tgt cap response direct cx data pin mode status: 0
+[  248.298353] cnss: XDUMP(0 - 0): wl_cap(1: 0 - 0) bt_cap(0: 0 - 0) user_cap(0: 0 - 0)
+[  248.298390] cnss: Send XDUMP_SUBCMD_WL_ARRIVAL(wl_over_bt: 0, bt_over_wl: 0, sram_addr: 0x0, sram_size: 0x0): -3
+[  248.302192] ueventd: firmware: loading 'qca6490/regdb_xiaomi.bin' for '/devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!regdb_xiaomi.bin'
+[  248.306000] ueventd: loading /devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!regdb_xiaomi.bin took 4ms
+[  248.324245] ueventd: firmware: loading 'qca6490/bd_m16tgf.elf' for '/devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!bd_m16tgf.elf'
+[  248.325931] ueventd: loading /devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!bd_m16tgf.elf took 1ms
+[  248.351422] cnss: Host BDF config: HW_XPA: 1 CalDB: 0 Radio OFF: 0
+[  248.357705] ueventd: firmware: loading 'qca6490/m3.bin' for '/devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!m3.bin'
+[  248.359700] ueventd: loading /devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!m3.bin took 2ms
+[  248.372351] ueventd: firmware: loading 'qca6490/qdss_trace_config_perf_v2.cfg' for '/devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!qdss_trace_config_perf_v2.cfg'
+[  248.372765] ueventd: firmware: could not find firmware for qca6490/qdss_trace_config_perf_v2.cfg
+[  248.380294] cnss: Unable to load qca6490/qdss_trace_config_v2.cfg ret -2
+[  248.383524] cnss: Qmi fail: respons with error:57
+[  248.383532] cnss: Qmi fail: request rejected, req 55, ret -1
+[  248.383538] cnss: pcss recovery setting failed with ret -1
+[  248.385214] cnss: CAL DB file not required as per BDF
+[  254.589684] cnss: Calibration took 6200 ms
+[  254.803348] cnss: CAL DB file not required as per BDF
+[  254.803398] cnss: QMI WLFW service disconnected, state: 0x32ca0000
+[  254.803533] cnss: Device id: 0x1103
+[  254.961154] mhi mhi_1103_00.01.00: Direct firmware load for qca6490/amss20.bin failed with error -2
+[  254.961165] mhi mhi_1103_00.01.00: Falling back to sysfs fallback for: qca6490/amss20.bin
+[  254.968061] ueventd: firmware: loading 'qca6490/amss20.bin' for '/devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/firmware/qca6490!amss20.bin'
+[  254.982372] ueventd: loading /devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/firmware/qca6490!amss20.bin took 14ms
+[  255.758288] cnss: QMI WLFW service connected, state: 0x46c20011
+[  255.782895] cnss: tgt cap response direct cx data pin mode status: 0
+[  255.786115] ueventd: firmware: loading 'qca6490/regdb_xiaomi.bin' for '/devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!regdb_xiaomi.bin'
+[  255.786615] ueventd: loading /devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!regdb_xiaomi.bin took 0ms
+[  255.806760] ueventd: firmware: loading 'qca6490/bd_m16tgf.elf' for '/devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!bd_m16tgf.elf'
+[  255.807086] ueventd: loading /devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!bd_m16tgf.elf took 0ms
+[  255.840294] cnss: Host BDF config: HW_XPA: 1 CalDB: 0 Radio OFF: 0
+[  255.849427] ueventd: firmware: loading 'qca6490/qdss_trace_config_perf_v2.cfg' for '/devices/platform/soc/b0000000.qcom,cnss-qca6490/firmware/qca6490!qdss_trace_config_perf_v2.cfg'
+[  255.849791] ueventd: firmware: could not find firmware for qca6490/qdss_trace_config_perf_v2.cfg
+[  255.849808] ueventd: firmware: attempted /etc/firmware/qca6490/qdss_trace_config_perf_v2.cfg, open failed: No such file or directory
+[  255.849818] ueventd: firmware: attempted /odm/firmware/qca6490/qdss_trace_config_perf_v2.cfg, open failed: No such file or directory
+[  255.859906] cnss: Unable to load qca6490/qdss_trace_config_v2.cfg ret -2
+[  255.867207] cnss: Qmi fail: respons with error:57
+[  255.867228] cnss: Qmi fail: request rejected, req 55, ret -1
+[  255.867237] cnss: pcss recovery setting failed with ret -1
+[  255.867244] cnss: DMS QMI connection not established
+[  255.874285] cnss: Failed to probe host driver, err = -1
+[  255.940931] cnss: QMI WLFW service disconnected, state: 0x36ca0010
+[  267.360726] skyward: the WLAN did not come up: the driver made no wlan0 in 20 seconds
+[  247.311000] loaded /vendor_dlkm/lib/modules/wlan_firmware_service.ko
+[  247.311338] loaded /vendor_dlkm/lib/modules/wlan_firmware_service.ko
+[  267.358252] the WLAN did not come up: the driver made no wlan0 in 20 seconds

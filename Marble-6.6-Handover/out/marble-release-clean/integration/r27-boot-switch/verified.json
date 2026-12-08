@@ -1,0 +1,28 @@
+{
+  "rom": "HyperT OS4.0.6.0.XPCCNXM",
+  "slot_at_readback": "_a",
+  "requires_existing_r27_6_6_stack": true,
+  "existing_vbmeta_flags": 3,
+  "source_ramdisk_sha256": "9cce5e72d95d18a7947697b41b34cee1bde57dd93a22152e70146126f2053ac6",
+  "device_base": {
+    "boot_a": "41e6e665e1ca4f04a51addb885166a7d4beb9cb539e04c2e2870ec1b51e0578c",
+    "vendor_boot_a": "f83a9d1ccf3a677d3dd5cb7372ddea58b29e71b1c3e8b0c9fd326b17038d5864",
+    "dtbo_a": "f567e68638fbc6bd6e4aec5906fa891a93dc79c71f7b1d3966cceee15ef877c1",
+    "vbmeta_a": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6"
+  },
+  "replacement_images_device_tested": false,
+  "images": {
+    "rootless": {
+      "file": "Marble-r27-HyperT-Bare-GKI-boot.img",
+      "sha256": "c8f5b4547b43b635641d809b8d8ea47a73c22c4b845fc2e442a25e818d581e7a",
+      "bytes": 201326592,
+      "kernel_sha256": "ca37f24309c9ed1e33c124f33c4ce68e33ba6e0f1bfc461e32400b1b48ac9bf1"
+    },
+    "nova": {
+      "file": "Marble-r27-HyperT-Nova-boot.img",
+      "sha256": "41e6e665e1ca4f04a51addb885166a7d4beb9cb539e04c2e2870ec1b51e0578c",
+      "bytes": 201326592,
+      "kernel_sha256": "54e20d033529721a7198734aac4b1aa9772e250bd4bfb643ea152fa8bf5adb59"
+    }
+  }
+}

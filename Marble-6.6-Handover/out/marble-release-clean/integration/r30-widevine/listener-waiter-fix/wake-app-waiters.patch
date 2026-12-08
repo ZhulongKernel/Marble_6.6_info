@@ -1,0 +1,31 @@
+--- a/qseecom.c
++++ b/qseecom.c
+@@ -2486,6 +2486,7 @@
+ 	unsigned int session_id;
+ 	unsigned int continuations = 0;
+ 	bool trace = false;
++	bool released_block = false;
+ 	sigset_t new_sigset;
+ 	unsigned long flags;
+ 	bool found_app = false;
+@@ -2572,6 +2573,7 @@
+ 			qseecom.app_block_ref_cnt--;
+ 		}  while (list_ptr->listener_in_use);
+ 		ptr_app->blocked_on_listener_id = 0;
++		released_block = true;
+ 		if (trace)
+ 			pr_notice("QSEE128 retry=%u phase=wait-cleanup pid=%d session=%u blocked=%u refs=%d\n",
+ 				  continuations + 1, current->pid, session_id,
+@@ -2645,6 +2647,12 @@
+ 		ret = -EINVAL;
+ 	}
+ exit:
++	/* Errors skip the incomplete-handler path that normally wakes waiters. */
++	if (ret && released_block) {
++		wake_up_interruptible_all(&qseecom.app_block_wq);
++		pr_notice_ratelimited("QSEE128 phase=app-waiters-woken app=%u ret=%d refs=%u\n",
++				      data->client.app_id, ret, qseecom.app_block_ref_cnt);
++	}
+ 	if (trace)
+ 		pr_notice("QSEE128 phase=helper-exit pid=%d app=%u session=%u ret=%d blocked=%u blocked_listener=%u refs=%d\n",
+ 			  current->pid, data->client.app_id, session_id, ret,

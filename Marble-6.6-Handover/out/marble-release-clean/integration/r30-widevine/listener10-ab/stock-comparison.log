@@ -1,0 +1,169 @@
+Exact factory module hashes and cache-related imports
+58c230b912768bdb4ca7c6e7f47da23c1548b984a331f726413cfbef74a01c1c  <WORKSPACE_ROOT>/out/marble-66-analysis-20261115/stock/dlkm-files/smcinvoke_mod.ko
+1e863dee51fb69fcea86f62119cec0089ef7922b1ccd5c69da1a0f041f621acc  <WORKSPACE_ROOT>/out/marble-66-analysis-20261115/stock/dlkm-files/qseecom-mod.ko
+smcinvoke_mod.ko
+                 U kmalloc_caches
+                 U kmem_cache_alloc_trace
+                 U qtee_shmbridge_allocate_shm
+                 U qtee_shmbridge_deregister
+                 U qtee_shmbridge_flush_shm_buf
+                 U qtee_shmbridge_free_shm
+                 U qtee_shmbridge_inv_shm_buf
+                 U qtee_shmbridge_is_enabled
+                 U qtee_shmbridge_register
+qseecom-mod.ko
+                 U dma_buf_begin_cpu_access
+                 U dma_buf_end_cpu_access
+                 U kmalloc_caches
+                 U kmem_cache_alloc_trace
+                 U qtee_shmbridge_allocate_shm
+                 U qtee_shmbridge_deregister
+                 U qtee_shmbridge_flush_shm_buf
+                 U qtee_shmbridge_free_shm
+                 U qtee_shmbridge_is_enabled
+                 U qtee_shmbridge_query
+                 U qtee_shmbridge_register
+Exact factory inbound object callback prefix
+
+<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/stock/dlkm-files/smcinvoke_mod.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+000000000000bd80 <process_tzcb_req>:
+    bd80: d503233f     	paciasp
+    bd84: d10343ff     	sub	sp, sp, #0xd0
+    bd88: f800865e     	str	x30, [x18], #0x8
+    bd8c: a9077bfd     	stp	x29, x30, [sp, #0x70]
+    bd90: a9086ffc     	stp	x28, x27, [sp, #0x80]
+    bd94: a90967fa     	stp	x26, x25, [sp, #0x90]
+    bd98: a90a5ff8     	stp	x24, x23, [sp, #0xa0]
+    bd9c: a90b57f6     	stp	x22, x21, [sp, #0xb0]
+    bda0: a90c4ff4     	stp	x20, x19, [sp, #0xc0]
+    bda4: 9101c3fd     	add	x29, sp, #0x70
+    bda8: 90000008     	adrp	x8, 0xb000 <marshal_in_invoke_req+0x174>
+    bdac: f9400108     	ldr	x8, [x8]
+    bdb0: aa0103f4     	mov	x20, x1
+    bdb4: f1003c3f     	cmp	x1, #0xf
+    bdb8: f81f83a8     	stur	x8, [x29, #-0x8]
+    bdbc: 54002409     	b.ls	0xc23c <process_tzcb_req+0x4bc>
+    bdc0: b9400408     	ldr	w8, [x0, #0x4]
+    bdc4: 52b0000a     	mov	w10, #-0x80000000       // =-2147483648
+    bdc8: aa0003f3     	mov	x19, x0
+    bdcc: 12014109     	and	w9, w8, #0x8000ffff
+    bdd0: 6b0a013f     	cmp	w9, w10
+    bdd4: 54000181     	b.ne	0xbe04 <process_tzcb_req+0x84>
+    bdd8: b9400a68     	ldr	w8, [x19, #0x8]
+    bddc: 7100091f     	cmp	w8, #0x2
+    bde0: 540020e0     	b.eq	0xc1fc <process_tzcb_req+0x47c>
+    bde4: 7100051f     	cmp	w8, #0x1
+    bde8: 540021c0     	b.eq	0xc220 <process_tzcb_req+0x4a0>
+    bdec: 35003608     	cbnz	w8, 0xc4ac <process_tzcb_req+0x72c>
+    bdf0: aa1303e0     	mov	x0, x19
+    bdf4: aa1403e1     	mov	x1, x20
+    bdf8: 94000000     	bl	0xbdf8 <process_tzcb_req+0x78>
+    bdfc: b9000260     	str	w0, [x19]
+    be00: 14000252     	b	0xc748 <process_tzcb_req+0x9c8>
+    be04: 12b0000a     	mov	w10, #0x7fffffff        // =2147483647
+    be08: 0b0a0129     	add	w9, w9, w10
+    be0c: 7100053f     	cmp	w9, #0x1
+    be10: 540001a8     	b.hi	0xbe44 <process_tzcb_req+0xc4>
+    be14: 90000000     	adrp	x0, 0xb000 <marshal_in_invoke_req+0x174>
+    be18: 91000000     	add	x0, x0, #0x0
+    be1c: 94000000     	bl	0xbe1c <process_tzcb_req+0x9c>
+    be20: b9400a68     	ldr	w8, [x19, #0x8]
+    be24: 529fffe9     	mov	w9, #0xffff             // =65535
+    be28: 6b09011f     	cmp	w8, w9
+    be2c: 54002021     	b.ne	0xc230 <process_tzcb_req+0x4b0>
+    be30: aa1303e0     	mov	x0, x19
+    be34: aa1403e1     	mov	x1, x20
+    be38: 94000000     	bl	0xbe38 <process_tzcb_req+0xb8>
+    be3c: b9000260     	str	w0, [x19]
+    be40: 1400023f     	b	0xc73c <process_tzcb_req+0x9bc>
+    be44: 36f822a8     	tbz	w8, #0x1f, 0xc298 <process_tzcb_req+0x518>
+    be48: 121c2d08     	and	w8, w8, #0xfff0
+    be4c: 34002268     	cbz	w8, 0xc298 <process_tzcb_req+0x518>
+    be50: aa0203f8     	mov	x24, x2
+    be54: 52819802     	mov	w2, #0xcc0              // =3264
+    be58: aa1303e0     	mov	x0, x19
+    be5c: aa1403e1     	mov	x1, x20
+    be60: 94000000     	bl	0xbe60 <process_tzcb_req+0xe0>
+    be64: b4002240     	cbz	x0, 0xc2ac <process_tzcb_req+0x52c>
+    be68: 90000008     	adrp	x8, 0xb000 <marshal_in_invoke_req+0x174>
+    be6c: aa0003f6     	mov	x22, x0
+    be70: f9400100     	ldr	x0, [x8]
+    be74: 5281b801     	mov	w1, #0xdc0              // =3520
+    be78: 52800702     	mov	w2, #0x38               // =56
+    be7c: 94000000     	bl	0xbe7c <process_tzcb_req+0xfc>
+    be80: b4002280     	cbz	x0, 0xc2d0 <process_tzcb_req+0x550>
+    be84: 2940e6d7     	ldp	w23, w25, [x22, #0x4]
+    be88: b9400eda     	ldr	w26, [x22, #0xc]
+    be8c: aa0003f5     	mov	x21, x0
+    be90: d503201f     	nop
+Factory continuation transport selection
+
+<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/stock/dlkm-files/qseecom-mod.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+000000000001a704 <__qseecom_process_reentrancy_blocked_on_listener>:
+   1a918: 90000008     	adrp	x8, 0x1a000 <__qseecom_get_fw_data+0x234>
+   1a91c: 39400109     	ldrb	w9, [x8]
+   1a920: 52800348     	mov	w8, #0x1a               // =26
+   1a924: b90043e8     	str	w8, [sp, #0x40]
+   1a928: 2a1c03e8     	mov	w8, w28
+   1a92c: 35000049     	cbnz	w9, 0x1a934 <__qseecom_process_reentrancy_blocked_on_listener+0x230>
+   1a930: b9400ae8     	ldr	w8, [x23, #0x8]
+   1a934: 910103e2     	add	x2, sp, #0x40
+   1a938: 9100c3e3     	add	x3, sp, #0x30
+   1a93c: 52801f80     	mov	w0, #0xfc               // =252
+   1a940: 52800021     	mov	w1, #0x1                // =1
+   1a944: b90047e8     	str	w8, [sp, #0x44]
+   1a948: 94000000     	bl	0x1a948 <__qseecom_process_reentrancy_blocked_on_listener+0x244>
+   1a94c: 2a0003f7     	mov	w23, w0
+   1a950: 340002e0     	cbz	w0, 0x1a9ac <__qseecom_process_reentrancy_blocked_on_listener+0x2a8>
+   1a954: 90000008     	adrp	x8, 0x1a000 <__qseecom_get_fw_data+0x234>
+   1a958: 39400108     	ldrb	w8, [x8]
+   1a95c: 34000288     	cbz	w8, 0x1a9ac <__qseecom_process_reentrancy_blocked_on_listener+0x2a8>
+   1a960: 90000000     	adrp	x0, 0x1a000 <__qseecom_get_fw_data+0x234>
+   1a964: 90000001     	adrp	x1, 0x1a000 <__qseecom_get_fw_data+0x234>
+   1a968: 91000000     	add	x0, x0, #0x0
+   1a96c: 91000021     	add	x1, x1, #0x0
+   1a970: 94000000     	bl	0x1a970 <__qseecom_process_reentrancy_blocked_on_listener+0x26c>
+   1a974: 90000008     	adrp	x8, 0x1a000 <__qseecom_get_fw_data+0x234>
+   1a978: 3900011f     	strb	wzr, [x8]
+   1a97c: f94003e8     	ldr	x8, [sp]
+   1a980: 910103e2     	add	x2, sp, #0x40
+   1a984: 9100c3e3     	add	x3, sp, #0x30
+   1a988: 52801f80     	mov	w0, #0xfc               // =252
+   1a98c: b9400908     	ldr	w8, [x8, #0x8]
+   1a990: 52800021     	mov	w1, #0x1                // =1
+   1a994: b90047e8     	str	w8, [sp, #0x44]
+   1a998: 94000000     	bl	0x1a998 <__qseecom_process_reentrancy_blocked_on_listener+0x294>
+   1a99c: 2a1f03f7     	mov	w23, wzr
+   1a9a0: 90000008     	adrp	x8, 0x1a000 <__qseecom_get_fw_data+0x234>
+   1a9a4: 39000113     	strb	w19, [x8]
+   1a9a8: 35000a40     	cbnz	w0, 0x1aaf0 <__qseecom_process_reentrancy_blocked_on_listener+0x3ec>
+   1a9ac: aa1603e0     	mov	x0, x22
+   1a9b0: 94000000     	bl	0x1a9b0 <__qseecom_process_reentrancy_blocked_on_listener+0x2ac>
+   1a9b4: 294623e2     	ldp	w2, w8, [sp, #0x30]
+   1a9b8: 90000000     	adrp	x0, 0x1a000 <__qseecom_get_fw_data+0x234>
+   1a9bc: 90000001     	adrp	x1, 0x1a000 <__qseecom_get_fw_data+0x234>
+   1a9c0: 91000000     	add	x0, x0, #0x0
+   1a9c4: 29002282     	stp	w2, w8, [x20]
+   1a9c8: b9403be8     	ldr	w8, [sp, #0x38]
+   1a9cc: 91000021     	add	x1, x1, #0x0
+   1a9d0: b9000a88     	str	w8, [x20, #0x8]
+   1a9d4: 94000000     	bl	0x1a9d4 <__qseecom_process_reentrancy_blocked_on_listener+0x2d0>
+   1a9d8: b9400282     	ldr	w2, [x20]
+   1a9dc: 7100085f     	cmp	w2, #0x2
+   1a9e0: 54ffeec0     	b.eq	0x1a7b8 <__qseecom_process_reentrancy_blocked_on_listener+0xb4>
+   1a9e4: 7100045f     	cmp	w2, #0x1
+   1a9e8: 54000761     	b.ne	0x1aad4 <__qseecom_process_reentrancy_blocked_on_listener+0x3d0>
+   1a9ec: 90000009     	adrp	x9, 0x1a000 <__qseecom_get_fw_data+0x234>
+   1a9f0: f85f03a8     	ldur	x8, [x29, #-0x10]
+   1a9f4: f9400129     	ldr	x9, [x9]
+   1a9f8: eb08013f     	cmp	x9, x8
+   1a9fc: 54000b01     	b.ne	0x1ab5c <__qseecom_process_reentrancy_blocked_on_listener+0x458>
+   1aa00: a94d7bfd     	ldp	x29, x30, [sp, #0xd0]
+   1aa04: 2a1703e0     	mov	w0, w23
+   1aa08: a9524ff4     	ldp	x20, x19, [sp, #0x120]

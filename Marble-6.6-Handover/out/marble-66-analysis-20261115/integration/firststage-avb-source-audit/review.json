@@ -1,0 +1,112 @@
+{
+  "status": "MINIMAL_PARTS_ONLY_DEPENDENCY_FIX_SUPPORTED_BY_SOURCE_BINARY_AND_KNOWN_GOOD_DT",
+  "utc": "2026-11-15T13:43:08.848947+00:00",
+  "sources": {
+    "avb_slot_verify.c": {
+      "bytes": 66553,
+      "sha256": "a757e92cca227651326932255964564de81c9980238b2832db18edcfac00201d",
+      "url": "https://android.googlesource.com/platform/external/avb/+/refs/tags/android-15.0.0_r1/libavb/avb_slot_verify.c",
+      "pin": "android-15.0.0_r1 plus local SHA256; not the proprietary stock init exact source commit"
+    },
+    "avb_slot_verify.h": {
+      "bytes": 18214,
+      "sha256": "5052186b08fa4ae9cef565203090d40b4656392e355656723623d6d6d2615665",
+      "url": "https://android.googlesource.com/platform/external/avb/+/refs/tags/android-15.0.0_r1/libavb/avb_slot_verify.h",
+      "pin": "android-15.0.0_r1 plus local SHA256; not the proprietary stock init exact source commit"
+    },
+    "fs_mgr_libfstab_boot_config.cpp": {
+      "bytes": 7776,
+      "sha256": "5576a474d7f7061902445d91c263aa599a29af6841e526315d857b7e22d31ef3",
+      "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-15.0.0_r1/fs_mgr/libfstab/boot_config.cpp",
+      "pin": "android-15.0.0_r1 plus local SHA256; not the proprietary stock init exact source commit"
+    },
+    "fs_mgr_libfstab_fstab.cpp": {
+      "bytes": 38750,
+      "sha256": "6c1583d2afef848de11ec0626878b32f746415cacade575fca2023d65a893d89",
+      "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-15.0.0_r1/fs_mgr/libfstab/fstab.cpp",
+      "pin": "android-15.0.0_r1 plus local SHA256; not the proprietary stock init exact source commit"
+    },
+    "fs_mgr_libfs_avb_avb_ops.cpp": {
+      "bytes": 12220,
+      "sha256": "ac638543987691be3b18aebb79840cbb1fec9a553299e23d2bafdd016554c73d",
+      "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-15.0.0_r1/fs_mgr/libfs_avb/avb_ops.cpp",
+      "pin": "android-15.0.0_r1 plus local SHA256; not the proprietary stock init exact source commit"
+    },
+    "init_block_dev_initializer.cpp": {
+      "bytes": 6046,
+      "sha256": "e739f2bd31a0bdc3ade2f4f7ea39a54ffe0408a95478e203733cf7e53d61e698",
+      "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-15.0.0_r1/init/block_dev_initializer.cpp",
+      "pin": "android-15.0.0_r1 plus local SHA256; not the proprietary stock init exact source commit"
+    },
+    "init_first_stage_mount.cpp": {
+      "bytes": 33039,
+      "sha256": "a1ff118c072cc3fdc61c6d1d3884ceba0ef47196971be4da1b26a839ead17509",
+      "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-15.0.0_r1/init/first_stage_mount.cpp",
+      "pin": "android-15.0.0_r1 plus local SHA256; not the proprietary stock init exact source commit"
+    },
+    "init_util.cpp": {
+      "bytes": 28524,
+      "sha256": "8813bf71ad3c917be9e10f8c98654255b79d39935fe310c595afb6ba970c2c95",
+      "url": "https://android.googlesource.com/platform/system/core/+/refs/tags/android-15.0.0_r1/init/util.cpp",
+      "pin": "android-15.0.0_r1 plus local SHA256; not the proprietary stock init exact source commit"
+    }
+  },
+  "actual_init": {
+    "path": "stock\\boot-ramdisk\\init",
+    "sha256": "a4400f3de64c620d542425c57767a679d73f12b7b6b6111529fe5926fe6d7120",
+    "is_original_candidate_init": true,
+    "vbmeta_parts_literal_file_offset": 38330,
+    "vbmeta_parts_literal_virtual_address": "0x2095ba",
+    "unique_adrp_add_cross_reference": [
+      "0x2e0338",
+      "0x2e033c"
+    ],
+    "caller_branch_to_dt_reader": "0x2e0358 -> 0x2e83fc",
+    "reader_range": "0x2e83fc..0x2e854c",
+    "separate_expected_value_comparison_wrapper": "0x2e8550",
+    "evidence_files": [
+      "stock-init-vbmeta-parts-caller.disasm.txt",
+      "stock-init-dt-reader.disasm.txt"
+    ],
+    "interpretation": "Stripped function names are inferred from literal xref, calling sequence and AOSP implementation. Actual reader concatenates cached Android DT directory and subpath, reads, removes final byte for nonempty content. No compatible comparison appears in this path.",
+    "runtime_directory_evidence": "attempt2 slot2-kernel-log.txt:4618 uses /proc/device-tree/firmware/android/"
+  },
+  "control_sources": {
+    "dt_parts": "first_stage_mount.cpp725-737 unconditionally reads vbmeta/parts, comma-splits and merges fstab vbmeta_partition values.",
+    "fstab_avb_argument": "fstab.cpp316-318 assigns one arg to vbmeta_partition; it is not a comma-separated dependency list.",
+    "slot_suffix": "first_stage_mount.cpp774-784 adds current A/B suffix and skips logical-device names from physical coldboot. Use recovery, not recovery_a.",
+    "compatible_requirement": "init/util.cpp356-366 direct read has none. The comparison wrapper is separate. Do not add global android,firmware compatible or DT fstab nodes as an unnecessary side effect.",
+    "bootconfig": "GetAndroidDtDir bootconfig/androidboot.android_dt_dir selects directory only. Constructor does not consume androidboot.vbmeta.parts as a direct dependency list.",
+    "node_creation": "block_dev_initializer.cpp HandleUevent ignores block names outside requested devices; a physically present partition need not have its userspace /dev node in first stage.",
+    "libavb_path": "avb_ops.cpp175-187 waits one second for /dev/block/by-name/<partition> then tries logical fallback; the approximately 1.02 second fatal gap after logical creation fits this code.",
+    "result_2": "avb_slot_verify.h46-54 enum value2 is ERROR_IO, not PUBLIC_KEY_REJECTED.",
+    "hash_vs_chain": "avb_ops.cpp254 onward requests no HASH payloads. avb_slot_verify.c317-326 skips unrequested hash partition payloads; CHAIN descriptors still load vbmeta. Actual root chains only recovery and vbmeta_system, no descendant chains."
+  },
+  "known_good_physical_dt": {
+    "path": "device-readonly\\log-access-20261115T125034Z\\current-fdt.dts",
+    "sha256": "6c1d12b96435e909eb431098d1523d863c1828d7bbc05d444db1699e18fa941e",
+    "lines": [
+      468,
+      469,
+      471,
+      472,
+      473
+    ],
+    "vbmeta_parts": "vbmeta,boot,system,vendor,dtbo,recovery",
+    "significance": "Normal boot explicitly provided recovery in Android DT AVB dependency list. Donor-based candidate lacked Android subtree; retained fstab only supplies vbmeta and vbmeta_system. This supplies concrete compatibility evidence for missing dependency declaration.",
+    "scope": "Use only needed recovery addition, not wholesale known-good DT subtree replacement."
+  },
+  "recommended_delta": {
+    "path": "/firmware/android/vbmeta",
+    "property": "parts",
+    "value": "recovery",
+    "nul_terminated": true,
+    "all_4_vendor_dtbs": true,
+    "fstab_unchanged": true,
+    "compatible_properties_added": false,
+    "avb_flags_unchanged": 0,
+    "recovery_bytes_unchanged": true
+  },
+  "candidate_validation": "integration/candidate-v6-dt-dependency-independent-review.json: PASS offline for 4 final vendor DTBs, preserved vendor ramdisk/table/bootconfig, unchanged root key/flags/chains/rollback and only vendor_boot hash descriptor change.",
+  "runtime_boundary": "This identifies and corrects the declared node-readiness dependency offline. It does not guarantee no later AVB policy, filesystem, hardware, Android or Data-decryption failures. Parent controls any separately authorized test."
+}

@@ -1,0 +1,33 @@
+=== NETLINK resume stats ===
+ | qrtr_ws                        |    --- | Kernel | Inactive |           54 |          0ms |          0ms |           54 |            0 |            0 |                  0ms |       37093717ms | 
+ | eventpoll                      |    --- | Kernel | Inactive |        61590 |        446ms |          0ms |        61598 |            5 |            0 |                  0ms |       40645072ms | 
+ | eventpoll                      |    --- | Kernel | Inactive |            0 |          0ms |          0ms |            0 |            0 |            0 |                  0ms |              0ms | 
+ | qrtr_ws                        |    --- | Kernel | Inactive |          238 |          0ms |          0ms |          238 |            0 |            0 |                  0ms |       40487059ms | 
+ | rmnet_ll                       |    --- | Kernel | Inactive |            0 |          0ms |          0ms |            0 |            0 |            0 |                  0ms |              0ms | 
+ | qrtr_ws                        |    --- | Kernel | Inactive |        14245 |         48ms |          0ms |        14245 |            8 |            0 |                  0ms |       40575618ms | 
+ | eventpoll                      |    --- | Kernel | Inactive |         2241 |         30ms |          0ms |         2246 |            0 |            0 |                  0ms |       40519496ms | 
+ | rmnet_ctl                      |    --- | Kernel | Inactive |        22954 |    2475208ms |        502ms |        22954 |           69 |            0 |                  0ms |       40649159ms | 
+ | qrtr_ws                        |    --- | Kernel | Inactive |         2390 |          9ms |          0ms |         2390 |            0 |            0 |                  0ms |       40560123ms | 
+ | NETLINK                        |    --- | Kernel | Inactive |         6257 |      73553ms |       1293ms |         6260 |          599 |            0 |                  0ms |       40215410ms | 
+ | qrtr_ws                        |    --- | Kernel | Inactive |           62 |          0ms |          0ms |           62 |            0 |            0 |                  0ms |       37092965ms | 
+ | RMNET_SHS                      |    --- | Kernel | Inactive |           31 |      58142ms |       7371ms |           31 |            0 |            0 |                  0ms |       37001362ms | 
+ | eventpoll                      |    --- | Kernel | Inactive |         6504 |         78ms |          9ms |         6505 |          276 |            0 |                  0ms |       40597907ms | 
+ | rmnet_ipa%d                    |    --- | Kernel | Inactive |        31452 |    5131199ms |       9207ms |        31454 |           19 |            0 |                  0ms |       40649042ms | 
+=== wakeup sysfs NETLINK ===
+qrtr_ws 62 62 0 0 
+qrtr_ws 54 54 0 0 
+qrtr_ws 238 238 0 0 
+eventpoll 0 0 0 0 
+qrtr_ws 2390 2390 0 9 
+eventpoll 6504 6505 276 78 
+NETLINK 6257 6260 599 73553 
+qrtr_ws 14245 14245 8 48 
+eventpoll 2241 2246 0 30 
+eventpoll 61590 61598 5 446 
+=== userspace wake_lock controls (read only) ===
+/sys/power/wake_lock 
+/sys/power/wake_unlock SensorsHAL_WAKEUP hal_bluetooth_lock lowirpcd:1643:2 mimd_wake_lock rmt_storage_472593304688 rmt_storage_472594369648 rpmb_access_wakelock sscrpcd:922:2 tftp_server_wakelock userspace-abort
+=== available tracepoints ===
+/sys/kernel/tracing/events/power/suspend_resume/enable
+/sys/kernel/tracing/events/power/wakeup_source_activate/enable
+/sys/kernel/tracing/events/power/device_pm_callback_end/enable

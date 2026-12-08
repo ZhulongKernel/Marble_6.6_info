@@ -1,0 +1,13 @@
+--- a/qcom/opensource/wlan/qcacld-3.0/cmn/hif/src/ath_procfs.c
++++ b/qcom/opensource/wlan/qcacld-3.0/cmn/hif/src/ath_procfs.c
+@@ -600,6 +600,10 @@
+ 	}
+ }
+ #else
++/* Match hif_main.h when diagnostic includes are compiled out. */
++int athdiag_procfs_init(void *scn);
++void athdiag_procfs_remove(void);
++
+ int athdiag_procfs_init(void *scn)
+ {
+ 	return 0;

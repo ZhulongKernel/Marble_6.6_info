@@ -1,0 +1,15 @@
+== XBL device path (read only) ==
+ls: /dev/block/bootdevice/by-name/xblbak: No such file or directory
+ls: /sys/block/sdc/device/scsi_generic: No such file or directory
+ls: /sys/class/scsi_generic: No such file or directory
+lrwxrwxrwx 1 root root 15 1970-09-20 06:54 /dev/block/bootdevice/by-name/xbl_a -> /dev/block/sdb1
+lrwxrwxrwx 1 root root 15 1970-09-20 06:54 /dev/block/bootdevice/by-name/xbl_b -> /dev/block/sdc1
+CONFIG_CHR_DEV_SG=m
+CONFIG_SCSI_UFSHCD=y
+ufs_qcom 135168 1 - Live 0x0000000000000000
+ufshcd_crypto_qti 20480 1 ufs_qcom, Live 0x0000000000000000
+== slot ==
+_a
+== engine RAM and saved checksums ==
+780fbf71dc5a991630831a59ac4f87f3221d6d045e8a5623b6051fc464f19757  /tmp/skyward-update-engine.log
+780fbf71dc5a991630831a59ac4f87f3221d6d045e8a5623b6051fc464f19757  /metadata/ota/skyward/run/update_engine.log

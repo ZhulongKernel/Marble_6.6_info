@@ -1,0 +1,1626 @@
+--------- beginning of main
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: DeviceSessionQueue::Remove:119 device_id=E20BD5DF, session_id=118, running_size=0, waiting_size=0
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: DeviceContext::OnSessionRemoved:420 session_id=118, device=E20BD5DF END
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: SessionManager::RemoveSession:119 session_id=118, session_map size=2
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: Session::NeedReply:128 task_type=screen_state(6), priority=1, reply=0
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: Session::~Session:68 session_id=118
+11-21 13:41:26.601  8949  9218 I lyra-net-payload: ConnectionClassic::TryDisconnect:385 wlan client, connection B5A83448 keep long.
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: Session::OnSendSuccess:205 session_id=117, connection_id=F710E369
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: Session::NeedReply:128 task_type=screen_state(6), priority=1, reply=0
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: Session::UpdateState:273 session_id=117, device_id=D200C579, medium_type=128, task_type=screen_state(6), expected_time=0ms(earlier), old state=sending(2), new state=finished(5)
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: SessionManager::OnSessionFinished:179 session_id=117, result code=1, msg=success(0)
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: DeviceContext::OnSessionFinished:407 session_id=117, device=D200C579, current session_id=0 START
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: DeviceContext::OnSessionFinished:414 session_id=117, device=D200C579, current session_id=0 END
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: DeviceContext::OnSessionRemoved:418 session_id=117, device=D200C579 START
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: DeviceSessionQueue::Remove:119 device_id=D200C579, session_id=117, running_size=0, waiting_size=0
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: DeviceContext::OnSessionRemoved:420 session_id=117, device=D200C579 END
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: SessionManager::RemoveSession:119 session_id=117, session_map size=1
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: Session::NeedReply:128 task_type=screen_state(6), priority=1, reply=0
+11-21 13:41:26.601  8949  9218 I lyra-net-sync: Session::~Session:68 session_id=117
+11-21 13:41:26.601  8949  9218 I lyra-net-payload: ConnectionClassic::TryDisconnect:385 wlan client, connection F710E369 keep long.
+11-21 13:41:26.602  8085  8085 D BroadcastExecutor: BroadcastExecutor : 2
+11-21 13:41:26.603  8648  8648 D BroadcastExecutor: BroadcastExecutor : 2
+11-21 13:41:26.604  9409  9409 D BroadcastExecutor: BroadcastExecutor : 2
+11-21 13:41:26.605  2880  3721 I MiuiNetworkPolicy: updateUidState uid = 10185, uidState = 11
+11-21 13:41:26.605  2880  3721 I MiuiNetworkPolicy: updateUidState uid = 10142, uidState = 11
+11-21 13:41:26.605  8949  9212 I lyra-conn-phys: PhysConnHandler::SendPayload:189 finish, phys_conn_id=E59AF6AA, data={hash=1286365726, len=19}, code=0, msg=success
+11-21 13:41:26.606  2384  2970 D fpc_tac : <-- fpc_tee_sensortest_run_test_command, return: 0
+11-21 13:41:26.606  2384  2970 E fpc_tac : fpc_tee_sensor_broken_test: status:0, dead pixels:0
+11-21 13:41:26.607  2880  7345 D PowerInsightServer_ScreenStateReceiver: screen off
+11-21 13:41:26.607  2880  7345 D PowerInsightServer_PowerInsightServiceImpl: handleScreenEvent ScreenOff
+11-21 13:41:26.607  2880  7345 I PowerInsightServer_PowerInsightServiceImpl: setScreenOn on = false
+11-21 13:41:26.608 12949 12949 D BroadcastExecutor: BroadcastExecutor : 2
+11-21 13:41:26.610  2880  3858 E PowerInsightServer_PowerHalService: AIDL hal service is null
+11-21 13:41:26.610  2880  3858 I PowerInsightServer_PowerHalService: sendCmdtoNative aidl is null or binder not alive
+11-21 13:41:26.610  2880  3858 I PowerInsightServer_PowerHalService: sendCmdtoNative isSuccess false
+11-21 13:41:26.610  2880  3858 D PowerInsightServer_DataHandler: handle message isScreenOn: false isSuccess: false
+11-21 13:41:26.610 11420 11420 D BroadcastExecutor: BroadcastExecutor : 2
+11-21 13:41:26.610  8949  9212 I lyra-conn-phys: PhysConnHandler::SendPayload:189 finish, phys_conn_id=742DD34B, data={hash=1466603597, len=170}, code=0, msg=success
+11-21 13:41:26.610  8949  9212 I lyra-conn-phys: PhysConnHandler::OnDeviceInfoChanged:965 finish, phys_conn_id=742DD34B, code=0, msg=success
+11-21 13:41:26.610  8949  9212 I lyra-conn-phys: PhysConnHandler::SendPayload:189 finish, phys_conn_id=742DD34B, data={hash=1586386327, len=13}, code=0, msg=success
+11-21 13:41:26.611  8949  9212 I lyra-conn-phys: PhysConnServerHandler::OnTransDataReceived:330 phys_conn_id=742DD34B, device_id=95B47672, medium_type=100, peer_phys_conn_id=B70C605D, data={hash=1755419784, len=15}
+11-21 13:41:26.611  2880  3721 I MiuiNetworkPolicy: updateUidState uid = 10185, uidState = 19
+11-21 13:41:26.611  8949  9212 I lyra-conn-phys: InitialConnectedState::OnReceiveData:80 phys_conn_id=742DD34B, frame_type=4(keep_alive_request), data.len=15
+11-21 13:41:26.611  2880  3721 I MiuiNetworkPolicy: updateUidState uid = 10142, uidState = 19
+11-21 13:41:26.611  8949  9212 I lyra-conn-phys: PhysConnHandler::DoSendProtocolFrame:209 phys_conn_id=742DD34B, frame_type=5(keep_alive_response), data.len=19
+11-21 13:41:26.611  8949  9212 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=742DD34B, device_id=95B47672, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1/0}, data={hash=202991223, len=19}
+11-21 13:41:26.611  8949  9212 I lyra-conn-phys: PhysConnHandler::SendPayload:189 finish, phys_conn_id=B514C48E, data={hash=1225841945, len=19}, code=0, msg=success
+11-21 13:41:26.611 12863 12863 D BroadcastExecutor: BroadcastExecutor : 2
+11-21 13:41:26.611  8949  9212 I lyra-conn-mgr: ConnectionManager::SendPayload:533 finish, conn_id=F24D9372, code=0, msg=success priority=115
+11-21 13:41:26.611  4741  4756 I droid.bluetooth: This is sticky GC, maxfree is 33554432 minfree is 8388608
+11-21 13:41:26.611  8949  9218 I lyra-net-payload: ConnectionClassic::TrySend:344 device_id=95B47672, session_id=116, connection=F24D9372, medium_type=128 send success
+11-21 13:41:26.611  8949  9218 I lyra-net-payload: ConnectionClassic::Unkeep:138 connection_id=F24D9372, module_id=0
+11-21 13:41:26.611  8949  9218 I lyra-net-sync: Session::OnSendSuccess:205 session_id=116, connection_id=F24D9372
+11-21 13:41:26.611  8949  9218 I lyra-net-sync: Session::NeedReply:128 task_type=screen_state(6), priority=1, reply=0
+11-21 13:41:26.611  8949  9218 I lyra-net-sync: Session::UpdateState:273 session_id=116, device_id=95B47672, medium_type=128, task_type=screen_state(6), expected_time=0ms(earlier), old state=sending(2), new state=finished(5)
+11-21 13:41:26.611  8949  9218 I lyra-net-sync: SessionManager::OnSessionFinished:179 session_id=116, result code=1, msg=success(0)
+11-21 13:41:26.611  8949  9218 I lyra-net-sync: DeviceContext::OnSessionFinished:407 session_id=116, device=95B47672, current session_id=0 START
+11-21 13:41:26.611  8949  9218 I lyra-net-sync: DeviceContext::OnSessionFinished:414 session_id=116, device=95B47672, current session_id=0 END
+11-21 13:41:26.611  8949  9218 I lyra-net-sync: DeviceContext::OnSessionRemoved:418 session_id=116, device=95B47672 START
+11-21 13:41:26.611  8949  9218 I lyra-net-sync: DeviceSessionQueue::Remove:119 device_id=95B47672, session_id=116, running_size=0, waiting_size=0
+11-21 13:41:26.611  8949  9218 I lyra-net-sync: DeviceContext::OnSessionRemoved:420 session_id=116, device=95B47672 END
+11-21 13:41:26.611  8949  9218 I lyra-net-sync: SessionManager::RemoveSession:119 session_id=116, session_map size=0
+11-21 13:41:26.611  8949  9218 I lyra-net-sync: Session::NeedReply:128 task_type=screen_state(6), priority=1, reply=0
+11-21 13:41:26.611  8949  9218 I lyra-net-sync: Session::~Session:68 session_id=116
+11-21 13:41:26.611  8949  9218 I lyra-net-payload: ConnectionClassic::TryDisconnect:385 wlan client, connection F24D9372 keep long.
+11-21 13:41:26.612  8949  9214 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=65331 [QOS] reason=2, srtt=35, min/avg/max=20/29/39, windows=1/0, block_tm=0, throughput=10051680
+11-21 13:41:26.612  8949  9212 I lyra-conn-phys: PhysConnHandler::SendPayload:189 finish, phys_conn_id=CEC8F773, data={hash=1211123271, len=19}, code=0, msg=success
+11-21 13:41:26.612  8949  9212 I lyra-conn-phys: PhysConnClientHandler::OnConnTransDataReceived:424 phys_conn_id=CEC8F773, conn_trans_id=20, device_id=E20BD5DF, medium_type=100, peer_phys_conn_id=9D40271E, data.type=1(physical), data={hash=333161656, len=19}
+11-21 13:41:26.612  8949  9212 I lyra-conn-phys: InitialConnectedState::OnReceiveData:80 phys_conn_id=CEC8F773, frame_type=4(keep_alive_request), data.len=19
+11-21 13:41:26.612  8949  9212 I lyra-conn-phys: PhysConnHandler::DoSendProtocolFrame:209 phys_conn_id=CEC8F773, frame_type=5(keep_alive_response), data.len=19
+11-21 13:41:26.612  8949  9212 I lyra-conn-phys: PhysConnHandler::SendPayload:137 phys_conn_id=CEC8F773, device_id=E20BD5DF, medium_type=100, options={type=1(physical), timeout=10000, restrict=1/1/0}, data={hash=868658803, len=19}
+11-21 13:41:26.613  2880  5355 D ConnectivityService: Returning BLOCKED NetworkInfo to uid=10255
+11-21 13:41:26.613 13043 13075 D hyos_spawner: hyper_os_broadcast_private::intent_receiver: [hyos_broadcast] performReceive: intent=Some(Intent { action: Some(BinderString8 { inner: "android.intent.action.SCREEN_OFF" }), data: None, _type: None, identifier: None, flags: 1344274448, local_flags: 0, extended_flags: 0, package: None, component: None, source_bounds: None, categories: None, selector: None, clip_data: None, content_user_hint: -2, extras: None, original_intent: None, sender_package_name: Some("android"), miui_flags: 0, creator_token_info: None }), resultCode=0, data=None, extras=None, ordered=false, sticky=false, sendingUser=-1
+11-21 13:41:26.613 13043 13075 D hyos_spawner: hyper_os_broadcast_private::intent_receiver: [hyos_broadcast] performReceive: done
+11-21 13:41:26.615  9732  9893 I dist:crossdeviceservice:dist-data-runtime-DistPrivacyManager: privacySwitch=true, connectivitySwitch=true
+11-21 13:41:26.615  9732  9893 I dist:crossdeviceservice:dist-data-runtime-BroadcastManager: screen monitor: action:android.intent.action.SCREEN_OFF
+11-21 13:41:26.615 13043 20644 I hyper_gallery_app: <tokio-rt-worker-app_gallery::broadcast_receiver::screen_broadcast_receiver:56>: ScreenBroadcastReceiver on_receive, action: "android.intent.action.SCREEN_OFF"
+11-21 13:41:26.615 13043 20644 I hyper_gallery_app: <tokio-rt-worker-app_gallery::common::job::auto_slim_check_job:120>: slim_tag: AutoSlimCheckJob: screen off, scheduling auto slim check
+11-21 13:41:26.615 13043 20644 D hyos_spawner: hyper_os_broadcast_private::dispatcher::impls: [hyos_broadcast] receiver dispatcher get_pennding_result: Some(PendingResult { result_code: 0, data: None, extras: None, ordered: false, sticky: false, sending_user: -1, abort_broadcast: false, flags: 1344274448 })
+11-21 13:41:26.615 13043 20644 D hyos_spawner: hyper_os_broadcast_private::pending_result: send_finished start
+11-21 13:41:26.615 13043 20644 D hyos_spawner: hyper_os_broadcast_private::pending_result: [hyos_broadcast]: finish_receiver param  ordered: false, result_code: 0, data: None, extras: None, abort_broadcast: false
+11-21 13:41:26.616 13043 20644 D hyos_spawner: hyper_os_broadcast_private::pending_result: send_finished success
+11-21 13:41:26.616  9732  9732 I dist:crossdeviceservice:dist-data-runtime-AdvertisingManager: handleMessage: advertising message: 4
+11-21 13:41:26.616  9732  9732 I NetBusManager: stopAdvertising serviceId:00470626, options:StopAdvertisingOptions{mMediumType=2, mDataType=1}, version:6.0.421.10.0720192
+11-21 13:41:26.616 13043 13281 I hyper_gallery_app: <rt-workflow-4-app_gallery::utils::sp::shared_preferences_helper:237>: Rust gallery get_bool key=c3lzdGVtX2N0YV9wZXJtaXNzaW9uX2FsbG93ZWQ
+11-21 13:41:26.616  9732  9732 I dist:crossdeviceservice:dist-data-runtime-AdvertisingManager: handleMessage: advertising message: 5
+11-21 13:41:26.616  9732  9732 I NetBusManager: stopAdvertising serviceId:00470626, options:StopAdvertisingOptions{mMediumType=4, mDataType=1}, version:6.0.421.10.0720192
+11-21 13:41:26.615  2880  3721 I MiuiNetworkPolicy: updateUidState uid = 10151, uidState = 11
+11-21 13:41:26.618  9732  9732 D BroadcastExecutor: BroadcastExecutor : 2
+11-21 13:41:26.618  2880  3721 I MiuiNetworkPolicyTrafficLimit: updateWhiteListUidForMobileTraffic uid=10151,add=true
+11-21 13:41:26.618  2880  3721 I MiuiNetworkPolicy: updateUidState uid = 6110, uidState = 11
+11-21 13:41:26.618  2880  3721 I MiuiNetworkPolicy: updateUidState uid = 10151, uidState = 19
+11-21 13:41:26.618  2880  3721 I MiuiNetworkPolicyTrafficLimit: updateWhiteListUidForMobileTraffic uid=10151,add=false
+11-21 13:41:26.618  2880  3721 I MiuiNetworkPolicy: updateUidState uid = 10255, uidState = 19
+11-21 13:41:26.618  2880  3721 I MiuiNetworkPolicy: updateUidState uid = 10266, uidState = 11
+11-21 13:41:26.618  2880  3721 I MiuiNetworkPolicyTrafficLimit: updateWhiteListUidForMobileTraffic uid=10266,add=true
+11-21 13:41:26.618  2880  3721 I MiuiNetworkPolicy: updateUidState uid = 6110, uidState = 19
+11-21 13:41:26.618  2880  3721 I MiuiNetworkPolicy: updateUidState uid = 10266, uidState = 19
+11-21 13:41:26.618  2880  3721 I MiuiNetworkPolicyTrafficLimit: updateWhiteListUidForMobileTraffic uid=10266,add=false
+11-21 13:41:26.618  8949  9922 I NetBusService: stopAdvertising serviceId:00470626, options:StopAdvertisingOptions{mMediumType=2, mDataType=1}
+11-21 13:41:26.619  8949  9922 I lyra-api: Java_com_xiaomi_continuity_netbus_NetBusManagerNative_nativeStopAdvertising:241 service_id=00470626
+11-21 13:41:26.619  8949  9922 I lyra-unified-api: UnifiedImpl::StopAdvertising:815 service_id=00470626
+11-21 13:41:26.619  2880  3721 D MiuiNetworkPolicyTrafficLimit: updateWhiteListUidForMobileTraffic rst=true
+11-21 13:41:26.619  8949  9922 I NetBusService: stopAdvertising serviceId:00470626, options:StopAdvertisingOptions{mMediumType=4, mDataType=1}
+11-21 13:41:26.619  2880  3721 D MiuiNetworkPolicyTrafficLimit: updateWhiteListUidForMobileTraffic rst=true
+11-21 13:41:26.619  8949  9922 I lyra-api: Java_com_xiaomi_continuity_netbus_NetBusManagerNative_nativeStopAdvertising:241 service_id=00470626
+11-21 13:41:26.619  2384  2970 D fpc_tac : --> fpc_screen_off_wait
+11-21 13:41:26.619  8949  9922 I lyra-unified-api: UnifiedImpl::StopAdvertising:815 service_id=00470626
+11-21 13:41:26.619  2384  2970 D fpc_tac : fpc_screen_off_wait -> status: 1, flag: 0, value: 1
+11-21 13:41:26.619  2384  2970 D fpc_tac : fpc_screen_off_wait: get expect value
+11-21 13:41:26.619  2880  3721 D MiuiNetworkPolicyTrafficLimit: updateWhiteListUidForMobileTraffic rst=true
+11-21 13:41:26.619  2880  3721 D MiuiNetworkPolicyTrafficLimit: updateWhiteListUidForMobileTraffic rst=true
+11-21 13:41:26.620  2880  2880 D AlarmManager: get screen off
+11-21 13:41:26.621 13043 13281 D hyper_gallery_app: [SyncUtil] <rt-workflow-4-app_gallery::data_sync::utils::sync_util:209> is_gallery_cloud_syncable false f1:true,f2:false
+11-21 13:41:26.621  8949  9212 I lyra-conn-phys: PhysConnHandler::SendPayload:189 finish, phys_conn_id=CEC8F773, data={hash=868658803, len=19}, code=0, msg=success
+11-21 13:41:26.621 13043 13281 D hyper_gallery_app: <rt-workflow-4-app_gallery::slim::slim_proxy:503>: slim_tag: probe skipped, use snapshot v1 state=Unknown
+11-21 13:41:26.622 13043 13281 D hyper_gallery_app: <rt-workflow-4-app_gallery::common::job::auto_slim_check_job:70>: slim_tag: AutoSlimCheckJob: user not in white-list, skip
+11-21 13:41:26.622  8949  9212 I lyra-conn-phys: PhysConnHandler::SendPayload:189 finish, phys_conn_id=742DD34B, data={hash=202991223, len=19}, code=0, msg=success
+11-21 13:41:26.626  7585  8253 I libc    : kill: send 15 to pid 20639
+11-21 13:41:26.626  7585  8253 I libc    : debug pid reuse, real pid 20639
+11-21 13:41:26.626  2880  2880 I Wifi4x4MimoController: receive broadcast action=android.intent.action.SCREEN_OFF
+11-21 13:41:26.628  2880  2880 D NetworkBoostStatusManager: ACTION_SCREEN_OFF
+11-21 13:41:26.628  2880  2880 D MscsService: onScreenOFF
+11-21 13:41:26.628  2880  3738 D AmlMiuiThirdPartScorer:  isScreenON = false
+11-21 13:41:26.629  2880  3738 D AmlWifiScoreReportInjector: reset status when screen off
+11-21 13:41:26.629  2880  3738 D AmlSecondaryWifiScoreOverrider: onScreenOff: polling paused
+11-21 13:41:26.629  2880  3738 D AmlMiuiThirdPartScorer: MSG_STOP_UPDATE_SCORE
+11-21 13:41:26.631  2880  2880 I GnssPowerOptimize: Screen On ? false
+11-21 13:41:26.632  2880  3144 E GnssLocationProviderImpl: IO exception
+11-21 13:41:26.633  1320  5482 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_SLEEP_IND: 0xFE
+11-21 13:41:26.633  2880  2880 D WifiP2pServiceImplInj: screen off received
+11-21 13:41:26.635  2880  3728 I Nl80211Proxy: Sending Nl80211 message: GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{40}, nlmsg_type{28()}, nlmsg_flags{1(NLM_F_REQUEST)}, nlmsg_seq{171}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{17}, version{1}, reserved{0} }}, attributes{[StructNlAttr{ nla_len{8}, nla_type{3}, nla_value{1A000000}, }, StructNlAttr{ nla_len{10}, nla_type{6}, nla_value{14907AD6052F}, }]} }
+11-21 13:41:26.635  2880  3728 I Nl80211Proxy: Multi flag is not set
+11-21 13:41:26.643  4904  4904 D QtiLinkBandwidthEstimator-0: handleMessage: 4
+11-21 13:41:26.643  4904  4904 D QtiLinkBandwidthEstimator-1: handleMessage: 4
+11-21 13:41:26.644  2880  4249 I NetworkBoostStatusManager: handle: 102
+11-21 13:41:26.645  2880  4249 I NetworkBoostStatusManager: interfaceOnCapabilitiesChanged interface name:wlan0
+11-21 13:41:26.645  4765  6217 D QCNEJ/NativeHalConnector: -> SND notifyDefaultNetworkChanged(1)
+11-21 13:41:26.645  8648  8907 W Settings: Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+11-21 13:41:26.645  8648  8907 I JoyoseCloudControlManager3: network metered changed, network metered: false, deviceProvisioned: true, scAllowConn: true, try to setNetworkAccessEnabled: true
+11-21 13:41:26.645  2880  3728 I Nl80211Proxy: Sending Nl80211 message: GenericNetlinkMsg{ nlHeader{StructNlMsgHdr{ nlmsg_len{40}, nlmsg_type{28()}, nlmsg_flags{1(NLM_F_REQUEST)}, nlmsg_seq{172}, nlmsg_pid{0} }}, genNlHeader{StructGenNlMsgHdr{ command{17}, version{1}, reserved{0} }}, attributes{[StructNlAttr{ nla_len{8}, nla_type{3}, nla_value{1A000000}, }, StructNlAttr{ nla_len{10}, nla_type{6}, nla_value{14907AD6052F}, }]} }
+11-21 13:41:26.646  2880  3728 I Nl80211Proxy: Multi flag is not set
+11-21 13:41:26.646  8949  9063 I NetBusNetworkMonitor: onCapabilitiesChanged Cellular
+11-21 13:41:26.647  9696  9980 I IDMManager: onCapabilitiesChanged: network is 100
+11-21 13:41:26.647  8949  9063 I NetBusNetworkMonitor: onCapabilitiesChanged WIFI isPrimary = true
+11-21 13:41:26.647  9696  9861 W FileManager: Retry to write log
+11-21 13:41:26.647  9696  9861 W FileManager: java.io.IOException: write failed: EIO (I/O error)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:651)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at java.io.FileOutputStream.write(FileOutputStream.java:436)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.writeBytes(StreamEncoder.java:233)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.implFlushBuffer(StreamEncoder.java:309)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.implFlush(StreamEncoder.java:313)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.flush(StreamEncoder.java:153)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at java.io.OutputStreamWriter.flush(OutputStreamWriter.java:248)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileManager.doWrite(SourceFile:7)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileManager.write(SourceFile:59)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at miuix.internal.log.appender.rolling.RollingFileManager.write(SourceFile:4)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileAppender.doAppend(SourceFile:54)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileAppender.append(SourceFile:1)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at miuix.internal.log.Logger.doLog(SourceFile:52)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at miuix.internal.log.Logger.log(SourceFile:2)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at miuix.util.Log$Facade$PrintLogRunnable.run(SourceFile:26)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1248)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:650)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at java.lang.Thread.run(Thread.java:1572)
+11-21 13:41:26.647  9696  9861 W FileManager: Caused by: android.system.ErrnoException: write failed: EIO (I/O error)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at libcore.io.Linux.writeBytes(Native Method)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at libcore.io.Linux.write(Linux.java:342)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:463)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.647  9696  9861 W FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:646)
+11-21 13:41:26.647  9696  9861 W FileManager: 	... 17 more
+11-21 13:41:26.648  9696  9861 E FileManager: Fail to append log for writer is null when retry
+11-21 13:41:26.648  9696  9861 E FileManager: java.io.IOException: write failed: EIO (I/O error)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:651)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at java.io.FileOutputStream.write(FileOutputStream.java:436)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.writeBytes(StreamEncoder.java:233)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.implFlushBuffer(StreamEncoder.java:309)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.implFlush(StreamEncoder.java:313)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.flush(StreamEncoder.java:153)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at java.io.OutputStreamWriter.flush(OutputStreamWriter.java:248)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileManager.doWrite(SourceFile:7)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileManager.write(SourceFile:86)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at miuix.internal.log.appender.rolling.RollingFileManager.write(SourceFile:4)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileAppender.doAppend(SourceFile:54)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileAppender.append(SourceFile:1)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at miuix.internal.log.Logger.doLog(SourceFile:52)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at miuix.internal.log.Logger.log(SourceFile:2)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at miuix.util.Log$Facade$PrintLogRunnable.run(SourceFile:26)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1248)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:650)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at java.lang.Thread.run(Thread.java:1572)
+11-21 13:41:26.648  9696  9861 E FileManager: Caused by: android.system.ErrnoException: write failed: EIO (I/O error)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at libcore.io.Linux.writeBytes(Native Method)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at libcore.io.Linux.write(Linux.java:342)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:463)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.648  9696  9861 E FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:646)
+11-21 13:41:26.648  9696  9861 E FileManager: 	... 17 more
+11-21 13:41:26.649  9696  9980 I IDMManager: network is not MiuiCarSoftAp
+11-21 13:41:26.650  9696  9861 W FileManager: Retry to write log
+11-21 13:41:26.650  9696  9861 W FileManager: java.io.IOException: write failed: EIO (I/O error)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:651)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at java.io.FileOutputStream.write(FileOutputStream.java:436)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.writeBytes(StreamEncoder.java:233)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.implFlushBuffer(StreamEncoder.java:309)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.implFlush(StreamEncoder.java:313)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.flush(StreamEncoder.java:153)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at java.io.OutputStreamWriter.flush(OutputStreamWriter.java:248)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileManager.doWrite(SourceFile:7)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileManager.write(SourceFile:59)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at miuix.internal.log.appender.rolling.RollingFileManager.write(SourceFile:4)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileAppender.doAppend(SourceFile:54)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileAppender.append(SourceFile:1)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at miuix.internal.log.Logger.doLog(SourceFile:52)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at miuix.internal.log.Logger.log(SourceFile:2)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at miuix.util.Log$Facade$PrintLogRunnable.run(SourceFile:26)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1248)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:650)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at java.lang.Thread.run(Thread.java:1572)
+11-21 13:41:26.650  9696  9861 W FileManager: Caused by: android.system.ErrnoException: write failed: EIO (I/O error)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at libcore.io.Linux.writeBytes(Native Method)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at libcore.io.Linux.write(Linux.java:342)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:463)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.650  9696  9861 W FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:646)
+11-21 13:41:26.650  9696  9861 W FileManager: 	... 17 more
+11-21 13:41:26.650  9696  9861 E FileManager: Fail to append log for writer is null when retry
+11-21 13:41:26.650  9696  9861 E FileManager: java.io.IOException: write failed: EIO (I/O error)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:651)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at java.io.FileOutputStream.write(FileOutputStream.java:436)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.writeBytes(StreamEncoder.java:233)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.implFlushBuffer(StreamEncoder.java:309)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.implFlush(StreamEncoder.java:313)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.flush(StreamEncoder.java:153)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at java.io.OutputStreamWriter.flush(OutputStreamWriter.java:248)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileManager.doWrite(SourceFile:7)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileManager.write(SourceFile:86)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at miuix.internal.log.appender.rolling.RollingFileManager.write(SourceFile:4)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileAppender.doAppend(SourceFile:54)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileAppender.append(SourceFile:1)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at miuix.internal.log.Logger.doLog(SourceFile:52)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at miuix.internal.log.Logger.log(SourceFile:2)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at miuix.util.Log$Facade$PrintLogRunnable.run(SourceFile:26)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1248)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:650)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at java.lang.Thread.run(Thread.java:1572)
+11-21 13:41:26.650  9696  9861 E FileManager: Caused by: android.system.ErrnoException: write failed: EIO (I/O error)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at libcore.io.Linux.writeBytes(Native Method)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at libcore.io.Linux.write(Linux.java:342)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:463)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.650  9696  9861 E FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:646)
+11-21 13:41:26.650  9696  9861 E FileManager: 	... 17 more
+11-21 13:41:26.651  8949  9063 I NetBusNetworkMonitor: gateway=192.$)+.&$.1
+11-21 13:41:26.653  4904  4904 D QtiLinkBandwidthEstimator-0: handleMessage: 4
+11-21 13:41:26.654  4904  4904 D QtiLinkBandwidthEstimator-1: handleMessage: 4
+11-21 13:41:26.656  4765  6217 D QCNEJ/NativeHalConnector: -> SND notifyDefaultNetworkChanged(1)
+11-21 13:41:26.656  2880  4249 I NetworkBoostStatusManager: handle: 102
+11-21 13:41:26.657  2880  4249 I NetworkBoostStatusManager: interfaceOnCapabilitiesChanged interface name:wlan0
+11-21 13:41:26.657  8648  8907 W Settings: Setting device_provisioned has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
+11-21 13:41:26.657  8648  8907 I JoyoseCloudControlManager3: network metered changed, network metered: false, deviceProvisioned: true, scAllowConn: true, try to setNetworkAccessEnabled: true
+11-21 13:41:26.657  9696  9980 I IDMManager: onCapabilitiesChanged: network is 100
+11-21 13:41:26.658  9696  9861 W FileManager: Retry to write log
+11-21 13:41:26.658  9696  9861 W FileManager: java.io.IOException: write failed: EIO (I/O error)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:651)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at java.io.FileOutputStream.write(FileOutputStream.java:436)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.writeBytes(StreamEncoder.java:233)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.implWrite(StreamEncoder.java:300)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.implWrite(StreamEncoder.java:278)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.write(StreamEncoder.java:125)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.write(StreamEncoder.java:147)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at java.io.OutputStreamWriter.write(OutputStreamWriter.java:223)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at java.io.Writer.write(Writer.java:249)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileManager.doWrite(SourceFile:2)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileManager.write(SourceFile:59)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at miuix.internal.log.appender.rolling.RollingFileManager.write(SourceFile:4)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileAppender.doAppend(SourceFile:54)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileAppender.append(SourceFile:1)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at miuix.internal.log.Logger.doLog(SourceFile:52)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at miuix.internal.log.Logger.log(SourceFile:2)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at miuix.util.Log$Facade$PrintLogRunnable.run(SourceFile:26)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1248)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:650)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at java.lang.Thread.run(Thread.java:1572)
+11-21 13:41:26.658  9696  9861 W FileManager: Caused by: android.system.ErrnoException: write failed: EIO (I/O error)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at libcore.io.Linux.writeBytes(Native Method)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at libcore.io.Linux.write(Linux.java:342)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:463)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.658  9696  9861 W FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:646)
+11-21 13:41:26.658  9696  9861 W FileManager: 	... 19 more
+11-21 13:41:26.658  9696  9861 E FileManager: Fail to append log for writer is null when retry
+11-21 13:41:26.658  9696  9861 E FileManager: java.io.IOException: write failed: EIO (I/O error)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:651)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at java.io.FileOutputStream.write(FileOutputStream.java:436)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.writeBytes(StreamEncoder.java:233)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.implFlushBuffer(StreamEncoder.java:309)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.implFlush(StreamEncoder.java:313)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.flush(StreamEncoder.java:153)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at java.io.OutputStreamWriter.flush(OutputStreamWriter.java:248)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileManager.doWrite(SourceFile:7)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileManager.write(SourceFile:86)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at miuix.internal.log.appender.rolling.RollingFileManager.write(SourceFile:4)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileAppender.doAppend(SourceFile:54)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileAppender.append(SourceFile:1)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at miuix.internal.log.Logger.doLog(SourceFile:52)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at miuix.internal.log.Logger.log(SourceFile:2)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at miuix.util.Log$Facade$PrintLogRunnable.run(SourceFile:26)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1248)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:650)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at java.lang.Thread.run(Thread.java:1572)
+11-21 13:41:26.658  9696  9861 E FileManager: Caused by: android.system.ErrnoException: write failed: EIO (I/O error)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at libcore.io.Linux.writeBytes(Native Method)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at libcore.io.Linux.write(Linux.java:342)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:463)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.658  9696  9861 E FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:646)
+11-21 13:41:26.658  9696  9861 E FileManager: 	... 17 more
+11-21 13:41:26.659  9696  9980 I IDMManager: network is not MiuiCarSoftAp
+11-21 13:41:26.659  4781  5125 D miicmpfilter: installNewProgram
+11-21 13:41:26.659  9696  9861 W FileManager: Retry to write log
+11-21 13:41:26.659  9696  9861 W FileManager: java.io.IOException: write failed: EIO (I/O error)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:651)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at java.io.FileOutputStream.write(FileOutputStream.java:436)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.writeBytes(StreamEncoder.java:233)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.implFlushBuffer(StreamEncoder.java:309)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.implFlush(StreamEncoder.java:313)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at sun.nio.cs.StreamEncoder.flush(StreamEncoder.java:153)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at java.io.OutputStreamWriter.flush(OutputStreamWriter.java:248)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileManager.doWrite(SourceFile:7)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileManager.write(SourceFile:59)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at miuix.internal.log.appender.rolling.RollingFileManager.write(SourceFile:4)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileAppender.doAppend(SourceFile:54)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at miuix.internal.log.appender.FileAppender.append(SourceFile:1)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at miuix.internal.log.Logger.doLog(SourceFile:52)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at miuix.internal.log.Logger.log(SourceFile:2)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at miuix.util.Log$Facade$PrintLogRunnable.run(SourceFile:26)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1248)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:650)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at java.lang.Thread.run(Thread.java:1572)
+11-21 13:41:26.659  9696  9861 W FileManager: Caused by: android.system.ErrnoException: write failed: EIO (I/O error)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at libcore.io.Linux.writeBytes(Native Method)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at libcore.io.Linux.write(Linux.java:342)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:463)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.659  9696  9861 W FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:646)
+11-21 13:41:26.659  9696  9861 W FileManager: 	... 17 more
+11-21 13:41:26.659  4781  5125 D miicmpfilter: add port:
+11-21 13:41:26.659  9696  9861 E FileManager: Fail to append log for writer is null when retry
+11-21 13:41:26.659  9696  9861 E FileManager: java.io.IOException: write failed: EIO (I/O error)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:651)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at java.io.FileOutputStream.write(FileOutputStream.java:436)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.writeBytes(StreamEncoder.java:233)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.implFlushBuffer(StreamEncoder.java:309)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.implFlush(StreamEncoder.java:313)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at sun.nio.cs.StreamEncoder.flush(StreamEncoder.java:153)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at java.io.OutputStreamWriter.flush(OutputStreamWriter.java:248)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileManager.doWrite(SourceFile:7)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileManager.write(SourceFile:86)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at miuix.internal.log.appender.rolling.RollingFileManager.write(SourceFile:4)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileAppender.doAppend(SourceFile:54)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at miuix.internal.log.appender.FileAppender.append(SourceFile:1)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at miuix.internal.log.Logger.doLog(SourceFile:52)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at miuix.internal.log.Logger.log(SourceFile:2)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at miuix.util.Log$Facade$PrintLogRunnable.run(SourceFile:26)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1248)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:650)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at java.lang.Thread.run(Thread.java:1572)
+11-21 13:41:26.659  9696  9861 E FileManager: Caused by: android.system.ErrnoException: write failed: EIO (I/O error)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at libcore.io.Linux.writeBytes(Native Method)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at libcore.io.Linux.write(Linux.java:342)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:463)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:970)
+11-21 13:41:26.659  9696  9861 E FileManager: 	at libcore.io.IoBridge.write(IoBridge.java:646)
+11-21 13:41:26.659  9696  9861 E FileManager: 	... 17 more
+11-21 13:41:26.660  4781  5125 D miicmpfilter: occupyport success: 135
+11-21 13:41:26.660  4781  5125 D miicmpfilter: add RPC port:135
+11-21 13:41:26.661  8949  9063 I NetBusNetworkMonitor: addConnectNetworkInterface mediumType:256, detail:NetworkDetailInfo{mIsConnected=false, mIsSupportTdls=true, mNetworkType=0, mIpAddress=192.$)+.&$.124, mIfName=wlan0, mGateway=192.$)+.&$.1, mNetmask=255.%((.%((.0, mSsid=X**5G}
+11-21 13:41:26.661  8949  9063 I NetBusNetworkMonitor: onCapabilitiesChanged WIFI handle=432902426637, mediumType=256, ifName=wlan0
+11-21 13:41:26.661  4781  5125 D IpClient.wlan0: set max DTIM multiplier to 9
+11-21 13:41:26.661  8949  9063 I NetBusNetworkMonitor: onCapabilitiesChanged Cellular
+11-21 13:41:26.662  8949  9063 I NetBusNetworkMonitor: onCapabilitiesChanged WIFI isPrimary = true
+11-21 13:41:26.662  2880  3728 D WifiStaIfaceHidlImpl: setDtimMultiplier is not implemented by HIDL
+11-21 13:41:26.663  8949  9063 I NetBusNetworkMonitor: gateway=192.$)+.&$.1
+11-21 13:41:26.668  8949  9063 I NetBusNetworkMonitor: addConnectNetworkInterface mediumType:256, detail:NetworkDetailInfo{mIsConnected=false, mIsSupportTdls=true, mNetworkType=0, mIpAddress=192.$)+.&$.124, mIfName=wlan0, mGateway=192.$)+.&$.1, mNetmask=255.%((.%((.0, mSsid=X**5G}
+11-21 13:41:26.668  8949  9063 I NetBusNetworkMonitor: onCapabilitiesChanged WIFI handle=432902426637, mediumType=256, ifName=wlan0
+11-21 13:41:26.673  8949  9210 I lyra-disc: DiscoveryPlatformBleWrap::OnScanResult:706 code=0
+11-21 13:41:26.673  8949  9163 I lyra-disc: DiscoveryManager::StopRetryTimer:1101 medium_type=ble
+11-21 13:41:26.674  8949  9207 I lyra-disc: DiscoveryDataNormal::OnCheckAdvertisingReceived:375 now=881070, next check after 4380 ms
+11-21 13:41:26.674  8949  9163 I lyra-disc: DiscoveryManager::OnRestopDiscovery:935 medium_type=ble, code=0, msg=success
+11-21 13:41:26.674  8949  9207 I lyra-disc: DiscoveryDataBase::UpdateAdvDataTimeoutWithOther:730 now_t=881070 before=2 time_from_disc=5458 lost=102000, after time_from_disc=16052 lost=300000,device_id=95B47672, address=49:**:**:**:**:74, rssi=-57
+11-21 13:41:26.674  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.674  8949  9207 I lyra-disc: DiscoveryDataBase::UpdateAdvDataTimeoutWithOther:730 now_t=881070 before=2 time_from_disc=2858 lost=102000, after time_from_disc=8405 lost=300000,device_id=D200C579, address=0C:**:**:**:**:EE, rssi=-65
+11-21 13:41:26.674  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.674  8949  9207 I lyra-disc: DiscoveryDataBase::UpdateAdvDataTimeout:753 now=881070, data_type=1, next check after 4380 ms
+11-21 13:41:26.674  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.674  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.674  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=80
+11-21 13:41:26.674  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.674  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.674  8949  9163 W lyra-disc: DiscoveryPlatformBase::IsAllowDiscovery:92 not allow, medium_type=4, work_when_screen_off=0, is_screen_on=0
+11-21 13:41:26.674  8949  9163 I lyra-disc: DiscoveryManager::OnRestopDiscovery:906 medium_type=mdns
+11-21 13:41:26.674  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.674  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.674  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.674  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.674  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=80
+11-21 13:41:26.674  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.675  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.675  8949  9163 W lyra-disc: DiscoveryPlatformBase::IsAllowDiscovery:92 not allow, medium_type=4, work_when_screen_off=0, is_screen_on=0
+11-21 13:41:26.675  8949  9163 I lyra-mdns: MdnsDiscovery::SetCallback:303 callback=(0xb400007204e2a3b0->0x0)
+11-21 13:41:26.675  8949  9163 I lyra-mdns: MdnsDiscovery::StopDiscovery:247 
+11-21 13:41:26.675  8949  9163 I lyra-mdns-core: stop_query use_time=64015ms, query={ifname_vec=[wlan0], qname=_lyra-mdns._udp.local, type=12, user_timeout=0, cb=0xb400007254ee3750}
+11-21 13:41:26.675  8949  9163 I lyra-disc: DiscoveryManager::StopRetryTimer:1101 medium_type=mdns
+11-21 13:41:26.675  8949  9207 I lyra-disc: DiscoveryDataNormal::OnCheckAdvertisingReceived:375 now=881072, next check after 4378 ms
+11-21 13:41:26.675  8949  9163 I lyra-disc: DiscoveryManager::OnRestopDiscovery:935 medium_type=mdns, code=0, msg=success
+11-21 13:41:26.675  8949  9207 I lyra-disc: DiscoveryDataBase::UpdateAdvDataTimeoutWithOther:730 now_t=881072 before=4 time_from_disc=2114 lost=6000, after time_from_disc=105700 lost=300000,device_id=95B47672, address=192.$)+.&$.65, rssi=0
+11-21 13:41:26.675  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.675  8949  9207 I lyra-disc: DiscoveryDataBase::UpdateAdvDataTimeoutWithOther:730 now_t=881072 before=4 time_from_disc=2121 lost=6000, after time_from_disc=106050 lost=300000,device_id=D200C579, address=192.$)+.&$.206, rssi=0
+11-21 13:41:26.675  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.675  8949  9207 I lyra-disc: DiscoveryDataBase::UpdateAdvDataTimeoutWithOther:730 now_t=881072 before=4 time_from_disc=2122 lost=6000, after time_from_disc=106100 lost=300000,device_id=E20BD5DF, address=192.$)+.&$.69, rssi=0
+11-21 13:41:26.675  8949  9163 I lyra-nfc: JniNfcSysWrapper::JNIIsSupportMiNfc:279 JNIIsSupportMiNfc in jni
+11-21 13:41:26.675  8949  9207 I lyra-disc: DiscoveryDataBase::UpdateAdvDataTimeoutWithOther:730 now_t=881072 before=4 time_from_disc=162 lost=6000, after time_from_disc=8100 lost=300000,device_id=E20BD5DF, address=192.$)+.&$.239, rssi=0
+11-21 13:41:26.675  8949  9207 I lyra-disc: DiscoveryDataBase::UpdateAdvDataTimeout:753 now=881072, data_type=1, next check after 60500 ms
+11-21 13:41:26.675  8949  9163 I lyra-nfc: JniNfcSysWrapper::JNIIsNfcEnable:271 JNIIsNfcEnable in jni
+11-21 13:41:26.676  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.676  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.676  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=8
+11-21 13:41:26.676  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.677  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.677  8949  9163 W lyra-disc: DiscoveryPlatformBase::IsAllowDiscovery:92 not allow, medium_type=8, work_when_screen_off=0, is_screen_on=0
+11-21 13:41:26.677  8949  9163 I lyra-disc: DiscoveryManager::OnRestopDiscovery:906 medium_type=nfc
+11-21 13:41:26.677  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.677  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.677  8949  9163 I lyra-nfc: JniNfcSysWrapper::JNIIsSupportMiNfc:279 JNIIsSupportMiNfc in jni
+11-21 13:41:26.677  8949  9163 I lyra-nfc: JniNfcSysWrapper::JNIIsNfcEnable:271 JNIIsNfcEnable in jni
+11-21 13:41:26.677  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.677  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.677  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=8
+11-21 13:41:26.677  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.678  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.678  8949  9163 W lyra-disc: DiscoveryPlatformBase::IsAllowDiscovery:92 not allow, medium_type=8, work_when_screen_off=0, is_screen_on=0
+11-21 13:41:26.678  8949  9163 I lyra-disc: DiscoveryManager::StopRetryTimer:1101 medium_type=nfc
+11-21 13:41:26.678  8949  9163 I lyra-disc: DiscoveryManager::OnRestopDiscovery:935 medium_type=nfc, code=0, msg=success
+11-21 13:41:26.678  8949  9207 I lyra-disc: DiscoveryDataNormal::OnCheckAdvertisingReceived:375 now=881074, next check after 60000 ms
+11-21 13:41:26.678  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.678  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.678  8949  9207 I lyra-disc: DiscoveryDataBase::UpdateAdvDataTimeout:753 now=881075, data_type=1, next check after 60500 ms
+11-21 13:41:26.678  8949  9163 W lyra-disc: DiscoveryPowerPolicy::IsAllowDiscovery:255 not allow, medium_type=1000, support=0
+11-21 13:41:26.678  8949  9163 I lyra-disc: DiscoveryManager::OnRestopDiscovery:906 medium_type=wifi_aware
+11-21 13:41:26.678  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.678  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.678  8949  9163 W lyra-disc: DiscoveryPowerPolicy::IsAllowDiscovery:255 not allow, medium_type=1000, support=0
+11-21 13:41:26.678  8949  9163 I lyra-disc: DiscoveryManager::StopRetryTimer:1101 medium_type=wifi_aware
+11-21 13:41:26.678  8949  9163 I lyra-disc: DiscoveryManager::OnRestopDiscovery:935 medium_type=wifi_aware, code=0, msg=success
+11-21 13:41:26.678  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.679  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.679  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.679  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.679  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=2
+11-21 13:41:26.679  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.679  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.679  8949  9163 W lyra-disc: DiscoveryPlatformBase::IsAllowDiscovery:92 not allow, medium_type=0, work_when_screen_off=0, is_screen_on=0
+11-21 13:41:26.679  8949  9163 I lyra-disc: DiscoveryManager::OnRestopDiscovery:906 medium_type=ble apple
+11-21 13:41:26.679  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.679  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.679  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.679  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.679  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=2
+11-21 13:41:26.679  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.679  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.680  8949  9163 W lyra-disc: DiscoveryPlatformBase::IsAllowDiscovery:92 not allow, medium_type=0, work_when_screen_off=0, is_screen_on=0
+11-21 13:41:26.680  8949  9163 I lyra-disc: DiscoveryPlatformBle::StopDiscovery:224 
+11-21 13:41:26.680  8949  9163 I lyra-ble-governor: BleGovernorImpl::StopBleScan:683 
+11-21 13:41:26.680  8949  9163 I lyra-disc: DiscoveryManager::StopRetryTimer:1101 medium_type=ble apple
+11-21 13:41:26.680  8949  9210 I lyra-ble-scan: BleScan::StopBleScan:303 cb 0xb4000071e4df3610
+11-21 13:41:26.680  8949  9207 I lyra-disc: DiscoveryDataNormal::OnCheckAdvertisingReceived:375 now=881077, next check after 60000 ms
+11-21 13:41:26.680  8949  9207 I lyra-disc: DiscoveryDataBase::UpdateAdvDataTimeout:753 now=881077, data_type=1, next check after 60500 ms
+11-21 13:41:26.680  8949  9163 I lyra-disc: DiscoveryManager::OnRestopDiscovery:935 medium_type=ble apple, code=0, msg=success
+11-21 13:41:26.680  8949  9163 I lyra-disc: DiscoveryManager::StopDiscovery:402 service_id=041F0323, options={device_group_type=core, medium_types=[["ble"]], params={data_type=command, is_static=0}}
+11-21 13:41:26.680  8949  9210 I syswrapper-ble-BleSysWrapper: BleSysWrapper::StopBleScan:152 
+11-21 13:41:26.680  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.680  8949  9210 I syswrapper-ble-jni: syswrapper::JNIBleStopBleScan:495 JNIBleStopBleScan in jni
+11-21 13:41:26.680  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.681  8949  9210 I lyra-BleScanner: stopBleScanning enter
+11-21 13:41:26.681  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.681  8949  9163 I lyra-disc: DiscoveryManager::StopRetryTimer:1101 medium_type=ble
+11-21 13:41:26.681  8949  9163 I lyra-disc: DiscoveryManager::StopDiscovery:481 service_id=041F0323, medium_type=ble, data_type=command, code=0, msg=success
+11-21 13:41:26.681  8949  9163 I lyra-disc: DiscoveryDataBase::ClearDiscoveryOptions:370 service_id=041F0323, disc_type=ble, data_type=command, need_notify=true
+11-21 13:41:26.681  8949  9163 I lyra-disc: DiscoveryStrategyWorkerSuppressFrequency::StopDiscovery:89 options={device_group_type=core, medium_types=[["ble"]], params={data_type=command, is_static=0}}
+11-21 13:41:26.681  8949  9163 I lyra-disc: DiscoveryStrategyWorkerAutoScan::StopDiscovery:119 service_id=041F0323, medium_types=["ble"]
+11-21 13:41:26.681  8949  9163 I lyra-net-disc: DiscoveryContext::OnStopDiscResult:136 stop discovery result: 0, msg: success, context: {"service_id":41f0323,"medium_type":{device_group_type=core, medium_types=[["ble"]], params={data_type=command, is_static=0}}}, data: {"length":1,"data":[{"medium_type":2,"err_codes":0}]}
+11-21 13:41:26.681  8949  9163 I lyra-adv: AdvertisingManager::OnScreenStateChanged:719 is_screen_on=0
+11-21 13:41:26.681  8949  9163 I lyra-adv: AdvertisingConfigImpl::SetAdvertisingConfig:123 set screen_on=0
+11-21 13:41:26.681  8949  9163 I lyra-ble-governor: BleGovernorImpl::GetLocalPsm:906 local_psm_: 128
+11-21 13:41:26.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=100
+11-21 13:41:26.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkConnected:280 network connected=1, type=100
+11-21 13:41:26.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=0, type=40
+11-21 13:41:26.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=4000
+11-21 13:41:26.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsMobileDataEnable:245 mobile data enable=0
+11-21 13:41:26.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsAirplaneModeEnable:254 airplane mode enable=0
+11-21 13:41:26.682  8949  9163 I lyra-adv: AdvertisingManager::OnRestartAdvertising:1074 medium_type=ble, data_type=normal, upper_limit_freq=high, lower_limit_freq=high
+11-21 13:41:26.682  8949  9163 I lyra-ble-governor: BleGovernorImpl::GetLocalPsm:906 local_psm_: 128
+11-21 13:41:26.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=100
+11-21 13:41:26.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkConnected:280 network connected=1, type=100
+11-21 13:41:26.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=0, type=40
+11-21 13:41:26.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=4000
+11-21 13:41:26.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsMobileDataEnable:245 mobile data enable=0
+11-21 13:41:26.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsAirplaneModeEnable:254 airplane mode enable=0
+11-21 13:41:26.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.683  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.683  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=2
+11-21 13:41:26.683  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.683  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.683  8949  9163 I lyra-adv: AdvertisingPlatformBle::UpdateAdvertising:210 handle=0, params={medium_type=ble, data_type=normal, frequency=high, tx_power=high, wait_for_env_satisfied=false, is_static=false, extent_flags=0}
+11-21 13:41:26.683  8949  9163 I lyra-adv: AdvertisingPlatformBleWrap::UpdateAdvertising:417 
+11-21 13:41:26.683  8949  9163 I lyra-ble-governor: BleGovernorImpl::UpdateAdvertising:481 
+11-21 13:41:26.683  8949  9210 I lyra-ble-advertising: BleAdvertising::UpdateAdvertising:349 legacy 0 freq 3 handle 0 callback 0xb400007224df51f0
+11-21 13:41:26.683  8949  9210 I lyra-ble-advertising: BleAdvertising::UpdateAdvertising:388 is_cur_trigger_adv_ 0, is_freq_reduction_scene_ 0
+11-21 13:41:26.683  8949  9210 I syswrapper-ble-BleSysWrapper: BleSysWrapper::UpdateAdvertising:238 adv service uuid *fcc0*34fb callback 0xb4000072a4e27d58
+11-21 13:41:26.683  8949  9210 I syswrapper-ble-jni: syswrapper::JNIBleUpdateAdvertising:372 adv id 0
+11-21 13:41:26.684  8949  9210 I lyra-BleAdvertiser: UpdateAdvertising:isLegacy = false, manufactureId = 0x0000, manufacturerData = , serviceUUid = *fcc0*34fb, serviceData = 0301019dbbfcb2cccd09db2f80b70303000319a30300de832d5245444d4920547572626f2032b1020101, interval=100ms, advId = 0
+11-21 13:41:26.684  8949  9210 I lyra-BleAdvertiser: adv max 1650
+11-21 13:41:26.684  4741  5513 W BtScan.ScanManager: track LE scan event: callerPackage = [com.xiaomi.mi_connect_service], scanMode = [4], reportDelayMillis = [0], behavior = [25602], scannerId = [1], duration = [101]
+11-21 13:41:26.685  4741  5513 E BluetoothUtils: isDeepDozeMode? false
+11-21 13:41:26.685  4741  5513 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:174 Scan: in shim layer stopped
+11-21 13:41:26.685  4741  5513 W BtScan.ScanManager: trackLeScan() - mLastNativeScanParams = 0
+11-21 13:41:26.685  4741  5185 I bluetooth: system/gd/hci/le_scanning_reassembler.h:86 SetAppleScanStarted: started true
+11-21 13:41:26.685  4741  5185 I bluetooth: system/gd/hci/le_address_manager.cc:272 unregister_client: Client unregistered
+11-21 13:41:26.685  4741  5513 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:206 ScanFilterParamSetup: in shim layer, clientIf=1
+11-21 13:41:26.685  4741  5513 I bt_shim_scanner: system/main/shim/le_scanning_manager.cc:168 Unregister: in shim layer, scannerId=1
+11-21 13:41:26.686  1320  5482 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_WAKE_IND: 0xFD
+11-21 13:41:26.686  1320  5482 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Writing IBS_WAKE_ACK
+11-21 13:41:26.686  4741  5540 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:167 Enable: in shim layer
+11-21 13:41:26.690  4741  5540 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:139 SetParameters: in shim layer
+11-21 13:41:26.690  4741  5540 W bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:462 parse_parameter: config tx power set to : 1
+11-21 13:41:26.691  4741  5540 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:148 SetData: in shim layer
+11-21 13:41:26.691  4741  5185 I bluetooth: system/gd/hci/le_advertising_manager_impl.cc:1680 set_enc_data: Advertising Data
+11-21 13:41:26.691  4741  5185 I bluetooth: Data: C0FC0301019DBBFCB2CCCD09DB2F80B70303000319A30300DE832D5245444D4920547572626F2032B1020101 Data Type:  Size: 44
+11-21 13:41:26.692  4741  5540 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:167 Enable: in shim layer
+11-21 13:41:26.694  8949  9662 I syswrapper-ble-jni: syswrapper::OnAdvStartedCb:723 OnAdvStartedCb
+11-21 13:41:26.694  8949  9662 I syswrapper-ble-BleSysWrapper: BleSysWrapper::OnAdvStarted:423 handle 0 addr [] err 0
+11-21 13:41:26.694  8949  9662 I lyra-ble-advertising: BleAdvCallback::OnBleAdvStarted:128 ownAddr [] txPower 1 result 0 for proxy 0xb400007204e4e570 adv 0xb400007224df51f0
+11-21 13:41:26.694  8949  9210 I lyra-ble-advertising: BleAdvertising::OnAdvStarted:534 cb_obj [handle: 0, stoping: 0, obj: 0xb4000072a4e27d58, adv_cb_: 0xb400007224df51f0, proxy_cb: 0xb400007204e4e570, timer_id_: 0, timed_out: 0] result 0
+11-21 13:41:26.694  8949  9210 I lyra-adv: AdvertisingPlatformBleWrap::OnAdvStarted:501 adv result address=, adv_handle=0, status=0
+11-21 13:41:26.695  8949  9163 I lyra-adv: AdvertisingManager::StopRetryTimer:1200 medium_type=ble, data_type=normal
+11-21 13:41:26.695  8949  9163 I lyra-adv: AdvertisingManager::OnRestartAdvertising:1127 medium_type=ble, data_type=normal, params={medium_type=ble, data_type=normal, frequency=high, tx_power=high, wait_for_env_satisfied=false, is_static=false, extent_flags=0}, code=0, msg=success
+11-21 13:41:26.695  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=100
+11-21 13:41:26.695  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkConnected:280 network connected=1, type=100
+11-21 13:41:26.695  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=0, type=40
+11-21 13:41:26.695  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=4000
+11-21 13:41:26.695  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsMobileDataEnable:245 mobile data enable=0
+11-21 13:41:26.695  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsAirplaneModeEnable:254 airplane mode enable=0
+11-21 13:41:26.695  8949  9163 I lyra-adv: AdvertisingManager::OnRestopAdvertising:1133 medium_type=mdns, data_type=normal
+11-21 13:41:26.695  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=100
+11-21 13:41:26.695  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkConnected:280 network connected=1, type=100
+11-21 13:41:26.695  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=0, type=40
+11-21 13:41:26.695  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=4000
+11-21 13:41:26.695  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsMobileDataEnable:245 mobile data enable=0
+11-21 13:41:26.695  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsAirplaneModeEnable:254 airplane mode enable=0
+11-21 13:41:26.695  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.695  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.696  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=80
+11-21 13:41:26.696  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.696  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.696  8949  9163 W lyra-adv: AdvertisingPowerPolicy::IsAllowAdvertising:288 not allow, medium_type=4, work_when_screen_off=0, is_screen_on=0, device_type=phone
+11-21 13:41:26.696  8949  9163 I lyra-mdns: MdnsAdvertising::StopAdvertising:143 
+11-21 13:41:26.696  8949  9163 I lyra-mdns-core: unregister_service use_time=64040ms, service={ifname_vec=[wlan0], instance=9DBBFCB2._lyra-mdns._udp.local, type=_lyra-mdns._udp.local, port=5353, hostname=9DBBFCB2.local, txt=[appdata_len=88], txt_cnt=1, cb=0xb400007254edd9d0}
+11-21 13:41:26.696  8949  9163 I lyra-adv: AdvertisingManager::OnRestopAdvertising:1162 medium_type=mdns, data_type=normal, code=0, msg=success
+11-21 13:41:26.696  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=100
+11-21 13:41:26.696  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkConnected:280 network connected=1, type=100
+11-21 13:41:26.696  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=0, type=40
+11-21 13:41:26.696  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=4000
+11-21 13:41:26.696  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsMobileDataEnable:245 mobile data enable=0
+11-21 13:41:26.696  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsAirplaneModeEnable:254 airplane mode enable=0
+11-21 13:41:26.696  8949  9163 I lyra-adv: AdvertisingManager::OnRestartAdvertising:1074 medium_type=nfc, data_type=normal, upper_limit_freq=low, lower_limit_freq=none
+11-21 13:41:26.696  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=100
+11-21 13:41:26.696  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkConnected:280 network connected=1, type=100
+11-21 13:41:26.696  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=0, type=40
+11-21 13:41:26.696  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=4000
+11-21 13:41:26.696  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsMobileDataEnable:245 mobile data enable=0
+11-21 13:41:26.696  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsAirplaneModeEnable:254 airplane mode enable=0
+11-21 13:41:26.696  8949  9163 I lyra-nfc: JniNfcSysWrapper::JNIIsSupportMiNfc:279 JNIIsSupportMiNfc in jni
+11-21 13:41:26.696  8949  9163 I lyra-nfc: JniNfcSysWrapper::JNIIsNfcEnable:271 JNIIsNfcEnable in jni
+11-21 13:41:26.696  8949  9501 I lyra-mdns-core: _deal_timeout mdns is disabled
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=8
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.697  8949  9163 I lyra-adv: AdvertisingManager::OnRestartAdvertising:1127 ignore, medium_type=nfc, data_type=normal, params={medium_type=nfc, data_type=normal, frequency=none, tx_power=none, wait_for_env_satisfied=false, is_static=false, extent_flags=0}, code=0, msg=success
+11-21 13:41:26.697  8949  9163 I lyra-adv: AdvertisingManager::OnRestartAdvertising:1074 medium_type=ble apple, data_type=normal, upper_limit_freq=low, lower_limit_freq=none
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=2
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.697  8949  9163 I lyra-adv: AdvertisingManager::OnRestartAdvertising:1127 ignore, medium_type=ble apple, data_type=normal, params={medium_type=ble apple, data_type=normal, frequency=none, tx_power=none, wait_for_env_satisfied=false, is_static=false, extent_flags=0}, code=0, msg=success
+11-21 13:41:26.697  8949  9163 I lyra-adv: AdvertisingManager::OnRestartAdvertising:1074 medium_type=ble, data_type=command, upper_limit_freq=low, lower_limit_freq=none
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=2
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.697  8949  9163 I lyra-adv: AdvertisingManager::OnRestartAdvertising:1127 ignore, medium_type=ble, data_type=command, params={medium_type=ble, data_type=command, frequency=none, tx_power=none, wait_for_env_satisfied=false, is_static=false, extent_flags=0}, code=0, msg=success
+11-21 13:41:26.697  8949  9163 I lyra-adv: AdvertisingManager::OnRestopAdvertising:1133 medium_type=mdns, data_type=command
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=80
+11-21 13:41:26.697  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.698  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.698  8949  9163 W lyra-adv: AdvertisingPowerPolicy::IsAllowAdvertising:288 not allow, medium_type=4, work_when_screen_off=0, is_screen_on=0, device_type=phone
+11-21 13:41:26.698  8949  9163 I lyra-adv: AdvertisingManager::OnRestopAdvertising:1162 medium_type=mdns, data_type=command, code=0, msg=success
+11-21 13:41:26.698  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=100
+11-21 13:41:26.698  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkConnected:280 network connected=1, type=100
+11-21 13:41:26.698  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=0, type=40
+11-21 13:41:26.698  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=4000
+11-21 13:41:26.698  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsMobileDataEnable:245 mobile data enable=0
+11-21 13:41:26.698  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsAirplaneModeEnable:254 airplane mode enable=0
+11-21 13:41:26.698  8949  9163 I lyra-adv: AdvertisingManager::OnRestartAdvertising:1074 medium_type=nfc, data_type=command, upper_limit_freq=low, lower_limit_freq=none
+11-21 13:41:26.698  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=100
+11-21 13:41:26.698  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkConnected:280 network connected=1, type=100
+11-21 13:41:26.698  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=0, type=40
+11-21 13:41:26.698  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=4000
+11-21 13:41:26.698  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsMobileDataEnable:245 mobile data enable=0
+11-21 13:41:26.698  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsAirplaneModeEnable:254 airplane mode enable=0
+11-21 13:41:26.698  8949  9163 I lyra-nfc: JniNfcSysWrapper::JNIIsSupportMiNfc:279 JNIIsSupportMiNfc in jni
+11-21 13:41:26.698  8949  9163 I lyra-nfc: JniNfcSysWrapper::JNIIsNfcEnable:271 JNIIsNfcEnable in jni
+11-21 13:41:26.699  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.699  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.699  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=8
+11-21 13:41:26.699  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.699  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.699  8949  9163 I lyra-nfc: JniNfcSysWrapper::JNIIsSupportMiNfc:279 JNIIsSupportMiNfc in jni
+11-21 13:41:26.699  8949  9163 I lyra-nfc: JniNfcSysWrapper::JNIIsNfcEnable:271 JNIIsNfcEnable in jni
+11-21 13:41:26.699  8949  9163 I lyra-touch: TouchUtils::GenerateFullAdvInfo:94 flags:1, service_id:370e2e
+11-21 13:41:26.699  8949  9163 I lyra-nfc: NfcSysWrapper::SetAdvInfo:101 service_id:00370E2E, device_id:2646342834
+11-21 13:41:26.699  8949  9163 I lyra-nfc: NFCSystemGovernor::StartAdvertising:120 data_type:2, device_type:1, adv_timeout:60
+11-21 13:41:26.699  8949  9163 I lyra-nfc: NfcSysWrapper::GetLocalDeviceIDAdvData:91 adv_data_len:77, service_id:00370E2E
+11-21 13:41:26.699  8949  9163 I lyra-nfc: JniNfcSysWrapper::JNISaveLocalUrl:254 JNISaveLocalUrl in jni
+11-21 13:41:26.699  8949  9163 I lyra-NfcHelperTag: saveLocalUrl: 9DBBFCB2,AgEBnbv8sszNAAjZL7cDAwADGQoDAZfaAQMBAAACDVJFRE1JIFR1cmJvIDIuAC4GAAECAQAAAQ==
+11-21 13:41:26.699  8949  9163 I lyra-adv: AdvertisingManager::StopRetryTimer:1200 medium_type=nfc, data_type=command
+11-21 13:41:26.699  8949  9163 I lyra-adv: AdvertisingManager::OnRestartAdvertising:1127 medium_type=nfc, data_type=command, params={medium_type=nfc, data_type=command, frequency=low, tx_power=high, wait_for_env_satisfied=false, is_static=false, extent_flags=0}, code=0, msg=success
+11-21 13:41:26.699  8949  9163 I lyra-adv: AdvertisingManager::OnRestartAdvertising:1074 medium_type=ble apple, data_type=command, upper_limit_freq=low, lower_limit_freq=none
+11-21 13:41:26.699  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.699  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.699  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=2
+11-21 13:41:26.700  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.700  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.700  8949  9163 I lyra-adv: AdvertisingManager::OnRestartAdvertising:1127 ignore, medium_type=ble apple, data_type=command, params={medium_type=ble apple, data_type=command, frequency=none, tx_power=none, wait_for_env_satisfied=false, is_static=false, extent_flags=0}, code=0, msg=success
+11-21 13:41:26.700  8949  9163 I lyra-disc: DiscoveryManager::StopDiscovery:402 service_id=04071A3A, options={device_group_type=core, medium_types=[["ble"]], params={data_type=normal, is_static=0}}
+11-21 13:41:26.700  8949  9163 I lyra-disc: DiscoveryManager::StopDiscovery:481 service_id=04071A3A, medium_type=ble, data_type=normal, code=13016, msg="disc service not working"
+11-21 13:41:26.700  8949  9163 I lyra-disc: DiscoveryStrategyWorkerSuppressFrequency::StopDiscovery:89 options={device_group_type=core, medium_types=[["ble"]], params={data_type=normal, is_static=0}}
+11-21 13:41:26.700  8949  9163 I lyra-disc: DiscoveryStrategyWorkerAutoScan::StopDiscovery:119 service_id=04071A3A, medium_types=["ble"]
+11-21 13:41:26.700  7053  9369 D NfcMiTouchUtils: update URL from:(https://g.hyperconnect.mi.com/oneHop/receive?deviceid=9DBBFCB2&advdata=AkEBnbv8sszNAAjZL7cDAwADGQoDAZfaAQMBAAACDVJFRE1JIFR1cmJvIDIuAC4GAAECAQAAAQ%3D%3D) to (https://g.hyperconnect.mi.com/oneHop/receive?deviceid=9DBBFCB2&advdata=AgEBnbv8sszNAAjZL7cDAwADGQoDAZfaAQMBAAACDVJFRE1JIFR1cmJvIDIuAC4GAAECAQAAAQ%3D%3D)
+11-21 13:41:26.700  8949  9163 I lyra-trigger: TriggerReceiver::StopDiscoveryPolicy:297 code=13016, msg="disc service not working"
+11-21 13:41:26.700  8949  9163 I lyra-disc: DiscoveryPlatformBleAdapter::StopListenDeviceStaticStateForScreenOffDiscovery:122 
+11-21 13:41:26.700  8949  9163 I lyra-adv: AdvertisingManager::StartAdvertising:294 service_id=041F0323, options={medium_types=[["ble apple"]], params={data_type=normal, frequency=low, tx_power=low, wait_for_env_satisfied=true, work_when_screen_off=false, is_static=false, extend_flags=0}}, info={"length":1,"offset":0}, extend={"length":8,"offset":0}, version=6.0.434.10.fullCnRelease.0905144, my_device_id=9DBBFCB2
+11-21 13:41:26.700  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.700  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.700  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=2
+11-21 13:41:26.700  8949  9169 I lyra-NfcHelperTag: saveLocalUrl ret: true
+11-21 13:41:26.700  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.700  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.700  8949  9163 I lyra-adv: AdvertisingManager::StartAdvertising:367 medium_type=ble apple, params={medium_type=ble apple, data_type=normal, frequency=low, tx_power=low, wait_for_env_satisfied=false, is_static=false, extent_flags=0}, upper_limit_freq=low, lower_limit_freq=none
+11-21 13:41:26.700  8949  9163 I lyra-adv: AdvertisingPlatformBle::StartAdvertising:188 params={medium_type=ble apple, data_type=normal, frequency=low, tx_power=low, wait_for_env_satisfied=false, is_static=false, extent_flags=0}
+11-21 13:41:26.700  8949  9163 I lyra-adv: AdvertisingPlatformBleWrap::StartAdvertising:384 
+11-21 13:41:26.700  8949  9163 I lyra-ble-governor: BleGovernorImpl::StartAdvertising:445 
+11-21 13:41:26.701  8949  9210 I lyra-ble-advertising: BleAdvertising::StartAdvertising:261 legacy 1 freq 1 callback 0xb400007224df54b0
+11-21 13:41:26.701  8949  9210 I syswrapper-ble-BleSysWrapper: BleSysWrapper::StartAdvertising:188 adv service uuid *fc66*34fb callback 0xb4000072a4e0f158
+11-21 13:41:26.701  8949  9210 I syswrapper-ble-jni: syswrapper::JNIBleStartAdvertising:353 adv id 6
+11-21 13:41:26.701  8949  9210 I lyra-BleAdvertiser: StartAdvertising:isLegacy = true, manufactureId = 0x038f, manufacturerData = 1313a381de83c0a81f7c97da285245444d49205475, serviceUUid = *fc66*34fb, serviceData = 0209019dbbfcb2cccd04352f8403a381de83c0a81f7c97da, interval = 1000ms, advId = 6
+11-21 13:41:26.705  4741  5540 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:202 StartAdvertisingSet: in shim layer
+11-21 13:41:26.705  4741  5540 W bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:462 parse_parameter: config tx power set to : 1
+11-21 13:41:26.705  4741  5540 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:236 StartAdvertisingSet: create advertising set, client_id:255, reg_id:-15
+11-21 13:41:26.705  4741  5185 I bluetooth: system/gd/hci/le_advertising_manager_impl.cc:449 allocate_advertiser: Removing advertiser id 0 from removed advertisers.
+11-21 13:41:26.705  4741  5185 I bluetooth: system/gd/hci/le_advertising_manager_impl.cc:731 create_extended_advertiser_with_id: Scheduling address rotation for advertiser_id=0
+11-21 13:41:26.705  4741  5185 I bluetooth: system/gd/hci/le_address_manager.cc:560 GetNextPrivateAddressIntervalRange: client=advertising_set_0, nonwake=8m20s, wake=13m36s
+11-21 13:41:26.705  4741  5185 I bluetooth: system/gd/hci/le_advertising_manager_impl.cc:1680 set_enc_data: Scan Response Data
+11-21 13:41:26.705  4741  5185 I bluetooth: Data: 8F031313A381DE83C0A81F7C97DA285245444D49205475 Data Type: � Size: 23
+11-21 13:41:26.706  4741  5185 I bluetooth: system/gd/hci/le_advertising_manager_impl.cc:1680 set_enc_data: Advertising Data
+11-21 13:41:26.706  4741  5185 I bluetooth: Data: 66FC0209019DBBFCB2CCCD04352F8403A381DE83C0A81F7C97DA Data Type:  Size: 26
+11-21 13:41:26.709  4741  5185 I bluetooth: system/gd/hci/le_advertising_manager_impl.cc:2505 on_set_advertising_set_random_address_complete: update random address for advertising set 0 : xx:xx:xx:xx:dd:56
+11-21 13:41:26.713  8949  9662 I lyra-BleAdvertiser: onAdvertisingSetStarted mAdvId=6, status=0
+11-21 13:41:26.713  8949  9662 I syswrapper-ble-jni: syswrapper::OnAdvStartedCb:723 OnAdvStartedCb
+11-21 13:41:26.713  8949  9662 I syswrapper-ble-BleSysWrapper: BleSysWrapper::OnAdvStarted:423 handle 6 addr [] err 0
+11-21 13:41:26.713  8949  9662 I lyra-ble-advertising: BleAdvCallback::OnBleAdvStarted:128 ownAddr [] txPower 1 result 0 for proxy 0xb400007204e4e570 adv 0xb400007224df54b0
+11-21 13:41:26.713  8949  9210 I lyra-ble-advertising: BleAdvertising::OnAdvStarted:534 cb_obj [handle: 6, stoping: 0, obj: 0xb4000072a4e0f158, adv_cb_: 0xb400007224df54b0, proxy_cb: 0xb400007204e4e570, timer_id_: 0, timed_out: 0] result 0
+11-21 13:41:26.713  8949  9210 I lyra-adv: AdvertisingPlatformBleWrap::OnAdvStarted:501 adv result address=, adv_handle=6, status=0
+11-21 13:41:26.714  8949  9163 I lyra-adv: AdvertisingManager::StopRetryTimer:1200 medium_type=ble apple, data_type=normal
+11-21 13:41:26.714  8949  9163 I lyra-adv: AdvertisingManager::StartAdvertising:402 service_id=041F0323, medium_type=ble apple, data_type=normal, env_satisfied=1, retry=0, code=0, msg=success
+11-21 13:41:26.714  8949  9163 I lyra-net-adv: AdvertisingContext::OnAdvResult:170 start advertising result: 0, msg: success, context: {"service_id":41f0323,"adv_options":{medium_types=[["ble apple"]], params={data_type=normal, frequency=low, tx_power=low, wait_for_env_satisfied=true, work_when_screen_off=false, is_static=false, extend_flags=0}}}, data: {"length":1,"data":[{"medium_type":131072,"err_codes":0}]}
+11-21 13:41:26.714  8949  9163 I lyra-adv: AdvertisingManager::StartAdvertising:294 service_id=041F0323, options={medium_types=[["ble"]], params={data_type=normal, frequency=high, tx_power=high, wait_for_env_satisfied=true, work_when_screen_off=false, is_static=false, extend_flags=0}}, info={"length":1,"offset":0}, extend={"length":8,"offset":0}, version=6.0.434.10.fullCnRelease.0905144, my_device_id=9DBBFCB2
+11-21 13:41:26.714  8949  9163 I lyra-ble-governor: BleGovernorImpl::GetLocalPsm:906 local_psm_: 128
+11-21 13:41:26.714  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=100
+11-21 13:41:26.714  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkConnected:280 network connected=1, type=100
+11-21 13:41:26.714  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=0, type=40
+11-21 13:41:26.714  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=4000
+11-21 13:41:26.714  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsMobileDataEnable:245 mobile data enable=0
+11-21 13:41:26.714  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsAirplaneModeEnable:254 airplane mode enable=0
+11-21 13:41:26.714  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.714  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.714  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=2
+11-21 13:41:26.714  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.714  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.714  8949  9163 I lyra-adv: AdvertisingManager::StartAdvertising:367 medium_type=ble, params={medium_type=ble, data_type=normal, frequency=high, tx_power=high, wait_for_env_satisfied=false, is_static=false, extent_flags=0}, upper_limit_freq=high, lower_limit_freq=high
+11-21 13:41:26.714  8949  9163 I lyra-adv: AdvertisingPlatformBle::UpdateAdvertising:210 handle=0, params={medium_type=ble, data_type=normal, frequency=high, tx_power=high, wait_for_env_satisfied=false, is_static=false, extent_flags=0}
+11-21 13:41:26.715  8949  9163 I lyra-adv: AdvertisingPlatformBleWrap::UpdateAdvertising:417 
+11-21 13:41:26.715  8949  9163 I lyra-ble-governor: BleGovernorImpl::UpdateAdvertising:481 
+11-21 13:41:26.715  8949  9210 I lyra-ble-advertising: BleAdvertising::UpdateAdvertising:349 legacy 0 freq 3 handle 0 callback 0xb400007224df51f0
+11-21 13:41:26.715  8949  9210 I lyra-ble-advertising: BleAdvertising::UpdateAdvertising:388 is_cur_trigger_adv_ 0, is_freq_reduction_scene_ 0
+11-21 13:41:26.715  8949  9210 I syswrapper-ble-BleSysWrapper: BleSysWrapper::UpdateAdvertising:238 adv service uuid *fcc0*34fb callback 0xb4000072a4e27d58
+11-21 13:41:26.715  8949  9210 I syswrapper-ble-jni: syswrapper::JNIBleUpdateAdvertising:372 adv id 0
+11-21 13:41:26.715  8949  9210 I lyra-BleAdvertiser: UpdateAdvertising:isLegacy = false, manufactureId = 0x0000, manufacturerData = , serviceUUid = *fcc0*34fb, serviceData = 0301019dbbfcb2cccd09db2f80b70303000319a30901de83c0a81f7c97da2d5245444d4920547572626f2032b1020101, interval=100ms, advId = 0
+11-21 13:41:26.715  8949  9210 I lyra-BleAdvertiser: adv max 1650
+11-21 13:41:26.718  4741  5540 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:167 Enable: in shim layer
+11-21 13:41:26.721  4741  5540 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:139 SetParameters: in shim layer
+11-21 13:41:26.721  4741  5540 W bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:462 parse_parameter: config tx power set to : 1
+11-21 13:41:26.722  4741  5540 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:148 SetData: in shim layer
+11-21 13:41:26.723  4741  5185 I bluetooth: system/gd/hci/le_advertising_manager_impl.cc:1680 set_enc_data: Advertising Data
+11-21 13:41:26.723  4741  5185 I bluetooth: Data: C0FC0301019DBBFCB2CCCD09DB2F80B70303000319A30901DE83C0A81F7C97DA2D5245444D4920547572626F2032B1020101 Data Type:  Size: 50
+11-21 13:41:26.724  4741  5540 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:167 Enable: in shim layer
+11-21 13:41:26.727  8949  9662 I syswrapper-ble-jni: syswrapper::OnAdvStartedCb:723 OnAdvStartedCb
+11-21 13:41:26.727  8949  9662 I syswrapper-ble-BleSysWrapper: BleSysWrapper::OnAdvStarted:423 handle 0 addr [] err 0
+11-21 13:41:26.727  8949  9662 I lyra-ble-advertising: BleAdvCallback::OnBleAdvStarted:128 ownAddr [] txPower 1 result 0 for proxy 0xb400007204e4e570 adv 0xb400007224df51f0
+11-21 13:41:26.727  7585  8277 E SharedPreferencesImpl: Couldn't rename file /data/user/0/com.xiaomi.xmsf/shared_prefs/mipush_read_exposure_log.xml to backup file /data/user/0/com.xiaomi.xmsf/shared_prefs/mipush_read_exposure_log.xml.bak
+11-21 13:41:26.727  8949  9210 I lyra-ble-advertising: BleAdvertising::OnAdvStarted:534 cb_obj [handle: 0, stoping: 0, obj: 0xb4000072a4e27d58, adv_cb_: 0xb400007224df51f0, proxy_cb: 0xb400007204e4e570, timer_id_: 0, timed_out: 0] result 0
+11-21 13:41:26.727  8949  9210 I lyra-adv: AdvertisingPlatformBleWrap::OnAdvStarted:501 adv result address=, adv_handle=0, status=0
+11-21 13:41:26.728  8949  9163 I lyra-adv: AdvertisingManager::StopRetryTimer:1200 medium_type=ble, data_type=normal
+11-21 13:41:26.728  8949  9163 I lyra-adv: AdvertisingManager::StartAdvertising:402 service_id=041F0323, medium_type=ble, data_type=normal, env_satisfied=1, retry=0, code=0, msg=success
+11-21 13:41:26.728  8949  9163 I lyra-net-adv: AdvertisingContext::OnAdvResult:170 start advertising result: 0, msg: success, context: {"service_id":41f0323,"adv_options":{medium_types=[["ble"]], params={data_type=normal, frequency=high, tx_power=high, wait_for_env_satisfied=true, work_when_screen_off=false, is_static=false, extend_flags=0}}}, data: {"length":1,"data":[{"medium_type":2,"err_codes":0}]}
+11-21 13:41:26.728  8949  9163 I lyra-disc: DiscoveryManager::StartDiscovery:251 service_id=041F0323, options={device_group_type=core, medium_types=[["ble"]], params={is_same_account=1, is_same_group=0, is_same_no_group=0, is_realtime_discovery=0, data_type=normal, frequency=screenOff, wait_for_env_satisfied=true, work_when_screen_off=false, is_static=0, range_strategy=0, range_gear=0, privacy_security=0, extent_flags=0, auto_scan_period=none}}, version=6.0.434.10.fullCnRelease.0905144, my_device_id=9DBBFCB2
+11-21 13:41:26.728  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.728  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.728  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.729  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.729  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.729  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=2
+11-21 13:41:26.729  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.729  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.729  8949  9163 W lyra-disc: DiscoveryPlatformBase::IsAllowDiscovery:92 not allow, medium_type=2, work_when_screen_off=0, is_screen_on=0
+11-21 13:41:26.729  8949  9163 I lyra-disc: DiscoveryManager::StartDiscovery:353 service_id=041F0323, medium_type=ble, data_type=normal, env_satisfied=0, retry=0, code=0, msg=success
+11-21 13:41:26.729  8949  9163 I lyra-disc: DiscoveryDataBase::SetDiscoveryOptions:325 service_id=041F0323, disc_type=ble, data_type=normal, params={is_same_account=1, is_same_group=0, is_same_no_group=0, is_realtime_discovery=0, data_type=normal, frequency=screenOff, wait_for_env_satisfied=true, work_when_screen_off=false, is_static=0, range_strategy=0, range_gear=0, privacy_security=0, extent_flags=0, auto_scan_period=none}, need_notify=true
+11-21 13:41:26.729  8949  9163 I lyra-disc: DiscoveryStrategyWorkerSuppressFrequency::StartDiscovery:41 options={device_group_type=core, medium_types=[["ble"]], params={is_same_account=1, is_same_group=0, is_same_no_group=0, is_realtime_discovery=0, data_type=normal, frequency=screenOff, wait_for_env_satisfied=true, work_when_screen_off=false, is_static=0, range_strategy=0, range_gear=0, privacy_security=0, extent_flags=0, auto_scan_period=none}}
+11-21 13:41:26.730  8949  9163 I lyra-disc: DiscoveryStrategyWorkerAutoScan::StartDiscovery:41 service_id=041F0323, medium_types=["ble"]
+11-21 13:41:26.730  8949  9163 I lyra-net-disc: DiscoveryContext::OnDiscResult:125 start discovery result: 0, msg: success, context: {"service_id":41f0323,"disc_options":{device_group_type=core, medium_types=[["ble"]], params={is_same_account=1, is_same_group=0, is_same_no_group=0, is_realtime_discovery=0, data_type=normal, frequency=screenOff, wait_for_env_satisfied=true, work_when_screen_off=false, is_static=0, range_strategy=0, range_gear=0, privacy_security=0, extent_flags=0, auto_scan_period=none}}}, data: {"length":1,"data":[{"medium_type":2,"err_codes":0}]}
+11-21 13:41:26.730  8949  9163 I lyra-adv: AdvertisingManager::StopAdvertising:435 service_id=041F0323, options={medium_types=[["mdns"]], params={data_type=normal, is_static=false}}
+11-21 13:41:26.730  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=100
+11-21 13:41:26.730  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkConnected:280 network connected=1, type=100
+11-21 13:41:26.730  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=0, type=40
+11-21 13:41:26.730  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=4000
+11-21 13:41:26.730  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsMobileDataEnable:245 mobile data enable=0
+11-21 13:41:26.730  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsAirplaneModeEnable:254 airplane mode enable=0
+11-21 13:41:26.731  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:26.731  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:26.731  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=80
+11-21 13:41:26.731  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:26.731  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:26.731  8949  9163 W lyra-adv: AdvertisingPowerPolicy::IsAllowAdvertising:288 not allow, medium_type=4, work_when_screen_off=0, is_screen_on=0, device_type=phone
+11-21 13:41:26.731  8949  9163 I lyra-adv: AdvertisingManager::StopRetryTimer:1200 medium_type=mdns, data_type=normal
+11-21 13:41:26.731  8949  9163 I lyra-conn-logi: LogiConnManager::OnReceiveMessage:414 action=stop_advertising_service, message_len=25
+11-21 13:41:26.731  8949  9163 I lyra-adv: AdvertisingManager::StopAdvertising:525 service_id=041F0323, medium_type=mdns, data_type=normal, code=0, msg=success
+11-21 13:41:26.731  8949  9212 I lyra-conn-logi: LogiConnServer::DisposeMessage:409 message STOP_ADVERTISING mdns-advertising-041F0323, before=1, after=1
+11-21 13:41:26.732  8949  9163 I lyra-net-adv: AdvertisingContext::OnStopAdvResult:181 stop advertising result: 0, msg: success, context: {"service_id":41f0323,"medium_types":{medium_types=[["mdns"]], params={data_type=normal, is_static=false}}}, data: {"length":1,"data":[{"medium_type":4,"err_codes":0}]}
+11-21 13:41:26.732  8949  9163 E lyra-mdns: MdnsDiscovery::OnMdnsQuery:82 thiz->callback_==nullptr, ignore
+11-21 13:41:26.732  8949  9163 E lyra-mdns: MdnsDiscovery::OnMdnsQuery:82 thiz->callback_==nullptr, ignore
+11-21 13:41:26.732  8949  9163 E lyra-mdns: MdnsDiscovery::OnMdnsQuery:82 thiz->callback_==nullptr, ignore
+11-21 13:41:26.732  8949  9163 E lyra-mdns: MdnsDiscovery::OnMdnsQuery:82 thiz->callback_==nullptr, ignore
+11-21 13:41:26.732  8949  9163 E lyra-mdns: MdnsDiscovery::OnMdnsQuery:82 thiz->callback_==nullptr, ignore
+11-21 13:41:26.732  8949  9163 I lyra-adv: AdvertisingManager::StopAdvertising:435 service_id=00470626, options={medium_types=[["ble"]], params={data_type=normal, is_static=false}}
+11-21 13:41:26.732  8949  9163 I lyra-adv: AdvertisingManager::StopAdvertising:525 service_id=00470626, medium_type=ble, data_type=normal, code=12014, msg="adv service not working"
+11-21 13:41:26.732  8949  9163 I NetBusService: onTransact result code:12014, message:"adv service not working"
+11-21 13:41:26.734  8949  9163 I lyra-api: Java_com_xiaomi_continuity_netbus_NetBusManagerNative_nativeStopAdvertising:237 service_id=00470626, code=12014, msg="adv service not working"
+11-21 13:41:26.734  8949  9163 I lyra-adv: AdvertisingManager::StopAdvertising:435 service_id=00470626, options={medium_types=[["mdns"]], params={data_type=normal, is_static=false}}
+11-21 13:41:26.734  9732  9905 I NetBusManager: stopAdvertising result code:12014, message:"adv service not working", data:AdvertisingResultData{mAdvResult={2=12014}}
+11-21 13:41:26.734  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=100
+11-21 13:41:26.734  9732  9905 E dist:crossdeviceservice:dist-data-runtime-AdvertisingManager: stop Advertising failed, code = 12014, "adv service not working"
+11-21 13:41:26.734  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkConnected:280 network connected=1, type=100
+11-21 13:41:26.734  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=0, type=40
+11-21 13:41:26.734  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=4000
+11-21 13:41:26.734  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsMobileDataEnable:245 mobile data enable=0
+11-21 13:41:26.734  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsAirplaneModeEnable:254 airplane mode enable=0
+11-21 13:41:26.735  8949  9163 I lyra-adv: AdvertisingManager::StopRetryTimer:1200 medium_type=mdns, data_type=normal
+11-21 13:41:26.735  8949  9163 I lyra-conn-logi: LogiConnManager::OnReceiveMessage:414 action=stop_advertising_service, message_len=25
+11-21 13:41:26.735  8949  9163 I lyra-adv: AdvertisingManager::StopAdvertising:525 service_id=00470626, medium_type=mdns, data_type=normal, code=0, msg=success
+11-21 13:41:26.735  8949  9212 I lyra-conn-logi: LogiConnServer::DisposeMessage:409 message STOP_ADVERTISING mdns-advertising-00470626, before=1, after=1
+11-21 13:41:26.735  8949  9163 I NetBusService: onTransact result code:0, message:success
+11-21 13:41:26.735  8949  9163 I lyra-api: Java_com_xiaomi_continuity_netbus_NetBusManagerNative_nativeStopAdvertising:237 service_id=00470626, code=0, msg=success
+11-21 13:41:26.735  9732  9905 I NetBusManager: stopAdvertising result code:0, message:success, data:AdvertisingResultData{mAdvResult={4=0}}
+11-21 13:41:26.735  9732  9905 I dist:crossdeviceservice:dist-data-runtime-AdvertisingManager: stop Advertising success
+11-21 13:41:26.767  1320  5482 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_SLEEP_IND: 0xFE
+11-21 13:41:26.802  7053  8988 E SharedPreferencesImpl: Couldn't rename file /data/user/0/com.android.nfc/shared_prefs/NfcServicePrefs.xml to backup file /data/user/0/com.android.nfc/shared_prefs/NfcServicePrefs.xml.bak
+11-21 13:41:26.815  2880  3878 E AlarmManager: not align this alarm: Alarm{54669ea type 2 origWhen 1181211 whenElapsed 1181211 android}, reason=3
+11-21 13:41:26.968  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:27.015  6989  6989 I VA_AliveCore:MixMonitor: onReceive: action=android.intent.action.CLOSE_SYSTEM_DIALOGS
+11-21 13:41:27.016  6989  6989 I VA_AliveCore:MixMonitor: onReceive: reason=dream
+11-21 13:41:27.472  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:27.576 20647 20647 I tombstoned: tombstoned successfully initialized
+11-21 13:41:27.683  8949  9260 I lyra-msg-act: ActuatorControl::ActuatorControlProcess:306 monitor queueMap :0
+11-21 13:41:27.726  1320  5487 I vendor.qti.bluetooth@1.0-ibs_handler: DeviceSleep: TX Awake, Sending SLEEP_IND
+11-21 13:41:27.726  1320  5487 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK OFF
+11-21 13:41:27.877  1320  5189 D vendor.qti.bluetooth@1.0-wake_lock: Release wakelock is released 
+11-21 13:41:27.910  2880  3721 I MiuiNetworkPolicy: bandwidth: 4 KB/s, Max bandwidth: 200 KB/s
+11-21 13:41:27.912  1653  1653 I vendor.rmt_storage: rmt_storage_connect_cb: clnt_h=0xb conn_h=0xb400007562e460d0
+11-21 13:41:27.913  1653  1653 I vendor.rmt_storage: rmt_storage_rw_iovec_cb: /boot/modem_fs1: req_h=0xb msg_id=3: R/W request received (wr_count 5)
+11-21 13:41:27.913  1653  1653 I vendor.rmt_storage: wakelock acquired: 1, error no: 11
+11-21 13:41:27.914  1653  2982 I vendor.rmt_storage: rmt_storage_client_thread: /boot/modem_fs1: Unblock worker thread (th_id: 497188240496)
+11-21 13:41:27.975  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:28.032  1653  2982 I vendor.rmt_storage: rmt_storage_client_thread: /boot/modem_fs1: req_h=0xb msg_id=3: Write failed errno = 5 error_string = I/O error
+11-21 13:41:28.033  1653  2982 I vendor.rmt_storage: rmt_storage_client_thread: /boot/modem_fs1: req_h=0xb msg_id=3: Send response: res=1 err=3, wr_count 5
+11-21 13:41:28.033  1653  2982 I vendor.rmt_storage: rmt_storage_client_thread: /boot/modem_fs1: About to block rmt_storage client thread (th_id: 497188240496) wakelock released: 1, error no: 5
+11-21 13:41:28.033  1653  2982 I vendor.rmt_storage: 
+11-21 13:41:28.035  1653  1653 I vendor.rmt_storage: rmt_storage_disconnect_cb: clnt_h=0xb conn_h=0xb400007562e460d0
+11-21 13:41:28.443  2880  3830 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@968eff43 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-21 13:41:28.451  1251  1251 W Zygote  : Resorting to Java fork code; multipleOK = false
+11-21 13:41:28.475  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:28.488  1251  1251 D Zygote  : Forked child process 20648
+11-21 13:41:28.492  2880  3605 I system_server: API level 33: Using legacy direct service manager path
+11-21 13:41:28.492  2880  3605 I system_server: Attempting to get qspmhal via direct AIDL service manager
+11-21 13:41:28.493  7585 17721 D MyLog   : -->log(0): [Tid:414] onProcessStarted:pid = 20648, processUid=10127, packageUid=10127, packageName=com.android.camera, processName=com.android.camera
+11-21 13:41:28.494  2880  3605 W libbinder.ServiceManagerCppClient: Failed to registerForNotifications in waitForService for vendor.qti.qspmhal.IQspmhal/default: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+11-21 13:41:28.494  2880  3605 E system_server: qspmhal AIDL service doesn't exist in service manager
+11-21 13:41:28.494  2880  3605 I system_server: AIDL unavailable, trying HIDL fallback for API level 33
+11-21 13:41:28.494  2880  3605 I system_server: Attempting to get qspmhal via HIDL
+11-21 13:41:28.494  2880  3605 I system_server: Successfully obtained qspmhal via HIDL
+11-21 13:41:28.494  2880  3605 I system_server: set_info (HIDL): pid=20648 pkg=com.android.camera ver=6700007001
+11-21 13:41:28.502 20648 20648 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10127/pid_20648
+11-21 13:41:28.503 20648 20648 E Zygote  : process_name_ptr:20648 com.android.camera
+11-21 13:41:28.503 20648 20648 E Zygote  : SetMemoryProtected process_name_ptr:20648 com.android.camera
+11-21 13:41:28.517 20648 20648 I Zygote  : Process 20648 created for com.android.camera
+11-21 13:41:28.518 20648 20648 I .android.camera: Using generational CollectorTypeCC GC.
+11-21 13:41:28.526 20648 20648 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-21 13:41:28.538  7250  7391 V OsAgent : broadcastSystemEvent - 7
+11-21 13:41:28.538  2880  3721 I MiuiNetworkPolicy: updateUidState uid = 10127, uidState = 19
+11-21 13:41:28.539  2880  3815 I JNI_GREEZE: jni init static m_sock
+11-21 13:41:28.539  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:passive packageName:com.android.camera
+11-21 13:41:28.539  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:network packageName:com.android.camera
+11-21 13:41:28.539  2880  3815 E JNI_GREEZE: send msg error
+11-21 13:41:28.540  4741  5513 I BtScan.ScanManager: msg.what = MSG_IMPORTANCE_CHANGE, msg.arg1 = IMPORTANCE_CHANGE
+11-21 13:41:28.540  7053  9369 D ForegroundUtils: Foreground UID status:
+11-21 13:41:28.540  7053  9369 D ForegroundUtils: UID: 10122 is in foreground: true
+11-21 13:41:28.540  7053  9369 D ForegroundUtils: UID: 10128 is in foreground: false
+11-21 13:41:28.540  7053  9369 D ForegroundUtils: UID: 10255 is in foreground: false
+11-21 13:41:28.540  7053  9369 D ForegroundUtils: UID: 10318 is in foreground: true
+11-21 13:41:28.542 20648 20648 I HardwareRenderer: Process RenderPipelineType: 2
+11-21 13:41:28.542 20648 20648 I RENDER_TURBO: onActivityThreadCreate not in white list, pkg=com.android.camera, renderType=2
+11-21 13:41:28.546 20648 20648 D ActivityThread: setEmbeddedParam packageName=com.android.camera processName=com.android.camera isEmbedded=false isIsolated=false
+11-21 13:41:28.549 20648 20648 D nativeloader: Configuring clns-10 for other apk /system_ext/framework/miui-cameraopt.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/product/priv-app/MiuiCamera/lib/arm64:/product/priv-app/MiuiCamera/MiuiCamera.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.android.camera
+11-21 13:41:28.549 20648 20648 D nativeloader: Extending system_exposed_libraries: libbinauralrenderer_wrapper.qti.so:libhoaeffects.qti.so:libmisys_jni.xiaomi.so:libpag.hyperos.so:libffavc.hyperos.so:libxiaomi_modemdumpsdx55_jni.modem.so:libxiaomi_modemdump_jni.modem.so:libmodemsmartengine_jni.modem.so:libupdateprof.qti.so:libthermalclient.qti.so:libdiag_system.qti.so:libqesdk_ndk_platform.qti.so:liblistenjni.qti.so:libautoui_image.xiaomi.so
+11-21 13:41:28.549 20648 20648 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+11-21 13:41:28.549 20648 20648 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+11-21 13:41:28.590  8949  9218 I lyra-net-sch: WorkerScheduler::PickNextAction:293 [BLE:ADV] end action: {"action_id":"Ble Adv High","time":2000,"priority":1}
+11-21 13:41:28.591  8949  9218 W lyra-net-sch: WorkerScheduler::PickLeastEventRule:324 [BLE:ADV] no available events
+11-21 13:41:28.591  8949  9218 I lyra-net-sch: WorkerScheduler::PickNextAction:314 [BLE:ADV] begin action: {"action_id":"Ble Adv Low","time":0,"priority":3}
+11-21 13:41:28.592  8949  9218 I lyra-net-sch: WorkerScheduler::NotifyAction:378 [BLE:ADV] do action: Ble Adv Low
+11-21 13:41:28.592  8949  9218 I lyra-net-worker-ble: NetworkingWorkerBle::OnAction:243 on action: Ble Adv Low
+11-21 13:41:28.592  8949  9218 I lyra-net-worker: NetworkingWorker::StartAdvertising:121 freq: 1, power: 2, trigger: 0
+11-21 13:41:28.592  8949  9218 I lyra-net-worker: NetworkingWorker::StartAdvertising:124 with version: 4294935518
+11-21 13:41:28.592  8949  9218 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:28.592  8949  9218 I lyra-conn-mgr: ConnectionManager::GetLocalDeviceLinkAddr:708 medium_type=100
+11-21 13:41:28.593  8949  9212 I lyra-conn-phys: PhysConnServer::GetLocalDeviceLinkAddr:283 medium_type=100
+11-21 13:41:28.593  8949  9212 I lyra-conn-phys: PhysConnServer::GetLocalDeviceLinkAddr:319 finish, medium_type=100, link_addr={medium_type=80(wifi_lan), ip=192.$)+.&$.124, port=38874, direct_connected=false}, code=0, msg=success
+11-21 13:41:28.593  8949  9212 I lyra-conn-mgr: ConnectionManager::GetLocalDeviceLinkAddr:720 finish, medium_type=100, link_addr={medium_type=80(wifi_lan), ip=192.$)+.&$.124, port=38874, direct_connected=false}, code=0, msg=success
+11-21 13:41:28.594  8949  9218 I lyra-net-worker: NetworkingWorker::StartAdvertising:158 address: 192.$)+.&$.124:38874, medium_types: 2
+11-21 13:41:28.594  8949  9218 I lyra-net-adv: AdvertisingContext::StartAdvertising:78 service_id: 041F0323, options: {medium_types=[["ble"]], params={data_type=normal, frequency=low, tx_power=low, wait_for_env_satisfied=true, work_when_screen_off=false, is_static=false, extend_flags=0}}, info: {"length":1,"offset":0}, data: {"length":8,"offset":0}
+11-21 13:41:28.594  8949  9218 I lyra-net-adv: AdvertisingContext::StartAdvertising:105 result: 0
+11-21 13:41:28.594  8949  9218 I lyra-net-worker: NetworkingWorker::StartAdvertising:187 start advertising result: 0
+11-21 13:41:28.594  8949  9163 I lyra-adv: AdvertisingManager::StartAdvertising:294 service_id=041F0323, options={medium_types=[["ble"]], params={data_type=normal, frequency=low, tx_power=low, wait_for_env_satisfied=true, work_when_screen_off=false, is_static=false, extend_flags=0}}, info={"length":1,"offset":0}, extend={"length":8,"offset":0}, version=6.0.434.10.fullCnRelease.0905144, my_device_id=9DBBFCB2
+11-21 13:41:28.595  8949  9163 I lyra-ble-governor: BleGovernorImpl::GetLocalPsm:906 local_psm_: 128
+11-21 13:41:28.595  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=100
+11-21 13:41:28.595  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkConnected:280 network connected=1, type=100
+11-21 13:41:28.595  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=0, type=40
+11-21 13:41:28.595  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=4000
+11-21 13:41:28.595  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsMobileDataEnable:245 mobile data enable=0
+11-21 13:41:28.595  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsAirplaneModeEnable:254 airplane mode enable=0
+11-21 13:41:28.596  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:28.596  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:28.596  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=2
+11-21 13:41:28.596  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:28.596  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:28.596  8949  9163 I lyra-adv: AdvertisingManager::StartAdvertising:367 medium_type=ble, params={medium_type=ble, data_type=normal, frequency=high, tx_power=high, wait_for_env_satisfied=false, is_static=false, extent_flags=0}, upper_limit_freq=high, lower_limit_freq=high
+11-21 13:41:28.596  8949  9163 I lyra-adv: AdvertisingPlatformBle::UpdateAdvertising:210 handle=0, params={medium_type=ble, data_type=normal, frequency=high, tx_power=high, wait_for_env_satisfied=false, is_static=false, extent_flags=0}
+11-21 13:41:28.597  8949  9163 I lyra-adv: AdvertisingPlatformBleWrap::UpdateAdvertising:417 
+11-21 13:41:28.597  8949  9163 I lyra-adv: AdvertisingPlatformBleWrap::UpdateAdvertising:431 same advertising config, skip update, handle=0
+11-21 13:41:28.597  8949  9163 I lyra-adv: AdvertisingManager::StopRetryTimer:1200 medium_type=ble, data_type=normal
+11-21 13:41:28.597  8949  9163 I lyra-adv: AdvertisingManager::StartAdvertising:402 service_id=041F0323, medium_type=ble, data_type=normal, env_satisfied=1, retry=0, code=0, msg=success
+11-21 13:41:28.597  8949  9163 I lyra-net-adv: AdvertisingContext::OnAdvResult:170 start advertising result: 0, msg: success, context: {"service_id":41f0323,"adv_options":{medium_types=[["ble"]], params={data_type=normal, frequency=low, tx_power=low, wait_for_env_satisfied=true, work_when_screen_off=false, is_static=false, extend_flags=0}}}, data: {"length":1,"data":[{"medium_type":2,"err_codes":0}]}
+11-21 13:41:28.676 20648 20648 I libc    : handling signal: 7
+11-21 13:41:28.677 20648 20648 I libc    : debuggerd_dispatch_pseudothread start. crashing tid: 20648
+11-21 13:41:28.682  8949  9163 I lyra-ble-governor: BleGovernorImpl::GetLocalPsm:906 local_psm_: 128
+11-21 13:41:28.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=100
+11-21 13:41:28.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkConnected:280 network connected=1, type=100
+11-21 13:41:28.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=0, type=40
+11-21 13:41:28.682  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=4000
+11-21 13:41:28.683  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsMobileDataEnable:245 mobile data enable=0
+11-21 13:41:28.683  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsAirplaneModeEnable:254 airplane mode enable=0
+11-21 13:41:28.683  8949  9163 I lyra-adv: AdvertisingManager::OnRestartAdvertising:1074 medium_type=ble, data_type=normal, upper_limit_freq=low, lower_limit_freq=none
+11-21 13:41:28.683  8949  9163 I lyra-ble-governor: BleGovernorImpl::GetLocalPsm:906 local_psm_: 128
+11-21 13:41:28.683  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=100
+11-21 13:41:28.683  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkConnected:280 network connected=1, type=100
+11-21 13:41:28.683  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=0, type=40
+11-21 13:41:28.683  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkEnable:263 network enable=1, type=4000
+11-21 13:41:28.684  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsMobileDataEnable:245 mobile data enable=0
+11-21 13:41:28.684  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsAirplaneModeEnable:254 airplane mode enable=0
+11-21 13:41:28.684  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsPowerSystemSuspend:393 is_power_system_suspend=0
+11-21 13:41:28.684  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsUserBackground:402 user_background=0
+11-21 13:41:28.684  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsNetworkingEnabled:418 networking enable=1, type=2
+11-21 13:41:28.684  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsInSleepMode:115 is_in_sleep_mode=0
+11-21 13:41:28.685  8949  9163 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:28.685  8949  9163 I lyra-adv: AdvertisingPlatformBle::UpdateAdvertising:210 handle=0, params={medium_type=ble, data_type=normal, frequency=low, tx_power=high, wait_for_env_satisfied=false, is_static=false, extent_flags=0}
+11-21 13:41:28.685  8949  9163 I lyra-adv: AdvertisingPlatformBleWrap::UpdateAdvertising:417 
+11-21 13:41:28.685  8949  9163 I lyra-ble-governor: BleGovernorImpl::UpdateAdvertising:481 
+11-21 13:41:28.685  8949  9210 I lyra-ble-advertising: BleAdvertising::UpdateAdvertising:349 legacy 0 freq 1 handle 0 callback 0xb400007224df51f0
+11-21 13:41:28.685  8949  9210 I lyra-ble-advertising: BleAdvertising::UpdateAdvertising:388 is_cur_trigger_adv_ 0, is_freq_reduction_scene_ 0
+11-21 13:41:28.685  8949  9210 I syswrapper-ble-BleSysWrapper: BleSysWrapper::UpdateAdvertising:238 adv service uuid *fcc0*34fb callback 0xb4000072a4e27d58
+11-21 13:41:28.685  8949  9210 I syswrapper-ble-jni: syswrapper::JNIBleUpdateAdvertising:372 adv id 0
+11-21 13:41:28.686  8949  9210 I lyra-BleAdvertiser: UpdateAdvertising:isLegacy = false, manufactureId = 0x0000, manufacturerData = , serviceUUid = *fcc0*34fb, serviceData = 0301019dbbfcb2cccd09db2f80b70303000319a30901de83c0a81f7c97da2d5245444d4920547572626f2032b1020101, interval=1000ms, advId = 0
+11-21 13:41:28.688  8949  9210 I lyra-BleAdvertiser: adv max 1650
+11-21 13:41:28.693  4741  5540 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:167 Enable: in shim layer
+11-21 13:41:28.694  1320  1320 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK ON
+11-21 13:41:28.695  1320  1320 D vendor.qti.bluetooth@1.0-wake_lock: Acquire wakelock is acquired 
+11-21 13:41:28.695  1320  1320 I vendor.qti.bluetooth@1.0-ibs_handler: DeviceWakeUp: Writing IBS_WAKE_IND
+11-21 13:41:28.701  1320  5482 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_WAKE_ACK: 0xFC
+11-21 13:41:28.701  1320  5482 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Signal wack_cond_
+11-21 13:41:28.701  1320  1320 D vendor.qti.bluetooth@1.0-ibs_handler: DeviceWakeUp: Unblocked from waiting for FC, pthread_cond_timedwait ret = 0
+11-21 13:41:28.702  1320  5482 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_WAKE_IND: 0xFD
+11-21 13:41:28.702  1320  5482 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Writing IBS_WAKE_ACK
+11-21 13:41:28.706  4741  5540 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:139 SetParameters: in shim layer
+11-21 13:41:28.706  4741  5540 W bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:462 parse_parameter: config tx power set to : 1
+11-21 13:41:28.708  4741  5540 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:148 SetData: in shim layer
+11-21 13:41:28.708  4741  5185 I bluetooth: system/gd/hci/le_advertising_manager_impl.cc:1680 set_enc_data: Advertising Data
+11-21 13:41:28.708  4741  5185 I bluetooth: Data: C0FC0301019DBBFCB2CCCD09DB2F80B70303000319A30901DE83C0A81F7C97DA2D5245444D4920547572626F2032B1020101 Data Type:  Size: 50
+11-21 13:41:28.710  4741  5540 I bt_shim_advertiser: system/main/shim/le_advertising_manager.cc:167 Enable: in shim layer
+11-21 13:41:28.711 20648 20648 I libc    : crash_dump pid: 20670
+11-21 13:41:28.711  8949  9662 I syswrapper-ble-jni: syswrapper::OnAdvStartedCb:723 OnAdvStartedCb
+11-21 13:41:28.711  8949  9662 I syswrapper-ble-BleSysWrapper: BleSysWrapper::OnAdvStarted:423 handle 0 addr [] err 0
+11-21 13:41:28.711  8949  9662 I lyra-ble-advertising: BleAdvCallback::OnBleAdvStarted:128 ownAddr [] txPower 1 result 0 for proxy 0xb400007204e4e570 adv 0xb400007224df51f0
+11-21 13:41:28.712  8949  9210 I lyra-ble-advertising: BleAdvertising::OnAdvStarted:534 cb_obj [handle: 0, stoping: 0, obj: 0xb4000072a4e27d58, adv_cb_: 0xb400007224df51f0, proxy_cb: 0xb400007204e4e570, timer_id_: 0, timed_out: 0] result 0
+11-21 13:41:28.712  8949  9210 I lyra-adv: AdvertisingPlatformBleWrap::OnAdvStarted:501 adv result address=, adv_handle=0, status=0
+11-21 13:41:28.712  8949  9163 I lyra-adv: AdvertisingManager::StopRetryTimer:1200 medium_type=ble, data_type=normal
+11-21 13:41:28.712  8949  9163 I lyra-adv: AdvertisingManager::OnRestartAdvertising:1127 medium_type=ble, data_type=normal, params={medium_type=ble, data_type=normal, frequency=low, tx_power=high, wait_for_env_satisfied=false, is_static=false, extent_flags=0}, code=0, msg=success
+11-21 13:41:28.745 20670 20670 W libc    : Access denied finding property "persist.vendor.track.malloc.enable"
+11-21 13:41:28.745 20670 20670 W libc    : Access denied finding property "persist.vendor.fd.monitor.enable"
+11-21 13:41:28.746 20670 20670 I crash_dump64: crash_dump start
+11-21 13:41:28.746 20670 20670 I crash_dump64: Fork in crash_dump. child pid: 20671
+11-21 13:41:28.751  1320  5482 I vendor.qti.bluetooth@1.0-ibs_handler: ProcessIbsCmd: Received IBS_SLEEP_IND: 0xFE
+11-21 13:41:28.814 20671 20671 I crash_dump64: fork_exit_write reset
+11-21 13:41:28.833 20671 20671 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdTombstoneProto
+11-21 13:41:28.834 20647 20647 I tombstoned: crash_accept_cb sockfd: 9
+11-21 13:41:28.835 20647 20647 I tombstoned: received crash request for pid 20648, type: kDebuggerdTombstoneProto
+11-21 13:41:28.835 20647 20647 F tombstoned: failed to create temporary tombstone in /data/tombstones: I/O error
+11-21 13:41:28.835 20647 20647 E tombstoned: received fatal signal 6
+11-21 13:41:28.838 20671 20671 E libc    : failed to read response to DumpRequest packet: No message of desired type
+11-21 13:41:28.838 20671 20671 I crash_dump64: g_tombstoned_connected is 0
+11-21 13:41:28.838 20671 20671 I crash_dump64: performing dump of process 20648 (target tid = 20648)
+11-21 13:41:28.839     1     1 I libc    : kill: send 9 to pid -20647
+11-21 13:41:28.840     1     1 I libc    : debug pid reuse, real pid -20647
+11-21 13:41:28.872 20671 20671 I crash_dump64: engrave_tomstone start
+11-21 13:41:28.976  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:29.021  2880  3176 I libc    : kill: send 9 to pid -20648
+11-21 13:41:29.021  2880  3176 I libc    : debug pid reuse, real pid -20648
+11-21 13:41:29.022  2880  3176 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10127/pid_20648
+11-21 13:41:29.022  1251  1251 I Zygote  : Process 20648 exited due to signal 7 (Bus error)
+11-21 13:41:29.026  2880  3721 I MiuiNetworkPolicy: removeUidState uid = 10127
+11-21 13:41:29.026  7585 17721 D MyLog   : -->log(1): [Tid:414] [KeepAliveManager] -->onProcessDied(), pid=20648, uid=10127
+11-21 13:41:29.026  7250  7391 V OsAgent : broadcastSystemEvent - 7
+11-21 13:41:29.026  2880  3140 I NetworkBoostStatusManager: onUidGone uid: 10127
+11-21 13:41:29.027  2880  3605 I system_server: API level 33: Using legacy direct service manager path
+11-21 13:41:29.027  2880  3605 I system_server: Attempting to get qspmhal via direct AIDL service manager
+11-21 13:41:29.029  2880  3140 I JNI_GREEZE: jni init static m_sock
+11-21 13:41:29.029  4741  5513 I BtScan.ScanManager: msg.what = MSG_IMPORTANCE_CHANGE, msg.arg1 = IMPORTANCE_CHANGE
+11-21 13:41:29.029  2880  3140 E JNI_GREEZE: send msg error
+11-21 13:41:29.029  2880  3815 D MiSensorServiceImpl: PowerKeeperSensor resume iUid:10127 but app has not in Controlled
+11-21 13:41:29.029  7053  9369 D ForegroundUtils: UID: 10127 deleted.
+11-21 13:41:29.029  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:passive packageName:com.android.camera
+11-21 13:41:29.029  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:network packageName:com.android.camera
+11-21 13:41:29.029  2880  3605 W libbinder.ServiceManagerCppClient: Failed to registerForNotifications in waitForService for vendor.qti.qspmhal.IQspmhal/default: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+11-21 13:41:29.029  2880  3605 E system_server: qspmhal AIDL service doesn't exist in service manager
+11-21 13:41:29.030  2880  3605 I system_server: AIDL unavailable, trying HIDL fallback for API level 33
+11-21 13:41:29.030  2880  3605 I system_server: Attempting to get qspmhal via HIDL
+11-21 13:41:29.030  2880  3605 I system_server: Successfully obtained qspmhal via HIDL
+11-21 13:41:29.030  2880  3605 I system_server: set_info (HIDL): pid=20648 pkg=com.android.camera ver=6700007000
+11-21 13:41:29.225 13043 13121 D hyper_gallery_app: <rt-app-7-app_gallery::data_sync::utils::temperature_monitor:207>: current temp: 28140
+11-21 13:41:29.478  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:29.596  7530  8220 I AudioEffect: getParameter: param: 5, param2: -1
+11-21 13:41:29.597  1614  3864 V EffectHandle: command(), cmdCode: 8, mHasControl: 1, mEffect: 0xb4000072b4457b10
+11-21 13:41:29.597  1614  3864 V EffectModule: command, DAP_offload cmdCode: 8, mEffectInterface: 0xb40000726445ee90
+11-21 13:41:29.598  1311  5668 D DlbDlbEffect: effectCommand(handle=0xb400007b2a8309d0, cmdCode=8, cmdSize=16, pCmdData=0xb400007b2a832c10, replySize=28, pReplyData=0xb400007bea868c40)
+11-21 13:41:29.600  7530  8220 W QcomEffectPresenter: isSpatialAudioActive Unsupported Device
+11-21 13:41:29.610  7530  8220 I android_os_HwBinder: HwBinder: Starting thread pool for getting: vendor.xiaomi.hw.touchfeature@1.0::ITouchFeature/default
+11-21 13:41:29.613  7530  8220 I AudioEffect: getParameter: param: 5, param2: -1
+11-21 13:41:29.613  1614  3864 V EffectHandle: command(), cmdCode: 8, mHasControl: 1, mEffect: 0xb4000072b4457b10
+11-21 13:41:29.613  1614  3864 V EffectModule: command, DAP_offload cmdCode: 8, mEffectInterface: 0xb40000726445ee90
+11-21 13:41:29.613  1311  5668 D DlbDlbEffect: effectCommand(handle=0xb400007b2a8309d0, cmdCode=8, cmdSize=16, pCmdData=0xb400007b2a832c10, replySize=28, pReplyData=0xb400007bea867440)
+11-21 13:41:29.613  7530  8220 W QcomEffectPresenter: isSpatialAudioActive Unsupported Device
+11-21 13:41:29.692  7530  8220 I libc    : kill: send 15 to pid 20675
+11-21 13:41:29.692  7530  8220 I libc    : debug pid reuse, real pid 20675
+11-21 13:41:29.694  7530  8220 E ScenarioCollectorUtils: getNodeState: /sys/devices/platform/soc/3d00000.qcom,kgsl-3d0/kgsl/kgsl-3d0/gpuclkjava.io.FileNotFoundException: /sys/devices/platform/soc/3d00000.qcom,kgsl-3d0/kgsl/kgsl-3d0/gpuclk: open failed: EACCES (Permission denied)
+11-21 13:41:29.694  7530  8220 E ScenarioCollectorUtils: getNodeState: /sys/devices/platform/soc/3d00000.qcom,kgsl-3d0/kgsl/kgsl-3d0/max_gpuclkjava.io.FileNotFoundException: /sys/devices/platform/soc/3d00000.qcom,kgsl-3d0/kgsl/kgsl-3d0/max_gpuclk: open failed: EACCES (Permission denied)
+11-21 13:41:29.691  7530  7530 W ThermalCollecto: type=1400 audit(0.0:4212): avc:  denied  { read } for  name="gpuclk" dev="sysfs" ino=129165 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 13:41:29.691  7530  7530 W ThermalCollecto: type=1400 audit(0.0:4213): avc:  denied  { read } for  name="max_gpuclk" dev="sysfs" ino=129166 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 13:41:29.710  1320  5487 I vendor.qti.bluetooth@1.0-ibs_handler: DeviceSleep: TX Awake, Sending SLEEP_IND
+11-21 13:41:29.710  1320  5487 D vendor.qti.bluetooth@1.0-ibs_handler: SerialClockVote: vote for UART CLK OFF
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: Error inserting priority=3 package=com.miui.powerkeeper data=[B@5f68fd4 timestamp=1795239689714 appid=31000000124 event_name=genApps
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: android.database.sqlite.SQLiteDiskIOException: disk I/O error (code 778 SQLITE_IOERR_WRITE)
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: 	at android.database.sqlite.SQLiteConnection.nativeExecuteForLastInsertedRowId(Native Method)
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: 	at android.database.sqlite.SQLiteConnection.executeForLastInsertedRowId(SQLiteConnection.java:1002)
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: 	at android.database.sqlite.SQLiteSession.executeForLastInsertedRowId(SQLiteSession.java:825)
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: 	at android.database.sqlite.SQLiteStatement.executeInsert(SQLiteStatement.java:89)
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: 	at android.database.sqlite.SQLiteDatabase.insertWithOnConflict(SQLiteDatabase.java:2038)
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: 	at android.database.sqlite.SQLiteDatabase.insert(SQLiteDatabase.java:1906)
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: 	at com.xiaomi.onetrack.c.e.b(dex-id-26ec1e27c99af0fbd2a3dcf6c450406b2082593b:217)
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: 	at com.xiaomi.onetrack.c.e.a(dex-id-26ec1e27c99af0fbd2a3dcf6c450406b2082593b:424)
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: 	at com.xiaomi.onetrack.f.e.run(dex-id-26ec1e27c99af0fbd2a3dcf6c450406b2082593b:17)
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: 	at android.os.Handler.handleCallback(Handler.java:1129)
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: 	at android.os.Handler.dispatchMessageImpl(Handler.java:139)
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: 	at android.os.Handler.dispatchMessage(Handler.java:129)
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: 	at android.os.Looper.loopOnce(Looper.java:315)
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: 	at android.os.Looper.loop(Looper.java:419)
+11-21 13:41:29.717  7530 11778 E SQLiteDatabase: 	at android.os.HandlerThread.run(HandlerThread.java:139)
+11-21 13:41:29.862  1320  5189 D vendor.qti.bluetooth@1.0-wake_lock: Release wakelock is released 
+11-21 13:41:29.981  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:30.054     1     1 I libc    : kill: send 9 to pid -20681
+11-21 13:41:30.054     1     1 I libc    : debug pid reuse, real pid -20681
+11-21 13:41:30.055 20682 20682 I minetd-main: main
+11-21 13:41:30.055 20682 20682 E minetd-ntlk: Failed to resolve netlink family.
+11-21 13:41:30.055 20682 20682 E minetd-main: minetd_nl_init err
+11-21 13:41:30.057     1     1 I libc    : kill: send 9 to pid -20682
+11-21 13:41:30.057     1     1 I libc    : debug pid reuse, real pid -20682
+11-21 13:41:30.102 20685 20685 I flags_health_check: ServerConfigurableFlagsReset reset_mode value: 1
+11-21 13:41:30.102 20685 20685 I flags_health_check: ServerConfigurableFlagsReset updatable crashing detected, resetting flags.
+11-21 13:41:30.118     1     1 I libc    : kill: send 9 to pid -20685
+11-21 13:41:30.118     1     1 I libc    : debug pid reuse, real pid -20685
+11-21 13:41:30.483  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:30.512  2880  3157 I SensorService: 	>>> actuating h/w activate handle=0x10f enabled=0
+11-21 13:41:30.513  1349  1349 I sensors-hal: activate:178, android.sensor.device_orientation/271 en=0
+11-21 13:41:30.515  1349  1349 I sensors-hal: activate:189, android.sensor.device_orientation/271 en=0 completed
+11-21 13:41:30.914  2880  3721 I MiuiNetworkPolicy: bandwidth: 0 KB/s, Max bandwidth: 200 KB/s
+11-21 13:41:30.985  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:31.039  2880  3830 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@968eff43 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-21 13:41:31.046  1251  1251 W Zygote  : Resorting to Java fork code; multipleOK = false
+11-21 13:41:31.077  1251  1251 D Zygote  : Forked child process 20686
+11-21 13:41:31.081  2880  3605 I system_server: API level 33: Using legacy direct service manager path
+11-21 13:41:31.081  2880  3605 I system_server: Attempting to get qspmhal via direct AIDL service manager
+11-21 13:41:31.081  7585 17721 D MyLog   : -->log(0): [Tid:414] onProcessStarted:pid = 20686, processUid=10127, packageUid=10127, packageName=com.android.camera, processName=com.android.camera
+11-21 13:41:31.083  2880  3605 W libbinder.ServiceManagerCppClient: Failed to registerForNotifications in waitForService for vendor.qti.qspmhal.IQspmhal/default: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+11-21 13:41:31.083  2880  3605 E system_server: qspmhal AIDL service doesn't exist in service manager
+11-21 13:41:31.083  2880  3605 I system_server: AIDL unavailable, trying HIDL fallback for API level 33
+11-21 13:41:31.083  2880  3605 I system_server: Attempting to get qspmhal via HIDL
+11-21 13:41:31.083  2880  3605 I system_server: Successfully obtained qspmhal via HIDL
+11-21 13:41:31.083  2880  3605 I system_server: set_info (HIDL): pid=20686 pkg=com.android.camera ver=6700007001
+11-21 13:41:31.091 20686 20686 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10127/pid_20686
+11-21 13:41:31.092 20686 20686 E Zygote  : process_name_ptr:20686 com.android.camera
+11-21 13:41:31.092 20686 20686 E Zygote  : SetMemoryProtected process_name_ptr:20686 com.android.camera
+11-21 13:41:31.101 20686 20686 I Zygote  : Process 20686 created for com.android.camera
+11-21 13:41:31.102 20686 20686 I .android.camera: Using generational CollectorTypeCC GC.
+11-21 13:41:31.109 20686 20686 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-21 13:41:31.118  7250  7391 V OsAgent : broadcastSystemEvent - 7
+11-21 13:41:31.120  2880  3721 I MiuiNetworkPolicy: updateUidState uid = 10127, uidState = 19
+11-21 13:41:31.121  2880  3815 I JNI_GREEZE: jni init static m_sock
+11-21 13:41:31.122  4741  5513 I BtScan.ScanManager: msg.what = MSG_IMPORTANCE_CHANGE, msg.arg1 = IMPORTANCE_CHANGE
+11-21 13:41:31.122  2880  3815 E JNI_GREEZE: send msg error
+11-21 13:41:31.122  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:passive packageName:com.android.camera
+11-21 13:41:31.122  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:network packageName:com.android.camera
+11-21 13:41:31.122 20686 20686 I HardwareRenderer: Process RenderPipelineType: 2
+11-21 13:41:31.123  7053  9369 D ForegroundUtils: Foreground UID status:
+11-21 13:41:31.123  7053  9369 D ForegroundUtils: UID: 10122 is in foreground: true
+11-21 13:41:31.123 20686 20686 I RENDER_TURBO: onActivityThreadCreate not in white list, pkg=com.android.camera, renderType=2
+11-21 13:41:31.123  7053  9369 D ForegroundUtils: UID: 10128 is in foreground: false
+11-21 13:41:31.123  7053  9369 D ForegroundUtils: UID: 10255 is in foreground: false
+11-21 13:41:31.123  7053  9369 D ForegroundUtils: UID: 10318 is in foreground: true
+11-21 13:41:31.128 20686 20686 D ActivityThread: setEmbeddedParam packageName=com.android.camera processName=com.android.camera isEmbedded=false isIsolated=false
+11-21 13:41:31.130 20686 20686 D nativeloader: Configuring clns-10 for other apk /system_ext/framework/miui-cameraopt.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/product/priv-app/MiuiCamera/lib/arm64:/product/priv-app/MiuiCamera/MiuiCamera.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.android.camera
+11-21 13:41:31.130 20686 20686 D nativeloader: Extending system_exposed_libraries: libbinauralrenderer_wrapper.qti.so:libhoaeffects.qti.so:libmisys_jni.xiaomi.so:libpag.hyperos.so:libffavc.hyperos.so:libxiaomi_modemdumpsdx55_jni.modem.so:libxiaomi_modemdump_jni.modem.so:libmodemsmartengine_jni.modem.so:libupdateprof.qti.so:libthermalclient.qti.so:libdiag_system.qti.so:libqesdk_ndk_platform.qti.so:liblistenjni.qti.so:libautoui_image.xiaomi.so
+11-21 13:41:31.130 20686 20686 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+11-21 13:41:31.130 20686 20686 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+11-21 13:41:31.252 20686 20686 I libc    : handling signal: 7
+11-21 13:41:31.253 20686 20686 I libc    : debuggerd_dispatch_pseudothread start. crashing tid: 20686
+11-21 13:41:31.282 20686 20686 I libc    : crash_dump pid: 20708
+11-21 13:41:31.308 20708 20708 W libc    : Access denied finding property "persist.vendor.track.malloc.enable"
+11-21 13:41:31.308 20708 20708 W libc    : Access denied finding property "persist.vendor.fd.monitor.enable"
+11-21 13:41:31.309 20708 20708 I crash_dump64: crash_dump start
+11-21 13:41:31.309 20708 20708 I crash_dump64: Fork in crash_dump. child pid: 20709
+11-21 13:41:31.375 20709 20709 I crash_dump64: fork_exit_write reset
+11-21 13:41:31.392 20709 20709 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdTombstoneProto
+11-21 13:41:31.392 20709 20709 E libc    : failed to connect to tombstoned: No such file or directory
+11-21 13:41:31.392 20709 20709 I crash_dump64: g_tombstoned_connected is 0
+11-21 13:41:31.392 20709 20709 I crash_dump64: performing dump of process 20686 (target tid = 20686)
+11-21 13:41:31.424 20709 20709 I crash_dump64: engrave_tomstone start
+11-21 13:41:31.486  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:31.529  2880  3140 D KeyguardServiceDelegate: receive notification: onDreamingStopped
+11-21 13:41:31.530  1636  6097 E libbinder.Parcel: Reading a NULL string not supported here.
+11-21 13:41:31.530  1636  6097 D MI-SF   : updateScene: module = 274 (ready_to_sleep), value = 0, pkg = Unknown, Vrr = 1, mSetTpIdleFlag = 0
+11-21 13:41:31.567  2880  3738 D SceneListener: unregisterOrientationListener
+11-21 13:41:31.585  1251  1251 I Zygote  : Process 20686 exited due to signal 7 (Bus error)
+11-21 13:41:31.586  2880  3176 I libc    : kill: send 9 to pid -20686
+11-21 13:41:31.586  2880  3176 I libc    : debug pid reuse, real pid -20686
+11-21 13:41:31.586  2880  3176 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10127/pid_20686
+11-21 13:41:31.589  7585 17721 D MyLog   : -->log(1): [Tid:414] [KeepAliveManager] -->onProcessDied(), pid=20686, uid=10127
+11-21 13:41:31.589  2880  3140 I NetworkBoostStatusManager: onUidGone uid: 10127
+11-21 13:41:31.589  2880  3721 I MiuiNetworkPolicy: removeUidState uid = 10127
+11-21 13:41:31.590  2880  3605 I system_server: API level 33: Using legacy direct service manager path
+11-21 13:41:31.590  2880  3605 I system_server: Attempting to get qspmhal via direct AIDL service manager
+11-21 13:41:31.590  2880  3140 I JNI_GREEZE: jni init static m_sock
+11-21 13:41:31.590  2880  3140 E JNI_GREEZE: send msg error
+11-21 13:41:31.592  2880  3815 D MiSensorServiceImpl: PowerKeeperSensor resume iUid:10127 but app has not in Controlled
+11-21 13:41:31.593  4741  5513 I BtScan.ScanManager: msg.what = MSG_IMPORTANCE_CHANGE, msg.arg1 = IMPORTANCE_CHANGE
+11-21 13:41:31.593  7250  7391 V OsAgent : broadcastSystemEvent - 7
+11-21 13:41:31.593  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:passive packageName:com.android.camera
+11-21 13:41:31.593  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:network packageName:com.android.camera
+11-21 13:41:31.593  2880  3605 W libbinder.ServiceManagerCppClient: Failed to registerForNotifications in waitForService for vendor.qti.qspmhal.IQspmhal/default: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+11-21 13:41:31.593  2880  3605 E system_server: qspmhal AIDL service doesn't exist in service manager
+11-21 13:41:31.593  2880  3605 I system_server: AIDL unavailable, trying HIDL fallback for API level 33
+11-21 13:41:31.593  2880  3605 I system_server: Attempting to get qspmhal via HIDL
+11-21 13:41:31.593  2880  3605 I system_server: Successfully obtained qspmhal via HIDL
+11-21 13:41:31.593  2880  3605 I system_server: set_info (HIDL): pid=20686 pkg=com.android.camera ver=6700007000
+11-21 13:41:31.594  7053  9369 D ForegroundUtils: UID: 10127 deleted.
+11-21 13:41:31.615  8949  9214 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=35887 rtt=53 srtt=41 rto=253 cwnd=606 incr=835192 srh=600 nsend=147 nresend=1 nfastresend=0 nsent=147 maxxmit=2
+11-21 13:41:31.616  8949  9214 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=35887 rrtt=53 srtt=41 rto=253 cwnd=606 incr=835192 srh=600 receive=104 re_receive=1
+11-21 13:41:31.617  8949  9214 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=35887 [QOS] reason=2, srtt=41, min/avg/max=9/9/10, windows=0/0, block_tm=0, throughput=19852928
+11-21 13:41:31.622  8949  9214 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=13264 rtt=3 srtt=11 rto=190 cwnd=164 incr=181632 srh=800 nsend=132 nresend=0 nfastresend=0 nsent=132 maxxmit=1
+11-21 13:41:31.622  8949  9214 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=13264 rrtt=3 srtt=11 rto=190 cwnd=164 incr=181632 srh=800 receive=90 re_receive=0
+11-21 13:41:31.622  8949  9214 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=13264 [QOS] reason=2, srtt=11, min/avg/max=9/9/10, windows=0/0, block_tm=0, throughput=18804416
+11-21 13:41:31.624  8949  9214 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=25521 rtt=3 srtt=7 rto=190 cwnd=138 incr=145856 srh=800 nsend=106 nresend=0 nfastresend=0 nsent=106 maxxmit=1
+11-21 13:41:31.624  8949  9214 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=25521 rrtt=3 srtt=7 rto=190 cwnd=138 incr=145856 srh=800 receive=92 re_receive=0
+11-21 13:41:31.624  8949  9214 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=65331 rtt=24 srtt=32 rto=190 cwnd=263 incr=362686 srh=261 nsend=288 nresend=11 nfastresend=0 nsent=288 maxxmit=2
+11-21 13:41:31.624  8949  9214 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=65331 rrtt=24 srtt=32 rto=190 cwnd=263 incr=362686 srh=261 receive=312 re_receive=7
+11-21 13:41:31.624  8949  9214 I lyra-mpt: MiplayTransportSession::CreateKcpSession:198 session=65331 [QOS] reason=2, srtt=32, min/avg/max=11/11/11, windows=0/0, block_tm=0, throughput=10965344
+11-21 13:41:31.629  2880  4249 I NetworkBoostStatusManager: handle: 108
+11-21 13:41:31.631  2880  4249 I SensorService: 	>>> actuating h/w activate handle=0x53e enabled=0
+11-21 13:41:31.631  1349  1349 I sensors-hal: activate:178, xiaomi.sensor.elevator/1342 en=0
+11-21 13:41:31.632  1349  1349 I sensors-hal: activate:189, xiaomi.sensor.elevator/1342 en=0 completed
+11-21 13:41:31.633  2880  4249 I SensorService: 	>>> actuating h/w activate handle=0x6a5 enabled=0
+11-21 13:41:31.633  1349  1349 I sensors-hal: activate:178, xiaomi.sensor.har/1701 en=0
+11-21 13:41:31.634  1349  1349 I sensors-hal: activate:189, xiaomi.sensor.har/1701 en=0 completed
+11-21 13:41:31.634  2880  4249 I NetworkBoostStatusManager: unregisterSensorListener
+11-21 13:41:31.635  2880  5466 I NetworkAccelerateSwitchService: onMovementSensorChanged State:false
+11-21 13:41:31.989  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:32.490  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:32.587 20713 20713 I tombstoned: tombstoned successfully initialized
+11-21 13:41:32.992  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:33.495  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:33.595  2880  3830 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@968eff43 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-21 13:41:33.601  1251  1251 W Zygote  : Resorting to Java fork code; multipleOK = false
+11-21 13:41:33.635  1251  1251 D Zygote  : Forked child process 20714
+11-21 13:41:33.639  2880  3605 I system_server: API level 33: Using legacy direct service manager path
+11-21 13:41:33.639  2880  3605 I system_server: Attempting to get qspmhal via direct AIDL service manager
+11-21 13:41:33.640  7585 17721 D MyLog   : -->log(0): [Tid:414] onProcessStarted:pid = 20714, processUid=10127, packageUid=10127, packageName=com.android.camera, processName=com.android.camera
+11-21 13:41:33.642  2880  3605 W libbinder.ServiceManagerCppClient: Failed to registerForNotifications in waitForService for vendor.qti.qspmhal.IQspmhal/default: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+11-21 13:41:33.642  2880  3605 E system_server: qspmhal AIDL service doesn't exist in service manager
+11-21 13:41:33.642  2880  3605 I system_server: AIDL unavailable, trying HIDL fallback for API level 33
+11-21 13:41:33.642  2880  3605 I system_server: Attempting to get qspmhal via HIDL
+11-21 13:41:33.642  2880  3605 I system_server: Successfully obtained qspmhal via HIDL
+11-21 13:41:33.642  2880  3605 I system_server: set_info (HIDL): pid=20714 pkg=com.android.camera ver=6700007001
+11-21 13:41:33.648 20714 20714 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10127/pid_20714
+11-21 13:41:33.649 20714 20714 E Zygote  : process_name_ptr:20714 com.android.camera
+11-21 13:41:33.650 20714 20714 E Zygote  : SetMemoryProtected process_name_ptr:20714 com.android.camera
+11-21 13:41:33.660 20714 20714 I Zygote  : Process 20714 created for com.android.camera
+11-21 13:41:33.661 20714 20714 I .android.camera: Using generational CollectorTypeCC GC.
+11-21 13:41:33.671 20714 20714 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-21 13:41:33.691  7250  7391 V OsAgent : broadcastSystemEvent - 7
+11-21 13:41:33.691  2880  3721 I MiuiNetworkPolicy: updateUidState uid = 10127, uidState = 19
+11-21 13:41:33.693  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:passive packageName:com.android.camera
+11-21 13:41:33.693  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:network packageName:com.android.camera
+11-21 13:41:33.693  2880  3815 I JNI_GREEZE: jni init static m_sock
+11-21 13:41:33.694  4741  5513 I BtScan.ScanManager: msg.what = MSG_IMPORTANCE_CHANGE, msg.arg1 = IMPORTANCE_CHANGE
+11-21 13:41:33.694  7053  9369 D ForegroundUtils: Foreground UID status:
+11-21 13:41:33.694  7053  9369 D ForegroundUtils: UID: 10122 is in foreground: true
+11-21 13:41:33.694  7053  9369 D ForegroundUtils: UID: 10128 is in foreground: false
+11-21 13:41:33.694  7053  9369 D ForegroundUtils: UID: 10255 is in foreground: false
+11-21 13:41:33.694  7053  9369 D ForegroundUtils: UID: 10318 is in foreground: true
+11-21 13:41:33.695 20714 20714 I HardwareRenderer: Process RenderPipelineType: 2
+11-21 13:41:33.695  2880  3815 E JNI_GREEZE: send msg error
+11-21 13:41:33.695 20714 20714 I RENDER_TURBO: onActivityThreadCreate not in white list, pkg=com.android.camera, renderType=2
+11-21 13:41:33.701 20714 20714 D ActivityThread: setEmbeddedParam packageName=com.android.camera processName=com.android.camera isEmbedded=false isIsolated=false
+11-21 13:41:33.704 20714 20714 D nativeloader: Configuring clns-10 for other apk /system_ext/framework/miui-cameraopt.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/product/priv-app/MiuiCamera/lib/arm64:/product/priv-app/MiuiCamera/MiuiCamera.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.android.camera
+11-21 13:41:33.704 20714 20714 D nativeloader: Extending system_exposed_libraries: libbinauralrenderer_wrapper.qti.so:libhoaeffects.qti.so:libmisys_jni.xiaomi.so:libpag.hyperos.so:libffavc.hyperos.so:libxiaomi_modemdumpsdx55_jni.modem.so:libxiaomi_modemdump_jni.modem.so:libmodemsmartengine_jni.modem.so:libupdateprof.qti.so:libthermalclient.qti.so:libdiag_system.qti.so:libqesdk_ndk_platform.qti.so:liblistenjni.qti.so:libautoui_image.xiaomi.so
+11-21 13:41:33.705 20714 20714 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+11-21 13:41:33.705 20714 20714 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+11-21 13:41:33.829 20714 20714 I libc    : handling signal: 7
+11-21 13:41:33.831 20714 20714 I libc    : debuggerd_dispatch_pseudothread start. crashing tid: 20714
+11-21 13:41:33.852 20714 20714 I libc    : crash_dump pid: 20736
+11-21 13:41:33.878 20736 20736 W libc    : Access denied finding property "persist.vendor.track.malloc.enable"
+11-21 13:41:33.878 20736 20736 W libc    : Access denied finding property "persist.vendor.fd.monitor.enable"
+11-21 13:41:33.879 20736 20736 I crash_dump64: crash_dump start
+11-21 13:41:33.880 20736 20736 I crash_dump64: Fork in crash_dump. child pid: 20737
+11-21 13:41:33.915  2880  3721 I MiuiNetworkPolicy: bandwidth: 0 KB/s, Max bandwidth: 200 KB/s
+11-21 13:41:33.939 20737 20737 I crash_dump64: fork_exit_write reset
+11-21 13:41:33.956 20737 20737 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdTombstoneProto
+11-21 13:41:33.957 20713 20713 I tombstoned: crash_accept_cb sockfd: 9
+11-21 13:41:33.958 20713 20713 I tombstoned: received crash request for pid 20714, type: kDebuggerdTombstoneProto
+11-21 13:41:33.958 20713 20713 F tombstoned: failed to create temporary tombstone in /data/tombstones: I/O error
+11-21 13:41:33.958 20713 20713 E tombstoned: received fatal signal 6
+11-21 13:41:33.960 20737 20737 E libc    : failed to read response to DumpRequest packet: No message of desired type
+11-21 13:41:33.960 20737 20737 I crash_dump64: g_tombstoned_connected is 0
+11-21 13:41:33.960 20737 20737 I crash_dump64: performing dump of process 20714 (target tid = 20714)
+11-21 13:41:33.961     1     1 I libc    : kill: send 9 to pid -20713
+11-21 13:41:33.961     1     1 I libc    : debug pid reuse, real pid -20713
+11-21 13:41:33.993 20737 20737 I crash_dump64: engrave_tomstone start
+11-21 13:41:33.995  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:34.157  1251  1251 I Zygote  : Process 20714 exited due to signal 7 (Bus error)
+11-21 13:41:34.158  2880  3176 I libc    : kill: send 9 to pid -20714
+11-21 13:41:34.158  2880  3176 I libc    : debug pid reuse, real pid -20714
+11-21 13:41:34.158  2880  3176 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10127/pid_20714
+11-21 13:41:34.162  7585 17721 D MyLog   : -->log(1): [Tid:414] [KeepAliveManager] -->onProcessDied(), pid=20714, uid=10127
+11-21 13:41:34.163  2880  3140 I NetworkBoostStatusManager: onUidGone uid: 10127
+11-21 13:41:34.163  2880  3721 I MiuiNetworkPolicy: removeUidState uid = 10127
+11-21 13:41:34.164  2880  3140 I JNI_GREEZE: jni init static m_sock
+11-21 13:41:34.164  2880  3140 E JNI_GREEZE: send msg error
+11-21 13:41:34.165  2880  3815 D MiSensorServiceImpl: PowerKeeperSensor resume iUid:10127 but app has not in Controlled
+11-21 13:41:34.165  7053  9369 D ForegroundUtils: UID: 10127 deleted.
+11-21 13:41:34.165  4741  5513 I BtScan.ScanManager: msg.what = MSG_IMPORTANCE_CHANGE, msg.arg1 = IMPORTANCE_CHANGE
+11-21 13:41:34.166  2880  3605 I system_server: API level 33: Using legacy direct service manager path
+11-21 13:41:34.166  2880  3605 I system_server: Attempting to get qspmhal via direct AIDL service manager
+11-21 13:41:34.166  7250  7391 V OsAgent : broadcastSystemEvent - 7
+11-21 13:41:34.167  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:passive packageName:com.android.camera
+11-21 13:41:34.167  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:network packageName:com.android.camera
+11-21 13:41:34.168  2880  3605 W libbinder.ServiceManagerCppClient: Failed to registerForNotifications in waitForService for vendor.qti.qspmhal.IQspmhal/default: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+11-21 13:41:34.168  2880  3605 E system_server: qspmhal AIDL service doesn't exist in service manager
+11-21 13:41:34.168  2880  3605 I system_server: AIDL unavailable, trying HIDL fallback for API level 33
+11-21 13:41:34.168  2880  3605 I system_server: Attempting to get qspmhal via HIDL
+11-21 13:41:34.168  2880  3605 I system_server: Successfully obtained qspmhal via HIDL
+11-21 13:41:34.168  2880  3605 I system_server: set_info (HIDL): pid=20714 pkg=com.android.camera ver=6700007000
+11-21 13:41:34.497  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:34.999  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:35.067     1     1 I libc    : kill: send 9 to pid -20741
+11-21 13:41:35.068     1     1 I libc    : debug pid reuse, real pid -20741
+11-21 13:41:35.071 20742 20742 I minetd-main: main
+11-21 13:41:35.072 20742 20742 E minetd-ntlk: Failed to resolve netlink family.
+11-21 13:41:35.072 20742 20742 E minetd-main: minetd_nl_init err
+11-21 13:41:35.074     1     1 I libc    : kill: send 9 to pid -20742
+11-21 13:41:35.074     1     1 I libc    : debug pid reuse, real pid -20742
+11-21 13:41:35.107 20745 20745 I flags_health_check: ServerConfigurableFlagsReset reset_mode value: 1
+11-21 13:41:35.107 20745 20745 I flags_health_check: ServerConfigurableFlagsReset updatable crashing detected, resetting flags.
+11-21 13:41:35.123     1     1 I libc    : kill: send 9 to pid -20745
+11-21 13:41:35.123     1     1 I libc    : debug pid reuse, real pid -20745
+11-21 13:41:35.502  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:35.684  8949  9260 I lyra-msg-act: ActuatorControl::ActuatorControlProcess:306 monitor queueMap :0
+11-21 13:41:36.004  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:36.167  2880  3830 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@968eff43 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+11-21 13:41:36.176  1251  1251 W Zygote  : Resorting to Java fork code; multipleOK = false
+11-21 13:41:36.212  1251  1251 D Zygote  : Forked child process 20746
+11-21 13:41:36.217  2880  3605 I system_server: API level 33: Using legacy direct service manager path
+11-21 13:41:36.217  2880  3605 I system_server: Attempting to get qspmhal via direct AIDL service manager
+11-21 13:41:36.217  7585 17721 D MyLog   : -->log(0): [Tid:414] onProcessStarted:pid = 20746, processUid=10127, packageUid=10127, packageName=com.android.camera, processName=com.android.camera
+11-21 13:41:36.219  2880  3605 W libbinder.ServiceManagerCppClient: Failed to registerForNotifications in waitForService for vendor.qti.qspmhal.IQspmhal/default: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+11-21 13:41:36.219  2880  3605 E system_server: qspmhal AIDL service doesn't exist in service manager
+11-21 13:41:36.219  2880  3605 I system_server: AIDL unavailable, trying HIDL fallback for API level 33
+11-21 13:41:36.219  2880  3605 I system_server: Attempting to get qspmhal via HIDL
+11-21 13:41:36.219  2880  3605 I system_server: Successfully obtained qspmhal via HIDL
+11-21 13:41:36.219  2880  3605 I system_server: set_info (HIDL): pid=20746 pkg=com.android.camera ver=6700007001
+11-21 13:41:36.226 20746 20746 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10127/pid_20746
+11-21 13:41:36.228 20746 20746 E Zygote  : process_name_ptr:20746 com.android.camera
+11-21 13:41:36.228 20746 20746 E Zygote  : SetMemoryProtected process_name_ptr:20746 com.android.camera
+11-21 13:41:36.244 20746 20746 I Zygote  : Process 20746 created for com.android.camera
+11-21 13:41:36.244 20746 20746 I .android.camera: Using generational CollectorTypeCC GC.
+11-21 13:41:36.254 20746 20746 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+11-21 13:41:36.279  2880  3721 I MiuiNetworkPolicy: updateUidState uid = 10127, uidState = 19
+11-21 13:41:36.280  2880  3815 I JNI_GREEZE: jni init static m_sock
+11-21 13:41:36.281  2880  3815 E JNI_GREEZE: send msg error
+11-21 13:41:36.282 20746 20746 I HardwareRenderer: Process RenderPipelineType: 2
+11-21 13:41:36.282  4741  5513 I BtScan.ScanManager: msg.what = MSG_IMPORTANCE_CHANGE, msg.arg1 = IMPORTANCE_CHANGE
+11-21 13:41:36.282 20746 20746 I RENDER_TURBO: onActivityThreadCreate not in white list, pkg=com.android.camera, renderType=2
+11-21 13:41:36.282  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:passive packageName:com.android.camera
+11-21 13:41:36.282  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:network packageName:com.android.camera
+11-21 13:41:36.282  7250  7391 V OsAgent : broadcastSystemEvent - 7
+11-21 13:41:36.283  7053  9369 D ForegroundUtils: Foreground UID status:
+11-21 13:41:36.283  7053  9369 D ForegroundUtils: UID: 10122 is in foreground: true
+11-21 13:41:36.283  7053  9369 D ForegroundUtils: UID: 10128 is in foreground: false
+11-21 13:41:36.283  7053  9369 D ForegroundUtils: UID: 10255 is in foreground: false
+11-21 13:41:36.283  7053  9369 D ForegroundUtils: UID: 10318 is in foreground: true
+11-21 13:41:36.287 20746 20746 D ActivityThread: setEmbeddedParam packageName=com.android.camera processName=com.android.camera isEmbedded=false isIsolated=false
+11-21 13:41:36.290 20746 20746 D nativeloader: Configuring clns-10 for other apk /system_ext/framework/miui-cameraopt.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/product/priv-app/MiuiCamera/lib/arm64:/product/priv-app/MiuiCamera/MiuiCamera.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.android.camera
+11-21 13:41:36.290 20746 20746 D nativeloader: Extending system_exposed_libraries: libbinauralrenderer_wrapper.qti.so:libhoaeffects.qti.so:libmisys_jni.xiaomi.so:libpag.hyperos.so:libffavc.hyperos.so:libxiaomi_modemdumpsdx55_jni.modem.so:libxiaomi_modemdump_jni.modem.so:libmodemsmartengine_jni.modem.so:libupdateprof.qti.so:libthermalclient.qti.so:libdiag_system.qti.so:libqesdk_ndk_platform.qti.so:liblistenjni.qti.so:libautoui_image.xiaomi.so
+11-21 13:41:36.290 20746 20746 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+11-21 13:41:36.290 20746 20746 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+11-21 13:41:36.301  8949  9212 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:36.301  8949  9212 W lyra-conn-phys: PhysConnHandler::StartKeepAliveTimer:635 send ignore, screen off and has beat in low freq time, phys_conn_id=B514C48E
+11-21 13:41:36.312  8949  9212 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:36.313  8949  9212 W lyra-conn-phys: PhysConnHandler::StartKeepAliveTimer:635 send ignore, screen off and has beat in low freq time, phys_conn_id=CEC8F773
+11-21 13:41:36.413 20746 20746 I libc    : handling signal: 7
+11-21 13:41:36.414 20746 20746 I libc    : debuggerd_dispatch_pseudothread start. crashing tid: 20746
+11-21 13:41:36.447 20746 20746 I libc    : crash_dump pid: 20768
+11-21 13:41:36.448  8949  9212 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:36.448  8949  9212 W lyra-conn-phys: PhysConnHandler::StartKeepAliveTimer:635 send ignore, screen off and has beat in low freq time, phys_conn_id=E59AF6AA
+11-21 13:41:36.460  8949  9212 I lyra-system: SystemEnvMonitorImpl::IsScreenOn:97 is_screen_on=0
+11-21 13:41:36.460  8949  9212 W lyra-conn-phys: PhysConnHandler::StartKeepAliveTimer:635 send ignore, screen off and has beat in low freq time, phys_conn_id=742DD34B
+11-21 13:41:36.472 20768 20768 W libc    : Access denied finding property "persist.vendor.track.malloc.enable"
+11-21 13:41:36.472 20768 20768 W libc    : Access denied finding property "persist.vendor.fd.monitor.enable"
+11-21 13:41:36.473 20768 20768 I crash_dump64: crash_dump start
+11-21 13:41:36.474 20768 20768 I crash_dump64: Fork in crash_dump. child pid: 20769
+11-21 13:41:36.505  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:36.534 20769 20769 I crash_dump64: fork_exit_write reset
+11-21 13:41:36.581 20769 20769 I crash_dump64: obtaining output fd from tombstoned, type: kDebuggerdTombstoneProto
+11-21 13:41:36.581 20769 20769 E libc    : failed to connect to tombstoned: No such file or directory
+11-21 13:41:36.581 20769 20769 I crash_dump64: g_tombstoned_connected is 0
+11-21 13:41:36.581 20769 20769 I crash_dump64: performing dump of process 20746 (target tid = 20746)
+11-21 13:41:36.614 20769 20769 I crash_dump64: engrave_tomstone start
+11-21 13:41:36.775  2880  3176 I libc    : kill: send 9 to pid -20746
+11-21 13:41:36.775  1251  1251 I Zygote  : Process 20746 exited due to signal 7 (Bus error)
+11-21 13:41:36.775  2880  3176 I libc    : debug pid reuse, real pid -20746
+11-21 13:41:36.775  2880  3176 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10127/pid_20746
+11-21 13:41:36.779  7585 17721 D MyLog   : -->log(1): [Tid:414] [KeepAliveManager] -->onProcessDied(), pid=20746, uid=10127
+11-21 13:41:36.779  2880  3140 I NetworkBoostStatusManager: onUidGone uid: 10127
+11-21 13:41:36.779  2880  3721 I MiuiNetworkPolicy: removeUidState uid = 10127
+11-21 13:41:36.780  2880  3605 I system_server: API level 33: Using legacy direct service manager path
+11-21 13:41:36.780  2880  3605 I system_server: Attempting to get qspmhal via direct AIDL service manager
+11-21 13:41:36.780  2880  3140 I JNI_GREEZE: jni init static m_sock
+11-21 13:41:36.780  2880  3140 E JNI_GREEZE: send msg error
+11-21 13:41:36.782  7250  7391 V OsAgent : broadcastSystemEvent - 7
+11-21 13:41:36.782  2880  3815 D MiSensorServiceImpl: PowerKeeperSensor resume iUid:10127 but app has not in Controlled
+11-21 13:41:36.782  7053  9369 D ForegroundUtils: UID: 10127 deleted.
+11-21 13:41:36.783  4741  5513 I BtScan.ScanManager: msg.what = MSG_IMPORTANCE_CHANGE, msg.arg1 = IMPORTANCE_CHANGE
+11-21 13:41:36.783  2880  3605 W libbinder.ServiceManagerCppClient: Failed to registerForNotifications in waitForService for vendor.qti.qspmhal.IQspmhal/default: Status(-1, EX_SECURITY): 'SELinux denied for service.'
+11-21 13:41:36.784  2880  3605 E system_server: qspmhal AIDL service doesn't exist in service manager
+11-21 13:41:36.784  2880  3605 I system_server: AIDL unavailable, trying HIDL fallback for API level 33
+11-21 13:41:36.784  2880  3605 I system_server: Attempting to get qspmhal via HIDL
+11-21 13:41:36.784  2880  3605 I system_server: Successfully obtained qspmhal via HIDL
+11-21 13:41:36.784  2880  3605 I system_server: set_info (HIDL): pid=20746 pkg=com.android.camera ver=6700007000
+11-21 13:41:36.784  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:passive packageName:com.android.camera
+11-21 13:41:36.784  2880  3140 D GnssSsruImpl: onLocationPermissionsChanged provider:network packageName:com.android.camera
+11-21 13:41:36.918  2880  3721 I MiuiNetworkPolicy: bandwidth: 0 KB/s, Max bandwidth: 200 KB/s
+11-21 13:41:37.007  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:37.350  7585  7585 W ServiceRecord: schedule launch service false in 10000 ms.
+11-21 13:41:37.362  7530 11299 D UnionPower.BpfDataTrackManager: initialize: context=com.miui.powerkeeper.PowerKeeperApplication@f6d33be
+11-21 13:41:37.363  7530 11299 W UnionPower.BpfDataTrackManager: registerBpfJni: callId=1 already registered
+11-21 13:41:37.365  2880  3148 I BpfService: [MiuiBpfService] [904] eventIds[0] = 50022
+11-21 13:41:37.402  2880  6565 I BpfService: handleProcessCpuTimeTopPct size:22594 socketfd:904 eventType:50022 lite
+11-21 13:41:37.402  7530 14347 D PowerKeeper-JNI: eventId = 50022 lastUpdate = 738321
+11-21 13:41:37.403  7530 14347 D UnionPower.BpfDataForwarding:   Process[0]: 2880|1000|system_server|8097
+11-21 13:41:37.403  7530 14347 D UnionPower.BpfDataForwarding:   Process[1]: 2134|0|adbd|2543
+11-21 13:41:37.403  7530 14347 D UnionPower.BpfDataForwarding:   Process[2]: 339|1036|logd|2145
+11-21 13:41:37.403  7530 14347 D UnionPower.BpfDataForwarding:   Process[3]: 1|0|init|1666
+11-21 13:41:37.403  7530 14347 D UnionPower.BpfDataForwarding:   Process[4]: 1251|0|zygote64|1382
+11-21 13:41:37.403  7530 14347 D UnionPower.BpfDataForwarding:   Process[5]: 2422|1000|vendor.xiaomi.sensor.citsensorservice@2.0-service|1140
+11-21 13:41:37.403  7530 14347 D UnionPower.BpfDataForwarding:   Process[6]: 8949|1000|com.xiaomi.mi_connect_service|1079
+11-21 13:41:37.403  7530 14347 D UnionPower.BpfDataForwarding:   Process[7]: 1349|1000|android.hardware.sensors@2.1-service.multihal|762
+11-21 13:41:37.403  7530 14347 D UnionPower.BpfDataForwarding:   Process[8]: 4741|1002|com.android.bluetooth|707
+11-21 13:41:37.403  7530 14347 D UnionPower.BpfDataForwarding:   Process[9]: 19041|0||662
+11-21 13:41:37.403  7530 14347 D UnionPower.BpfDataForwarding:   Process[10]: 11886|0|kworker/u16:12-events_unbound|596
+11-21 13:41:37.403  7530 14347 D UnionPower.BpfDataForwarding:   Process[11]: 18529|0|irq/210-dwc3|595
+11-21 13:41:37.403  7530 14347 D UnionPower.BpfDataForwarding:   Process[12]: 11|0|kworker/u16:1-memlat_wq|594
+11-21 13:41:37.403  7530 14347 D UnionPower.BpfDataForwarding:   Process[13]: 7530|1000|com.miui.powerkeeper|576
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[14]: 211|0|ueventd|552
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[15]: 1657|0|glink-IPCRTR|547
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[16]: 16|0|rcu_preempt|515
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[17]: 7585|10172|com.xiaomi.xmsf|315
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[18]: 19221|10127||246
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[19]: 9319|10127||205
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[20]: 19356|10127||167
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[21]: 20746|10127||165
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[22]: 19593|10127||162
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[23]: 19533|10127||161
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[24]: 19473|10127||160
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[25]: 20648|10127||159
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[26]: 19325|10127||158
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[27]: 19445|10127||156
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[28]: 20686|10127||153
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[29]: 20714|10127||151
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[30]: 19505|10127||144
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[31]: 13043|10266|com.miui.gallery|143
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[32]: 19230|10127||140
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[33]: 19646|10127||139
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[34]: 19383|10172||138
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[35]: 20077|10127||137
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[36]: 20137|10127||133
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[37]: 20380|10127||132
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[38]: 20599|10127||131
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[39]: 20500|10127||129
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[40]: 19620|10172||129
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[41]: 20440|10127||125
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[42]: 20252|10127||124
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[43]: 20317|10127||123
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[44]: 20170|10127||123
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[45]: 19824|10127||121
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[46]: 20468|10127||121
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[47]: 20108|10127||121
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[48]: 19932|10127||120
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[49]: 19852|10127||118
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[50]: 20198|10127||117
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[51]: 19793|10127||116
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[52]: 19406|10127||114
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[53]: 20541|10172||114
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[54]: 20407|10127||113
+11-21 13:41:37.404  7530 14347 D UnionPower.BpfDataForwarding:   Process[55]: 19903|10127||113
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[56]: 20049|10127||110
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[57]: 20346|10127||110
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[58]: 20284|10127||110
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[59]: 19989|10127||109
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[60]: 20225|10172||108
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[61]: 20017|10127||104
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[62]: 19756|10127||104
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[63]: 20769|10127||102
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[64]: 19528|10127||98
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[65]: 19347|10127||96
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[66]: 19724|10127||96
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[67]: 19953|10172||95
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[68]: 20564|10127||92
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[69]: 20099|10127||92
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[70]: 20040|10127||90
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[71]: 20340|10127||88
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[72]: 20130|10127||88
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[73]: 19816|10127||88
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[74]: 20622|10127||87
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[75]: 20491|10127||86
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[76]: 20193|10127||86
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[77]: 19496|10127||86
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[78]: 19847|10127||86
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[79]: 20279|10127||85
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[80]: 20161|10127||85
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[81]: 20221|10127||84
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[82]: 19875|10127||84
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[83]: 20402|10127||84
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[84]: 20369|10127||82
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[85]: 20430|10127||82
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[86]: 20012|10127||82
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[87]: 19616|10127||81
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[88]: 19746|10127||79
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[89]: 20307|10127||79
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[90]: 20072|10127||78
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[91]: 19926|10127||75
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[92]: 20671|10127||74
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[93]: 19468|10127||73
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[94]: 20737|10127||73
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[95]: 19556|10127||72
+11-21 13:41:37.405  7530 14347 D UnionPower.BpfDataForwarding:   Process[96]: 4999|10128|com.miui.home|72
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[97]: 19286|10127||71
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[98]: 19319|10127||71
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[99]: 20709|10127||71
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[100]: 19379|10127||69
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[101]: 20587|10127||69
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[102]: 19587|10127||69
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[103]: 19259|10127||66
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[104]: 20463|10127||64
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[105]: 19670|10127||62
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[106]: 20523|10127||62
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[107]: 19784|10127||62
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[108]: 19429|10127||61
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[109]: 19977|10127||54
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[110]: 19469|10127||51
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[111]: 19222|10127||46
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[112]: 6989|10174|com.miui.voiceassist:core|45
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[113]: 19220|10127||43
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[114]: 7250|10193|com.qualcomm.location|39
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[115]: 19497|10127||38
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[116]: 19617|10127||37
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[117]: 20670|10127||36
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[118]: 19529|10127||36
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[119]: 19348|10127||35
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[120]: 19288|10127||35
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[121]: 19672|10127||35
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[122]: 20129|10127||35
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[123]: 20039|10127||35
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[124]: 19783|10127||35
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[125]: 20339|10127||34
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[126]: 20770|10127||34
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[127]: 19874|10127||34
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[128]: 19671|10127||34
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[129]: 19815|10127||33
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[130]: 20522|10127||33
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[131]: 19470|10127||33
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[132]: 19321|10127||33
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[133]: 20277|10127||33
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[134]: 20711|10127||32
+11-21 13:41:37.406  7530 14347 D UnionPower.BpfDataForwarding:   Process[135]: 20222|10127||31
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[136]: 20464|10127||31
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[137]: 20100|10127||31
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[138]: 19498|10127||30
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[139]: 20011|10127||30
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[140]: 19589|10127||30
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[141]: 20098|10127||30
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[142]: 20490|10127||30
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[143]: 19261|10127||29
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[144]: 20771|10127||29
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[145]: 20192|10127||29
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[146]: 20013|10127||28
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[147]: 20621|10127||28
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[148]: 20672|10127||28
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[149]: 19557|10127||28
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[150]: 20736|10127||28
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[151]: 20162|10127||28
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[152]: 19349|10127||28
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[153]: 20708|10127||28
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[154]: 19615|10127||28
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[155]: 20308|10127||28
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[156]: 20194|10127||28
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[157]: 20403|10127||28
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[158]: 19925|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[159]: 19588|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[160]: 19848|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[161]: 19785|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[162]: 19745|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[163]: 20306|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[164]: 19495|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[165]: 19378|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[166]: 19876|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[167]: 20341|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[168]: 20492|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[169]: 19669|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[170]: 20368|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[171]: 20524|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[172]: 20220|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[173]: 20401|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[174]: 20623|10127||27
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[175]: 20738|10127||26
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[176]: 20280|10127||26
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[177]: 20041|10127||26
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[178]: 20768|10127||26
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[179]: 19346|10127||26
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[180]: 20710|10127||26
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[181]: 20462|10127||26
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[182]: 19927|10127||26
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[183]: 20073|10127||26
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[184]: 19747|10127||25
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[185]: 19530|10127||25
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[186]: 19223|10127||25
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[187]: 20370|10127||25
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[188]: 19428|10127||25
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[189]: 19527|10127||24
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[190]: 19260|10127||24
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[191]: 19555|10127||24
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[192]: 20429|10127||24
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[193]: 19817|10127||24
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[194]: 20673|10127||24
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[195]: 19978|10127||23
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[196]: 19818|10127||23
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[197]: 19786|10127||23
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[198]: 20586|10127||23
+11-21 13:41:37.407  7530 14347 D UnionPower.BpfDataForwarding:   Process[199]: 20624|10127||22
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[200]: 19975|10127||22
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[201]: 20588|10127||22
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[202]: 19877|10127||22
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[203]: 20101|10127||21
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[204]: 19255|10127||21
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[205]: 20525|10127||21
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[206]: 20223|10127||21
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[207]: 19431|10127||20
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[208]: 20014|10127||20
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[209]: 19430|10127||20
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[210]: 20404|10127||20
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[211]: 20281|10127||20
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[212]: 20195|10127||20
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[213]: 19849|10127||19
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[214]: 20071|10127||19
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[215]: 19929|10127||19
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[216]: 20309|10127||19
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[217]: 20465|10127||18
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[218]: 20042|10127||18
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[219]: 20371|10127||18
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[220]: 19846|10127||18
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[221]: 20432|10127||18
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[222]: 20074|10127||18
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[223]: 20493|10127||17
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[224]: 20132|10127||17
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[225]: 20342|10127||17
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[226]: 20131|10127||17
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[227]: 19979|10127||16
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[228]: 20431|10127||16
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[229]: 19748|10127||15
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[230]: 20160|10127||15
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[231]: 19618|10127||14
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[232]: 20589|10127||14
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[233]: 20739|10127||13
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[234]: 20639|10172||12
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[235]: 19381|10127||11
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[236]: 20163|10127||11
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[237]: 7488|10154|com.xiaomi.metoknlp|11
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[238]: 9732|10157|com.milink.crossdeviceservice|10
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[239]: 4765|10098|.qtidataservices|10
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[240]: 4561|10169|com.miui.miwallpaper|10
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[241]: 7299|10122|com.miui.personalassistant|9
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[242]: 11420|10255|com.android.intentresolver:chooser|8
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[243]: 4802|10195|com.qti.phone|6
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[244]: 9409|10142|com.miui.cloudservice|4
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[245]: 7177|10260|.powermodule|4
+11-21 13:41:37.408  7530 14347 D UnionPower.BpfDataForwarding:   Process[246]: 8085|10185|com.lbe.security.miui|3
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[247]: 12949|10151|com.xiaomi.account|3
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[248]: 7211|10101|org.mipay.android.manager|2
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[249]: 7204|10103|com.tencent.soter.soterserver|2
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[250]: 9485|10075|com.android.managedprovisioning|2
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[251]: 11186|10261|com.xiaomi.aicr|1
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[252]: 13184|10084|com.mobiletools.systemhelper|1
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[253]: 11676|10223|com.android.permissioncontroller|1
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[254]: 14129|10142|com.miui.micloudsync|0
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[255]: 13909|10157|com.milink.service:provider|0
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[256]: 7106|10100|org.ifaa.aidl.manager|0
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[257]: 7140|10170|com.xiaomi.xmsfkeeper|0
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[258]: 7024|10221|com.android.providers.media.module|0
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[259]: 7081|10065|system|0
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[260]: 4979|10203|com.qti.qcc|0
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[261]: 11128|10261|com.xiaomi.aicr:actionprovider|0
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[262]: 5038|10318|android.ext.services|0
+11-21 13:41:37.409  7530 14347 D UnionPower.BpfDataForwarding:   Process[263]: 4554|10091|com.android.htmlviewer:remote|0
+11-21 13:41:37.411  7530 14347 D UnionPower.BpfDataForwarding: reportProcessData: success, processCount=264, duration=120141ms
+11-21 13:41:37.505  2880  3505 E ArtService: Failed to save dex use data
+11-21 13:41:37.505  2880  3505 E ArtService: java.io.IOException: I/O error
+11-21 13:41:37.505  2880  3505 E ArtService: 	at java.io.UnixFileSystem.createFileExclusively0(Native Method)
+11-21 13:41:37.505  2880  3505 E ArtService: 	at java.io.UnixFileSystem.createFileExclusively(UnixFileSystem.java:373)
+11-21 13:41:37.505  2880  3505 E ArtService: 	at java.io.File.createTempFile(File.java:2023)
+11-21 13:41:37.505  2880  3505 E ArtService: 	at com.android.server.art.DexUseManagerLocal.save(DexUseManagerLocal.java:903)
+11-21 13:41:37.505  2880  3505 E ArtService: 	at com.android.server.art.DexUseManagerLocal.$r8$lambda$Pplnnzt2II1du99BQw8e2EzpCYQ(DexUseManagerLocal.java:0)
+11-21 13:41:37.505  2880  3505 E ArtService: 	at com.android.server.art.DexUseManagerLocal$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:0)
+11-21 13:41:37.505  2880  3505 E ArtService: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+11-21 13:41:37.505  2880  3505 E ArtService: 	at com.android.server.art.utils.AsyncExecutor.$r8$lambda$Ye6PRDtxl40_c_4LS3UpsVIz67c(AsyncExecutor.java:77)
+11-21 13:41:37.505  2880  3505 E ArtService: 	at com.android.server.art.utils.AsyncExecutor$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:0)
+11-21 13:41:37.505  2880  3505 E ArtService: 	at android.os.Handler.handleCallback(Handler.java:1129)
+11-21 13:41:37.505  2880  3505 E ArtService: 	at android.os.Handler.dispatchMessageImpl(Handler.java:139)
+11-21 13:41:37.505  2880  3505 E ArtService: 	at android.os.Handler.dispatchMessage(Handler.java:129)
+11-21 13:41:37.505  2880  3505 E ArtService: 	at android.os.Looper.loopOnce(Looper.java:315)
+11-21 13:41:37.505  2880  3505 E ArtService: 	at android.os.Looper.loop(Looper.java:419)
+11-21 13:41:37.505  2880  3505 E ArtService: 	at android.os.HandlerThread.run(HandlerThread.java:139)
+11-21 13:41:37.507  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:37.533  2880  3180 I LowMemDetector: Memory pressure level: 1 (ai)
+11-21 13:41:37.610 20774 20774 I tombstoned: tombstoned successfully initialized
+11-21 13:41:38.009  2405  2457 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-21 13:41:38.335  2134  2134 I adbd    : adbd service requested 'shell,v2,raw:logcat -b main -d -v threadtime'
+11-21 13:41:38.335  2134  2134 I adbd    : in ShellService: logcat -b main -d -v threadtime

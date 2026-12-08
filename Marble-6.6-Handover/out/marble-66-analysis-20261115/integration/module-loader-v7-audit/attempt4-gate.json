@@ -1,0 +1,46 @@
+{
+  "status": "PASS_OFFLINE_INDEPENDENT_SIGNED_PARTITION_REVIEW",
+  "candidate": "candidate-v7-module-loader",
+  "base": "candidate-v6-recovery-node",
+  "runtime_test_result": "NOT_RUN",
+  "checks": {
+    "actual_modules_load_gki_exact_six_blocklist_filter_79_to73": true,
+    "normalization_and_order_preserved": true,
+    "all_73_have_attempt3_successful_load_evidence": true,
+    "filtered_73_hard_dependency_closure_pass": true,
+    "all441_ELF_depends_crosscheck_pass": true,
+    "all441_signed_module_bytes_and_security_metadata_preserved": true,
+    "all_other450_entries_content_and_metadata_preserved_except_list_payload": true,
+    "blacklist_and_all_other_module_metadata_unchanged": true,
+    "strict_preload_vendor_loader_vendor_image_unchanged": true,
+    "v6_DT_kernel_ramdisk_fstab_bootconfig_and_recovery_unchanged": true,
+    "root_and_dlkm_RSA_signature_valid": true,
+    "entire_vendor_dlkm_hashtree_verified": true,
+    "AVB_root_key_flags0_rollback_chains_unchanged": true,
+    "root_only_updated_vendor_dlkm_hashtree_descriptor": true
+  },
+  "final_image_sha256": {
+    "vendor_dlkm.img": "8677e75c951d22874be37a2aaebef99327fd0f8813d6e2b291d123072f659ecf",
+    "vbmeta.img": "d091f40dab4585a216b9c98af20863c410c818f62b5ceb6af44edc44ab160e7d"
+  },
+  "removed_blocklisted_gki": [
+    "can_bcm",
+    "can_gw",
+    "can_raw",
+    "kheaders",
+    "ptp_kvm",
+    "vmw_vsock_virtio_transport"
+  ],
+  "evidence": [
+    "review.json",
+    "actual-filesystem.json",
+    "actual-avb-and-lineage.json",
+    "../attempt-3-init-blockage-review.json"
+  ],
+  "super_boundary": "Independent gate covers signed partition images. Full super bundle final gate/extent readback is owned by integration agent; not duplicated here.",
+  "remaining_limits": [
+    "No runtime promise: vendor module init/soft dependencies, further SELinux/cgroup/HAL behavior and Android/Data boot acceptance remain untested.",
+    "Preexisting softdep legacy-name gaps remain unchanged; not hidden by claiming universal dependency compatibility.",
+    "No phone operations or candidate image mutations performed during review."
+  ]
+}

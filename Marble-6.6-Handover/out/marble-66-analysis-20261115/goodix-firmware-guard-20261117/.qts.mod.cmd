@@ -1,0 +1,1 @@
+savedcmd_../modules/qcom/opensource/touch-drivers/qts.mod := printf '%s\n'   ./qts/qts_core.o | awk '!x[$$0]++ { print("../modules/qcom/opensource/touch-drivers/"$$0) }' > ../modules/qcom/opensource/touch-drivers/qts.mod

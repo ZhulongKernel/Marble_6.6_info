@@ -1,0 +1,246 @@
+{
+  "status": "offline_evidence_only_no_images_modified",
+  "conclusion": "Framework policy explains recorded OFF transitions; persistent physical wake failure remains unexplained. SIXZONE ABI rejection is proven, causation to black screen is not.",
+  "process_6170": "com.android.systemui uid1000",
+  "first_application_sleep": {
+    "time": "22:18:22.342",
+    "caller_pid": 6170,
+    "specific_SystemUI_callsite": "unproven"
+  },
+  "wm_timeout": {
+    "setting_ms": 600000,
+    "override_ms": 10000,
+    "effective_ms": 10000,
+    "wake": "22:19:06.966",
+    "sleep": "22:19:16.967",
+    "elapsed_ms": 10001,
+    "AOSP_reference_only": "https://raw.githubusercontent.com/aosp-mirror/platform_frameworks_base/android15-release/packages/SystemUI/src/com/android/systemui/shade/NotificationShadeWindowControllerImpl.java",
+    "actual_Xiaomi_resource_and_window_callsite": "not independently extracted"
+  },
+  "wake_probe": {
+    "snapshot_age_since_wake_ms": 176,
+    "wakefulness": "Awake",
+    "wakefulness_changing": true,
+    "policy": "BRIGHT",
+    "screen_state": "ON",
+    "framework_brightness": 0.09942313,
+    "screen_ready": true,
+    "pending_screen_on_unblocker": null,
+    "file": "device-test/attempt-4/wake-probe/state-0.txt",
+    "top_backlight_values": [
+      0,
+      0,
+      4
+    ],
+    "backlight_attribution_caveat": "Top sysfs values were collected before dumpsys portions; no precise per-read timestamps/labels. Do not treat as an indefinitely stuck atomic state.",
+    "later_files_empty": true
+  },
+  "confirmed_display_abi": {
+    "source_commit": "65014260f19ab34922f2a3a2069a90fc0191bf95",
+    "feature8": "SDE_CP_CRTC_DSPP_SIXZONE",
+    "property": "SDE_DSPP_PA_SIXZONE_V{1|2}; exact active major not yet independently resolved",
+    "struct": "drm_msm_sixzone",
+    "observed_blob_bytes": 3104,
+    "required_current_bytes": 4648,
+    "current_struct_size_ctypes_host_c_layout": 4648,
+    "current_offsets": {
+      "flags": 0,
+      "threshold": 8,
+      "adjust_p0": 12,
+      "adjust_p1": 16,
+      "sat_hold": 20,
+      "val_hold": 24,
+      "curve": 28,
+      "sat_adjust_p0": 3100,
+      "sat_adjust_p1": 3104,
+      "curve_p2": 3108
+    },
+    "legacy_without_new_fields_size_hypothesis": 3104,
+    "legacy_stock_header_verified": false,
+    "added_fields": [
+      "sat_adjust_p0",
+      "sat_adjust_p1",
+      "curve_p2[384]"
+    ],
+    "blind_padding_safe": false,
+    "reason": "3104 includes 4 bytes hypothetical legacy tail padding; new sat_adjust_p0 starts offset3100. reg_dmav4_setup_dspp_sixzone code consumes extra fields; active hardware path and zero defaults/flags semantics require proof before any conversion.",
+    "black_screen_causation": "not proven"
+  },
+  "separate_native_crashes": {
+    "citsensorservic_count_in_wake_failure_log": 19,
+    "link_to_framework_sleep": "not proven",
+    "independent_agent_followup": "OEM /dev/mi_display/disp_feature absence / displayInfo empty vector audit by root_features_sol, not independently rederived here"
+  },
+  "second_boot_user_report": {
+    "password_unlock_personal_data_normal": true,
+    "source": "parent relayed user report",
+    "independent_successful_boot_logs_available": true
+  },
+  "evidence_sha256": {
+    "screen-off-141919Z/power.txt": "ff30e74ad10b649357e3dfaebfe7af5b3add5823c9c57626e39c581148239d4d",
+    "screen-off-141919Z/display.txt": "1392049512b9ce9cbad85f2a0465f513d2e421283c88c3ffb2b5e6187610e6f5",
+    "screen-off-141919Z/logcat.txt": "e1ac4a727ce4fd48e5bfdf7e6d01b078757d761265ef0f07c9ef7e5b5118125b",
+    "wake-failure-142105Z/power.txt": "327ff2d623fb3d4671231d78663f01525bd233a9b226d6cc23e9e378fde3f748",
+    "wake-failure-142105Z/display.txt": "42e1516012f09d3cff8449e620c5f0c56e6b1c949c7be372984895e0c34fb648",
+    "wake-failure-142105Z/logcat.txt": "d80b4d8a34f4bf0ffb528b2a16a0ef2493966828c2170f90b69c4f5a6d6c5c1c",
+    "wake-failure-142105Z/dmesg.txt": "7e3b50c2fcdafd5df006917dec9d754cedc200df7f59f13d14f8c77303306ae3",
+    "wake-failure-142105Z/backlight.txt": "c4592d78fab411439c470bdccce4f8d6fd31ecec1eed9dc498b6d6a9f5f37e8c",
+    "wake-probe/state-0.txt": "7ac31dc00b52ecfcf457f4e8774a3b263bab342701e1f2157e1d587ff078da3a"
+  },
+  "selected_wake_failure_log_lines": [
+    {
+      "line": 8692,
+      "text": "11-15 22:18:09.165  2322  4843 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 4843 (mFrameBuffer), pid 2322 (citsensorservic)"
+    },
+    {
+      "line": 13756,
+      "text": "11-15 22:18:10.661  4906  4988 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 4988 (mFrameBuffer), pid 4906 (citsensorservic)"
+    },
+    {
+      "line": 16252,
+      "text": "11-15 22:18:11.659  2749  3314 I ActivityManager: Start proc 6170:com.android.systemui/1000 for added application com.android.systemui caller=android"
+    },
+    {
+      "line": 19963,
+      "text": "11-15 22:18:14.572  6954  7077 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 7077 (mFrameBuffer), pid 6954 (citsensorservic)"
+    },
+    {
+      "line": 30384,
+      "text": "11-15 22:17:53.025  8065  8156 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 8156 (mFrameBuffer), pid 8065 (citsensorservic)"
+    },
+    {
+      "line": 34816,
+      "text": "11-15 22:18:22.342  2749  3501 I PowerManagerService: goToSleepInternal uid: 1000 pid: 6170 reason: application"
+    },
+    {
+      "line": 34819,
+      "text": "11-15 22:18:22.346  2749  3501 I PowerManagerService: Going to sleep due to application (uid 1000, screenOffTimeout=600000, activityTimeoutWM=10000, maxDimRatio=0.29999995, maxDimDur=18000)..."
+    },
+    {
+      "line": 34881,
+      "text": "11-15 22:18:22.488  8653  8653 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 8653 (qcrosvm), pid 8653 (qcrosvm)"
+    },
+    {
+      "line": 35530,
+      "text": "11-15 22:18:23.757  2749  3488 I PowerManagerService: Waking up from Dozing (uid=1000, reason=WAKE_REASON_BIOMETRIC, details=android.policy:BIOMETRIC)..."
+    },
+    {
+      "line": 35795,
+      "text": "11-15 22:18:23.960  8838  8989 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 8989 (mFrameBuffer), pid 8838 (citsensorservic)"
+    },
+    {
+      "line": 36382,
+      "text": "11-15 22:18:26.851  2749  3172 I PowerManagerService: Waking up from Dozing (uid=1000, reason=WAKE_REASON_BIOMETRIC, details=android.policy:BIOMETRIC)..."
+    },
+    {
+      "line": 36750,
+      "text": "11-15 22:18:27.943  9342  9438 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 9438 (mFrameBuffer), pid 9342 (citsensorservic)"
+    },
+    {
+      "line": 37782,
+      "text": "11-15 22:18:32.857  2749  4742 I PowerManagerService: Waking up from Dozing (uid=1000, reason=WAKE_REASON_POWER_BUTTON, details=android.policy:POWER)..."
+    },
+    {
+      "line": 38144,
+      "text": "11-15 22:18:34.656  9711  9761 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 9761 (mFrameBuffer), pid 9711 (citsensorservic)"
+    },
+    {
+      "line": 38619,
+      "text": "11-15 22:18:37.621  2749  4742 I PowerManagerService: Waking up from Dozing (uid=1000, reason=WAKE_REASON_POWER_BUTTON, details=android.policy:POWER)..."
+    },
+    {
+      "line": 38932,
+      "text": "11-15 22:18:39.650  9957 10008 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 10008 (mFrameBuffer), pid 9957 (citsensorservic)"
+    },
+    {
+      "line": 39802,
+      "text": "11-15 22:19:06.966  2749  3505 I PowerManagerService: Waking up from Dozing (uid=1000, reason=WAKE_REASON_BIOMETRIC, details=android.policy:BIOMETRIC)..."
+    },
+    {
+      "line": 40071,
+      "text": "11-15 22:19:07.172 10173 10224 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 10224 (mFrameBuffer), pid 10173 (citsensorservic)"
+    },
+    {
+      "line": 40185,
+      "text": "11-15 22:19:07.618 11006 11058 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 11058 (mFrameBuffer), pid 11006 (citsensorservic)"
+    },
+    {
+      "line": 40368,
+      "text": "11-15 22:19:12.622 11292 11342 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 11342 (mFrameBuffer), pid 11292 (citsensorservic)"
+    },
+    {
+      "line": 40462,
+      "text": "11-15 22:19:16.967  2749  3346 I PowerManagerService: Going to sleep due to timeout (uid 1000, screenOffTimeout=600000, activityTimeoutWM=10000, maxDimRatio=0.29999995, maxDimDur=18000)..."
+    },
+    {
+      "line": 40948,
+      "text": "11-15 22:19:43.602  2749  4742 I PowerManagerService: Waking up from Dozing (uid=1000, reason=WAKE_REASON_POWER_BUTTON, details=android.policy:POWER)..."
+    },
+    {
+      "line": 41214,
+      "text": "11-15 22:19:43.794 11494 11549 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 11549 (mFrameBuffer), pid 11494 (citsensorservic)"
+    },
+    {
+      "line": 41334,
+      "text": "11-15 22:19:44.121 12456 12506 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 12506 (mFrameBuffer), pid 12456 (citsensorservic)"
+    },
+    {
+      "line": 41923,
+      "text": "11-15 22:19:52.815  2749  3403 I PowerManagerService: Waking up from Dozing (uid=1000, reason=WAKE_REASON_BIOMETRIC, details=android.policy:BIOMETRIC)..."
+    },
+    {
+      "line": 42238,
+      "text": "11-15 22:19:53.008 12681 12779 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 12779 (mFrameBuffer), pid 12681 (citsensorservic)"
+    },
+    {
+      "line": 42347,
+      "text": "11-15 22:19:54.164 12970 13020 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 13020 (mFrameBuffer), pid 12970 (citsensorservic)"
+    },
+    {
+      "line": 42434,
+      "text": "11-15 22:20:00.052 13174 13224 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 13224 (mFrameBuffer), pid 13174 (citsensorservic)"
+    },
+    {
+      "line": 42481,
+      "text": "11-15 22:20:02.821  2749  3346 I PowerManagerService: Going to sleep due to timeout (uid 1000, screenOffTimeout=600000, activityTimeoutWM=10000, maxDimRatio=0.29999995, maxDimDur=18000)..."
+    },
+    {
+      "line": 43013,
+      "text": "11-15 22:20:31.089  2749  3403 I PowerManagerService: Waking up from Dozing (uid=1000, reason=WAKE_REASON_BIOMETRIC, details=android.policy:BIOMETRIC)..."
+    },
+    {
+      "line": 43323,
+      "text": "11-15 22:20:31.287 13394 13451 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 13451 (mFrameBuffer), pid 13394 (citsensorservic)"
+    },
+    {
+      "line": 43439,
+      "text": "11-15 22:20:31.624 14252 14305 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 14305 (mFrameBuffer), pid 14252 (citsensorservic)"
+    },
+    {
+      "line": 43523,
+      "text": "11-15 22:20:36.629 14455 14508 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 14508 (mFrameBuffer), pid 14455 (citsensorservic)"
+    },
+    {
+      "line": 62489,
+      "text": "11-15 22:20:41.132  2749  3346 I PowerManagerService: Going to sleep due to timeout (uid 1000, screenOffTimeout=600000, activityTimeoutWM=10000, maxDimRatio=0.29999995, maxDimDur=18000)..."
+    }
+  ],
+  "limitations": [
+    "No phone operations",
+    "No candidate image changes",
+    "Empty later captures cannot establish crash/reset reason",
+    "User report of no visible wake is a real unresolved symptom, not explained away as normal lockscreen timeout"
+  ],
+  "second_boot_comparison": {
+    "source": "device-test/attempt-4/user-second-boot-20261115T142847Z",
+    "boot_completed": true,
+    "ce_available": true,
+    "uname": "6.6.144-android15-8-g225ffe72c6f3-4k",
+    "sixzone_rejections": 135,
+    "citsensorservic_fatal_signals": 51,
+    "first_boot_sixzone_rejections": 68,
+    "first_boot_citsensorservic_fatal_signals": 19,
+    "causation_conclusion": "Both defects persist in an unlocked usable session; neither is sufficient evidence for first-boot black-screen cause."
+  },
+  "stable_actual_brightness_caveat": "Parent collected stable-session-status.txt while user could see screen: brightness=307 actual_brightness=0 bl_power=0. actual_brightness=0 alone is not reliable physical-black-screen evidence for this driver."
+}

@@ -1,0 +1,1164 @@
+   Compiling skyward v0.3.1 (<WSL_HOME>/skyward-src/crates/skyward)
+    Finished `release` profile [optimized] target(s) in 2.60s
+     Running unittests src/main.rs (<WSL_HOME>/skyward-target/release/build/skyward/446bced1e8a4c008/out/skyward-446bced1e8a4c008)
+
+running 3 tests
+test waveform::tests::a_made_click_drives_whole_swings_then_turns_over ... ok
+test waveform::tests::the_screen_going_off_ticks_twice_crisply_the_second_lighter ... ok
+test waveform::tests::the_slider_spans_the_strengths_each_step_the_same_factor ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/commands.rs (<WSL_HOME>/skyward-target/release/build/skyward/4b6b5b775ea794d0/out/commands-4b6b5b775ea794d0)
+
+running 2 tests
+zstd: stdin: incomplete frame
+zstd: stdin: incomplete frame
+test a_super_image_cut_short_in_the_zip_fails_the_pipe ... ok
+test a_rom_s_script_pours_its_super_image_out_of_the_zip_through_zstd ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests/run.rs (<WSL_HOME>/skyward-target/release/build/skyward/b6927a8f384f3a16/out/run-b6927a8f384f3a16)
+
+running 1 test
+test the_logs_the_recovery_saves_are_in_its_own_folder ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-backup/28907dab754eb150/out/skyward_backup-28907dab754eb150)
+
+running 9 tests
+test archive::tests::skipped_paths_match_name_by_name ... ok
+test archive::tests::times_keep_their_nanoseconds ... ok
+test store::tests::an_empty_part_still_has_a_file ... ok
+test store::tests::a_part_that_changed_after_it_was_stored_fails_its_check ... ok
+test tests::a_manifest_reads_back_as_written ... ok
+test archive::tests::measuring_and_packing_stop_when_asked ... ok
+test store::tests::a_part_is_cut_into_files_and_read_back_whole ... ok
+test archive::tests::a_folder_comes_back_as_it_was_archived ... ok
+test store::tests::what_is_read_back_digests_as_the_part_was_stored ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-binder/1f0dd4f1b8477843/out/skyward_binder-1f0dd4f1b8477843)
+
+running 29 tests
+test hidl::tests::a_service_that_refused_the_call_is_an_error ... ok
+test hidl::tests::a_call_opens_with_the_interface_name_and_a_terminator ... ok
+test hidl::tests::a_truth_value_is_a_byte_padded_to_four ... ok
+test hidl::tests::bytes_are_written_as_a_frame_and_the_bytes_it_points_at ... ok
+test hidl::tests::numbers_are_written_where_they_fall ... ok
+test hidl::tests::reading_past_the_end_of_a_reply_is_an_error ... ok
+test hidl::tests::text_counts_its_characters_and_carries_a_terminator ... ok
+test hidl::tests::the_frame_points_at_the_bytes_that_follow_it ... ok
+test parcel::tests::a_byte_array_left_out_is_told_from_an_empty_one ... ok
+test parcel::tests::a_call_opens_with_the_header_and_the_interface_name ... ok
+test parcel::tests::a_structure_left_out_is_an_error ... ok
+test parcel::tests::a_length_can_be_filled_in_once_what_it_counts_is_written ... ok
+test parcel::tests::a_structure_says_where_it_ends ... ok
+test parcel::tests::an_object_gives_up_its_handle_only_when_it_is_a_handle ... ok
+test parcel::tests::an_object_of_ones_own_is_written_where_the_driver_is_told_it_is ... ok
+test parcel::tests::reading_past_the_end_is_an_error ... ok
+test parcel::tests::the_header_of_a_call_gives_its_interface_whichever_libbinder_wrote_it ... ok
+test parcel::tests::values_round_trip_through_their_padding ... ok
+test serve::tests::a_call_reaches_the_object_it_is_numbered_for ... ok
+test serve::tests::an_object_lent_is_served_until_it_is_let_go_and_one_kept_for_good ... ok
+test service::tests::the_directory_of_android_16_numbers_its_methods_two_and_four_further_on ... ok
+test status::tests::a_refusal_written_reads_back_as_the_fault_it_is ... ok
+test status::tests::a_refusal_by_the_binder_layer_is_named_and_is_not_the_services_own ... ok
+test serve::tests::every_object_says_what_it_is_whatever_its_interface ... ok
+test status::tests::a_reply_that_went_through_leaves_the_rest_to_be_read ... ok
+test status::tests::a_services_own_error_number_can_be_acted_on ... ok
+test status::tests::a_services_error_is_still_found_under_what_the_caller_added ... ok
+test wire::tests::the_structures_are_laid_out_as_the_driver_reads_them ... ok
+test wire::tests::request_numbers_match_the_kernels_headers ... ok
+
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-block/a346b0ee8bf84aa1/out/skyward_block-a346b0ee8bf84aa1)
+
+running 37 tests
+test area::tests::a_range_is_laid_out_as_a_linear_table_in_sectors ... ok
+test dm::tests::a_snapshot_names_its_devices_and_how_it_keeps_its_changes ... ok
+test area::tests::a_range_of_the_area_is_found_across_the_pieces_it_lies_in ... ok
+test area::tests::the_header_tells_the_area_from_any_other_and_from_what_took_its_place ... ok
+test dm::tests::a_tables_targets_are_read_with_their_text ... ok
+test dm::tests::request_codes_match_the_kernel_header ... ok
+test erase::tests::a_filesystem_the_recovery_cannot_make_is_refused ... ok
+test dm::tests::table_lists_targets_back_to_back ... ok
+test dm::tests::the_kernels_targets_are_listed_with_their_versions ... ok
+test erase::tests::ext4_takes_metadata_checksums_where_the_table_asks ... ok
+test erase::tests::f2fs_blocks_are_as_large_as_the_kernels_pages ... ok
+test erase::tests::ext4_is_laid_along_the_storages_blocks_where_the_table_gives_both_sizes ... ok
+test erase::tests::f2fs_folds_case_where_asked_and_compresses_where_the_table_asks ... ok
+test erase::tests::f2fs_is_made_with_androids_defaults_and_project_quota ... ok
+test erase::tests::the_tables_length_is_taken_as_it_stands_or_kept_back_from_the_partitions_end ... ok
+test fsck::tests::a_filesystem_the_recovery_does_not_check_or_repair_is_refused ... ok
+test fsck::tests::a_repair_goes_through_the_whole_partition_and_fixes_without_asking ... ok
+test fsck::tests::f2fs_is_checked_as_the_phone_checks_it_less_the_monthly_whole_check ... ok
+test fsck::tests::what_a_check_leaves_is_read_from_its_status ... ok
+test fstab::tests::a_mount_point_can_be_named_once_per_filesystem_it_might_hold ... ok
+test fstab::tests::a_recoverys_own_table_is_read_as_well ... ok
+test fstab::tests::an_entry_is_of_the_partition_its_path_ends_in ... ok
+test fstab::tests::comments_and_short_lines_are_passed_over ... ok
+test fstab::tests::how_the_phone_mounts_a_filesystem_is_kept_apart_from_the_rest ... ok
+test fstab::tests::what_the_phone_says_about_encryption_is_read_off_the_entry ... ok
+test mount::tests::a_filesystems_room_is_all_of_it_what_is_free_and_what_is_left_for_others ... ok
+test mount::tests::the_kernels_flags_are_taken_out_of_a_phones_mount_options ... ok
+test probe::tests::the_filesystem_is_read_off_the_line_blkid_prints ... ok
+test probe::tests::a_partition_blkid_makes_nothing_of_holds_no_filesystem_it_knows ... ok
+test tests::parses_slot_from_cmdline ... ok
+test tests::parses_slot_from_bootconfig ... ok
+test tools::tests::a_program_is_named_with_its_arguments ... ok
+test tools::tests::an_unmounted_system_holds_its_programs_out_of_reach ... ok
+test tools::tests::the_recoverys_own_program_comes_first_and_needs_none_of_the_systems_libraries ... ok
+test usb::tests::the_largest_partition_is_tried_first_and_a_disk_without_any_whole ... ok
+test tools::tests::a_program_only_the_installed_system_has_runs_against_its_libraries ... ok
+test usb::tests::only_disks_on_a_usb_bus_that_hold_something_are_drives ... ok
+
+test result: ok. 37 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-bootimg/a6d8761b6e620a56/out/skyward_bootimg-a6d8761b6e620a56)
+
+running 7 tests
+test ramdisk::tests::a_folder_with_files_in_it_keeps_its_place ... ok
+test ramdisk::tests::unpacking_over_an_archive_unpacked_before_follows_the_kernel ... ok
+test ramdisk::tests::round_trip_keeps_metadata ... ok
+test ramdisk::tests::a_stream_after_the_vendor_ramdisk_is_read_on_into ... ok
+test ramdisk::tests::a_link_already_there_is_pointed_anew_keeping_the_rest_of_its_entry ... ok
+test ramdisk::tests::a_link_is_kept_as_a_link_to_its_target ... ok
+test ramdisk::tests::a_legacy_stream_starts_with_its_magic_and_unpacks_whole ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.26s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-config/20d90ab6a942f0f7/out/skyward_config-20d90ab6a942f0f7)
+
+running 25 tests
+test tests::a_click_is_kept_or_made_and_its_strengths_rise ... ok
+test tests::a_partition_mounted_as_the_phone_mounts_it_is_named_plainly ... ok
+test tests::a_program_runs_only_where_the_property_has_its_value ... ok
+test tests::files_handed_over_name_their_accounts_a_mode_and_absolute_paths ... ok
+test tests::firmware_is_named_from_the_loaders_folders_and_found_plainly ... ok
+test tests::a_program_run_once_waits_for_nothing_and_registers_nothing ... ok
+test tests::a_program_runs_as_its_user_in_its_groups_keeping_named_capabilities ... ok
+test tests::a_stock_build_is_a_full_package_over_https_and_a_sha_256 ... ok
+test tests::a_wlan_is_probed_over_plain_http ... ok
+test tests::ishtar_brings_its_wlan_up_from_its_own_partitions ... ok
+test tests::a_library_for_logd_is_an_absolute_path_to_a_file ... ok
+test tests::ishtar_clicks_with_a_waveform_its_driver_keeps ... ok
+test tests::each_phones_programs_run_as_their_init_scripts_run_them ... ok
+test tests::nezha_brings_its_wlan_up_from_its_own_partitions ... ok
+test tests::parses_ishtar ... ok
+test tests::nezha_gives_its_logd_the_libraries_its_recovery_leaves_out ... ok
+test tests::services_use_the_partitions_they_run_from ... ok
+test tests::parses_nezha ... ok
+test tests::what_a_backup_takes_in_is_named_plainly ... ok
+test tests::the_commands_sit_beside_the_recovery_service_binary ... ok
+test tests::the_phones_own_logs_are_folders_inside_the_data_partition ... ok
+test tests::each_phone_names_the_stock_build_its_recovery_is_made_on ... ok
+test tests::parses_minimal ... ok
+test tests::the_phone_is_read_from_a_configuration_this_build_cannot_read_whole ... ok
+test tests::the_firmware_partition_is_named_plainly ... ok
+
+test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/marble.rs (<WSL_HOME>/skyward-target/release/build/skyward-config/b448b920a6f4a725/out/marble-b448b920a6f4a725)
+
+running 4 tests
+test existing_configs_without_a_kernel_gate_keep_their_previous_behavior ... ok
+test marble_config_matches_recorded_hardware_and_orders_usb_phy_first ... ok
+test marble_names_the_stock_build_its_recovery_is_made_on ... ok
+test marble_mounts_the_partitions_its_firmware_and_keys_are_on ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-crypto/3a7f1105674858be/out/skyward_crypto-3a7f1105674858be)
+
+running 45 tests
+test encryption::tests::a_cipher_or_a_key_the_phone_does_not_name_is_an_error ... ok
+test encryption::tests::the_partition_is_mapped_in_whole_units_of_the_hardwares_reads ... ok
+test encryption::tests::the_key_is_in_a_directory_under_the_one_the_phone_names ... ok
+test fscrypt::tests::a_phone_says_whether_the_hardware_holds_the_keys ... ok
+test gatekeeper::tests::the_newer_kind_hands_over_the_note_field_by_field ... ok
+test fscrypt::tests::a_name_is_read_back_only_at_its_own_length ... ok
+test encryption::tests::the_phones_own_words_for_the_cipher_become_the_kernels ... ok
+test gatekeeper::tests::the_newer_kind_is_asked_with_the_slot_the_enrolment_and_the_password ... ok
+test gatekeeper::tests::the_newer_kinds_refusals_say_what_they_mean ... ok
+test keystore::tests::a_directory_in_an_older_layout_is_refused ... ok
+test keystore::tests::a_key_wrapped_by_a_secret_comes_back_whole ... ok
+test keystore::tests::a_prefixed_hash_is_the_block_of_prefix_then_the_bytes ... ok
+test keystore::tests::a_key_the_hardware_holds_cannot_be_unwrapped_by_a_secret_alone ... ok
+test keystore::tests::a_wrapped_key_too_short_to_hold_anything_is_refused ... ok
+test keystore::tests::a_directory_without_a_secdiscardable_blob_binds_to_nothing_extra ... ok
+test keystore::tests::a_wrong_secret_is_refused_rather_than_giving_a_key ... ok
+test keystore::tests::the_directory_it_came_from_is_bound_in ... ok
+test sharedsecret::tests::a_part_brings_a_seed_it_keeps_and_a_number_it_drew ... ok
+test sharedsecret::tests::the_values_are_given_in_the_order_they_sort_in ... ok
+test sharedsecret::tests::what_came_back_is_what_tells_the_parts_apart ... ok
+test token::tests::a_note_of_the_wrong_length_or_layout_is_an_error ... ok
+test token::tests::the_note_is_read_out_field_by_field ... ok
+test user::tests::a_cost_no_machine_could_pay_is_an_error_rather_than_a_wait ... ok
+test user::tests::a_name_for_what_a_hash_is_for_is_padded_to_a_whole_block ... ok
+test user::tests::a_protectors_files_are_named_after_the_whole_number_the_phone_records ... ok
+test user::tests::a_record_that_ends_early_is_an_error ... ok
+test user::tests::a_user_who_set_no_credential_has_a_stand_in_for_one ... ok
+test user::tests::a_weaver_slot_is_recorded_as_its_layout_and_its_number ... ok
+test sharedsecret::tests::working_out_the_key_tells_the_secure_world_what_every_part_brought ... ok
+test user::tests::the_blob_says_how_it_is_written_before_anything_else ... ok
+test user::tests::the_key_the_secure_world_holds_is_named_after_the_protector ... ok
+test user::tests::the_secret_is_the_stretched_credential_and_the_blobs_hash ... ok
+test user::tests::the_secret_under_a_weaver_is_the_stretched_credential_and_the_values_hash ... ok
+test user::tests::the_software_layer_opens_only_with_the_secret_it_was_closed_with ... ok
+test locksettings::tests::a_value_that_is_no_number_and_a_database_that_is_not_there_are_errors ... ok
+test user::tests::the_weaver_key_is_the_named_hash_cut_to_the_weavers_length ... ok
+test weaver::tests::a_wrong_key_or_a_wait_is_said_as_the_weaver_says_it ... ok
+test user::tests::what_the_phone_recorded_about_the_screen_lock_is_read_back ... ok
+test weaver::tests::a_read_asks_the_slot_by_number_with_the_key ... ok
+test locksettings::tests::the_number_of_no_protector_and_a_row_holding_nothing_give_none ... ok
+test weaver::tests::the_value_comes_back_for_the_right_key ... ok
+test weaver::tests::the_weaver_says_how_many_slots_it_has_and_how_long_its_keys_are ... ok
+test weaver::tests::the_first_versions_refusals_are_its_own_errors ... ok
+test locksettings::tests::the_protector_recorded_for_a_user_is_the_one_named ... ok
+test user::tests::stretching_matches_the_published_answer_for_the_cost_the_phone_names ... ok
+
+test result: ok. 45 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-files/d076ed1aff4a36d0/out/skyward_files-d076ed1aff4a36d0)
+
+running 17 tests
+test tests::a_copy_into_its_own_folder_is_a_second_one ... ok
+test tests::a_file_written_anew_takes_its_own_place_keeping_its_permissions ... ok
+test tests::a_name_can_change_only_in_case_wherever_names_are_taken_in_any_case ... ok
+test tests::renaming_keeps_to_names_that_can_be ... ok
+test tests::deleting_files_leaves_every_folder_link_and_pipe ... ok
+test tests::a_folder_cannot_go_inside_itself ... ok
+test tests::deleting_files_stops_when_asked ... ok
+test tests::a_taken_name_is_refused_replaced_skipped_or_kept_beside ... ok
+test tests::folders_and_files_are_made_where_they_are_missing ... ok
+test tests::relabeling_goes_where_androids_own_restorecon_goes ... ok
+test tests::a_file_is_read_only_up_to_the_bytes_asked_for ... ok
+test tests::permissions_are_set_and_read_back ... ok
+test tests::moving_takes_the_entries_away_from_where_they_were ... ok
+test tests::deleting_takes_folders_whole_and_counts_each_entry ... ok
+test tests::a_folder_is_copied_whole_with_links_as_links ... ok
+test tests::work_stopped_halfway_leaves_no_part_of_a_file ... ok
+test tests::entries_made_in_a_folder_can_take_what_its_own_have ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-info/39390ab2b6814117/out/skyward_info-39390ab2b6814117)
+
+running 7 tests
+test tests::a_power_supply_that_cannot_tell_yet_is_taken_as_offline ... ok
+test tests::cpulist_ranges_and_singles ... ok
+test tests::mem_total_from_meminfo ... ok
+test tests::kernel_release_is_readable ... ok
+test tests::patch_level_parses_dates_only ... ok
+test tests::a_battery_charged_quickly_says_so_beside_the_power_supplies ... ok
+test tests::the_phone_is_plugged_in_while_a_power_supply_besides_the_battery_is_online ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-install/b5dc76b4048b1f4b/out/skyward_install-b5dc76b4048b1f4b)
+
+running 122 tests
+test adb::tests::a_wipe_is_answered_padded_to_what_the_computer_reads ... ok
+test adb::tests::headers_carry_the_inverted_command_and_a_checksum_only_on_the_first_version ... ok
+test adb::tests::broken_headers_are_refused ... ok
+test adb::tests::offers_are_cut_into_blocks_and_checked ... ok
+test adb::tests::rescue_answers_only_for_what_it_may_tell ... ok
+test adb::tests::rescue_gives_all_it_may_tell_for_an_empty_name ... ok
+test adb::tests::services_are_read_as_adb_names_them ... ok
+test adb::tests::the_banner_names_the_mode_and_the_product_like_adbd_does ... ok
+test adb::tests::the_services_of_rescue_are_read_too ... ok
+test asked::tests::a_map_in_cache_is_in_the_data_partition_on_a_phone_without_a_cache_partition ... ok
+test asked::tests::a_package_elsewhere_needs_the_data_partition_or_nothing ... ok
+test asked::tests::a_package_in_a_users_storage_waits_for_that_user ... ok
+test blockmap::tests::a_map_says_where_each_of_the_packages_blocks_is ... ok
+test blockmap::tests::only_a_path_after_an_at_sign_is_a_map ... ok
+test commands::avbctl::tests::a_locked_bootloader_s_flags_change_only_when_forced ... ok
+test commands::avbctl::tests::verity_and_verification_are_flags_in_the_header_of_the_slot_s_vbmeta_image ... ok
+test commands::avbctl::tests::without_a_command_it_tells_how_it_is_used ... ok
+test blockmap::tests::a_map_that_does_not_add_up_is_refused ... ok
+test commands::avbctl::tests::without_a_vbmeta_partition_the_image_is_where_the_boot_partition_s_footer_says ... ok
+test commands::resetprop::tests::no_name_reads_them_all_a_name_reads_one_and_a_value_sets_it ... ok
+test commands::resetprop::tests::switches_come_first_and_a_value_may_start_with_a_dash ... ok
+test commands::resetprop::tests::what_needs_writing_behind_init_is_refused ... ok
+test commands::avbctl::tests::what_holds_no_vbmeta_image_fails_and_stays_as_it_was ... ok
+test commands::avbctl::tests::a_phone_with_one_slot_names_none ... ok
+test commands::sevenzip::tests::wildcards_stand_for_runs_and_single_characters ... ok
+test commands::tests::every_command_the_ramdisk_links_is_one_this_binary_runs ... ok
+test commands::sevenzip::tests::switches_go_anywhere_before_two_dashes_in_either_case ... ok
+test commands::unzip::tests::an_archive_missing_or_not_a_zip_stops_unzip ... ok
+test commands::unzip::tests::d_makes_its_folder_but_not_the_folders_it_is_in ... ok
+test blockmap::tests::the_packages_blocks_are_read_from_where_the_map_puts_them ... ok
+test commands::unzip::tests::options_are_read_as_ziptool_reads_them ... ok
+test commands::sevenzip::tests::names_pick_files_as_7_zip_picks_them ... ok
+test commands::unzip::tests::names_match_as_the_c_library_s_fnmatch_matches_them_with_no_flags ... ok
+test commands::sevenzip::tests::commands_and_switches_it_does_not_have_are_refused ... ok
+test commands::unzip::tests::t_tells_of_each_file_and_of_the_archive ... ok
+test commands::unzip::tests::l_and_v_list_as_ziptool_lists ... ok
+test commands::sevenzip::tests::a_file_already_there_stops_the_command_unless_a_switch_says_what_becomes_of_it ... ok
+test commands::sevenzip::tests::an_archive_missing_or_not_a_zip_stops_the_command ... ok
+test commands::sevenzip::tests::a_name_that_picks_nothing_takes_nothing_out_and_ends_well ... ok
+test commands::sevenzip::tests::data_that_does_not_match_its_checksum_stops_the_command ... ok
+test commands::unzip::tests::a_name_leading_out_of_the_folder_is_refused ... ok
+test commands::sevenzip::tests::a_file_that_would_land_outside_the_folder_stops_the_command ... ok
+test commands::unzip::tests::z_hands_what_follows_it_to_zipinfo ... ok
+test commands::zstandard::tests::after_two_dashes_a_dash_starts_a_file_name ... ok
+test commands::unzip::tests::files_go_into_the_folder_under_their_folders_with_their_modes ... ok
+test commands::sevenzip::tests::the_files_picked_go_out_one_after_another_in_the_archive_s_order ... ok
+test commands::unzip::tests::data_that_does_not_match_its_checksum_stops_p_and_fails_t ... ok
+test commands::zstandard::tests::it_tells_what_it_is_and_how_to_run_it ... ok
+test commands::unzip::tests::a_file_already_there_is_kept_replaced_or_asked_about ... ok
+test commands::sevenzip::tests::x_keeps_the_folders_files_are_in_and_e_puts_them_straight_into_one ... ok
+test commands::zstandard::tests::a_missing_input_is_told_and_the_others_still_decompress ... ok
+test commands::zstandard::tests::t_checks_each_input_and_writes_nothing ... ok
+test blockmap::tests::a_read_runs_over_as_many_of_the_partitions_blocks_as_it_has_to ... ok
+test fuse::tests::a_failed_fetch_fails_the_read ... ok
+test fuse::tests::a_file_too_big_for_the_usual_blocks_gets_bigger_ones ... ok
+test fuse::tests::a_file_cut_short_while_served_fails_the_read ... ok
+test fuse::tests::init_answers_with_the_older_of_both_versions ... ok
+test commands::zstandard::tests::frames_one_after_another_decompress_whole_and_skippable_ones_add_nothing ... ok
+test commands::zstandard::tests::what_is_not_a_regular_file_is_written_over_where_it_is ... ok
+test fuse::tests::the_package_is_the_one_file_and_exit_stops_serving ... ok
+test commands::zstandard::tests::o_names_the_file_one_input_decompresses_into ... ok
+test commands::zstandard::tests::compressing_and_options_it_does_not_have_are_refused ... ok
+test commands::zstandard::tests::a_frame_whose_checksum_does_not_match_fails ... ok
+test commands::zstandard::tests::rm_removes_an_input_once_it_is_decompressed_into_a_file ... ok
+test commands::zstandard::tests::a_file_made_for_an_input_that_fails_is_taken_away ... ok
+test fuse::tests::reads_span_blocks_and_run_on_in_zeros_past_the_end ... ok
+test commands::zstandard::tests::a_file_already_there_is_replaced_only_when_forced ... ok
+test fuse::tests::unknown_and_unsupported_requests_get_enosys ... ok
+test image::tests::an_image_larger_than_its_partition_is_refused_before_writing ... ok
+test fuse::tests::a_file_on_the_phone_is_served_in_blocks_of_its_own ... ok
+test commands::zstandard::tests::a_frame_s_window_is_held_to_what_the_options_allow ... ok
+test image::tests::an_image_the_size_of_its_partition_is_written_as_it_is ... ok
+test commands::zstandard::tests::with_c_and_f_what_is_not_zstd_passes_through_as_it_is ... ok
+test commands::zstandard::tests::a_file_decompresses_beside_itself_into_its_name_without_the_suffix ... ok
+test image::tests::other_images_are_told_by_their_magic ... ok
+test fuse::tests::a_block_that_changes_fails_every_read_after ... ok
+test image::tests::only_partitions_the_phone_has_in_both_slots_are_offered ... ok
+test commands::zstandard::tests::input_that_is_empty_cut_short_or_not_zstd_fails ... ok
+test keep::tests::elsewhere_it_goes_back_only_where_the_install_wrote_something_else ... ok
+test keep::tests::the_slot_that_starts_next_gets_this_build ... ok
+test ota::tests::error_codes_come_down_to_their_trouble ... ok
+test ota::tests::status_lines_give_steps_and_errors ... ok
+test ota::tests::the_command_line_is_the_one_recovery_builds ... ok
+test package::tests::a_full_package_for_this_phone_is_accepted ... ok
+test ota::tests::the_log_names_partitions_and_the_one_being_read_back ... ok
+test package::tests::incremental_and_older_packages_are_refused ... ok
+test package::tests::an_update_zip_gives_where_its_stored_payload_starts ... ok
+test package::tests::packages_for_other_phones_are_refused ... ok
+test package::tests::the_same_build_may_be_installed_again ... ok
+test package::tests::script_zips_compressed_payloads_and_other_files_are_told_apart ... ok
+test package::tests::without_an_installed_system_only_the_package_itself_is_checked ... ok
+test script::tests::a_fraction_before_any_step_moves_the_whole_bar ... ok
+test script::tests::a_step_with_a_time_fills_by_itself ... ok
+test signature::tests::only_the_keys_androids_recovery_takes_are_read_from_certificates_named_as_it_names_them ... ok
+test signature::tests::a_zip_without_a_signature_of_all_of_it_is_unsigned ... ok
+test image::tests::a_signed_image_has_its_footer_moved_to_the_partition_end ... ok
+test package::tests::a_package_may_ask_for_all_user_data_to_be_erased_either_way ... ok
+test script::tests::steps_follow_one_another_and_go_forward_only ... ok
+test upgrade::tests::the_build_is_written_and_read_back ... ok
+test upgrade::tests::the_image_in_a_releases_zip_is_taken_whole ... ok
+test script::tests::what_does_not_read_asks_for_nothing ... ok
+test signature::tests::a_footer_that_points_out_of_the_comment_is_not_verified ... ok
+test signature::tests::the_check_tells_how_much_it_has_read_and_stops_when_told ... ok
+test signature::tests::a_second_end_of_the_directory_in_the_comment_is_not_verified ... ok
+test script::tests::requests_read_as_android_s_recovery_reads_them ... ok
+test wipe::tests::a_package_for_this_phone_erases_it ... ok
+test wipe::tests::a_package_that_names_no_phone_erases_only_one_off_its_makers_keys ... ok
+test wipe::tests::the_partitions_are_read_a_line_each ... ok
+test wipe::tests::a_package_of_another_kind_or_for_another_phone_is_refused ... ok
+test signature::tests::a_package_changed_after_it_was_signed_is_not_verified_but_its_comments_text_is_not_signed ... ok
+test signature::tests::each_key_verifies_the_package_it_signed_and_no_other ... ok
+test image::tests::an_unsigned_image_leaves_the_rest_of_the_partition_alone ... ok
+test image::tests::boot_images_go_where_what_they_carry_fits ... ok
+test commands::zstandard::tests::standard_input_decompresses_to_standard_output_however_the_options_are_written ... ok
+test image::tests::skyward_carries_its_device_configuration ... ok
+test image::tests::skyward_is_told_from_the_stock_recovery_it_is_packed_on ... ok
+test upgrade::tests::the_build_goes_where_the_phone_starts_next_and_where_skyward_is ... ok
+test upgrade::tests::only_skyward_for_this_phone_goes_in ... ok
+test keep::tests::nothing_is_kept_when_this_recovery_was_started_without_being_flashed ... ok
+test keep::tests::this_recovery_goes_back_where_an_install_wrote_over_it ... ok
+test commands::unzip::tests::p_pours_each_file_picked_out_as_it_is_read ... ok
+test commands::sevenzip::tests::a_file_goes_to_standard_output_as_the_archive_holds_it ... ok
+
+test result: ok. 122 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.15s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-lp/e970a9588f373021/out/skyward_lp-e970a9588f373021)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/ishtar.rs (<WSL_HOME>/skyward-target/release/build/skyward-lp/fc107e7e65a7d3ad/out/ishtar-fc107e7e65a7d3ad)
+
+running 7 tests
+test reads_slot_b ... ok
+test refuses_a_slot_super_does_not_keep ... ok
+test slot_a_lists_its_own_partitions ... ok
+test both_geometry_copies_damaged_is_an_error ... ok
+test an_image_file_keeps_the_geometry_then_one_copy_of_the_metadata ... ok
+test backup_metadata_stands_in_for_damaged_tables ... ok
+test backup_geometry_stands_in_for_a_damaged_primary ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-modules/3f2934a0be55230c/out/skyward_modules-3f2934a0be55230c)
+
+running 16 tests
+test modprobe::tests::a_modules_name_is_its_files_without_the_ending_and_dashes ... ok
+test modprobe::tests::a_quoted_value_keeps_its_spaces_and_quotes ... ok
+test modprobe::tests::a_phone_charging_while_off_loads_its_charging_list ... ok
+test modprobe::tests::a_module_not_there_is_not_loaded_and_says_why ... ok
+test modprobe::tests::the_command_line_gives_the_first_stages_modules_their_settings ... ok
+test tests::a_module_is_given_the_settings_the_command_line_names_for_it ... ok
+test modprobe::tests::the_first_stage_looks_in_the_folder_for_its_kernel ... ok
+test tests::modules_options_supplies_settings_the_command_line_does_not ... ok
+test tests::strips_paths_to_basenames ... ok
+test tests::orders_dependencies_first ... ok
+test tests::the_command_line_wins_over_modules_options ... ok
+test modprobe::tests::every_module_listed_gets_its_try_and_those_not_loaded_are_told ... ok
+test modprobe::tests::settings_made_by_a_program_stop_the_reading ... ok
+test modprobe::tests::the_module_files_are_read_as_libmodprobe_reads_them ... ok
+test modprobe::tests::a_module_still_loading_is_left_out_with_what_needs_it ... ok
+test modprobe::tests::a_module_is_blocked_by_its_own_name_or_a_dependencys ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-mtp/fb9927c3f74eb225/out/skyward_mtp-fb9927c3f74eb225)
+
+running 29 tests
+test dataset::tests::a_data_header_past_four_gibibytes_says_the_largest_length ... ok
+test dataset::tests::numbers_and_strings_read_back_as_written ... ok
+test dataset::tests::a_long_string_is_cut_short_without_splitting_a_character ... ok
+test dataset::tests::a_string_counts_its_terminating_zero_and_the_empty_one_is_its_count ... ok
+test dataset::tests::commands_are_read_whole_with_up_to_five_parameters ... ok
+test dataset::tests::strings_that_are_not_utf16_or_not_ended_are_refused ... ok
+test format::tests::every_format_a_file_is_given_is_one_the_phone_takes ... ok
+test format::tests::files_take_their_extension_s_format_in_any_case ... ok
+test format::tests::a_folder_is_an_association_whatever_its_name ... ok
+test responder::tests::device_properties_are_described_read_and_set ... ok
+test responder::tests::property_descriptions_say_what_can_be_set ... ok
+test responder::tests::the_device_says_what_it_is_and_does_without_a_session ... ok
+test time::tests::the_computer_s_times_are_read_on_the_zone_s_clock_or_their_own ... ok
+test time::tests::times_are_written_on_the_zone_s_clock ... ok
+test responder::tests::a_session_opens_once_and_the_storage_needs_one ... ok
+test responder::tests::a_file_sent_is_made_where_asked_with_its_time ... ok
+test responder::tests::a_file_sent_short_or_stopped_is_not_left_behind ... ok
+test responder::tests::objects_are_renamed_moved_copied_and_deleted ... ok
+test responder::tests::folders_list_their_entries_and_objects_describe_themselves ... ok
+test store::tests::entries_keep_their_handles_through_renames_and_moves ... ok
+test store::tests::a_folder_read_again_drops_what_is_gone_and_tells_the_computer ... ok
+test store::tests::folders_are_read_with_handles_that_stay_their_entries ... ok
+test responder::tests::property_lists_go_as_deep_as_the_stock_system_s ... ok
+test responder::tests::send_object_needs_the_info_right_before_it ... ok
+test responder::tests::files_are_read_whole_or_in_pieces ... ok
+test responder::tests::folders_are_made_and_names_are_checked ... ok
+test responder::tests::files_are_edited_in_place ... ok
+test responder::tests::an_open_session_is_told_as_the_storage_goes_and_comes ... ok
+test responder::tests::entries_keep_their_handles_from_one_session_and_connection_to_the_next ... ok
+
+test result: ok. 29 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-net/8350cfb95adaab0d/out/skyward_net-8350cfb95adaab0d)
+
+running 40 tests
+test dhcp::tests::answers_to_others_are_not_taken ... ok
+test dhcp::tests::questions_say_who_asks_and_what_they_want ... ok
+test dhcp::tests::an_answer_gives_the_lease_and_what_came_with_it ... ok
+test dns::tests::a_server_that_will_not_look_the_name_up_says_so_with_its_code ... ok
+test dns::tests::a_name_that_does_not_exist_is_said_to_be_so ... ok
+test dns::tests::an_address_needs_no_server ... ok
+test dns::tests::an_answer_gives_the_addresses_after_the_names_it_points_to ... ok
+test download::tests::a_part_is_named_after_its_package ... ok
+test github::tests::a_release_is_newer_only_than_an_older_build ... ok
+test github::tests::a_phone_is_found_by_its_whole_codename ... ok
+test github::tests::a_zip_needs_its_sha256_and_a_release_its_version ... ok
+test github::tests::a_zip_is_downloaded_from_where_github_sends_it_then_from_its_link ... ok
+test github::tests::the_newest_release_gives_the_zip_for_the_phone ... ok
+test reach::tests::a_page_shown_in_the_pages_stead_is_a_login_and_an_error_is_neither ... ok
+test release::tests::a_question_sealed_opens_again_as_the_server_opens_it ... ok
+test release::tests::a_region_is_read_from_the_device_name ... ok
+test release::tests::an_answer_with_nothing_or_a_failure_says_so ... ok
+test release::tests::the_answer_gives_the_newest_full_package_and_where_it_is ... ok
+test release::tests::the_question_says_what_the_stock_updater_says ... ok
+test supplicant::tests::access_points_are_read_one_block_each ... ok
+test supplicant::tests::answers_read_as_their_fields ... ok
+test supplicant::tests::a_network_is_set_up_with_its_name_and_password_written_as_the_supplicant_takes_them ... ok
+test supplicant::tests::events_are_known_by_their_names ... ok
+test supplicant::tests::names_are_read_back_as_the_supplicant_escapes_them ... ok
+test wlan::tests::a_network_shows_once_with_its_strongest_access_point ... ok
+test supplicant::tests::security_is_read_from_the_flags_a_scan_gives ... ok
+test wlan::tests::a_refused_password_stops_the_trying ... ok
+test wlan::tests::joining_moves_on_with_what_the_supplicant_tells ... ok
+test wlan::tests::a_link_names_the_phones_own_address ... ok
+test download::tests::what_is_there_is_read_for_its_digest ... ok
+test reach::tests::a_network_that_wants_a_login_sends_on_to_its_page ... ok
+test reach::tests::the_page_itself_answers_204 ... ok
+test reach::tests::nothing_listening_reaches_nothing ... ok
+test dns::tests::a_name_the_first_server_says_does_not_exist_is_asked_of_no_other ... ok
+test dns::tests::an_answer_too_long_for_a_datagram_is_asked_for_again_over_tcp ... ok
+test github::tests::github_s_api_sends_a_zip_on_to_where_the_file_is ... ok
+test dns::tests::where_no_server_will_look_the_name_up_the_last_one_s_code_is_given ... ok
+test dns::tests::the_next_server_is_asked_where_one_will_not_look_the_name_up ... ok
+test dns::tests::a_server_that_answers_neither_way_says_why ... ok
+test dns::tests::a_server_whose_answers_never_come_over_udp_is_asked_over_tcp ... ok
+
+test result: ok. 40 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.48s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-omapi/5426e6b977ce5acf/out/skyward_omapi-5426e6b977ce5acf)
+
+running 14 tests
+test apdu::tests::a_command_whose_lengths_do_not_add_up_is_refused ... ok
+test apdu::tests::an_applet_is_named_in_five_to_sixteen_bytes_or_not_at_all ... ok
+test apdu::tests::an_answer_that_says_more_waits_is_followed_up ... ok
+test apdu::tests::a_command_whose_lengths_add_up_is_taken_in_each_of_its_forms ... ok
+test apdu::tests::a_caller_manages_no_channels_and_selects_no_other_applet ... ok
+test apdu::tests::the_channel_is_written_into_the_class ... ok
+test element::tests::a_channel_is_asked_for_by_the_applets_name_and_what_is_wanted_back ... ok
+test element::tests::a_logical_channel_opened_gives_its_number_and_the_applets_answer ... ok
+test element::tests::the_service_is_handed_the_object_it_tells_its_state_to ... ok
+test element::tests::the_methods_are_numbered_in_the_order_the_interface_declares_them ... ok
+test element::tests::an_empty_answer_to_a_command_is_a_failure ... ok
+test apdu::tests::the_applet_after_the_one_selected_is_asked_for_by_the_same_name ... ok
+test element::tests::the_state_told_is_whether_the_chip_is_connected_and_why ... ok
+test element::tests::why_a_channel_did_not_open_is_read_from_the_services_own_error ... ok
+
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/main.rs (<WSL_HOME>/skyward-target/release/build/skyward-pack/2c80a78ed9da28dd/out/skyward_pack-2c80a78ed9da28dd)
+
+running 6 tests
+test tests::a_file_without_a_last_newline_keeps_its_last_line ... ok
+test avb::tests::an_image_that_leaves_no_room_for_its_vbmeta_and_footer_is_refused ... ok
+test tests::the_profiles_name_all_the_recovery_asks_for ... ok
+test tests::the_lines_that_set_a_name_are_the_only_ones_left_out ... ok
+test tests::the_partition_is_as_large_as_a_stock_image_ending_in_its_footer ... ok
+test avb::tests::the_footer_is_avbtools_byte_for_byte ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (<WSL_HOME>/skyward-target/release/build/skyward-preview/e0a13e8c17f157dd/out/skyward_preview-e0a13e8c17f157dd)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-programs/20ea02671892887c/out/skyward_programs-20ea02671892887c)
+
+running 17 tests
+test description::tests::a_description_written_for_names_reads_back_as_those_services_each_once ... ok
+test description::tests::a_service_of_the_newer_kind_is_named_by_its_package_interface_and_instance ... ok
+test description::tests::a_service_of_the_older_kind_is_named_at_each_version_and_is_that_kind_unless_said_otherwise ... ok
+test script::tests::a_line_outside_any_section_is_refused ... ok
+test phone::tests::a_path_is_on_the_partition_named_at_its_top_or_linked_under_system ... ok
+test phone::tests::a_phone_expands_the_properties_it_has_and_falls_back_where_a_script_says_how ... ok
+test script::tests::a_line_ending_in_a_backslash_goes_on_in_the_next ... ok
+test script::tests::a_service_section_gives_the_program_and_how_it_runs ... ok
+test script::tests::a_hash_where_a_word_would_begin_leaves_the_rest_of_the_line_out ... ok
+test script::tests::sockets_and_the_environment_are_what_init_gives_the_program ... ok
+test script::tests::an_on_section_gives_its_triggers_and_its_commands ... ok
+test naming::tests::a_build_the_bootloader_does_not_name_is_named_as_the_phone_s_init_names_it ... ok
+test description::tests::what_is_no_service_is_passed_over_and_what_is_no_description_refused ... ok
+test naming::tests::the_sections_that_name_builds_are_done_in_init_s_order_each_once ... ok
+test script::tests::a_program_with_no_class_is_of_the_default_one_and_root_where_it_names_no_user ... ok
+test script::tests::a_service_of_the_older_kind_is_named_by_its_interface_and_its_instance ... ok
+test naming::tests::a_line_that_runs_nothing_or_names_a_property_the_phone_has_not_is_an_error ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/phones.rs (<WSL_HOME>/skyward-target/release/build/skyward-programs/f2ffea03dd8d901a/out/phones-f2ffea03dd8d901a)
+
+running 10 tests
+test a_program_its_partition_does_not_carry_is_not_one_the_phone_runs ... ok
+test ishtar_s_programs_are_found_as_they_were_started_on_the_phone_and_its_opener_with_them ... ok
+test dada_s_weaver_goes_through_the_secure_element_service_to_the_element_s_own_service ... ok
+test ishtar_s_programs_look_in_its_bundle_before_the_installed_system_s_folders ... ok
+test nezha_s_programs_are_found_as_they_were_started_on_the_phone ... ok
+test the_hardware_s_script_is_named_by_what_the_bootloader_calls_the_hardware ... ok
+test nezha_s_other_builds_reach_their_weaver_s_secure_element_through_the_secure_element_service ... ok
+test byron_s_secure_element_is_told_of_among_all_its_vendor_partition_registers ... ok
+test every_phone_names_one_program_for_each_service ... ok
+test every_phone_s_init_names_the_build_its_vendor_partition_describes_after_its_chip ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.08s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-sys/f41c13e54dd8d943/out/skyward_sys-f41c13e54dd8d943)
+
+running 50 tests
+test bcb::tests::a_command_alone_can_ask_for_fastboot_or_rescue ... ok
+test bcb::tests::a_factory_reset_from_the_settings_erases_data ... ok
+test bcb::tests::a_stopped_start_says_why_and_is_shown_once ... ok
+test bcb::tests::a_retry_takes_the_place_of_the_count_before_it ... ok
+test bcb::tests::a_wipe_package_comes_with_its_size ... ok
+test bcb::tests::a_message_too_long_for_misc_is_not_written ... ok
+test bcb::tests::a_switch_of_systems_names_the_system ... ok
+test bcb::tests::a_message_written_reads_back_with_the_rest_of_misc_kept ... ok
+test bcb::tests::a_wipe_asked_by_the_system_says_how_to_end ... ok
+test bcb::tests::an_option_without_the_value_it_takes_is_not_known ... ok
+test bcb::tests::arguments_the_recovery_does_not_know ... ok
+test bcb::tests::an_update_the_system_asks_for_says_how_to_install_it ... ok
+test bcb::tests::clear_zeroes_only_the_message ... ok
+test bcb::tests::each_kind_of_work_is_read ... ok
+test bcb::tests::formatting_as_another_filesystem_shapes_erasing ... ok
+test bcb::tests::ignores_leftovers_after_nul ... ok
+test bcb::tests::reads_recovery_arguments ... ok
+test bcb::tests::refuses_unknown_recovery_message ... ok
+test bcb::tests::empty_message_asks_for_nothing ... ok
+test bcb::tests::the_first_work_in_order_is_the_one_done ... ok
+test bcb::tests::the_commands_that_ask_for_the_recovery ... ok
+test bcb::tests::the_wipe_package_is_read_from_sixteen_kibibytes ... ok
+test bcb::tests::work_that_goes_on_keeps_its_request ... ok
+test clock::tests::the_offset_and_the_rtc_make_the_time ... ok
+test clock::tests::an_offset_never_stored_or_cut_short_is_refused ... ok
+test tests::a_failure_that_keeps_coming_is_told_of_once ... ok
+test tests::kernel_log_lines_lose_their_levels ... ok
+test tests::a_property_says_yes_or_no_in_the_words_android_takes ... ok
+test tests::no_write_to_the_kernel_log_is_longer_than_the_kernel_takes ... ok
+test cpu::tests::a_cluster_runs_qualcomm_s_governor_where_it_has_it_and_the_kernel_s_otherwise ... ok
+test bcb::tests::forgetting_memtag_mode_empties_only_its_message ... ok
+test tests::a_line_longer_than_a_record_is_several_cut_where_a_character_ends ... ok
+test ueventd::tests::a_phones_own_accounts_are_read_from_its_name_for_them ... ok
+test ueventd::tests::a_rule_can_stand_for_a_family_of_nodes ... ok
+test ueventd::tests::a_rule_gives_a_node_its_owner_and_permissions ... ok
+test tests::text_goes_to_the_kernel_log_a_record_for_each_line ... ok
+test worker::tests::telling_says_when_nobody_listens_any_more ... ok
+test tests::power_names_round_trip ... ok
+test ueventd::tests::lines_that_are_not_about_a_device_node_are_passed_over ... ok
+test ueventd::tests::a_name_that_means_nothing_here_leaves_the_rule_out ... ok
+test ueventd::tests::the_later_of_two_rules_for_a_node_has_the_say ... ok
+test ueventd::tests::the_ramdisks_own_rules_are_read_before_the_partitions ... ok
+test ueventd::tests::accounts_a_phone_adds_are_taken_from_its_own_files ... ok
+test worker::tests::a_worker_whose_work_returned_has_ended_with_its_events_still_to_take ... ok
+test worker::tests::what_the_work_tells_wakes_the_loop_and_is_taken_in_order ... ok
+test control::tests::each_program_that_connects_asks_one_thing ... ok
+test control::tests::a_byte_that_asks_for_nothing_is_an_error ... ok
+test worker::tests::letting_a_worker_go_waits_for_its_work_to_end ... ok
+test worker::tests::more_events_than_the_pipe_holds_are_all_taken ... ok
+test tests::a_file_made_a_while_later_is_waited_for_and_one_never_made_is_said_to_be_missing ... ok
+
+test result: ok. 50 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running unittests src/main.rs (<WSL_HOME>/skyward-target/release/build/skyward-system-init/21d7cfadb2884478/out/system_init-21d7cfadb2884478)
+
+running 4 tests
+test tests::a_partitions_uevent_names_it_and_its_numbers ... ok
+test tests::a_start_given_up_says_where_it_stopped ... ok
+test tests::the_modules_still_loading_are_those_whose_start_has_not_returned ... ok
+test tests::a_reason_goes_into_misc_on_one_short_line ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-systems/9207b372db6c56a5/out/skyward_systems-9207b372db6c56a5)
+
+running 25 tests
+test install::tests::the_room_for_a_root_keeps_a_supers_worth_for_updates ... ok
+test install::tests::the_sizes_offered_start_at_what_the_root_takes_and_stay_within_room ... ok
+test boot::tests::the_new_ramdisk_starts_the_program_with_what_it_starts_beside_it ... ok
+test package::tests::a_whole_package_is_read_for_what_it_holds ... ok
+test boot::tests::a_systems_own_ramdisk_keeps_its_own_first_program ... ok
+test state::tests::the_state_is_kept_whole_and_read_back_as_it_was ... ok
+test package::tests::a_package_missing_a_part_or_misnaming_itself_is_refused ... ok
+test store::tests::a_damaged_entry_is_never_written_into_the_partitions ... ok
+test store::tests::a_boot_set_saved_goes_back_whole_into_the_partitions ... ok
+test tests::the_installed_system_is_named_as_it_names_itself ... ok
+test boot::tests::a_systems_own_ramdisk_is_kept_when_its_image_is_made_again ... ok
+test store::tests::an_init_boot_image_damaged_in_the_store_is_not_read ... ok
+test boot::tests::an_image_made_again_carries_the_new_program_and_nothing_of_the_old ... ok
+test store::tests::the_installed_systems_saves_take_turns ... ok
+test store::tests::a_new_boot_set_is_padded_to_its_partitions ... ok
+test switch::tests::a_switch_cut_off_after_the_save_is_finished_without_saving_again ... ok
+test switch::tests::a_switch_whose_init_boot_image_cannot_be_made_never_begins ... ok
+test switch::tests::a_damaged_save_leaves_the_partitions_as_they_are ... ok
+test store::tests::an_init_boot_image_given_goes_in_place_of_the_one_stored ... ok
+test switch::tests::a_switch_cut_off_before_the_save_saves_first ... ok
+test switch::tests::a_switch_part_way_is_as_the_state_says ... ok
+test boot::tests::an_image_that_starts_a_system_from_the_data_partition_is_told_from_any_other ... ok
+test switch::tests::what_the_partitions_hold_is_set_against_what_the_state_says ... ok
+test switch::tests::a_switch_to_the_other_system_cut_off_is_finished_with_the_program_at_hand ... ok
+test switch::tests::switching_there_and_back_puts_each_systems_boot_set_in_place ... ok
+
+test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-ui/ef21a7a283ff1661/out/skyward_ui-ef21a7a283ff1661)
+
+running 336 tests
+test app::decrypt::tests::leaving_the_decrypt_page_goes_back_to_where_it_was_opened_from ... ok
+test app::act::tests::a_key_shows_held_down_while_touched ... ok
+test app::backup::tests::a_data_backup_is_restored_only_with_every_users_files_open ... ok
+test app::backup::tests::a_backup_made_on_another_phone_is_not_restored_here ... ok
+test app::backup::tests::a_restore_checks_its_backup_first_and_goes_on_to_its_end_once_writing ... ok
+test app::draw::tests::the_status_bar_carries_the_slot_the_data_partitions_lock_and_the_temperature ... ok
+test app::backup::tests::a_backup_on_a_drive_pulled_out_leaves_its_page ... ok
+test app::backup::tests::a_backup_found_opens_to_choose_what_to_restore ... ok
+test app::decrypt::tests::a_partition_that_did_not_open_says_why_and_is_tried_again ... ok
+test app::backup::tests::a_backup_is_deleted_once_a_swipe_confirms_it ... ok
+test app::decrypt::tests::the_code_typed_on_the_keypad_is_sent_once_and_checked_before_more_is_taken ... ok
+test app::decrypt::tests::a_pattern_is_sent_as_the_numbers_of_the_dots_it_joins ... ok
+test app::decrypt::tests::a_pattern_too_short_to_be_one_is_not_sent ... ok
+test app::act::tests::search_finds_by_pinyin_typed_on_its_own_keyboard ... ok
+test app::backup::tests::a_backup_takes_what_is_ticked_to_where_it_is_sent ... ok
+test app::act::tests::shift_makes_one_capital_and_the_layers_switch ... ok
+test app::backup::tests::backups_found_are_listed_newest_first_and_those_unread_last ... ok
+test app::entry::tests::the_file_page_shows_a_file_as_saved ... ok
+test app::decrypt::tests::nothing_typed_is_not_sent ... ok
+test app::frame::tests::a_search_bar_pulled_down_past_the_top_comes_down_whole_with_its_title ... ok
+test app::frame::tests::rows_are_found_by_where_they_lie ... ok
+test app::decrypt::tests::the_decrypt_page_opens_the_partition_and_then_asks_with_the_users_own_control ... ok
+test app::draw::tests::the_home_card_tells_of_a_restart_into_the_other_slot_and_opens_the_slot_page ... ok
+test app::backup::tests::backing_up_shows_how_far_it_has_come_and_stops_when_asked ... ok
+test app::entry::tests::files_the_editor_does_not_take_are_turned_down_saying_why ... ok
+test app::entry::tests::a_tap_on_the_text_moves_the_cursor_and_a_drag_or_a_flick_scrolls_it ... ok
+test app::entry::tests::permissions_switch_a_bit_at_a_time_and_show_what_the_entry_took ... ok
+test app::draw::tests::a_page_at_rest_draws_the_rows_below_the_screen_a_band_at_a_time ... ok
+test app::draw::tests::the_home_card_tells_of_a_battery_too_low_to_install_on ... ok
+test app::entry::tests::a_links_page_offers_no_permissions_of_its_own ... ok
+test app::filesystem::tests::work_on_the_data_partition_waits_for_it_to_open_and_leaves_it_closed ... ok
+test app::entry::tests::a_text_file_opens_to_edit_and_saves_what_was_typed ... ok
+test app::entry::tests::the_file_page_edits_a_file_and_nothing_else ... ok
+test app::entry::tests::leaving_the_editor_with_changes_unsaved_takes_going_back_again ... ok
+test app::entry::tests::a_name_the_folder_cannot_take_is_turned_down_before_renaming ... ok
+test app::draw::tests::the_cursor_blinks_and_comes_up_whole_at_each_edit ... ok
+test app::filesystem::tests::partition_work_the_system_asked_for_is_the_only_page_and_offers_somewhere_to_go_only_when_it_fell_short ... ok
+test app::draw::tests::the_search_bar_moves_up_into_the_search_page_and_back_down ... ok
+test app::entry::tests::renaming_takes_the_name_typed ... ok
+test app::input::tests::a_row_scrolled_away_from_before_it_darkens_never_shows_held ... ok
+test app::input::tests::a_short_edge_swipe_does_not_go_back ... ok
+test app::input::tests::a_row_tapped_quickly_shows_held_from_the_lift_and_fades_back ... ok
+test app::filesystem::tests::the_filesystem_page_does_to_a_partition_what_is_chosen_and_reads_them_again_after ... ok
+test app::input::tests::the_back_cue_stays_quiet_with_touch_vibration_off ... ok
+test app::input::tests::swipe_from_the_left_edge_goes_back ... ok
+test app::input::tests::a_row_held_darkens_behind_its_words_a_moment_after_the_finger_lands ... ok
+test app::draw::tests::a_page_typed_on_draws_again_only_what_changed_and_shows_what_it_would_drawn_anew ... ok
+test app::input::tests::the_back_cue_taps_once_as_it_arms_and_sinks_when_let_go ... ok
+test app::input::tests::the_first_page_has_no_edge_swipe_back ... ok
+test app::input::tests::the_back_cue_keeps_to_the_height_the_swipe_began_at ... ok
+test app::install::tests::a_script_turned_down_never_runs_and_one_that_failed_may_have_written_anywhere ... ok
+test app::install::tests::a_zip_runs_its_install_script_once_agreed_to_and_shows_what_it_says ... ok
+test app::install::tests::a_script_page_keeps_the_latest_lines_its_script_showed ... ok
+test app::install::tests::an_image_that_failed_part_way_names_its_partition ... ok
+test app::install::tests::a_signature_being_checked_shows_how_far_and_leaving_stops_it ... ok
+test app::install::tests::rescue_stays_for_one_command_after_another_until_its_page_is_left ... ok
+test app::install::tests::a_refused_package_or_an_update_that_kept_the_system_broke_nothing ... ok
+test app::install::tests::work_the_recovery_does_not_do_is_shown_with_where_to_go ... ok
+test app::install::tests::an_update_shows_its_steps_and_cannot_be_left ... ok
+test app::keys::tests::the_brightness_slider_takes_the_volume_keys_until_the_power_key_lets_it_go ... ok
+test app::input::tests::the_back_control_and_the_search_buttons_darken_at_once_under_a_finger ... ok
+test app::install::tests::an_update_the_system_asked_for_waits_for_the_files_that_hold_it ... ok
+test app::install::tests::an_update_that_erases_all_user_data_waits_to_be_agreed_to ... ok
+test app::install::tests::the_install_page_offers_to_check_a_zips_signature_off_until_turned_on ... ok
+test app::keys::tests::a_volume_key_held_moves_the_light_on_and_on ... ok
+test app::keys::tests::past_the_last_control_the_keys_scroll_on_half_a_screen_a_press ... ok
+test app::install::tests::leaving_while_waiting_cancels_and_the_end_clears_it ... ok
+test app::install::tests::how_skyward_went_back_stays_until_the_next_install ... ok
+test app::keys::tests::a_touch_puts_the_light_out_and_a_volume_key_brings_it_back ... ok
+test app::install::tests::an_image_goes_where_it_is_sent_once_swiped ... ok
+test app::keys::tests::the_keys_reach_the_last_row_of_a_home_page_grown_by_an_update_notice ... ok
+test app::keys::tests::the_power_key_held_slides_a_swipe_control_and_confirms_it_let_go ... ok
+test app::manager::tests::a_file_in_internal_storage_is_chosen_once_the_storage_is_open ... ok
+test app::keys::tests::the_keys_unfold_the_search_bar_to_light_it ... ok
+test app::keys::tests::the_power_key_works_the_control_lit_as_it_comes_up ... ok
+test app::keys::tests::the_keys_type_a_screen_locks_code_on_its_keypad ... ok
+test app::keys::tests::the_keys_join_a_patterns_dots_and_end_it_on_the_last_one_joined ... ok
+test app::keys::tests::the_volume_keys_light_the_controls_down_the_page_and_up_it ... ok
+test app::keys::tests::the_power_key_held_on_an_entry_opens_what_can_be_done_with_it ... ok
+test app::manager::tests::a_folder_gone_back_up_to_shows_where_it_was_left ... ok
+test app::install::tests::the_install_page_offers_to_keep_skyward_where_the_phone_has_recovery_partitions ... ok
+test app::keys::tests::the_strength_slider_taps_the_motor_at_each_step_of_the_keys ... ok
+test app::manager::tests::a_file_opened_as_an_install_ends_waits_for_it ... ok
+test app::keys::tests::without_a_touchscreen_the_first_control_is_lit_at_once ... ok
+test app::manager::tests::a_usb_drive_shows_its_files_as_soon_as_it_is_plugged_in ... ok
+test app::manager::tests::a_package_or_an_image_opened_in_the_file_manager_installs_and_another_is_chosen_there ... ok
+test app::manager::tests::a_taken_name_waits_for_the_user_to_choose ... ok
+test app::manager::tests::the_file_manager_walks_folders_and_back_up_to_the_root ... ok
+test app::manager::tests::climbing_out_of_a_folder_the_keys_come_back_to_it ... ok
+test app::manager::tests::a_folder_goes_nowhere_inside_itself_and_a_move_nowhere_it_is_already ... ok
+test app::manager::tests::deleting_asks_with_a_swipe_and_runs_on_its_page ... ok
+test app::manager::tests::a_folder_opened_or_gone_back_up_to_has_its_bar_from_its_first_frame ... ok
+test app::manager::tests::an_unreadable_folder_offers_nothing_to_open ... ok
+test app::manager::tests::a_picked_entry_goes_into_the_folder_the_bar_is_used_in ... ok
+test app::manager::tests::an_entry_held_opens_what_can_be_done_with_it_a_folder_too ... ok
+test app::power::tests::a_cable_coming_out_lights_the_dark_panel_and_keeps_a_lit_one_lit ... ok
+test app::power::tests::a_cable_going_in_on_a_lit_panel_brings_the_charging_screen_over_the_page_and_away ... ok
+test app::power::tests::a_cable_going_in_on_the_dark_panel_shows_the_charging_screen_and_goes_dark_again ... ok
+test app::power::tests::a_screenshot_says_where_it_went ... ok
+test app::nav::tests::rows_open_pages_and_back_returns ... ok
+test app::mount::tests::a_failed_mount_stays_on_the_page_until_the_next_try ... ok
+test app::manager::tests::a_file_waits_for_the_install_before_it_to_end ... ok
+test app::mount::tests::a_control_that_cannot_work_explains_itself ... ok
+test app::mount::tests::an_unreadable_partition_table_leaves_nothing_to_toggle ... ok
+test app::mount::tests::a_partition_in_use_cannot_be_unmounted ... ok
+test app::power::tests::left_alone_the_panel_dims_then_goes_off ... ok
+test app::power::tests::never_leaves_the_panel_on ... ok
+test app::manager::tests::work_that_ends_on_its_page_takes_the_title_of_how_it_ended ... ok
+test app::power::tests::a_finger_held_as_the_panel_goes_off_lets_go ... ok
+test app::power::tests::power_key_turns_the_panel_off_and_on ... ok
+test app::mount::tests::the_mount_page_toggles_each_partition ... ok
+test app::power::tests::the_content_goes_dark_under_the_backlight_it_had_before_the_panel_goes_off ... ok
+test app::power::tests::the_dim_level_sits_below_the_brightness_set ... ok
+test app::manager::tests::the_path_goes_up_from_its_capsules_even_held_under_the_bar ... ok
+test app::manager::tests::the_file_page_installs_what_the_installer_takes_and_nothing_else ... ok
+test app::manager::tests::a_long_folder_scrolls_to_its_last_entry_in_one_list ... ok
+test app::power::tests::the_power_key_as_the_content_goes_dark_brings_it_back ... ok
+test app::power::tests::the_power_key_turning_the_screen_off_ticks_the_motor_whatever_the_settings ... ok
+test app::power::tests::time_before_the_first_tick_does_not_count_as_idle ... ok
+test app::power::tests::a_stray_press_just_after_the_panel_lights_only_keeps_it_awake ... ok
+test app::power::tests::the_power_key_and_volume_down_together_take_a_screenshot ... ok
+test app::mount::tests::home_opens_the_mount_page ... ok
+test app::mount::tests::the_mount_page_notes_when_there_is_nothing_to_mount ... ok
+test app::prefs::tests::a_language_chosen_is_kept_and_spoken_over_the_one_the_system_names ... ok
+test app::mount::tests::partitions_mount_while_an_update_waits_to_merge ... ok
+test app::power::tests::a_touch_or_a_volume_key_sends_the_charging_screen_away_and_keeps_the_panel_lit ... ok
+test app::nav::tests::the_back_control_stays_put_while_the_page_scrolls ... ok
+test app::nav::tests::a_finger_brings_a_sliding_page_to_rest_and_a_page_never_shown_gives_way_at_once ... ok
+test app::power::tests::a_stray_touch_just_after_an_install_lights_the_panel_presses_nothing ... ok
+test app::prefs::tests::with_no_language_chosen_a_start_speaks_the_system_s_or_else_the_one_last_spoken ... ok
+test app::power::tests::a_touch_while_dim_brightens_and_still_counts ... ok
+test app::power::tests::only_the_power_key_lights_the_dark_panel_and_does_nothing_else ... ok
+test app::prefs::tests::dragging_the_track_sets_brightness ... ok
+test app::nav::tests::every_unfinished_entry_now_opens_its_page ... ok
+test app::power::tests::a_touch_on_the_dark_panel_lights_nothing ... ok
+test app::nav::tests::a_page_sliding_has_its_leading_corners_rounded_as_the_screens_are ... ok
+test app::power::tests::the_power_key_and_volume_down_too_far_apart_each_do_their_own ... ok
+test app::scroll::tests::a_button_stops_a_gliding_page ... ok
+test app::prefs::tests::the_file_transfer_switch_has_the_runtime_follow_it ... ok
+test app::power::tests::the_installer_lights_the_panel_when_it_needs_the_user ... ok
+test app::prefs::tests::choosing_how_long_the_screen_stays_on ... ok
+test app::prefs::tests::a_time_zone_chosen_is_the_one_kept ... ok
+test app::power::tests::an_install_ending_after_its_page_was_left_keeps_the_panel_dark ... ok
+test app::scroll::tests::a_finger_that_stops_before_lifting_leaves_the_page_still ... ok
+test app::scroll::tests::a_page_pulled_past_its_end_can_be_caught ... ok
+test app::prefs::tests::the_strength_slider_taps_the_motor_as_strongly_as_it_is_let_go ... ok
+test app::prefs::tests::logs_are_exported_as_ticked_where_they_can_go ... ok
+test app::power::tests::the_content_comes_up_from_black_as_the_panel_lights ... ok
+test app::reboot::tests::swiping_the_knob_reboots_to_the_chosen_target ... ok
+test app::prefs::tests::theme_previews_switch_the_theme ... ok
+test app::reboot::tests::letting_go_halfway_does_not_reboot ... ok
+test app::reboot::tests::the_recovery_comes_up_from_fastboot_at_the_home_page ... ok
+test app::reboot::tests::the_fastboot_page_is_worked_with_the_keys ... ok
+test app::reboot::tests::fastboot_is_chosen_and_restarted_to_like_any_target ... ok
+test app::power::tests::the_charging_screen_shows_the_level_over_a_tide_of_light ... ok
+test app::scroll::tests::a_home_page_let_go_with_its_search_bar_part_folded_folds_it_whole_or_not_at_all ... ok
+test app::scroll::tests::a_glide_into_the_end_swings_past_it_and_back ... ok
+test app::scroll::tests::a_page_drawn_again_as_work_goes_on_keeps_its_scroll ... ok
+test app::prefs::tests::the_other_pages_choices_are_kept_too ... ok
+test app::scroll::tests::a_home_page_grown_by_an_update_notice_scrolls_down_to_its_last_row ... ok
+test app::scroll::tests::a_finger_dragging_from_the_edge_catches_a_gliding_page ... ok
+test app::scroll::tests::a_flick_glides_on_and_comes_to_rest ... ok
+test app::scroll::tests::pulling_past_the_top_resists_and_springs_back ... ok
+test app::relabel::tests::relabeling_starts_once_the_data_partition_is_open_and_its_page_follows_it ... ok
+test app::scroll::tests::the_bar_title_comes_after_the_large_title_fades_and_the_bar_once_content_slides_under ... ok
+test app::scroll::tests::a_search_bar_folded_away_answers_no_touch ... ok
+test app::scroll::tests::an_edge_swipe_goes_back_over_a_gliding_page ... ok
+test app::scroll::tests::the_about_page_brings_title_and_bar_together_once_the_version_fades ... ok
+test app::scroll::tests::dragging_scrolls_and_does_not_tap ... ok
+test app::scroll::tests::scrolling_back_down_past_the_top_pulls_from_the_top ... ok
+test app::scroll::tests::touching_a_gliding_page_stops_it_without_pressing ... ok
+test app::systems::tests::a_switch_asked_for_shows_before_the_systems_are_read ... ok
+test app::nav::tests::a_page_opened_slides_in_over_the_page_it_opens_from_and_back_off_it ... ok
+test app::scroll::tests::a_scrolled_page_gone_back_to_has_its_bar_from_its_first_frame ... ok
+test app::systems::tests::an_update_waiting_in_the_slot_merges_with_a_swipe_and_shows_how_far_it_has_come ... ok
+test app::systems::tests::a_system_installs_beside_the_main_one_in_the_room_chosen ... ok
+test app::prefs::tests::the_language_chosen_is_spoken_on_every_page ... ok
+test app::systems::tests::a_stopped_second_system_says_why_on_its_page_and_from_the_home_card ... ok
+test app::skyward::tests::skyward_updates_from_its_newest_release_and_its_page_stays_until_the_build_is_in ... ok
+test app::skyward::tests::the_skyward_page_asks_github_as_it_opens_once_a_network_is_joined ... ok
+test app::terminal::tests::a_drag_on_the_terminal_scrolls_back_through_what_the_shell_wrote ... ok
+test app::scroll::tests::the_home_search_bar_folds_away_under_its_still_title_before_the_title_goes ... ok
+test app::wipe::tests::erasing_goes_part_by_part_and_offers_a_way_out_once_it_stops ... ok
+test app::systems::tests::the_systems_page_switches_to_the_system_picked ... ok
+test app::wipe::tests::a_data_partition_erased_whole_is_not_opened_again ... ok
+test app::terminal::tests::the_terminal_sends_every_key_to_its_shell ... ok
+test app::wipe::tests::erasing_the_user_chose_tells_its_progress_and_waits_for_them_at_the_end ... ok
+test app::update::tests::the_update_page_asks_the_server_as_it_opens_once_a_network_is_joined ... ok
+test app::systems::tests::the_slot_page_switches_to_the_slot_picked ... ok
+test app::systems::tests::the_slot_stays_as_an_update_in_flight_set_it ... ok
+test app::systems::tests::boot_partitions_nothing_is_kept_of_are_not_shown_as_the_main_systems ... ok
+test app::systems::tests::the_home_pages_word_on_a_waiting_update_opens_its_page ... ok
+test canvas::tests::a_crop_copies_the_part_asked_for ... ok
+test canvas::tests::a_layer_laid_again_in_place_shows_what_the_other_would_have_over_the_same_ground ... ok
+test canvas::tests::a_page_slid_over_another_shows_the_one_behind_shifted_and_darkened ... ok
+test canvas::tests::a_page_sliding_rounds_its_leading_corners ... ok
+test canvas::tests::a_picture_holds_the_colors_the_panel_shows ... ok
+test app::systems::tests::the_second_system_is_removed_once_asked_and_swiped ... ok
+test canvas::tests::a_shadow_fades_out_from_its_edge_as_the_stock_list_of_choices_casts_one ... ok
+test editor::tests::a_tap_puts_the_cursor_between_the_nearest_characters ... ok
+test canvas::tests::rows_land_where_asked_and_are_cut_at_either_canvas_edge ... ok
+test editor::tests::lines_wrap_at_the_width_by_the_columns_each_character_takes ... ok
+test editor::tests::moving_down_keeps_to_the_column_across_wrapped_rows ... ok
+test editor::tests::the_cursor_moves_along_and_across_lines_and_keeps_its_column_going_up_and_down ... ok
+test editor::tests::the_text_comes_back_with_the_line_endings_it_had ... ok
+test editor::tests::the_view_follows_the_cursor_and_scrolls_no_further_than_the_text ... ok
+test editor::tests::typing_inserts_breaks_and_joins_lines_at_the_cursor ... ok
+test files::tests::a_file_is_typed_by_its_extension_in_any_case ... ok
+test app::systems::tests::boot_partitions_written_by_another_hand_are_told_of_and_written_over_once_swiped ... ok
+test app::systems::tests::the_second_system_waits_for_an_update_in_flight_and_the_main_one_does_not ... ok
+test files::tests::each_sign_sits_in_the_middle_of_its_sheet ... ok
+test files::tests::each_type_has_an_icon_of_its_own ... ok
+test fling::tests::a_faster_flick_glides_further_and_longer ... ok
+test fling::tests::a_finger_resting_before_lifting_has_no_speed ... ok
+test fling::tests::a_pause_starts_a_new_measure ... ok
+test fling::tests::a_speeding_finger_is_measured_at_the_lift ... ok
+test app::terminal::tests::the_file_managers_button_opens_the_terminal_in_the_folder_shown ... ok
+test fling::tests::a_steady_drag_measures_its_speed ... ok
+test fling::tests::the_curve_starts_fast_and_settles ... ok
+test fmt::tests::a_backup_lists_its_parts ... ok
+test fmt::tests::a_network_short_of_the_internet_says_how_and_what_is_left_to_do ... ok
+test fmt::tests::a_file_chosen_is_answered_with_choosing_another ... ok
+test app::wlan::tests::the_keys_open_a_list_of_choices_take_one_and_close_it_going_back ... ok
+test fmt::tests::a_screenshot_is_named_as_the_system_names_its_own ... ok
+test fmt::tests::a_shell_tells_how_it_ended ... ok
+test fmt::tests::a_speed_is_written_to_three_figures_over_its_unit ... ok
+test fmt::tests::a_time_past_the_calendar_shows_as_its_end ... ok
+test fmt::tests::an_english_list_names_what_follows_the_first_as_a_sentence_does ... ok
+test fmt::tests::an_installed_update_says_whether_its_slot_starts_next ... ok
+test fmt::tests::battery_lines ... ok
+test fmt::tests::entries_say_what_they_are ... ok
+test fmt::tests::erasing_that_stops_says_what_was_left_and_why ... ok
+test fmt::tests::cpu_summary ... ok
+test fmt::tests::modes_read_as_ls_prints_them ... ok
+test fmt::tests::list_dates_are_told_against_the_day_the_folder_was_read ... ok
+test app::wipe::tests::the_cant_start_page_retries_looks_around_or_erases ... ok
+test fmt::tests::mount_failures_name_the_partition_and_why ... ok
+test fmt::tests::ram_rounds_to_module_size ... ok
+test fmt::tests::reasons_read_as_sentences ... ok
+test fmt::tests::sizes_and_dates ... ok
+test fmt::tests::sizes_go_up_a_unit_past_900_with_two_decimals_at_most ... ok
+test fmt::tests::storage_matches_the_stock_settings ... ok
+test fmt::tests::screen_off_times ... ok
+test fmt::tests::work_on_partitions_is_told_in_the_language ... ok
+test fmt::tests::times_to_the_minute_in_china ... ok
+test fmt::tests::zones_keep_their_own_summer_time ... ok
+test fmt::tests::versions_and_states ... ok
+test focus::tests::the_light_takes_the_shape_of_its_control ... ok
+test glow::tests::hsv_round_trips ... ok
+test focus::tests::a_control_is_found_again_where_it_was_on_the_page_drawn_anew ... ok
+test glow::tests::lab_round_trips ... ok
+test glow::tests::noise_and_dither_stay_in_range ... ok
+test glow::tests::the_dark_ink_matches_the_wordmark_measured_over_its_backdrop ... ok
+test focus::tests::the_keys_go_from_the_back_control_across_the_strip_down_the_page_then_across_the_dock ... ok
+test glow::tests::the_colours_move_on_every_half_period_and_speed_up_as_they_do ... ok
+test glow::tests::the_light_ink_matches_the_wordmark_measured_over_its_backdrop ... ok
+test app::systems::tests::the_home_page_offers_the_systems_where_the_phone_can_hold_a_second ... ok
+test icons::tests::a_tile_is_the_stock_shape_its_glyph_white_over_it ... ok
+test glow::tests::the_field_lies_over_the_page_colour_and_fades_with_scrolling ... ok
+test lang::tests::a_locale_picks_the_language_and_its_characters ... ok
+test lang::tests::a_text_is_picked_and_made_in_the_language ... ok
+test lang::tests::each_language_s_locale_reads_back_as_it ... ok
+test motion::tests::a_released_spring_comes_back_without_overshooting ... ok
+test motion::tests::a_spring_thrown_out_swings_once_and_returns ... ok
+test motion::tests::rubber_banding_resists_more_the_further_it_goes ... ok
+test icons::tests::details_are_cut_out_of_the_glyphs_by_cutting_parts_and_by_the_even_odd_rule ... ok
+test motion::tests::settling_runs_from_zero_to_one ... ok
+test pages::tests::a_phrase_that_opens_a_line_starts_with_a_capital_in_english ... ok
+test pages::tests::a_backup_checks_its_parts_last_and_a_restore_first ... ok
+test pages::tests::a_script_shows_its_last_line_until_skyward_goes_back ... ok
+test pages::tests::each_part_says_where_it_stands_in_the_language ... ok
+test pages::tests::each_part_says_where_it_stands ... ok
+test search::tests::a_title_holding_the_query_comes_before_keys_that_do ... ok
+test search::tests::a_title_is_found_in_the_language_the_pages_speak ... ok
+test search::tests::chinese_titles_match_as_typed ... ok
+test search::tests::nothing_typed_finds_nothing ... ok
+test search::tests::skyward_is_updated_from_its_own_page ... ok
+test search::tests::pinyin_initials_and_english_all_find_a_feature ... ok
+test search::tests::the_second_system_is_found_where_the_phone_can_hold_one ... ok
+test search::tests::the_filesystem_page_is_found_by_what_it_does ... ok
+test search::tests::the_wlan_is_found_where_the_phone_has_it ... ok
+test settings::tests::a_file_that_could_not_be_read_is_left_alone_until_its_place_is_made_afresh ... ok
+test settings::tests::changed_settings_are_written_once_they_have_stood_for_a_moment ... ok
+test settings::tests::settings_that_failed_to_be_written_wait_for_the_next_change ... ok
+test settings::tests::each_value_is_kept_as_what_it_means ... ok
+test settings::tests::the_settings_go_round_through_their_file ... ok
+test app::wipe::tests::the_cache_partition_is_offered_only_on_a_phone_that_has_one ... ok
+test settings::tests::values_the_pages_cannot_show_leave_the_state_as_it_is ... ok
+test sprite::tests::blurring_spreads_ink_and_keeps_its_amount ... ok
+test settings::tests::what_a_file_leaves_out_is_what_a_recovery_starts_with ... ok
+test sprite::tests::blurs_are_made_once_and_kept ... ok
+test sprite::tests::capture_keeps_coverage_where_it_was_drawn ... ok
+test sprite::tests::capture_starts_on_a_whole_pixel ... ok
+test surface::spr::tests::only_a_pentile_layout_and_the_known_properties_are_set_up ... ok
+test sprite::tests::drawing_places_scales_and_fades ... ok
+test surface::spr::tests::the_pentile_setup_is_laid_out_as_the_driver_s_structure ... ok
+test surface::spr::tests::the_layout_is_read_from_the_capabilities ... ok
+test icons::tests::every_glyph_reads_and_stands_in_the_middle_of_its_tile_clear_of_its_edge ... ok
+test surface::tests::reads_the_topology_of_the_named_mode ... ok
+test term::tests::ctrl_held_makes_the_next_character_a_control_code ... ok
+test term::tests::named_colours_come_from_the_page_and_the_cube ... ok
+test term::tests::arrows_follow_the_mode_the_program_asked_for ... ok
+test app::wipe::tests::erasing_that_ends_well_leaves_nothing_to_choose ... ok
+test term::tests::keys_send_what_a_terminal_sends ... ok
+test term::tests::what_the_shell_writes_shows_and_scrolls_back ... ok
+test widgets::tests::the_bars_round_button_mirrors_the_back_control_and_centres_its_glyph ... ok
+test app::wlan::tests::the_wlan_page_joins_a_network_with_its_password_and_leaves_it ... ok
+test widgets::tests::the_lock_opens_its_shackle_up_with_its_right_leg_out_and_its_keyhole_cut ... ok
+test files::tests::the_path_goes_up_by_its_capsules_and_shows_its_end_when_long ... ok
+test widgets::tests::the_network_details_icons_stand_in_the_middle_of_their_place ... ok
+test app::wipe::tests::parts_waiting_on_a_locked_user_erase_nothing_and_send_the_user_home_to_decrypt ... ok
+test app::wlan::tests::a_choice_shows_held_down_while_touched ... ok
+test widgets::tests::the_marks_stand_in_the_stock_order_and_spacing_left_of_the_battery ... ok
+test app::update::tests::the_update_page_asks_for_the_newest_system_and_downloads_its_full_package_to_install ... ok
+test widgets::tests::the_wlan_fan_lights_as_many_arcs_as_the_signal_and_the_padlock_stands_as_asked ... ok
+test app::wlan::tests::the_status_bar_shows_the_network_joined_and_how_fast_data_goes_without_the_page_drawn_again ... ok
+test app::wlan::tests::a_networks_round_button_opens_its_details_and_its_row_joins_it ... ok
+test widgets::tests::a_list_of_choices_opens_where_the_stock_one_does_and_ticks_the_one_taken ... ok
+test widgets::tests::the_battery_fills_its_level_in_the_colour_of_its_state ... ok
+test app::wlan::tests::a_refused_password_is_asked_for_again_from_the_networks_row ... ok
+test font::tests::a_line_is_as_tall_as_the_stock_search_fields_cursor ... ok
+test app::wlan::tests::a_network_is_added_by_hand_with_its_name_protection_and_password ... ok
+test files::tests::a_long_name_keeps_its_start_and_its_extension ... ok
+test widgets::tests::digits_are_cut_out_of_a_plain_fill_and_white_over_a_coloured_one ... ok
+test widgets::tests::the_slot_is_cut_out_of_a_badge_as_the_stock_bar_draws_nfc ... ok
+test widgets::tests::a_path_too_long_for_a_line_breaks_after_a_slash ... ok
+test widgets::tests::the_bolts_stand_past_the_battery_as_the_stock_bar_draws_them ... ok
+test widgets::tests::the_network_joined_shows_in_the_status_bar_where_the_stock_one_does ... ok
+test widgets::tests::the_search_cursor_stands_where_the_stock_field_puts_it ... ok
+test editor::tests::the_card_sits_under_the_caption_and_the_cursor_shows_where_it_is ... ok
+test widgets::tests::wrapping_keeps_brackets_punctuation_and_words_with_their_text ... ok
+test app::wipe::tests::the_wipe_page_erases_everything_or_the_parts_chosen ... ok
+test app::wlan::tests::a_network_added_by_hand_is_turned_down_for_a_name_too_long_and_joined_open_without_its_password ... ok
+test app::terminal::tests::the_bars_round_button_darkens_under_a_finger_on_the_frames_drawn ... ok
+test lang::tests::the_typeface_draws_every_text_the_pages_write ... ok
+test app::draw::tests::a_page_drawn_a_band_at_a_time_is_the_page_drawn_whole ... ok
+
+test result: ok. 336 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.77s
+
+     Running unittests src/lib.rs (<WSL_HOME>/skyward-target/release/build/skyward-vab/290576fe4be0d61c/out/skyward_vab-290576fe4be0d61c)
+
+running 16 tests
+test snapshots::tests::a_device_is_read_as_a_table_names_it ... ok
+test snapshots::tests::a_merge_is_measured_from_what_was_allocated_as_it_began ... ok
+test snapshots::tests::a_partition_the_update_shrank_merges_first_where_snapuserd_merges_it ... ok
+test snapshots::tests::a_snapshots_status_line_is_read_as_the_kernel_writes_it ... ok
+test snapshots::tests::the_bootloader_hears_of_a_state_that_keeps_it_from_erasing_before_it_is_written ... ok
+test snapshots::tests::a_partition_reads_through_a_snapshot_the_update_made_and_has_not_merged ... ok
+test tests::a_state_written_by_name_as_libsnapshot_once_wrote_it_is_read ... ok
+test snapshots::tests::the_slot_reads_through_snapshots_where_the_update_went_to_it_and_waits_or_merges ... ok
+test tests::a_status_keeps_every_field_it_is_written_with ... ok
+test tests::empty_state_file_means_no_update ... ok
+test tests::slot_round_trip ... ok
+test tests::update_states_map_to_phases ... ok
+test tests::unknown_state_value_is_an_error ... ok
+test tests::erasing_waits_only_where_androids_recovery_has_to_merge_or_give_the_update_up ... ok
+test tests::an_update_is_read_with_the_slot_it_came_from_once_that_is_written ... ok
+test snapshots::tests::a_state_moved_on_keeps_what_describes_the_update_and_tells_the_bootloader ... ok
+
+test result: ok. 16 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_backup
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_binder
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_block
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_bootimg
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_config
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_crypto
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_files
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_info
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_install
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_lp
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_modules
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_mtp
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_net
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_omapi
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_programs
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_sys
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_systems
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_ui
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests skyward_vab
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

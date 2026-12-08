@@ -1,0 +1,178 @@
+"""Sign one Marble candidate partition and its exact active-slot AVB descriptions."""
+import hashlib
+import json
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+
+out, work, key = map(Path, sys.argv[1:4])
+archive = out.parent
+sys.path.insert(0, str(archive / "tools"))
+import avbtool
+
+avb = avbtool.Avb()
+tool = archive / "tools/avbtool.py"
+rollback = out / "rollback"
+baseline = out / "als-isolated-signed"
+base_root = baseline / "vbmeta_a.img"
+base_vendor = baseline / "vendor_a.img"
+base_dlkm = baseline / "vendor_dlkm_a.img"
+base_recovery = rollback / "recovery-skyward-marble-6.6-fastbootd-r16-OFFLINE.img"
+base_system = rollback / "vbmeta_system_a.img"
+
+BASELINE = {
+    base_root: "f1fbdb787303f20f04480da4b88f24bcfb8bbecd9d22c0bc3b36022d5175d001",
+    base_vendor: "e9f6ca3896f8e855f444d4f49ac0bfa8224758b6c5cae67db40831a7a7b6583f",
+    base_dlkm: "4c4ab139c1cd0227ac388274997e177a775b51198a2479babfede845c023245e",
+    base_recovery: "f76aa2536903699d864394a938e4b0ace799d2fdfa098a7555ea8bd03a7fc5dc",
+    base_system: "19257a52de8eafe1af783e2ca9e3a98e1a643533e567521bb5721939f9d0dcd5",
+}
+
+def sha(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+def run(*args):
+    subprocess.run([str(a) for a in args], check=True)
+
+def parse(path):
+    image = avbtool.ImageHandler(str(path), read_only=True)
+    try:
+        footer, h, ds, _ = avb._parse_image(image)
+        image.seek(footer.vbmeta_offset if footer else 0)
+        auth_end = h.SIZE + h.authentication_data_block_size
+        blob = image.read(auth_end + h.auxiliary_data_block_size)
+        start = auth_end + h.public_key_offset
+        assert avbtool.verify_vbmeta_signature(h, blob), path
+        return h, ds, blob[start:start+h.public_key_size]
+    finally:
+        image._image.close()
+
+def descriptor(items, name, kind):
+    match, = [x for x in items if isinstance(x, kind) and x.partition_name == name]
+    return match
+
+def check_payload(desc, directory, image):
+    reader = avbtool.ImageHandler(str(image), read_only=True)
+    try:
+        assert desc.verify(str(directory), ".img", {}, reader, False)
+    finally:
+        reader._image.close()
+
+assert subprocess.check_output(["findmnt", "-T", work.parent, "-no", "FSTYPE"],
+                               text=True).strip() == "ext4"
+for image, digest in BASELINE.items():
+    assert sha(image) == digest, image
+work.mkdir()
+verified_key = avbtool.RSAPublicKey(str(key)).encode()
+old_root, old_items, old_key = parse(base_root)
+assert old_root.algorithm_type == 1 and old_root.flags == 0
+assert old_root.public_key_metadata_size == 0
+chain_cls = avbtool.AvbChainPartitionDescriptor
+sys_chain = descriptor(old_items, "vbmeta_system", chain_cls)
+assert parse(base_system)[2] == sys_chain.public_key
+recovery_chain = descriptor(old_items, "recovery", chain_cls)
+rec_header, rec_desc, _ = parse(base_recovery)
+assert rec_header.algorithm_type == 0
+(work / "recovery.img").symlink_to(base_recovery)
+check_payload(descriptor(rec_desc, "recovery", avbtool.AvbHashDescriptor), work, base_recovery)
+
+tree_cls = avbtool.AvbHashtreeDescriptor
+
+assert verified_key == old_key, "requires the same trusted baseline key"
+partition = "vendor"
+base = base_vendor
+destination = out / "wallet-on-isolated-als-signed"
+destination.mkdir()
+(work / "vendor_dlkm.img").symlink_to(base_dlkm)
+dlkm = descriptor(old_items, "vendor_dlkm", tree_cls)
+assert parse(base_dlkm)[2] == verified_key
+assert descriptor(parse(base_dlkm)[1], "vendor_dlkm", tree_cls).encode() == dlkm.encode()
+check_payload(dlkm, work, base_root)
+prev, prev_items, prev_key = parse(base)
+prior_tree, = prev_items
+assert prev_key == old_key and prev.flags == prior_tree.flags == 0
+assert prior_tree.encode() == descriptor(old_items, partition, tree_cls).encode()
+assert not prior_tree.fec_size and prior_tree.hash_block_size == prior_tree.data_block_size
+payload = work / (partition + ".img")
+
+unsigned = work.parent / "wallet-on-isolated-als/vendor.payload.img"
+manifest = json.loads((out / "wallet-on-isolated-als-vendor-verification.json").read_text())
+assert manifest["baseline_sha256"] == BASELINE[base_vendor]
+assert manifest["isolated_als_files_preserved"]
+assert sha(unsigned) == manifest["unsigned_payload_sha256"]
+shutil.copyfile(unsigned, payload)
+size = base.stat().st_size
+maximum = subprocess.check_output([
+    sys.executable, str(tool), "add_hashtree_footer", "--calc_max_image_size",
+    "--partition_size", str(size), "--block_size", str(prior_tree.data_block_size),
+    "--hash_algorithm", prior_tree.hash_algorithm, "--do_not_generate_fec",
+], text=True)
+assert payload.stat().st_size <= int(maximum), (partition, payload.stat().st_size, maximum)
+run(sys.executable, tool, "add_hashtree_footer", "--image", payload, "--partition_size", size,
+    "--partition_name", partition, "--hash_algorithm", prior_tree.hash_algorithm,
+    "--salt", prior_tree.salt.hex(), "--block_size", prior_tree.data_block_size,
+    "--do_not_generate_fec", "--algorithm", "SHA256_RSA2048", "--key", key,
+    "--rollback_index", prev.rollback_index, "--rollback_index_location", prev.rollback_index_location,
+    "--flags", prev.flags, "--internal_release_string", prev.release_string)
+run(sys.executable, tool, "verify_image", "--image", payload, "--key", key)
+header, new_items, payload_key = parse(payload)
+new_tree, = new_items
+assert payload_key == verified_key and header.flags == new_tree.flags == 0
+assert new_tree.root_digest != prior_tree.root_digest
+assert new_tree.salt == prior_tree.salt and new_tree.hash_algorithm == prior_tree.hash_algorithm
+target = destination / (partition + "_a.img")
+shutil.copyfile(payload, target)
+assert target.stat().st_size == size and sha(target) == sha(payload)
+
+variants = {"vbmeta_a.img": {partition: new_tree}}
+verified_variants = {}
+for filename, substitutions in variants.items():
+    descriptors = [
+        substitutions.get(d.partition_name, d) if isinstance(d, tree_cls) else d
+        for d in old_items
+    ]
+    data = avb._generate_vbmeta_blob(
+        algorithm_name="SHA256_RSA2048", key_path=str(key), public_key_metadata_path=None,
+        descriptors=descriptors, chain_partitions=None, rollback_index=old_root.rollback_index,
+        flags=old_root.flags, rollback_index_location=old_root.rollback_index_location,
+        props=None, props_from_file=None, kernel_cmdlines=None, setup_rootfs_from_kernel=None,
+        ht_desc_to_setup=None, include_descriptors_from_image=None, signing_helper=None,
+        signing_helper_with_files=None, release_string=old_root.release_string,
+        append_to_release_string=None, required_libavb_version_minor=old_root.required_libavb_version_minor,
+    )
+    assert len(data) <= base_root.stat().st_size
+    signed_root = destination / filename
+    signed_root.write_bytes(data + bytes(base_root.stat().st_size - len(data)))
+    candidate_root, candidate_items, root_key = parse(signed_root)
+    assert root_key == verified_key
+    for field in ("algorithm_type", "flags", "required_libavb_version_major", "required_libavb_version_minor",
+                  "rollback_index", "rollback_index_location", "release_string", "public_key_metadata_size"):
+        assert getattr(candidate_root, field) == getattr(old_root, field), field
+    assert len(candidate_items) == len(old_items)
+    changed = {c.partition_name for b, c in zip(old_items, candidate_items) if b.encode() != c.encode()}
+    assert changed == substitutions.keys()
+    for p in changed:
+        check_payload(descriptor(candidate_items, p, tree_cls), work, signed_root)
+    verified_variants[filename] = {"sha256": sha(signed_root), "changed_descriptors": sorted(changed)}
+
+
+assert set(verified_variants["vbmeta_a.img"]["changed_descriptors"]) == {"vendor"}
+report = {
+    "category": "wallet_on_isolated_als",
+    "payload": {"file": target.name, "sha256": sha(target), "size": size},
+    "roots": verified_variants,
+    "baseline_hashes": {path.name: digest for path, digest in BASELINE.items()},
+    "same_key_as_isolated_als": True,
+    "public_key_sha1": hashlib.sha1(verified_key).hexdigest(),
+    "root_flags": old_root.flags,
+    "partition_resize": False,
+    "changed_hash_tree_fully_verified": True,
+    "same_vendor_dlkm_descriptor_and_hash_tree_verified": True,
+    "existing_vbmeta_system_signer_verified": True,
+    "existing_r16_payload_hash_verified": True,
+}
+(destination / "verification.json").write_text(json.dumps(report, indent=2) + "\n")
+print(json.dumps(report, indent=2))

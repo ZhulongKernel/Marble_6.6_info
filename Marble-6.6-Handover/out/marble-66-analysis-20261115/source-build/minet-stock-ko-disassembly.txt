@@ -1,0 +1,2135 @@
+
+<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/stock/dlkm-files/minet.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+0000000000000000 <__cfi_check>:
+       0: d503245f     	bti	c
+       4: d2848888     	mov	x8, #0x2444             // =9284
+       8: f2a52488     	movk	x8, #0x2924, lsl #16
+       c: f2d487c8     	movk	x8, #0xa43e, lsl #32
+      10: f2e05668     	movk	x8, #0x2b3, lsl #48
+      14: eb08001f     	cmp	x0, x8
+      18: 540002cd     	b.le	0x70 <__cfi_check+0x70>
+      1c: d28488a8     	mov	x8, #0x2445             // =9285
+      20: f2a52488     	movk	x8, #0x2924, lsl #16
+      24: f2d487c8     	movk	x8, #0xa43e, lsl #32
+      28: f2e05668     	movk	x8, #0x2b3, lsl #48
+      2c: eb08001f     	cmp	x0, x8
+      30: 540003e0     	b.eq	0xac <__cfi_check+0xac>
+      34: d28dd248     	mov	x8, #0x6e92             // =28306
+      38: f2b7c248     	movk	x8, #0xbe12, lsl #16
+      3c: f2c338e8     	movk	x8, #0x19c7, lsl #32
+      40: f2ec83a8     	movk	x8, #0x641d, lsl #48
+      44: eb08001f     	cmp	x0, x8
+      48: 54000380     	b.eq	0xb8 <__cfi_check+0xb8>
+      4c: d2979aa8     	mov	x8, #0xbcd5             // =48341
+      50: f2af5b08     	movk	x8, #0x7ad8, lsl #16
+      54: f2d41f68     	movk	x8, #0xa0fb, lsl #32
+      58: f2efc088     	movk	x8, #0x7e04, lsl #48
+      5c: eb08001f     	cmp	x0, x8
+      60: 54000421     	b.ne	0xe4 <__cfi_check+0xe4>
+      64: 90000008     	adrp	x8, 0x0 <__cfi_check>
+		0000000000000064:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x1998
+      68: 91000108     	add	x8, x8, #0x0
+		0000000000000068:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x1998
+      6c: 14000015     	b	0xc0 <__cfi_check+0xc0>
+      70: d28926c8     	mov	x8, #0x4936             // =18742
+      74: f2b24448     	movk	x8, #0x9222, lsl #16
+      78: f2db3cc8     	movk	x8, #0xd9e6, lsl #32
+      7c: f2f18028     	movk	x8, #0x8c01, lsl #48
+      80: eb08001f     	cmp	x0, x8
+      84: 54000240     	b.eq	0xcc <__cfi_check+0xcc>
+      88: d2857488     	mov	x8, #0x2ba4             // =11172
+      8c: f2a9d948     	movk	x8, #0x4eca, lsl #16
+      90: f2da1f68     	movk	x8, #0xd0fb, lsl #32
+      94: f2f65028     	movk	x8, #0xb281, lsl #48
+      98: eb08001f     	cmp	x0, x8
+      9c: 54000241     	b.ne	0xe4 <__cfi_check+0xe4>
+      a0: 90000008     	adrp	x8, 0x0 <__cfi_check>
+		00000000000000a0:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x19a8
+      a4: 91000108     	add	x8, x8, #0x0
+		00000000000000a4:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x19a8
+      a8: 14000006     	b	0xc0 <__cfi_check+0xc0>
+      ac: 90000008     	adrp	x8, 0x0 <__cfi_check>
+		00000000000000ac:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x19a0
+      b0: 91000108     	add	x8, x8, #0x0
+		00000000000000b0:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x19a0
+      b4: 14000003     	b	0xc0 <__cfi_check+0xc0>
+      b8: 90000008     	adrp	x8, 0x0 <__cfi_check>
+		00000000000000b8:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x19c0
+      bc: 91000108     	add	x8, x8, #0x0
+		00000000000000bc:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x19c0
+      c0: eb08003f     	cmp	x1, x8
+      c4: 54000101     	b.ne	0xe4 <__cfi_check+0xe4>
+      c8: d65f03c0     	ret
+      cc: 90000008     	adrp	x8, 0x0 <__cfi_check>
+		00000000000000cc:  R_AARCH64_ADR_PREL_PG_HI21	.text+0x19b0
+      d0: 91000108     	add	x8, x8, #0x0
+		00000000000000d0:  R_AARCH64_ADD_ABS_LO12_NC	.text+0x19b0
+      d4: cb080028     	sub	x8, x1, x8
+      d8: 93c80d08     	ror	x8, x8, #0x3
+      dc: f100091f     	cmp	x8, #0x2
+      e0: 54ffff43     	b.lo	0xc8 <__cfi_check+0xc8>
+      e4: d503233f     	paciasp
+      e8: f81f0ffe     	str	x30, [sp, #-0x10]!
+      ec: aa0203e0     	mov	x0, x2
+      f0: 94000000     	bl	0xf0 <__cfi_check+0xf0>
+		00000000000000f0:  R_AARCH64_CALL26	__cfi_check_fail
+      f4: f84107fe     	ldr	x30, [sp], #0x10
+      f8: d50323bf     	autiasp
+      fc: d65f03c0     	ret
+     100: d503233f     	paciasp
+     104: d4200020     	brk	#0x1
+
+0000000000000108 <add_new_flow>:
+     108: d503233f     	paciasp
+     10c: f800865e     	str	x30, [x18], #0x8
+     110: a9bc7bfd     	stp	x29, x30, [sp, #-0x40]!
+     114: f9000bf7     	str	x23, [sp, #0x10]
+     118: a90257f6     	stp	x22, x21, [sp, #0x20]
+     11c: a9034ff4     	stp	x20, x19, [sp, #0x30]
+     120: 910003fd     	mov	x29, sp
+     124: b40004a0     	cbz	x0, 0x1b8 <add_new_flow+0xb0>
+     128: 90000008     	adrp	x8, 0x0 <__cfi_check>
+		0000000000000128:  R_AARCH64_ADR_PREL_PG_HI21	kmalloc_caches+0x38
+     12c: aa0003f3     	mov	x19, x0
+     130: f9400100     	ldr	x0, [x8]
+		0000000000000130:  R_AARCH64_LDST64_ABS_LO12_NC	kmalloc_caches+0x38
+     134: 52814401     	mov	w1, #0xa20              // =2592
+     138: 52800902     	mov	w2, #0x48               // =72
+     13c: 94000000     	bl	0x13c <add_new_flow+0x34>
+		000000000000013c:  R_AARCH64_CALL26	kmem_cache_alloc_trace
+     140: aa0003f4     	mov	x20, x0
+     144: b40002a0     	cbz	x0, 0x198 <add_new_flow+0x90>
+     148: aa1403f5     	mov	x21, x20
+     14c: f900229f     	str	xzr, [x20, #0x40]
+     150: a902fe9f     	stp	xzr, xzr, [x20, #0x28]
+     154: a901fe9f     	stp	xzr, xzr, [x20, #0x18]
+     158: a900fe9f     	stp	xzr, xzr, [x20, #0x8]
+     15c: f900029f     	str	xzr, [x20]
+     160: f8038ebf     	str	xzr, [x21, #0x38]!
+     164: f9400a76     	ldr	x22, [x19, #0x10]
+     168: 91002277     	add	x23, x19, #0x8
+     16c: aa1503e0     	mov	x0, x21
+     170: aa1703e2     	mov	x2, x23
+     174: aa1603e1     	mov	x1, x22
+     178: 94000000     	bl	0x178 <add_new_flow+0x70>
+		0000000000000178:  R_AARCH64_CALL26	__list_add_valid
+     17c: 36000080     	tbz	w0, #0x0, 0x18c <add_new_flow+0x84>
+     180: f9000a75     	str	x21, [x19, #0x10]
+     184: a903da97     	stp	x23, x22, [x20, #0x38]
+     188: f90002d5     	str	x21, [x22]
+     18c: b9400268     	ldr	w8, [x19]
+     190: 11000508     	add	w8, w8, #0x1
+     194: b9000268     	str	w8, [x19]
+     198: aa1403e0     	mov	x0, x20
+     19c: a9434ff4     	ldp	x20, x19, [sp, #0x30]
+     1a0: a94257f6     	ldp	x22, x21, [sp, #0x20]
+     1a4: f9400bf7     	ldr	x23, [sp, #0x10]
+     1a8: a8c47bfd     	ldp	x29, x30, [sp], #0x40
+     1ac: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+     1b0: d50323bf     	autiasp
+     1b4: d65f03c0     	ret
+     1b8: 90000000     	adrp	x0, 0x0 <__cfi_check>
+		00000000000001b8:  R_AARCH64_ADR_PREL_PG_HI21	.rodata
+     1bc: 90000001     	adrp	x1, 0x0 <__cfi_check>
+		00000000000001bc:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x13
+     1c0: 91000000     	add	x0, x0, #0x0
+		00000000000001c0:  R_AARCH64_ADD_ABS_LO12_NC	.rodata
+     1c4: 91000021     	add	x1, x1, #0x0
+		00000000000001c4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x13
+     1c8: 94000000     	bl	0x1c8 <add_new_flow+0xc0>
+		00000000000001c8:  R_AARCH64_CALL26	printk
+     1cc: aa1f03f4     	mov	x20, xzr
+     1d0: 17fffff2     	b	0x198 <add_new_flow+0x90>
+
+00000000000001d4 <match_flow>:
+     1d4: d503233f     	paciasp
+     1d8: f8408c08     	ldr	x8, [x0, #0x8]!
+     1dc: eb00011f     	cmp	x8, x0
+     1e0: 54000420     	b.eq	0x264 <match_flow+0x90>
+     1e4: 79400429     	ldrh	w9, [x1, #0x2]
+     1e8: 14000008     	b	0x208 <match_flow+0x34>
+     1ec: b940090b     	ldr	w11, [x8, #0x8]
+     1f0: b940082c     	ldr	w12, [x1, #0x8]
+     1f4: 6b0c017f     	cmp	w11, w12
+     1f8: 54000380     	b.eq	0x268 <match_flow+0x94>
+     1fc: eb00015f     	cmp	x10, x0
+     200: aa0a03e8     	mov	x8, x10
+     204: 54000300     	b.eq	0x264 <match_flow+0x90>
+     208: 785ca10b     	ldurh	w11, [x8, #-0x36]
+     20c: f940010a     	ldr	x10, [x8]
+     210: 6b09017f     	cmp	w11, w9
+     214: 54ffff41     	b.ne	0x1fc <match_flow+0x28>
+     218: 385c8d0b     	ldrb	w11, [x8, #-0x38]!
+     21c: 3940002c     	ldrb	w12, [x1]
+     220: 6b0c017f     	cmp	w11, w12
+     224: 54fffec1     	b.ne	0x1fc <match_flow+0x28>
+     228: 7940090b     	ldrh	w11, [x8, #0x4]
+     22c: 7940082c     	ldrh	w12, [x1, #0x4]
+     230: 6b0c017f     	cmp	w11, w12
+     234: 54fffe41     	b.ne	0x1fc <match_flow+0x28>
+     238: 7100093f     	cmp	w9, #0x2
+     23c: 54fffd80     	b.eq	0x1ec <match_flow+0x18>
+     240: f940050b     	ldr	x11, [x8, #0x8]
+     244: f940042c     	ldr	x12, [x1, #0x8]
+     248: eb0c017f     	cmp	x11, x12
+     24c: 54fffd81     	b.ne	0x1fc <match_flow+0x28>
+     250: f940090b     	ldr	x11, [x8, #0x10]
+     254: f940082c     	ldr	x12, [x1, #0x10]
+     258: eb0c017f     	cmp	x11, x12
+     25c: 54fffd01     	b.ne	0x1fc <match_flow+0x28>
+     260: 14000002     	b	0x268 <match_flow+0x94>
+     264: aa1f03e8     	mov	x8, xzr
+     268: aa0803e0     	mov	x0, x8
+     26c: d50323bf     	autiasp
+     270: d65f03c0     	ret
+
+0000000000000274 <add_new_app>:
+     274: d503233f     	paciasp
+     278: f800865e     	str	x30, [x18], #0x8
+     27c: a9bc7bfd     	stp	x29, x30, [sp, #-0x40]!
+     280: f9000bf7     	str	x23, [sp, #0x10]
+     284: a90257f6     	stp	x22, x21, [sp, #0x20]
+     288: a9034ff4     	stp	x20, x19, [sp, #0x30]
+     28c: 910003fd     	mov	x29, sp
+     290: b40004c0     	cbz	x0, 0x328 <add_new_app+0xb4>
+     294: 90000008     	adrp	x8, 0x0 <__cfi_check>
+		0000000000000294:  R_AARCH64_ADR_PREL_PG_HI21	kmalloc_caches+0x38
+     298: aa0003f3     	mov	x19, x0
+     29c: f9400100     	ldr	x0, [x8]
+		000000000000029c:  R_AARCH64_LDST64_ABS_LO12_NC	kmalloc_caches+0x38
+     2a0: 52814401     	mov	w1, #0xa20              // =2592
+     2a4: 52800602     	mov	w2, #0x30               // =48
+     2a8: 94000000     	bl	0x2a8 <add_new_app+0x34>
+		00000000000002a8:  R_AARCH64_CALL26	kmem_cache_alloc_trace
+     2ac: aa0003f4     	mov	x20, x0
+     2b0: b40002c0     	cbz	x0, 0x308 <add_new_app+0x94>
+     2b4: aa1403e8     	mov	x8, x20
+     2b8: aa1403f5     	mov	x21, x20
+     2bc: f8010d1f     	str	xzr, [x8, #0x10]!
+     2c0: f900169f     	str	xzr, [x20, #0x28]
+     2c4: a9007e9f     	stp	xzr, xzr, [x20]
+     2c8: f8020ebf     	str	xzr, [x21, #0x20]!
+     2cc: f9000108     	str	x8, [x8]
+     2d0: f9000e88     	str	x8, [x20, #0x18]
+     2d4: f9400a76     	ldr	x22, [x19, #0x10]
+     2d8: 91002277     	add	x23, x19, #0x8
+     2dc: aa1503e0     	mov	x0, x21
+     2e0: aa1703e2     	mov	x2, x23
+     2e4: aa1603e1     	mov	x1, x22
+     2e8: 94000000     	bl	0x2e8 <add_new_app+0x74>
+		00000000000002e8:  R_AARCH64_CALL26	__list_add_valid
+     2ec: 36000080     	tbz	w0, #0x0, 0x2fc <add_new_app+0x88>
+     2f0: f9000a75     	str	x21, [x19, #0x10]
+     2f4: a9025a97     	stp	x23, x22, [x20, #0x20]
+     2f8: f90002d5     	str	x21, [x22]
+     2fc: b9400268     	ldr	w8, [x19]
+     300: 11000508     	add	w8, w8, #0x1
+     304: b9000268     	str	w8, [x19]
+     308: aa1403e0     	mov	x0, x20
+     30c: a9434ff4     	ldp	x20, x19, [sp, #0x30]
+     310: a94257f6     	ldp	x22, x21, [sp, #0x20]
+     314: f9400bf7     	ldr	x23, [sp, #0x10]
+     318: a8c47bfd     	ldp	x29, x30, [sp], #0x40
+     31c: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+     320: d50323bf     	autiasp
+     324: d65f03c0     	ret
+     328: 90000000     	adrp	x0, 0x0 <__cfi_check>
+		0000000000000328:  R_AARCH64_ADR_PREL_PG_HI21	.rodata
+     32c: 90000001     	adrp	x1, 0x0 <__cfi_check>
+		000000000000032c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4c
+     330: 91000000     	add	x0, x0, #0x0
+		0000000000000330:  R_AARCH64_ADD_ABS_LO12_NC	.rodata
+     334: 91000021     	add	x1, x1, #0x0
+		0000000000000334:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4c
+     338: 94000000     	bl	0x338 <add_new_app+0xc4>
+		0000000000000338:  R_AARCH64_CALL26	printk
+     33c: aa1f03f4     	mov	x20, xzr
+     340: 17fffff2     	b	0x308 <add_new_app+0x94>
+
+0000000000000344 <match_app>:
+     344: d503233f     	paciasp
+     348: 91002008     	add	x8, x0, #0x8
+     34c: aa0803e9     	mov	x9, x8
+     350: f9400129     	ldr	x9, [x9]
+     354: eb08013f     	cmp	x9, x8
+     358: 540000e0     	b.eq	0x374 <match_app+0x30>
+     35c: b85e412a     	ldur	w10, [x9, #-0x1c]
+     360: 6b01015f     	cmp	w10, w1
+     364: 54ffff61     	b.ne	0x350 <match_app+0xc>
+     368: d1008120     	sub	x0, x9, #0x20
+     36c: d50323bf     	autiasp
+     370: d65f03c0     	ret
+     374: aa1f03e0     	mov	x0, xzr
+     378: d50323bf     	autiasp
+     37c: d65f03c0     	ret
+
+0000000000000380 <merge_one_app_flow>:
+     380: d503233f     	paciasp
+     384: f800865e     	str	x30, [x18], #0x8
+     388: a9ba7bfd     	stp	x29, x30, [sp, #-0x60]!
+     38c: f9000bfb     	str	x27, [sp, #0x10]
+     390: a90267fa     	stp	x26, x25, [sp, #0x20]
+     394: a9035ff8     	stp	x24, x23, [sp, #0x30]
+     398: a90457f6     	stp	x22, x21, [sp, #0x40]
+     39c: a9054ff4     	stp	x20, x19, [sp, #0x50]
+     3a0: 910003fd     	mov	x29, sp
+     3a4: 91001075     	add	x21, x3, #0x4
+     3a8: 2a0003f7     	mov	w23, w0
+     3ac: aa1503e0     	mov	x0, x21
+     3b0: aa0303f6     	mov	x22, x3
+     3b4: aa0203f3     	mov	x19, x2
+     3b8: aa0103f4     	mov	x20, x1
+     3bc: 94000000     	bl	0x3bc <merge_one_app_flow+0x3c>
+		00000000000003bc:  R_AARCH64_CALL26	_raw_spin_lock_bh
+     3c0: 910022d8     	add	x24, x22, #0x8
+     3c4: aa1803e8     	mov	x8, x24
+     3c8: f9400108     	ldr	x8, [x8]
+     3cc: eb18011f     	cmp	x8, x24
+     3d0: 540000c0     	b.eq	0x3e8 <merge_one_app_flow+0x68>
+     3d4: b85e4109     	ldur	w9, [x8, #-0x1c]
+     3d8: 6b17013f     	cmp	w9, w23
+     3dc: 54ffff61     	b.ne	0x3c8 <merge_one_app_flow+0x48>
+     3e0: f100611a     	subs	x26, x8, #0x18
+     3e4: 540003e1     	b.ne	0x460 <merge_one_app_flow+0xe0>
+     3e8: b40011b6     	cbz	x22, 0x61c <merge_one_app_flow+0x29c>
+     3ec: 90000008     	adrp	x8, 0x0 <__cfi_check>
+		00000000000003ec:  R_AARCH64_ADR_PREL_PG_HI21	kmalloc_caches+0x38
+     3f0: f9400100     	ldr	x0, [x8]
+		00000000000003f0:  R_AARCH64_LDST64_ABS_LO12_NC	kmalloc_caches+0x38
+     3f4: 52814401     	mov	w1, #0xa20              // =2592
+     3f8: 52800602     	mov	w2, #0x30               // =48
+     3fc: 94000000     	bl	0x3fc <merge_one_app_flow+0x7c>
+		00000000000003fc:  R_AARCH64_CALL26	kmem_cache_alloc_trace
+     400: aa0003f9     	mov	x25, x0
+     404: b40002c0     	cbz	x0, 0x45c <merge_one_app_flow+0xdc>
+     408: aa1903e8     	mov	x8, x25
+     40c: aa1903fa     	mov	x26, x25
+     410: f8010d1f     	str	xzr, [x8, #0x10]!
+     414: f900173f     	str	xzr, [x25, #0x28]
+     418: a9007f3f     	stp	xzr, xzr, [x25]
+     41c: f8020f5f     	str	xzr, [x26, #0x20]!
+     420: f9000108     	str	x8, [x8]
+     424: f9000f28     	str	x8, [x25, #0x18]
+     428: f9400adb     	ldr	x27, [x22, #0x10]
+     42c: aa1a03e0     	mov	x0, x26
+     430: aa1803e2     	mov	x2, x24
+     434: aa1b03e1     	mov	x1, x27
+     438: 94000000     	bl	0x438 <merge_one_app_flow+0xb8>
+		0000000000000438:  R_AARCH64_CALL26	__list_add_valid
+     43c: 36000080     	tbz	w0, #0x0, 0x44c <merge_one_app_flow+0xcc>
+     440: f9000ada     	str	x26, [x22, #0x10]
+     444: a9026f38     	stp	x24, x27, [x25, #0x20]
+     448: f900037a     	str	x26, [x27]
+     44c: b94002c8     	ldr	w8, [x22]
+     450: b9000737     	str	w23, [x25, #0x4]
+     454: 11000908     	add	w8, w8, #0x2
+     458: b90002c8     	str	w8, [x22]
+     45c: 9100233a     	add	x26, x25, #0x8
+     460: aa1503e0     	mov	x0, x21
+     464: 94000000     	bl	0x464 <merge_one_app_flow+0xe4>
+		0000000000000464:  R_AARCH64_CALL26	_raw_spin_unlock_bh
+     468: 91001355     	add	x21, x26, #0x4
+     46c: aa1503e0     	mov	x0, x21
+     470: 94000000     	bl	0x470 <merge_one_app_flow+0xf0>
+		0000000000000470:  R_AARCH64_CALL26	_raw_spin_lock_bh
+     474: aa1a03f6     	mov	x22, x26
+     478: f8408ec8     	ldr	x8, [x22, #0x8]!
+     47c: eb16011f     	cmp	x8, x22
+     480: 540005e0     	b.eq	0x53c <merge_one_app_flow+0x1bc>
+     484: 79400689     	ldrh	w9, [x20, #0x2]
+     488: 14000008     	b	0x4a8 <merge_one_app_flow+0x128>
+     48c: b940090b     	ldr	w11, [x8, #0x8]
+     490: b9400a8c     	ldr	w12, [x20, #0x8]
+     494: 6b0c017f     	cmp	w11, w12
+     498: 54000340     	b.eq	0x500 <merge_one_app_flow+0x180>
+     49c: eb16015f     	cmp	x10, x22
+     4a0: aa0a03e8     	mov	x8, x10
+     4a4: 540004c0     	b.eq	0x53c <merge_one_app_flow+0x1bc>
+     4a8: 785ca10b     	ldurh	w11, [x8, #-0x36]
+     4ac: f940010a     	ldr	x10, [x8]
+     4b0: 6b09017f     	cmp	w11, w9
+     4b4: 54ffff41     	b.ne	0x49c <merge_one_app_flow+0x11c>
+     4b8: 385c8d0b     	ldrb	w11, [x8, #-0x38]!
+     4bc: 3940028c     	ldrb	w12, [x20]
+     4c0: 6b0c017f     	cmp	w11, w12
+     4c4: 54fffec1     	b.ne	0x49c <merge_one_app_flow+0x11c>
+     4c8: 7940090b     	ldrh	w11, [x8, #0x4]
+     4cc: 79400a8c     	ldrh	w12, [x20, #0x4]
+     4d0: 6b0c017f     	cmp	w11, w12
+     4d4: 54fffe41     	b.ne	0x49c <merge_one_app_flow+0x11c>
+     4d8: 7100093f     	cmp	w9, #0x2
+     4dc: 54fffd80     	b.eq	0x48c <merge_one_app_flow+0x10c>
+     4e0: f940050b     	ldr	x11, [x8, #0x8]
+     4e4: f940068c     	ldr	x12, [x20, #0x8]
+     4e8: eb0c017f     	cmp	x11, x12
+     4ec: 54fffd81     	b.ne	0x49c <merge_one_app_flow+0x11c>
+     4f0: f940090b     	ldr	x11, [x8, #0x10]
+     4f4: f9400a8c     	ldr	x12, [x20, #0x10]
+     4f8: eb0c017f     	cmp	x11, x12
+     4fc: 54fffd01     	b.ne	0x49c <merge_one_app_flow+0x11c>
+     500: b9400269     	ldr	w9, [x19]
+     504: 29452d0a     	ldp	w10, w11, [x8, #0x28]
+     508: 0b090149     	add	w9, w10, w9
+     50c: b9002909     	str	w9, [x8, #0x28]
+     510: b9400669     	ldr	w9, [x19, #0x4]
+     514: 0b090169     	add	w9, w11, w9
+     518: b9002d09     	str	w9, [x8, #0x2c]
+     51c: b9400a69     	ldr	w9, [x19, #0x8]
+     520: 29462d0a     	ldp	w10, w11, [x8, #0x30]
+     524: 0b090149     	add	w9, w10, w9
+     528: b9003109     	str	w9, [x8, #0x30]
+     52c: b9400e69     	ldr	w9, [x19, #0xc]
+     530: 0b090169     	add	w9, w11, w9
+     534: b9003509     	str	w9, [x8, #0x34]
+     538: b50004e8     	cbnz	x8, 0x5d4 <merge_one_app_flow+0x254>
+     53c: b400065a     	cbz	x26, 0x604 <merge_one_app_flow+0x284>
+     540: 90000008     	adrp	x8, 0x0 <__cfi_check>
+		0000000000000540:  R_AARCH64_ADR_PREL_PG_HI21	kmalloc_caches+0x38
+     544: f9400100     	ldr	x0, [x8]
+		0000000000000544:  R_AARCH64_LDST64_ABS_LO12_NC	kmalloc_caches+0x38
+     548: 52814401     	mov	w1, #0xa20              // =2592
+     54c: 52800902     	mov	w2, #0x48               // =72
+     550: 94000000     	bl	0x550 <merge_one_app_flow+0x1d0>
+		0000000000000550:  R_AARCH64_CALL26	kmem_cache_alloc_trace
+     554: b4000400     	cbz	x0, 0x5d4 <merge_one_app_flow+0x254>
+     558: aa0003f8     	mov	x24, x0
+     55c: f900201f     	str	xzr, [x0, #0x40]
+     560: a902fc1f     	stp	xzr, xzr, [x0, #0x28]
+     564: a901fc1f     	stp	xzr, xzr, [x0, #0x18]
+     568: a900fc1f     	stp	xzr, xzr, [x0, #0x8]
+     56c: f900001f     	str	xzr, [x0]
+     570: f8038f1f     	str	xzr, [x24, #0x38]!
+     574: f9400b59     	ldr	x25, [x26, #0x10]
+     578: aa0003f7     	mov	x23, x0
+     57c: aa1803e0     	mov	x0, x24
+     580: aa1603e2     	mov	x2, x22
+     584: aa1903e1     	mov	x1, x25
+     588: 94000000     	bl	0x588 <merge_one_app_flow+0x208>
+		0000000000000588:  R_AARCH64_CALL26	__list_add_valid
+     58c: 36000080     	tbz	w0, #0x0, 0x59c <merge_one_app_flow+0x21c>
+     590: f9000b58     	str	x24, [x26, #0x10]
+     594: a903e6f6     	stp	x22, x25, [x23, #0x38]
+     598: f9000338     	str	x24, [x25]
+     59c: b9400348     	ldr	w8, [x26]
+     5a0: 11000508     	add	w8, w8, #0x1
+     5a4: b9000348     	str	w8, [x26]
+     5a8: a9402e88     	ldp	x8, x11, [x20]
+     5ac: a9002ee8     	stp	x8, x11, [x23]
+     5b0: a941a289     	ldp	x9, x8, [x20, #0x18]
+     5b4: f9400a8a     	ldr	x10, [x20, #0x10]
+     5b8: a901a2e9     	stp	x9, x8, [x23, #0x18]
+     5bc: f9000aea     	str	x10, [x23, #0x10]
+     5c0: a9402269     	ldp	x9, x8, [x19]
+     5c4: a902a2e9     	stp	x9, x8, [x23, #0x28]
+     5c8: b9400348     	ldr	w8, [x26]
+     5cc: 11000508     	add	w8, w8, #0x1
+     5d0: b9000348     	str	w8, [x26]
+     5d4: aa1503e0     	mov	x0, x21
+     5d8: 94000000     	bl	0x5d8 <merge_one_app_flow+0x258>
+		00000000000005d8:  R_AARCH64_CALL26	_raw_spin_unlock_bh
+     5dc: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+     5e0: a94457f6     	ldp	x22, x21, [sp, #0x40]
+     5e4: a9435ff8     	ldp	x24, x23, [sp, #0x30]
+     5e8: a94267fa     	ldp	x26, x25, [sp, #0x20]
+     5ec: f9400bfb     	ldr	x27, [sp, #0x10]
+     5f0: 2a1f03e0     	mov	w0, wzr
+     5f4: a8c67bfd     	ldp	x29, x30, [sp], #0x60
+     5f8: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+     5fc: d50323bf     	autiasp
+     600: d65f03c0     	ret
+     604: 90000000     	adrp	x0, 0x0 <__cfi_check>
+		0000000000000604:  R_AARCH64_ADR_PREL_PG_HI21	.rodata
+     608: 90000001     	adrp	x1, 0x0 <__cfi_check>
+		0000000000000608:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x13
+     60c: 91000000     	add	x0, x0, #0x0
+		000000000000060c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata
+     610: 91000021     	add	x1, x1, #0x0
+		0000000000000610:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x13
+     614: 94000000     	bl	0x614 <merge_one_app_flow+0x294>
+		0000000000000614:  R_AARCH64_CALL26	printk
+     618: 17ffffef     	b	0x5d4 <merge_one_app_flow+0x254>
+     61c: 90000000     	adrp	x0, 0x0 <__cfi_check>
+		000000000000061c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata
+     620: 90000001     	adrp	x1, 0x0 <__cfi_check>
+		0000000000000620:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4c
+     624: 91000000     	add	x0, x0, #0x0
+		0000000000000624:  R_AARCH64_ADD_ABS_LO12_NC	.rodata
+     628: 91000021     	add	x1, x1, #0x0
+		0000000000000628:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4c
+     62c: 94000000     	bl	0x62c <merge_one_app_flow+0x2ac>
+		000000000000062c:  R_AARCH64_CALL26	printk
+     630: aa1f03f9     	mov	x25, xzr
+     634: 17ffff8a     	b	0x45c <merge_one_app_flow+0xdc>
+
+0000000000000638 <merge_app_flow>:
+     638: d503233f     	paciasp
+     63c: d101c3ff     	sub	sp, sp, #0x70
+     640: f800865e     	str	x30, [x18], #0x8
+     644: a9017bfd     	stp	x29, x30, [sp, #0x10]
+     648: a9026ffc     	stp	x28, x27, [sp, #0x20]
+     64c: a90367fa     	stp	x26, x25, [sp, #0x30]
+     650: a9045ff8     	stp	x24, x23, [sp, #0x40]
+     654: a90557f6     	stp	x22, x21, [sp, #0x50]
+     658: a9064ff4     	stp	x20, x19, [sp, #0x60]
+     65c: 910043fd     	add	x29, sp, #0x10
+     660: 90000008     	adrp	x8, 0x0 <__cfi_check>
+		0000000000000660:  R_AARCH64_ADR_PREL_PG_HI21	kmalloc_caches+0x38
+     664: f9400100     	ldr	x0, [x8]
+		0000000000000664:  R_AARCH64_LDST64_ABS_LO12_NC	kmalloc_caches+0x38
+     668: 52819801     	mov	w1, #0xcc0              // =3264
+     66c: 52800302     	mov	w2, #0x18               // =24
+     670: 94000000     	bl	0x670 <merge_app_flow+0x38>
+		0000000000000670:  R_AARCH64_CALL26	kmem_cache_alloc_trace
+     674: aa0003f3     	mov	x19, x0
+     678: b40008c0     	cbz	x0, 0x790 <merge_app_flow+0x158>
+     67c: aa1f03f8     	mov	x24, xzr
+     680: 91002268     	add	x8, x19, #0x8
+     684: 5280030a     	mov	w10, #0x18              // =24
+     688: f900027f     	str	xzr, [x19]
+     68c: f9000668     	str	x8, [x19, #0x8]
+     690: f9000a68     	str	x8, [x19, #0x10]
+     694: 14000007     	b	0x6b0 <merge_app_flow+0x78>
+     698: f94007e0     	ldr	x0, [sp, #0x8]
+     69c: 94000000     	bl	0x69c <merge_app_flow+0x64>
+		000000000000069c:  R_AARCH64_CALL26	_raw_spin_unlock_bh
+     6a0: 5280030a     	mov	w10, #0x18              // =24
+     6a4: 91000718     	add	x24, x24, #0x1
+     6a8: f100831f     	cmp	x24, #0x20
+     6ac: 54000720     	b.eq	0x790 <merge_app_flow+0x158>
+     6b0: 90000008     	adrp	x8, 0x0 <__cfi_check>
+		00000000000006b0:  R_AARCH64_ADR_PREL_PG_HI21	g_minet
+     6b4: f9400108     	ldr	x8, [x8]
+		00000000000006b4:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+     6b8: 9b0a2309     	madd	x9, x24, x10, x8
+     6bc: 9100613b     	add	x27, x9, #0x18
+     6c0: c8dfff69     	ldar	x9, [x27]
+     6c4: eb09037f     	cmp	x27, x9
+     6c8: 54fffee0     	b.eq	0x6a4 <merge_app_flow+0x6c>
+     6cc: 9b0a2308     	madd	x8, x24, x10, x8
+     6d0: 91005100     	add	x0, x8, #0x14
+     6d4: f90007e0     	str	x0, [sp, #0x8]
+     6d8: 94000000     	bl	0x6d8 <merge_app_flow+0xa0>
+		00000000000006d8:  R_AARCH64_CALL26	_raw_spin_lock_bh
+     6dc: f940037c     	ldr	x28, [x27]
+     6e0: eb1b039f     	cmp	x28, x27
+     6e4: 540000e1     	b.ne	0x700 <merge_app_flow+0xc8>
+     6e8: 17ffffec     	b	0x698 <merge_app_flow+0x60>
+     6ec: aa1503e0     	mov	x0, x21
+     6f0: 94000000     	bl	0x6f0 <merge_app_flow+0xb8>
+		00000000000006f0:  R_AARCH64_CALL26	_raw_spin_unlock_bh
+     6f4: eb1b033f     	cmp	x25, x27
+     6f8: aa1903fc     	mov	x28, x25
+     6fc: 54fffce0     	b.eq	0x698 <merge_app_flow+0x60>
+     700: aa1c03f4     	mov	x20, x28
+     704: f85e8699     	ldr	x25, [x20], #-0x18
+     708: d100439a     	sub	x26, x28, #0x10
+     70c: c8dfff48     	ldar	x8, [x26]
+     710: eb1a011f     	cmp	x8, x26
+     714: 54ffff00     	b.eq	0x6f4 <merge_app_flow+0xbc>
+     718: 91001295     	add	x21, x20, #0x4
+     71c: aa1503e0     	mov	x0, x21
+     720: 94000000     	bl	0x720 <merge_app_flow+0xe8>
+		0000000000000720:  R_AARCH64_CALL26	_raw_spin_lock_bh
+     724: f9400697     	ldr	x23, [x20, #0x8]
+     728: eb1a02ff     	cmp	x23, x26
+     72c: 54000201     	b.ne	0x76c <merge_app_flow+0x134>
+     730: 17ffffef     	b	0x6ec <merge_app_flow+0xb4>
+     734: f90002f7     	str	x23, [x23]
+     738: f90006f7     	str	x23, [x23, #0x8]
+     73c: 297ca380     	ldp	w0, w8, [x28, #-0x1c]
+     740: 9100a2c2     	add	x2, x22, #0x28
+     744: aa1603e1     	mov	x1, x22
+     748: aa1303e3     	mov	x3, x19
+     74c: 51000508     	sub	w8, w8, #0x1
+     750: b81e8388     	stur	w8, [x28, #-0x18]
+     754: 94000000     	bl	0x754 <merge_app_flow+0x11c>
+		0000000000000754:  R_AARCH64_CALL26	merge_one_app_flow
+     758: aa1603e0     	mov	x0, x22
+     75c: 94000000     	bl	0x75c <merge_app_flow+0x124>
+		000000000000075c:  R_AARCH64_CALL26	kfree
+     760: eb1a029f     	cmp	x20, x26
+     764: aa1403f7     	mov	x23, x20
+     768: 54fffc20     	b.eq	0x6ec <merge_app_flow+0xb4>
+     76c: aa1703f6     	mov	x22, x23
+     770: f85c86d4     	ldr	x20, [x22], #-0x38
+     774: aa1703e0     	mov	x0, x23
+     778: 94000000     	bl	0x778 <merge_app_flow+0x140>
+		0000000000000778:  R_AARCH64_CALL26	__list_del_entry_valid
+     77c: 3607fdc0     	tbz	w0, #0x0, 0x734 <merge_app_flow+0xfc>
+     780: a94022e9     	ldp	x9, x8, [x23]
+     784: f9000528     	str	x8, [x9, #0x8]
+     788: f9000109     	str	x9, [x8]
+     78c: 17ffffea     	b	0x734 <merge_app_flow+0xfc>
+     790: a9417bfd     	ldp	x29, x30, [sp, #0x10]
+     794: aa1303e0     	mov	x0, x19
+     798: a9464ff4     	ldp	x20, x19, [sp, #0x60]
+     79c: a94557f6     	ldp	x22, x21, [sp, #0x50]
+     7a0: a9445ff8     	ldp	x24, x23, [sp, #0x40]
+     7a4: a94367fa     	ldp	x26, x25, [sp, #0x30]
+     7a8: a9426ffc     	ldp	x28, x27, [sp, #0x20]
+     7ac: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+     7b0: 9101c3ff     	add	sp, sp, #0x70
+     7b4: d50323bf     	autiasp
+     7b8: d65f03c0     	ret
+     7bc: f8bfc369     	ldapr	x9, [x27]
+     7c0: f8bfc348     	ldapr	x8, [x26]
+
+00000000000007c4 <minet_notify_app_flow>:
+     7c4: d503233f     	paciasp
+     7c8: d10203ff     	sub	sp, sp, #0x80
+     7cc: f800865e     	str	x30, [x18], #0x8
+     7d0: a9027bfd     	stp	x29, x30, [sp, #0x20]
+     7d4: a9036ffc     	stp	x28, x27, [sp, #0x30]
+     7d8: a90467fa     	stp	x26, x25, [sp, #0x40]
+     7dc: a9055ff8     	stp	x24, x23, [sp, #0x50]
+     7e0: a90657f6     	stp	x22, x21, [sp, #0x60]
+     7e4: a9074ff4     	stp	x20, x19, [sp, #0x70]
+     7e8: 910083fd     	add	x29, sp, #0x20
+     7ec: b4000e00     	cbz	x0, 0x9ac <minet_notify_app_flow+0x1e8>
+     7f0: aa0003f3     	mov	x19, x0
+     7f4: 91001000     	add	x0, x0, #0x4
+     7f8: f90007e0     	str	x0, [sp, #0x8]
+     7fc: 94000000     	bl	0x7fc <minet_notify_app_flow+0x38>
+		00000000000007fc:  R_AARCH64_CALL26	_raw_spin_lock_bh
+     800: f9000bf3     	str	x19, [sp, #0x10]
+     804: f8408e77     	ldr	x23, [x19, #0x8]!
+     808: eb1302ff     	cmp	x23, x19
+     80c: f81f83b3     	stur	x19, [x29, #-0x8]
+     810: 54000b00     	b.eq	0x970 <minet_notify_app_flow+0x1ac>
+     814: 52800716     	mov	w22, #0x38              // =56
+     818: 14000005     	b	0x82c <minet_notify_app_flow+0x68>
+     81c: f85f83a8     	ldur	x8, [x29, #-0x8]
+     820: aa1503f7     	mov	x23, x21
+     824: eb0802bf     	cmp	x21, x8
+     828: 54000a40     	b.eq	0x970 <minet_notify_app_flow+0x1ac>
+     82c: aa1703f8     	mov	x24, x23
+     830: f85e0715     	ldr	x21, [x24], #-0x20
+     834: aa1703e0     	mov	x0, x23
+     838: 94000000     	bl	0x838 <minet_notify_app_flow+0x74>
+		0000000000000838:  R_AARCH64_CALL26	__list_del_entry_valid
+     83c: 36000080     	tbz	w0, #0x0, 0x84c <minet_notify_app_flow+0x88>
+     840: a94022e9     	ldp	x9, x8, [x23]
+     844: f9000528     	str	x8, [x9, #0x8]
+     848: f9000109     	str	x9, [x8]
+     84c: f90002f7     	str	x23, [x23]
+     850: f90006f7     	str	x23, [x23, #0x8]
+     854: b85e8ee8     	ldr	w8, [x23, #-0x18]!
+     858: b27e07e9     	orr	x9, xzr, #0xc
+     85c: 52814401     	mov	w1, #0xa20              // =2592
+     860: 9b162500     	madd	x0, x8, x22, x9
+     864: 94000000     	bl	0x864 <minet_notify_app_flow+0xa0>
+		0000000000000864:  R_AARCH64_CALL26	__kmalloc
+     868: aa0003f9     	mov	x25, x0
+     86c: b4000760     	cbz	x0, 0x958 <minet_notify_app_flow+0x194>
+     870: 52800028     	mov	w8, #0x1                // =1
+     874: 79000328     	strh	w8, [x25]
+     878: b9400708     	ldr	w8, [x24, #0x4]
+     87c: 7900133f     	strh	wzr, [x25, #0x8]
+     880: b9000728     	str	w8, [x25, #0x4]
+     884: 910012fa     	add	x26, x23, #0x4
+     888: aa1a03e0     	mov	x0, x26
+     88c: 94000000     	bl	0x88c <minet_notify_app_flow+0xc8>
+		000000000000088c:  R_AARCH64_CALL26	_raw_spin_lock_bh
+     890: f8408efc     	ldr	x28, [x23, #0x8]!
+     894: eb17039f     	cmp	x28, x23
+     898: 54000400     	b.eq	0x918 <minet_notify_app_flow+0x154>
+     89c: 91003334     	add	x20, x25, #0xc
+     8a0: 14000006     	b	0x8b8 <minet_notify_app_flow+0xf4>
+     8a4: aa1b03e0     	mov	x0, x27
+     8a8: 94000000     	bl	0x8a8 <minet_notify_app_flow+0xe4>
+		00000000000008a8:  R_AARCH64_CALL26	kfree
+     8ac: eb17027f     	cmp	x19, x23
+     8b0: aa1303fc     	mov	x28, x19
+     8b4: 54000320     	b.eq	0x918 <minet_notify_app_flow+0x154>
+     8b8: aa1c03fb     	mov	x27, x28
+     8bc: f85c8773     	ldr	x19, [x27], #-0x38
+     8c0: aa1c03e0     	mov	x0, x28
+     8c4: 94000000     	bl	0x8c4 <minet_notify_app_flow+0x100>
+		00000000000008c4:  R_AARCH64_CALL26	__list_del_entry_valid
+     8c8: 36000080     	tbz	w0, #0x0, 0x8d8 <minet_notify_app_flow+0x114>
+     8cc: a9402389     	ldp	x9, x8, [x28]
+     8d0: f9000528     	str	x8, [x9, #0x8]
+     8d4: f9000109     	str	x9, [x8]
+     8d8: f900039c     	str	x28, [x28]
+     8dc: f900079c     	str	x28, [x28, #0x8]
+     8e0: b4fffe39     	cbz	x25, 0x8a4 <minet_notify_app_flow+0xe0>
+     8e4: 79401328     	ldrh	w8, [x25, #0x8]
+     8e8: f9400369     	ldr	x9, [x27]
+     8ec: 9b16510a     	madd	x10, x8, x22, x20
+     8f0: f9000149     	str	x9, [x10]
+     8f4: a941a76b     	ldp	x11, x9, [x27, #0x18]
+     8f8: a940b36d     	ldp	x13, x12, [x27, #0x8]
+     8fc: 11000508     	add	w8, w8, #0x1
+     900: a901a54b     	stp	x11, x9, [x10, #0x18]
+     904: a900b14d     	stp	x13, x12, [x10, #0x8]
+     908: a942a76b     	ldp	x11, x9, [x27, #0x28]
+     90c: a902a54b     	stp	x11, x9, [x10, #0x28]
+     910: 79001328     	strh	w8, [x25, #0x8]
+     914: 17ffffe4     	b	0x8a4 <minet_notify_app_flow+0xe0>
+     918: aa1a03e0     	mov	x0, x26
+     91c: 94000000     	bl	0x91c <minet_notify_app_flow+0x158>
+		000000000000091c:  R_AARCH64_CALL26	_raw_spin_unlock_bh
+     920: aa1803e0     	mov	x0, x24
+     924: 94000000     	bl	0x924 <minet_notify_app_flow+0x160>
+		0000000000000924:  R_AARCH64_CALL26	kfree
+     928: b4fff7b9     	cbz	x25, 0x81c <minet_notify_app_flow+0x58>
+     92c: 79401328     	ldrh	w8, [x25, #0x8]
+     930: 321e07e9     	orr	w9, wzr, #0xc
+     934: 52800043     	mov	w3, #0x2                // =2
+     938: 52800024     	mov	w4, #0x1                // =1
+     93c: 1b162501     	madd	w1, w8, w22, w9
+     940: aa1903e0     	mov	x0, x25
+     944: 2a1f03e2     	mov	w2, wzr
+     948: 94000000     	bl	0x948 <minet_notify_app_flow+0x184>
+		0000000000000948:  R_AARCH64_CALL26	minet_nl_msg
+     94c: aa1903e0     	mov	x0, x25
+     950: 94000000     	bl	0x950 <minet_notify_app_flow+0x18c>
+		0000000000000950:  R_AARCH64_CALL26	kfree
+     954: 17ffffb2     	b	0x81c <minet_notify_app_flow+0x58>
+     958: 90000000     	adrp	x0, 0x0 <__cfi_check>
+		0000000000000958:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x89
+     95c: 90000001     	adrp	x1, 0x0 <__cfi_check>
+		000000000000095c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x9f
+     960: 91000000     	add	x0, x0, #0x0
+		0000000000000960:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x89
+     964: 91000021     	add	x1, x1, #0x0
+		0000000000000964:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x9f
+     968: 94000000     	bl	0x968 <minet_notify_app_flow+0x1a4>
+		0000000000000968:  R_AARCH64_CALL26	printk
+     96c: 17ffffc6     	b	0x884 <minet_notify_app_flow+0xc0>
+     970: f94007e0     	ldr	x0, [sp, #0x8]
+     974: 94000000     	bl	0x974 <minet_notify_app_flow+0x1b0>
+		0000000000000974:  R_AARCH64_CALL26	_raw_spin_unlock_bh
+     978: f9400be0     	ldr	x0, [sp, #0x10]
+     97c: 94000000     	bl	0x97c <minet_notify_app_flow+0x1b8>
+		000000000000097c:  R_AARCH64_CALL26	kfree
+     980: 2a1f03e0     	mov	w0, wzr
+     984: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+     988: a9474ff4     	ldp	x20, x19, [sp, #0x70]
+     98c: a94657f6     	ldp	x22, x21, [sp, #0x60]
+     990: a9455ff8     	ldp	x24, x23, [sp, #0x50]
+     994: a94467fa     	ldp	x26, x25, [sp, #0x40]
+     998: a9436ffc     	ldp	x28, x27, [sp, #0x30]
+     99c: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+     9a0: 910203ff     	add	sp, sp, #0x80
+     9a4: d50323bf     	autiasp
+     9a8: d65f03c0     	ret
+     9ac: 90000000     	adrp	x0, 0x0 <__cfi_check>
+		00000000000009ac:  R_AARCH64_ADR_PREL_PG_HI21	.rodata
+     9b0: 90000001     	adrp	x1, 0x0 <__cfi_check>
+		00000000000009b0:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x9f
+     9b4: 91000000     	add	x0, x0, #0x0
+		00000000000009b4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata
+     9b8: 91000021     	add	x1, x1, #0x0
+		00000000000009b8:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x9f
+     9bc: 94000000     	bl	0x9bc <minet_notify_app_flow+0x1f8>
+		00000000000009bc:  R_AARCH64_CALL26	printk
+     9c0: 12800000     	mov	w0, #-0x1               // =-1
+     9c4: 17fffff0     	b	0x984 <minet_notify_app_flow+0x1c0>
+
+00000000000009c8 <get_sock_uid>:
+     9c8: d503233f     	paciasp
+     9cc: b9425000     	ldr	w0, [x0, #0x250]
+     9d0: d50323bf     	autiasp
+     9d4: d65f03c0     	ret
+
+00000000000009d8 <add_app>:
+     9d8: d503233f     	paciasp
+     9dc: f800865e     	str	x30, [x18], #0x8
+     9e0: a9ba7bfd     	stp	x29, x30, [sp, #-0x60]!
+     9e4: a9016ffc     	stp	x28, x27, [sp, #0x10]
+     9e8: a90267fa     	stp	x26, x25, [sp, #0x20]
+     9ec: a9035ff8     	stp	x24, x23, [sp, #0x30]
+     9f0: a90457f6     	stp	x22, x21, [sp, #0x40]
+     9f4: a9054ff4     	stp	x20, x19, [sp, #0x50]
+     9f8: 910003fd     	mov	x29, sp
+     9fc: 2a0003f3     	mov	w19, w0
+     a00: aa1f03fb     	mov	x27, xzr
+     a04: 9000001c     	adrp	x28, 0x0 <__cfi_check>
+		0000000000000a04:  R_AARCH64_ADR_PREL_PG_HI21	g_minet
+     a08: 90000014     	adrp	x20, 0x0 <__cfi_check>
+		0000000000000a08:  R_AARCH64_ADR_PREL_PG_HI21	kmalloc_caches+0x38
+     a0c: 1400000a     	b	0xa34 <add_app+0x5c>
+     a10: b94012a8     	ldr	w8, [x21, #0x10]
+     a14: 11000508     	add	w8, w8, #0x1
+     a18: b90012a8     	str	w8, [x21, #0x10]
+     a1c: b90006f3     	str	w19, [x23, #0x4]
+     a20: aa1603e0     	mov	x0, x22
+     a24: 94000000     	bl	0xa24 <add_app+0x4c>
+		0000000000000a24:  R_AARCH64_CALL26	_raw_spin_unlock_bh
+     a28: 9100637b     	add	x27, x27, #0x18
+     a2c: f10c037f     	cmp	x27, #0x300
+     a30: 54000500     	b.eq	0xad0 <add_app+0xf8>
+     a34: f9400399     	ldr	x25, [x28]
+		0000000000000a34:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+     a38: 8b1b0335     	add	x21, x25, x27
+     a3c: 910052b6     	add	x22, x21, #0x14
+     a40: aa1603e0     	mov	x0, x22
+     a44: 94000000     	bl	0xa44 <add_app+0x6c>
+		0000000000000a44:  R_AARCH64_CALL26	_raw_spin_lock_bh
+     a48: b10042bf     	cmn	x21, #0x10
+     a4c: 54000360     	b.eq	0xab8 <add_app+0xe0>
+     a50: f9400280     	ldr	x0, [x20]
+		0000000000000a50:  R_AARCH64_LDST64_ABS_LO12_NC	kmalloc_caches+0x38
+     a54: 52814401     	mov	w1, #0xa20              // =2592
+     a58: 52800602     	mov	w2, #0x30               // =48
+     a5c: 94000000     	bl	0xa5c <add_app+0x84>
+		0000000000000a5c:  R_AARCH64_CALL26	kmem_cache_alloc_trace
+     a60: b4fffe00     	cbz	x0, 0xa20 <add_app+0x48>
+     a64: aa0003e8     	mov	x8, x0
+     a68: aa0003f8     	mov	x24, x0
+     a6c: f8010d1f     	str	xzr, [x8, #0x10]!
+     a70: f900141f     	str	xzr, [x0, #0x28]
+     a74: a9007c1f     	stp	xzr, xzr, [x0]
+     a78: f8020f1f     	str	xzr, [x24, #0x20]!
+     a7c: f9000108     	str	x8, [x8]
+     a80: f9000c08     	str	x8, [x0, #0x18]
+     a84: 8b1b0335     	add	x21, x25, x27
+     a88: f94012b9     	ldr	x25, [x21, #0x20]
+     a8c: 910062ba     	add	x26, x21, #0x18
+     a90: aa0003f7     	mov	x23, x0
+     a94: aa1803e0     	mov	x0, x24
+     a98: aa1903e1     	mov	x1, x25
+     a9c: aa1a03e2     	mov	x2, x26
+     aa0: 94000000     	bl	0xaa0 <add_app+0xc8>
+		0000000000000aa0:  R_AARCH64_CALL26	__list_add_valid
+     aa4: 3607fb60     	tbz	w0, #0x0, 0xa10 <add_app+0x38>
+     aa8: f90012b8     	str	x24, [x21, #0x20]
+     aac: a90266fa     	stp	x26, x25, [x23, #0x20]
+     ab0: f9000338     	str	x24, [x25]
+     ab4: 17ffffd7     	b	0xa10 <add_app+0x38>
+     ab8: 90000000     	adrp	x0, 0x0 <__cfi_check>
+		0000000000000ab8:  R_AARCH64_ADR_PREL_PG_HI21	.rodata
+     abc: 90000001     	adrp	x1, 0x0 <__cfi_check>
+		0000000000000abc:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4c
+     ac0: 91000000     	add	x0, x0, #0x0
+		0000000000000ac0:  R_AARCH64_ADD_ABS_LO12_NC	.rodata
+     ac4: 91000021     	add	x1, x1, #0x0
+		0000000000000ac4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4c
+     ac8: 94000000     	bl	0xac8 <add_app+0xf0>
+		0000000000000ac8:  R_AARCH64_CALL26	printk
+     acc: 17ffffd5     	b	0xa20 <add_app+0x48>
+     ad0: a9454ff4     	ldp	x20, x19, [sp, #0x50]
+     ad4: a94457f6     	ldp	x22, x21, [sp, #0x40]
+     ad8: a9435ff8     	ldp	x24, x23, [sp, #0x30]
+     adc: a94267fa     	ldp	x26, x25, [sp, #0x20]
+     ae0: a9416ffc     	ldp	x28, x27, [sp, #0x10]
+     ae4: 2a1f03e0     	mov	w0, wzr
+     ae8: a8c67bfd     	ldp	x29, x30, [sp], #0x60
+     aec: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+     af0: d50323bf     	autiasp
+     af4: d65f03c0     	ret
+
+0000000000000af8 <del_app>:
+     af8: d503233f     	paciasp
+     afc: d10203ff     	sub	sp, sp, #0x80
+     b00: f800865e     	str	x30, [x18], #0x8
+     b04: a9027bfd     	stp	x29, x30, [sp, #0x20]
+     b08: a9036ffc     	stp	x28, x27, [sp, #0x30]
+     b0c: a90467fa     	stp	x26, x25, [sp, #0x40]
+     b10: a9055ff8     	stp	x24, x23, [sp, #0x50]
+     b14: a90657f6     	stp	x22, x21, [sp, #0x60]
+     b18: a9074ff4     	stp	x20, x19, [sp, #0x70]
+     b1c: 910083fd     	add	x29, sp, #0x20
+     b20: 2a0003fa     	mov	w26, w0
+     b24: aa1f03e9     	mov	x9, xzr
+     b28: 5280030a     	mov	w10, #0x18              // =24
+     b2c: 14000008     	b	0xb4c <del_app+0x54>
+     b30: f94007e0     	ldr	x0, [sp, #0x8]
+     b34: 94000000     	bl	0xb34 <del_app+0x3c>
+		0000000000000b34:  R_AARCH64_CALL26	_raw_spin_unlock_bh
+     b38: f9400be9     	ldr	x9, [sp, #0x10]
+     b3c: 5280030a     	mov	w10, #0x18              // =24
+     b40: 91000529     	add	x9, x9, #0x1
+     b44: f100813f     	cmp	x9, #0x20
+     b48: 54000980     	b.eq	0xc78 <del_app+0x180>
+     b4c: 90000008     	adrp	x8, 0x0 <__cfi_check>
+		0000000000000b4c:  R_AARCH64_ADR_PREL_PG_HI21	g_minet
+     b50: f9400113     	ldr	x19, [x8]
+		0000000000000b50:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+     b54: 9b0a4d28     	madd	x8, x9, x10, x19
+     b58: 9100611c     	add	x28, x8, #0x18
+     b5c: c8dfff88     	ldar	x8, [x28]
+     b60: eb08039f     	cmp	x28, x8
+     b64: 54fffee0     	b.eq	0xb40 <del_app+0x48>
+     b68: 9b0a4d28     	madd	x8, x9, x10, x19
+     b6c: 91005100     	add	x0, x8, #0x14
+     b70: 52800314     	mov	w20, #0x18              // =24
+     b74: a900a7e0     	stp	x0, x9, [sp, #0x8]
+     b78: 94000000     	bl	0xb78 <del_app+0x80>
+		0000000000000b78:  R_AARCH64_CALL26	_raw_spin_lock_bh
+     b7c: f9400396     	ldr	x22, [x28]
+     b80: eb1c02df     	cmp	x22, x28
+     b84: 54fffd60     	b.eq	0xb30 <del_app+0x38>
+     b88: f9400be8     	ldr	x8, [sp, #0x10]
+     b8c: 9b144d08     	madd	x8, x8, x20, x19
+     b90: 91004108     	add	x8, x8, #0x10
+     b94: f81f83a8     	stur	x8, [x29, #-0x8]
+     b98: 14000008     	b	0xbb8 <del_app+0xc0>
+     b9c: aa1603e0     	mov	x0, x22
+     ba0: 94000000     	bl	0xba0 <del_app+0xa8>
+		0000000000000ba0:  R_AARCH64_CALL26	_raw_spin_unlock_bh
+     ba4: aa1503e0     	mov	x0, x21
+     ba8: 94000000     	bl	0xba8 <del_app+0xb0>
+		0000000000000ba8:  R_AARCH64_CALL26	kfree
+     bac: eb1c037f     	cmp	x27, x28
+     bb0: aa1b03f6     	mov	x22, x27
+     bb4: 54fffbe0     	b.eq	0xb30 <del_app+0x38>
+     bb8: b85e42c8     	ldur	w8, [x22, #-0x1c]
+     bbc: f94002db     	ldr	x27, [x22]
+     bc0: 6b1a011f     	cmp	w8, w26
+     bc4: 54ffff41     	b.ne	0xbac <del_app+0xb4>
+     bc8: aa1603e0     	mov	x0, x22
+     bcc: 94000000     	bl	0xbcc <del_app+0xd4>
+		0000000000000bcc:  R_AARCH64_CALL26	__list_del_entry_valid
+     bd0: 36000080     	tbz	w0, #0x0, 0xbe0 <del_app+0xe8>
+     bd4: a94022c9     	ldp	x9, x8, [x22]
+     bd8: f9000528     	str	x8, [x9, #0x8]
+     bdc: f9000109     	str	x9, [x8]
+     be0: f90002d6     	str	x22, [x22]
+     be4: f85f83a9     	ldur	x9, [x29, #-0x8]
+     be8: f90006d6     	str	x22, [x22, #0x8]
+     bec: d10042d4     	sub	x20, x22, #0x10
+     bf0: d10082d5     	sub	x21, x22, #0x20
+     bf4: b9400128     	ldr	w8, [x9]
+     bf8: 51000508     	sub	w8, w8, #0x1
+     bfc: b9000128     	str	w8, [x9]
+     c00: c8dffe88     	ldar	x8, [x20]
+     c04: eb14011f     	cmp	x8, x20
+     c08: 54fffce0     	b.eq	0xba4 <del_app+0xac>
+     c0c: d10062d9     	sub	x25, x22, #0x18
+     c10: 91001336     	add	x22, x25, #0x4
+     c14: aa1603e0     	mov	x0, x22
+     c18: 94000000     	bl	0xc18 <del_app+0x120>
+		0000000000000c18:  R_AARCH64_CALL26	_raw_spin_lock_bh
+     c1c: f9400737     	ldr	x23, [x25, #0x8]
+     c20: eb1402ff     	cmp	x23, x20
+     c24: 54000181     	b.ne	0xc54 <del_app+0x15c>
+     c28: 17ffffdd     	b	0xb9c <del_app+0xa4>
+     c2c: f90002f7     	str	x23, [x23]
+     c30: f90006f7     	str	x23, [x23, #0x8]
+     c34: b9400328     	ldr	w8, [x25]
+     c38: aa1803e0     	mov	x0, x24
+     c3c: 51000508     	sub	w8, w8, #0x1
+     c40: b9000328     	str	w8, [x25]
+     c44: 94000000     	bl	0xc44 <del_app+0x14c>
+		0000000000000c44:  R_AARCH64_CALL26	kfree
+     c48: eb14027f     	cmp	x19, x20
+     c4c: aa1303f7     	mov	x23, x19
+     c50: 54fffa60     	b.eq	0xb9c <del_app+0xa4>
+     c54: aa1703f8     	mov	x24, x23
+     c58: f85c8713     	ldr	x19, [x24], #-0x38
+     c5c: aa1703e0     	mov	x0, x23
+     c60: 94000000     	bl	0xc60 <del_app+0x168>
+		0000000000000c60:  R_AARCH64_CALL26	__list_del_entry_valid
+     c64: 3607fe40     	tbz	w0, #0x0, 0xc2c <del_app+0x134>
+     c68: a94022e9     	ldp	x9, x8, [x23]
+     c6c: f9000528     	str	x8, [x9, #0x8]
+     c70: f9000109     	str	x9, [x8]
+     c74: 17ffffee     	b	0xc2c <del_app+0x134>
+     c78: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+     c7c: a9474ff4     	ldp	x20, x19, [sp, #0x70]
+     c80: a94657f6     	ldp	x22, x21, [sp, #0x60]
+     c84: a9455ff8     	ldp	x24, x23, [sp, #0x50]
+     c88: a94467fa     	ldp	x26, x25, [sp, #0x40]
+     c8c: a9436ffc     	ldp	x28, x27, [sp, #0x30]
+     c90: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+     c94: 2a1f03e0     	mov	w0, wzr
+     c98: 910203ff     	add	sp, sp, #0x80
+     c9c: d50323bf     	autiasp
+     ca0: d65f03c0     	ret
+     ca4: f8bfc388     	ldapr	x8, [x28]
+     ca8: f8bfc288     	ldapr	x8, [x20]
+
+0000000000000cac <clear_app>:
+     cac: d503233f     	paciasp
+     cb0: d101c3ff     	sub	sp, sp, #0x70
+     cb4: f800865e     	str	x30, [x18], #0x8
+     cb8: a9017bfd     	stp	x29, x30, [sp, #0x10]
+     cbc: a9026ffc     	stp	x28, x27, [sp, #0x20]
+     cc0: a90367fa     	stp	x26, x25, [sp, #0x30]
+     cc4: a9045ff8     	stp	x24, x23, [sp, #0x40]
+     cc8: a90557f6     	stp	x22, x21, [sp, #0x50]
+     ccc: a9064ff4     	stp	x20, x19, [sp, #0x60]
+     cd0: 910043fd     	add	x29, sp, #0x10
+     cd4: aa1f03e9     	mov	x9, xzr
+     cd8: 5280030a     	mov	w10, #0x18              // =24
+     cdc: 14000008     	b	0xcfc <clear_app+0x50>
+     ce0: f94003e0     	ldr	x0, [sp]
+     ce4: 94000000     	bl	0xce4 <clear_app+0x38>
+		0000000000000ce4:  R_AARCH64_CALL26	_raw_spin_unlock_bh
+     ce8: f94007e9     	ldr	x9, [sp, #0x8]
+     cec: 5280030a     	mov	w10, #0x18              // =24
+     cf0: 91000529     	add	x9, x9, #0x1
+     cf4: f100813f     	cmp	x9, #0x20
+     cf8: 540008e0     	b.eq	0xe14 <clear_app+0x168>
+     cfc: 90000008     	adrp	x8, 0x0 <__cfi_check>
+		0000000000000cfc:  R_AARCH64_ADR_PREL_PG_HI21	g_minet
+     d00: f9400113     	ldr	x19, [x8]
+		0000000000000d00:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+     d04: 9b0a4d28     	madd	x8, x9, x10, x19
+     d08: 9100611b     	add	x27, x8, #0x18
+     d0c: c8dfff68     	ldar	x8, [x27]
+     d10: eb08037f     	cmp	x27, x8
+     d14: 54fffee0     	b.eq	0xcf0 <clear_app+0x44>
+     d18: 9b0a4d28     	madd	x8, x9, x10, x19
+     d1c: 91005100     	add	x0, x8, #0x14
+     d20: 52800314     	mov	w20, #0x18              // =24
+     d24: a90027e0     	stp	x0, x9, [sp]
+     d28: 94000000     	bl	0xd28 <clear_app+0x7c>
+		0000000000000d28:  R_AARCH64_CALL26	_raw_spin_lock_bh
+     d2c: f9400375     	ldr	x21, [x27]
+     d30: eb1b02bf     	cmp	x21, x27
+     d34: 54fffd60     	b.eq	0xce0 <clear_app+0x34>
+     d38: f94007e8     	ldr	x8, [sp, #0x8]
+     d3c: 9b144d08     	madd	x8, x8, x20, x19
+     d40: 9100411c     	add	x28, x8, #0x10
+     d44: 14000008     	b	0xd64 <clear_app+0xb8>
+     d48: aa1503e0     	mov	x0, x21
+     d4c: 94000000     	bl	0xd4c <clear_app+0xa0>
+		0000000000000d4c:  R_AARCH64_CALL26	_raw_spin_unlock_bh
+     d50: aa1403e0     	mov	x0, x20
+     d54: 94000000     	bl	0xd54 <clear_app+0xa8>
+		0000000000000d54:  R_AARCH64_CALL26	kfree
+     d58: eb1b033f     	cmp	x25, x27
+     d5c: aa1903f5     	mov	x21, x25
+     d60: 54fffc00     	b.eq	0xce0 <clear_app+0x34>
+     d64: aa1503f4     	mov	x20, x21
+     d68: f85e0699     	ldr	x25, [x20], #-0x20
+     d6c: aa1503e0     	mov	x0, x21
+     d70: 94000000     	bl	0xd70 <clear_app+0xc4>
+		0000000000000d70:  R_AARCH64_CALL26	__list_del_entry_valid
+     d74: 36000080     	tbz	w0, #0x0, 0xd84 <clear_app+0xd8>
+     d78: a94022a9     	ldp	x9, x8, [x21]
+     d7c: f9000528     	str	x8, [x9, #0x8]
+     d80: f9000109     	str	x9, [x8]
+     d84: f90002b5     	str	x21, [x21]
+     d88: f90006b5     	str	x21, [x21, #0x8]
+     d8c: b9400388     	ldr	w8, [x28]
+     d90: d10042ba     	sub	x26, x21, #0x10
+     d94: 51000508     	sub	w8, w8, #0x1
+     d98: b9000388     	str	w8, [x28]
+     d9c: c8dfff48     	ldar	x8, [x26]
+     da0: eb1a011f     	cmp	x8, x26
+     da4: 54fffd60     	b.eq	0xd50 <clear_app+0xa4>
+     da8: d10062b3     	sub	x19, x21, #0x18
+     dac: 91001275     	add	x21, x19, #0x4
+     db0: aa1503e0     	mov	x0, x21
+     db4: 94000000     	bl	0xdb4 <clear_app+0x108>
+		0000000000000db4:  R_AARCH64_CALL26	_raw_spin_lock_bh
+     db8: f9400676     	ldr	x22, [x19, #0x8]
+     dbc: eb1a02df     	cmp	x22, x26
+     dc0: 54000181     	b.ne	0xdf0 <clear_app+0x144>
+     dc4: 17ffffe1     	b	0xd48 <clear_app+0x9c>
+     dc8: f90002d6     	str	x22, [x22]
+     dcc: f90006d6     	str	x22, [x22, #0x8]
+     dd0: b9400268     	ldr	w8, [x19]
+     dd4: aa1703e0     	mov	x0, x23
+     dd8: 51000508     	sub	w8, w8, #0x1
+     ddc: b9000268     	str	w8, [x19]
+     de0: 94000000     	bl	0xde0 <clear_app+0x134>
+		0000000000000de0:  R_AARCH64_CALL26	kfree
+     de4: eb1a031f     	cmp	x24, x26
+     de8: aa1803f6     	mov	x22, x24
+     dec: 54fffae0     	b.eq	0xd48 <clear_app+0x9c>
+     df0: aa1603f7     	mov	x23, x22
+     df4: f85c86f8     	ldr	x24, [x23], #-0x38
+     df8: aa1603e0     	mov	x0, x22
+     dfc: 94000000     	bl	0xdfc <clear_app+0x150>
+		0000000000000dfc:  R_AARCH64_CALL26	__list_del_entry_valid
+     e00: 3607fe40     	tbz	w0, #0x0, 0xdc8 <clear_app+0x11c>
+     e04: a94022c9     	ldp	x9, x8, [x22]
+     e08: f9000528     	str	x8, [x9, #0x8]
+     e0c: f9000109     	str	x9, [x8]
+     e10: 17ffffee     	b	0xdc8 <clear_app+0x11c>
+     e14: a9417bfd     	ldp	x29, x30, [sp, #0x10]
+     e18: a9464ff4     	ldp	x20, x19, [sp, #0x60]
+     e1c: a94557f6     	ldp	x22, x21, [sp, #0x50]
+     e20: a9445ff8     	ldp	x24, x23, [sp, #0x40]
+     e24: a94367fa     	ldp	x26, x25, [sp, #0x30]
+     e28: a9426ffc     	ldp	x28, x27, [sp, #0x20]
+     e2c: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+     e30: 2a1f03e0     	mov	w0, wzr
+     e34: 9101c3ff     	add	sp, sp, #0x70
+     e38: d50323bf     	autiasp
+     e3c: d65f03c0     	ret
+     e40: f8bfc368     	ldapr	x8, [x27]
+     e44: f8bfc348     	ldapr	x8, [x26]
+
+0000000000000e48 <minet_set_app>:
+     e48: d503233f     	paciasp
+     e4c: f800865e     	str	x30, [x18], #0x8
+     e50: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+     e54: f9000bf5     	str	x21, [sp, #0x10]
+     e58: a9024ff4     	stp	x20, x19, [sp, #0x20]
+     e5c: 910003fd     	mov	x29, sp
+     e60: b4000540     	cbz	x0, 0xf08 <minet_set_app+0xc0>
+     e64: 79400002     	ldrh	w2, [x0]
+     e68: aa0003f3     	mov	x19, x0
+     e6c: 7100045f     	cmp	w2, #0x1
+     e70: 540005a1     	b.ne	0xf24 <minet_set_app+0xdc>
+     e74: 79400668     	ldrh	w8, [x19, #0x2]
+     e78: 7100051f     	cmp	w8, #0x1
+     e7c: 54000200     	b.eq	0xebc <minet_set_app+0x74>
+     e80: 71000d1f     	cmp	w8, #0x3
+     e84: 54000320     	b.eq	0xee8 <minet_set_app+0xa0>
+     e88: 7100091f     	cmp	w8, #0x2
+     e8c: 54000301     	b.ne	0xeec <minet_set_app+0xa4>
+     e90: b9400668     	ldr	w8, [x19, #0x4]
+     e94: 340002c8     	cbz	w8, 0xeec <minet_set_app+0xa4>
+     e98: 2a1f03f4     	mov	w20, wzr
+     e9c: 91002275     	add	x21, x19, #0x8
+     ea0: b874daa0     	ldr	w0, [x21, w20, sxtw #2]
+     ea4: 94000000     	bl	0xea4 <minet_set_app+0x5c>
+		0000000000000ea4:  R_AARCH64_CALL26	del_app
+     ea8: b9400668     	ldr	w8, [x19, #0x4]
+     eac: 11000694     	add	w20, w20, #0x1
+     eb0: 6b08029f     	cmp	w20, w8
+     eb4: 54ffff63     	b.lo	0xea0 <minet_set_app+0x58>
+     eb8: 1400000d     	b	0xeec <minet_set_app+0xa4>
+     ebc: b9400668     	ldr	w8, [x19, #0x4]
+     ec0: 34000168     	cbz	w8, 0xeec <minet_set_app+0xa4>
+     ec4: 2a1f03f4     	mov	w20, wzr
+     ec8: 91002275     	add	x21, x19, #0x8
+     ecc: b874daa0     	ldr	w0, [x21, w20, sxtw #2]
+     ed0: 94000000     	bl	0xed0 <minet_set_app+0x88>
+		0000000000000ed0:  R_AARCH64_CALL26	add_app
+     ed4: b9400668     	ldr	w8, [x19, #0x4]
+     ed8: 11000694     	add	w20, w20, #0x1
+     edc: 6b08029f     	cmp	w20, w8
+     ee0: 54ffff63     	b.lo	0xecc <minet_set_app+0x84>
+     ee4: 14000002     	b	0xeec <minet_set_app+0xa4>
+     ee8: 94000000     	bl	0xee8 <minet_set_app+0xa0>
+		0000000000000ee8:  R_AARCH64_CALL26	clear_app
+     eec: 2a1f03e0     	mov	w0, wzr
+     ef0: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+     ef4: f9400bf5     	ldr	x21, [sp, #0x10]
+     ef8: a8c37bfd     	ldp	x29, x30, [sp], #0x30
+     efc: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+     f00: d50323bf     	autiasp
+     f04: d65f03c0     	ret
+     f08: 90000000     	adrp	x0, 0x0 <__cfi_check>
+		0000000000000f08:  R_AARCH64_ADR_PREL_PG_HI21	.rodata
+     f0c: 90000001     	adrp	x1, 0x0 <__cfi_check>
+		0000000000000f0c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x7b
+     f10: 91000000     	add	x0, x0, #0x0
+		0000000000000f10:  R_AARCH64_ADD_ABS_LO12_NC	.rodata
+     f14: 91000021     	add	x1, x1, #0x0
+		0000000000000f14:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x7b
+     f18: 94000000     	bl	0xf18 <minet_set_app+0xd0>
+		0000000000000f18:  R_AARCH64_CALL26	printk
+     f1c: 12800000     	mov	w0, #-0x1               // =-1
+     f20: 17fffff4     	b	0xef0 <minet_set_app+0xa8>
+     f24: 90000000     	adrp	x0, 0x0 <__cfi_check>
+		0000000000000f24:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x58
+     f28: 90000001     	adrp	x1, 0x0 <__cfi_check>
+		0000000000000f28:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x7b
+     f2c: 91000000     	add	x0, x0, #0x0
+		0000000000000f2c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x58
+     f30: 91000021     	add	x1, x1, #0x0
+		0000000000000f30:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x7b
+     f34: 94000000     	bl	0xf34 <minet_set_app+0xec>
+		0000000000000f34:  R_AARCH64_CALL26	printk
+     f38: 12800000     	mov	w0, #-0x1               // =-1
+     f3c: 17ffffed     	b	0xef0 <minet_set_app+0xa8>
+
+0000000000000f40 <minet_thread$4d937b07f0038c5ccbeed8819a3a275c>:
+     f40: d503233f     	paciasp
+     f44: f800865e     	str	x30, [x18], #0x8
+     f48: a9bf7bfd     	stp	x29, x30, [sp, #-0x10]!
+     f4c: 910003fd     	mov	x29, sp
+     f50: 94000000     	bl	0xf50 <minet_thread$4d937b07f0038c5ccbeed8819a3a275c+0x10>
+		0000000000000f50:  R_AARCH64_CALL26	kthread_should_stop
+     f54: 370000e0     	tbnz	w0, #0x0, 0xf70 <minet_thread$4d937b07f0038c5ccbeed8819a3a275c+0x30>
+     f58: 52809c40     	mov	w0, #0x4e2              // =1250
+     f5c: 94000000     	bl	0xf5c <minet_thread$4d937b07f0038c5ccbeed8819a3a275c+0x1c>
+		0000000000000f5c:  R_AARCH64_CALL26	schedule_timeout_interruptible
+     f60: 94000000     	bl	0xf60 <minet_thread$4d937b07f0038c5ccbeed8819a3a275c+0x20>
+		0000000000000f60:  R_AARCH64_CALL26	merge_app_flow
+     f64: 94000000     	bl	0xf64 <minet_thread$4d937b07f0038c5ccbeed8819a3a275c+0x24>
+		0000000000000f64:  R_AARCH64_CALL26	minet_notify_app_flow
+     f68: 94000000     	bl	0xf68 <minet_thread$4d937b07f0038c5ccbeed8819a3a275c+0x28>
+		0000000000000f68:  R_AARCH64_CALL26	kthread_should_stop
+     f6c: 3607ff60     	tbz	w0, #0x0, 0xf58 <minet_thread$4d937b07f0038c5ccbeed8819a3a275c+0x18>
+     f70: 2a1f03e0     	mov	w0, wzr
+     f74: a8c17bfd     	ldp	x29, x30, [sp], #0x10
+     f78: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+     f7c: d50323bf     	autiasp
+     f80: d65f03c0     	ret
+
+0000000000000f84 <hook4$4d937b07f0038c5ccbeed8819a3a275c>:
+     f84: d503233f     	paciasp
+     f88: f800865e     	str	x30, [x18], #0x8
+     f8c: a9bb7bfd     	stp	x29, x30, [sp, #-0x50]!
+     f90: f9000bf9     	str	x25, [sp, #0x10]
+     f94: a9025ff8     	stp	x24, x23, [sp, #0x20]
+     f98: a90357f6     	stp	x22, x21, [sp, #0x30]
+     f9c: a9044ff4     	stp	x20, x19, [sp, #0x40]
+     fa0: 910003fd     	mov	x29, sp
+     fa4: f9406828     	ldr	x8, [x1, #0xd0]
+     fa8: 79416829     	ldrh	w9, [x1, #0xb4]
+     fac: ab090108     	adds	x8, x8, x9
+     fb0: 54000f20     	b.eq	0x1194 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x210>
+     fb4: 39402509     	ldrb	w9, [x8, #0x9]
+     fb8: aa0103f3     	mov	x19, x1
+     fbc: aa0203f4     	mov	x20, x2
+     fc0: 7100453f     	cmp	w9, #0x11
+     fc4: 54000060     	b.eq	0xfd0 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x4c>
+     fc8: 7100193f     	cmp	w9, #0x6
+     fcc: 54000e41     	b.ne	0x1194 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x210>
+     fd0: f9400e69     	ldr	x9, [x19, #0x18]
+     fd4: b4000249     	cbz	x9, 0x101c <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x98>
+     fd8: 3940492a     	ldrb	w10, [x9, #0x12]
+     fdc: 7100315f     	cmp	w10, #0xc
+     fe0: 54000061     	b.ne	0xfec <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x68>
+     fe4: f9403129     	ldr	x9, [x9, #0x60]
+     fe8: b40001a9     	cbz	x9, 0x101c <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x98>
+     fec: 3940492a     	ldrb	w10, [x9, #0x12]
+     ff0: 5280002b     	mov	w11, #0x1               // =1
+     ff4: 1aca216a     	lsl	w10, w11, w10
+     ff8: 1282080b     	mov	w11, #-0x1041           // =-4161
+     ffc: 6a0b015f     	tst	w10, w11
+    1000: 540000e0     	b.eq	0x101c <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x98>
+    1004: 7944452a     	ldrh	w10, [x9, #0x222]
+    1008: 5100054a     	sub	w10, w10, #0x1
+    100c: 7100055f     	cmp	w10, #0x1
+    1010: 54000068     	b.hi	0x101c <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x98>
+    1014: b9425136     	ldr	w22, [x9, #0x250]
+    1018: 1400000b     	b	0x1044 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0xc0>
+    101c: f940366a     	ldr	x10, [x19, #0x68]
+    1020: f27df149     	ands	x9, x10, #0xfffffffffffffff8
+    1024: 54000b80     	b.eq	0x1194 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x210>
+    1028: 1200094a     	and	w10, w10, #0x7
+    102c: 71000d5f     	cmp	w10, #0x3
+    1030: 54000040     	b.eq	0x1038 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0xb4>
+    1034: 35000b0a     	cbnz	w10, 0x1194 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x210>
+    1038: b9411136     	ldr	w22, [x9, #0x110]
+    103c: 310006df     	cmn	w22, #0x1
+    1040: 54000aa0     	b.eq	0x1194 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x210>
+    1044: b9400289     	ldr	w9, [x20]
+    1048: 71000d3f     	cmp	w9, #0x3
+    104c: 540001c1     	b.ne	0x1084 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x100>
+    1050: f940366a     	ldr	x10, [x19, #0x68]
+    1054: f27df149     	ands	x9, x10, #0xfffffffffffffff8
+    1058: 54000120     	b.eq	0x107c <hook4$4d937b07f0038c5ccbeed8819a3a275c+0xf8>
+    105c: 9240094a     	and	x10, x10, #0x7
+    1060: f100095f     	cmp	x10, #0x2
+    1064: 540000c1     	b.ne	0x107c <hook4$4d937b07f0038c5ccbeed8819a3a275c+0xf8>
+    1068: 2a1603ea     	mov	w10, w22
+    106c: f900892a     	str	x10, [x9, #0x110]
+    1070: b9400289     	ldr	w9, [x20]
+    1074: 71000d3f     	cmp	w9, #0x3
+    1078: 54000061     	b.ne	0x1084 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x100>
+    107c: b9401108     	ldr	w8, [x8, #0x10]
+    1080: 14000004     	b	0x1090 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x10c>
+    1084: 7100053f     	cmp	w9, #0x1
+    1088: 54000361     	b.ne	0x10f4 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x170>
+    108c: b9400d08     	ldr	w8, [x8, #0xc]
+    1090: 529e1fe9     	mov	w9, #0xf0ff             // =61695
+    1094: 0a090109     	and	w9, w8, w9
+    1098: 5282158a     	mov	w10, #0x10ac            // =4268
+    109c: 6b0a013f     	cmp	w9, w10
+    10a0: 540007a0     	b.eq	0x1194 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x210>
+    10a4: 12001d09     	and	w9, w8, #0xff
+    10a8: 7100293f     	cmp	w9, #0xa
+    10ac: 54000740     	b.eq	0x1194 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x210>
+    10b0: 3100051f     	cmn	w8, #0x1
+    10b4: 54000700     	b.eq	0x1194 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x210>
+    10b8: 12005d0a     	and	w10, w8, #0xffffff
+    10bc: 7103815f     	cmp	w10, #0xe0
+    10c0: 540006a0     	b.eq	0x1194 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x210>
+    10c4: 7101fd3f     	cmp	w9, #0x7f
+    10c8: 54000660     	b.eq	0x1194 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x210>
+    10cc: 121c0d09     	and	w9, w8, #0xf0
+    10d0: 7103813f     	cmp	w9, #0xe0
+    10d4: 54000600     	b.eq	0x1194 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x210>
+    10d8: 12003d08     	and	w8, w8, #0xffff
+    10dc: 52951809     	mov	w9, #0xa8c0             // =43200
+    10e0: 6b09011f     	cmp	w8, w9
+    10e4: 54000580     	b.eq	0x1194 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x210>
+    10e8: 529fd529     	mov	w9, #0xfea9             // =65193
+    10ec: 6b09011f     	cmp	w8, w9
+    10f0: 54000520     	b.eq	0x1194 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x210>
+    10f4: d5384117     	mrs	x23, SP_EL0
+    10f8: 910062f8     	add	x24, x23, #0x18
+    10fc: 88dfff08     	ldar	w8, [x24]
+    1100: 11000508     	add	w8, w8, #0x1
+    1104: b9001ae8     	str	w8, [x23, #0x18]
+    1108: 90000009     	adrp	x9, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		0000000000001108:  R_AARCH64_ADR_PREL_PG_HI21	cpu_number
+    110c: d538d088     	mrs	x8, TPIDR_EL1
+    1110: 91000129     	add	x9, x9, #0x0
+		0000000000001110:  R_AARCH64_ADD_ABS_LO12_NC	cpu_number
+    1114: b8696908     	ldr	w8, [x8, x9]
+    1118: 71007d1f     	cmp	w8, #0x1f
+    111c: 540002e8     	b.hi	0x1178 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x1f4>
+    1120: 90000009     	adrp	x9, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		0000000000001120:  R_AARCH64_ADR_PREL_PG_HI21	g_minet
+    1124: f9400129     	ldr	x9, [x9]
+		0000000000001124:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+    1128: 5280030a     	mov	w10, #0x18              // =24
+    112c: 9b0a2519     	madd	x25, x8, x10, x9
+    1130: 91005335     	add	x21, x25, #0x14
+    1134: aa1503e0     	mov	x0, x21
+    1138: 94000000     	bl	0x1138 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x1b4>
+		0000000000001138:  R_AARCH64_CALL26	_raw_spin_lock_bh
+    113c: 91006328     	add	x8, x25, #0x18
+    1140: aa0803e9     	mov	x9, x8
+    1144: f9400129     	ldr	x9, [x9]
+    1148: eb08013f     	cmp	x9, x8
+    114c: 54000120     	b.eq	0x1170 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x1ec>
+    1150: b85e412a     	ldur	w10, [x9, #-0x1c]
+    1154: 6b16015f     	cmp	w10, w22
+    1158: 54ffff61     	b.ne	0x1144 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x1c0>
+    115c: d1008120     	sub	x0, x9, #0x20
+    1160: b4000080     	cbz	x0, 0x1170 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x1ec>
+    1164: aa1303e1     	mov	x1, x19
+    1168: aa1403e2     	mov	x2, x20
+    116c: 94000000     	bl	0x116c <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x1e8>
+		000000000000116c:  R_AARCH64_CALL26	.text+0x1398
+    1170: aa1503e0     	mov	x0, x21
+    1174: 94000000     	bl	0x1174 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x1f0>
+		0000000000001174:  R_AARCH64_CALL26	_raw_spin_unlock_bh
+    1178: c8dfff08     	ldar	x8, [x24]
+    117c: f1000508     	subs	x8, x8, #0x1
+    1180: b9001ae8     	str	w8, [x23, #0x18]
+    1184: 540001a0     	b.eq	0x11b8 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x234>
+    1188: 910062e8     	add	x8, x23, #0x18
+    118c: c8dffd08     	ldar	x8, [x8]
+    1190: b4000148     	cbz	x8, 0x11b8 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x234>
+    1194: a9444ff4     	ldp	x20, x19, [sp, #0x40]
+    1198: a94357f6     	ldp	x22, x21, [sp, #0x30]
+    119c: a9425ff8     	ldp	x24, x23, [sp, #0x20]
+    11a0: f9400bf9     	ldr	x25, [sp, #0x10]
+    11a4: 52800020     	mov	w0, #0x1                // =1
+    11a8: a8c57bfd     	ldp	x29, x30, [sp], #0x50
+    11ac: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+    11b0: d50323bf     	autiasp
+    11b4: d65f03c0     	ret
+    11b8: 94000000     	bl	0x11b8 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x234>
+		00000000000011b8:  R_AARCH64_CALL26	preempt_schedule
+    11bc: 17fffff6     	b	0x1194 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x210>
+    11c0: b8bfc308     	ldapr	w8, [x24]
+    11c4: d53cd048     	mrs	x8, TPIDR_EL2
+    11c8: f8bfc308     	ldapr	x8, [x24]
+    11cc: f8bfc108     	ldapr	x8, [x8]
+
+00000000000011d0 <hook6$4d937b07f0038c5ccbeed8819a3a275c>:
+    11d0: d503233f     	paciasp
+    11d4: f800865e     	str	x30, [x18], #0x8
+    11d8: a9bb7bfd     	stp	x29, x30, [sp, #-0x50]!
+    11dc: f9000bf9     	str	x25, [sp, #0x10]
+    11e0: a9025ff8     	stp	x24, x23, [sp, #0x20]
+    11e4: a90357f6     	stp	x22, x21, [sp, #0x30]
+    11e8: a9044ff4     	stp	x20, x19, [sp, #0x40]
+    11ec: 910003fd     	mov	x29, sp
+    11f0: f9406828     	ldr	x8, [x1, #0xd0]
+    11f4: 79416829     	ldrh	w9, [x1, #0xb4]
+    11f8: ab090108     	adds	x8, x8, x9
+    11fc: 54000b00     	b.eq	0x135c <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x18c>
+    1200: 39401908     	ldrb	w8, [x8, #0x6]
+    1204: aa0103f3     	mov	x19, x1
+    1208: aa0203f4     	mov	x20, x2
+    120c: 7100451f     	cmp	w8, #0x11
+    1210: 54000060     	b.eq	0x121c <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x4c>
+    1214: 7100191f     	cmp	w8, #0x6
+    1218: 54000a21     	b.ne	0x135c <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x18c>
+    121c: f9400e68     	ldr	x8, [x19, #0x18]
+    1220: b4000248     	cbz	x8, 0x1268 <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x98>
+    1224: 39404909     	ldrb	w9, [x8, #0x12]
+    1228: 7100313f     	cmp	w9, #0xc
+    122c: 54000061     	b.ne	0x1238 <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x68>
+    1230: f9403108     	ldr	x8, [x8, #0x60]
+    1234: b40001a8     	cbz	x8, 0x1268 <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x98>
+    1238: 39404909     	ldrb	w9, [x8, #0x12]
+    123c: 5280002a     	mov	w10, #0x1               // =1
+    1240: 1ac92149     	lsl	w9, w10, w9
+    1244: 1282080a     	mov	w10, #-0x1041           // =-4161
+    1248: 6a0a013f     	tst	w9, w10
+    124c: 540000e0     	b.eq	0x1268 <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x98>
+    1250: 79444509     	ldrh	w9, [x8, #0x222]
+    1254: 51000529     	sub	w9, w9, #0x1
+    1258: 7100053f     	cmp	w9, #0x1
+    125c: 54000068     	b.hi	0x1268 <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x98>
+    1260: b9425116     	ldr	w22, [x8, #0x250]
+    1264: 1400000b     	b	0x1290 <hook6$4d937b07f0038c5ccbeed8819a3a275c+0xc0>
+    1268: f9403669     	ldr	x9, [x19, #0x68]
+    126c: f27df128     	ands	x8, x9, #0xfffffffffffffff8
+    1270: 54000760     	b.eq	0x135c <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x18c>
+    1274: 12000929     	and	w9, w9, #0x7
+    1278: 71000d3f     	cmp	w9, #0x3
+    127c: 54000040     	b.eq	0x1284 <hook6$4d937b07f0038c5ccbeed8819a3a275c+0xb4>
+    1280: 350006e9     	cbnz	w9, 0x135c <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x18c>
+    1284: b9411116     	ldr	w22, [x8, #0x110]
+    1288: 310006df     	cmn	w22, #0x1
+    128c: 54000680     	b.eq	0x135c <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x18c>
+    1290: b9400288     	ldr	w8, [x20]
+    1294: 71000d1f     	cmp	w8, #0x3
+    1298: 54000121     	b.ne	0x12bc <hook6$4d937b07f0038c5ccbeed8819a3a275c+0xec>
+    129c: f9403669     	ldr	x9, [x19, #0x68]
+    12a0: f27df128     	ands	x8, x9, #0xfffffffffffffff8
+    12a4: 540000c0     	b.eq	0x12bc <hook6$4d937b07f0038c5ccbeed8819a3a275c+0xec>
+    12a8: 92400929     	and	x9, x9, #0x7
+    12ac: f100093f     	cmp	x9, #0x2
+    12b0: 54000061     	b.ne	0x12bc <hook6$4d937b07f0038c5ccbeed8819a3a275c+0xec>
+    12b4: 2a1603e9     	mov	w9, w22
+    12b8: f9008909     	str	x9, [x8, #0x110]
+    12bc: d5384117     	mrs	x23, SP_EL0
+    12c0: 910062f8     	add	x24, x23, #0x18
+    12c4: 88dfff08     	ldar	w8, [x24]
+    12c8: 11000508     	add	w8, w8, #0x1
+    12cc: b9001ae8     	str	w8, [x23, #0x18]
+    12d0: 90000009     	adrp	x9, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		00000000000012d0:  R_AARCH64_ADR_PREL_PG_HI21	cpu_number
+    12d4: d538d088     	mrs	x8, TPIDR_EL1
+    12d8: 91000129     	add	x9, x9, #0x0
+		00000000000012d8:  R_AARCH64_ADD_ABS_LO12_NC	cpu_number
+    12dc: b8696908     	ldr	w8, [x8, x9]
+    12e0: 71007d1f     	cmp	w8, #0x1f
+    12e4: 540002e8     	b.hi	0x1340 <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x170>
+    12e8: 90000009     	adrp	x9, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		00000000000012e8:  R_AARCH64_ADR_PREL_PG_HI21	g_minet
+    12ec: f9400129     	ldr	x9, [x9]
+		00000000000012ec:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+    12f0: 5280030a     	mov	w10, #0x18              // =24
+    12f4: 9b0a2519     	madd	x25, x8, x10, x9
+    12f8: 91005335     	add	x21, x25, #0x14
+    12fc: aa1503e0     	mov	x0, x21
+    1300: 94000000     	bl	0x1300 <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x130>
+		0000000000001300:  R_AARCH64_CALL26	_raw_spin_lock_bh
+    1304: 91006328     	add	x8, x25, #0x18
+    1308: aa0803e9     	mov	x9, x8
+    130c: f9400129     	ldr	x9, [x9]
+    1310: eb08013f     	cmp	x9, x8
+    1314: 54000120     	b.eq	0x1338 <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x168>
+    1318: b85e412a     	ldur	w10, [x9, #-0x1c]
+    131c: 6b16015f     	cmp	w10, w22
+    1320: 54ffff61     	b.ne	0x130c <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x13c>
+    1324: d1008120     	sub	x0, x9, #0x20
+    1328: b4000080     	cbz	x0, 0x1338 <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x168>
+    132c: aa1303e1     	mov	x1, x19
+    1330: aa1403e2     	mov	x2, x20
+    1334: 94000000     	bl	0x1334 <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x164>
+		0000000000001334:  R_AARCH64_CALL26	.text+0x1398
+    1338: aa1503e0     	mov	x0, x21
+    133c: 94000000     	bl	0x133c <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x16c>
+		000000000000133c:  R_AARCH64_CALL26	_raw_spin_unlock_bh
+    1340: c8dfff08     	ldar	x8, [x24]
+    1344: f1000508     	subs	x8, x8, #0x1
+    1348: b9001ae8     	str	w8, [x23, #0x18]
+    134c: 540001a0     	b.eq	0x1380 <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x1b0>
+    1350: 910062e8     	add	x8, x23, #0x18
+    1354: c8dffd08     	ldar	x8, [x8]
+    1358: b4000148     	cbz	x8, 0x1380 <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x1b0>
+    135c: a9444ff4     	ldp	x20, x19, [sp, #0x40]
+    1360: a94357f6     	ldp	x22, x21, [sp, #0x30]
+    1364: a9425ff8     	ldp	x24, x23, [sp, #0x20]
+    1368: f9400bf9     	ldr	x25, [sp, #0x10]
+    136c: 52800020     	mov	w0, #0x1                // =1
+    1370: a8c57bfd     	ldp	x29, x30, [sp], #0x50
+    1374: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+    1378: d50323bf     	autiasp
+    137c: d65f03c0     	ret
+    1380: 94000000     	bl	0x1380 <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x1b0>
+		0000000000001380:  R_AARCH64_CALL26	preempt_schedule
+    1384: 17fffff6     	b	0x135c <hook6$4d937b07f0038c5ccbeed8819a3a275c+0x18c>
+    1388: b8bfc308     	ldapr	w8, [x24]
+    138c: d53cd048     	mrs	x8, TPIDR_EL2
+    1390: f8bfc308     	ldapr	x8, [x24]
+    1394: f8bfc108     	ldapr	x8, [x8]
+
+0000000000001398 <app_flow_stat>:
+    1398: d503233f     	paciasp
+    139c: d102c3ff     	sub	sp, sp, #0xb0
+    13a0: f800865e     	str	x30, [x18], #0x8
+    13a4: a9057bfd     	stp	x29, x30, [sp, #0x50]
+    13a8: a9066ffc     	stp	x28, x27, [sp, #0x60]
+    13ac: a90767fa     	stp	x26, x25, [sp, #0x70]
+    13b0: a9085ff8     	stp	x24, x23, [sp, #0x80]
+    13b4: a90957f6     	stp	x22, x21, [sp, #0x90]
+    13b8: a90a4ff4     	stp	x20, x19, [sp, #0xa0]
+    13bc: 910143fd     	add	x29, sp, #0x50
+    13c0: 90000008     	adrp	x8, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		00000000000013c0:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    13c4: f9400108     	ldr	x8, [x8]
+		00000000000013c4:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    13c8: aa0203f5     	mov	x21, x2
+    13cc: aa0103f9     	mov	x25, x1
+    13d0: aa0003fa     	mov	x26, x0
+    13d4: f81f83a8     	stur	x8, [x29, #-0x8]
+    13d8: b81f03bf     	stur	wzr, [x29, #-0x10]
+    13dc: f81e83bf     	stur	xzr, [x29, #-0x18]
+    13e0: 3940105b     	ldrb	w27, [x2, #0x4]
+    13e4: b9400049     	ldr	w9, [x2]
+    13e8: 71002b7f     	cmp	w27, #0xa
+    13ec: 54000220     	b.eq	0x1430 <app_flow_stat+0x98>
+    13f0: 71000b7f     	cmp	w27, #0x2
+    13f4: 54000461     	b.ne	0x1480 <app_flow_stat+0xe8>
+    13f8: f9406b2a     	ldr	x10, [x25, #0xd0]
+    13fc: 79416b28     	ldrh	w8, [x25, #0xb4]
+    1400: ab080148     	adds	x8, x10, x8
+    1404: 540003e0     	b.eq	0x1480 <app_flow_stat+0xe8>
+    1408: 7941672b     	ldrh	w11, [x25, #0xb2]
+    140c: ab0b014a     	adds	x10, x10, x11
+    1410: 54000380     	b.eq	0x1480 <app_flow_stat+0xe8>
+    1414: 3940251c     	ldrb	w28, [x8, #0x9]
+    1418: 7100053f     	cmp	w9, #0x1
+    141c: 54000421     	b.ne	0x14a0 <app_flow_stat+0x108>
+    1420: 79400149     	ldrh	w9, [x10]
+    1424: 7940054a     	ldrh	w10, [x10, #0x2]
+    1428: 2941a116     	ldp	w22, w8, [x8, #0xc]
+    142c: 14000020     	b	0x14ac <app_flow_stat+0x114>
+    1430: f9406b28     	ldr	x8, [x25, #0xd0]
+    1434: 79416b2a     	ldrh	w10, [x25, #0xb4]
+    1438: ab0a010a     	adds	x10, x8, x10
+    143c: 54000220     	b.eq	0x1480 <app_flow_stat+0xe8>
+    1440: 7941672b     	ldrh	w11, [x25, #0xb2]
+    1444: ab0b0108     	adds	x8, x8, x11
+    1448: 540001c0     	b.eq	0x1480 <app_flow_stat+0xe8>
+    144c: 3940195c     	ldrb	w28, [x10, #0x6]
+    1450: 7100053f     	cmp	w9, #0x1
+    1454: 540003c1     	b.ne	0x14cc <app_flow_stat+0x134>
+    1458: f841c14b     	ldur	x11, [x10, #0x1c]
+    145c: f940094c     	ldr	x12, [x10, #0x10]
+    1460: b9402549     	ldr	w9, [x10, #0x24]
+    1464: 29414d56     	ldp	w22, w19, [x10, #0x8]
+    1468: a93e2fac     	stp	x12, x11, [x29, #-0x20]
+    146c: b940194a     	ldr	w10, [x10, #0x18]
+    1470: b81f03a9     	stur	w9, [x29, #-0x10]
+    1474: 79400109     	ldrh	w9, [x8]
+    1478: 79400508     	ldrh	w8, [x8, #0x2]
+    147c: 1400001d     	b	0x14f0 <app_flow_stat+0x158>
+    1480: 2a1f03fc     	mov	w28, wzr
+    1484: 2a1f03f4     	mov	w20, wzr
+    1488: b90023ff     	str	wzr, [sp, #0x20]
+    148c: 2a1f03f6     	mov	w22, wzr
+    1490: 2a1f03f3     	mov	w19, wzr
+    1494: f81e03bf     	stur	xzr, [x29, #-0x20]
+    1498: b90027ff     	str	wzr, [sp, #0x24]
+    149c: 1400001b     	b	0x1508 <app_flow_stat+0x170>
+    14a0: 79400549     	ldrh	w9, [x10, #0x2]
+    14a4: 7940014a     	ldrh	w10, [x10]
+    14a8: 2941d908     	ldp	w8, w22, [x8, #0xc]
+    14ac: 2a1f03f3     	mov	w19, wzr
+    14b0: f81e03bf     	stur	xzr, [x29, #-0x20]
+    14b4: b90027e8     	str	w8, [sp, #0x24]
+    14b8: 5ac00928     	rev	w8, w9
+    14bc: 5ac00949     	rev	w9, w10
+    14c0: 53107d14     	lsr	w20, w8, #16
+    14c4: 53107d28     	lsr	w8, w9, #16
+    14c8: 1400000f     	b	0x1504 <app_flow_stat+0x16c>
+    14cc: f840c14b     	ldur	x11, [x10, #0xc]
+    14d0: f940114c     	ldr	x12, [x10, #0x20]
+    14d4: b9401549     	ldr	w9, [x10, #0x14]
+    14d8: 29434d56     	ldp	w22, w19, [x10, #0x18]
+    14dc: a93e2fac     	stp	x12, x11, [x29, #-0x20]
+    14e0: b940094a     	ldr	w10, [x10, #0x8]
+    14e4: b81f03a9     	stur	w9, [x29, #-0x10]
+    14e8: 79400509     	ldrh	w9, [x8, #0x2]
+    14ec: 79400108     	ldrh	w8, [x8]
+    14f0: b90027ea     	str	w10, [sp, #0x24]
+    14f4: 5ac00929     	rev	w9, w9
+    14f8: 5ac00908     	rev	w8, w8
+    14fc: 53107d34     	lsr	w20, w9, #16
+    1500: 53107d08     	lsr	w8, w8, #16
+    1504: b90023e8     	str	w8, [sp, #0x20]
+    1508: 91003340     	add	x0, x26, #0xc
+    150c: f90017e0     	str	x0, [sp, #0x28]
+    1510: 94000000     	bl	0x1510 <app_flow_stat+0x178>
+		0000000000001510:  R_AARCH64_CALL26	_raw_spin_lock_bh
+    1514: aa1a03f8     	mov	x24, x26
+    1518: f8410f0a     	ldr	x10, [x24, #0x10]!
+    151c: eb18015f     	cmp	x10, x24
+    1520: 54000400     	b.eq	0x15a0 <app_flow_stat+0x208>
+    1524: 2a1303e9     	mov	w9, w19
+    1528: 2a1603e8     	mov	w8, w22
+    152c: b3607d28     	bfi	x8, x9, #32, #32
+    1530: 14000007     	b	0x154c <app_flow_stat+0x1b4>
+    1534: b9400aea     	ldr	w10, [x23, #0x8]
+    1538: 6b16015f     	cmp	w10, w22
+    153c: 54000300     	b.eq	0x159c <app_flow_stat+0x204>
+    1540: eb18013f     	cmp	x9, x24
+    1544: aa0903ea     	mov	x10, x9
+    1548: 540002c0     	b.eq	0x15a0 <app_flow_stat+0x208>
+    154c: 785ca14b     	ldurh	w11, [x10, #-0x36]
+    1550: f9400149     	ldr	x9, [x10]
+    1554: 6b1b017f     	cmp	w11, w27
+    1558: 54ffff41     	b.ne	0x1540 <app_flow_stat+0x1a8>
+    155c: d100e157     	sub	x23, x10, #0x38
+    1560: 394002ea     	ldrb	w10, [x23]
+    1564: 6b1c015f     	cmp	w10, w28
+    1568: 54fffec1     	b.ne	0x1540 <app_flow_stat+0x1a8>
+    156c: 79400aea     	ldrh	w10, [x23, #0x4]
+    1570: 6b14015f     	cmp	w10, w20
+    1574: 54fffe61     	b.ne	0x1540 <app_flow_stat+0x1a8>
+    1578: 71000b7f     	cmp	w27, #0x2
+    157c: 54fffdc0     	b.eq	0x1534 <app_flow_stat+0x19c>
+    1580: f94006ea     	ldr	x10, [x23, #0x8]
+    1584: eb08015f     	cmp	x10, x8
+    1588: 54fffdc1     	b.ne	0x1540 <app_flow_stat+0x1a8>
+    158c: f9400aea     	ldr	x10, [x23, #0x10]
+    1590: f85e03ab     	ldur	x11, [x29, #-0x20]
+    1594: eb0b015f     	cmp	x10, x11
+    1598: 54fffd41     	b.ne	0x1540 <app_flow_stat+0x1a8>
+    159c: b5000657     	cbnz	x23, 0x1664 <app_flow_stat+0x2cc>
+    15a0: f9000ff3     	str	x19, [sp, #0x18]
+    15a4: 91002353     	add	x19, x26, #0x8
+    15a8: b4000853     	cbz	x19, 0x16b0 <app_flow_stat+0x318>
+    15ac: 90000008     	adrp	x8, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		00000000000015ac:  R_AARCH64_ADR_PREL_PG_HI21	kmalloc_caches+0x38
+    15b0: f9400100     	ldr	x0, [x8]
+		00000000000015b0:  R_AARCH64_LDST64_ABS_LO12_NC	kmalloc_caches+0x38
+    15b4: 52814401     	mov	w1, #0xa20              // =2592
+    15b8: 52800902     	mov	w2, #0x48               // =72
+    15bc: 94000000     	bl	0x15bc <app_flow_stat+0x224>
+		00000000000015bc:  R_AARCH64_CALL26	kmem_cache_alloc_trace
+    15c0: b4000820     	cbz	x0, 0x16c4 <app_flow_stat+0x32c>
+    15c4: a900d7f9     	stp	x25, x21, [sp, #0x8]
+    15c8: aa0003f9     	mov	x25, x0
+    15cc: f900201f     	str	xzr, [x0, #0x40]
+    15d0: a902fc1f     	stp	xzr, xzr, [x0, #0x28]
+    15d4: a901fc1f     	stp	xzr, xzr, [x0, #0x18]
+    15d8: a900fc1f     	stp	xzr, xzr, [x0, #0x8]
+    15dc: f900001f     	str	xzr, [x0]
+    15e0: f8038f3f     	str	xzr, [x25, #0x38]!
+    15e4: aa1a03f5     	mov	x21, x26
+    15e8: f9400f5a     	ldr	x26, [x26, #0x18]
+    15ec: aa0003f7     	mov	x23, x0
+    15f0: aa1903e0     	mov	x0, x25
+    15f4: aa1803e2     	mov	x2, x24
+    15f8: aa1a03e1     	mov	x1, x26
+    15fc: 94000000     	bl	0x15fc <app_flow_stat+0x264>
+		00000000000015fc:  R_AARCH64_CALL26	__list_add_valid
+    1600: 36000080     	tbz	w0, #0x0, 0x1610 <app_flow_stat+0x278>
+    1604: f9000eb9     	str	x25, [x21, #0x18]
+    1608: a903eaf8     	stp	x24, x26, [x23, #0x38]
+    160c: f9000359     	str	x25, [x26]
+    1610: b9400268     	ldr	w8, [x19]
+    1614: a9412bf5     	ldp	x21, x10, [sp, #0x10]
+    1618: 2a1603e9     	mov	w9, w22
+    161c: f94007f9     	ldr	x25, [sp, #0x8]
+    1620: 11000508     	add	w8, w8, #0x1
+    1624: b9000268     	str	w8, [x19]
+    1628: b94023e8     	ldr	w8, [sp, #0x20]
+    162c: b3607d49     	bfi	x9, x10, #32, #32
+    1630: f90006e9     	str	x9, [x23, #0x8]
+    1634: b85f03aa     	ldur	w10, [x29, #-0x10]
+    1638: 79000ee8     	strh	w8, [x23, #0x6]
+    163c: a97e23a9     	ldp	x9, x8, [x29, #-0x20]
+    1640: 390002fc     	strb	w28, [x23]
+    1644: 390006ff     	strb	wzr, [x23, #0x1]
+    1648: 790006fb     	strh	w27, [x23, #0x2]
+    164c: f9000ae9     	str	x9, [x23, #0x10]
+    1650: b94027e9     	ldr	w9, [sp, #0x24]
+    1654: 79000af4     	strh	w20, [x23, #0x4]
+    1658: b90026ea     	str	w10, [x23, #0x24]
+    165c: f801c2e8     	stur	x8, [x23, #0x1c]
+    1660: b9001ae9     	str	w9, [x23, #0x18]
+    1664: b94002a8     	ldr	w8, [x21]
+    1668: 71000d1f     	cmp	w8, #0x3
+    166c: 54000140     	b.eq	0x1694 <app_flow_stat+0x2fc>
+    1670: 7100051f     	cmp	w8, #0x1
+    1674: 54000281     	b.ne	0x16c4 <app_flow_stat+0x32c>
+    1678: 294526e8     	ldp	w8, w9, [x23, #0x28]
+    167c: 11000508     	add	w8, w8, #0x1
+    1680: b9002ae8     	str	w8, [x23, #0x28]
+    1684: b9407328     	ldr	w8, [x25, #0x70]
+    1688: 0b080128     	add	w8, w9, w8
+    168c: b9002ee8     	str	w8, [x23, #0x2c]
+    1690: 1400000d     	b	0x16c4 <app_flow_stat+0x32c>
+    1694: 294626e8     	ldp	w8, w9, [x23, #0x30]
+    1698: 11000508     	add	w8, w8, #0x1
+    169c: b90032e8     	str	w8, [x23, #0x30]
+    16a0: b9407328     	ldr	w8, [x25, #0x70]
+    16a4: 0b080128     	add	w8, w9, w8
+    16a8: b90036e8     	str	w8, [x23, #0x34]
+    16ac: 14000006     	b	0x16c4 <app_flow_stat+0x32c>
+    16b0: 90000000     	adrp	x0, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		00000000000016b0:  R_AARCH64_ADR_PREL_PG_HI21	.rodata
+    16b4: 90000001     	adrp	x1, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		00000000000016b4:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x13
+    16b8: 91000000     	add	x0, x0, #0x0
+		00000000000016b8:  R_AARCH64_ADD_ABS_LO12_NC	.rodata
+    16bc: 91000021     	add	x1, x1, #0x0
+		00000000000016bc:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x13
+    16c0: 94000000     	bl	0x16c0 <app_flow_stat+0x328>
+		00000000000016c0:  R_AARCH64_CALL26	printk
+    16c4: f94017e0     	ldr	x0, [sp, #0x28]
+    16c8: 94000000     	bl	0x16c8 <app_flow_stat+0x330>
+		00000000000016c8:  R_AARCH64_CALL26	_raw_spin_unlock_bh
+    16cc: 90000009     	adrp	x9, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		00000000000016cc:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    16d0: f85f83a8     	ldur	x8, [x29, #-0x8]
+    16d4: f9400129     	ldr	x9, [x9]
+		00000000000016d4:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    16d8: eb08013f     	cmp	x9, x8
+    16dc: 54000161     	b.ne	0x1708 <app_flow_stat+0x370>
+    16e0: a9457bfd     	ldp	x29, x30, [sp, #0x50]
+    16e4: a94a4ff4     	ldp	x20, x19, [sp, #0xa0]
+    16e8: a94957f6     	ldp	x22, x21, [sp, #0x90]
+    16ec: a9485ff8     	ldp	x24, x23, [sp, #0x80]
+    16f0: a94767fa     	ldp	x26, x25, [sp, #0x70]
+    16f4: a9466ffc     	ldp	x28, x27, [sp, #0x60]
+    16f8: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+    16fc: 9102c3ff     	add	sp, sp, #0xb0
+    1700: d50323bf     	autiasp
+    1704: d65f03c0     	ret
+    1708: 94000000     	bl	0x1708 <app_flow_stat+0x370>
+		0000000000001708:  R_AARCH64_CALL26	__stack_chk_fail
+
+000000000000170c <__cfi_check_fail>:
+    170c: d503245f     	bti	c
+    1710: b40000e0     	cbz	x0, 0x172c <__cfi_check_fail+0x20>
+    1714: d503233f     	paciasp
+    1718: 39400008     	ldrb	w8, [x0]
+    171c: d50323bf     	autiasp
+    1720: 7100151f     	cmp	w8, #0x5
+    1724: 54000043     	b.lo	0x172c <__cfi_check_fail+0x20>
+    1728: d65f03c0     	ret
+    172c: d42aa040     	brk	#0x5502
+
+0000000000001730 <minet_nl_msg>:
+    1730: d503233f     	paciasp
+    1734: f800865e     	str	x30, [x18], #0x8
+    1738: a9bc7bfd     	stp	x29, x30, [sp, #-0x40]!
+    173c: a9015ff8     	stp	x24, x23, [sp, #0x10]
+    1740: a90257f6     	stp	x22, x21, [sp, #0x20]
+    1744: a9034ff4     	stp	x20, x19, [sp, #0x30]
+    1748: 910003fd     	mov	x29, sp
+    174c: 11001c28     	add	w8, w1, #0x7
+    1750: 121e7508     	and	w8, w8, #0xfffffffc
+    1754: 11001d08     	add	w8, w8, #0x7
+    1758: 121e7508     	and	w8, w8, #0xfffffffc
+    175c: 11004d08     	add	w8, w8, #0x13
+    1760: 2a0303f8     	mov	w24, w3
+    1764: 2a0203f4     	mov	w20, w2
+    1768: 2a0103f6     	mov	w22, w1
+    176c: aa0003f5     	mov	x21, x0
+    1770: 121e7500     	and	w0, w8, #0xfffffffc
+    1774: 52814401     	mov	w1, #0xa20              // =2592
+    1778: 12800003     	mov	w3, #-0x1               // =-1
+    177c: 2a1f03e2     	mov	w2, wzr
+    1780: 2a0403f7     	mov	w23, w4
+    1784: 94000000     	bl	0x1784 <minet_nl_msg+0x54>
+		0000000000001784:  R_AARCH64_CALL26	__alloc_skb
+    1788: b40003a0     	cbz	x0, 0x17fc <minet_nl_msg+0xcc>
+    178c: 90000003     	adrp	x3, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		000000000000178c:  R_AARCH64_ADR_PREL_PG_HI21	.data..ro_after_init
+    1790: 91000063     	add	x3, x3, #0x0
+		0000000000001790:  R_AARCH64_ADD_ABS_LO12_NC	.data..ro_after_init
+    1794: 2a1403e1     	mov	w1, w20
+    1798: 2a1f03e2     	mov	w2, wzr
+    179c: 2a1f03e4     	mov	w4, wzr
+    17a0: 2a1803e5     	mov	w5, w24
+    17a4: aa0003f3     	mov	x19, x0
+    17a8: 94000000     	bl	0x17a8 <minet_nl_msg+0x78>
+		00000000000017a8:  R_AARCH64_CALL26	genlmsg_put
+    17ac: b4000200     	cbz	x0, 0x17ec <minet_nl_msg+0xbc>
+    17b0: aa0003f8     	mov	x24, x0
+    17b4: 12001ee1     	and	w1, w23, #0xff
+    17b8: aa1303e0     	mov	x0, x19
+    17bc: 2a1603e2     	mov	w2, w22
+    17c0: aa1503e3     	mov	x3, x21
+    17c4: 94000000     	bl	0x17c4 <minet_nl_msg+0x94>
+		00000000000017c4:  R_AARCH64_CALL26	nla_put
+    17c8: d1005308     	sub	x8, x24, #0x14
+    17cc: 34000280     	cbz	w0, 0x181c <minet_nl_msg+0xec>
+    17d0: b40000e8     	cbz	x8, 0x17ec <minet_nl_msg+0xbc>
+    17d4: f9406e69     	ldr	x9, [x19, #0xd8]
+    17d8: eb08013f     	cmp	x9, x8
+    17dc: 54000588     	b.hi	0x188c <minet_nl_msg+0x15c>
+    17e0: 4b090101     	sub	w1, w8, w9
+    17e4: aa1303e0     	mov	x0, x19
+    17e8: 94000000     	bl	0x17e8 <minet_nl_msg+0xb8>
+		00000000000017e8:  R_AARCH64_CALL26	skb_trim
+    17ec: aa1303e0     	mov	x0, x19
+    17f0: 94000000     	bl	0x17f0 <minet_nl_msg+0xc0>
+		00000000000017f0:  R_AARCH64_CALL26	kfree_skb
+    17f4: 12800b20     	mov	w0, #-0x5a              // =-90
+    17f8: 14000002     	b	0x1800 <minet_nl_msg+0xd0>
+    17fc: 12800160     	mov	w0, #-0xc               // =-12
+    1800: a9434ff4     	ldp	x20, x19, [sp, #0x30]
+    1804: a94257f6     	ldp	x22, x21, [sp, #0x20]
+    1808: a9415ff8     	ldp	x24, x23, [sp, #0x10]
+    180c: a8c47bfd     	ldp	x29, x30, [sp], #0x40
+    1810: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+    1814: d50323bf     	autiasp
+    1818: d65f03c0     	ret
+    181c: b940d269     	ldr	w9, [x19, #0xd0]
+    1820: b940ca6a     	ldr	w10, [x19, #0xc8]
+    1824: 0b0a0129     	add	w9, w9, w10
+    1828: 4b080129     	sub	w9, w9, w8
+    182c: b9000109     	str	w9, [x8]
+    1830: 34000134     	cbz	w20, 0x1854 <minet_nl_msg+0x124>
+    1834: 90000008     	adrp	x8, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		0000000000001834:  R_AARCH64_ADR_PREL_PG_HI21	init_net+0x118
+    1838: f9400100     	ldr	x0, [x8]
+		0000000000001838:  R_AARCH64_LDST64_ABS_LO12_NC	init_net+0x118
+    183c: 52800803     	mov	w3, #0x40               // =64
+    1840: aa1303e1     	mov	x1, x19
+    1844: 2a1403e2     	mov	w2, w20
+    1848: 94000000     	bl	0x1848 <minet_nl_msg+0x118>
+		0000000000001848:  R_AARCH64_CALL26	netlink_unicast
+    184c: 0a807c00     	and	w0, w0, w0, asr #31
+    1850: 17ffffec     	b	0x1800 <minet_nl_msg+0xd0>
+    1854: 90000008     	adrp	x8, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		0000000000001854:  R_AARCH64_ADR_PREL_PG_HI21	.data..ro_after_init+0x27
+    1858: 39400108     	ldrb	w8, [x8]
+		0000000000001858:  R_AARCH64_LDST8_ABS_LO12_NC	.data..ro_after_init+0x27
+    185c: 340001e8     	cbz	w8, 0x1898 <minet_nl_msg+0x168>
+    1860: 90000008     	adrp	x8, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		0000000000001860:  R_AARCH64_ADR_PREL_PG_HI21	.data..ro_after_init+0x20
+    1864: b9400103     	ldr	w3, [x8]
+		0000000000001864:  R_AARCH64_LDST32_ABS_LO12_NC	.data..ro_after_init+0x20
+    1868: 90000008     	adrp	x8, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		0000000000001868:  R_AARCH64_ADR_PREL_PG_HI21	init_net+0x118
+    186c: f9400100     	ldr	x0, [x8]
+		000000000000186c:  R_AARCH64_LDST64_ABS_LO12_NC	init_net+0x118
+    1870: 52814404     	mov	w4, #0xa20              // =2592
+    1874: aa1303e1     	mov	x1, x19
+    1878: 2a1f03e2     	mov	w2, wzr
+    187c: b9003a63     	str	w3, [x19, #0x38]
+    1880: 94000000     	bl	0x1880 <minet_nl_msg+0x150>
+		0000000000001880:  R_AARCH64_CALL26	netlink_broadcast
+    1884: 0a807c00     	and	w0, w0, w0, asr #31
+    1888: 17ffffde     	b	0x1800 <minet_nl_msg+0xd0>
+    188c: d4210000     	brk	#0x800
+    1890: f9406e69     	ldr	x9, [x19, #0xd8]
+    1894: 17ffffd3     	b	0x17e0 <minet_nl_msg+0xb0>
+    1898: d4210000     	brk	#0x800
+    189c: 128002a0     	mov	w0, #-0x16              // =-22
+    18a0: 17ffffd8     	b	0x1800 <minet_nl_msg+0xd0>
+
+00000000000018a4 <minet_nl_notify>:
+    18a4: d503233f     	paciasp
+    18a8: f800865e     	str	x30, [x18], #0x8
+    18ac: a9bf7bfd     	stp	x29, x30, [sp, #-0x10]!
+    18b0: 910003fd     	mov	x29, sp
+    18b4: 52800043     	mov	w3, #0x2                // =2
+    18b8: 52800024     	mov	w4, #0x1                // =1
+    18bc: 2a1f03e2     	mov	w2, wzr
+    18c0: 94000000     	bl	0x18c0 <minet_nl_notify+0x1c>
+		00000000000018c0:  R_AARCH64_CALL26	minet_nl_msg
+    18c4: a8c17bfd     	ldp	x29, x30, [sp], #0x10
+    18c8: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+    18cc: d50323bf     	autiasp
+    18d0: d65f03c0     	ret
+
+00000000000018d4 <minet_nl_finit>:
+    18d4: d503233f     	paciasp
+    18d8: f800865e     	str	x30, [x18], #0x8
+    18dc: a9bf7bfd     	stp	x29, x30, [sp, #-0x10]!
+    18e0: 910003fd     	mov	x29, sp
+    18e4: 90000000     	adrp	x0, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		00000000000018e4:  R_AARCH64_ADR_PREL_PG_HI21	.data..ro_after_init
+    18e8: 91000000     	add	x0, x0, #0x0
+		00000000000018e8:  R_AARCH64_ADD_ABS_LO12_NC	.data..ro_after_init
+    18ec: 94000000     	bl	0x18ec <minet_nl_finit+0x18>
+		00000000000018ec:  R_AARCH64_CALL26	genl_unregister_family
+    18f0: a8c17bfd     	ldp	x29, x30, [sp], #0x10
+    18f4: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+    18f8: d50323bf     	autiasp
+    18fc: d65f03c0     	ret
+
+0000000000001900 <minet_nl_cmd_set$1b6852ac6b65939cce24026afaef54fa>:
+    1900: d503233f     	paciasp
+    1904: d100c3ff     	sub	sp, sp, #0x30
+    1908: f800865e     	str	x30, [x18], #0x8
+    190c: a9027bfd     	stp	x29, x30, [sp, #0x20]
+    1910: 910083fd     	add	x29, sp, #0x20
+    1914: 90000008     	adrp	x8, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		0000000000001914:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    1918: f9400108     	ldr	x8, [x8]
+		0000000000001918:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    191c: 90000004     	adrp	x4, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		000000000000191c:  R_AARCH64_ADR_PREL_PG_HI21	.bss+0x8
+    1920: 91000084     	add	x4, x4, #0x0
+		0000000000001920:  R_AARCH64_ADD_ABS_LO12_NC	.bss+0x8
+    1924: 2a1f03e5     	mov	w5, wzr
+    1928: f81f83a8     	stur	x8, [x29, #-0x8]
+    192c: a900ffff     	stp	xzr, xzr, [sp, #0x8]
+    1930: f9406c02     	ldr	x2, [x0, #0xd8]
+    1934: 910023e0     	add	x0, sp, #0x8
+    1938: b8414448     	ldr	w8, [x2], #0x14
+    193c: f9402026     	ldr	x6, [x1, #0x40]
+    1940: 52800021     	mov	w1, #0x1                // =1
+    1944: 51005103     	sub	w3, w8, #0x14
+    1948: 94000000     	bl	0x1948 <minet_nl_cmd_set$1b6852ac6b65939cce24026afaef54fa+0x48>
+		0000000000001948:  R_AARCH64_CALL26	__nla_parse
+    194c: 350000e0     	cbnz	w0, 0x1968 <minet_nl_cmd_set$1b6852ac6b65939cce24026afaef54fa+0x68>
+    1950: f9400be8     	ldr	x8, [sp, #0x10]
+    1954: b4000088     	cbz	x8, 0x1964 <minet_nl_cmd_set$1b6852ac6b65939cce24026afaef54fa+0x64>
+    1958: 91001100     	add	x0, x8, #0x4
+    195c: 94000000     	bl	0x195c <minet_nl_cmd_set$1b6852ac6b65939cce24026afaef54fa+0x5c>
+		000000000000195c:  R_AARCH64_CALL26	minet_set_app
+    1960: 14000002     	b	0x1968 <minet_nl_cmd_set$1b6852ac6b65939cce24026afaef54fa+0x68>
+    1964: 2a1f03e0     	mov	w0, wzr
+    1968: 90000009     	adrp	x9, 0x1000 <hook4$4d937b07f0038c5ccbeed8819a3a275c+0x7c>
+		0000000000001968:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    196c: f85f83a8     	ldur	x8, [x29, #-0x8]
+    1970: f9400129     	ldr	x9, [x9]
+		0000000000001970:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    1974: eb08013f     	cmp	x9, x8
+    1978: 540000c1     	b.ne	0x1990 <minet_nl_cmd_set$1b6852ac6b65939cce24026afaef54fa+0x90>
+    197c: a9427bfd     	ldp	x29, x30, [sp, #0x20]
+    1980: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+    1984: 9100c3ff     	add	sp, sp, #0x30
+    1988: d50323bf     	autiasp
+    198c: d65f03c0     	ret
+    1990: 94000000     	bl	0x1990 <minet_nl_cmd_set$1b6852ac6b65939cce24026afaef54fa+0x90>
+		0000000000001990:  R_AARCH64_CALL26	__stack_chk_fail
+
+0000000000001994 <__cfi_jt_start>:
+    1994: 00000000     	udf	#0x0
+
+0000000000001998 <cleanup_module.cfi_jt>:
+    1998: d503245f     	bti	c
+    199c: 14000000     	b	0x199c <cleanup_module.cfi_jt+0x4>
+		000000000000199c:  R_AARCH64_JUMP26	cleanup_module
+
+00000000000019a0 <init_module.cfi_jt>:
+    19a0: d503245f     	bti	c
+    19a4: 14000000     	b	0x19a4 <init_module.cfi_jt+0x4>
+		00000000000019a4:  R_AARCH64_JUMP26	init_module
+
+00000000000019a8 <minet_nl_cmd_set$1b6852ac6b65939cce24026afaef54fa.cfi_jt>:
+    19a8: d503245f     	bti	c
+    19ac: 14000000     	b	0x19ac <minet_nl_cmd_set$1b6852ac6b65939cce24026afaef54fa.cfi_jt+0x4>
+		00000000000019ac:  R_AARCH64_JUMP26	minet_nl_cmd_set$1b6852ac6b65939cce24026afaef54fa
+
+00000000000019b0 <hook6$4d937b07f0038c5ccbeed8819a3a275c.cfi_jt>:
+    19b0: d503245f     	bti	c
+    19b4: 14000000     	b	0x19b4 <hook6$4d937b07f0038c5ccbeed8819a3a275c.cfi_jt+0x4>
+		00000000000019b4:  R_AARCH64_JUMP26	hook6$4d937b07f0038c5ccbeed8819a3a275c
+
+00000000000019b8 <hook4$4d937b07f0038c5ccbeed8819a3a275c.cfi_jt>:
+    19b8: d503245f     	bti	c
+    19bc: 14000000     	b	0x19bc <hook4$4d937b07f0038c5ccbeed8819a3a275c.cfi_jt+0x4>
+		00000000000019bc:  R_AARCH64_JUMP26	hook4$4d937b07f0038c5ccbeed8819a3a275c
+
+00000000000019c0 <minet_thread$4d937b07f0038c5ccbeed8819a3a275c.cfi_jt>:
+    19c0: d503245f     	bti	c
+    19c4: 14000000     	b	0x19c4 <minet_thread$4d937b07f0038c5ccbeed8819a3a275c.cfi_jt+0x4>
+		00000000000019c4:  R_AARCH64_JUMP26	minet_thread$4d937b07f0038c5ccbeed8819a3a275c
+
+Disassembly of section .plt:
+
+0000000000000000 <.plt>:
+       0: 00           	<unknown>
+
+Disassembly of section .init.plt:
+
+0000000000000000 <.init.plt>:
+       0: 00           	<unknown>
+
+Disassembly of section .text.ftrace_trampoline:
+
+0000000000000000 <.text.ftrace_trampoline>:
+       0: 00           	<unknown>
+
+Disassembly of section .init.text:
+
+0000000000000000 <init_module>:
+       0: d503233f     	paciasp
+       4: f800865e     	str	x30, [x18], #0x8
+       8: a9bd7bfd     	stp	x29, x30, [sp, #-0x30]!
+       c: f9000bf5     	str	x21, [sp, #0x10]
+      10: a9024ff4     	stp	x20, x19, [sp, #0x20]
+      14: 910003fd     	mov	x29, sp
+      18: 90000008     	adrp	x8, 0x0 <init_module>
+		0000000000000018:  R_AARCH64_ADR_PREL_PG_HI21	kmalloc_caches+0x50
+      1c: f9400100     	ldr	x0, [x8]
+		000000000000001c:  R_AARCH64_LDST64_ABS_LO12_NC	kmalloc_caches+0x50
+      20: 52819801     	mov	w1, #0xcc0              // =3264
+      24: 52806202     	mov	w2, #0x310              // =784
+      28: 94000000     	bl	0x28 <init_module+0x28>
+		0000000000000028:  R_AARCH64_CALL26	kmem_cache_alloc_trace
+      2c: 90000014     	adrp	x20, 0x0 <init_module>
+		000000000000002c:  R_AARCH64_ADR_PREL_PG_HI21	g_minet
+      30: f9000280     	str	x0, [x20]
+		0000000000000030:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+      34: b4000640     	cbz	x0, 0xfc <init_module+0xfc>
+      38: 52806202     	mov	w2, #0x310              // =784
+      3c: 2a1f03e1     	mov	w1, wzr
+      40: aa0003f3     	mov	x19, x0
+      44: 91006015     	add	x21, x0, #0x18
+      48: 94000000     	bl	0x48 <init_module+0x48>
+		0000000000000048:  R_AARCH64_CALL26	memset
+      4c: aa1f03e8     	mov	x8, xzr
+      50: 9100c269     	add	x9, x19, #0x30
+      54: f9000e75     	str	x21, [x19, #0x18]
+      58: f9001275     	str	x21, [x19, #0x20]
+      5c: b9002e7f     	str	wzr, [x19, #0x2c]
+      60: f9001a69     	str	x9, [x19, #0x30]
+      64: f9001e69     	str	x9, [x19, #0x38]
+      68: f9400289     	ldr	x9, [x20]
+		0000000000000068:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+      6c: 8b080129     	add	x9, x9, x8
+      70: 91006108     	add	x8, x8, #0x18
+      74: 9101212a     	add	x10, x9, #0x48
+      78: f10b411f     	cmp	x8, #0x2d0
+      7c: b900453f     	str	wzr, [x9, #0x44]
+      80: f900252a     	str	x10, [x9, #0x48]
+      84: f900292a     	str	x10, [x9, #0x50]
+      88: 54ffff01     	b.ne	0x68 <init_module+0x68>
+      8c: 90000000     	adrp	x0, 0x0 <init_module>
+		000000000000008c:  R_AARCH64_ADR_PREL_PG_HI21	init_net
+      90: 90000001     	adrp	x1, 0x0 <init_module>
+		0000000000000090:  R_AARCH64_ADR_PREL_PG_HI21	.data+0x18
+      94: 91000000     	add	x0, x0, #0x0
+		0000000000000094:  R_AARCH64_ADD_ABS_LO12_NC	init_net
+      98: 91000021     	add	x1, x1, #0x0
+		0000000000000098:  R_AARCH64_ADD_ABS_LO12_NC	.data+0x18
+      9c: 52800082     	mov	w2, #0x4                // =4
+      a0: 94000000     	bl	0xa0 <init_module+0xa0>
+		00000000000000a0:  R_AARCH64_CALL26	nf_register_net_hooks
+      a4: 350003a0     	cbnz	w0, 0x118 <init_module+0x118>
+      a8: f9400281     	ldr	x1, [x20]
+		00000000000000a8:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+      ac: 90000000     	adrp	x0, 0x0 <init_module>
+		00000000000000ac:  R_AARCH64_ADR_PREL_PG_HI21	minet_thread$4d937b07f0038c5ccbeed8819a3a275c.cfi_jt
+      b0: 90000003     	adrp	x3, 0x0 <init_module>
+		00000000000000b0:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x6e
+      b4: 91000000     	add	x0, x0, #0x0
+		00000000000000b4:  R_AARCH64_ADD_ABS_LO12_NC	minet_thread$4d937b07f0038c5ccbeed8819a3a275c.cfi_jt
+      b8: 91000063     	add	x3, x3, #0x0
+		00000000000000b8:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x6e
+      bc: 12800002     	mov	w2, #-0x1               // =-1
+      c0: 94000000     	bl	0xc0 <init_module+0xc0>
+		00000000000000c0:  R_AARCH64_CALL26	kthread_create_on_node
+      c4: aa0003f3     	mov	x19, x0
+      c8: b13ffc1f     	cmn	x0, #0xfff
+      cc: 54000342     	b.hs	0x134 <init_module+0x134>
+      d0: aa1303e0     	mov	x0, x19
+      d4: 94000000     	bl	0xd4 <init_module+0xd4>
+		00000000000000d4:  R_AARCH64_CALL26	wake_up_process
+      d8: f9400288     	ldr	x8, [x20]
+		00000000000000d8:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+      dc: f9000513     	str	x19, [x8, #0x8]
+      e0: b40002f3     	cbz	x19, 0x13c <init_module+0x13c>
+      e4: 94000000     	bl	0xe4 <init_module+0xe4>
+		00000000000000e4:  R_AARCH64_CALL26	minet_nl_init
+      e8: 340000c0     	cbz	w0, 0x100 <init_module+0x100>
+      ec: f9400280     	ldr	x0, [x20]
+		00000000000000ec:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+      f0: b4000040     	cbz	x0, 0xf8 <init_module+0xf8>
+      f4: 94000000     	bl	0xf4 <init_module+0xf4>
+		00000000000000f4:  R_AARCH64_CALL26	kfree
+      f8: f900029f     	str	xzr, [x20]
+		00000000000000f8:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+      fc: 12800000     	mov	w0, #-0x1               // =-1
+     100: a9424ff4     	ldp	x20, x19, [sp, #0x20]
+     104: f9400bf5     	ldr	x21, [sp, #0x10]
+     108: a8c37bfd     	ldp	x29, x30, [sp], #0x30
+     10c: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+     110: d50323bf     	autiasp
+     114: d65f03c0     	ret
+     118: 2a0003e2     	mov	w2, w0
+     11c: 90000000     	adrp	x0, 0x0 <init_module>
+		000000000000011c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0xb5
+     120: 90000001     	adrp	x1, 0x0 <init_module>
+		0000000000000120:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x134
+     124: 91000000     	add	x0, x0, #0x0
+		0000000000000124:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0xb5
+     128: 91000021     	add	x1, x1, #0x0
+		0000000000000128:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x134
+     12c: 94000000     	bl	0x12c <init_module+0x12c>
+		000000000000012c:  R_AARCH64_CALL26	printk
+     130: 17ffffef     	b	0xec <init_module+0xec>
+     134: f9400288     	ldr	x8, [x20]
+		0000000000000134:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+     138: f9000513     	str	x19, [x8, #0x8]
+     13c: 90000000     	adrp	x0, 0x0 <init_module>
+		000000000000013c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x20
+     140: 90000001     	adrp	x1, 0x0 <init_module>
+		0000000000000140:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x134
+     144: 91000000     	add	x0, x0, #0x0
+		0000000000000144:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x20
+     148: 91000021     	add	x1, x1, #0x0
+		0000000000000148:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x134
+     14c: 94000000     	bl	0x14c <init_module+0x14c>
+		000000000000014c:  R_AARCH64_CALL26	printk
+     150: 17ffffe7     	b	0xec <init_module+0xec>
+
+0000000000000154 <minet_nl_init>:
+     154: d503233f     	paciasp
+     158: f800865e     	str	x30, [x18], #0x8
+     15c: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+     160: f9000bf3     	str	x19, [sp, #0x10]
+     164: 910003fd     	mov	x29, sp
+     168: 90000000     	adrp	x0, 0x0 <init_module>
+		0000000000000168:  R_AARCH64_ADR_PREL_PG_HI21	.data..ro_after_init
+     16c: 91000000     	add	x0, x0, #0x0
+		000000000000016c:  R_AARCH64_ADD_ABS_LO12_NC	.data..ro_after_init
+     170: 94000000     	bl	0x170 <minet_nl_init+0x1c>
+		0000000000000170:  R_AARCH64_CALL26	genl_register_family
+     174: 2a0003f3     	mov	w19, w0
+     178: 350000e0     	cbnz	w0, 0x194 <minet_nl_init+0x40>
+     17c: 2a1303e0     	mov	w0, w19
+     180: f9400bf3     	ldr	x19, [sp, #0x10]
+     184: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+     188: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+     18c: d50323bf     	autiasp
+     190: d65f03c0     	ret
+     194: 90000000     	adrp	x0, 0x0 <init_module>
+		0000000000000194:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0xe0
+     198: 90000001     	adrp	x1, 0x0 <init_module>
+		0000000000000198:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x3e
+     19c: 91000000     	add	x0, x0, #0x0
+		000000000000019c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0xe0
+     1a0: 91000021     	add	x1, x1, #0x0
+		00000000000001a0:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x3e
+     1a4: 2a1303e2     	mov	w2, w19
+     1a8: 94000000     	bl	0x1a8 <minet_nl_init+0x54>
+		00000000000001a8:  R_AARCH64_CALL26	printk
+     1ac: 17fffff4     	b	0x17c <minet_nl_init+0x28>
+
+Disassembly of section .exit.text:
+
+0000000000000000 <cleanup_module>:
+       0: d503233f     	paciasp
+       4: f800865e     	str	x30, [x18], #0x8
+       8: a9be7bfd     	stp	x29, x30, [sp, #-0x20]!
+       c: f9000bf3     	str	x19, [sp, #0x10]
+      10: 910003fd     	mov	x29, sp
+      14: 90000000     	adrp	x0, 0x0 <cleanup_module>
+		0000000000000014:  R_AARCH64_ADR_PREL_PG_HI21	init_net
+      18: 90000001     	adrp	x1, 0x0 <cleanup_module>
+		0000000000000018:  R_AARCH64_ADR_PREL_PG_HI21	.data+0x18
+      1c: 91000000     	add	x0, x0, #0x0
+		000000000000001c:  R_AARCH64_ADD_ABS_LO12_NC	init_net
+      20: 91000021     	add	x1, x1, #0x0
+		0000000000000020:  R_AARCH64_ADD_ABS_LO12_NC	.data+0x18
+      24: 52800082     	mov	w2, #0x4                // =4
+      28: 94000000     	bl	0x28 <cleanup_module+0x28>
+		0000000000000028:  R_AARCH64_CALL26	nf_unregister_net_hooks
+      2c: 90000013     	adrp	x19, 0x0 <cleanup_module>
+		000000000000002c:  R_AARCH64_ADR_PREL_PG_HI21	g_minet
+      30: f9400268     	ldr	x8, [x19]
+		0000000000000030:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+      34: f9400500     	ldr	x0, [x8, #0x8]
+      38: b4000080     	cbz	x0, 0x48 <cleanup_module+0x48>
+      3c: 94000000     	bl	0x3c <cleanup_module+0x3c>
+		000000000000003c:  R_AARCH64_CALL26	kthread_stop
+      40: f9400268     	ldr	x8, [x19]
+		0000000000000040:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+      44: f900051f     	str	xzr, [x8, #0x8]
+      48: 94000000     	bl	0x48 <cleanup_module+0x48>
+		0000000000000048:  R_AARCH64_CALL26	clear_app
+      4c: f9400260     	ldr	x0, [x19]
+		000000000000004c:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+      50: b4000060     	cbz	x0, 0x5c <cleanup_module+0x5c>
+      54: 94000000     	bl	0x54 <cleanup_module+0x54>
+		0000000000000054:  R_AARCH64_CALL26	kfree
+      58: f900027f     	str	xzr, [x19]
+		0000000000000058:  R_AARCH64_LDST64_ABS_LO12_NC	g_minet
+      5c: 94000000     	bl	0x5c <cleanup_module+0x5c>
+		000000000000005c:  R_AARCH64_CALL26	minet_nl_finit
+      60: f9400bf3     	ldr	x19, [sp, #0x10]
+      64: a8c27bfd     	ldp	x29, x30, [sp], #0x20
+      68: f85f8e5e     	ldr	x30, [x18, #-0x8]!
+      6c: d50323bf     	autiasp
+      70: d65f03c0     	ret

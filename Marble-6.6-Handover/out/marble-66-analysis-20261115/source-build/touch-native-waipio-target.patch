@@ -1,0 +1,31 @@
+--- a/qcom/opensource/touch-drivers/config/gki_waipiotouch.conf
++++ b/qcom/opensource/touch-drivers/config/gki_waipiotouch.conf
+@@ -1,6 +1,4 @@
+-export CONFIG_TOUCH_FOCALTECH=y
+-export CONFIG_TOUCHSCREEN_FTS_DIRECTORY="focaltech_touch"
+-export CONFIG_FTS_TRUSTED_TOUCH=y
+-export CONFIG_TOUCHSCREEN_SYNAPTICS_DSX=y
+-export CONFIG_TOUCHSCREEN_NT36XXX_I2C=y
+-export CONFIG_TOUCH_BUILD=m
++# Match pinned target.bzl define_waipio Goodix/QTS module selectors.
++export CONFIG_MSM_TOUCH=m
++export CONFIG_QTS_ENABLE=y
++export CONFIG_TOUCHSCREEN_GOODIX_BRL=y
+--- a/qcom/opensource/touch-drivers/config/gki_waipiotouchconf.h
++++ b/qcom/opensource/touch-drivers/config/gki_waipiotouchconf.h
+@@ -1,10 +1,5 @@
+-/* SPDX-License-Identifier: GPL-2.0-only */
+-/*
+- * Copyright (c) 2021, The Linux Foundation. All rights reserved.
+- */
+-
+-#define CONFIG_TOUCH_FOCALTECH 1
+-#define CONFIG_TOUCHSCREEN_FTS_DIRECTORY "focaltech_touch"
+-#define CONFIG_FTS_TRUSTED_TOUCH 1
+-#define CONFIG_TOUCHSCREEN_SYNAPTICS_DSX 1
+-#define CONFIG_TOUCHSCREEN_NT36XXX_I2C 1
++/* Match pinned target.bzl define_waipio local_defines. */
++#define TOUCH_DLKM_ENABLE 1
++#define CONFIG_MSM_TOUCH 1
++#define CONFIG_QTS_ENABLE 1
++#define CONFIG_TOUCHSCREEN_GOODIX_BRL 1

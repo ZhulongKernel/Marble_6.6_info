@@ -1,0 +1,20 @@
+{
+  "status": "SIGNED_STATIC_ONLY_NOT_DEVICE_TESTED",
+  "sha256": "81eafedd425a5145bbcc39b77fbb1e9225bd1b9cb4fb8b14575a3416f54f3d08",
+  "base_live_module_sha256": "6658c1b14f44178cbf8c7144965db350c0c4ad485a7289d34b658f3aeb4f8237",
+  "vermagic": "6.6.144-4k-g225ffe72c6f3-dirty SMP preempt mod_unload modversions aarch64",
+  "import_crc_exact_match": true,
+  "module_signature_verified_with_existing_kernel_key": true,
+  "kcfi": {
+    "format": "ARM64 4-byte prefix at function-4 with $d/$x ELF mappings",
+    "typed_functions": 134,
+    "entry_type_hashes": {
+      "init_module": "0x36b1c5a6",
+      "cleanup_module": "0xa540670c"
+    },
+    "runtime_cfi_get_offset": 4,
+    "runtime_validation": false
+  },
+  "runtime_verified": false,
+  "firmware_update_guard": "only known valid config and matching firmware/config skip flash; force/mismatch/missing config retain existing behavior"
+}

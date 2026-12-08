@@ -1,0 +1,995 @@
+{
+  "status": "EXTERNAL_BUILDS_COMPLETE_AND_441_SIGN_CRC_PROVIDER_GATE_PASS",
+  "kernel_commit": "225ffe72c6f3d2a285bb682b33157d9b85daf52b",
+  "modules_commit": "65014260f19ab34922f2a3a2069a90fc0191bf95",
+  "config_sha256": "f2bf79b241805a1423f4cbe840bc32b60f36a2451d8051f1290a1e1c2b474d4f",
+  "steps": [
+    {
+      "path": "qcom/opensource/mmrm-driver",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/mmrm-driver",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=",
+        "MMRM_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/00-qcom_opensource_mmrm-driver.log",
+      "seconds": 0.63,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/driver/msm-mmrm.ko",
+          "sha256": "212695c4236fb830c080847e8553a7e332a3ebaad362a7d059341353bfa6452f"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/securemsm-kernel",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/securemsm-kernel",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers",
+        "SSG_MODULE_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel",
+        "CONFIG_DISABLE_TEST_MODULES=y",
+        "KCFLAGS=-DSMCINVOKE_TRACE_INCLUDE_PATH=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/smcinvoke/compat",
+        "CONFIG_CRYPTO_DEV_QCRYPTO=n",
+        "CONFIG_HW_RANDOM_MSM_LEGACY=n",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/01-qcom_opensource_securemsm-kernel.log",
+      "seconds": 0.66,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/qce50_dlkm.ko",
+          "sha256": "70b357fdcaca8c3c552cab430f3fe6b54eb2ddfbc8a95c8f4d6d7090654ffa14"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/qcedev-mod_dlkm.ko",
+          "sha256": "d202b29293f4977e426b568d6e927fe35eec93c2b400b4e7884518141c4fd122"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/hdcp_qseecom_dlkm.ko",
+          "sha256": "b1001b266508ed049230c9628014edfb90584e69b810f4134fc2ab28847933b1"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/tz_log_dlkm.ko",
+          "sha256": "e70547e9337e2f47f3d7604efcbfa7625be7699834410531a394ba593d086196"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/qseecom_dlkm.ko",
+          "sha256": "026870b8c1cc19a6a9d9ceb737eb5468a9ef371557b07b5ee783b4edf7f84a59"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/smcinvoke_dlkm.ko",
+          "sha256": "db905c51025a49c906fdd813c69ccb1629d6ede8261e0384cc62219d55d93aef"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/synx-kernel-v1",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/synx-kernel-v1",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers",
+        "SYNX_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1",
+        "CONFIG_MSM_GLOBAL_SYNX=y",
+        "KCFLAGS=-DCONFIG_MSM_GLOBAL_SYNX=1 -DTARGET_SYNX_ENABLE=1",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/02-qcom_opensource_synx-kernel-v1.log",
+      "seconds": 0.64,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/msm/synx-driver.ko",
+          "sha256": "398e2d00de9bc63a4f330fcd4f7f4b48bba6c7f92681be4bfd582d39d83bff2a"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/msm/synx/qcom_ipc_lite.ko",
+          "sha256": "bb0072d7d14a08a0b426ac456f8bcce0e4a3caf4c0a1f864bcb7945aa33cbe67"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/mm-drivers/sync_fence",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/mm-drivers/sync_fence",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers",
+        "SYNC_FENCE_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/",
+        "CONFIG_QCOM_SPEC_SYNC=m",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/03-qcom_opensource_mm-drivers_sync_fence.log",
+      "seconds": 0.63,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/sync_fence.ko",
+          "sha256": "d201d46179ded79887ae5e031fb038ad44dd49114631539c4cca70cd707aa9fa"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/mm-drivers/msm_ext_display",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/mm-drivers/msm_ext_display",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers",
+        "MSM_EXT_DISPLAY_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers",
+        "CONFIG_MSM_EXT_DISPLAY=m",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/04-qcom_opensource_mm-drivers_msm_ext_display.log",
+      "seconds": 0.63,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/msm_ext_display.ko",
+          "sha256": "10c1b97cc4e12a76c5b173c81a97b97723f1e377454aef7bc3566cfd743ae658"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/display-drivers",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/display-drivers",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers",
+        "DISPLAY_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers",
+        "CONFIG_DRM_MSM=m",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/05-qcom_opensource_display-drivers.log",
+      "seconds": 0.89,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/msm/msm_drm.ko",
+          "sha256": "b6946cbff5e46913a638c6c58bc10e68971b7919e0e0a0480784359142a7e3db"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/graphics-kernel",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/graphics-kernel",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers",
+        "KGSL_PATH=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel",
+        "CONFIG_QCOM_KGSL=m",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/06-qcom_opensource_graphics-kernel.log",
+      "seconds": 0.76,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/msm_kgsl.ko",
+          "sha256": "df7bda4094ebbc7846c953ef5cac3127baad033c58f99ebff62cf80c700fe16d"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/dsp-kernel",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/dsp-kernel",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers",
+        "DSP_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/07-qcom_opensource_dsp-kernel.log",
+      "seconds": 0.65,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/frpc-adsprpc.ko",
+          "sha256": "78e7fc9a24605ef98ee0c4457eb183f484b63372a226c3d3a474dd0591945e13"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/cdsp-loader.ko",
+          "sha256": "d160534098da835a6da109d045f658a0bb7f0c8cf10e2bc23c26d4faac9bb345"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/audio-kernel",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/audio-kernel",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers",
+        "AUDIO_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel",
+        "MODNAME=audio_dlkm",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/08-qcom_opensource_audio-kernel.log",
+      "seconds": 7.61,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/dsp/q6_dlkm.ko",
+          "sha256": "967ff86d20df2aa221853300a1254bf573395232ebdca0f6f4eaf60138911424"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/dsp/audio_prm_dlkm.ko",
+          "sha256": "857caedca614d988887c6c603dfe833d70b8e9eaed06980651be6ffdb72ccbf5"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/dsp/q6_pdr_dlkm.ko",
+          "sha256": "eafdab0cecb9973f3876c49b18c0cfabf4fa270339bd0b8aa252d0a709ac7a49"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/dsp/spf_core_dlkm.ko",
+          "sha256": "9dc63aca38c9ebd7639e4ba8e2a492ac772ca43613a45f6adedde4ac405a78f0"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/dsp/q6_notifier_dlkm.ko",
+          "sha256": "8a827c88c1bb9bbf34cfff50cd7f1ef83e4a27a898f3b9ff1e8b1657dcbcf675"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/dsp/adsp_loader_dlkm.ko",
+          "sha256": "c56aae25d8ca3a43b88075c033232ca7b90460fbfbb8f24f80c88ffd38c81f81"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/dsp/audpkt_ion_dlkm.ko",
+          "sha256": "4ec3066e22176c893261440cb4b068a551611ea38fc835552669d7430738d011"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/soc/pinctrl_lpi_dlkm.ko",
+          "sha256": "729fd887b3be281c89ffa5e11169be79fb36d44f9586004eacfa8fba0689e1b0"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/soc/swr_dlkm.ko",
+          "sha256": "cdf2e957fefcc92d2d9fcbdc5c7c81f6328534b9c545176d4b0d4b04f9b9c27d"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/soc/snd_event_dlkm.ko",
+          "sha256": "de18acadebdfa8ceadf224dc336d6e17992edcd48b4569a458dadb5c74ca96cd"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/soc/swr_ctrl_dlkm.ko",
+          "sha256": "ddc675852d8a898f9dad51937753be8631a50c7b7bd261b216a1547882d5b80b"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/machine_dlkm.ko",
+          "sha256": "339daf8d1223d5518692c0c41aa247393ddabae5be4b0ecfd72fa7697a02a95f"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/ipc/gpr_dlkm.ko",
+          "sha256": "5b46933e1c2d34a899f8724a510fc12fbbb2e33f572543627cb66be7dde588ab"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/ipc/audio_pkt_dlkm.ko",
+          "sha256": "7cabf7eb702fe0aa162c79b2e6f6beaf4a6e70cb67de8cecddca072708f13da6"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/stub_dlkm.ko",
+          "sha256": "b7939c704478241654ecbc7160addf9b44c0d2c50a5caa8426be0e40d0f015a0"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/mbhc_dlkm.ko",
+          "sha256": "4049890c5635d289bdf5908f034e4040b8811bd33761b1ddfa4803c83b2edb3a"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/swr_dmic_dlkm.ko",
+          "sha256": "1f8e9b6e22398b2b3ba45f78563324333066fa5145667eb242a815cb98f369db"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/hdmi_dlkm.ko",
+          "sha256": "e595a7628a80238f61ce70777320b97bdf65d0adae80e02d638ac40544a9a78f"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/wsa881x_dlkm.ko",
+          "sha256": "9216a6375f1562868a69ae5497446cefd20cc8bf3d687725a3e8230c3800c7c1"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/wcd_core_dlkm.ko",
+          "sha256": "957219e7863a680246d2c00875d158c877d1afb59034ea00a4c476931470dcae"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/swr_haptics_dlkm.ko",
+          "sha256": "83bc9aa85c71aa73a99a513f95b34c09282c62930615158c5b4b076f3f65bba4"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/wcd9xxx_dlkm.ko",
+          "sha256": "8b93245682c7b48841c9444803b642ee06740abda538bc209d9d1a4ac6b9d43d"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/lpass-cdc/lpass_cdc_rx_macro_dlkm.ko",
+          "sha256": "1da29d57b4e05a139de187fe8b7aeee1eb6562a0f773658cfef180bf96c67380"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/lpass-cdc/lpass_cdc_wsa_macro_dlkm.ko",
+          "sha256": "57fb9f94842cc07e8e3fff0749fe103bcb2e69304d62b3e649ad62e93dadea30"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/lpass-cdc/lpass_cdc_va_macro_dlkm.ko",
+          "sha256": "c4fc6d8028701c827d98e836c40063c498bb77ae5f1badda90379f96aeb1fde9"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/lpass-cdc/lpass_cdc_dlkm.ko",
+          "sha256": "db03277547131aef28c9987ceffa41450e4e40dd2fe4aee7206182951a4db1c3"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/lpass-cdc/lpass_cdc_wsa2_macro_dlkm.ko",
+          "sha256": "8227d6f94e98965f8eff86cb4dcdd64281a691f704da3517fb3ee58285b759ef"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/lpass-cdc/lpass_cdc_tx_macro_dlkm.ko",
+          "sha256": "fb01b16e3df9bb3ea797c7c01c60f80d1f39d9cdcd0916d2024253d2f18fd487"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/cs35l41/cs35l41_dlkm.ko",
+          "sha256": "a317bc13f2bf1f28404561008dd70fca21d5b0e3bef5d689437f7072b5f33a52"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/aw882xx/aw882xx_dlkm.ko",
+          "sha256": "af9eabebee3aa62fe1d2b86f42bd4c45510bd88c06d49d933299946c27102acf"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/wcd937x/wcd937x_slave_dlkm.ko",
+          "sha256": "eebd7f8fd6177152d78abd1e68aa879473e9b7f12448dc53ecaeb58e608689bd"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/wcd937x/wcd937x_dlkm.ko",
+          "sha256": "aea6e6a69685ad59105a7ec8d76cb67cab9851ef38fa9148f9daf6e59e7393e6"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/wsa883x/wsa883x_dlkm.ko",
+          "sha256": "5353e6344a51212c55598e29a812b2d3b1332f15a5089824d23f8622930cbb0e"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/wcd938x/wcd938x_slave_dlkm.ko",
+          "sha256": "c7313c5ecfdb80a9ecd2f2e7ca98f7ef5e954cd29d838d2b664535dcb1580a63"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/asoc/codecs/wcd938x/wcd938x_dlkm.ko",
+          "sha256": "fa28c909addbf21beeb89b7bf61315c212f55518e7db6f4990b92abdf1ec41aa"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/bt-kernel",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/bt-kernel",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers",
+        "BT_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel",
+        "CONFIG_MSM_BT_POWER=m",
+        "CONFIG_BTFM_SLIM=m",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/09-qcom_opensource_bt-kernel.log",
+      "seconds": 0.66,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/pwr/btpower.ko",
+          "sha256": "fc8204db0b9f1aa6164a8c4f889c71b0da1f54d23e91fcad514599045e45ed9d"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/slimbus/bt_fm_slim.ko",
+          "sha256": "5f3b8d99ed21a123a6cf2ec5fab277b5253c536bc16825f65190130a70753298"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/camera-kernel",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/camera-kernel",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers",
+        "CAMERA_KERNEL_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel",
+        "KERNEL_ROOT=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/10-qcom_opensource_camera-kernel.log",
+      "seconds": 0.97,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/camera.ko",
+          "sha256": "f5b8e50839fb9517d044cfbaee050489f44bbb6d87888b8a47885a4b0ca0a5b9"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/video-driver",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/video-driver",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers",
+        "VIDEO_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/11-qcom_opensource_video-driver.log",
+      "seconds": 0.67,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/msm_video.ko",
+          "sha256": "8c7a07c6cddf3c89276274294f9f22f7374bbc5cf2a863ede1363308ff060efc"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/eva-kernel-v1",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/eva-kernel-v1",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers",
+        "EVA_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1",
+        "KCFLAGS=-DCONFIG_EVA_WAIPIO=1 -DCONFIG_MSM_MMRM=1 -DCONFIG_MSM_GLOBAL_SYNX=1 -DTARGET_SYNX_ENABLE=1 -DTARGET_MMRM_ENABLE=1 -DTARGET_DSP_ENABLE=1 -I<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/msm/synx -I<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/include -I<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/include/uapi -I<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/include -I<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/include/uapi/synx -Wno-format -Wno-array-bounds",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/12-qcom_opensource_eva-kernel-v1.log",
+      "seconds": 0.67,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/msm/msm-eva.ko",
+          "sha256": "85e1ffc811dc239f68fbabd6609ef95b7853da50c7934c3e90fc360122229914"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/spu-kernel",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/spu-kernel",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/Module.symvers",
+        "SPU_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/13-qcom_opensource_spu-kernel.log",
+      "seconds": 0.64,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/drivers/spss_utils.ko",
+          "sha256": "cefe64b440663baa5f24463347b98b0952a015dd9fd092ddfdc0ae2e2c9b961a"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/drivers/spcom.ko",
+          "sha256": "a1cb072d55c1a0fe6b94b7bebc99824e15af18f58203dfc8de309036b561656e"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/wlan/platform",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/wlan/platform",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/Module.symvers",
+        "CONFIG_CNSS2=m",
+        "CONFIG_CNSS_OUT_OF_TREE=y",
+        "CONFIG_CNSS2_QMI=y",
+        "CONFIG_CNSS_QMI_SVC=m",
+        "CONFIG_BUS_AUTO_SUSPEND=y",
+        "CONFIG_CNSS2_SSR_DRIVER_DUMP=y",
+        "CONFIG_CNSS2_SMMU_DB_SUPPORT=y",
+        "CONFIG_CNSS_PLAT_IPC_QMI_SVC=m",
+        "CONFIG_WCNSS_MEM_PRE_ALLOC=m",
+        "CONFIG_CNSS_GENL=m",
+        "CONFIG_CNSS_UTILS=m",
+        "WLAN_PLATFORM_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/14-qcom_opensource_wlan_platform.log",
+      "seconds": 0.71,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/cnss_genl/cnss_nl.ko",
+          "sha256": "cb93ea24943a2bf150555631c707276eac293ed31cd724eee54f1002a6b1d99c"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/cnss_prealloc/cnss_prealloc.ko",
+          "sha256": "0d482df75cb39f152e148676de7609831247671caa8d282ab7b3182bfc29c711"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/cnss_utils/wlan_firmware_service.ko",
+          "sha256": "f8badc2b0afb7c51bb849a497275fac7ca470d6df00b425ded1334815a259895"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/cnss_utils/cnss_utils.ko",
+          "sha256": "a1c11edff5df5a3e5e23b5aad8efdb059f72c04c02ecaba04acd42d656d5aaa0"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/cnss_utils/cnss_plat_ipc_qmi_svc.ko",
+          "sha256": "fc4e3d9f315048994be91f0894bb2fe25a9a0ad5feb094ae58790ba27ac7f505"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/cnss2/cnss2.ko",
+          "sha256": "c1864601d18a8387df43d36166e49753c5d6e546d33b03acc4b62afc30d69fb9"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/wlan/qcacld-3.0",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/wlan/qcacld-3.0",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/Module.symvers",
+        "WLAN_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/qcacld-3.0",
+        "MODNAME=qca_cld3_qca6490",
+        "CONFIG_QCA_CLD_WLAN=m",
+        "CONFIG_QCA_CLD_WLAN_PROFILE=waipio_gki_qca6490",
+        "WLAN_COMMON_ROOT=cmn",
+        "WLAN_FW_API=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/fw-api/",
+        "WLAN_PLATFORM_INC=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/inc",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/15-qcom_opensource_wlan_qcacld-3.0.log",
+      "seconds": 2.88,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/qcacld-3.0/qca_cld3.ko",
+          "sha256": "d9e524fae9fc66371453dfbf97d77bfaf48771fba06ea5417d08fb4fb63edfee"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/qcacld-3.0/qca_cld3_qca6490.ko",
+          "sha256": "6543fd4b171771a6599dc47e952c3bdc5f679434ac00911a64d1c6ae9a0fb9a7"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/mem",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/datarmnet-ext/mem",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/qcacld-3.0/Module.symvers",
+        "RMNET_CORE_INC_DIR=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core",
+        "KCFLAGS=-DCONFIG_RMNET_LA_PLATFORM=1",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/16-qcom_opensource_datarmnet-ext_mem.log",
+      "seconds": 0.68,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/mem/rmnet_mem.ko",
+          "sha256": "26058e19bb2a69df52ce6afa2e665edfa299b860dbe99707c4c1f10fe070ffe5"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/dataipa/drivers/platform/msm",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/dataipa/drivers/platform/msm",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/qcacld-3.0/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/mem/Module.symvers",
+        "CONFIG_IPA_KERNEL_TESTS_MODULE=n",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/17-qcom_opensource_dataipa_drivers_platform_msm.log",
+      "seconds": 0.78,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dataipa/drivers/platform/msm/gsi/gsim.ko",
+          "sha256": "26ae4346c6c985f7c6a0090062a73a105c20c6842ebeb30344d4272c4d75a9a2"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dataipa/drivers/platform/msm/ipa/ipanetm.ko",
+          "sha256": "1faab352701f95291ab029f0af08020681a8699198baa1258e716190da2c41e7"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dataipa/drivers/platform/msm/ipa/ipam.ko",
+          "sha256": "597304b651d8fbab5249748c508854d51cbb9c54505c011f3f2b14ce82a31d51"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/datarmnet/core",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/datarmnet/core",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/qcacld-3.0/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/mem/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dataipa/drivers/platform/msm/Module.symvers",
+        "CONFIG_RMNET_DATA=m",
+        "KCFLAGS=-DCONFIG_RMNET_LA_PLATFORM=1",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/18-qcom_opensource_datarmnet_core.log",
+      "seconds": 0.69,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core/rmnet_ctl.ko",
+          "sha256": "34ec9a0e71aa2b95c6f201c4f09821b65b0cfee4a7bf817fe65d96b6a9180211"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core/rmnet_core.ko",
+          "sha256": "2339840309c030dcb6d6432085296cd87fd9ecfaf2f8af256639882919344020"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/aps",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/datarmnet-ext/aps",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/qcacld-3.0/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/mem/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dataipa/drivers/platform/msm/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core/Module.symvers",
+        "RMNET_CORE_INC_DIR=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core",
+        "KCFLAGS=-DCONFIG_RMNET_LA_PLATFORM=1",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/19-qcom_opensource_datarmnet-ext_aps.log",
+      "seconds": 0.67,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/aps/rmnet_aps.ko",
+          "sha256": "bf6d154f927cdcdaf1e9325a410b96bd677c688bcbfa17e5400780158aeb633a"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/offload",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/datarmnet-ext/offload",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/qcacld-3.0/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/mem/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dataipa/drivers/platform/msm/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/aps/Module.symvers",
+        "RMNET_CORE_INC_DIR=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core",
+        "KCFLAGS=-DCONFIG_RMNET_LA_PLATFORM=1",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/20-qcom_opensource_datarmnet-ext_offload.log",
+      "seconds": 0.68,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/offload/rmnet_offload.ko",
+          "sha256": "d5090579d38b67f01447cdf1ec26ff8d4d622a923de6c86362f3c5d5b46e21bd"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/perf",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/datarmnet-ext/perf",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/qcacld-3.0/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/mem/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dataipa/drivers/platform/msm/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/aps/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/offload/Module.symvers",
+        "RMNET_CORE_INC_DIR=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core",
+        "KCFLAGS=-DCONFIG_RMNET_LA_PLATFORM=1",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/21-qcom_opensource_datarmnet-ext_perf.log",
+      "seconds": 0.68,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/perf/rmnet_perf.ko",
+          "sha256": "95f14e6d1fff658c635545cd6638248f1d262e5fb1abc13c01a005410c929f3b"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/perf_tether",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/datarmnet-ext/perf_tether",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/qcacld-3.0/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/mem/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dataipa/drivers/platform/msm/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/aps/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/offload/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/perf/Module.symvers",
+        "RMNET_CORE_INC_DIR=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core",
+        "KCFLAGS=-DCONFIG_RMNET_LA_PLATFORM=1",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/22-qcom_opensource_datarmnet-ext_perf_tether.log",
+      "seconds": 0.68,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/perf_tether/rmnet_perf_tether.ko",
+          "sha256": "63065fe8d81b608efc25aeec3b47fe5ab825c46bb9192fe8c4f13204aa768d01"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/sch",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/datarmnet-ext/sch",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/qcacld-3.0/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/mem/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dataipa/drivers/platform/msm/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/aps/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/offload/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/perf/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/perf_tether/Module.symvers",
+        "RMNET_CORE_INC_DIR=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core",
+        "KCFLAGS=-DCONFIG_RMNET_LA_PLATFORM=1",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/23-qcom_opensource_datarmnet-ext_sch.log",
+      "seconds": 0.69,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/sch/rmnet_sch.ko",
+          "sha256": "986e4bb0a601054118d1e621f33e88cc10c580a439eb1079665c82ec3fb95f8e"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/shs",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/datarmnet-ext/shs",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/qcacld-3.0/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/mem/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dataipa/drivers/platform/msm/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/aps/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/offload/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/perf/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/perf_tether/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/sch/Module.symvers",
+        "RMNET_CORE_INC_DIR=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core",
+        "KCFLAGS=-DCONFIG_RMNET_LA_PLATFORM=1",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/24-qcom_opensource_datarmnet-ext_shs.log",
+      "seconds": 0.69,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/shs/rmnet_shs.ko",
+          "sha256": "e3dd9f0e5b20545390e126715015c92e95bb1130186bd3f67e55cbd345954257"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/datarmnet-ext/wlan",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/datarmnet-ext/wlan",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/qcacld-3.0/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/mem/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dataipa/drivers/platform/msm/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/aps/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/offload/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/perf/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/perf_tether/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/sch/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/shs/Module.symvers",
+        "RMNET_CORE_INC_DIR=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core",
+        "KCFLAGS=-DCONFIG_RMNET_LA_PLATFORM=1",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/25-qcom_opensource_datarmnet-ext_wlan.log",
+      "seconds": 0.68,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/wlan/rmnet_wlan.ko",
+          "sha256": "183d24e91127286c8b6061c508b03704318c3e7cbf31f77747c6aac470e18a2e"
+        }
+      ]
+    },
+    {
+      "path": "nxp/opensource/driver",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/nxp/opensource/driver",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/qcacld-3.0/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/mem/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dataipa/drivers/platform/msm/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/aps/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/offload/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/perf/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/perf_tether/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/sch/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/shs/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/wlan/Module.symvers",
+        "NFC_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/nxp/opensource/driver",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/26-nxp_opensource_driver.log",
+      "seconds": 0.67,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/nxp/opensource/driver/nxp-nci.ko",
+          "sha256": "bfc1044c95f15e315a3d8a09a26c7fd3750f58be6fdefc0af76d5fa19978a55f"
+        }
+      ]
+    },
+    {
+      "path": "qcom/opensource/touch-drivers",
+      "command": [
+        "make",
+        "-C",
+        "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "O=<WSL_HOME>/marble66-root-build-20261116/build",
+        "ARCH=arm64",
+        "LLVM=1",
+        "LLVM_IAS=1",
+        "-j8",
+        "M=../modules/qcom/opensource/touch-drivers",
+        "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+        "KBUILD_EXTRA_SYMBOLS=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mmrm-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/securemsm-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/synx-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/sync_fence/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/display-drivers/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/graphics-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dsp-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/audio-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/bt-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/camera-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/video-driver/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/eva-kernel-v1/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/spu-kernel/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/platform/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/wlan/qcacld-3.0/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/mem/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/dataipa/drivers/platform/msm/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet/core/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/aps/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/offload/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/perf/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/perf_tether/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/sch/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/shs/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/datarmnet-ext/wlan/Module.symvers <WSL_HOME>/marble66-root-build-20261116/modules/nxp/opensource/driver/Module.symvers",
+        "TOUCH_ROOT=<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/touch-drivers",
+        "CONFIG_MSM_TOUCH=m",
+        "CONFIG_QTS_ENABLE=y",
+        "CONFIG_TOUCHSCREEN_GOODIX_BRL=y",
+        "KCFLAGS=-I<WSL_HOME>/marble66-root-build-20261116/sm8450/drivers/input/touchscreen/xiaomi",
+        "modules"
+      ],
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/external-build-logs/27-qcom_opensource_touch-drivers.log",
+      "seconds": 0.72,
+      "modules": [
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/touch-drivers/goodix_ts.ko",
+          "sha256": "1fe28637b31e045f0c660f89159bf40a2bb3ce32f24093d2176ba12298254808"
+        },
+        {
+          "path": "<WSL_HOME>/marble66-root-build-20261116/modules/qcom/opensource/touch-drivers/qts.ko",
+          "sha256": "67e1b01f947c16cc2c063db88df52b92a6d3ee28520c0d9d9bc125571b40aa02"
+        }
+      ]
+    }
+  ],
+  "final_sign_gate": "<WSL_HOME>/marble66-root-build-20261116/staged-441/signed-module-gate.json",
+  "final_sign_gate_sha256": "41a6ea6e0f656e61ef702248b20ea67d7fac4cbfa060659060313dd98179d137"
+}

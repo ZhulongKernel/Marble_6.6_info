@@ -1,0 +1,28 @@
+#!/system/bin/sh
+umask 077
+PATH=/system/bin:/sbin:/vendor/bin
+export PATH
+OUTFD=$2
+ZIPFILE=$3
+case "$OUTFD" in ''|*[!0-9]*) exit 1;; esac
+test "$OUTFD" -ge 3 2>/dev/null || exit 1
+ui() { printf 'ui_print %s\nui_print\n' "$1" >"/proc/self/fd/$OUTFD"; }
+test "$(id -u)" = 0 || exit 1
+test -r "$ZIPFILE" || exit 1
+WORK=$(mktemp -d /tmp/marble-install.XXXXXX) || exit 1
+cleanup() {
+    rm -f "$WORK/install.sh" "$WORK/plan.txt" "$WORK/restore.txt" "$WORK/"*
+    rmdir "$WORK" 2>/dev/null
+}
+trap cleanup EXIT
+for item in install.sh plan.txt tools/marble-tool tools/lptools tools/zipstore; do
+    unzip -p "$ZIPFILE" "$item" >"$WORK/${item##*/}" || {
+        ui "Cannot read installer entry: $item"
+        exit 1
+    }
+done
+chmod 700 "$WORK/marble-tool" "$WORK/lptools" "$WORK/zipstore" || exit 1
+unset LD_PRELOAD
+export OUTFD ZIPFILE WORK
+/system/bin/sh "$WORK/install.sh"
+exit $?

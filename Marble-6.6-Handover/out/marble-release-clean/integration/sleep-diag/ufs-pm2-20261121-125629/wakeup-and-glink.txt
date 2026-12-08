@@ -1,0 +1,655 @@
+Wakeups:
+WakeupInfo{name: Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS rmnet_ipa-1730601158 rmnet_ctl IPA_WS, count: 3}
+WakeupInfo{name: Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_LAN_CONS, count: 18}
+WakeupInfo{name: Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS rmnet_ipa-1730601158 rmnet_ctl IPA_CLIENT_APPS_LAN_CONS, count: 3}
+WakeupInfo{name: Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS rmnet_ctl, count: 3}
+
+<6>[ 1220.065658] msm_eusb2_phy 88e3000.hsphy: Avail curr from USB = 2
+<6>[ 1220.101527] msm_eusb2_phy 88e3000.hsphy: Avail curr from USB = 0
+<6>[ 1220.106243] msm_eusb2_phy 88e3000.hsphy: Avail curr from USB = 0
+<6>[ 1220.107955] USB_STATE=DISCONNECTED
+<6>[ 1220.110214] msm_eusb2_phy 88e3000.hsphy: Avail curr from USB = 0
+<6>[ 1220.127208] msm-dwc3 a600000.ssusb: DWC3 in low power mode
+<12>[ 1220.180036] healthd: battery l=100 v=4427 t=24.1 h=2 st=5 c=0 chg=u
+<12>[ 1220.180107] healthd: battery l=100 v=4427 t=24.1 h=2 st=5 c=0 chg=u
+<12>[ 1220.203772] healthd: battery l=100 v=4427 t=24.1 h=2 st=5 c=0 chg=u
+<12>[ 1220.227396] healthd: battery l=100 v=4427 t=24.1 h=2 st=5 c=0 chg=u
+<12>[ 1220.227503] healthd: battery l=100 v=4427 t=24.1 h=2 st=5 c=0 chg=u
+<3>[ 1220.235961] dwc3 a600000.dwc3: request 0000000000000000 was not queued to ep0out
+<6>[ 1220.236244] msm_eusb2_phy 88e3000.hsphy: Avail curr from USB = 0
+<6>[ 1220.244492] read descriptors
+<4>[ 1220.244503] bcdVersion must be 0x0100, stored in Little Endian order. Userspace driver should be fixed, accepting 0x0001 for compatibility.
+<4>[ 1220.244509] bcdVersion must be 0x0100, stored in Little Endian order. Userspace driver should be fixed, accepting 0x0001 for compatibility.
+<6>[ 1220.244518] read strings
+<6>[ 1220.251585] msm-dwc3 a600000.ssusb: DWC3 exited from low power mode
+<3>[ 1220.251667] msm_eusb2_phy 88e3000.hsphy: msm_eusb2_phy phy_flags:0
+<6>[ 1220.255395] eusb2-repeater 5-004f: eUSB2 repeater init device!
+<12>[ 1220.256208] healthd: battery l=100 v=4427 t=24.1 h=2 st=5 c=0 chg=u
+<4>[ 1220.279779] bcdVersion must be 0x0100, stored in Little Endian order. Userspace driver should be fixed, accepting 0x0001 for compatibility.
+<4>[ 1220.279798] bcdVersion must be 0x0100, stored in Little Endian order. Userspace driver should be fixed, accepting 0x0001 for compatibility.
+<6>[ 1220.303113] dwc3 a600000.dwc3: Set IRQ thread:irq/224-dwc3 pid:18704 to SCHED_NORMAL (no UVC)
+<6>[ 1220.312600] msm_eusb2_phy 88e3000.hsphy: Avail curr from USB = 0
+<12>[ 1220.407701] healthd: battery l=100 v=4427 t=24.5 h=2 st=5 c=0 chg=
+<12>[ 1220.407812] healthd: battery l=100 v=4427 t=24.5 h=2 st=5 c=0 chg=
+<12>[ 1220.433735] healthd: battery l=100 v=4427 t=24.5 h=2 st=5 c=0 chg=
+<4>[ 1220.451426] audit: audit_lost=3352 audit_rate_limit=5 audit_backlog_limit=64
+<3>[ 1220.451450] audit: rate limit exceeded
+<36>[ 1220.457544] type=1400 audit(1795236492.737:3990): avc:  denied  { read } for  comm="binder:983_4" name="name" dev="sysfs" ino=140302 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=0
+<36>[ 1220.457846] type=1400 audit(1795236492.741:3991): avc:  denied  { read } for  comm="binder:983_4" name="active_count" dev="sysfs" ino=140303 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=0
+<36>[ 1220.458123] type=1400 audit(1795236492.741:3992): avc:  denied  { read } for  comm="binder:983_4" name="last_change_ms" dev="sysfs" ino=140310 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=0
+<36>[ 1220.458365] type=1400 audit(1795236492.741:3993): avc:  denied  { read } for  comm="binder:983_4" name="max_time_ms" dev="sysfs" ino=140309 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=0
+<36>[ 1220.461009] type=1400 audit(1795236492.741:3994): avc:  denied  { read } for  comm="binder:983_4" name="total_time_ms" dev="sysfs" ino=140308 scontext=u:r:system_suspend:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=0
+<3>[ 1220.465784] failed to decode incoming message
+<3>[ 1220.504407] qcom_q6v5_pas 3000000.remoteproc-adsp: rproc crash at cycle:23501991889, recovery state: enabled and kick recovery process
+<3>[ 1220.504524] qcom_q6v5_pas 3000000.remoteproc-adsp: fatal error received: err_qdi.c:1211:EX:charger_process:0x3:pmic_glink:0x8c:PC=0x600399c0:LR=0x600d5e04
+<3>[ 1220.504904] remoteproc remoteproc0: crash detected in 3000000.remoteproc-adsp: type fatal error
+<3>[ 1220.505129] remoteproc remoteproc0: handling crash #1 in 3000000.remoteproc-adsp
+<3>[ 1220.505167] remoteproc remoteproc0: recovering 3000000.remoteproc-adsp
+<6>[ 1220.506913] qcom_q6v5_pas 3000000.remoteproc-adsp: Incrementing tid for adsp to 1
+<6>[ 1220.511949] qcom_q6v5_pas 32300000.remoteproc-cdsp: subsystem event accepted
+<6>[ 1220.513035] qcom_q6v5_pas 4080000.remoteproc-mss: subsystem event accepted
+<6>[ 1220.515580] qcom_q6v5_pas 2400000.remoteproc-slpi: subsystem event accepted
+<6>[ 1220.575829] audio_notifier_service_cb: service PDR_ADSP, opcode 0x0
+<6>[ 1220.575860] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: gpr_adsp_down: Q6 is Down
+<6>[ 1220.575990] fastrpc: fastrpc_pdr_cb: msm/adsp/audio_pd (audio_pdr_adsp) is down for PDR on adsp
+<3>[ 1220.576272] fastrpc: failed to send message due to SSR
+<3>[ 1220.576362] fastrpc: failed to send message due to SSR
+<3>[ 1220.576682] fastrpc: failed to send message due to SSR
+<6>[ 1220.577114] audio_prm_service_cb: Service opcode 0x0
+<11>[ 1220.580090] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.hardware.batteryantiaging.IBatteryAntiAging/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<4>[ 1220.581512] NxpDrv: i2c_write: write failed ret(-107), maybe in standby
+<3>[ 1220.583698] fastrpc: failed to send message due to SSR
+<6>[ 1220.604534] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: gpr_remove: deregistering via subsys_notif_register for domain_id(2)
+<6>[ 1220.613315] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: fastrpc_rpmsg_remove started
+<6>[ 1220.621188] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: Closing rpmsg channel for adsp
+<6>[ 1220.621358] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@5: Successfully removed 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@5
+<6>[ 1220.626617] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@4: Successfully removed 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@4
+<6>[ 1220.628050] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@3: Successfully removed 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@3
+<3>[ 1220.642028] gh_rm_get_this_vmid: failed with err: -22
+<6>[ 1220.726723] [GTP-INF][goodix_ts_resume:1939] Resume start
+<6>[ 1220.726755] [GTP-INF][brl_reset:410] chip_reset
+<6>[ 1220.728012] [drm:dsi_display_set_mode [msm_drm]] [msm-dsi-info]: mdp_transfer_time=0, hactive=1080, vactive=2400, fps=120, clk_rate=0
+<6>[ 1220.729483] [drm:dsi_ctrl_isr_configure [msm_drm]] [msm-dsi-info]: dsi-ctrl-0: IRQ 341 registered
+<11>[ 1220.818099] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<6>[ 1220.830552] [GTP-INF][goodix_ts_resume:1961] Canceled by module:Goodix_gsx_gesture
+<6>[ 1220.830679] [GTP-INF][goodix_generic_noti_callback:2236] notify event type 0x4
+<6>[ 1220.830691] [GTP-INF][goodix_ts_resume:2001] Resume end
+<3>[ 1220.924469] screen_state_for_thermal_callback: On, screen_light = 1, 28386\x0a
+<3>[ 1220.924497] screen_state_for_thermal_callback: screen_light = 1, so screen_state = 1, 28386\x0a
+<3>[ 1220.924533] screen_state_for_charge_callback, primary blank_state = 0
+<3>[ 1220.924841] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+<6>[ 1220.927768] BATTERY_CHG: battery_psy_set_charge_current: set thermal-level: 0 num_thermal_levels: 16 
+<3>[ 1220.927785] BATTERY_CHG: battery_psy_set_charge_current: chg_type=Unknown tl:=0  ffc:=0, pd_verifed:=0
+<3>[ 1220.934361] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+<3>[ 1220.950235] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+<3>[ 1220.966931] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+<6>[ 1220.982347] binder: 10811:15349 ioctl c0306201 6b11227250 returned -11
+<6>[ 1220.995747] binder: 10811:10960 ioctl c0306201 6b112271d0 returned -11
+<6>[ 1221.005598] binder: 10811:10960 ioctl c0306201 6b115c1900 returned -11
+<6>[ 1221.111950] msm_vidc:     fw: <VFW_E:HostDr:265d:637e0fc0:00> VenusHostDriver_ParseC2Command(908): QC_IMAGE_VERSION_STRING=video-firmware.2.4-4774f455582f669b4e1c6b24c4c991296de4479e
+<6>[ 1221.111964] msm_vidc:     fw: <VFW_E:HostDr:265d:637e0fc0:00> VenusHostDriver_ParseC2Command(909): IMAGE_VARIANT_STRING=PROD
+<6>[ 1221.111971] msm_vidc:     fw: <VFW_E:HostDr:265d:637e0fc0:00> VenusHostDriver_ParseC2Command(910): OEM_IMAGE_VERSION_STRING=hyd-lablnx446
+<6>[ 1221.111977] msm_vidc:     fw: <VFW_E:HostDr:265d:637e0fc0:00> VenusHostDriver_ParseC2Command(911): BUILD_TIME: Aug  5 2024 20:04:05
+<6>[ 1221.115444] qcom_q6v5_pas 32300000.remoteproc-cdsp: subsystem event accepted
+<6>[ 1221.117168] qcom_q6v5_pas 4080000.remoteproc-mss: subsystem event accepted
+<6>[ 1221.120947] qcom_q6v5_pas 2400000.remoteproc-slpi: subsystem event accepted
+<6>[ 1221.122108] remoteproc remoteproc0: stopped remote processor 3000000.remoteproc-adsp
+<4>[ 1221.122206] remoteproc remoteproc0: Direct firmware load for adsp2.mdt failed with error -2
+<4>[ 1221.122217] remoteproc remoteproc0: Falling back to sysfs fallback for: adsp2.mdt
+<14>[ 1221.125535] ueventd: firmware: loading 'adsp2.mdt' for '/devices/platform/soc/3000000.remoteproc-adsp/remoteproc/remoteproc0/adsp2.mdt'
+<14>[ 1221.125878] ueventd: found /vendor/firmware_mnt/image/adsp2.mdt for /devices/platform/soc/3000000.remoteproc-adsp/remoteproc/remoteproc0/adsp2.mdt
+<14>[ 1221.125970] ueventd: loading /devices/platform/soc/3000000.remoteproc-adsp/remoteproc/remoteproc0/adsp2.mdt took 0ms
+<6>[ 1221.130916] qcom_q6v5_pas 32300000.remoteproc-cdsp: subsystem event accepted
+<6>[ 1221.131298] qcom_q6v5_pas 4080000.remoteproc-mss: subsystem event accepted
+<6>[ 1221.132328] qcom_q6v5_pas 2400000.remoteproc-slpi: subsystem event accepted
+<4>[ 1221.163194] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b01 failed with error -2
+<4>[ 1221.163202] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b01
+<14>[ 1221.166974] ueventd: firmware: loading 'adsp2.b01' for '/devices/platform/soc/3000000.remoteproc-adsp/firmware/adsp2.b01'
+<14>[ 1221.167206] ueventd: found /vendor/firmware_mnt/image/adsp2.b01 for /devices/platform/soc/3000000.remoteproc-adsp/firmware/adsp2.b01
+<14>[ 1221.167252] ueventd: loading /devices/platform/soc/3000000.remoteproc-adsp/firmware/adsp2.b01 took 0ms
+<4>[ 1221.169025] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b02 failed with error -2
+<4>[ 1221.169034] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b02
+<14>[ 1221.172596] ueventd: firmware: loading 'adsp2.b02' for '/devices/platform/soc/3000000.remoteproc-adsp/firmware/adsp2.b02'
+<14>[ 1221.172805] ueventd: found /vendor/firmware_mnt/image/adsp2.b02 for /devices/platform/soc/3000000.remoteproc-adsp/firmware/adsp2.b02
+<14>[ 1221.173866] ueventd: loading /devices/platform/soc/3000000.remoteproc-adsp/firmware/adsp2.b02 took 1ms
+<4>[ 1221.184113] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b03 failed with error -2
+<4>[ 1221.184121] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b03
+<14>[ 1221.187623] ueventd: firmware: loading 'adsp2.b03' for '/devices/platform/soc/3000000.remoteproc-adsp/firmware/adsp2.b03'
+<4>[ 1221.190845] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b04 failed with error -2
+<4>[ 1221.190858] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b04
+<4>[ 1221.198727] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b05 failed with error -2
+<4>[ 1221.198757] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b05
+<4>[ 1221.215434] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b06 failed with error -2
+<4>[ 1221.215452] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b06
+<4>[ 1221.227590] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b07 failed with error -2
+<4>[ 1221.227608] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b07
+<4>[ 1221.234408] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b08 failed with error -2
+<4>[ 1221.234418] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b08
+<11>[ 1221.234752] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<11>[ 1221.235442] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<4>[ 1221.250343] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b09 failed with error -2
+<4>[ 1221.250354] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b09
+<4>[ 1221.261663] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b10 failed with error -2
+<4>[ 1221.261674] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b10
+<4>[ 1221.269621] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b11 failed with error -2
+<4>[ 1221.269629] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b11
+<4>[ 1221.275938] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b12 failed with error -2
+<4>[ 1221.275948] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b12
+<4>[ 1221.284752] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b13 failed with error -2
+<4>[ 1221.284763] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b13
+<4>[ 1221.294593] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b14 failed with error -2
+<4>[ 1221.294605] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b14
+<4>[ 1221.307868] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b15 failed with error -2
+<4>[ 1221.307879] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b15
+<4>[ 1221.341387] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b16 failed with error -2
+<4>[ 1221.341396] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b16
+<4>[ 1221.352681] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b17 failed with error -2
+<4>[ 1221.352696] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b17
+<4>[ 1221.361999] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b18 failed with error -2
+<4>[ 1221.362010] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b18
+<4>[ 1221.374643] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b19 failed with error -2
+<4>[ 1221.374663] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b19
+<4>[ 1221.466420] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b20 failed with error -2
+<4>[ 1221.466489] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b20
+<3>[ 1221.470488] BATTERY_CHG: battery_chg_write: Error, timed out sending message
+<3>[ 1221.470653] PMIC_GLINK: pmic_glink_write: Error in sending data for client battery_charger
+<3>[ 1221.470665] power_supply battery: driver failed to report `present' property: -107
+<12>[ 1221.471569] healthd: battery none chg=
+<4>[ 1221.472619] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b21 failed with error -2
+<4>[ 1221.472624] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b21
+<4>[ 1221.482853] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b22 failed with error -2
+<4>[ 1221.482874] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b22
+<11>[ 1221.489727] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<11>[ 1221.489886] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<4>[ 1221.495485] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b23 failed with error -2
+<4>[ 1221.495495] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b23
+<6>[ 1221.499153] msm-dwc3 a600000.ssusb: DWC3 in low power mode
+<4>[ 1221.499330] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b24 failed with error -2
+<4>[ 1221.499336] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b24
+<6>[ 1221.637872] qcom_q6v5_pas 32300000.remoteproc-cdsp: subsystem event accepted
+<6>[ 1221.638657] qcom_q6v5_pas 4080000.remoteproc-mss: subsystem event accepted
+<6>[ 1221.639762] qcom_q6v5_pas 2400000.remoteproc-slpi: subsystem event accepted
+<6>[ 1221.639793] remoteproc remoteproc0: remote processor 3000000.remoteproc-adsp is now up
+<3>[ 1221.655381] snd_event_find_clients: client already present dev=0000000000000000
+<3>[ 1221.655409] snd_event_find_clients: client already present dev=0000000000000000
+<6>[ 1221.655433] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: Adding GPR dev: gprsvc:spf_core:2:3
+<3>[ 1221.657489] spf_core_probe
+<6>[ 1221.658663] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: Adding GPR dev: gprsvc:audio-pkt:2:17
+<6>[ 1221.661099] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: Adding GPR dev: gprsvc:q6prm:2:7
+<6>[ 1221.663706] audio_prm_service_cb: Service opcode 0x0
+<3>[ 1221.663724] audio_prm_probe: prm probe success
+<6>[ 1221.664921] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: gpr_notifier_register: registered via subsys_notif_register for domain id(2)
+<6>[ 1221.666094] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: gpr_probe: gpr-lite probe success
+<6>[ 1221.669004] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: fastrpc_rpmsg_probe started
+<6>[ 1221.669029] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: assigned reserved memory node adsp_heap_region
+<6>[ 1221.669048] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: Lowest capacity core count: 4
+<6>[ 1221.672565] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@3: Adding to iommu group 50
+<6>[ 1221.675415] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@3: Successfully added 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@3
+<6>[ 1221.678962] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@4: Adding to iommu group 53
+<6>[ 1221.680208] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@4: Successfully added 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@4
+<6>[ 1221.683391] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@5: Adding to iommu group 54
+<6>[ 1221.684176] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@5: Successfully added 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@5
+<6>[ 1221.685431] PDR: Indication received from msm/adsp/audio_pd, state: 0x1fffffff, trans-id: 1
+<6>[ 1221.685468] PDR: Indication received from msm/adsp/audio_pd, state: 0x1fffffff, trans-id: 1
+<6>[ 1221.685675] PDR: Indication ack sent to msm/adsp/audio_pd, state: 0x1fffffff, trans-id: 1
+<6>[ 1221.685876] audio_notifier_service_cb: service PDR_ADSP, opcode 0x1
+<6>[ 1221.685890] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: gpr_adsp_up: Q6 is Up
+<6>[ 1221.687189] PDR: Indication received from msm/adsp/charger_pd, state: 0x1fffffff, trans-id: 1
+<6>[ 1221.687279] PDR: Indication ack sent to msm/adsp/charger_pd, state: 0x1fffffff, trans-id: 1
+<6>[ 1221.688717] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: fastrpc_setup_service_locator: pdr_add_lookup enabled for avs/audio (audio_pdr_adsp, msm/adsp/audio_pd)
+<6>[ 1221.689301] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: fastrpc_setup_service_locator: pdr_add_lookup enabled for tms/servreg (sensors_pdr_adsp, msm/adsp/sensor_pd)
+<6>[ 1221.689938] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: fastrpc_setup_service_locator: pdr_add_lookup enabled for tms/servreg (ois_pdr_adsprpc, msm/adsp/ois_pd)
+<6>[ 1221.690854] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: Opened rpmsg channel for adsp
+<3>[ 1221.692201] PDR: service lookup for msm/adsp/ois_pd:tms/servreg failed: -6
+<3>[ 1221.692565] PDR: service lookup for msm/adsp/sensor_pd:tms/servreg failed: -6
+<3>[ 1221.693478] PDR: service lookup for msm/adsp/sensor_pd:tms/servreg failed: -6
+<6>[ 1221.694800] fastrpc: fastrpc_pdr_cb: msm/adsp/audio_pd (audio_pdr_adsp) is up for PDR on adsp
+<3>[ 1221.708439] qcom,slim-ngd-ctrl 3340000.slim: Failed to get logical address
+<3>[ 1221.714668] gh_rm_get_this_vmid: failed with err: -22
+<6>[ 1221.786615] prm_gpr_send_pkt: apm ready check not done
+<3>[ 1221.786636] spf-core-platform soc:spf_core_platform: __spf_core_is_apm_ready: send_command ret
+<6>[ 1221.787057] qcom-spf_core gprsvc:spf_core:2:3: spf_core_callback: Payload 2001007
+<6>[ 1221.787074] qcom-spf_core gprsvc:spf_core:2:3: spf_core_callback: sucess response received
+<6>[ 1221.787223] prm_gpr_send_pkt: apm ready check done
+<3>[ 1221.792185] audio_prm_callback: cmd = 0x800102c returned error = 0x1
+<3>[ 1221.792211] audio_prm_callback: PRM command failed with error 1
+<3>[ 1221.792260] prm_gpr_send_pkt: DSP returned error 1
+<3>[ 1221.792272] audio_ext_clk_prepare afe_set_digital_codec_core_clock failed
+<6>[ 1222.014732] swr-wcd va_swr_ctrl: swrm_get_logical_dev_num: devnum 1 assigned for dev d01170223
+<14>[ 1222.025568] init: starting service 'millet_monitor'...
+<11>[ 1222.032487] init: failed write pid 18884 to memcg
+<6>[ 1222.033570] binder: 10811:15763 ioctl c0306201 6b112271d0 returned -11
+<14>[ 1222.033883] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18884
+<14>[ 1222.039537] init: ... started service 'millet_monitor' has pid 18884
+<14>[ 1222.041376] init: starting service 'minetd'...
+<14>[ 1222.042063] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+<11>[ 1222.046915] init: failed write pid 18885 to memcg
+<14>[ 1222.047339] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_18885
+<14>[ 1222.050820] init: ... started service 'minetd' has pid 18885
+<14>[ 1222.058006] millet_monitor: MILLET_USER: epoll monitor init
+<11>[ 1222.059236] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+<14>[ 1222.059254] millet_monitor: MILLET_USER: shutting down, running=1
+<14>[ 1222.059264] millet_monitor: MILLET_USER: millet exit
+<14>[ 1222.061038] init: Service 'millet_monitor' (pid 18884) exited with status 0
+<11>[ 1222.068283] SELinux: avc:  denied  { find } for pid=13108 uid=10356 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<11>[ 1222.071076] SELinux: avc:  denied  { find } for pid=13108 uid=10356 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<11>[ 1222.079790] SELinux: avc:  denied  { find } for pid=13108 uid=10356 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<11>[ 1222.080451] SELinux: avc:  denied  { find } for pid=13108 uid=10356 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<3>[ 1222.080840] BATTERY_CHG: power_supply_read_temp: batt_thermal temp:245 ,delta:29092 rc=0
+<36>[ 1222.080915] type=1400 audit(1795236494.369:4602): avc:  denied  { read } for  comm="binder:2419_20" name="real_type" dev="sysfs" ino=144241 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_sysfs_qcom_battery:s0 tclass=file permissive=0
+<36>[ 1222.082359] type=1400 audit(1795236494.369:4603): avc:  denied  { read } for  comm="binder:2419_2" name="tx_adapter" dev="sysfs" ino=144345 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_sysfs_qcom_battery:s0 tclass=file permissive=0
+<6>[ 1222.222953] swr-wcd rx_swr_ctrl: swrm_get_logical_dev_num: devnum 2 assigned for dev d01170224
+<4>[ 1222.248648] ------------[ cut here ]------------
+<4>[ 1222.248664] notifier callback wcd_mbhc_non_usb_c_event_changed [mbhc_dlkm] already registered
+<4>[ 1222.248750] WARNING: CPU: 3 PID: 93 at kernel/notifier.c:32 notifier_chain_register+0x8c/0x138
+<4>[ 1222.249034] lpass_cdc_wsa2_macro_dlkm(O) wcd938x_slave_dlkm(O) swr_haptics_dlkm(O) swr_ctrl_dlkm(O) qti_amoled_ecm gsim(O) memlat fpc1540 sdpm_clk mi_thermal_interface leds_qti_flash repeater qti_battery_charger_main stm_p_ost qcom_logbuf_vendor_hooks wl2866d usb_f_ccid qti_userspace_cdev pci_msm_drv qsee_ipc_irq_bridge qti_devfreq_cdev wl2866d_ldo msm_gpi qcom_i2c_pmic pmic_pon_log rdbg aw8697_haptic redriver pinctrl_spmi_mpp goodix_tee aw862xx_haptic phy_msm_ssusb_qmp stmvl53l5 msm_show_resume_irq hung_task_enh qcom_cpufreq_hw_debug sync_fence(O) rq_stats sensors_ssc synx_driver(O) spmi_pmic_arb_debug stm_p_basic coresight_dummy qcom_spmi_adc5 coresight_remote_etm stm_console stm_ftrace coresight_stm coresight_tpdm stm_core hwmon lontium_lt9611uxc stub_dlkm(O) pm8941_pwrkey usb_f_cdev qti_qmi_sensor_v2 lpass_cdc_tx_macro_dlkm(O) smp2p_sleepstate rmnet_sch(O) rmnet_mem(O) leds_qti_tri_led qti_cpufreq_cdev policy_engine msm_performance mtdoops fsa4480_i2c qti_qmi_cdev heap_mem_ext_v01 wlan_firmware_service(O)
+<4>[ 1222.249280] msm_lmh_dcvs qcom_pd_mapper phy_qcom_emu swr_dlkm(O) frpc_adsprpc(O) qcom_lpm pinctrl_spmi_gpio lpass_cdc_dlkm(O) ucsi_qti_glink sg gpucc_waipio altmode_glink qce50_dlkm(O) pwm_qti_lpg fan53555 qcom_pon qpnp_pbs qcom_pm8008_regulator msm_show_epoch leds_qpnp_vibrator_ldo sps_drv smcinvoke_dlkm(O) q6_dlkm(O) mtdblock msm_ext_display(O) cs35l41_dlkm(O) qcom_spmi_adc_tm5 aw882xx_dlkm(O) msm_sharedmem wcd_core_dlkm(O) qcom_edac qcom_spmi_temp_alarm qcom_ipc_lite(O) qcom_vadc_common hvc_gunyah mtd_blkdevs qcom_amoled_regulator msm_sysstats mtd gh_mem_notifier nvmem_qfprom dcc_v2 hdmi_dlkm(O) core_hang_detect audio_prm_dlkm(O) lvstest glink_pkt debugcc_waipio coresight_cti cnss_plat_ipc_qmi_svc(O) gunyah_loader msm_mmrm(O) ir_spi ddr_cdev eud drm_display_helper coresight_tpda coresight_tgu coresight_replicator governor_msm_adreno_tz adsp_sleepmon drm_dp_aux_bus ehset governor_gpubw_mon cdsprm audio_pkt_dlkm(O) cnss_prealloc(O) camcc_waipio cnss_nl(O) coresight_csr coresight_funnel qti_pmic_glink bam_dma
+<4>[ 1222.249538] cpu_voltage_cooling fts_touch_spi coresight cnss_utils(O) bt_fm_slim(O) cdsp_loader(O) audpkt_ion_dlkm(O) btpower(O) xiaomi_touch slimbus panel_event_notifier bcl_soc atmel_mxt_ts boot_stats adsp_loader_dlkm(O) spf_core_dlkm(O) gpr_dlkm(O) snd_event_dlkm(O) q6_notifier_dlkm(O) qcom_q6v5_pas qcom_pil_info mdt_loader qcom_ramdump qcom_q6v5 qcom_sysmon q6_pdr_dlkm(O) pdr_interface rproc_qcom_common qcom_smd qcom_glink_smem qcom_glink qcom_pdr_msg qmi_helpers nfc mac802154 ieee802154_socket ieee802154_6lowpan ieee802154 nhc_udp nhc_routing nhc_mobility nhc_ipv6 nhc_hop nhc_fragment nhc_dest 6lowpan 9pnet_fd 9pnet diag tipc l2tp_ppp l2tp_core hidp rfcomm can 8021q btsdio hci_uart btqca btbcm bluetooth ptp pps_core ftdi_sio usbserial cdc_acm usbmon xhci_pci xhci_pci_renesas r8153_ecm aqc111 cdc_ncm cdc_eem cdc_ether ax88179_178a asix usbnet r8152 rtl8150 wwan pptp pppox ppp_mppe ppp_deflate bsd_comp ppp_generic slhc slcan vcan can_dev mii macsec vcpu_stall_detector open_dice zram virtio_blk virtio_console
+<4>[ 1222.250162] qcom_hwspinlock debug_symbol arm_smmu iommu_logger qcom_iommu_util qcom_scm gh_rm_drv gh_msgq gh_dbl gh_arm_drv
+<4>[ 1222.250204] CPU: 3 PID: 93 Comm: kworker/u17:0 Tainted: G S         O       6.6.144-4k-marble-r1 #3 d9b32fba10209274c77d2d9e253ae9325a98ff38
+<4>[ 1222.250217] Hardware name: Marble based on Qualcomm Technologies, Inc SM7475 (DT)
+<4>[ 1222.250224] Workqueue: pdr_indack_wq pdr_indack_work [pdr_interface]
+<4>[ 1222.250250] pstate: 63400005 (nZCv daif +PAN -UAO +TCO +DIT -SSBS BTYPE=--)
+<4>[ 1222.250259] pc : notifier_chain_register+0x8c/0x138
+<4>[ 1222.250272] lr : notifier_chain_register+0x8c/0x138
+<4>[ 1222.250281] sp : ffffffc0807a38b0
+<4>[ 1222.250286] x29: ffffffc0807a38c0 x28: ffffff878bef21c1 x27: 0000000000000000
+<4>[ 1222.250301] x26: ffffffd19a835000 x25: ffffff800794cb00 x24: ffffffd1998fac18
+<4>[ 1222.250315] x23: ffffffd19737e080 x22: ffffffd197381668 x21: 0000000000000000
+<4>[ 1222.250328] x20: ffffffd1973816c0 x19: ffffff87df76c080 x18: ffffffd19990c340
+<4>[ 1222.250342] x17: 0000000000000001 x16: ffffffffffffffff x15: 0000000000000004
+<4>[ 1222.250356] x14: ffffffd199c27538 x13: 0000000000000003 x12: 0000000000000003
+<4>[ 1222.250370] x11: 00000000fffdffff x10: c0000000fffdffff x9 : 7248c122074eda00
+<4>[ 1222.250384] x8 : 7248c122074eda00 x7 : 6574736967657220 x6 : 79646165726c6120
+<4>[ 1222.250398] x5 : ffffffd19a9aaaa1 x4 : ffffffd198d91f58 x3 : 0000000000000000
+<4>[ 1222.250411] x2 : 0000000000000000 x1 : ffffffc0807a3640 x0 : 0000000000000051
+<4>[ 1222.250424] Call trace:
+<4>[ 1222.250431] notifier_chain_register+0x8c/0x138
+<4>[ 1222.250442] raw_notifier_chain_register+0x14/0x24
+<4>[ 1222.250452] register_ucsi_glink_notifier+0x1c/0x2c [ucsi_qti_glink 83ff84c3f93385fcf7b00002c457b66871c2cfeb]
+<4>[ 1222.250480] wcd_mbhc_start+0x4f8/0x528 [mbhc_dlkm f446206304f33ec4bc1268fbcf15986b8e717392]
+<4>[ 1222.250544] wcd938x_mbhc_hs_detect+0x2c/0x80 [wcd938x_dlkm c2a3e1412bd68df20c34dfe2c72d9ac33277315d]
+<4>[ 1222.250606] wcd938x_event_notify+0x214/0x578 [wcd938x_dlkm c2a3e1412bd68df20c34dfe2c72d9ac33277315d]
+<4>[ 1222.250664] notifier_call_chain+0x90/0x174
+<4>[ 1222.250674] blocking_notifier_call_chain+0x48/0x78
+<4>[ 1222.250683] lpass_cdc_ssr_enable+0x3d8/0x418 [lpass_cdc_dlkm 70bea3fa142b4bc55afaadbf6eec72253e478c5d]
+<4>[ 1222.250726] check_and_update_fwk_state+0x114/0x338 [snd_event_dlkm 85e3e64608f863320de2b54da8579a4d0a9eada7]
+<4>[ 1222.250748] snd_event_notify+0xac/0x388 [snd_event_dlkm 85e3e64608f863320de2b54da8579a4d0a9eada7]
+<4>[ 1222.250767] gpr_notifier_service_cb+0x188/0x244 [gpr_dlkm 3358be569003f9f8fd8982082f05e5597926e9ad]
+<4>[ 1222.250791] notifier_call_chain+0x90/0x174
+<4>[ 1222.250801] srcu_notifier_call_chain+0x4c/0x8c
+<4>[ 1222.250810] audio_notifier_service_cb+0x128/0x18c [q6_notifier_dlkm 57f54e784c4330682140ab21447ce77a835631ec]
+<4>[ 1222.250831] audio_notifier_pdr_adsp_cb+0x1c/0x2c [q6_notifier_dlkm 57f54e784c4330682140ab21447ce77a835631ec]
+<4>[ 1222.250850] pdr_indack_work+0xb0/0x248 [pdr_interface e80afda126529a13381d64aadecbfb8199036d4a]
+<4>[ 1222.250867] process_scheduled_works+0x1d8/0x488
+<4>[ 1222.250878] worker_thread+0x244/0x334
+<4>[ 1222.250886] kthread+0x114/0x1bc
+<4>[ 1222.250893] ret_from_fork+0x10/0x20
+<4>[ 1222.250902] ---[ end trace 0000000000000000 ]---
+<3>[ 1222.250989] waipio-asoc-snd soc:spf_core_platform:sound: wcd_mbhc_start: power supply registration failed
+<3>[ 1222.251508] audio_prm_callback: hit default case
+<6>[ 1222.251558] audio_prm_service_cb: Service opcode 0x1
+<6>[ 1222.251636] PDR: Indication ack sent to msm/adsp/audio_pd, state: 0x1fffffff, trans-id: 1
+<6>[ 1223.053945] binder: 10811:10960 ioctl c0306201 6b11227250 returned -11
+<6>[ 1223.058134] binder: 10811:10960 ioctl c0306201 6b112271d0 returned -11
+<36>[ 1223.253794] type=1400 audit(1795236495.541:4604): avc:  denied  { search } for  comm="Analyser-Power" name="battery" dev="sysfs" ino=143977 scontext=u:r:untrusted_app_34:s0:c33,c257,c512,c768 tcontext=u:object_r:vendor_sysfs_battery_supply:s0 tclass=dir permissive=0 app=com.omarea.vtools
+<6>[ 2138.180313] binder: 10811:15343 ioctl c0306201 6b11227250 returned -11
+<6>[ 2138.186968] binder: 10811:15349 ioctl c0306201 6b112271d0 returned -11
+<3>[ 2138.298035] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+<36>[ 2138.604381] type=1400 audit(1795237410.885:5429): avc:  denied  { read } for  comm="TaskSnapshotPer" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+<6>[ 2138.637471] msm_eusb2_phy 88e3000.hsphy: Avail curr from USB = 2
+<6>[ 2138.639588] [GTP-INF][goodix_ts_suspend:1859] Suspend start
+<6>[ 2138.639661] [GTP-INF][goodix_generic_noti_callback:2236] notify event type 0x3
+<6>[ 2138.668777] msm_eusb2_phy 88e3000.hsphy: Avail curr from USB = 0
+<6>[ 2138.675951] msm_eusb2_phy 88e3000.hsphy: Avail curr from USB = 0
+<6>[ 2138.679663] USB_STATE=DISCONNECTED
+<6>[ 2138.682559] [GTP-INF][gsx_gesture_before_suspend:326] enter gesture mode, type[0x02]
+<6>[ 2138.682592] [GTP-INF][goodix_ts_suspend:1882] Canceled by module:Goodix_gsx_gesture
+<6>[ 2138.682605] [GTP-INF][goodix_ts_suspend:1914] Suspend end
+<6>[ 2138.683151] msm_eusb2_phy 88e3000.hsphy: Avail curr from USB = 0
+<3>[ 2138.684880] dwc3 a600000.dwc3: request 0000000000000000 was not queued to ep0out
+<3>[ 2138.684898] dwc3 a600000.dwc3: request 0000000000000000 was not queued to ep0out
+<6>[ 2138.689666] msm_eusb2_phy 88e3000.hsphy: Avail curr from USB = 0
+<6>[ 2138.693162] msm-dwc3 a600000.ssusb: DWC3 in low power mode
+<12>[ 2138.714168] healthd: battery l=100 v=4440 t=24.4 h=2 st=2 c=315000 chg=u
+<12>[ 2138.714196] healthd: battery l=100 v=4440 t=24.4 h=2 st=2 c=315000 chg=u
+<12>[ 2138.724693] healthd: battery l=100 v=4440 t=24.4 h=2 st=2 c=315000 chg=u
+<12>[ 2138.735954] healthd: battery l=100 v=4440 t=24.4 h=2 st=2 c=315000 chg=u
+<12>[ 2138.735981] healthd: battery l=100 v=4440 t=24.4 h=2 st=2 c=315000 chg=u
+<12>[ 2138.749484] healthd: battery l=100 v=4440 t=24.4 h=2 st=2 c=315000 chg=u
+<3>[ 2138.806911] screen_state_for_thermal_callback: Off, screen_light = 0, 28020\x0a
+<3>[ 2138.806945] screen_state_for_thermal_callback: screen_light = 0, so screen_state = 0, 28020\x0a
+<6>[ 2138.807386] BATTERY_CHG: battery_psy_set_charge_current: set thermal-level: 0 num_thermal_levels: 16 
+<3>[ 2138.807813] screen_state_for_charge_callback, primary blank_state = 1
+<3>[ 2138.809123] BATTERY_CHG: battery_psy_set_charge_current: chg_type=SDP tl:=0  ffc:=0, pd_verifed:=0
+<36>[ 2138.813133] type=1400 audit(1795237411.101:5430): avc:  denied  { read } for  comm="adbd" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:adbd:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+<36>[ 2138.815159] type=1400 audit(1795237411.101:5431): avc:  denied  { read } for  comm="adbd" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:adbd:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+<6>[ 2138.816988] read descriptors
+<4>[ 2138.816994] bcdVersion must be 0x0100, stored in Little Endian order. Userspace driver should be fixed, accepting 0x0001 for compatibility.
+<4>[ 2138.816997] bcdVersion must be 0x0100, stored in Little Endian order. Userspace driver should be fixed, accepting 0x0001 for compatibility.
+<6>[ 2138.817001] read strings
+<6>[ 2138.825532] msm-dwc3 a600000.ssusb: DWC3 exited from low power mode
+<3>[ 2138.825590] msm_eusb2_phy 88e3000.hsphy: msm_eusb2_phy phy_flags:0
+<36>[ 2138.826768] type=1400 audit(1795237411.113:5432): avc:  denied  { read } for  comm="binder:4743_4" name="u:object_r:keyguard_config_prop:s0" dev="tmpfs" ino=265 scontext=u:r:system_app:s0 tcontext=u:object_r:keyguard_config_prop:s0 tclass=file permissive=0
+<6>[ 2138.829702] eusb2-repeater 5-004f: eUSB2 repeater init device!
+<4>[ 2138.850828] bcdVersion must be 0x0100, stored in Little Endian order. Userspace driver should be fixed, accepting 0x0001 for compatibility.
+<4>[ 2138.850835] bcdVersion must be 0x0100, stored in Little Endian order. Userspace driver should be fixed, accepting 0x0001 for compatibility.
+<6>[ 2138.878670] dwc3 a600000.dwc3: Set IRQ thread:irq/224-dwc3 pid:23095 to SCHED_NORMAL (no UVC)
+<6>[ 2138.886986] msm_eusb2_phy 88e3000.hsphy: Avail curr from USB = 0
+<36>[ 2138.893946] type=1400 audit(1795237411.181:5433): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+<6>[ 2138.927396] binder: 10811:11096 ioctl c0306201 6b115c1900 returned -11
+<12>[ 2138.946350] healthd: battery l=100 v=4428 t=24.4 h=2 st=3 c=207000 chg=
+<12>[ 2138.946377] healthd: battery l=100 v=4428 t=24.4 h=2 st=3 c=207000 chg=
+<36>[ 2138.960221] type=1400 audit(1795237411.249:5434): avc:  denied  { open } for  comm="Thread-12" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.miui.miwallpaper
+<36>[ 2138.960400] type=1400 audit(1795237411.249:5435): avc:  denied  { open } for  comm="Thread-12" path="/dev/__properties__/u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=com.miui.miwallpaper
+<12>[ 2138.967443] healthd: battery l=100 v=4428 t=24.4 h=2 st=3 c=207000 chg=
+<6>[ 2138.968416] binder: 10811:11096 ioctl c0306201 6b115c1900 returned -11
+<4>[ 2138.979200] audit: audit_lost=4708 audit_rate_limit=5 audit_backlog_limit=64
+<3>[ 2138.979212] audit: rate limit exceeded
+<11>[ 2138.987363] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<6>[ 2138.996077] binder: 10811:11096 ioctl c0306201 6b115c1900 returned -11
+<6>[ 2138.998163] binder: 10811:11096 ioctl c0306201 6b11227250 returned -11
+<11>[ 2138.998554] SELinux: avc:  denied  { find } for pid=4287 uid=10185 name=vendor.xiaomi.hardware.videoservice.IVideoService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<11>[ 2138.999679] SELinux: avc:  denied  { find } for pid=4287 uid=10185 name=vendor.xiaomi.hardware.videoservice.IVideoService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<14>[ 2139.002784] logd: logdr: UID=10198 GID=10198 PID=23127 n tail=0 logMask=4 pid=0 start=1795237072324000000ns deadline=0ns
+<6>[ 2139.007659] msm_vidc:     fw: <VFW_E:HostDr:265d:637e0fc0:00> VenusHostDriver_ParseC2Command(908): QC_IMAGE_VERSION_STRING=video-firmware.2.4-4774f455582f669b4e1c6b24c4c991296de4479e
+<6>[ 2139.007671] msm_vidc:     fw: <VFW_E:HostDr:265d:637e0fc0:00> VenusHostDriver_ParseC2Command(909): IMAGE_VARIANT_STRING=PROD
+<6>[ 2139.007676] msm_vidc:     fw: <VFW_E:HostDr:265d:637e0fc0:00> VenusHostDriver_ParseC2Command(910): OEM_IMAGE_VERSION_STRING=hyd-lablnx446
+<6>[ 2139.007680] msm_vidc:     fw: <VFW_E:HostDr:265d:637e0fc0:00> VenusHostDriver_ParseC2Command(911): BUILD_TIME: Aug  5 2024 20:04:05
+<6>[ 2139.021448] msm_vidc:     fw: <VFW_E:WrkDec:265d:77c80fc0:00> h265Dec_ForwardPath(2773): Error in the vdec state for buffer empty 16777225.
+<6>[ 2139.024691] binder: 10811:15343 ioctl c0306201 6b115c1900 returned -11
+<12>[ 2139.047346] healthd: battery l=100 v=4428 t=24.4 h=2 st=3 c=207000 chg=
+<6>[ 2139.061632] msm_vidc: err : 77c80fc0: hevcD: msm_vidc_allow_s_fmt: type 9 not allowed in state START
+<3>[ 2139.079378] failed to decode incoming message
+<3>[ 2139.091528] qcom_q6v5_pas 3000000.remoteproc-adsp: rproc crash at cycle:41138864647, recovery state: enabled and kick recovery process
+<3>[ 2139.091578] qcom_q6v5_pas 3000000.remoteproc-adsp: watchdog received: err_qdi.c:1211:EX:charger_process:0x3:pmic_glink:0x8c:PC=0x600399c0:LR=0x600d5e04
+<3>[ 2139.091643] remoteproc remoteproc0: crash detected in 3000000.remoteproc-adsp: type watchdog
+<3>[ 2139.091701] remoteproc remoteproc0: handling crash #2 in 3000000.remoteproc-adsp
+<3>[ 2139.091714] remoteproc remoteproc0: recovering 3000000.remoteproc-adsp
+<6>[ 2139.091927] qcom_q6v5_pas 3000000.remoteproc-adsp: Incrementing tid for adsp to 2
+<6>[ 2139.093162] qcom_q6v5_pas 32300000.remoteproc-cdsp: subsystem event accepted
+<6>[ 2139.093500] qcom_q6v5_pas 4080000.remoteproc-mss: subsystem event accepted
+<6>[ 2139.094913] qcom_q6v5_pas 2400000.remoteproc-slpi: subsystem event accepted
+<3>[ 2139.102530] BATTERY_CHG: xm_batt_update_work: batt_update_work: batt_temp:24400 blank_state:1
+<6>[ 2139.103752] audio_notifier_service_cb: service PDR_ADSP, opcode 0x0
+<6>[ 2139.103760] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: gpr_adsp_down: Q6 is Down
+<6>[ 2139.104480] audio_prm_service_cb: Service opcode 0x0
+<6>[ 2139.108573] fastrpc: fastrpc_pdr_cb: msm/adsp/audio_pd (audio_pdr_adsp) is down for PDR on adsp
+<3>[ 2139.108745] fastrpc: failed to send message due to SSR
+<3>[ 2139.108791] fastrpc: failed to send message due to SSR
+<3>[ 2139.109921] fastrpc: failed to send message due to SSR
+<6>[ 2139.114478] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: gpr_remove: deregistering via subsys_notif_register for domain_id(2)
+<3>[ 2139.116816] fastrpc: failed to send message due to SSR
+<6>[ 2139.119826] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: fastrpc_rpmsg_remove started
+<6>[ 2139.125720] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: Closing rpmsg channel for adsp
+<6>[ 2139.125790] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@5: Successfully removed 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@5
+<6>[ 2139.126769] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@4: Successfully removed 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@4
+<6>[ 2139.128144] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@3: Successfully removed 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@3
+<3>[ 2139.128678] gh_rm_get_this_vmid: failed with err: -22
+<6>[ 2139.200854] [drm:dsi_display_set_mode [msm_drm]] [msm-dsi-info]: mdp_transfer_time=0, hactive=1080, vactive=2400, fps=120, clk_rate=0
+<6>[ 2139.201705] [drm:dsi_ctrl_isr_configure [msm_drm]] [msm-dsi-info]: dsi-ctrl-0: IRQ 341 registered
+<6>[ 2139.202753] [GTP-INF][goodix_ts_resume:1939] Resume start
+<6>[ 2139.202788] [GTP-INF][brl_reset:410] chip_reset
+<6>[ 2139.306599] [GTP-INF][goodix_ts_resume:1961] Canceled by module:Goodix_gsx_gesture
+<6>[ 2139.306618] [GTP-INF][goodix_generic_noti_callback:2236] notify event type 0x4
+<6>[ 2139.306620] [GTP-INF][goodix_ts_resume:2001] Resume end
+<3>[ 2139.394782] screen_state_for_thermal_callback: On, screen_light = 1, 28028\x0a
+<3>[ 2139.394809] screen_state_for_thermal_callback: screen_light = 1, so screen_state = 1, 28028\x0a
+<3>[ 2139.394838] screen_state_for_charge_callback, primary blank_state = 0
+<6>[ 2139.395199] BATTERY_CHG: battery_psy_set_charge_current: set thermal-level: 0 num_thermal_levels: 16 
+<3>[ 2139.395222] BATTERY_CHG: battery_psy_set_charge_current: chg_type=Unknown tl:=0  ffc:=0, pd_verifed:=0
+<3>[ 2139.395094] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+<3>[ 2139.403864] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+<3>[ 2139.412006] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+<3>[ 2139.421014] [drm:sde_cp_crtc_apply_properties [msm_drm]] *ERROR* invalid blob len 3104 exp 4648 feature 8
+<6>[ 2139.555968] qcom_q6v5_pas 32300000.remoteproc-cdsp: subsystem event accepted
+<6>[ 2139.557289] qcom_q6v5_pas 4080000.remoteproc-mss: subsystem event accepted
+<6>[ 2139.559508] qcom_q6v5_pas 2400000.remoteproc-slpi: subsystem event accepted
+<6>[ 2139.560337] remoteproc remoteproc0: stopped remote processor 3000000.remoteproc-adsp
+<4>[ 2139.560387] remoteproc remoteproc0: Direct firmware load for adsp2.mdt failed with error -2
+<4>[ 2139.560394] remoteproc remoteproc0: Falling back to sysfs fallback for: adsp2.mdt
+<14>[ 2139.564082] ueventd: firmware: loading 'adsp2.mdt' for '/devices/platform/soc/3000000.remoteproc-adsp/remoteproc/remoteproc0/adsp2.mdt'
+<14>[ 2139.564419] ueventd: found /vendor/firmware_mnt/image/adsp2.mdt for /devices/platform/soc/3000000.remoteproc-adsp/remoteproc/remoteproc0/adsp2.mdt
+<14>[ 2139.564547] ueventd: loading /devices/platform/soc/3000000.remoteproc-adsp/remoteproc/remoteproc0/adsp2.mdt took 0ms
+<6>[ 2139.567426] qcom_q6v5_pas 32300000.remoteproc-cdsp: subsystem event accepted
+<6>[ 2139.567828] qcom_q6v5_pas 4080000.remoteproc-mss: subsystem event accepted
+<6>[ 2139.568934] qcom_q6v5_pas 2400000.remoteproc-slpi: subsystem event accepted
+<14>[ 2139.591112] init: starting service 'millet_monitor'...
+<11>[ 2139.594808] init: failed write pid 23239 to memcg
+<4>[ 2139.595048] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b01 failed with error -2
+<14>[ 2139.595056] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_23239
+<4>[ 2139.595058] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b01
+<14>[ 2139.598768] init: ... started service 'millet_monitor' has pid 23239
+<14>[ 2139.599912] ueventd: firmware: loading 'adsp2.b01' for '/devices/platform/soc/3000000.remoteproc-adsp/firmware/adsp2.b01'
+<14>[ 2139.600215] ueventd: found /vendor/firmware_mnt/image/adsp2.b01 for /devices/platform/soc/3000000.remoteproc-adsp/firmware/adsp2.b01
+<14>[ 2139.600372] ueventd: loading /devices/platform/soc/3000000.remoteproc-adsp/firmware/adsp2.b01 took 0ms
+<14>[ 2139.601183] init: starting service 'minetd'...
+<14>[ 2139.601478] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+<4>[ 2139.601636] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b02 failed with error -2
+<4>[ 2139.601646] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b02
+<11>[ 2139.603961] init: failed write pid 23242 to memcg
+<14>[ 2139.604255] ueventd: firmware: loading 'adsp2.b02' for '/devices/platform/soc/3000000.remoteproc-adsp/firmware/adsp2.b02'
+<14>[ 2139.604475] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_23242
+<14>[ 2139.604486] ueventd: found /vendor/firmware_mnt/image/adsp2.b02 for /devices/platform/soc/3000000.remoteproc-adsp/firmware/adsp2.b02
+<14>[ 2139.605623] ueventd: loading /devices/platform/soc/3000000.remoteproc-adsp/firmware/adsp2.b02 took 1ms
+<14>[ 2139.605845] init: ... started service 'minetd' has pid 23242
+<14>[ 2139.614620] millet_monitor: MILLET_USER: epoll monitor init
+<11>[ 2139.618022] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+<14>[ 2139.618044] millet_monitor: MILLET_USER: shutting down, running=1
+<14>[ 2139.618058] millet_monitor: MILLET_USER: millet exit
+<14>[ 2139.619148] init: Service 'millet_monitor' (pid 23239) exited with status 0
+<4>[ 2139.619550] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b03 failed with error -2
+<4>[ 2139.619558] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b03
+<14>[ 2139.623950] ueventd: firmware: loading 'adsp2.b03' for '/devices/platform/soc/3000000.remoteproc-adsp/firmware/adsp2.b03'
+<4>[ 2139.626607] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b04 failed with error -2
+<4>[ 2139.626620] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b04
+<4>[ 2139.632863] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b05 failed with error -2
+<4>[ 2139.632874] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b05
+<4>[ 2139.639819] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b06 failed with error -2
+<4>[ 2139.639830] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b06
+<4>[ 2139.644587] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b07 failed with error -2
+<4>[ 2139.644598] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b07
+<4>[ 2139.649248] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b08 failed with error -2
+<4>[ 2139.649260] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b08
+<4>[ 2139.663846] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b09 failed with error -2
+<4>[ 2139.663858] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b09
+<4>[ 2139.670068] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b10 failed with error -2
+<4>[ 2139.670080] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b10
+<4>[ 2139.676210] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b11 failed with error -2
+<4>[ 2139.676221] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b11
+<4>[ 2139.681939] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b12 failed with error -2
+<4>[ 2139.681948] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b12
+<4>[ 2139.686165] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b13 failed with error -2
+<4>[ 2139.686177] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b13
+<4>[ 2139.691008] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b14 failed with error -2
+<4>[ 2139.691021] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b14
+<4>[ 2139.696724] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b15 failed with error -2
+<4>[ 2139.696735] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b15
+<4>[ 2139.714742] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b16 failed with error -2
+<4>[ 2139.714752] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b16
+<4>[ 2139.719909] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b17 failed with error -2
+<4>[ 2139.719919] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b17
+<4>[ 2139.723895] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b18 failed with error -2
+<4>[ 2139.723906] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b18
+<4>[ 2139.728569] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b19 failed with error -2
+<4>[ 2139.728578] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b19
+<4>[ 2139.780625] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b20 failed with error -2
+<4>[ 2139.780635] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b20
+<4>[ 2139.787063] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b21 failed with error -2
+<4>[ 2139.787071] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b21
+<4>[ 2139.790567] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b22 failed with error -2
+<4>[ 2139.790575] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b22
+<4>[ 2139.794367] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b23 failed with error -2
+<4>[ 2139.794376] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b23
+<4>[ 2139.797941] qcom_q6v5_pas 3000000.remoteproc-adsp: Direct firmware load for adsp2.b24 failed with error -2
+<4>[ 2139.797952] qcom_q6v5_pas 3000000.remoteproc-adsp: Falling back to sysfs fallback for: adsp2.b24
+<6>[ 2139.927394] qcom_q6v5_pas 32300000.remoteproc-cdsp: subsystem event accepted
+<6>[ 2139.930841] qcom_q6v5_pas 4080000.remoteproc-mss: subsystem event accepted
+<6>[ 2139.933419] qcom_q6v5_pas 2400000.remoteproc-slpi: subsystem event accepted
+<6>[ 2139.933494] remoteproc remoteproc0: remote processor 3000000.remoteproc-adsp is now up
+<3>[ 2139.952783] snd_event_find_clients: client already present dev=0000000000000000
+<3>[ 2139.952822] snd_event_find_clients: client already present dev=0000000000000000
+<6>[ 2139.952858] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: Adding GPR dev: gprsvc:spf_core:2:3
+<3>[ 2139.956067] spf_core_probe
+<6>[ 2139.958260] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: Adding GPR dev: gprsvc:audio-pkt:2:17
+<6>[ 2139.960829] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: Adding GPR dev: gprsvc:q6prm:2:7
+<6>[ 2139.961991] audio_prm_service_cb: Service opcode 0x0
+<3>[ 2139.962007] audio_prm_probe: prm probe success
+<6>[ 2139.963561] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: gpr_notifier_register: registered via subsys_notif_register for domain id(2)
+<6>[ 2139.964391] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: gpr_probe: gpr-lite probe success
+<6>[ 2139.967968] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: fastrpc_rpmsg_probe started
+<6>[ 2139.968018] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: assigned reserved memory node adsp_heap_region
+<6>[ 2139.968058] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: Lowest capacity core count: 4
+<6>[ 2139.971458] PDR: Indication received from msm/adsp/audio_pd, state: 0x1fffffff, trans-id: 1
+<6>[ 2139.971763] PDR: Indication received from msm/adsp/audio_pd, state: 0x1fffffff, trans-id: 1
+<6>[ 2139.971971] audio_notifier_service_cb: service PDR_ADSP, opcode 0x1
+<6>[ 2139.971977] PDR: Indication ack sent to msm/adsp/audio_pd, state: 0x1fffffff, trans-id: 1
+<6>[ 2139.971995] qcom,gpr 3000000.remoteproc-adsp:glink-edge.adsp_apps.-1.-1: gpr_adsp_up: Q6 is Up
+<6>[ 2139.972373] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@3: Adding to iommu group 50
+<6>[ 2139.973922] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@3: Successfully added 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@3
+<6>[ 2139.974764] PDR: Indication received from msm/adsp/charger_pd, state: 0x1fffffff, trans-id: 1
+<6>[ 2139.975122] PDR: Indication ack sent to msm/adsp/charger_pd, state: 0x1fffffff, trans-id: 1
+<6>[ 2139.980257] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@4: Adding to iommu group 53
+<6>[ 2139.981688] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@4: Successfully added 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@4
+<6>[ 2139.987076] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@5: Adding to iommu group 54
+<6>[ 2139.988886] qcom,fastrpc-cb 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@5: Successfully added 3000000.remoteproc-adsp:glink-edge:qcom,fastrpc:compute-cb@5
+<6>[ 2139.990420] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: fastrpc_setup_service_locator: pdr_add_lookup enabled for avs/audio (audio_pdr_adsp, msm/adsp/audio_pd)
+<6>[ 2139.991182] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: fastrpc_setup_service_locator: pdr_add_lookup enabled for tms/servreg (sensors_pdr_adsp, msm/adsp/sensor_pd)
+<3>[ 2139.991709] PDR: service lookup for msm/adsp/sensor_pd:tms/servreg failed: -6
+<6>[ 2139.991961] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: fastrpc_setup_service_locator: pdr_add_lookup enabled for tms/servreg (ois_pdr_adsprpc, msm/adsp/ois_pd)
+<6>[ 2139.992433] fastrpc: fastrpc_pdr_cb: msm/adsp/audio_pd (audio_pdr_adsp) is up for PDR on adsp
+<6>[ 2139.992738] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: Opened rpmsg channel for adsp
+<3>[ 2139.993420] PDR: service lookup for msm/adsp/ois_pd:tms/servreg failed: -6
+<3>[ 2139.997370] qcom,slim-ngd-ctrl 3340000.slim: Failed to get logical address
+<3>[ 2140.006147] gh_rm_get_this_vmid: failed with err: -22
+<6>[ 2140.009986] binder: 10811:11096 ioctl c0306201 6b11227250 returned -11
+<6>[ 2140.013944] binder: 10811:11096 ioctl c0306201 6b112271d0 returned -11
+<11>[ 2140.034890] SELinux: avc:  denied  { find } for pid=13108 uid=10356 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<11>[ 2140.037106] SELinux: avc:  denied  { find } for pid=13108 uid=10356 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<11>[ 2140.039129] SELinux: avc:  denied  { find } for pid=13108 uid=10356 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<6>[ 2140.076463] msm-dwc3 a600000.ssusb: DWC3 in low power mode
+<6>[ 2140.078603] prm_gpr_send_pkt: apm ready check not done
+<3>[ 2140.078616] spf-core-platform soc:spf_core_platform: __spf_core_is_apm_ready: send_command ret
+<6>[ 2140.079052] qcom-spf_core gprsvc:spf_core:2:3: spf_core_callback: Payload 2001007
+<6>[ 2140.079065] qcom-spf_core gprsvc:spf_core:2:3: spf_core_callback: sucess response received
+<6>[ 2140.079118] prm_gpr_send_pkt: apm ready check done
+<3>[ 2140.084701] audio_prm_callback: cmd = 0x800102c returned error = 0x1
+<3>[ 2140.084723] audio_prm_callback: PRM command failed with error 1
+<3>[ 2140.084785] prm_gpr_send_pkt: DSP returned error 1
+<3>[ 2140.084798] audio_ext_clk_prepare afe_set_digital_codec_core_clock failed
+<3>[ 2140.094607] BATTERY_CHG: battery_chg_write: Error, timed out sending message
+<3>[ 2140.095157] PMIC_GLINK: pmic_glink_write: Error in sending data for client battery_charger
+<3>[ 2140.095225] PMIC_GLINK: pmic_glink_write: Error in sending data for client battery_charger
+<3>[ 2140.095426] PMIC_GLINK: pmic_glink_write: Error in sending data for client battery_charger
+<3>[ 2140.095443] power_supply battery: driver failed to report `capacity' property: -107
+<36>[ 2140.106933] type=1400 audit(1795237412.389:6054): avc:  denied  { read } for  comm="binder:2419_3" name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=495 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+<6>[ 2140.108196] swr-wcd va_swr_ctrl: swrm_get_logical_dev_num: devnum 1 assigned for dev d01170223
+<3>[ 2140.109274] swr-wcd va_swr_ctrl: swr_mstr_interrupt: SWR bus clsh detected
+<6>[ 2140.116099] swr-wcd rx_swr_ctrl: swrm_get_logical_dev_num: devnum 2 assigned for dev d01170224
+<4>[ 2140.150877] ------------[ cut here ]------------
+<4>[ 2140.150883] notifier callback wcd_mbhc_non_usb_c_event_changed [mbhc_dlkm] already registered
+<4>[ 2140.150930] WARNING: CPU: 4 PID: 20983 at kernel/notifier.c:32 notifier_chain_register+0x8c/0x138
+<4>[ 2140.151059] lpass_cdc_wsa2_macro_dlkm(O) wcd938x_slave_dlkm(O) swr_haptics_dlkm(O) swr_ctrl_dlkm(O) qti_amoled_ecm gsim(O) memlat fpc1540 sdpm_clk mi_thermal_interface leds_qti_flash repeater qti_battery_charger_main stm_p_ost qcom_logbuf_vendor_hooks wl2866d usb_f_ccid qti_userspace_cdev pci_msm_drv qsee_ipc_irq_bridge qti_devfreq_cdev wl2866d_ldo msm_gpi qcom_i2c_pmic pmic_pon_log rdbg aw8697_haptic redriver pinctrl_spmi_mpp goodix_tee aw862xx_haptic phy_msm_ssusb_qmp stmvl53l5 msm_show_resume_irq hung_task_enh qcom_cpufreq_hw_debug sync_fence(O) rq_stats sensors_ssc synx_driver(O) spmi_pmic_arb_debug stm_p_basic coresight_dummy qcom_spmi_adc5 coresight_remote_etm stm_console stm_ftrace coresight_stm coresight_tpdm stm_core hwmon lontium_lt9611uxc stub_dlkm(O) pm8941_pwrkey usb_f_cdev qti_qmi_sensor_v2 lpass_cdc_tx_macro_dlkm(O) smp2p_sleepstate rmnet_sch(O) rmnet_mem(O) leds_qti_tri_led qti_cpufreq_cdev policy_engine msm_performance mtdoops fsa4480_i2c qti_qmi_cdev heap_mem_ext_v01 wlan_firmware_service(O)
+<4>[ 2140.151166] msm_lmh_dcvs qcom_pd_mapper phy_qcom_emu swr_dlkm(O) frpc_adsprpc(O) qcom_lpm pinctrl_spmi_gpio lpass_cdc_dlkm(O) ucsi_qti_glink sg gpucc_waipio altmode_glink qce50_dlkm(O) pwm_qti_lpg fan53555 qcom_pon qpnp_pbs qcom_pm8008_regulator msm_show_epoch leds_qpnp_vibrator_ldo sps_drv smcinvoke_dlkm(O) q6_dlkm(O) mtdblock msm_ext_display(O) cs35l41_dlkm(O) qcom_spmi_adc_tm5 aw882xx_dlkm(O) msm_sharedmem wcd_core_dlkm(O) qcom_edac qcom_spmi_temp_alarm qcom_ipc_lite(O) qcom_vadc_common hvc_gunyah mtd_blkdevs qcom_amoled_regulator msm_sysstats mtd gh_mem_notifier nvmem_qfprom dcc_v2 hdmi_dlkm(O) core_hang_detect audio_prm_dlkm(O) lvstest glink_pkt debugcc_waipio coresight_cti cnss_plat_ipc_qmi_svc(O) gunyah_loader msm_mmrm(O) ir_spi ddr_cdev eud drm_display_helper coresight_tpda coresight_tgu coresight_replicator governor_msm_adreno_tz adsp_sleepmon drm_dp_aux_bus ehset governor_gpubw_mon cdsprm audio_pkt_dlkm(O) cnss_prealloc(O) camcc_waipio cnss_nl(O) coresight_csr coresight_funnel qti_pmic_glink bam_dma
+<4>[ 2140.151276] cpu_voltage_cooling fts_touch_spi coresight cnss_utils(O) bt_fm_slim(O) cdsp_loader(O) audpkt_ion_dlkm(O) btpower(O) xiaomi_touch slimbus panel_event_notifier bcl_soc atmel_mxt_ts boot_stats adsp_loader_dlkm(O) spf_core_dlkm(O) gpr_dlkm(O) snd_event_dlkm(O) q6_notifier_dlkm(O) qcom_q6v5_pas qcom_pil_info mdt_loader qcom_ramdump qcom_q6v5 qcom_sysmon q6_pdr_dlkm(O) pdr_interface rproc_qcom_common qcom_smd qcom_glink_smem qcom_glink qcom_pdr_msg qmi_helpers nfc mac802154 ieee802154_socket ieee802154_6lowpan ieee802154 nhc_udp nhc_routing nhc_mobility nhc_ipv6 nhc_hop nhc_fragment nhc_dest 6lowpan 9pnet_fd 9pnet diag tipc l2tp_ppp l2tp_core hidp rfcomm can 8021q btsdio hci_uart btqca btbcm bluetooth ptp pps_core ftdi_sio usbserial cdc_acm usbmon xhci_pci xhci_pci_renesas r8153_ecm aqc111 cdc_ncm cdc_eem cdc_ether ax88179_178a asix usbnet r8152 rtl8150 wwan pptp pppox ppp_mppe ppp_deflate bsd_comp ppp_generic slhc slcan vcan can_dev mii macsec vcpu_stall_detector open_dice zram virtio_blk virtio_console
+<4>[ 2140.151533] qcom_hwspinlock debug_symbol arm_smmu iommu_logger qcom_iommu_util qcom_scm gh_rm_drv gh_msgq gh_dbl gh_arm_drv
+<4>[ 2140.151550] CPU: 4 PID: 20983 Comm: kworker/u17:4 Tainted: G S      W  O       6.6.144-4k-marble-r1 #3 d9b32fba10209274c77d2d9e253ae9325a98ff38
+<4>[ 2140.151558] Hardware name: Marble based on Qualcomm Technologies, Inc SM7475 (DT)
+<4>[ 2140.151561] Workqueue: pdr_indack_wq pdr_indack_work [pdr_interface]
+<4>[ 2140.151575] pstate: 63400005 (nZCv daif +PAN -UAO +TCO +DIT -SSBS BTYPE=--)
+<4>[ 2140.151580] pc : notifier_chain_register+0x8c/0x138
+<4>[ 2140.151586] lr : notifier_chain_register+0x8c/0x138
+<4>[ 2140.151591] sp : ffffffc0beb9b8b0
+<4>[ 2140.151592] x29: ffffffc0beb9b8c0 x28: ffffff878bef21c1 x27: 0000000000000000
+<4>[ 2140.151599] x26: ffffffd19a835000 x25: ffffff89805ecb00 x24: ffffffd1998fac18
+<4>[ 2140.151605] x23: ffffffd19737e080 x22: ffffffd197381668 x21: 0000000000000000
+<4>[ 2140.151611] x20: ffffffd1973816c0 x19: ffffff87df76c080 x18: ffffffd19990c340
+<4>[ 2140.151617] x17: 0000000000000001 x16: ffffffffffffffff x15: 0000000000000004
+<4>[ 2140.151623] x14: ffffffd199c27538 x13: 0000000000000003 x12: 0000000000000003
+<4>[ 2140.151628] x11: 00000000fffdffff x10: c0000000fffdffff x9 : 1e1489870e8dc800
+<4>[ 2140.151634] x8 : 1e1489870e8dc800 x7 : 6574736967657220 x6 : 79646165726c6120
+<4>[ 2140.151640] x5 : ffffffd19aa0e329 x4 : ffffffd198d91f58 x3 : 0000000000000000
+<4>[ 2140.151646] x2 : 0000000000000000 x1 : ffffffc0beb9b640 x0 : 0000000000000051
+<4>[ 2140.151652] Call trace:
+<4>[ 2140.151654] notifier_chain_register+0x8c/0x138
+<4>[ 2140.151659] raw_notifier_chain_register+0x14/0x24
+<4>[ 2140.151665] register_ucsi_glink_notifier+0x1c/0x2c [ucsi_qti_glink 83ff84c3f93385fcf7b00002c457b66871c2cfeb]
+<4>[ 2140.151681] wcd_mbhc_start+0x4f8/0x528 [mbhc_dlkm f446206304f33ec4bc1268fbcf15986b8e717392]
+<4>[ 2140.151710] wcd938x_mbhc_hs_detect+0x2c/0x80 [wcd938x_dlkm c2a3e1412bd68df20c34dfe2c72d9ac33277315d]
+<4>[ 2140.151745] wcd938x_event_notify+0x214/0x578 [wcd938x_dlkm c2a3e1412bd68df20c34dfe2c72d9ac33277315d]
+<4>[ 2140.151772] notifier_call_chain+0x90/0x174
+<4>[ 2140.151778] blocking_notifier_call_chain+0x48/0x78
+<4>[ 2140.151783] lpass_cdc_ssr_enable+0x3d8/0x418 [lpass_cdc_dlkm 70bea3fa142b4bc55afaadbf6eec72253e478c5d]
+<4>[ 2140.151808] check_and_update_fwk_state+0x114/0x338 [snd_event_dlkm 85e3e64608f863320de2b54da8579a4d0a9eada7]
+<4>[ 2140.151821] snd_event_notify+0xac/0x388 [snd_event_dlkm 85e3e64608f863320de2b54da8579a4d0a9eada7]
+<4>[ 2140.151832] gpr_notifier_service_cb+0x188/0x244 [gpr_dlkm 3358be569003f9f8fd8982082f05e5597926e9ad]
+<4>[ 2140.151847] notifier_call_chain+0x90/0x174
+<4>[ 2140.151852] srcu_notifier_call_chain+0x4c/0x8c
+<4>[ 2140.151857] audio_notifier_service_cb+0x128/0x18c [q6_notifier_dlkm 57f54e784c4330682140ab21447ce77a835631ec]
+<4>[ 2140.151870] audio_notifier_pdr_adsp_cb+0x1c/0x2c [q6_notifier_dlkm 57f54e784c4330682140ab21447ce77a835631ec]
+<4>[ 2140.151881] pdr_indack_work+0xb0/0x248 [pdr_interface e80afda126529a13381d64aadecbfb8199036d4a]
+<4>[ 2140.151891] process_scheduled_works+0x1d8/0x488
+<4>[ 2140.151897] worker_thread+0x244/0x334
+<4>[ 2140.151902] kthread+0x114/0x1bc
+<4>[ 2140.151906] ret_from_fork+0x10/0x20
+<4>[ 2140.151911] ---[ end trace 0000000000000000 ]---
+<3>[ 2140.151972] waipio-asoc-snd soc:spf_core_platform:sound: wcd_mbhc_start: power supply registration failed
+<3>[ 2140.152509] audio_prm_callback: hit default case
+<6>[ 2140.152602] audio_prm_service_cb: Service opcode 0x1
+<6>[ 2140.152678] PDR: Indication ack sent to msm/adsp/audio_pd, state: 0x1fffffff, trans-id: 1
+<11>[ 2140.158412] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<11>[ 2140.164606] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<6>[ 2140.175790] binder: 10811:11096 ioctl c0306201 6b11575900 returned -11
+<6>[ 2140.178845] binder: 10811:11096 ioctl c0306201 6b11572900 returned -11
+<11>[ 2140.224472] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.aidl.mipowerhal.IMiPowerHalAIDLService/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<11>[ 2140.280389] SELinux: avc:  denied  { find } for pid=2419 uid=1000 name=vendor.xiaomi.hardware.batteryantiaging.IBatteryAntiAging/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+<6>[ 2141.035788] binder: 10811:15343 ioctl c0306201 6b11227250 returned -11
+<6>[ 2141.038109] binder: 10811:15343 ioctl c0306201 6b112271d0 returned -11
+<36>[ 2142.045784] type=1400 audit(1795237414.333:6055): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=129426 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+<6>[ 2142.047592] binder: undelivered transaction 935782, process died.
+<6>[ 2142.053508] binder: 10811:11096 ioctl c0306201 6b11227250 returned -11
+<6>[ 2142.057581] binder: 10811:15343 ioctl c0306201 6b112271d0 returned -11
+<6>[ 2319.002681] binder: 10811:15349 ioctl c0306201 6b11227250 returned -11
+<6>[ 2319.009776] binder: 10811:15343 ioctl c0306201 6b112271d0 returned -11
+<6>[ 2320.043994] binder: 10811:15349 ioctl c0306201 6b11227250 returned -11
+<6>[ 2320.054886] binder: 10811:11096 ioctl c0306201 6b112271d0 returned -11
+<14>[ 2320.268059] init: starting service 'millet_monitor'...
+<11>[ 2320.279711] init: failed write pid 23979 to memcg
+<14>[ 2320.280693] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_23979
+<14>[ 2320.288291] init: ... started service 'millet_monitor' has pid 23979
+<14>[ 2320.289106] init: starting service 'minetd'...
+<14>[ 2320.290423] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+<6>[ 2320.295506] PM: suspend entry (s2idle)
+<11>[ 2320.299398] init: failed write pid 23980 to memcg
+<14>[ 2320.300191] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_23980
+<14>[ 2320.306923] init: ... started service 'minetd' has pid 23980
+<14>[ 2320.312884] millet_monitor: MILLET_USER: epoll monitor init
+<11>[ 2320.314217] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+<14>[ 2320.314244] millet_monitor: MILLET_USER: shutting down, running=1
+<14>[ 2320.314258] millet_monitor: MILLET_USER: millet exit
+<14>[ 2320.315932] init: Service 'millet_monitor' (pid 23979) exited with status 0
+<6>[ 2320.320051] PM: PM: Pending Wakeup Sources: IPA_CLIENT_APPS_LAN_CONS 
+<6>[ 2320.320072] PM: suspend exit
+<6>[ 2320.341473] Filesystems sync: 0.045 seconds
+<6>[ 2320.812082] PM: suspend entry (s2idle)
+<6>[ 2320.831053] PM: PM: Pending Wakeup Sources: IPA_CLIENT_APPS_LAN_CONS 
+<6>[ 2320.831069] PM: suspend exit
+<6>[ 2320.831181] Filesystems sync: 0.018 seconds
+<6>[ 2321.090719] binder: 10811:11096 ioctl c0306201 6b11227250 returned -11
+<6>[ 2321.093879] binder: 10811:11096 ioctl c0306201 6b112271d0 returned -11
+<6>[ 2321.335857] PM: suspend entry (s2idle)
+<6>[ 2321.353687] Filesystems sync: 0.017 seconds
+<6>[ 2321.355793] Freezing user space processes
+<3>[ 2321.361155] smcinvoke: process_accept_req: Server id :17 interrupted probaby due to suspend, pid:4873
+<6>[ 2321.554499] PM: PM: Pending Wakeup Sources: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS rmnet_ctl 
+<3>[ 2321.554514] Freezing user space processes aborted after 0.198 seconds
+<6>[ 2321.554800] OOM killer enabled.
+<6>[ 2321.554803] Restarting tasks ... 
+<3>[ 2321.556193] smcinvoke: process_accept_req: txn 42 either invalid or removed from Q
+<4>[ 2321.630537] done.
+<6>[ 2321.664497] Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_WAN_LOW_LAT_CONS rmnet_ctl 
+<6>[ 2321.664547] adsp_sleepmon: PM_POST_SUSPEND
+<6>[ 2321.664585] PM: suspend exit
+<6>[ 2321.664590] adsp_sleepmon: timer_event = 0,suspend_event = 1
+<6>[ 2322.127799] binder: 10811:11096 ioctl c0306201 6b11227250 returned -11
+<6>[ 2322.135151] binder: 10811:15349 ioctl c0306201 6b112271d0 returned -11

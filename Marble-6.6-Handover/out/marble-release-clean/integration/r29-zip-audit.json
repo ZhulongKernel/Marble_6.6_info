@@ -1,0 +1,21 @@
+{
+  "changed_members": [
+    "components.zip",
+    "install.sh",
+    "overwrite.json",
+    "profile.json",
+    "stage/recipes.py",
+    "stage/stage.py"
+  ],
+  "driver_payloads": {
+    "lib/modules/qcom_ice.ko": "da4a7c7ee2229d327744d88c0d958053a945e77187cb1bcb03c94601c3fce95b",
+    "lib/modules/ufs-qcom.ko": "b524520136aff060cbe9f3f26515f578804594a9abddb5c07193bf24cbfabc1c"
+  },
+  "issues": [],
+  "placements": [
+    "vendor_boot",
+    "vendor_dlkm"
+  ],
+  "sha256": "575c6f25c22aa4a1621ba96064899ea64aac2e74dc5c9af7984fd6fa789b662d",
+  "ufs_pm": "pm-level2"
+}

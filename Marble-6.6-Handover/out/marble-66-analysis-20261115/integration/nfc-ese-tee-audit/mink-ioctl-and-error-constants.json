@@ -1,0 +1,191 @@
+{
+  "mink_sha256": "b4202c8ceb649a829f00d8d5bfd548de7bfbb42d9370056be77791e88b234c63",
+  "ioctl_calls": [
+    {
+      "callsite": "5a74: 94000c7b     \tbl\t0x8c60 <ioctl@plt>",
+      "window": [
+        "    5a44: a9017bfd     \tstp\tx29, x30, [sp, #0x10]",
+        "    5a48: f90013f3     \tstr\tx19, [sp, #0x20]",
+        "    5a4c: 910043fd     \tadd\tx29, sp, #0x10",
+        "    5a50: d53bd053     \tmrs\tx19, TPIDR_EL0",
+        "    5a54: f9401668     \tldr\tx8, [x19, #0x28]",
+        "    5a58: 2a0103e0     \tmov\tw0, w1",
+        "    5a5c: 528c4001     \tmov\tw1, #0x6200             // =25088",
+        "    5a60: 928000e9     \tmov\tx9, #-0x8               // =-8",
+        "    5a64: 910003e2     \tmov\tx2, sp",
+        "    5a68: 72a80101     \tmovk\tw1, #0x4008, lsl #16",
+        "    5a6c: f90007e8     \tstr\tx8, [sp, #0x8]",
+        "    5a70: f90003e9     \tstr\tx9, [sp]",
+        "    5a74: 94000c7b     \tbl\t0x8c60 <ioctl@plt>",
+        "    5a78: 340000e0     \tcbz\tw0, 0x5a94 <_ZN13MinkCBContext16check_dma_buf_fdEi+0x58>",
+        "    5a7c: 94000c7d     \tbl\t0x8c70 <__errno@plt>",
+        "    5a80: b9400008     \tldr\tw8, [x0]",
+        "    5a84: 7100591f     \tcmp\tw8, #0x16",
+        "    5a88: 54000061     \tb.ne\t0x5a94 <_ZN13MinkCBContext16check_dma_buf_fdEi+0x58>",
+        "    5a8c: 52800020     \tmov\tw0, #0x1                // =1"
+      ]
+    },
+    {
+      "callsite": "5fc0: 94000b28     \tbl\t0x8c60 <ioctl@plt>",
+      "window": [
+        "    5f90: b9400264     \tldr\tw4, [x19]",
+        "    5f94: b240028a     \torr\tx10, x20, #0x1",
+        "    5f98: 7200011f     \ttst\tw8, #0x1",
+        "    5f9c: 9a890147     \tcsel\tx7, x10, x9, eq",
+        "    5fa0: 910183e0     \tadd\tx0, sp, #0x60",
+        "    5fa4: 2a1903e5     \tmov\tw5, w25",
+        "    5fa8: 2a1803e6     \tmov\tw6, w24",
+        "    5fac: 9400021e     \tbl\t0x6824 <_ZNSt3__15dequeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS4_IS6_EEE9pop_frontEv+0xc8>",
+        "    5fb0: b9400260     \tldr\tw0, [x19]",
+        "    5fb4: 52931fe1     \tmov\tw1, #0x98ff             // =39167",
+        "    5fb8: 910183e2     \tadd\tx2, sp, #0x60",
+        "    5fbc: 72b80c81     \tmovk\tw1, #0xc064, lsl #16",
+        "    5fc0: 94000b28     \tbl\t0x8c60 <ioctl@plt>",
+        "    5fc4: 2a0003e5     \tmov\tw5, w0",
+        "    5fc8: 34000160     \tcbz\tw0, 0x5ff4 <_ZN13MinkCBContext19getObjectFromHandleEiR6Object+0x534>",
+        "    5fcc: b0ffffe1     \tadrp\tx1, 0x2000",
+        "    5fd0: b0ffffe2     \tadrp\tx2, 0x2000",
+        "    5fd4: b0ffffe3     \tadrp\tx3, 0x2000",
+        "    5fd8: 912ac821     \tadd\tx1, x1, #0xab2"
+      ]
+    },
+    {
+      "callsite": "601c: 94000b11     \tbl\t0x8c60 <ioctl@plt>",
+      "window": [
+        "    5fec: 94000ac1     \tbl\t0x8af0 <__android_log_print@plt>",
+        "    5ff0: b9001a7f     \tstr\twzr, [x19, #0x18]",
+        "    5ff4: 3940c3e8     \tldrb\tw8, [sp, #0x30]",
+        "    5ff8: 36000068     \ttbz\tw8, #0x0, 0x6004 <_ZN13MinkCBContext19getObjectFromHandleEiR6Object+0x544>",
+        "    5ffc: f94023e0     \tldr\tx0, [sp, #0x40]",
+        "    6000: 94000af4     \tbl\t0x8bd0 <_ZdlPv@plt>",
+        "    6004: aa1b03e0     \tmov\tx0, x27",
+        "    6008: 94000b0e     \tbl\t0x8c40 <pthread_mutex_unlock@plt>",
+        "    600c: b9400260     \tldr\tw0, [x19]",
+        "    6010: 52930021     \tmov\tw1, #0x9801             // =38913",
+        "    6014: 910123e2     \tadd\tx2, sp, #0x48",
+        "    6018: 72b80301     \tmovk\tw1, #0xc018, lsl #16",
+        "    601c: 94000b11     \tbl\t0x8c60 <ioctl@plt>",
+        "    6020: b94053f8     \tldr\tw24, [sp, #0x50]",
+        "    6024: 340006e0     \tcbz\tw0, 0x6100 <_ZN13MinkCBContext19getObjectFromHandleEiR6Object+0x640>",
+        "    6028: 2a0003f9     \tmov\tw25, w0",
+        "    602c: 94000b11     \tbl\t0x8c70 <__errno@plt>",
+        "    6030: b9400005     \tldr\tw5, [x0]",
+        "    6034: 90ffffe1     \tadrp\tx1, 0x2000"
+      ]
+    },
+    {
+      "callsite": "62a0: 94000a70     \tbl\t0x8c60 <ioctl@plt>",
+      "window": [
+        "    6270: b9400361     \tldr\tw1, [x27]",
+        "    6274: aa1c03e2     \tmov\tx2, x28",
+        "    6278: 94000ab2     \tbl\t0x8d40 <_ZN13MinkCBContext19getObjectFromHandleEiR6Object@plt>",
+        "    627c: f9400364     \tldr\tx4, [x27]",
+        "    6280: 35000b80     \tcbnz\tw0, 0x63f0 <_ZN13MinkCBContext19getObjectFromHandleEiR6Object+0x930>",
+        "    6284: b100089f     \tcmn\tx4, #0x2",
+        "    6288: 54fffe6c     \tb.gt\t0x6254 <_ZN13MinkCBContext19getObjectFromHandleEiR6Object+0x794>",
+        "    628c: f9400668     \tldr\tx8, [x19, #0x8]",
+        "    6290: 52930081     \tmov\tw1, #0x9804             // =38916",
+        "    6294: 72b80081     \tmovk\tw1, #0xc004, lsl #16",
+        "    6298: aa1b03e2     \tmov\tx2, x27",
+        "    629c: b9401100     \tldr\tw0, [x8, #0x10]",
+        "    62a0: 94000a70     \tbl\t0x8c60 <ioctl@plt>",
+        "    62a4: 34fffd80     \tcbz\tw0, 0x6254 <_ZN13MinkCBContext19getObjectFromHandleEiR6Object+0x794>",
+        "    62a8: f9400364     \tldr\tx4, [x27]",
+        "    62ac: 90fffffa     \tadrp\tx26, 0x2000",
+        "    62b0: 2a0003f8     \tmov\tw24, w0",
+        "    62b4: 9127675a     \tadd\tx26, x26, #0x9d9",
+        "    62b8: 1400004f     \tb\t0x63f4 <_ZN13MinkCBContext19getObjectFromHandleEiR6Object+0x934>"
+      ]
+    },
+    {
+      "callsite": "6654: 94000983     \tbl\t0x8c60 <ioctl@plt>",
+      "window": [
+        "    6624: 529fffa1     \tmov\tw1, #0xfffd             // =65533",
+        "    6628: 52800203     \tmov\tw3, #0x10               // =16",
+        "    662c: aa1403e0     \tmov\tx0, x20",
+        "    6630: d63f02a0     \tblr\tx21",
+        "    6634: 35000300     \tcbnz\tw0, 0x6694 <_ZN13MinkCBContext19getHandleFromObjectE6ObjectRi+0xe0>",
+        "    6638: b9400260     \tldr\tw0, [x19]",
+        "    663c: 37f802c0     \ttbnz\tw0, #0x1f, 0x6694 <_ZN13MinkCBContext19getHandleFromObjectE6ObjectRi+0xe0>",
+        "    6640: 528c4001     \tmov\tw1, #0x6200             // =25088",
+        "    6644: 928000e8     \tmov\tx8, #-0x8               // =-8",
+        "    6648: 910023e2     \tadd\tx2, sp, #0x8",
+        "    664c: 72a80101     \tmovk\tw1, #0x4008, lsl #16",
+        "    6650: f90007e8     \tstr\tx8, [sp, #0x8]",
+        "    6654: 94000983     \tbl\t0x8c60 <ioctl@plt>",
+        "    6658: 340003c0     \tcbz\tw0, 0x66d0 <_ZN13MinkCBContext19getHandleFromObjectE6ObjectRi+0x11c>",
+        "    665c: 94000985     \tbl\t0x8c70 <__errno@plt>",
+        "    6660: b9400008     \tldr\tw8, [x0]",
+        "    6664: 7100591f     \tcmp\tw8, #0x16",
+        "    6668: 54000341     \tb.ne\t0x66d0 <_ZN13MinkCBContext19getHandleFromObjectE6ObjectRi+0x11c>",
+        "    666c: 2a1f03f5     \tmov\tw21, wzr"
+      ]
+    },
+    {
+      "callsite": "76f4: 9400055b     \tbl\t0x8c60 <ioctl@plt>",
+      "window": [
+        "    76c4: f0ffffc2     \tadrp\tx2, 0x2000",
+        "    76c8: 52800060     \tmov\tw0, #0x3                // =3",
+        "    76cc: aa1603e1     \tmov\tx1, x22",
+        "    76d0: 91362842     \tadd\tx2, x2, #0xd8a",
+        "    76d4: aa1303e3     \tmov\tx3, x19",
+        "    76d8: 94000506     \tbl\t0x8af0 <__android_log_print@plt>",
+        "    76dc: 394406a8     \tldrb\tw8, [x21, #0x101]",
+        "    76e0: 350016c8     \tcbnz\tw8, 0x79b8 <_ZN13MinkCBContext7worker2EPS_+0x40c>",
+        "    76e4: b9401280     \tldr\tw0, [x20, #0x10]",
+        "    76e8: 52930041     \tmov\tw1, #0x9802             // =38914",
+        "    76ec: 910103e2     \tadd\tx2, sp, #0x40",
+        "    76f0: 72b80601     \tmovk\tw1, #0xc030, lsl #16",
+        "    76f4: 9400055b     \tbl\t0x8c60 <ioctl@plt>",
+        "    76f8: 34000200     \tcbz\tw0, 0x7738 <_ZN13MinkCBContext7worker2EPS_+0x18c>",
+        "    76fc: 2a0003fb     \tmov\tw27, w0",
+        "    7700: 9400055c     \tbl\t0x8c70 <__errno@plt>",
+        "    7704: b9400005     \tldr\tw5, [x0]",
+        "    7708: 710010bf     \tcmp\tw5, #0x4",
+        "    770c: 54fffdc0     \tb.eq\t0x76c4 <_ZN13MinkCBContext7worker2EPS_+0x118>"
+      ]
+    },
+    {
+      "callsite": "80c0: 940002e8     \tbl\t0x8c60 <ioctl@plt>",
+      "window": [
+        "    8090: d0ffffc0     \tadrp\tx0, 0x2000",
+        "    8094: f9000fe1     \tstr\tx1, [sp, #0x18]",
+        "    8098: 91253800     \tadd\tx0, x0, #0x94e",
+        "    809c: 52800041     \tmov\tw1, #0x2                // =2",
+        "    80a0: 940003a8     \tbl\t0x8f40 <__open_2@plt>",
+        "    80a4: 37f80360     \ttbnz\tw0, #0x1f, 0x8110 <_ZN13MinkCBContextD2Ev+0x180>",
+        "    80a8: 52930061     \tmov\tw1, #0x9803             // =38915",
+        "    80ac: 12800008     \tmov\tw8, #-0x1               // =-1",
+        "    80b0: 910043e2     \tadd\tx2, sp, #0x10",
+        "    80b4: 72b80081     \tmovk\tw1, #0xc004, lsl #16",
+        "    80b8: 2a0003f4     \tmov\tw20, w0",
+        "    80bc: 290223f3     \tstp\tw19, w8, [sp, #0x10]",
+        "    80c0: 940002e8     \tbl\t0x8c60 <ioctl@plt>",
+        "    80c4: b90017e0     \tstr\tw0, [sp, #0x14]",
+        "    80c8: 37f80820     \ttbnz\tw0, #0x1f, 0x81cc <_ZN13MinkCBContextD2Ev+0x23c>",
+        "    80cc: 910003e8     \tmov\tx8, sp",
+        "    80d0: d10043a0     \tsub\tx0, x29, #0x10",
+        "    80d4: 910063e1     \tadd\tx1, sp, #0x18",
+        "    80d8: 910053e2     \tadd\tx2, sp, #0x14"
+      ]
+    }
+  ],
+  "QTEEConnector_gp_open_error_status_origin_constants": {
+    "0xcb70": [
+      "0xffff000c",
+      "0x3"
+    ],
+    "0xcb78": [
+      "0xffff3024",
+      "0x3"
+    ],
+    "0xcb80": [
+      "0xffff000d",
+      "0x3"
+    ],
+    "0xcb90": [
+      "0xffff0000",
+      "0x2"
+    ]
+  }
+}

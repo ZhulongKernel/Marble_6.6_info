@@ -1,0 +1,826 @@
+{
+  "status": "OFFLINE_PERMISSION_MAPPING_ONLY_NO_CHANGES",
+  "inputs": {
+    "device-test/attempt-4/fastrpc-live/nodes.txt": {
+      "sha256": "e690895577f0e318e40816e420aedc421b077d4ee0e1c419982172a00f26bbcf",
+      "bytes": 28412
+    },
+    "device-test/attempt-4/fastrpc-live/uevent.txt": {
+      "sha256": "62476865da5b81f9c252fdc14441811c71e95d69b8acfbcaca5d13d866ea2c83",
+      "bytes": 28760
+    },
+    "stock/vendor-etc/ueventd.rc": {
+      "sha256": "62476865da5b81f9c252fdc14441811c71e95d69b8acfbcaca5d13d866ea2c83",
+      "bytes": 28760
+    },
+    "stock/vendor-etc/selinux/vendor_file_contexts": {
+      "sha256": "3a44fdf3c9d920b1eee875d3dbc859b788a438e99feff8899b485a47e31d84bb",
+      "bytes": 117129
+    },
+    "stock/vendor-etc/selinux/vendor_sepolicy.cil": {
+      "sha256": "3a5377712367b054519551a44ba745a7c5943f8a8b5ad3d5ac74bdeb0c797a03",
+      "bytes": 1164920
+    },
+    "pixel/kernel-config.txt": {
+      "sha256": "de75a0d88198ea8d7718aa4e17efa3592d29571558a8f356bbbdc095f101701b",
+      "bytes": 220974
+    },
+    "integration/camera-fastrpc-audit/module-fastrpc.c": {
+      "sha256": "be4a06d26691a841f371925855982ea3339e1106fc9ac9b7ae9241a7103bc13d",
+      "bytes": 177849
+    },
+    "stock/vendor-etc/init/vendor.sensors.sscrpcd.rc": {
+      "sha256": "229f1998520806f079318a0053ee125f24c23746ad0704e2dfd525f59b62d701",
+      "bytes": 1922
+    },
+    "stock/vendor-etc/init/vendor.qti.camera.provider@2.7-service_64.rc": {
+      "sha256": "65a7a1e7cd44dc42d69702b0a6c725330c8eb38c78c9465f99a13e8f0cc81b10",
+      "bytes": 1109
+    },
+    "stock/vendor-etc/init/android.hardware.sensors@2.1-service-multihal.rc": {
+      "sha256": "352f1e650725209a318d80e049aecaf1ad98a6380563de395bb64d84e54083ae",
+      "bytes": 331
+    }
+  },
+  "candidate_original_policy_bytes_verified_against_readonly_vendor_mount": {
+    "stock/vendor-etc/ueventd.rc": "62476865da5b81f9c252fdc14441811c71e95d69b8acfbcaca5d13d866ea2c83",
+    "stock/vendor-etc/selinux/vendor_file_contexts": "3a44fdf3c9d920b1eee875d3dbc859b788a438e99feff8899b485a47e31d84bb",
+    "stock/vendor-etc/selinux/vendor_sepolicy.cil": "3a5377712367b054519551a44ba745a7c5943f8a8b5ad3d5ac74bdeb0c797a03"
+  },
+  "live_uevent_exactly_matches_stock": true,
+  "live_new_nodes": [
+    {
+      "path": "/dev/fastrpc-adsp-secure",
+      "line": 2,
+      "raw": "crw------- 1 root   root   u:object_r:device:s0                        10, 273 2026-11-15 22:23 /dev/fastrpc-adsp-secure",
+      "mode": "0600",
+      "owner": "root",
+      "group": "root",
+      "type": "device"
+    },
+    {
+      "path": "/dev/fastrpc-cdsp",
+      "line": 5,
+      "raw": "crw------- 1 root   root   u:object_r:device:s0                        10, 272 2026-11-15 22:23 /dev/fastrpc-cdsp",
+      "mode": "0600",
+      "owner": "root",
+      "group": "root",
+      "type": "device"
+    },
+    {
+      "path": "/dev/fastrpc-cdsp-secure",
+      "line": 8,
+      "raw": "crw------- 1 root   root   u:object_r:device:s0                        10, 271 2026-11-15 22:23 /dev/fastrpc-cdsp-secure",
+      "mode": "0600",
+      "owner": "root",
+      "group": "root",
+      "type": "device"
+    },
+    {
+      "path": "/dev/fastrpc-sdsp-secure",
+      "line": 11,
+      "raw": "crw------- 1 root   root   u:object_r:device:s0                        10, 274 2026-11-15 22:23 /dev/fastrpc-sdsp-secure",
+      "mode": "0600",
+      "owner": "root",
+      "group": "root",
+      "type": "device"
+    }
+  ],
+  "legacy_mapping": [
+    {
+      "path": "/dev/adsprpc-smd",
+      "mode": "0664",
+      "owner": "system",
+      "group": "system",
+      "type": "vendor_qdsp_device",
+      "uevent_line": 175,
+      "file_contexts_line": 925
+    },
+    {
+      "path": "/dev/adsprpc-smd-secure",
+      "mode": "0644",
+      "owner": "system",
+      "group": "system",
+      "type": "vendor_xdsp_device",
+      "uevent_line": 176,
+      "file_contexts_line": 993
+    }
+  ],
+  "candidate_new_node_filecontext_rule_count": 0,
+  "candidate_new_node_uevent_rule_count": 0,
+  "existing_relevant_direct_allows": [
+    {
+      "line": 4136,
+      "source_domain_or_attribute": "vendor_adsprpcd",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4137,
+      "source_domain_or_attribute": "vendor_adsprpcd",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4186,
+      "source_domain_or_attribute": "vendor_audioadsprpcd",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4187,
+      "source_domain_or_attribute": "vendor_audioadsprpcd",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4227,
+      "source_domain_or_attribute": "vendor_cdsprpcd",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4228,
+      "source_domain_or_attribute": "vendor_cdsprpcd",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4579,
+      "source_domain_or_attribute": "hal_camera",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4603,
+      "source_domain_or_attribute": "hal_camera_default",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4982,
+      "source_domain_or_attribute": "hal_sensors_default",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 6274,
+      "source_domain_or_attribute": "vendor_sensors",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 6785,
+      "source_domain_or_attribute": "vendor_lowirpcd_service",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    }
+  ],
+  "all_existing_direct_qdsp_xdsp_allows": [
+    {
+      "line": 4136,
+      "source_domain_or_attribute": "vendor_adsprpcd",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4137,
+      "source_domain_or_attribute": "vendor_adsprpcd",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4186,
+      "source_domain_or_attribute": "vendor_audioadsprpcd",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4187,
+      "source_domain_or_attribute": "vendor_audioadsprpcd",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4227,
+      "source_domain_or_attribute": "vendor_cdsprpcd",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4228,
+      "source_domain_or_attribute": "vendor_cdsprpcd",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4260,
+      "source_domain_or_attribute": "vendor_chre",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4261,
+      "source_domain_or_attribute": "vendor_chre",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4423,
+      "source_domain_or_attribute": "vendor_dspservice",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4424,
+      "source_domain_or_attribute": "vendor_dspservice",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4579,
+      "source_domain_or_attribute": "hal_camera",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4603,
+      "source_domain_or_attribute": "hal_camera_default",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 4937,
+      "source_domain_or_attribute": "vendor_hal_neuralnetworks_default",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read"
+      ]
+    },
+    {
+      "line": 4982,
+      "source_domain_or_attribute": "hal_sensors_default",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 6274,
+      "source_domain_or_attribute": "vendor_sensors",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 6551,
+      "source_domain_or_attribute": "vendor_thermal-engine",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 6785,
+      "source_domain_or_attribute": "vendor_lowirpcd_service",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 7342,
+      "source_domain_or_attribute": "vendor_cvp",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "write",
+        "getattr",
+        "lock",
+        "append",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 7728,
+      "source_domain_or_attribute": "vendor_scve",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "write",
+        "getattr",
+        "lock",
+        "append",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 8812,
+      "source_domain_or_attribute": "vendor_qvrd_vndr",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 8815,
+      "source_domain_or_attribute": "vendor_qvrd_vndr",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 9174,
+      "source_domain_or_attribute": "vendor_vppservice",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 9455,
+      "source_domain_or_attribute": "appdomain",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read"
+      ]
+    },
+    {
+      "line": 9975,
+      "source_domain_or_attribute": "vendor_mfp-daemon",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 9977,
+      "source_domain_or_attribute": "vendor_mfp-daemon",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "getattr",
+        "lock",
+        "map",
+        "open",
+        "watch",
+        "watch_reads"
+      ]
+    },
+    {
+      "line": 11226,
+      "source_domain_or_attribute": "platform_app_32_0",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "write",
+        "open"
+      ]
+    },
+    {
+      "line": 11227,
+      "source_domain_or_attribute": "platform_app_32_0",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "ioctl",
+        "read",
+        "write",
+        "open"
+      ]
+    },
+    {
+      "line": 11241,
+      "source_domain_or_attribute": "priv_app_32_0",
+      "target_type": "vendor_xdsp_device",
+      "permissions": [
+        "read"
+      ]
+    },
+    {
+      "line": 11242,
+      "source_domain_or_attribute": "priv_app_32_0",
+      "target_type": "vendor_qdsp_device",
+      "permissions": [
+        "open"
+      ]
+    }
+  ],
+  "hal_camera_attribute_membership": {
+    "line": 499,
+    "value": "(typeattributeset hal_camera (hal_camera_default))"
+  },
+  "service_principals": {
+    "sscrpcd": {
+      "rc": "vendor.sensors.sscrpcd.rc",
+      "service": "vendor.sensors",
+      "user": "system",
+      "groups": [
+        "system",
+        "wakelock"
+      ],
+      "domain": "vendor_sensors",
+      "xdsp_allow_line": 6274
+    },
+    "sensors_hal": {
+      "rc": "android.hardware.sensors@2.1-service-multihal.rc",
+      "user": "system",
+      "groups": [
+        "system",
+        "wakelock",
+        "context_hub"
+      ],
+      "domain": "hal_sensors_default",
+      "xdsp_allow_line": 4982
+    },
+    "camera_provider": {
+      "rc": "vendor.qti.camera.provider@2.7-service_64.rc",
+      "user": "cameraserver",
+      "groups": [
+        "system",
+        "audio",
+        "camera",
+        "input",
+        "drmrpc",
+        "oem_2907"
+      ],
+      "domain": "hal_camera_default",
+      "qdsp_allow_line": 4579,
+      "xdsp_allow_line": 4603
+    }
+  },
+  "actual_driver_vs_kernel_config": {
+    "pixel_config_line": 2027,
+    "pixel_config": "# CONFIG_QCOM_FASTRPC is not set",
+    "live_loaded_external_module": "frpc_adsprpc",
+    "source": "integration/camera-fastrpc-audit/module-fastrpc.c",
+    "source_lines": [
+      6072,
+      6082,
+      6085,
+      6087,
+      6088,
+      6092
+    ],
+    "registration": "Per-domain miscdevice fastrpc-%s%s with secure suffix; source registration does not assign node.mode in this function. Live shows0600rootroot anddevice label.",
+    "boundary": "This report does not mistake the disabled in-tree CONFIG_QCOM_FASTRPC implementation for active module source. Actual RPC ioctl compatibility is independently reviewed by imageagent."
+  },
+  "conditional_minimal_mapping": [
+    {
+      "path": "/dev/fastrpc-adsp-secure",
+      "conditional_existing_type": "vendor_xdsp_device",
+      "conditional_stock_DAC": "0644 system system",
+      "condition": "Only after exact userspace RPC ABI, DSPdomain/session and secure-channel semantic equivalence are established. Not an installablepolicy patch or proof of functionalcompatibility.",
+      "new_allow_rules_needed_for_legacy_principal_set": false
+    },
+    {
+      "path": "/dev/fastrpc-cdsp",
+      "conditional_existing_type": "vendor_qdsp_device",
+      "conditional_stock_DAC": "0664 system system",
+      "condition": "Only after exact userspace RPC ABI, DSPdomain/session and secure-channel semantic equivalence are established. Not an installablepolicy patch or proof of functionalcompatibility.",
+      "new_allow_rules_needed_for_legacy_principal_set": false
+    },
+    {
+      "path": "/dev/fastrpc-cdsp-secure",
+      "conditional_existing_type": "vendor_xdsp_device",
+      "conditional_stock_DAC": "0644 system system",
+      "condition": "Only after exact userspace RPC ABI, DSPdomain/session and secure-channel semantic equivalence are established. Not an installablepolicy patch or proof of functionalcompatibility.",
+      "new_allow_rules_needed_for_legacy_principal_set": false
+    },
+    {
+      "path": "/dev/fastrpc-sdsp-secure",
+      "conditional_existing_type": "vendor_xdsp_device",
+      "conditional_stock_DAC": "0644 system system",
+      "condition": "Only after exact userspace RPC ABI, DSPdomain/session and secure-channel semantic equivalence are established. Not an installablepolicy patch or proof of functionalcompatibility.",
+      "new_allow_rules_needed_for_legacy_principal_set": false
+    }
+  ],
+  "feasibility_findings": [
+    "Existing vendor_xdsp_device andvendor_qdsp_device types already express the coarse legacy secure/nonsecure principal sets. If matchingnewendpoint semantics are validated, exact filecontext anduevent DAC rules can reuseexisting allowrules without granting genericdevice access.",
+    "Current0600rootroot blocks normal system/cameraserver/media processes independently ofSELinux. Existing oldname rules do not match newnodes, explaining defaultDAC/label. This is an additional hurdle after pathname/ABI resolution, not the immediateENOENTcause whenuserspace opens oldnames.",
+    "vendor_sensors andhal_sensors_default already have ioctl/read/open/map/etc tovendor_xdsp_device;hal_camera_default getsvendor_qdsp_device viahal_camera attribute andvendor_xdsp_device directly. No need infer globalSELinuxdisable.",
+    "The allowsets generally lackchr_file write for theseHALs; preserveactuallegacy open/mmap/ioctl semantics ratherthan addingwrite blindly.",
+    "Reusing a coarse legacy type applies its full existingallowset, including otherlegacyprincipals. If perDSPchannel tighteraccess is required, newdedicatedtypes need aseparate completepolicy design; this reportdoesnotclaim thecoarse type istheabsoluteleastprivilege policy."
+  ],
+  "not_proven": [
+    "A single old adsprpc-smd-secure multiplexed path maps safely to any one newperdomainsecureendpoint. Do not implement a blindsymlink.",
+    "Path aliases/permissions alone restore oldlibrary ioctl ABI, DSPcapabilities, remoteprocessinit, DMA/cache/securitysemantics.",
+    "OriginalCIL directallow list establishes whole effectivelivepolicy after platformpolicymerge and existingrootmodule modifications. It is staticcandidate evidence; no livepolicyextraction orprivilegetest performed."
+  ],
+  "prohibited_shortcuts": [
+    "No chmod0666 orallowHAL genericdevice chr_file;no SELinuxpermissive.",
+    "No dummydevice orsymlinkbefore RPCABI/domainverification.",
+    "No firmware,CE,AVB orcandidateimagechanges."
+  ],
+  "xperm_review": "ioctl-xperm-review.json",
+  "library_labels": {
+    "paths": [
+      "/vendor/lib/libadsprpc.so",
+      "/vendor/lib64/libadsprpc.so",
+      "/vendor/lib/libcdsprpc.so",
+      "/vendor/lib64/libcdsprpc.so"
+    ],
+    "existing_regex_lines": [
+      359,
+      360
+    ],
+    "type": "same_process_hal_file",
+    "gate": "Samepathreplacementmustpreservefilesystemselabel/owner/mode; newlyintroduceddependenciesrequiretheirownexplicitlabel/namespace/symbolchecksbyimageagent."
+  },
+  "open_flags_gate": {
+    "status": "PASS_RDONLY_NONBLOCK_BY_EXACT_DONOR_LIBRARY_ASSEMBLY",
+    "flags": "0x800 O_RDONLY|O_NONBLOCK",
+    "source": "integration/camera-fastrpc-audit/pixel-libcdsprpc.asm",
+    "secure_cdsp": "0x3a9c4..0x3a9d0 w1=0x800, pathVA0x78f4, __open_2",
+    "secure_other_domains": "0x3ab24..0x3ab3c sameflags adsp/mdsp/sdsp-secure",
+    "fallback_cdsp": "0x3abf8..0x3ac00 flags0x800",
+    "fallback_adsp": "0x3ac50..0x3ac58 flags0x800",
+    "reviewed_by": "image_integration_sol, exactassemblyevidence communicated",
+    "write_permission_required": false,
+    "no_new_chr_file_write_rule": true
+  },
+  "new_dependency_label_gate": {
+    "paths": [
+      "/vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so",
+      "/vendor/lib64/android.hardware.common-V2-ndk.so"
+    ],
+    "recommendation": "IfneededbysameprocessRPCcallers, exactsame_process_hal_fileforbothnewdependencyfilespreservestheRPCSPHALloadabilityclosure;nogenericwildcard. Vendor-onlycallersmayloadvendor_filebutthatdoesnotprovealloriginalRPCcallers.",
+    "status": "Awaitimageagentrealdependency/namespace/callerdomainclosure;notpolicyedited."
+  }
+}

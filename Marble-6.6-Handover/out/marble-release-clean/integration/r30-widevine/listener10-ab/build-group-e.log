@@ -1,0 +1,108 @@
+PASS actual decoder: 4B zero extension, native 16B field preservation, bounds and EFAULT
+PASS legacy 24/48 and vector 16, signed handles, bidirectional copying, EFAULT, native 32/56 and vector 24
+make: Entering directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/src'
+make[1]: Entering directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/out'
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qseecom/qseecom.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qseecom/qseecom_32bit_impl.o
+In file included from ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qseecom/qseecom_32bit_impl.c:9:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/include/uapi/linux/qseecom_api.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qseecom/qseecom_32bit_impl.c:9:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/include/uapi/linux/qseecom_api.h:14:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qseecom/qseecom.c:48:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/include/uapi/linux/qseecom_api.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qseecom/qseecom.c:48:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/include/uapi/linux/qseecom_api.h:14:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+2 warnings generated.
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/smcinvoke/compat/smcinvoke_kernel.o
+In file included from ../modules/qcom/opensource/smci-server-ab.0hnJiow4/smcinvoke/compat/smcinvoke_kernel.c:22:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/include/uapi/linux/qseecom_api.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/smci-server-ab.0hnJiow4/smcinvoke/compat/smcinvoke_kernel.c:22:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/include/uapi/linux/qseecom_api.h:14:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+2 warnings generated.
+In file included from ../modules/qcom/opensource/smci-server-ab.0hnJiow4/smcinvoke/compat/smcinvoke_kernel.c:22:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/include/uapi/linux/qseecom_api.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/smci-server-ab.0hnJiow4/smcinvoke/compat/smcinvoke_kernel.c:22:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/include/uapi/linux/qseecom_api.h:14:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+2 warnings generated.
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/smcinvoke/compat/smcinvoke.o
+2 warnings generated.
+In file included from ../modules/qcom/opensource/smci-server-ab.0hnJiow4/smcinvoke/compat/smcinvoke.c:48:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/linux/misc/qseecomi.h:11:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/linux/misc/../../include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("WaIn file included from ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qseecom/qseecom.crn:in48:
+g:<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/include/uapi/linux/qseecom_api.h: T10h:i9:s  hewarning: Warning: This header file will be deprecated in future [-W#pragma-messages]ad
+er   10 f | il#pe rawigllma b me esdesaprgeec("atWaedrn iin ngf: uThtuisre h")ea
+      de|         ^r 
+file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qseecom/qseecom.c:48:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/include/uapi/linux/qseecom_api.h:14:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+2 warnings generated.
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/tz_log/tz_log.o
+In file included from ../modules/qcom/opensource/smci-server-ab.0hnJiow4/tz_log/tz_log.c:35:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/linux/misc/qseecomi.h:11:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.0hnJiow4/linux/misc/../../include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+1 warning generated.
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/crypto-qti/qce50.o
+1 warning generated.
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/crypto-qti/qcedev.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/crypto-qti/qcedev_smmu.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/crypto-qti/compat_qcedev.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/hdcp/hdcp_main.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/hdcp/hdcp_smcinvoke.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/hdcp/hdcp_qseecom.o
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qseecom_dlkm.o
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/smcinvoke_dlkm.o
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/tz_log_dlkm.o
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qce50_dlkm.o
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qcedev-mod_dlkm.o
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/hdcp_qseecom_dlkm.o
+  MODPOST ../modules/qcom/opensource/smci-server-ab.0hnJiow4/Module.symvers
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qseecom_dlkm.mod.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/smcinvoke_dlkm.mod.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/tz_log_dlkm.mod.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qce50_dlkm.mod.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qcedev-mod_dlkm.mod.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/hdcp_qseecom_dlkm.mod.o
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qseecom_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qseecom_dlkm.ko
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/smcinvoke_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/smci-server-ab.0hnJiow4/smcinvoke_dlkm.ko
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/tz_log_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/smci-server-ab.0hnJiow4/tz_log_dlkm.ko
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qce50_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qce50_dlkm.ko
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qcedev-mod_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/smci-server-ab.0hnJiow4/qcedev-mod_dlkm.ko
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.0hnJiow4/hdcp_qseecom_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/smci-server-ab.0hnJiow4/hdcp_qseecom_dlkm.ko
+make[1]: Leaving directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/out'
+make: Leaving directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/src'
+0x3eb297e8	qseecom_process_listener_from_smcinvoke	../modules/qcom/opensource/smci-server-ab.0hnJiow4/qseecom_dlkm	EXPORT_SYMBOL_GPL	
+b54ea41c388c9d09d387c66d1406f0c580f65196390f561b233866190b2fa9db  <WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-widevine/listener10-ab/smcinvoke-server-E.ko
+77d2e20ea713dea57df8c0bb3206ee6809236d1b007f0ed639b1db29fa0b5c70  <WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-widevine/listener10-ab/qseecom-listener-E.ko

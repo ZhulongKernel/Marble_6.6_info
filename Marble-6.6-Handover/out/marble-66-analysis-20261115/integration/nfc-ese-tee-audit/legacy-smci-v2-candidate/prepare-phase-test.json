@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "actual_prepare_function_sha256": "ee2e6b27134ee7a8840c9648522aa546e9391014e6a3127e0797e1ae37260ec3",
+  "candidate_source_sha256": "020a40ae0156ab11e44c33b4d3ec22676385832f3ff2bcc672c75db3c4f7bb77",
+  "output": "EXACT_PREPARE_INITIAL_EBUSY_AND_ACCEPTED_RELEASE_CALLBACK_RESPONSE_EBUSY_BOTH_ACK_FALSE_REPRODUCED\n",
+  "conclusion": "acked=false is not evidence that the original operation was not accepted. No automatic resend after prepare is permitted by V2 owner worker.",
+  "limits": "Exact prepare function with controlled SCM/callback boundaries; no real secure-world invocation."
+}

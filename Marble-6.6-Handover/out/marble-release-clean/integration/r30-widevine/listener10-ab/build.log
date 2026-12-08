@@ -1,0 +1,114 @@
+PASS actual decoder: 4B zero extension, native 16B field preservation, bounds and EFAULT
+make: Entering directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/src'
+make[1]: Entering directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/out'
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qseecom/qseecom.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qseecom/qseecom_32bit_impl.o
+In file included from ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qseecom/qseecom_32bit_impl.c:9:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/include/uapi/linux/qseecom_api.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qseecom/qseecom_32bit_impl.c:9:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/include/uapi/linux/qseecom_api.h:14:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qseecom/qseecom.c:48:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/include/uapi/linux/qseecom_api.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qseecom/qseecom.c:48:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/include/uapi/linux/qseecom_api.h:14:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+2 warnings generated.
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke/compat/smcinvoke_kernel.o
+In file included from ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke/compat/smcinvoke_kernel.c:22:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/include/uapi/linux/qseecom_api.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke/compat/smcinvoke_kernel.c:22:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/include/uapi/linux/qseecom_api.h:14:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+2 warnings generated.
+In file included from ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke/compat/smcinvoke_kernel.c:22:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/include/uapi/linux/qseecom_api.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke/compat/smcinvoke_kernel.c:22:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/include/uapi/linux/qseecom_api.h:14:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+2 warnings generated.
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke/compat/smcinvoke.o
+2 warnings generated.
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/tz_log/tz_log.o
+In file included from ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke/compat/smcinvoke.c:48:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/linux/misc/qseecomi.h:11:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/linux/misc/../../include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/tz_log/tz_log.c:35:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/linux/misc/qseecomi.h:11:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/linux/misc/../../include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+1 warning generated.
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/crypto-qti/qce50.o
+1 warning generated.
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/crypto-qti/qcedev.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/crypto-qti/qcedev_smmu.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/crypto-qti/compat_qcedev.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/hdcp/hdcp_main.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/hdcp/hdcp_smcinvoke.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/hdcp/hdcp_qseecom.o
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qseecom_dlkm.o
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke_dlkm.o
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/tz_log_dlkm.o
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qce50_dlkm.o
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qcedev-mod_dlkm.o
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/hdcp_qseecom_dlkm.o
+  MODPOST ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/Module.symvers
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qseecom_dlkm.mod.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke_dlkm.mod.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/tz_log_dlkm.mod.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qce50_dlkm.mod.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qcedev-mod_dlkm.mod.o
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/hdcp_qseecom_dlkm.mod.o
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qseecom_dlkm.ko
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qseecom_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke_dlkm.ko
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/tz_log_dlkm.ko
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qce50_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/tz_log_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qce50_dlkm.ko
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qcedev-mod_dlkm.ko
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/hdcp_qseecom_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/hdcp_qseecom_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/qcedev-mod_dlkm.ko
+make[1]: Leaving directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/out'
+make: Leaving directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/src'
+PASS actual decoder: 4B zero extension, native 16B field preservation, bounds and EFAULT
+Native ACK and bounds regression checks passed
+make: Entering directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/src'
+make[1]: Entering directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/out'
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke/compat/smcinvoke.o
+In file included from ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke/compat/smcinvoke.c:48:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/linux/misc/qseecomi.h:11:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/smci-server-ab.7rrBfRCV/linux/misc/../../include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+1 warning generated.
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke_dlkm.o
+  MODPOST ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/Module.symvers
+  CC [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke_dlkm.mod.o
+  LD [M]  ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/smci-server-ab.7rrBfRCV/smcinvoke_dlkm.ko
+make[1]: Leaving directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/out'
+make: Leaving directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/src'
+bf129462199a2edee366e5ae7315aca9f9e46acbc7347a549a4c1d9933776f30  <WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-widevine/listener10-ab/smcinvoke-server-A.ko
+efb02d1e00763cde552f150122e853af14bfa7879c96317eac69225140371c02  <WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-widevine/listener10-ab/smcinvoke-server-B-native-ack.ko

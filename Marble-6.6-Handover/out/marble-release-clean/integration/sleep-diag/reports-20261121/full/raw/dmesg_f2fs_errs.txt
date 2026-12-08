@@ -1,0 +1,80 @@
+[    1.998717] init: Parsing file /system_ext/etc/init/f2fs.dfc.native@1.0-service.rc...
+[    4.653157] init: [libfs_mgr] Invalid f2fs superblock on '/dev/block/bootdevice/by-name/userdata'
+[    4.654318] init: [libfs_mgr] mount_with_alternatives(): skipping mount due to invalid magic, mountpoint=/data blk_dev=/dev/block/sda33 rec[41].fs_type=f2fs
+[    4.755016] fsck.f2fs: Info: Automatic fix mode enabled.
+[    4.755027] fsck.f2fs: fsck logging to /mnt/rescue/fscklog/
+[    4.755029] fsck.f2fs: Starting logging to /mnt/rescue/fscklog/fsck.log, offset 87443
+[    4.755573] fsck.f2fs: Info: not exist /proc/version!
+[    4.755865] fsck.f2fs: Info: MKFS version
+[    4.755868] fsck.f2fs:   "5.10.149-android12-9-00001-gda3d81545d1d-ab9545656"
+[    4.755871] fsck.f2fs: Info: FSCK version
+[    4.755873] fsck.f2fs:   from "6.6.144-4k-marble-r1"
+[    4.755875] fsck.f2fs:     to "6.6.144-4k-marble-r1"
+[    4.755877] fsck.f2fs: Info: superblock features = 1499 :  encrypt extra_attr project_quota quota verity casefold
+[    4.755879] fsck.f2fs: Info: superblock encrypt level = 0, salt = 00000000000000000000000000000000
+[    4.755881] fsck.f2fs: Info: checkpoint stop reason: shutdown(93) 
+[    4.755882] fsck.f2fs: Info: Segments per section = 1
+[    4.755883] fsck.f2fs: Info: Sections per zone = 1
+[    4.755884] fsck.f2fs: Info: total FS sectors = 58772987 (229581 MB)
+[    4.757687] fsck.f2fs: Info: CKPT version = 2fe76606
+[    4.757691] fsck.f2fs: Info: Casefold: linear_lookup [enable]
+[    4.757693] fsck.f2fs: Info: version timestamp cur: 88529791, prev: 88526843
+[    4.972594] fsck.f2fs: Info: checkpoint state = 42 :  crc orphan_inodes sudden-power-off
+[    4.972601] fsck.f2fs: Info: No error was reported
+[    4.974433] fsck.f2fs: Logging done
+[    4.974437] fsck.f2fs: 
+[    4.974438] fsck.f2fs: statistics for ssa cache:
+[    4.974439] fsck.f2fs: c, u, RA, CH, CM, Repl=
+[    4.974441] fsck.f2fs: 10000 3 3 0 3 0
+[    4.974442] fsck.f2fs: 
+[    4.974443] fsck.f2fs: c, u, RA, CH, CM, Repl=
+[    4.974444] fsck.f2fs: 10000 3624 115988 112364 3624 0
+[    4.976655] F2FS-fs (dm-51): Image doesn't support compression
+[    4.976658] F2FS-fs (dm-51): Image doesn't support compression
+[    4.976668] F2FS-fs (dm-51): Using encoding defined by superblock: utf8-12.1.0 with flags 0x0
+[    5.123538] F2FS-fs (dm-51): Mounted with checkpoint version = 2fe76606
+[    5.124163] vold: [libfs_mgr] __mount(source=/dev/block/mapper/userdata,target=/data,type=f2fs)=0,during time: 147 ms: Success
+[    6.207104] init: processing action (post-fs-data) from (/system_ext/etc/init/f2fs.dfc.native@1.0-service.rc:13)
+[    9.269080] init: processing action (sys.dfcservice.ctrl=false) from (/system_ext/etc/init/f2fs.dfc.native@1.0-service.rc:10)
+[  170.094998] F2FS-fs (dm-51): Issue discard(1559221, 1559221, 505) failed, ret: -5
+[  170.095008] F2FS-fs (dm-51): Issue discard(22440448, 22440448, 469) failed, ret: -5
+[  170.095052] F2FS-fs (dm-51): Issue discard(22631647, 22631647, 458) failed, ret: -5
+[  170.095089] F2FS-fs (dm-51): Issue discard(748099, 748099, 445) failed, ret: -5
+[  170.095125] F2FS-fs (dm-51): Issue discard(1569282, 1569282, 393) failed, ret: -5
+[  170.095161] F2FS-fs (dm-51): Issue discard(1561282, 1561282, 382) failed, ret: -5
+[  170.095197] F2FS-fs (dm-51): Issue discard(746654, 746654, 354) failed, ret: -5
+[  170.095272] F2FS-fs (dm-51): Issue discard(22632147, 22632147, 325) failed, ret: -5
+[  170.243031] F2FS-fs (dm-51): Stopped filesystem due to reason: 3
+[  170.243055] F2FS-fs (dm-51): Stopped filesystem due to reason: 3
+[  170.243064] F2FS-fs (dm-51): Stopped filesystem due to reason: 3
+[  170.243071] F2FS-fs (dm-51): Stopped filesystem due to reason: 3
+[  170.243077] F2FS-fs (dm-51): Stopped filesystem due to reason: 3
+[  170.243084] F2FS-fs (dm-51): Stopped filesystem due to reason: 3
+[  170.243091] F2FS-fs (dm-51): Stopped filesystem due to reason: 3
+[  170.243096] F2FS-fs (dm-51): Stopped filesystem due to reason: 3
+[  170.243102] F2FS-fs (dm-51): Stopped filesystem due to reason: 3
+[  170.243108] F2FS-fs (dm-51): Stopped filesystem due to reason: 3
+[  170.243114] F2FS-fs (dm-51): Stopped filesystem due to reason: 3
+[  170.243130] F2FS-fs (dm-51): Stopped filesystem due to reason: 3
+[  170.286836] F2FS-fs (dm-51): Stopped filesystem due to reason: 3
+[  170.326901] F2FS-fs (dm-51): f2fs_commit_super fails to record stop_reason, err:-5
+[  170.428040] F2FS-fs (dm-51): Stopped filesystem due to reason: 2
+[  170.450912] F2FS-fs (dm-51): f2fs_commit_super fails to record stop_reason, err:-5
+[  175.362998] f2fs_printk: 1 callbacks suppressed
+[  175.363005] F2FS-fs (dm-51): Issue discard(1567232, 1567232, 284) failed, ret: -5
+[  175.363036] F2FS-fs (dm-51): Issue discard(22630908, 22630908, 277) failed, ret: -5
+[  175.363095] F2FS-fs (dm-51): Issue discard(2483429, 2483429, 259) failed, ret: -5
+[  175.363150] F2FS-fs (dm-51): Issue discard(1559799, 1559799, 258) failed, ret: -5
+[  175.363171] F2FS-fs (dm-51): Issue discard(1562441, 1562441, 213) failed, ret: -5
+[  175.363223] F2FS-fs (dm-51): Issue discard(22444117, 22444117, 196) failed, ret: -5
+[  175.363269] F2FS-fs (dm-51): Issue discard(1563315, 1563315, 193) failed, ret: -5
+[  175.363316] F2FS-fs (dm-51): Issue discard(1564579, 1564579, 193) failed, ret: -5
+[  175.714934] F2FS-fs (dm-51): Issue discard(2426689, 2426689, 191) failed, ret: -5
+[  175.715015] F2FS-fs (dm-51): Issue discard(5970944, 5970944, 184) failed, ret: -5
+[  180.420038] f2fs_printk: 110 callbacks suppressed
+[  180.420049] F2FS-fs (dm-51): Issue discard(1566546, 1566546, 36) failed, ret: -5
+[  180.420082] F2FS-fs (dm-51): Issue discard(2482406, 2482406, 36) failed, ret: -5
+[  180.420093] F2FS-fs (dm-51): Issue discard(1565735, 1565735, 36) failed, ret: -5
+[  180.420111] F2FS-fs (dm-51): Issue discard(3282584, 3282584, 36) failed, ret: -5
+[  180.420125] F2FS-fs (dm-51): Issue discard(1578402, 1578402, 36) failed, ret: -5
+[  180.420135] F2FS-fs (dm-51): Issue discard(2429783, 2429783, 35) failed, ret: -5

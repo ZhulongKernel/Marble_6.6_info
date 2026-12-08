@@ -1,0 +1,57 @@
+{
+  "status": "SECURE_LINKER_AND_ERROR_PATH_COMPARISON_NOT_INTEGRATION_APPROVAL",
+  "inputs": {
+    "ld.config.txt": "f5a0b287756a220d64bfbb34c8edc1f04c19da413432db1ab2b15686d094016a",
+    "linker64": "b7d436c5196c1e79b78e8d09f1eccaab364e0d6b057b8e1af2ec6c3ff0a9d745",
+    "stock": {
+      "sha256": "b4202c8ceb649a829f00d8d5bfd548de7bfbb42d9370056be77791e88b234c63",
+      "io_got_offsets": {
+        "ioctl": 37944,
+        "__open_2": 38312
+      }
+    },
+    "native": {
+      "sha256": "3ff6e366a3fc38ce4b6133b2a9433ea5ae44e818aebb593fdb9ae723f1638ce0",
+      "io_got_offsets": {
+        "ioctl": 66736,
+        "__open_2": 67064
+      }
+    }
+  },
+  "cases": {
+    "vendor-stock-positive": {
+      "exit_code": 0,
+      "output": "AT_SECURE=1\nEXPORTED_FD_OBJECT_CONSTRUCTION_PASS\nACTUAL_REMOTE_INVOKE_CORRECT_ABI_ENOTTY_MINUS96_NONZERO123_PROPAGATION_PASS\nORIGINAL_QTEECONNECTOR_IMPL_RTLD_NOW_WITH_SELECTED_MINK_PASS\nACTUAL_STOCK_TAL_INIT_SELECTED_MINK_SERVER_IOCTL_FAILURE_REMAINS_ERROR4_PASS\nBEGIN_REAL_BIONIC_CALLBACK_THREADS_AND_ROOT_ERROR123\nACTUAL_STOCK_TAL_ROOT_ERROR123_CFI_REAL_THREADS_CLEANUP_REMAINS_ERROR4_PASS\n"
+    },
+    "vendor-native-positive": {
+      "exit_code": 0,
+      "output": "AT_SECURE=1\nEXPORTED_FD_OBJECT_CONSTRUCTION_PASS\nACTUAL_REMOTE_INVOKE_CORRECT_ABI_ENOTTY_MINUS96_NONZERO123_PROPAGATION_PASS\nORIGINAL_QTEECONNECTOR_IMPL_RTLD_NOW_WITH_SELECTED_MINK_PASS\nACTUAL_STOCK_TAL_INIT_SELECTED_MINK_SERVER_IOCTL_FAILURE_REMAINS_ERROR4_PASS\nBEGIN_REAL_BIONIC_CALLBACK_THREADS_AND_ROOT_ERROR123\nACTUAL_STOCK_TAL_ROOT_ERROR123_CFI_REAL_THREADS_CLEANUP_REMAINS_ERROR4_PASS\n"
+    },
+    "sphal-stock-positive": {
+      "exit_code": 0,
+      "output": "AT_SECURE=1\nACTUAL_STOCK_SPHAL_NAMESPACE\nEXPORTED_FD_OBJECT_CONSTRUCTION_PASS\nCONTROLLED_TEST_IO_GOT_BOUNDARIES_INSTALLED\nACTUAL_REMOTE_INVOKE_CORRECT_ABI_ENOTTY_MINUS96_NONZERO123_PROPAGATION_PASS\nACTUAL_SECURE_SPHAL_MINK_LOAD_AND_ERROR_PATH_PASS\n"
+    },
+    "sphal-native-positive": {
+      "exit_code": 0,
+      "output": "AT_SECURE=1\nACTUAL_STOCK_SPHAL_NAMESPACE\nEXPORTED_FD_OBJECT_CONSTRUCTION_PASS\nCONTROLLED_TEST_IO_GOT_BOUNDARIES_INSTALLED\nACTUAL_REMOTE_INVOKE_CORRECT_ABI_ENOTTY_MINUS96_NONZERO123_PROPAGATION_PASS\nACTUAL_SECURE_SPHAL_MINK_LOAD_AND_ERROR_PATH_PASS\n"
+    },
+    "vendor-stock-missing-qcbor": {
+      "exit_code": 71,
+      "output": "AT_SECURE=1\ndlopen failed: library \"libqcbor.so\" not found: needed by /vendor/lib64/libminkdescriptor.so in namespace (default)"
+    },
+    "vendor-native-missing-qcbor": {
+      "exit_code": 71,
+      "output": "AT_SECURE=1\ndlopen failed: library \"libqcbor.so\" not found: needed by /vendor/lib64/libminkdescriptor_native_candidate.so in namespace (default)"
+    },
+    "sphal-stock-missing-qcbor": {
+      "exit_code": 71,
+      "output": "AT_SECURE=1\nACTUAL_STOCK_SPHAL_NAMESPACE\ndlopen failed: library \"libqcbor.so\" not found: needed by /vendor/lib64/libminkdescriptor.so in namespace sphal"
+    },
+    "sphal-native-missing-qcbor": {
+      "exit_code": 71,
+      "output": "AT_SECURE=1\nACTUAL_STOCK_SPHAL_NAMESPACE\ndlopen failed: library \"libqcbor.so\" not found: needed by /vendor/lib64/libminkdescriptor_native_candidate.so in namespace sphal"
+    }
+  },
+  "namespace_scope": "Original TAL/qteeconnector runs in vendor default namespace. Mink also separately tested in exported system SPHAL namespace. qteeconnector implementation itself is not SPHAL-loadable under original policy (libxml2 not allowed), equally for stock/native; policy unchanged.",
+  "limits": "Actual Bionic AT_SECURE, original namespace configuration and library CFI. Controlled IO GOT hooks only in SPHAL test; vendor uses exported interposition. No production binary/code/CFI or namespace changes. No real TEE sessions, accepted callback success, native ACK acceptance or wallet recovery."
+}

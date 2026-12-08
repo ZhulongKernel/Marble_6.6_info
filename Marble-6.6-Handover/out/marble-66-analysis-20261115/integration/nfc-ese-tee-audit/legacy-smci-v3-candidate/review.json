@@ -1,0 +1,55 @@
+{
+  "status": "AUTHOR_OFFLINE_VALIDATION_COMPLETE_INDEPENDENT_REVIEW_AND_KERNEL_RUNTIME_GATES_OPEN",
+  "integration_allowed": false,
+  "phone_modified": false,
+  "frozen_images_modified": false,
+  "shared_build_tree_modified": false,
+  "source_sha256": "db09177a221e3ec5210500b9033d9da4519b5808d41f34d2a41d0ceb2caa81ca",
+  "headers_sha256": {
+    "smcinvoke_legacy_abi.h": "48e4a6ac3551003e29ce96775070d166d8094ff2be1a6d6b7718584330a53dab",
+    "smcinvoke_legacy_resources.h": "cbc5747224a5cc940de8a604fbe297cb02b0f3540599d8c3d79c2a4575786ea4",
+    "smcinvoke_legacy_publish.h": "a639ab6f8b12b0a3e8bed84573f79aee976c77eaa90b32f75d518550fe362c54",
+    "smcinvoke_legacy_owner.h": "a1bb081540f3e2c53f83060df84462f5975be0313edcc941d9436cfb4e0c72b1"
+  },
+  "patch_sha256": "9d69525ebee6c6baf7eb084ac486629297279136ff697b1baccc851d528e8dda",
+  "unsigned_module_sha256": "aae6bc81888950939004fdd97ebbb071066660103abdb54cb5f192e70df48452",
+  "evidence_sha256": {
+    "README.md": "e9313674cbd2c968a1c723b9209215b21ed8473700733a688a3df0000f5281c9",
+    "manifest.json": "509e5459c9c5eeb21919e4b2dc133d88fc10fc6b98069f8394be83227f749287",
+    "legacy-smcinvoke.patch": "9d69525ebee6c6baf7eb084ac486629297279136ff697b1baccc851d528e8dda",
+    "isolated-build.json": "f8293b390cdc7eb93638dc103d0ef662286ca6936fda1368a18c3473959be831",
+    "isolated-build.log": "3a28866d470e58c0a16ea60ee2532f6e86ebc52e0b1bd2f09aee14f656f1ee97",
+    "compiled-elf-verification.json": "3f30c373992d43e5798389e394e818b347592d561bdeb9c2a53f82fff5abeeb1",
+    "compiled-ioctl-dispatch.asm": "a87b07ccb513b76a85fe98454bfbd904fdbd82bfcff1773c59a94e0073160baf",
+    "patch-verification.json": "63ae866aa317ed921425d2348544881259a25fd8fd1794e0442cf0d449c04f77",
+    "host-tests.json": "0257e8cf4ee6e3d9578d4a42e2cf983eb3c3960835bb55fe0cc61b792a48417a",
+    "marshal-tests.json": "00651bbd616811dc18a798260c660758828556243c63bbe9b708d01aac75386d",
+    "marshal-tests.log": "bbe365d5fb7c899631ec61d31041f937dadeddc24ec60ebb8bb1096d6a71a6ba",
+    "prepare-phase-test.json": "ed6102e0f863b132e6a45ecc44794fcd0a8f70bba56bca9d995a49c3a80d6c07",
+    "v1-secure-ref-negative.json": "ff0504855dceb65950925ca911a6655d0b40e51014c63faa63afa9d6ee30df4b",
+    "unsigned-smcinvoke_dlkm.ko": "aae6bc81888950939004fdd97ebbb071066660103abdb54cb5f192e70df48452",
+    "capacity-recovery-test.json": "e01ef4d0060dac60cf0663077e05c7728175f58a59311f0d0d56f92e1664e56b",
+    "original-callback-probe.json": "4baf0c27d07d11c31847293bf6cc3546b81b3bcc428817d744e682d39c221386"
+  },
+  "observations": {
+    "actual_original_android_mink_execution": "Old ioctl c0189801/arg16 and ENOTTY -> Object -96, nonzero backend123 unchanged; V1 original-mink-probe.json",
+    "real_isolated_kernel_module_build": true,
+    "import_crcs_match_count": 110,
+    "publication_real_pthread_runs": 200,
+    "owner_queue_real_pthread_runs": 200,
+    "actual_secure_world_executed": false,
+    "actual_running_kernel_executed": false
+  },
+  "unresolved_gates": [
+    "independent complete lifecycle and native/legacy coexistence review",
+    "pre-ACCEPT callback OI ownership on allocation/server/timeout failure remains unproven by local Object headers and post-ACCEPT original worker execution",
+    "full running-kernel allocation/user-copy/fput/callback/process-shutdown fault and concurrency checks",
+    "Exact OI reservation fixes zero-OI cleanup admission at cap; nonzero-OI cleanup still needs capacity, quarantine has no automatic recovery and suspended callback may indefinitely block serial worker",
+    "quarantine retains owner and module reference, no blind resend or claim of release success",
+    "native ACK size8/handler-size4 pre-existing incompatibility remains separate",
+    "final kernel provider/CRC/signature/trust and image provenance closure",
+    "phone origin/failing invocation and actual eSE/wallet recovery unverified"
+  ],
+  "ownership_failure_policy": "Only SHM OOM before prepare is retried. After entering prepare every result except ret0+acked+secure-result0 is retained in quarantine; bounded to 4096 nodes across all owner states. Duplicate handles tracked per slot.",
+  "security_semantics": "Input credential/handle validation and SCM dispatch functions unchanged per patch-verification; no permission, guard, TA or success-status bypass."
+}

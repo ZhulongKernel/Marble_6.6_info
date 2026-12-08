@@ -1,0 +1,109 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Artifact Viewer</title>
+  <link rel="icon" href="/public_builds/static/favicon.ico">
+  <script src="/public_builds/js/webcomponents/webcomponentsjs/webcomponents-lite.min.js"></script>
+  
+
+  
+    
+      
+        <script rel="import" href="/public_builds/elements/artifact_viewer/artifact_viewer_bin_out/artifact_viewer_bin.js?c=481853966779316707"></script>
+      
+
+    
+  
+
+  <style>
+    body {
+      margin: 0;
+    }
+  </style>
+</head>
+<body class="fullbleed">
+  <dom-bind id="app">
+    <template>
+      
+<artifact-viewer-state id="state" store="{{ store }}"></artifact-viewer-state>
+<artifact-viewer-app state="[[state]]" store="[[store]]" id="artifact_view_page"></artifact-viewer-app>
+
+    </template>
+  </dom-bind>
+  <script>
+    (function() {
+      'use strict';
+      function onChange() {
+        window.removeEventListener('load', onChange);
+        window.removeEventListener('dom-change', onChange);
+        window.removeEventListener('HTMLImportsLoaded', onChange);
+        var data = {"CacheBust":"481853966779316707","Debug":false,"JsImport":true,"PageElement":"artifact-viewer","PageID":"artifact_viewer","Public":true,"RootDir":"artifact_viewer"};
+
+		var elementsScript = document.createElement('script');
+		var baseUrl = data['Public'] ? "/public_builds" : "/builds";
+    if (data['Debug']) {
+        elementsScript.src = baseUrl + "/dev/" + data['PageID'] + ".js";
+    } else {
+        elementsScript.src = baseUrl + "/elements/" + data['RootDir'] + "/" + data['PageID'] + "_bin_mashed.js?c=" + data['CacheBust'];
+    }
+		document.body.appendChild(elementsScript);
+  
+
+        
+  var JSVariables = {"artifact":"Module.symvers","artifactSource":"build","artifactUrl":"","authed":false,"branch":"aosp_kernel-common-android15-6.6-2026-01","buildId":"16143355","displayType":"iframe","forceLogin":false,"idToken":null,"target":"kernel_aarch64"};
+
+  new Promise(function(res) { window.addEventListener('state-ready', function(){ return res()})}).then(function() {
+    const stateProvider = document.querySelector('#state');
+    app.state = stateProvider;
+    const store = {
+      artifact: JSVariables['artifact'],
+      buildId: JSVariables['buildId'],
+      target: JSVariables['target'],
+      branch: JSVariables['branch'],
+      artifactUrl: JSVariables['artifactUrl'],
+      displayType: JSVariables['displayType'],
+      idToken: JSVariables['idToken'],
+      authed: JSVariables['authed'],
+      forceLogin: JSVariables['forceLogin'],
+    };
+    app.store = store;
+    }
+  );
+
+      }
+      window.addEventListener('load', onChange);
+      window.addEventListener('dom-change', onChange);
+      window.addEventListener('HTMLImportsLoaded', onChange);
+    })();
+  </script>
+  <script type="text/javascript" src="//www.gstatic.com/feedback/api.js" async></script>
+  <script>
+    (function() {
+      var data = {"ProductId":"5093044","ProductVersion":"481853966779316707"};
+
+    function showFeedback() {
+      userfeedback.api.startFeedback({
+        'productId': data['ProductId'],
+        'productVersion': data['ProductVersion']
+      });
+    };
+    window.__showFeedback = showFeedback;
+	
+    })();
+  </script>
+  
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-54095413-10"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'UA-54095413-10');
+    </script>
+  
+</body>
+</html>

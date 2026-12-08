@@ -1,0 +1,14 @@
+_a
+6.6.144-4k-marble-r1
+18bba2f7ac2e0a7e68824fc246cdfd806acac8a8205424ddefe7fc344f8dda86  /dev/block/by-name/recovery_a
+15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6  /dev/block/by-name/vbmeta_a
+/dev/block/bootdevice/by-name/metadata /metadata ext4 rw,seclabel,nosuid,nodev,noatime,discard 0 0
+  331 linker64                    linker64 /vendor/bin/ssgtzd
+  332 linker64                    linker64 /vendor/bin/hw/android.hardware.security.keymint-service-qti
+  336 linker64                    linker64 /vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti
+[   13.260824] for the phone's keys: start /vendor/bin/hw/android.hardware.security.keymint-service-qti, as system in system drmrpc, ready with android.hardware.security.keymint.IKeyMintDevice/default, registering android.hardware.security.sharedsecret.ISharedSecret/default as well, registering android.hardware.security.secureclock.ISecureClock/default as well, registering android.hardware.security.keymint.IRemotelyProvisionedComponent/default as well
+I/skyward (  212): for the phone's keys: start /vendor/bin/hw/android.hardware.security.keymint-service-qti, as system in system drmrpc, ready with android.hardware.security.keymint.IKeyMintDevice/default, registering android.hardware.security.sharedsecret.ISharedSecret/default as well, registering android.hardware.security.secureclock.ISecureClock/default as well, registering android.hardware.security.keymint.IRemotelyProvisionedComponent/default as well
+E/android.hardware.security.keymint-service-qti(  332): adding keymint service instance: android.hardware.security.keymint.IKeyMintDevice/default
+E/android.hardware.security.keymint-service-qti(  332): adding keymint service instance: android.hardware.security.secureclock.ISecureClock/default
+E/android.hardware.security.keymint-service-qti(  332): adding keymint service instance: android.hardware.security.sharedsecret.ISharedSecret/default
+E/android.hardware.security.keymint-service-qti(  332): adding keymint service instance: android.hardware.security.keymint.IRemotelyProvisionedComponent/default

@@ -1,0 +1,1484 @@
+2026-11-22T15:29:39.151+08:00 retrieving memory buffer and following
+[32m[    0.000000] [33mOF[0m: reserved mem: initialized node qseecom_region, compatible id shared-dma-pool
+[32m[    0.000000] [33mOF[0m: reserved mem: 0x00000000fa800000..0x00000000fbbfffff (20480 KiB) map reusable qseecom_region
+[32m[    0.000000] [33mOF[0m: reserved mem: initialized node qseecom_ta_region, compatible id shared-dma-pool
+[32m[    0.000000] [33mOF[0m: reserved mem: 0x00000000f9800000..0x00000000fa7fffff (16384 KiB) map reusable qseecom_ta_region
+[32m[    0.000000] [33mLoad bootconfig[0m: 931 bytes 62 nodes
+[32m[    0.000000] [33mKernel command line[0m: log_buf_len="16M" qseecom_dlkm.dyndbg="format 'Service %d is registered' +pt; format 'scm_resp->result' +pt; format 'waking up rcv_req_wq' +pt" console=ttynull stack_depot_disable=on cgroup_disable=pressure kasan.stacktrace=off kvm-arm.mode=protected bootconfig ioremap_guard loglevel=6 kpti=0 log_buf_len=256K kernel.panic_on_rcu_stall=1 swiotlb=noforce loop.max_part=7 cgroup.memory=nokmem,nosocket pcie_ports=compat msm_rtb.filter=0x237 allow_mismatched_32bit_el0 kasan=off rcupdate.rcu_expedited=1 rcu_nocbs=0-7 ftrace_dump_on_oops pstore.compress=none cpufreq.default_governor=performance can.stats_timer=0 fsa4480_i2c.async_probe=1 slub_debug=- disable_dma32=on video=vfb:640x400,bpp=32,memsize=3072000 disable_dma32=on swinfo.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user mtdoops.fingerprint=marble:12/OS3.0.5.0.VMRCNXM:user bootconfig  bootinfo.pureason=0x40001 bootinfo.pdreason=0x2 debug_ext.initrd_size=28728 hwid.hwid_value=589824 hwid.project=15 hwid.build_adc=65276 \
+[32m[    0.000000] [33mKernel command line[0m: hwid.project_adc=57035 msm_drm.dsi_display0=qcom,mdss_dsi_m16t_36_0d_0b_dsc_vid: msm_drm.oled_wp=0000000000000000 msm_drm.debugpolicy=0x20 rootwait ro init=/init block2mtd.block2mtd=/dev/block/sda15,2097152 mtdoops.mtddev=0 mtdoops.record_size=2097152 mtdoops.dump_oops=0 printk.always_kmsg_dump=1 log_buf_len=2M loglevel=6 msm_geni_serial.con_enabled=0
+[32m[    0.158109] [33mwatchdog[0m: Delayed init of the lockup detector failed: -19
+[32m[    0.158110] [33mwatchdog[0m: Hard watchdog permanently disabled
+[32m[    0.411341] [33mgh-watchdog hypervisor:qcom,gh-watchdog[0m: QCOM Apps Watchdog Initialized
+[32m[    0.570241] [33mplatform soc:qcom,dma-heaps:qcom,qseecom[0m: assigned reserved memory node qseecom_region
+[32m[    0.570316] [33mplatform soc:qcom,dma-heaps:qcom,qseecom_ta[0m: assigned reserved memory node qseecom_ta_region
+[32m[    0.603582] [33mqcom_dma_heap_probe[0m: DMA-BUF Heap: Created qcom,qseecom
+[32m[    0.603590] [33mqcom_dma_heap_probe[0m: DMA-BUF Heap: Created qcom,qseecom-ta
+[32m[    1.028149] [33minit[31m: EarlySetupOverlays check: debug_build: 0, force_debuggable: 0, unlocked: 1, enable_overlay: 0: No such file or directory
+[32m[    1.028156] [33minit[0m: EarlySetupOverlays is disabled non-debuggable build: No such file or directory
+[32m[    1.034345] [33minit[0m: No precompiled sepolicy at /vendor/etc/selinux/precompiled_sepolicy: No such file or directory
+[32m[    2.208068] [33mlinkerconfig[0m: Failed to open file /system/etc/vndkcorevariant.libraries.txt: No such file or directory
+[32m[    3.282604] [33mmodprobe[0m: Loading module /vendor_dlkm/lib/modules/qseecom_dlkm.ko with args 'dyndbg="format 'Service %d is registered' +pt; format 'scm_resp->result' +pt; format 'waking up rcv_req_wq' +pt"'
+[32m[    3.296783] [33m[557] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1402000, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    3.296787] [33mQSEECOM[0m: qseecom_init_control: qseecom.qsee_version = 0x1402000
+[32m[    3.297048] [33mqseecom soc:qseecom@c1700000[0m: assigned reserved memory node qseecom_region
+[32m[    3.298847] [33mQSEECOM[0m: qseecom_retrieve_ce_data: Device does not support PFE/FDE
+[32m[    3.361509] [33mmodprobe[0m: Loaded kernel module /vendor_dlkm/lib/modules/qseecom_dlkm.ko
+[32m[    3.378319] [33mmodprobe[0m: Loading module /vendor_dlkm/lib/modules/smcinvoke_dlkm.ko with args ''
+[32m[    3.382747] [33mmodprobe[0m: Loading module /vendor_dlkm/lib/modules/smcinvoke_dlkm.ko with args ''
+[32m[    3.400050] [33mmodprobe[0m: Loaded kernel module /vendor_dlkm/lib/modules/smcinvoke_dlkm.ko
+[32m[    3.400295] [33msmcinvoke[31m: smcinvoke_start_adci_thread: ADCI feature is not supported on this chipsets, ret = 2
+[32m[    3.400305] [33msmcinvoke[0m: smcinvoke_postprocess_kthread_func: kthread(worker_thread) processed, worker_thread type is 2 
+[32m[    3.412270] [33mtz_log_dlkm:[tzdbg_query_encrypted_log][1778][0m: encrypted qseelog enabled is 1
+[32m[    3.419386] [33mmodprobe[0m: Loaded kernel module /vendor_dlkm/lib/modules/smcinvoke_dlkm.ko
+[32m[    3.419432] [33mmodprobe[0m: Loading module /vendor_dlkm/lib/modules/hdcp_qseecom_dlkm.ko with args ''
+[32m[    4.166979] [33m[888] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    4.166986] [33m[888] QSEECOM[0m: qseecom_register_listener: Service 8192 is registered
+[32m[    4.167504] [33m[888] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    4.167508] [33m[888] QSEECOM[0m: qseecom_register_listener: Service 12288 is registered
+[32m[    4.170922] [33m[888] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    4.170925] [33m[888] QSEECOM[0m: qseecom_register_listener: Service 11 is registered
+[32m[    4.171216] [33m[888] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    4.171219] [33m[888] QSEECOM[0m: qseecom_register_listener: Service 10 is registered
+[32m[    4.172817] [33m[888] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    4.172822] [33m[888] QSEECOM[0m: qseecom_register_listener: Service 28672 is registered
+[32m[    4.174996] [33m[897] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    4.175001] [33m[897] QSEECOM[0m: qseecom_register_listener: Service 36864 is registered
+[32m[    4.176370] [33m[888] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    4.176374] [33m[888] QSEECOM[0m: qseecom_register_listener: Service 4352 is registered
+[32m[    4.179827] [33m[888] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    4.179833] [33m[888] QSEECOM[0m: qseecom_register_listener: Service 49152 is registered
+[32m[    4.180626] [33m[888] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    4.180630] [33m[888] QSEECOM[0m: qseecom_register_listener: Service 45056 is registered
+[32m[    4.199544] [33mvold[0m: DM_DEV_STATUS failed for mi_product_a: No such device or address
+[32m[    4.199558] [33mvold[0m: DM_DEV_STATUS failed for mi_product_a: No such device or address
+[32m[    4.201899] [33mlibbinder.BackendUnifiedServiceManager[0m: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[32m[    4.263317] [33m[886] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.264588] [33m[886] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.265135] [33m[886] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.265723] [33m[886] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.266320] [33m[886] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.271310] [33mlibbinder.BackendUnifiedServiceManager[0m: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[32m[    4.271324] [33mvdc[0m: Waited 0ms for vold
+[32m[    4.271648] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.272169] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.272684] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.273296] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.452701] [33m[967] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.453422] [33m[967] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.454013] [33m[969] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    4.462722] [33m[969] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    4.462729] [33mQSEECOM[0m: qseecom_load_app: App (eseservice) does'nt exist, loading apps for first time
+[32m[    4.481171] [33mlibbinder.BackendUnifiedServiceManager[0m: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[32m[    4.481188] [33mvdc[0m: Waited 0ms for vold
+[32m[    4.492957] [33mlibbinder.BackendUnifiedServiceManager[0m: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[32m[    4.492972] [33mvdc[0m: Waited 0ms for vold
+[32m[    4.510213] [33m[969] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x4
+[32m[    4.510225] [33mQSEECOM[0m: qseecom_load_app: App with id 4 (eseservice) now loaded
+[32m[    4.512979] [33m[971] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    4.512988] [33m[971] QSEECOM[0m: qseecom_register_listener: Service 8194 is registered
+[32m[    4.513786] [33m[886] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.522249] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[    4.522265] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    4.524411] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[    4.524423] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    4.526544] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.527220] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.530433] [33m[886] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.532831] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.533840] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.534456] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.535092] [33mvold[31m: mkdir backup dir failed
+[32m[    4.535349] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.559065] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.741022] [33mvold[31m: [libfs_mgr] __mount(source=/dev/block/mapper/userdata,target=/data,type=f2fs)=0,during time: 60 ms: Success
+[32m[    4.741633] [33mlibbinder.Binder[0m: Binder transaction to android.os.IVold, function: mountFstab, code: 49, took 248ms. Data bytes: 160 Reply bytes: 4 Flags: 48
+[32m[    4.741739] [33mlibbinder.BpBinder[0m: PerfMonitor binderTransact: time=248ms interface=android.os.IVold code=49
+[32m[    4.750725] [33mlibbinder.BackendUnifiedServiceManager[0m: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[32m[    4.750739] [33mvdc[0m: Waited 0ms for vold
+[32m[    4.758658] [33mlibbinder.BackendUnifiedServiceManager[0m: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[32m[    4.758671] [33mvdc[0m: Waited 0ms for vold
+[32m[    4.758741] [33mvold[31m: write_file_bootprof: Failed to open /proc/bootprof: No such file or directory
+[32m[    4.758801] [33mvold[31m: write_file_bootprof: Failed to open /proc/bootprof: No such file or directory
+[32m[    4.769122] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.769972] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.770510] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.770857] [33mvold[31m: write_file_bootprof: Failed to open /proc/bootprof: No such file or directory
+[32m[    4.771287] [33mvold[31m: start backup
+[32m[    4.771345] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.794536] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.815288] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xb
+[32m[    4.815297] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    4.832997] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.856622] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.897190] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.922395] [33mvdc[0m: vdc()++ keymaster earlyBootEnded
+[32m[    4.922751] [33mlibbinder.BackendUnifiedServiceManager[0m: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[32m[    4.922847] [33mvdc[0m: Waited 0ms for vold
+[32m[    4.937135] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.945090] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.945678] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.946302] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.946673] [33mvdc[0m: vdc()-- keymaster earlyBootEnded
+[32m[    4.947621] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    4.964729] [33mlibbinder.BackendUnifiedServiceManager[0m: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[32m[    5.090582] [33mlinkerconfig[0m: Failed to open file /system/etc/vndkcorevariant.libraries.txt: No such file or directory
+[32m[    5.161398] [33mlibbinder.BackendUnifiedServiceManager[0m: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[32m[    5.161414] [33mvdc[0m: Waited 0ms for vold
+[32m[    5.174105] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    5.175123] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    5.175714] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    5.176964] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    5.200000] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    5.298368] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    5.299146] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    5.299747] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    5.300407] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    5.450676] [33mlibbinder.BackendUnifiedServiceManager[0m: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[32m[    6.490054] [33m[1369] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    6.509937] [33m[1369] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    6.509954] [33mQSEECOM[0m: qseecom_load_app: App (ic3) does'nt exist, loading apps for first time
+[32m[    6.551365] [33m[1369] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x5
+[32m[    6.551416] [33mQSEECOM[0m: qseecom_load_app: App with id 5 (ic3) now loaded
+[32m[    6.566685] [33m[1396] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    6.587593] [33m[1396] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    6.587599] [33mQSEECOM[0m: qseecom_load_app: App (miriskm) does'nt exist, loading apps for first time
+[32m[    6.627499] [33m[1396] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x6
+[32m[    6.627530] [33mQSEECOM[0m: qseecom_load_app: App with id 6 (miriskm) now loaded
+[32m[    6.680060] [33m[1396] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    6.706266] [33m[1396] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    6.706271] [33mQSEECOM[0m: qseecom_load_app: App (misa) does'nt exist, loading apps for first time
+[32m[    6.744113] [33m[1396] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x7
+[32m[    6.744129] [33mQSEECOM[0m: qseecom_load_app: App with id 7 (misa) now loaded
+[32m[    6.815512] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    6.955663] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    6.955671] [33mQSEECOM[0m: qseecom_load_app: App (soter64) does'nt exist, loading apps for first time
+[32m[    6.986701] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x8
+[32m[    6.986717] [33mQSEECOM[0m: qseecom_load_app: App with id 8 (soter64) now loaded
+[32m[    7.125559] [33m[1537] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    7.131503] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x8
+[32m[    7.227772] [33m[1567] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    7.231979] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    7.232119] [33m[1537] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    7.232123] [33mQSEECOM[0m: qseecom_load_app: App (mfido) does'nt exist, loading apps for first time
+[32m[    7.283148] [33m[1537] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xb
+[32m[    7.283178] [33m[1537] QSEECOM[0m: __qseecom_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.285987] [33m[1537] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xb
+[32m[    7.286021] [33m[1537] QSEECOM[0m: __qseecom_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.296055] [33m[1537] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x9
+[32m[    7.296064] [33mQSEECOM[0m: qseecom_load_app: App with id 9 (mfido) now loaded
+[32m[    7.296247] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    7.296251] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[    7.341221] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xa
+[32m[    7.341232] [33mQSEECOM[0m: qseecom_load_app: App with id 10 (cardapp) now loaded
+[32m[    7.341504] [33m[1567] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    7.341512] [33mQSEECOM[0m: qseecom_load_app: App (mlipay) does'nt exist, loading apps for first time
+[32m[    7.372114] [33m[1567] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xb
+[32m[    7.372129] [33mQSEECOM[0m: qseecom_load_app: App with id 11 (mlipay) now loaded
+[32m[    7.373803] [33mQSEECOM[31m: qseecom_ioctl: Invalid IOCTL: 0x970b
+[32m[    7.373976] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[    7.374003] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.379933] [33m[1537] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[    7.379956] [33m[1537] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.382951] [33mQSEECOM[31m: qseecom_ioctl: Invalid IOCTL: 0x970b
+[32m[    7.384343] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x2, scm_resp->resp_type = 0x1, scm_resp->data = 0x2000
+[32m[    7.384347] [33mQSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: send lsr 28672 rsp, but app 10 block on lsr 8192
+[32m[    7.384356] [33mQSEECOM[0m: __qseecom_process_reentrancy_blocked_on_listener: Lsntr 8192 in_use 1, block session(1) app(10)
+[32m[    7.400357] [33m[1537] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[    7.400401] [33m[1537] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.412867] [33m[1537] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[    7.412916] [33m[1537] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.425281] [33m[1537] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x9
+[32m[    7.425330] [33mQSEECOM[0m: __qseecom_process_reentrancy_blocked_on_listener: Lsntr 8192 is available, unblock session(1) app(10)
+[32m[    7.425413] [33mQSEECOM[31m: qseecom_ioctl: Invalid IOCTL: 0x970c
+[32m[    7.427533] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[    7.427559] [33mQSEECOM[31m: __qseecom_process_reentrancy_blocked_on_listener: unblock resp = 1
+[32m[    7.427621] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.428735] [33m[1567] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x2, scm_resp->resp_type = 0x2, scm_resp->data = 0x2000
+[32m[    7.428744] [33mQSEECOM[0m: __qseecom_process_reentrancy: App(11) mlipay is blocked on listener 8192
+[32m[    7.428750] [33mQSEECOM[0m: __qseecom_process_reentrancy_blocked_on_listener: Lsntr 8192 in_use 1, block session(2) app(11)
+[32m[    7.437925] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[    7.437980] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.437986] [33mQSEECOM[0m: __qseecom_process_reentrancy_blocked_on_listener: Lsntr 8192 is available, unblock session(2) app(11)
+[32m[    7.439110] [33m[1567] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[    7.439131] [33mQSEECOM[31m: __qseecom_process_reentrancy_blocked_on_listener: unblock resp = 1
+[32m[    7.439189] [33m[1567] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.459638] [33m[1567] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xb
+[32m[    7.459696] [33mQSEECOM[31m: qseecom_ioctl: Invalid IOCTL: 0x970c
+[32m[    7.466004] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[    7.466077] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.477322] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[    7.477394] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.526667] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[    7.526704] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.535463] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[    7.535491] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.540721] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[    7.540739] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.549230] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[    7.549303] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.554851] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[    7.554886] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.556640] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[    7.556646] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.563625] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[    7.563642] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.568067] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[    7.568201] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.573021] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[    7.573045] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.580617] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[    7.580635] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.582206] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[    7.582232] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.584548] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xa
+[32m[    7.586053] [33m[1567] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xb
+[32m[    7.586061] [33mQSEECOM[0m: __qseecom_unload_app: App (11) is unloaded
+[32m[    7.586851] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xa
+[32m[    7.586855] [33mQSEECOM[0m: __qseecom_unload_app: App (10) is unloaded
+[32m[    7.588126] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    7.611067] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    7.611082] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[    7.637246] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xc
+[32m[    7.637260] [33mQSEECOM[0m: qseecom_load_app: App with id 12 (cardapp) now loaded
+[32m[    7.641635] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[    7.641662] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.652511] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xc
+[32m[    7.653935] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xc
+[32m[    7.653948] [33mQSEECOM[0m: __qseecom_unload_app: App (12) is unloaded
+[32m[    7.656639] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    7.659225] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    7.659232] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[    7.688410] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xd
+[32m[    7.688435] [33mQSEECOM[0m: qseecom_load_app: App with id 13 (cardapp) now loaded
+[32m[    7.692959] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[    7.692994] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[    7.697865] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xd
+[32m[    7.698642] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xd
+[32m[    7.698645] [33mQSEECOM[0m: __qseecom_unload_app: App (13) is unloaded
+[32m[    7.783131] [33mlibbinder.BackendUnifiedServiceManager[0m: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[32m[    7.783175] [33mvdc[0m: Waited 0ms for vold
+[32m[    8.560920] [33moctvm[31m: mkdir /sys/fs/cgroup/freezer failed, Permission denied
+[32m[    8.560945] [33moctvm[31m: memsw_state device not found or permission denied
+[32m[    8.776967] [33m[2221] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    9.267013] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    9.323539] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[    9.323546] [33mQSEECOM[0m: qseecom_load_app: App (gfmar) does'nt exist, loading apps for first time
+[32m[    9.503671] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[    9.503795] [33mQSEECOM[0m: qseecom_load_app: App with id 14 (gfmar) now loaded
+[32m[    9.548443] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[    9.553681] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[    9.590255] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[    9.691311] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[    9.691338] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.481705] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.481766] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.482533] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.482552] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.504531] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.504600] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.523552] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.523614] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.525982] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.526077] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.528021] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.528066] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.531249] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[   10.545015] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.545043] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.547901] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.547939] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.553819] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.553855] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.555611] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.555635] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.558066] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.558081] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.560721] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.562244] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.569212] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.569251] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.570253] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.572005] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.572928] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.572941] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.574184] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.574189] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.578551] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.578564] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.579523] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.579529] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.580518] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.580531] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.581770] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.581789] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.584565] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.584578] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.585712] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.585717] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.587279] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.587291] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.588256] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.588268] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.689913] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.689945] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.691333] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.691358] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.692559] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.692586] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.699094] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.699166] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.705493] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.705532] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.706952] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.706978] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.708552] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.708607] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.713094] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.713216] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.719212] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.719288] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.727715] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   10.727731] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.729190] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.729309] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.733105] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   10.733135] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   10.754366] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[   10.758497] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[   10.765638] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[   10.773087] [33m[3049] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[   10.778991] [33m[3049] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[   10.943322] [33m[3049] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[   13.897818] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.897838] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.899021] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.899030] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.899974] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.899985] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.901592] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.901602] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.904093] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.904117] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.905766] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.905779] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.907481] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.907495] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.908695] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.908713] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.911889] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.911910] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.912831] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.912843] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.913620] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.913632] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.914625] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.914630] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.917223] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.917234] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.917925] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.917936] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.918648] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.918657] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.921104] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.921116] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.922440] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.922451] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.923402] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.923413] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.924250] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.924262] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.925724] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.925753] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.931133] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.931154] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.933750] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.933765] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.936250] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.936277] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.938138] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.938153] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.942469] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.942491] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.943473] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.943482] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.944343] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.944354] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.945797] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.945814] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.949146] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.949169] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.950011] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.950015] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.951314] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.951344] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.952867] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.952878] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.956397] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.956418] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.957449] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.957461] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.958261] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.958273] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.959901] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.959914] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.964953] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.964967] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.967708] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.967729] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.968589] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.968600] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.970996] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.971012] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.974441] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.974476] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.976321] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.976338] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.977206] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.977221] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.980712] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.980756] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.987049] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.987086] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.988570] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.988582] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.989418] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.989494] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.991965] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   13.992003] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   13.996569] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   13.996589] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.000212] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.000229] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.001296] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.001308] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.002205] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.002210] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.004141] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.004175] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.005350] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.005381] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.006821] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.006854] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.008781] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.008797] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.020402] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.020420] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.021530] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.021542] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.022326] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.022340] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.024127] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.024138] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.027030] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.027059] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.028028] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.028040] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.029213] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.029225] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.030508] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.030516] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.033520] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.033542] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.034528] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.034539] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.036860] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.036874] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.039366] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.039379] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.043459] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.043487] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.048815] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.048836] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.050151] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.050183] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.056114] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.056143] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.061745] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.061765] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.062444] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.062450] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.063389] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.063408] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.064382] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.064387] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.069853] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.069935] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.070892] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.070915] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.071878] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.071896] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.073521] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.073530] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.075860] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.075873] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.076646] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.076664] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.077315] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.077325] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.078284] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.078295] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.080607] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.080619] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.081581] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.081593] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.082425] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.082436] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.083437] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.083451] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.085682] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.085692] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.086367] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.086381] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.087172] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.087180] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.092731] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.092769] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.096072] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.096105] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.097732] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.097754] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.098602] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.098625] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.099596] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.099610] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.107409] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.107446] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.109703] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.109716] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.110529] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.110543] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.112071] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.112099] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.116709] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.116790] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.119356] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.119390] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.120698] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.120731] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.122188] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.122204] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.124933] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.124948] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.126360] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.126366] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.127171] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.127178] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.128305] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.128340] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.130907] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.130933] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.132071] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.132080] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.133254] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.133326] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.138369] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.138412] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.143196] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.143209] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.144684] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.144776] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.146014] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.146039] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.149131] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.149164] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.157485] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.157533] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.160237] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.160253] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.161805] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.161833] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.163977] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.164010] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.166531] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.166550] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.167703] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.167758] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.169662] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.169681] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.176254] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.176293] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.183709] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.183727] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.187393] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.187425] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.189050] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.189106] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.191808] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.191836] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.195732] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.196778] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.197758] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.197767] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.198577] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.198588] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.205357] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.205390] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.209831] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.209857] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.211010] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.211031] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.211958] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.211970] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.212652] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.212661] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.213637] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.213645] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.215923] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.215928] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.216922] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.216959] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.218304] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.218310] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.221703] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.221734] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.224824] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.224830] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.225594] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.225631] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.227867] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.227893] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.230529] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.230583] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.231537] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.231549] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.232387] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.232417] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.237266] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.237298] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.239136] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.239168] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.240038] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xa
+[32m[   14.240044] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.251057] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   14.251894] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.251909] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.254972] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   14.254992] [33m[2494] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   14.255824] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   14.257854] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[   14.258598] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   14.262155] [33m[2556] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[   14.272379] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   14.275868] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[   14.276968] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   14.277644] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   14.287179] [33m[2494] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[   16.289234] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xb
+[32m[   16.289267] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   16.306010] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   19.812311] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   19.816451] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   19.816468] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   19.847084] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xf
+[32m[   19.847117] [33mQSEECOM[0m: qseecom_load_app: App with id 15 (cardapp) now loaded
+[32m[   19.850221] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   19.850312] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   19.857639] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xf
+[32m[   19.858662] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xf
+[32m[   19.858666] [33mQSEECOM[0m: __qseecom_unload_app: App (15) is unloaded
+[32m[   19.863728] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   19.865069] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   19.865075] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   19.897048] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x10
+[32m[   19.897063] [33mQSEECOM[0m: qseecom_load_app: App with id 16 (cardapp) now loaded
+[32m[   19.900631] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   19.900669] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   19.909544] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x10
+[32m[   19.911183] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x10
+[32m[   19.911196] [33mQSEECOM[0m: __qseecom_unload_app: App (16) is unloaded
+[32m[   19.928451] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   19.929272] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   19.929279] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   19.953195] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x11
+[32m[   19.953209] [33mQSEECOM[0m: qseecom_load_app: App with id 17 (cardapp) now loaded
+[32m[   19.957689] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x11
+[32m[   19.959108] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x11
+[32m[   19.959116] [33mQSEECOM[0m: __qseecom_unload_app: App (17) is unloaded
+[32m[   19.959531] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   19.960568] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   19.960573] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   19.985133] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x12
+[32m[   19.985147] [33mQSEECOM[0m: qseecom_load_app: App with id 18 (cardapp) now loaded
+[32m[   19.986970] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   19.987000] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   19.993183] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x12
+[32m[   19.993899] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x12
+[32m[   19.993901] [33mQSEECOM[0m: __qseecom_unload_app: App (18) is unloaded
+[32m[   19.995557] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   19.996090] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   19.996093] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   20.021583] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x13
+[32m[   20.021597] [33mQSEECOM[0m: qseecom_load_app: App with id 19 (cardapp) now loaded
+[32m[   20.023527] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   20.023556] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   20.028383] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x13
+[32m[   20.029236] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x13
+[32m[   20.029241] [33mQSEECOM[0m: __qseecom_unload_app: App (19) is unloaded
+[32m[   20.035355] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   20.036916] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   20.036922] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   20.060929] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x14
+[32m[   20.060942] [33mQSEECOM[0m: qseecom_load_app: App with id 20 (cardapp) now loaded
+[32m[   20.062254] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   20.062266] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   20.066615] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x14
+[32m[   20.067462] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x14
+[32m[   20.067465] [33mQSEECOM[0m: __qseecom_unload_app: App (20) is unloaded
+[32m[   20.068917] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   20.072302] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   20.072317] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   20.096264] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x15
+[32m[   20.096279] [33mQSEECOM[0m: qseecom_load_app: App with id 21 (cardapp) now loaded
+[32m[   20.100198] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   20.100224] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   20.106399] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x15
+[32m[   20.107332] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x15
+[32m[   20.107337] [33mQSEECOM[0m: __qseecom_unload_app: App (21) is unloaded
+[32m[   20.114581] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   20.117604] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   20.117618] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   20.150230] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x16
+[32m[   20.150245] [33mQSEECOM[0m: qseecom_load_app: App with id 22 (cardapp) now loaded
+[32m[   20.163715] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x16
+[32m[   20.165216] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x16
+[32m[   20.165229] [33mQSEECOM[0m: __qseecom_unload_app: App (22) is unloaded
+[32m[   20.183669] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   20.184610] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   20.184616] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   20.228533] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x17
+[32m[   20.228547] [33mQSEECOM[0m: qseecom_load_app: App with id 23 (cardapp) now loaded
+[32m[   20.230433] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   20.230450] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   20.235456] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x17
+[32m[   20.236248] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x17
+[32m[   20.236252] [33mQSEECOM[0m: __qseecom_unload_app: App (23) is unloaded
+[32m[   20.241373] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   20.243971] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   20.243977] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   20.268441] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x18
+[32m[   20.268457] [33mQSEECOM[0m: qseecom_load_app: App with id 24 (cardapp) now loaded
+[32m[   20.272136] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   20.272152] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   20.281970] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x18
+[32m[   20.282918] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x18
+[32m[   20.282924] [33mQSEECOM[0m: __qseecom_unload_app: App (24) is unloaded
+[32m[   20.283947] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   20.284730] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   20.284733] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   20.314218] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x19
+[32m[   20.314229] [33mQSEECOM[0m: qseecom_load_app: App with id 25 (cardapp) now loaded
+[32m[   20.317227] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x19
+[32m[   20.317804] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x19
+[32m[   20.317807] [33mQSEECOM[0m: __qseecom_unload_app: App (25) is unloaded
+[32m[   20.875422] [33m[3165] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[   21.845024] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   21.850314] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   21.850321] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   21.900356] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1a
+[32m[   21.900371] [33mQSEECOM[0m: qseecom_load_app: App with id 26 (cardapp) now loaded
+[32m[   21.905794] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   21.905833] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   21.924764] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1a
+[32m[   21.927093] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1a
+[32m[   21.927106] [33mQSEECOM[0m: __qseecom_unload_app: App (26) is unloaded
+[32m[   21.940597] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   21.944610] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   21.944625] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   21.974087] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1b
+[32m[   21.974104] [33mQSEECOM[0m: qseecom_load_app: App with id 27 (cardapp) now loaded
+[32m[   21.977014] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   21.977048] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   21.986518] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1b
+[32m[   21.988590] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1b
+[32m[   21.988606] [33mQSEECOM[0m: __qseecom_unload_app: App (27) is unloaded
+[32m[   21.996891] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   21.999354] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   21.999360] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   22.056088] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1c
+[32m[   22.056102] [33mQSEECOM[0m: qseecom_load_app: App with id 28 (cardapp) now loaded
+[32m[   22.069592] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1c
+[32m[   22.070755] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1c
+[32m[   22.070781] [33mQSEECOM[0m: __qseecom_unload_app: App (28) is unloaded
+[32m[   22.089286] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   22.090196] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   22.090203] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   22.140395] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1d
+[32m[   22.140411] [33mQSEECOM[0m: qseecom_load_app: App with id 29 (cardapp) now loaded
+[32m[   22.145567] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   22.145607] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   22.156372] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1d
+[32m[   22.157217] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1d
+[32m[   22.157222] [33mQSEECOM[0m: __qseecom_unload_app: App (29) is unloaded
+[32m[   22.163489] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   22.169450] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   22.169466] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   22.207944] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1e
+[32m[   22.207959] [33mQSEECOM[0m: qseecom_load_app: App with id 30 (cardapp) now loaded
+[32m[   22.213196] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   22.213215] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   22.223627] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1e
+[32m[   22.224820] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1e
+[32m[   22.224826] [33mQSEECOM[0m: __qseecom_unload_app: App (30) is unloaded
+[32m[   22.251858] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   22.255801] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   22.255811] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   22.288866] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1f
+[32m[   22.288945] [33mQSEECOM[0m: qseecom_load_app: App with id 31 (cardapp) now loaded
+[32m[   22.295634] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1f
+[32m[   22.297088] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1f
+[32m[   22.297096] [33mQSEECOM[0m: __qseecom_unload_app: App (31) is unloaded
+[32m[   26.765211] [33m[1516] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   26.770092] [33m[1516] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   26.770110] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   26.797320] [33m[1516] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x20
+[32m[   26.797333] [33mQSEECOM[0m: qseecom_load_app: App with id 32 (cardapp) now loaded
+[32m[   26.799737] [33m[1516] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   26.799756] [33m[1516] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   26.802587] [33m[1516] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   26.802600] [33m[1516] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   26.811411] [33m[1516] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   26.811485] [33m[1516] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   26.814672] [33m[1516] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   26.814692] [33m[1516] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   26.817045] [33m[1516] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   26.817056] [33m[1516] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   26.819469] [33m[1516] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   26.819481] [33m[1516] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   26.821137] [33m[1516] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   26.821149] [33m[1516] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   26.825447] [33m[1516] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   26.825492] [33m[1516] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   26.834457] [33m[1516] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x6
+[32m[   26.835938] [33m[1516] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x20
+[32m[   26.835942] [33mQSEECOM[0m: __qseecom_unload_app: App (32) is unloaded
+[32m[   26.836686] [33m[1517] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   26.839471] [33m[1517] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   26.839487] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   26.865625] [33m[1517] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x21
+[32m[   26.865639] [33mQSEECOM[0m: qseecom_load_app: App with id 33 (cardapp) now loaded
+[32m[   26.867960] [33m[1517] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   26.867979] [33m[1517] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   26.869587] [33m[1517] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   26.869591] [33m[1517] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   26.871022] [33m[1517] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   26.871026] [33m[1517] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   26.872539] [33m[1517] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   26.872544] [33m[1517] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   26.873974] [33m[1517] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   26.873978] [33m[1517] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   26.875777] [33m[1517] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x6
+[32m[   26.876574] [33m[1517] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x21
+[32m[   26.876577] [33mQSEECOM[0m: __qseecom_unload_app: App (33) is unloaded
+[32m[   54.391828] [33m[3165] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[   54.527157] [33m[3049] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0xe
+[32m[   58.393810] [33m[967] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   58.393843] [33m[967] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   58.398395] [33m[967] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   58.398411] [33m[967] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   58.412621] [33m[967] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   58.412641] [33m[967] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   58.416786] [33m[967] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   58.437692] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   58.439537] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   58.440567] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   58.442635] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   58.459558] [33m[967] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   58.459578] [33m[967] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   58.464295] [33m[967] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   58.505068] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   58.786130] [33mlibbinder.BackendUnifiedServiceManager[0m: Thread Pool max thread count is 0. Cannot cache binder as linkToDeath cannot be implemented. serviceName: vold
+[32m[   58.879212] [33m[967] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   58.879225] [33m[967] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   58.884540] [33m[967] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   59.671295] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   59.673544] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   59.674933] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   59.677640] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   59.759765] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   59.762129] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   59.763431] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   59.764237] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   59.767722] [33mlibbinder.BpBinder[0m: PerfMonitor binderTransact: time=981ms interface=android.os.IVold code=73
+[32m[   60.219131] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   60.236006] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   60.236021] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   60.274286] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x22
+[32m[   60.274299] [33mQSEECOM[0m: qseecom_load_app: App with id 34 (cardapp) now loaded
+[32m[   60.300576] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   60.300613] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   60.312959] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x22
+[32m[   60.314498] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x22
+[32m[   60.314513] [33mQSEECOM[0m: __qseecom_unload_app: App (34) is unloaded
+[32m[   60.325680] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   60.332972] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   60.332988] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   60.399887] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x23
+[32m[   60.399917] [33mQSEECOM[0m: qseecom_load_app: App with id 35 (cardapp) now loaded
+[32m[   60.413358] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   60.413392] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   60.483647] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x23
+[32m[   60.485727] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x23
+[32m[   60.485743] [33mQSEECOM[0m: __qseecom_unload_app: App (35) is unloaded
+[32m[   60.553261] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   60.553551] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   60.557918] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   60.557931] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   60.614328] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x24
+[32m[   60.614357] [33mQSEECOM[0m: qseecom_load_app: App with id 36 (cardapp) now loaded
+[32m[   60.615696] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   60.617062] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   60.620195] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   60.664505] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x24
+[32m[   60.676107] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x24
+[32m[   60.676124] [33mQSEECOM[0m: __qseecom_unload_app: App (36) is unloaded
+[32m[   60.853140] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   60.862867] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   60.865204] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   60.868139] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   61.202463] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   61.215308] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   61.215324] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   61.247941] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x25
+[32m[   61.247968] [33mQSEECOM[0m: qseecom_load_app: App with id 37 (cardapp) now loaded
+[32m[   61.275601] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.276080] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.286107] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.286146] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.291632] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.291702] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.300812] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.300848] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.312174] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.312221] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.322863] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.322931] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.333810] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.333848] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.345587] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.345628] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.356859] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.356894] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.370177] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.370210] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.376740] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.376759] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.387852] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.387930] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.397101] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x25
+[32m[   61.400161] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x25
+[32m[   61.400177] [33mQSEECOM[0m: __qseecom_unload_app: App (37) is unloaded
+[32m[   61.440873] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   61.453759] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   61.453774] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   61.492781] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x26
+[32m[   61.492794] [33mQSEECOM[0m: qseecom_load_app: App with id 38 (cardapp) now loaded
+[32m[   61.502638] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.502674] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.528759] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x26
+[32m[   61.532445] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x26
+[32m[   61.532460] [33mQSEECOM[0m: __qseecom_unload_app: App (38) is unloaded
+[32m[   61.557336] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   61.562850] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   61.562867] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   61.614753] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x27
+[32m[   61.614846] [33mQSEECOM[0m: qseecom_load_app: App with id 39 (cardapp) now loaded
+[32m[   61.625582] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.625634] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.649197] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x27
+[32m[   61.651344] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x27
+[32m[   61.651371] [33mQSEECOM[0m: __qseecom_unload_app: App (39) is unloaded
+[32m[   61.674048] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   61.691363] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   61.691469] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   61.720921] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x28
+[32m[   61.720935] [33mQSEECOM[0m: qseecom_load_app: App with id 40 (cardapp) now loaded
+[32m[   61.724788] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.724802] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.732522] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x28
+[32m[   61.736068] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x28
+[32m[   61.736075] [33mQSEECOM[0m: __qseecom_unload_app: App (40) is unloaded
+[32m[   61.748832] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   61.752228] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   61.752243] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   61.792101] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x29
+[32m[   61.792129] [33mQSEECOM[0m: qseecom_load_app: App with id 41 (cardapp) now loaded
+[32m[   61.797723] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   61.797810] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   61.814565] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x29
+[32m[   61.815964] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x29
+[32m[   61.815976] [33mQSEECOM[0m: __qseecom_unload_app: App (41) is unloaded
+[32m[   61.867503] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   61.896695] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   61.896702] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   61.925642] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2a
+[32m[   61.925657] [33mQSEECOM[0m: qseecom_load_app: App with id 42 (cardapp) now loaded
+[32m[   61.963874] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2a
+[32m[   61.966037] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2a
+[32m[   61.966053] [33mQSEECOM[0m: __qseecom_unload_app: App (42) is unloaded
+[32m[   63.077846] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   63.092232] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   63.096094] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   63.097394] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   63.099288] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   63.247773] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   63.257770] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   63.259696] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   63.261663] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   63.263194] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   63.540345] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   63.551673] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   63.554163] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   63.555959] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   63.556743] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   64.862247] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   64.869894] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   64.871709] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   64.872780] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   64.874219] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   65.898464] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   65.956776] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   65.988722] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   69.130404] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   69.130424] [33m[1500] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   69.134079] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   69.134098] [33m[1500] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   69.197536] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   69.197556] [33m[1500] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   69.201762] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   69.201815] [33m[1500] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   69.204759] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x8
+[32m[   69.247365] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   69.247399] [33m[1500] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   69.249120] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x8
+[32m[   69.326977] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   69.326996] [33m[1500] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   69.329736] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x8
+[32m[   69.358549] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   69.358572] [33m[1500] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   69.360474] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x8
+[32m[   69.377972] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   69.377997] [33m[1500] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   69.385396] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[   69.385418] [33m[1500] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   69.387578] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   69.387609] [33m[1500] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   69.389965] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   69.389985] [33m[1500] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   69.393675] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   69.393693] [33m[1500] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   69.427798] [33m[1500] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x8
+[32m[   71.296689] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   71.303710] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   71.303718] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   71.337086] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2b
+[32m[   71.337102] [33mQSEECOM[0m: qseecom_load_app: App with id 43 (cardapp) now loaded
+[32m[   71.345901] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2b
+[32m[   71.347598] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2b
+[32m[   71.347612] [33mQSEECOM[0m: __qseecom_unload_app: App (43) is unloaded
+[32m[   71.386853] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   71.388936] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   71.388942] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   71.414236] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2c
+[32m[   71.414249] [33mQSEECOM[0m: qseecom_load_app: App with id 44 (cardapp) now loaded
+[32m[   71.416096] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   71.416117] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   71.421606] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2c
+[32m[   71.422475] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2c
+[32m[   71.422478] [33mQSEECOM[0m: __qseecom_unload_app: App (44) is unloaded
+[32m[   71.621764] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   71.630591] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   71.633096] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   71.634573] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   71.636913] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   71.745904] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   71.754679] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   71.756273] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   71.757272] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   71.757923] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   71.885978] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   71.893920] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   71.895378] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   71.897030] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   71.897827] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   72.046723] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.049015] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.049022] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   72.073960] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2d
+[32m[   72.073975] [33mQSEECOM[0m: qseecom_load_app: App with id 45 (cardapp) now loaded
+[32m[   72.077397] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   72.077466] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   72.087122] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2d
+[32m[   72.088663] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2d
+[32m[   72.088678] [33mQSEECOM[0m: __qseecom_unload_app: App (45) is unloaded
+[32m[   72.100209] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.103482] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.103489] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   72.128539] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2e
+[32m[   72.128554] [33mQSEECOM[0m: qseecom_load_app: App with id 46 (cardapp) now loaded
+[32m[   72.132711] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   72.132726] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   72.143090] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2e
+[32m[   72.144933] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2e
+[32m[   72.144949] [33mQSEECOM[0m: __qseecom_unload_app: App (46) is unloaded
+[32m[   72.153657] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.162858] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.162874] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   72.191489] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2f
+[32m[   72.191517] [33mQSEECOM[0m: qseecom_load_app: App with id 47 (cardapp) now loaded
+[32m[   72.195245] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   72.195321] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   72.206925] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2f
+[32m[   72.208612] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x2f
+[32m[   72.208628] [33mQSEECOM[0m: __qseecom_unload_app: App (47) is unloaded
+[32m[   72.213149] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.214758] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.214827] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   72.243341] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x30
+[32m[   72.243371] [33mQSEECOM[0m: qseecom_load_app: App with id 48 (cardapp) now loaded
+[32m[   72.245794] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   72.245806] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   72.254717] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x30
+[32m[   72.255945] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x30
+[32m[   72.255951] [33mQSEECOM[0m: __qseecom_unload_app: App (48) is unloaded
+[32m[   72.269599] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.273626] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.273633] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   72.303758] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x31
+[32m[   72.303773] [33mQSEECOM[0m: qseecom_load_app: App with id 49 (cardapp) now loaded
+[32m[   72.307824] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   72.307839] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   72.320302] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x31
+[32m[   72.321937] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x31
+[32m[   72.321954] [33mQSEECOM[0m: __qseecom_unload_app: App (49) is unloaded
+[32m[   72.335330] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.337877] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.337892] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   72.369856] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x32
+[32m[   72.369884] [33mQSEECOM[0m: qseecom_load_app: App with id 50 (cardapp) now loaded
+[32m[   72.382747] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   72.382816] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   72.392748] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x32
+[32m[   72.394360] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x32
+[32m[   72.394372] [33mQSEECOM[0m: __qseecom_unload_app: App (50) is unloaded
+[32m[   72.420223] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.421671] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.421678] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   72.446250] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x33
+[32m[   72.446264] [33mQSEECOM[0m: qseecom_load_app: App with id 51 (cardapp) now loaded
+[32m[   72.449433] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x33
+[32m[   72.450102] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x33
+[32m[   72.450105] [33mQSEECOM[0m: __qseecom_unload_app: App (51) is unloaded
+[32m[   72.642136] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.647757] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.647771] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   72.674001] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x34
+[32m[   72.674013] [33mQSEECOM[0m: qseecom_load_app: App with id 52 (cardapp) now loaded
+[32m[   72.686592] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   72.692313] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x34
+[32m[   72.703994] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   72.705107] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x34
+[32m[   72.705114] [33mQSEECOM[0m: __qseecom_unload_app: App (52) is unloaded
+[32m[   72.709757] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   72.712481] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   72.714240] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   72.717297] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.728405] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   72.728419] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   72.757901] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x35
+[32m[   72.757929] [33mQSEECOM[0m: qseecom_load_app: App with id 53 (cardapp) now loaded
+[32m[   72.763161] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   72.763184] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   72.775896] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x35
+[32m[   72.776713] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x35
+[32m[   72.776716] [33mQSEECOM[0m: __qseecom_unload_app: App (53) is unloaded
+[32m[   73.133173] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.134811] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.134826] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   73.162701] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x36
+[32m[   73.162714] [33mQSEECOM[0m: qseecom_load_app: App with id 54 (cardapp) now loaded
+[32m[   73.164476] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   73.164491] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   73.170676] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x36
+[32m[   73.171537] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x36
+[32m[   73.171541] [33mQSEECOM[0m: __qseecom_unload_app: App (54) is unloaded
+[32m[   73.173214] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.174370] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.174374] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   73.196632] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x37
+[32m[   73.196648] [33mQSEECOM[0m: qseecom_load_app: App with id 55 (cardapp) now loaded
+[32m[   73.198282] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   73.198293] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   73.203249] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x37
+[32m[   73.203932] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x37
+[32m[   73.203935] [33mQSEECOM[0m: __qseecom_unload_app: App (55) is unloaded
+[32m[   73.221253] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.223286] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.223301] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   73.247401] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x38
+[32m[   73.247414] [33mQSEECOM[0m: qseecom_load_app: App with id 56 (cardapp) now loaded
+[32m[   73.254731] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x38
+[32m[   73.255551] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x38
+[32m[   73.255552] [33mQSEECOM[0m: __qseecom_unload_app: App (56) is unloaded
+[32m[   73.473655] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.478141] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.478148] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   73.508264] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x39
+[32m[   73.508278] [33mQSEECOM[0m: qseecom_load_app: App with id 57 (cardapp) now loaded
+[32m[   73.513173] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x39
+[32m[   73.513990] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x39
+[32m[   73.513994] [33mQSEECOM[0m: __qseecom_unload_app: App (57) is unloaded
+[32m[   73.518429] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.521315] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.521330] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   73.551195] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3a
+[32m[   73.551222] [33mQSEECOM[0m: qseecom_load_app: App with id 58 (cardapp) now loaded
+[32m[   73.559980] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   73.560024] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   73.572388] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3a
+[32m[   73.573200] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3a
+[32m[   73.573203] [33mQSEECOM[0m: __qseecom_unload_app: App (58) is unloaded
+[32m[   73.812140] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   73.822450] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   73.825250] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   73.827985] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   73.830337] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   73.855544] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.860673] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.860680] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   73.886299] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3b
+[32m[   73.886314] [33mQSEECOM[0m: qseecom_load_app: App with id 59 (cardapp) now loaded
+[32m[   73.894938] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   73.894954] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   73.908199] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3b
+[32m[   73.909274] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3b
+[32m[   73.909279] [33mQSEECOM[0m: __qseecom_unload_app: App (59) is unloaded
+[32m[   73.918162] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.920021] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.920029] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   73.951593] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3c
+[32m[   73.951608] [33mQSEECOM[0m: qseecom_load_app: App with id 60 (cardapp) now loaded
+[32m[   73.955572] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   73.955616] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   73.972135] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3c
+[32m[   73.973641] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3c
+[32m[   73.973655] [33mQSEECOM[0m: __qseecom_unload_app: App (60) is unloaded
+[32m[   73.979911] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.981201] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   73.981206] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   74.004557] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3d
+[32m[   74.004572] [33mQSEECOM[0m: qseecom_load_app: App with id 61 (cardapp) now loaded
+[32m[   74.011099] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3d
+[32m[   74.012630] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3d
+[32m[   74.012637] [33mQSEECOM[0m: __qseecom_unload_app: App (61) is unloaded
+[32m[   74.186304] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.194193] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   74.197132] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.197445] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   74.197453] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   74.226644] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3e
+[32m[   74.226676] [33mQSEECOM[0m: qseecom_load_app: App with id 62 (cardapp) now loaded
+[32m[   74.228803] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.233833] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3e
+[32m[   74.245751] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.247999] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3e
+[32m[   74.248015] [33mQSEECOM[0m: __qseecom_unload_app: App (62) is unloaded
+[32m[   74.251485] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.253602] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.254481] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.254666] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   74.259273] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   74.259286] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   74.288233] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3f
+[32m[   74.288262] [33mQSEECOM[0m: qseecom_load_app: App with id 63 (cardapp) now loaded
+[32m[   74.291750] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   74.291766] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   74.298238] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3f
+[32m[   74.299252] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x3f
+[32m[   74.299255] [33mQSEECOM[0m: __qseecom_unload_app: App (63) is unloaded
+[32m[   74.392691] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.402207] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.402409] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   74.414154] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.414396] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   74.414403] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   74.441936] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x40
+[32m[   74.441973] [33mQSEECOM[0m: qseecom_load_app: App with id 64 (cardapp) now loaded
+[32m[   74.451497] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.452398] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.455152] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.457615] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x40
+[32m[   74.458296] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.460016] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x40
+[32m[   74.460030] [33mQSEECOM[0m: __qseecom_unload_app: App (64) is unloaded
+[32m[   74.469824] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.474224] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.475672] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.477858] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.489328] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   74.490897] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   74.490902] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   74.515318] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x41
+[32m[   74.515329] [33mQSEECOM[0m: qseecom_load_app: App with id 65 (cardapp) now loaded
+[32m[   74.516759] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   74.516781] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   74.521829] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x41
+[32m[   74.522720] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x41
+[32m[   74.522725] [33mQSEECOM[0m: __qseecom_unload_app: App (65) is unloaded
+[32m[   74.615053] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.615320] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   74.618598] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.618934] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   74.618942] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   74.651519] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x42
+[32m[   74.651533] [33mQSEECOM[0m: qseecom_load_app: App with id 66 (cardapp) now loaded
+[32m[   74.653304] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.666844] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.670237] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.671603] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   74.671639] [33m[1580] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   74.672330] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   74.680079] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x42
+[32m[   74.680833] [33m[1580] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x42
+[32m[   74.680837] [33mQSEECOM[0m: __qseecom_unload_app: App (66) is unloaded
+[32m[   74.687757] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   74.690291] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   74.690298] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   74.720149] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x43
+[32m[   74.720163] [33mQSEECOM[0m: qseecom_load_app: App with id 67 (cardapp) now loaded
+[32m[   74.721863] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   74.721878] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   74.729099] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x43
+[32m[   74.736675] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x43
+[32m[   74.736683] [33mQSEECOM[0m: __qseecom_unload_app: App (67) is unloaded
+[32m[   74.747423] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   74.748526] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   74.748536] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   74.775060] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x44
+[32m[   74.775072] [33mQSEECOM[0m: qseecom_load_app: App with id 68 (cardapp) now loaded
+[32m[   74.780347] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x44
+[32m[   74.781210] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x44
+[32m[   74.781212] [33mQSEECOM[0m: __qseecom_unload_app: App (68) is unloaded
+[32m[   75.019409] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   75.023058] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   75.024515] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   75.025260] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   76.821456] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   76.823325] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   76.833129] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   76.839847] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.622257] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.624494] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.626386] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.627481] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.640098] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.641688] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.642504] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.643249] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.666465] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.668729] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.669821] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.671318] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.685762] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.687665] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.689073] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.690046] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.702196] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.703898] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.705155] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.706069] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.718680] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.720808] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.721844] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   78.722642] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   80.471169] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   80.475296] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0xffffffff, scm_resp->resp_type = 0x0, scm_resp->data = 0x0
+[32m[   80.475302] [33mQSEECOM[0m: qseecom_load_app: App (cardapp) does'nt exist, loading apps for first time
+[32m[   80.497204] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x45
+[32m[   80.497215] [33mQSEECOM[0m: qseecom_load_app: App with id 69 (cardapp) now loaded
+[32m[   80.498869] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x2000
+[32m[   80.498884] [33m[1937] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[   80.504660] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x45
+[32m[   80.505344] [33m[1937] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x45
+[32m[   80.505346] [33mQSEECOM[0m: __qseecom_unload_app: App (69) is unloaded
+[32m[   93.555988] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   93.557525] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   93.560847] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   93.562201] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   93.563505] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   93.564436] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   94.887722] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   94.895280] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[   94.896490] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  124.087893] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  124.090212] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  124.091860] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  124.103710] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  124.104875] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  124.107026] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  124.108491] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  124.121118] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  124.122311] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  124.124384] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  124.125669] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  124.127093] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  129.072825] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xb
+[32m[  129.072887] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[  129.079699] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[  129.079734] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[  129.082257] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[  129.082265] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[  129.093952] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[  129.093963] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[  129.097144] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[  129.097166] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[  129.116366] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  129.136840] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  135.288069] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xb
+[32m[  135.288104] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[  135.294156] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[  135.294178] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[  135.316536] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  135.317991] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xb
+[32m[  135.318006] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[  135.325010] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[  135.325095] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[  135.343824] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  135.356380] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  135.369556] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  247.978033] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xb
+[32m[  247.978092] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[  247.984227] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[  247.984256] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[  248.000567] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  248.028329] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  248.030728] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  248.033847] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  248.036835] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  249.266318] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  249.269006] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  249.269738] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  255.472109] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0xb
+[32m[  255.472153] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[  255.479766] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x1, scm_resp->resp_type = 0x0, scm_resp->data = 0x7000
+[32m[  255.479831] [33m[887] QSEECOM[0m: __qseecom_reentrancy_process_incomplete_cmd: waking up rcv_req_wq and waiting for send_resp_wq
+[32m[  255.499812] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  255.520228] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  276.717868] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  276.724778] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  276.726992] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  277.097061] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  277.103710] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  277.107770] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  279.334467] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  279.341812] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  279.344385] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  306.801670] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  306.807478] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  306.809085] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  307.143873] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  307.146934] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  307.147809] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  307.581598] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  307.584896] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+[32m[  307.586898] [33m[887] QSEECOM[0m: qseecom_scm_call2: scm_resp->result = 0x0, scm_resp->resp_type = 0xee01, scm_resp->data = 0x1
+2026-11-22T15:33:44.099+08:00 stream_exit=1

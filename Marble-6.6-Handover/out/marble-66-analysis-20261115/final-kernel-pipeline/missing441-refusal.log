@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/final-kernel-pipeline/assemble.py", line 106, in <module>
+    p=argparse.ArgumentParser();p.add_argument('--buildroot',type=Path,default=Path('<WSL_HOME>/marble66-root-build-20261116'));p.add_argument('--stage',type=Path,default=Path('<WSL_HOME>/marble66-root-build-20261116/staged-441'));p.add_argument('--base',choices=['candidate-v7-combined-hal','candidate-v7-combined-dt-diagnostic'],default='candidate-v7-combined-hal');p.add_argument('--confirm-experimental-dtbo',action='store_true');p.add_argument('--output',required=True,type=Path);main(p.parse_args())
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ~~~~^^^^^^^^^^^^^^^^
+  File "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/final-kernel-pipeline/assemble.py", line 43, in main
+    inputs=check(root,stage);baseline=json.loads((O/'baseline-layout.json').read_text());release=inputs['kernel_release']
+  File "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/final-kernel-pipeline/gate_inputs.py", line 13, in check
+    for p in required:assert p.is_file(),f'Missing input: {p}'
+                             ~~~~~~~~~^^
+AssertionError: Missing input: <WORKSPACE_ROOT>/out/marble-66-analysis-20261115/final-kernel-pipeline/missing-module-stage-negative-control/signed-module-gate.json

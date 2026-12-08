@@ -1,0 +1,102 @@
+/tmp/marble-listener-test-7wpxlp2_/test.c: In function '__qseecom_process_reentrancy_blocked_on_listener':
+/tmp/marble-listener-test-7wpxlp2_/test.c:84:16: warning: missing initializer for field 'app_id' of 'struct qseecom_registered_app_list' [-Wmissing-field-initializers]
+   84 |         struct qseecom_registered_app_list dummy_app_entry = { {NULL} };
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/tmp/marble-listener-test-7wpxlp2_/test.c:22:14: note: 'app_id' declared here
+   22 |     unsigned app_id, blocked_on_listener_id;
+      |              ^~~~~~
+Listener progress, retry bound, error propagation and legacy fallback passed
+make: Entering directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/src'
+make[1]: Entering directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/out'
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qseecom/qseecom.o
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qseecom/qseecom_32bit_impl.o
+In file included from ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qseecom/qseecom_32bit_impl.c:9:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/include/uapi/linux/qseecom_api.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qseecom/qseecom_32bit_impl.c:9:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/include/uapi/linux/qseecom_api.h:14:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qseecom/qseecom.c:48:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/include/uapi/linux/qseecom_api.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qseecom/qseecom.c:48:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/include/uapi/linux/qseecom_api.h:14:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+2 warnings generated.
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/smcinvoke/compat/smcinvoke_kernel.o
+In file included from ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/smcinvoke/compat/smcinvoke_kernel.c:22:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/include/uapi/linux/qseecom_api.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/smcinvoke/compat/smcinvoke_kernel.c:22:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/include/uapi/linux/qseecom_api.h:14:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+2 warnings generated.
+In file included from ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/smcinvoke/compat/smcinvoke_kernel.c:22:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/include/uapi/linux/qseecom_api.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/smcinvoke/compat/smcinvoke_kernel.c:22:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/include/uapi/linux/qseecom_api.h:14:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+2 warnings generated.
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/smcinvoke/compat/smcinvoke.o
+2 warnings generated.
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/tz_log/tz_log.o
+In file included from ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/smcinvoke/compat/smcinvoke.c:48:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/linux/misc/qseecomi.h:11:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/linux/misc/../../include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+In file included from ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/tz_log/tz_log.c:35:
+In file included from <WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/linux/misc/qseecomi.h:11:
+<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/modules/qcom/opensource/qsee-listener.g1PSG5Uv/linux/misc/../../include/uapi/linux/qseecom.h:10:9: warning: Warning: This header file will be deprecated in future [-W#pragma-messages]
+   10 | #pragma message("Warning: This header file will be deprecated in future")
+      |         ^
+1 warning generated.
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/crypto-qti/qce50.o
+1 warning generated.
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/crypto-qti/qcedev.o
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/crypto-qti/qcedev_smmu.o
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/crypto-qti/compat_qcedev.o
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/hdcp/hdcp_main.o
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/hdcp/hdcp_smcinvoke.o
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/hdcp/hdcp_qseecom.o
+  LD [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qseecom_dlkm.o
+  LD [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/smcinvoke_dlkm.o
+  LD [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/tz_log_dlkm.o
+  LD [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qce50_dlkm.o
+  LD [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qcedev-mod_dlkm.o
+  LD [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/hdcp_qseecom_dlkm.o
+  MODPOST ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/Module.symvers
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qseecom_dlkm.mod.o
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/smcinvoke_dlkm.mod.o
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/tz_log_dlkm.mod.o
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qce50_dlkm.mod.o
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qcedev-mod_dlkm.mod.o
+  CC [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/hdcp_qseecom_dlkm.mod.o
+  LD [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qseecom_dlkm.ko
+  LD [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/smcinvoke_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qseecom_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/smcinvoke_dlkm.ko
+  LD [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/tz_log_dlkm.ko
+  LD [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qce50_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/tz_log_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qce50_dlkm.ko
+  LD [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qcedev-mod_dlkm.ko
+  LD [M]  ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/hdcp_qseecom_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/qcedev-mod_dlkm.ko
+  BTF [M] ../modules/qcom/opensource/qsee-listener.g1PSG5Uv/hdcp_qseecom_dlkm.ko
+make[1]: Leaving directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/out'
+make: Leaving directory '<WSL_HOME>/marble-release-clean/kernel/rootless-cold01/src'
+c824576fa9e163b9d95df6f84052e24f3999455161946a60a0dc6c3ff446a302  <WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-widevine/tee-listener-fix/qseecom_dlkm.ko

@@ -1,0 +1,171 @@
+{
+  "status": "offline_elf_subset_verified_not_integrated_runtime_unverified",
+  "created_utc": "2026-11-15T15:46:22.614544+00:00",
+  "image_or_device_writes": false,
+  "frozen_candidate_v7_modified": false,
+  "formal_release_ready": false,
+  "formal_release_blockers": [
+    "required SukiSU Ultra/SuSFS/KPM kernel and matching modules not supplied by this package",
+    "32-bit/MDSP compatibility absent",
+    "DSP, nonempty FD/Binder and camera runtime verification absent",
+    "node mapping and exact new-library label changes not integrated or image-verified"
+  ],
+  "artifact_scope": "three replaced vendor ARM64 RPC libraries plus three private/new ARM64 dependencies; no partition image",
+  "artifacts": {
+    "/vendor/lib64/libadsprpc.so": {
+      "size": 497592,
+      "sha256": "8d1b6d94809e54f0592bab85350d0b9bd437a3560cb5df9173e4354791a99ddd"
+    },
+    "/vendor/lib64/libcdsprpc.so": {
+      "size": 497592,
+      "sha256": "b76a26cd356204bf76b27d6e8deeed9803c1d4498828e0922950282085e8717d"
+    },
+    "/vendor/lib64/libsdsprpc.so": {
+      "size": 497600,
+      "sha256": "fcd0aa04f243faaa7231e78fa2176d220ad1896f5a60d3e526b30e9084a0efe5"
+    },
+    "/vendor/lib64/libmrpc_heap.so": {
+      "size": 3360,
+      "sha256": "6fbecb6ffdf7c2ab247fa6bfee47ab99db18eadec0e9cdb56eb514a8facf79a5"
+    },
+    "/vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so": {
+      "size": 85728,
+      "sha256": "b9c0fd3e797881de57dc76735834d2eda73f6ab4cc45e9bbeee6cbb8e34b605b"
+    },
+    "/vendor/lib64/android.hardware.common-V2-ndk.so": {
+      "size": 15096,
+      "sha256": "68171fb9c45d85e915b528c8954613ded3034ad7bf86530c2a478e2991e9057d"
+    }
+  },
+  "verification": {
+    "observed_command": "bash verify-prepared-rpc.sh",
+    "observed_exit_code": 0,
+    "actual_stock_android_linker_and_device_vendor_namespace": "PASS",
+    "all_three_together_and_each_independent_process_RTLD_NOW": "PASS",
+    "old_exports_including_versions_binding_type_visibility": "PASS",
+    "missing_bridge_and_common_negative_controls_expected_exit": 71,
+    "private_bridge_failure_errno_truncation_EINTR_contract": "PASS",
+    "NativeHandle_empty_fd_plus_three_integer_Parcel_roundtrip": "PASS",
+    "NativeHandle_nonempty_fd_Parcel": "NOT_VERIFIED_offline_Binder_driver_absent",
+    "actual_DSP_rpc_firmware_sessions_or_camera": "NOT_TESTED",
+    "actual_exported_sphal_namespace_system_entry_AT_SECURE_1": "PASS_actual_android_dlopen_ext_RTLD_NOW_all_3_and_two_missing_dependency_negative_controls",
+    "application_classloader_namespace_entrypoints": "NOT_TESTED_no_APK_or_ART_runtime",
+    "bridge_GNU_RELRO_BIND_NOW_nonexec_stack": "static_ELF_PASS",
+    "image_avb_chain_or_super": "NOT_APPLICABLE_no_image_created"
+  },
+  "direct_vendor_DT_NEEDED_consumer_count": {
+    "32": 32,
+    "64": 103
+  },
+  "consumer_inventory_scope": "Actual frozen v7 vendor ELF DT_NEEDED only; excludes runtime dlopen names, APK archives and other partitions.",
+  "kernel_uapi_evidence": {
+    "fixed_module_commit": "65014260f19ab34922f2a3a2069a90fc0191bf95",
+    "active_driver": "external frpc_adsprpc",
+    "legacy_getinfo_request": "0xc0045208",
+    "new_driver_and_donor_getinfo_request": "0xc01c520d",
+    "all_ioctl_operations_runtime_compatible": "NOT_PROVEN"
+  },
+  "node_open_flags": {
+    "value": "0x800",
+    "meaning": "O_RDONLY|O_NONBLOCK",
+    "not_chr_file_O_RDWR": true
+  },
+  "node_and_label_policy_review": "../fastrpc-permission-audit/review.json",
+  "required_new_library_label_review": {
+    "/vendor/lib64/libmrpc_heap.so": "same_process_hal_file exact path, pending integration validation",
+    "/vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so": "same_process_hal_file exact path, pending integration validation",
+    "/vendor/lib64/android.hardware.common-V2-ndk.so": "same_process_hal_file exact path, pending integration validation"
+  },
+  "evidence": {
+    "android-loader-test.log": {
+      "size": 358,
+      "sha256": "30ff0d1b05bf68d9bd115bbf67b08882a11a831e314ee80a585c217e84642ca2"
+    },
+    "bridge-host-test.log": {
+      "size": 104,
+      "sha256": "b9db50c99fd548dddf4886aa7320ac2eee2c761b1bd1ca014ef581d10cc7cb6c"
+    },
+    "android-sphal-secure.log": {
+      "size": 188,
+      "sha256": "2aaf4e2ae808fac1729cd378f54b00e6849ee1124353def9d84be4d50cb91ca9"
+    },
+    "android-single-libadsprpc.so.log": {
+      "size": 302,
+      "sha256": "fcd05848167801acdf93e2969ff78c07f56eb0f8174a6025d087025668b5418a"
+    },
+    "android-single-libcdsprpc.so.log": {
+      "size": 302,
+      "sha256": "ba41794f75ba67e016e321e485355fda02e16522a6ed054b1372ee10a5ef5ae8"
+    },
+    "android-single-libsdsprpc.so.log": {
+      "size": 302,
+      "sha256": "059f5b1460ced15781d66c73d234c24d812d1569c38fc7453df3a4b003b9a826"
+    },
+    "android-sphal-missing-libmrpc_heap.so.log": {
+      "size": 136,
+      "sha256": "d01e69c746262c0bb43af1f41816195c9351d92771e899dd21fc6f9a86014e4b"
+    },
+    "android-sphal-missing-android.hardware.common-V2-ndk.so.log": {
+      "size": 174,
+      "sha256": "a7b12738e7ab48c52f6f44bebb5cd3f07f740fdb661d3dd19188be52ecaea984"
+    },
+    "negative-libmrpc_heap.so.log": {
+      "size": 128,
+      "sha256": "1a3c943e4eb719a545dbbb4af330966514719a6afdc101565bb3b3a08f208444"
+    },
+    "negative-android.hardware.common-V2-ndk.so.log": {
+      "size": 166,
+      "sha256": "3398fbc73470270d1e26e573647ff7f7de733af6d6cb0b7d8104b22a2c851f92"
+    },
+    "android-loader-inputs.json": {
+      "size": 6211,
+      "sha256": "375f90204592192ea06a9d5ab51e23c2dca3e9f5defe29227db0ab2027866e87"
+    },
+    "rpc-dynstr-only-delta.json": {
+      "size": 1647,
+      "sha256": "715ff2fb8d0c5cb7280c01754ff030011d064b48436ea6d45f6ee94c48eda598"
+    },
+    "exports-final.json": {
+      "size": 34533,
+      "sha256": "d850ac82fb75343daae9790d149ce7be28c02b9982f716be12f4bdf3a8e61eef"
+    },
+    "stock-vendor-rpc-consumers.json": {
+      "size": 19099,
+      "sha256": "feeff5289ab962539c1975556b97a3cfe290d4d02cd35dd3e1e1928aacb51d13"
+    },
+    "android-parcel-fd-test-environment-limit.log": {
+      "size": 543,
+      "sha256": "20331adc8f65163bfdd6f95d534faa6547e19817900440313f4b64be0ce22943"
+    },
+    "rpc_heap_bridge.c": {
+      "size": 961,
+      "sha256": "3c9febf27ac86b9a1d08e3db53725c583ca680932a2e6332e61dae37e56ee50f"
+    },
+    "rpc_link_probe.c": {
+      "size": 3240,
+      "sha256": "f3e85b0c7ca19403c4de0467409ce3ac20428e5c885dc6ae62e000188137a156"
+    },
+    "rpc_sphal_probe.c": {
+      "size": 1560,
+      "sha256": "ac96e5bc1ce6395f5a519dcb4ec16761973dc2e2cf3d77804645e24d592f7fb5"
+    },
+    "run-sphal.sh": {
+      "size": 2118,
+      "sha256": "709f8d7335bf94d44201169644d6a3ab01ba05435b0c8c3f06cdfb0d4e2656c6"
+    },
+    "bridge-elf.txt": {
+      "size": 4414,
+      "sha256": "890d103bc0fbaab033247ce86c3e7a174cc19324e65023e1b99f779915900aeb"
+    }
+  },
+  "intermediate_models_not_release_gates": [
+    "recursive-closure.json",
+    "namespace-closure.json"
+  ],
+  "reproduce": [
+    "closure.sh (source extraction only if cache absent)",
+    "verify-prepared-rpc.sh",
+    "record-elf-evidence.sh",
+    "finalize-prepared.py"
+  ]
+}

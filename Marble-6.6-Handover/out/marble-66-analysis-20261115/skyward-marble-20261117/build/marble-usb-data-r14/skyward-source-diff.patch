@@ -1,0 +1,1600 @@
+diff --git a/crates/skyward-binder/src/parcel.rs b/crates/skyward-binder/src/parcel.rs
+index 0e6e510..4b6e6f8 100644
+--- a/crates/skyward-binder/src/parcel.rs
++++ b/crates/skyward-binder/src/parcel.rs
+@@ -5,6 +5,17 @@ use anyhow::{bail, Context, Result};
+ /// the recovery's own programs are built from is the recovery copy.
+ const HEADER: i32 = i32::from_be_bytes(*b"RECO");
+ 
++fn call_header() -> i32 {
++    #[cfg(target_os = "android")]
++    {
++        static PLATFORM: std::sync::OnceLock<bool> = std::sync::OnceLock::new();
++        if *PLATFORM.get_or_init(|| std::path::Path::new("/skyward-platform-binder").exists()) {
++            return i32::from_be_bytes(*b"SYST");
++        }
++    }
++    HEADER
++}
++
+ /// Strict mode gathers violations rather than acting on them; a caller with
+ /// no policy of its own still sets that bit.
+ const STRICT_MODE_PENALTY_GATHER: i32 = i32::MIN;
+@@ -76,7 +87,7 @@ impl Parcel {
+         let mut p = Parcel::default();
+         p.i32(STRICT_MODE_PENALTY_GATHER);
+         p.i32(UNSET_WORK_SOURCE);
+-        p.i32(HEADER);
++        p.i32(call_header());
+         p.string(interface);
+         p
+     }
+diff --git a/crates/skyward-block/src/loopdev.rs b/crates/skyward-block/src/loopdev.rs
+index ab782de..a91a542 100644
+--- a/crates/skyward-block/src/loopdev.rs
++++ b/crates/skyward-block/src/loopdev.rs
+@@ -15,6 +15,7 @@ mod android {
+ 
+     const GET_FREE: u32 = 0x4C82;
+     const CONFIGURE: u32 = 0x4C0A;
++    const CLEAR_FD: u32 = 0x4C01;
+ 
+     /// The device only ever reads. It stays pointed at the file until the
+     /// recovery ends, which is as long as anything mounted from it lasts.
+@@ -74,6 +75,17 @@ mod android {
+         Ok(path)
+     }
+ 
++    /// Release a loop device after a failed mount.
++    pub fn detach(path: &Path) -> Result<()> {
++        let device = File::options().read(true).write(true).open(path)
++            .with_context(|| format!("open {}", path.display()))?;
++        if unsafe { libc::ioctl(device.as_raw_fd(), CLEAR_FD as libc::Ioctl, 0) } < 0 {
++            return Err(std::io::Error::last_os_error())
++                .with_context(|| format!("release {}", path.display()));
++        }
++        Ok(())
++    }
++
+     /// Where the kernel put the loop device it just handed out: Android
+     /// keeps its block devices in their own directory.
+     fn free_device(number: u32) -> Result<PathBuf> {
+diff --git a/crates/skyward-block/src/mount.rs b/crates/skyward-block/src/mount.rs
+index 0f7f6ac..d006f19 100644
+--- a/crates/skyward-block/src/mount.rs
++++ b/crates/skyward-block/src/mount.rs
+@@ -71,6 +71,11 @@ pub fn space(path: &Path) -> io::Result<Space> {
+     Ok(Space { total: blocks * size, free: free * size, available: available * size })
+ }
+ 
++/// Whether the filesystem visible at `path` is mounted read-only.
++pub fn is_read_only(path: &Path) -> io::Result<bool> {
++    Ok(statvfs(path)?.f_flag & libc::ST_RDONLY != 0)
++}
++
+ /// What the kernel says of the filesystem that holds `path`.
+ fn statvfs(path: &Path) -> io::Result<libc::statvfs> {
+     let c = CString::new(path.as_os_str().as_bytes()).map_err(|e| io::Error::new(io::ErrorKind::InvalidInput, e))?;
+@@ -98,7 +103,7 @@ mod sys {
+ 
+     /// Where mounts wait while the mount point above them is covered or
+     /// uncovered. It is on rootfs, which is private during the moves.
+-    const PARK: &str = "/skyward/park";
++    const PARK: &str = "/metadata/ota/skyward/park";
+ 
+     fn cstr(p: &Path) -> Result<CString> {
+         CString::new(p.as_os_str().as_bytes()).with_context(|| format!("{} holds a NUL", p.display()))
+@@ -264,7 +269,13 @@ mod sys {
+             return Ok(parked);
+         }
+         let rootfs = all.iter().rev().find(|m| m.mount_point == Path::new("/")).map(|m| m.mnt_id);
+-        let parents: HashSet<i32> = top.iter().map(|m| m.pid).chain(rootfs).collect();
++        // The return move has the staging mount as its source parent.
++        // Linux refuses that move too if the staging parent is shared.
++        let staging = all.iter()
++            .filter(|m| Path::new(PARK).starts_with(&m.mount_point))
++            .max_by_key(|m| m.mount_point.components().count())
++            .map(|m| m.mnt_id);
++        let parents: HashSet<i32> = top.iter().map(|m| m.pid).chain(rootfs).chain(staging).collect();
+         for m in all.iter().filter(|m| parents.contains(&m.mnt_id)) {
+             if m.opt_fields.iter().any(|f| matches!(f, MountOptFields::Shared(_))) {
+                 remount(&m.mount_point, libc::MS_PRIVATE, "private")?;
+diff --git a/crates/skyward-bootimg/src/ramdisk.rs b/crates/skyward-bootimg/src/ramdisk.rs
+index a266fa3..abee267 100644
+--- a/crates/skyward-bootimg/src/ramdisk.rs
++++ b/crates/skyward-bootimg/src/ramdisk.rs
+@@ -146,6 +146,15 @@ impl Ramdisk {
+         }
+     }
+ 
++    /// Ensure a root-owned directory exists in the ramdisk.
++    pub fn mkdir(&mut self, name: &str) -> Result<()> {
++        match self.find(name) {
++            Some(entry) if entry.is_dir() => Ok(()),
++            Some(_) => bail!("{name} is in the ramdisk and is not a directory"),
++            None => self.insert(name, S_IFDIR | 0o755, Vec::new()),
++        }
++    }
++
+     /// Add a root-owned regular file, creating missing parent directories.
+     pub fn add(&mut self, name: &str, mode: u32, data: Vec<u8>) -> Result<()> {
+         self.insert(name, S_IFREG | mode, data)
+diff --git a/crates/skyward-crypto/src/data.rs b/crates/skyward-crypto/src/data.rs
+index 53903a5..d87ccaa 100644
+--- a/crates/skyward-crypto/src/data.rs
++++ b/crates/skyward-crypto/src/data.rs
+@@ -61,25 +61,40 @@ pub struct Opened {
+     pub checked: Option<Checked>,
+ }
+ 
++fn read_only() -> bool {
++    Path::new("/skyward-data-readonly").exists()
++}
++
+ /// Open the phone's data partition: unwrap the key it is encrypted with,
+ /// give that to the storage hardware, check the filesystem where the
+-/// phone's table asks for it, and mount it writable, as the phone mounts
+-/// it. The names and contents of each user's own files stay encrypted
++/// phone's table asks for it in writable mode, then mount it. A read-only
++/// mount skips the check and disables journal replay. The names and contents of each user's own files stay encrypted
+ /// until that user's key is let in as well. A partition that does not
+ /// mount leaves no device behind.
+-fn open(service: &KeyMint) -> Result<Opened> {
+-    let (entries, mapped) = map(service)?;
++fn open(service: &KeyMint, read_only: bool) -> Result<Opened> {
++    let (entries, mapped) = map(service, read_only)?;
+     let mounted = (|| -> Result<(Option<Checked>, String)> {
+         // A phone that names the partition once per filesystem it might
+         // hold mounts it with the entry of the one it holds.
+         let holds = skyward_block::probe::filesystem(&mapped)?;
+         let entry = entries.iter().find(|e| holds.as_ref() == Some(&e.filesystem)).unwrap_or(&entries[0]);
+-        let checked = match entry.extras.iter().any(|e| e == "check") {
++        let checked = match !read_only && entry.extras.iter().any(|e| e == "check") {
+             true => Some(skyward_block::fsck::check(&mapped, &entry.filesystem)?),
+             false => None,
+         };
+         std::fs::create_dir_all(MOUNT).with_context(|| format!("make {MOUNT}"))?;
+-        mount::mount(&mapped, Path::new(MOUNT), &entry.filesystem, &entry.options)?;
++        let mut options = entry.options.clone();
++        if read_only {
++            options.retain(|option| option != "rw" && option != "ro");
++            options.push("ro".into());
++            let no_replay = match entry.filesystem.as_str() {
++                "ext4" => "noload",
++                "f2fs" => "norecovery",
++                filesystem => anyhow::bail!("no read-only decryption mode for {filesystem}"),
++            };
++            options.push(no_replay.into());
++        }
++        mount::mount(&mapped, Path::new(MOUNT), &entry.filesystem, &options)?;
+         Ok((checked, entry.filesystem.clone()))
+     })();
+     match mounted {
+@@ -94,14 +109,14 @@ fn open(service: &KeyMint) -> Result<Opened> {
+ /// Map the data partition decrypted, under the key the phone keeps for it,
+ /// and give its table's entries, the first the one the key is found by,
+ /// and the device the filesystem is read and written through.
+-fn map(service: &KeyMint) -> Result<(Vec<Entry>, PathBuf)> {
++fn map(service: &KeyMint, read_only: bool) -> Result<(Vec<Entry>, PathBuf)> {
+     let entries = skyward_block::fstab::read(MOUNT)?;
+     let entry = entries.first().with_context(|| format!("the phone's own table says nothing about {MOUNT}"))?;
+     let encryption = Encryption::of(entry)?;
+     let device = skyward_block::fstab::device(entry)?;
+     let key = storage_key(service, entry, &encryption)?;
+     let sectors = skyward_block::size_bytes(&device)? / 512;
+-    let mapped = dm::create(MAPPED, &[target(&device, sectors, &key, &encryption)], false)?;
++    let mapped = dm::create(MAPPED, &[target(&device, sectors, &key, &encryption)], read_only)?;
+     Ok((entries, mapped))
+ }
+ 
+@@ -110,7 +125,8 @@ fn map(service: &KeyMint) -> Result<(Vec<Entry>, PathBuf)> {
+ /// [`unmap`] takes it away again. The partition is to be closed.
+ pub fn map_unmounted(service: &KeyMint) -> Result<PathBuf> {
+     anyhow::ensure!(dm::status(MAPPED)?.is_none(), "the data partition is open");
+-    map(service).map(|(_, mapped)| mapped)
++    anyhow::ensure!(!read_only(), "this Recovery allows read-only Data access");
++    map(service, false).map(|(_, mapped)| mapped)
+ }
+ 
+ /// Take away the mapping [`map_unmounted`] made.
+@@ -168,9 +184,16 @@ pub struct Opening {
+ /// sign in, and open the own files of every user who set no screen lock
+ /// and, behind the owner's, of those whose credential the phone made up.
+ pub fn open_without_credential(service: &KeyMint) -> Result<Opening> {
++    let read_only = read_only();
+     let mounted = match mount::is_mount_point(Path::new(MOUNT))? {
+-        true => None,
+-        false => Some(open(service)?),
++        true => {
++            if read_only {
++                let readonly = mount::is_read_only(Path::new(MOUNT)).context("inspect the existing Data mount")?;
++                anyhow::ensure!(readonly, "Data is already mounted writable");
++            }
++            None
++        }
++        false => Some(open(service, read_only)?),
+     };
+     open_shared(service)?;
+     let mut closed = Vec::new();
+diff --git a/crates/skyward-pack/src/main.rs b/crates/skyward-pack/src/main.rs
+index a4b9a90..c4ce971 100644
+--- a/crates/skyward-pack/src/main.rs
++++ b/crates/skyward-pack/src/main.rs
+@@ -68,6 +68,11 @@ enum Cmd {
+         /// The monospaced typeface's licence, which goes with it.
+         #[arg(long)]
+         mono_license: PathBuf,
++        /// Keep the recovery's own log on the metadata partition as well, so
++        /// that what it said before it stopped responding can be read out
++        /// from the booted system. Diagnostic builds only.
++        #[arg(long)]
++        diag: bool,
+         #[arg(long)]
+         out: PathBuf,
+     },
+@@ -125,7 +130,7 @@ fn main() -> Result<()> {
+             img.kernel = BootImage::read(&kernel)?.kernel;
+             write(&out, &img, &img.to_bytes()?)
+         }
+-        Cmd::Recovery { stock, binary, system_init, config, font, mono, mono_license, out } => {
++        Cmd::Recovery { stock, binary, system_init, config, font, mono, mono_license, diag, out } => {
+             let size = partition_size(&stock)?;
+             let mut img = BootImage::read(&stock)?;
+             let mut rd = Ramdisk::decode(&img.ramdisk)?;
+@@ -135,7 +140,12 @@ fn main() -> Result<()> {
+                 anyhow::bail!("{} holds {}, which is not a stock recovery", stock.display(), e.name);
+             }
+             let read = |p: &PathBuf| std::fs::read(p).with_context(|| format!("read {}", p.display()));
+-            skyward_config::DeviceConfig::load(&config)?;
++            let device = skyward_config::DeviceConfig::load(&config)?;
++            if device.device.codename == "marble" {
++                add_marble_runtime(&mut rd)?;
++                rd.add("skyward-data-readonly", 0o644, Vec::new())?;
++                rd.add("skyward-platform-binder", 0o644, Vec::new())?;
++            }
+             rd.replace(paths::RECOVERY, read(&binary)?)?;
+             // Install scripts look for the commands a stock recovery lacks
+             // among its programs, and its unzip there too, a link to ziptool
+@@ -155,6 +165,12 @@ fn main() -> Result<()> {
+                 rd.add(paths::TASK_PROFILES, 0o644, TASK_PROFILES.to_vec())?;
+             }
+             rd.add(paths::MTP_RC, 0o644, MTP_RC.to_vec())?;
++            // A diagnostic build says so with a file in the ramdisk, which
++            // the recovery service looks for before it keeps a second copy
++            // of its log on the metadata partition.
++            if diag {
++                rd.add("skyward-diag", 0o644, b"diagnostic build\n".to_vec())?;
++            }
+             // On an unlocked device adbd keeps root when ro.secure is 0 and
+             // lets any computer in without authorization when ro.adb.secure is
+             // 0; init lets a later line of a property file override an earlier
+@@ -174,7 +190,7 @@ fn main() -> Result<()> {
+         }
+         Cmd::Stock { config, out } => {
+             let stock = skyward_config::DeviceConfig::load(&config)?.stock.with_context(|| format!("{} names no stock build", config.display()))?;
+-            println!("version={}\npackage={}\nrecovery={}", stock.version, stock.package, stock.recovery);
++            println!("version={}\npackage={}\nrecovery={}", stock.version, stock.package.as_deref().unwrap_or("(not named)"), stock.recovery);
+             match out {
+                 Some(out) => take_stock_recovery(&stock, &out),
+                 None => Ok(()),
+@@ -183,7 +199,7 @@ fn main() -> Result<()> {
+         Cmd::Described { config, partitions, out } => {
+             let stock = skyward_config::DeviceConfig::load(&config)?.stock.with_context(|| format!("{} names no stock build", config.display()))?;
+             let partitions = if partitions.is_empty() { skyward_programs::phone::PARTITIONS.map(str::to_string).to_vec() } else { partitions };
+-            described::take(&stock.package, &partitions, &out)
++            described::take(stock.package.as_deref().with_context(|| "the configuration names no package for its stock build, so nothing can be taken out of it")?, &partitions, &out)
+         }
+     }
+ }
+@@ -194,12 +210,48 @@ const RECOVERY: &str = "recovery";
+ /// Take the recovery partition out of the stock build's full update package
+ /// on its server, reading only what that partition takes of it, and write it
+ /// to `out` once its SHA-256 is the one the configuration names.
++fn add_marble_runtime(rd: &mut Ramdisk) -> Result<()> {
++    const INIT: &str = "system/etc/init/hw/init.rc";
++    rd.mkdir("apex/com.android.runtime")?;
++    rd.link("system/bin/bootstrap/linker64", "/apex/com.android.runtime/bin/linker64")?;
++    let entry = rd.find(INIT).context("stock Recovery has no init.rc")?;
++    let init = std::str::from_utf8(&entry.data).context("read stock Recovery init.rc")?;
++    anyhow::ensure!(
++        !init.lines().any(|line| {
++            let mut fields = line.split_whitespace();
++            fields.next() == Some("service") && matches!(fields.next(), Some("servicemanager" | "hwservicemanager"))
++        }),
++        "stock Recovery already defines a Binder service directory"
++    );
++    let usb_default = "    setprop sys.usb.configfs 0\n";
++    anyhow::ensure!(init.matches(usb_default).count() == 1, "unexpected stock USB setup");
++    let mut init = init.replacen(usb_default, "    setprop sys.usb.configfs 1\n    setprop sys.usb.controller a600000.dwc3\n", 1);
++    init.push_str(include_str!("marble-runtime.rc"));
++    rd.replace(INIT, init.into_bytes())?;
++
++    // Init domain transitions can ignore LD_LIBRARY_PATH. Describe the
++    // installed service binaries' directories to bionic explicitly.
++    const LINKER_CONFIG: &str = "system/etc/ld.config.txt";
++    let entry = rd.find(LINKER_CONFIG).context("stock Recovery has no linker configuration")?;
++    let defaults = std::str::from_utf8(&entry.data).context("read stock Recovery linker configuration")?;
++    let (directories, recovery) = defaults.split_once("[recovery]").context("stock linker configuration has no Recovery section")?;
++    let mut config = String::from("dir.skyward_services = /mnt/system/system/bin\ndir.skyward_services = /mnt/system_ext/bin\ndir.skyward_vendor = /vendor/bin/hw/\n");
++    config.push_str(directories);
++    config.push_str("[recovery]");
++    config.push_str(recovery);
++    config.push_str(include_str!("marble-linker.conf"));
++    config.push_str(include_str!("marble-vendor-linker.conf"));
++    rd.replace(LINKER_CONFIG, config.into_bytes())?;
++    rd.add("system/etc/skyward-launch-service.sh", 0o644, include_bytes!("marble-launch-service.sh").to_vec())
++}
++
+ fn take_stock_recovery(stock: &skyward_config::Stock, out: &Path) -> Result<()> {
+     let parent = out.parent().filter(|p| !p.as_os_str().is_empty()).unwrap_or(Path::new("."));
+     std::fs::create_dir_all(parent).with_context(|| format!("make {}", parent.display()))?;
+     // Taken out beside where it goes, so it is moved there whole.
+     let work = tempfile::Builder::new().prefix(".stock").tempdir_in(parent).with_context(|| format!("make a folder in {}", parent.display()))?;
+-    let payload = unpayload::Payload::open_url(&stock.package).with_context(|| format!("open {}", stock.package))?;
++    let package = stock.package.as_deref().with_context(|| "the configuration names no package for its stock build, so its recovery partition cannot be taken out of it")?;
++    let payload = unpayload::Payload::open_url(package).with_context(|| format!("open {package}"))?;
+     let options = unpayload::ExtractOptions { output_dir: work.path().to_path_buf(), partitions: vec![RECOVERY.into()], ..Default::default() };
+     let report = |event: unpayload::Event<'_>| match event {
+         unpayload::Event::Started { partitions } => {
+@@ -210,10 +262,10 @@ fn take_stock_recovery(stock: &skyward_config::Stock, out: &Path) -> Result<()>
+         unpayload::Event::Extracted(image) => println!("took {} out: {} bytes", image.partition, image.size),
+         unpayload::Event::Progress { .. } => {}
+     };
+-    let taken = payload.extract(&options, &report).with_context(|| format!("take {RECOVERY} out of {}", stock.package))?;
+-    let image = taken.iter().find(|i| i.partition == RECOVERY).with_context(|| format!("{} holds no {RECOVERY} partition", stock.package))?;
++    let taken = payload.extract(&options, &report).with_context(|| format!("take {RECOVERY} out of {package}"))?;
++    let image = taken.iter().find(|i| i.partition == RECOVERY).with_context(|| format!("{package} holds no {RECOVERY} partition"))?;
+     let sum = hex::encode(image.sha256.as_deref().context("the package's own sum of the image was not checked")?);
+-    ensure!(sum == stock.recovery, "the {RECOVERY} partition in {} has the SHA-256 {sum}, where the configuration names {}", stock.package, stock.recovery);
++    ensure!(sum == stock.recovery, "the {RECOVERY} partition in {package} has the SHA-256 {sum}, where the configuration names {}", stock.recovery);
+     std::fs::rename(&image.path, out).with_context(|| format!("move {} to {}", image.path.display(), out.display()))?;
+     println!("wrote {} ({} bytes), its SHA-256 the one the configuration names", out.display(), image.size);
+     Ok(())
+diff --git a/crates/skyward-sys/src/ueventd.rs b/crates/skyward-sys/src/ueventd.rs
+index b46f2eb..0a62748 100644
+--- a/crates/skyward-sys/src/ueventd.rs
++++ b/crates/skyward-sys/src/ueventd.rs
+@@ -1,245 +1,298 @@
+-use std::collections::HashMap;
+-
+-/// Where the phone keeps the rules for its own device nodes, and the names
+-/// its own partitions give to the accounts those rules name.
+-pub const RULE_FILES: [&str; 2] = ["/vendor/etc/ueventd.rc", "/odm/etc/ueventd.rc"];
+-pub const PASSWD_FILES: [&str; 2] = ["/vendor/etc/passwd", "/odm/etc/passwd"];
+-pub const GROUP_FILES: [&str; 2] = ["/vendor/etc/group", "/odm/etc/group"];
+-
+-/// The accounts Android fixes once and for all. The rules, and the init
+-/// scripts of the phone's own programs, name them rather than their
+-/// numbers, and a recovery has no list of its own to look them up in.
+-const ACCOUNTS: [(&str, u32); 33] = [
+-    ("root", 0),
+-    ("system", 1000),
+-    ("radio", 1001),
+-    ("bluetooth", 1002),
+-    ("graphics", 1003),
+-    ("input", 1004),
+-    ("audio", 1005),
+-    ("camera", 1006),
+-    ("log", 1007),
+-    ("compass", 1008),
+-    ("mount", 1009),
+-    ("wifi", 1010),
+-    ("adb", 1011),
+-    ("install", 1012),
+-    ("media", 1013),
+-    ("dhcp", 1014),
+-    ("sdcard_rw", 1015),
+-    ("vpn", 1016),
+-    ("keystore", 1017),
+-    ("usb", 1018),
+-    ("drm", 1019),
+-    ("gps", 1021),
+-    ("media_rw", 1023),
+-    ("mtp", 1024),
+-    ("drmrpc", 1026),
+-    ("nfc", 1027),
+-    ("audioserver", 1041),
+-    ("cameraserver", 1047),
+-    ("shell", 2000),
+-    ("readproc", 3009),
+-    ("wakelock", 3010),
+-    ("uhid", 3011),
+-    ("nobody", 9999),
+-];
+-
+-/// What a rule says one or more device nodes should look like.
+-#[derive(Debug, Clone, PartialEq, Eq)]
+-pub struct Rule {
+-    /// The node's path, which may end in `*` to stand for a family of them.
+-    pub path: String,
+-    pub mode: u32,
+-    pub uid: u32,
+-    pub gid: u32,
+-}
+-
+-impl Rule {
+-    pub fn matches(&self, node: &str) -> bool {
+-        match self.path.strip_suffix('*') {
+-            Some(prefix) => node.starts_with(prefix),
+-            None => node == self.path,
+-        }
+-    }
+-}
+-
+-/// The accounts a phone adds to the fixed ones, read from the passwd and
+-/// group files on its own partitions.
+-pub fn accounts(files: &[&str]) -> HashMap<String, u32> {
+-    let mut out: HashMap<String, u32> = ACCOUNTS.iter().map(|&(n, id)| (n.to_string(), id)).collect();
+-    for file in files {
+-        let Ok(text) = std::fs::read_to_string(file) else { continue };
+-        for line in text.lines() {
+-            let mut fields = line.split(':');
+-            let (Some(name), Some(_), Some(id)) = (fields.next(), fields.next(), fields.next()) else { continue };
+-            if let Ok(id) = id.parse() {
+-                out.insert(name.to_string(), id);
+-            }
+-        }
+-    }
+-    out
+-}
+-
+-/// What a rule calls an account, as a number. The phone's own programs are
+-/// given accounts of their own, numbered in their names.
+-pub fn account(known: &HashMap<String, u32>, name: &str) -> Option<u32> {
+-    if let Some(id) = known.get(name) {
+-        return Some(*id);
+-    }
+-    name.strip_prefix("oem_").and_then(|n| n.parse().ok())
+-}
+-
+-/// The device-node rules in a ueventd file, in the order they are written:
+-/// where two of them name the same node, the later one has the say. Lines
+-/// about files under /sys say which attribute they are about and are left
+-/// to the phone's own programs.
+-pub fn rules(text: &str, known: &HashMap<String, u32>) -> Vec<Rule> {
+-    let mut out = Vec::new();
+-    for line in text.lines() {
+-        let line = line.trim();
+-        if !line.starts_with("/dev/") {
+-            continue;
+-        }
+-        let fields: Vec<&str> = line.split_whitespace().collect();
+-        let [path, mode, user, group, ..] = fields[..] else { continue };
+-        let (Ok(mode), Some(uid), Some(gid)) = (u32::from_str_radix(mode.trim_start_matches('0'), 8), account(known, user), account(known, group)) else {
+-            continue;
+-        };
+-        out.push(Rule { path: path.to_string(), mode, uid, gid });
+-    }
+-    out
+-}
+-
+-/// Give every device node the owner and permissions the phone's own rules
+-/// give it. A recovery's own rules were all it had when it started, so the
+-/// nodes its vendor partition describes are left as the kernel made them,
+-/// and programs that give up being root cannot open them.
+-#[cfg(target_os = "android")]
+-pub fn apply() -> anyhow::Result<usize> {
+-    use anyhow::Context;
+-    use std::path::Path;
+-    let known = accounts(&PASSWD_FILES.iter().chain(GROUP_FILES.iter()).copied().collect::<Vec<_>>());
+-    let mut rules = Vec::new();
+-    for file in RULE_FILES {
+-        if let Ok(text) = std::fs::read_to_string(file) {
+-            rules.extend(super::ueventd::rules(&text, &known));
+-        }
+-    }
+-    let mut changed = 0;
+-    for node in nodes(Path::new("/dev"))? {
+-        if let Some(rule) = rules.iter().rev().find(|r| r.matches(&node)) {
+-            set(&node, rule).with_context(|| format!("give {node} the owner and permissions its phone describes"))?;
+-            changed += 1;
+-        }
+-    }
+-    Ok(changed)
+-}
+-
+-/// Every device node under `dir`, which a recovery's /dev holds few enough
+-/// of to walk whole.
+-#[cfg(target_os = "android")]
+-fn nodes(dir: &std::path::Path) -> anyhow::Result<Vec<String>> {
+-    use anyhow::Context;
+-    let mut out = Vec::new();
+-    let mut stack = vec![dir.to_path_buf()];
+-    while let Some(dir) = stack.pop() {
+-        let listing = match std::fs::read_dir(&dir) {
+-            Ok(listing) => listing,
+-            Err(e) if e.kind() == std::io::ErrorKind::NotFound => continue,
+-            Err(e) => return Err(e).with_context(|| format!("read {}", dir.display())),
+-        };
+-        for entry in listing {
+-            let entry = entry.with_context(|| format!("read {}", dir.display()))?;
+-            let kind = entry.file_type().with_context(|| format!("look at {}", entry.path().display()))?;
+-            if kind.is_symlink() {
+-                continue;
+-            }
+-            if kind.is_dir() {
+-                stack.push(entry.path());
+-            } else {
+-                out.push(entry.path().to_string_lossy().into_owned());
+-            }
+-        }
+-    }
+-    Ok(out)
+-}
+-
+-#[cfg(target_os = "android")]
+-fn set(node: &str, rule: &Rule) -> anyhow::Result<()> {
+-    use anyhow::Context;
+-    use std::ffi::CString;
+-    let path = CString::new(node)?;
+-    if unsafe { libc::chown(path.as_ptr(), rule.uid, rule.gid) } != 0 {
+-        return Err(std::io::Error::last_os_error()).context("set the owner");
+-    }
+-    if unsafe { libc::chmod(path.as_ptr(), rule.mode as libc::mode_t) } != 0 {
+-        return Err(std::io::Error::last_os_error()).context("set the permissions");
+-    }
+-    Ok(())
+-}
+-
+-#[cfg(test)]
+-mod tests {
+-    use super::*;
+-
+-    fn known() -> HashMap<String, u32> {
+-        accounts(&[])
+-    }
+-
+-    #[test]
+-    fn a_rule_gives_a_node_its_owner_and_permissions() {
+-        let parsed = rules("/dev/smcinvoke            0660   system     drmrpc\n", &known());
+-        assert_eq!(parsed, vec![Rule { path: "/dev/smcinvoke".into(), mode: 0o660, uid: 1000, gid: 1026 }]);
+-    }
+-
+-    #[test]
+-    fn lines_that_are_not_about_a_device_node_are_passed_over() {
+-        let text = "# a comment\n\
+-                    subsystem block\n\
+-                    /sys/class/qdss_bridge/mhi_qdss  mode      0660     system   oem_2902\n\
+-                    /dev/kgsl                 0666   system     system\n";
+-        assert_eq!(rules(text, &known()).len(), 1);
+-    }
+-
+-    #[test]
+-    fn a_phones_own_accounts_are_read_from_its_name_for_them() {
+-        let parsed = rules("/dev/diag 0660 system oem_2901\n", &known());
+-        assert_eq!(parsed[0].gid, 2901);
+-    }
+-
+-    #[test]
+-    fn a_name_that_means_nothing_here_leaves_the_rule_out() {
+-        assert!(rules("/dev/odd 0660 nosuchuser system\n", &known()).is_empty());
+-        assert!(rules("/dev/odd 0660 system\n", &known()).is_empty());
+-    }
+-
+-    #[test]
+-    fn a_rule_can_stand_for_a_family_of_nodes() {
+-        let parsed = rules("/dev/dma_heap/qcom,*      0444   system     system\n", &known());
+-        assert!(parsed[0].matches("/dev/dma_heap/qcom,qseecom"));
+-        assert!(!parsed[0].matches("/dev/dma_heap/system"));
+-        let exact = rules("/dev/kgsl 0666 system system\n", &known());
+-        assert!(exact[0].matches("/dev/kgsl"));
+-        assert!(!exact[0].matches("/dev/kgsl-3d0"));
+-    }
+-
+-    #[test]
+-    fn the_later_of_two_rules_for_a_node_has_the_say() {
+-        let parsed = rules("/dev/x 0600 root root\n/dev/x 0660 system drmrpc\n", &known());
+-        let last = parsed.iter().rev().find(|r| r.matches("/dev/x")).expect("a rule for it");
+-        assert_eq!((last.mode, last.uid, last.gid), (0o660, 1000, 1026));
+-    }
+-
+-    #[test]
+-    fn accounts_a_phone_adds_are_taken_from_its_own_files() {
+-        let dir = std::env::temp_dir().join(format!("skyward-ueventd-{}", std::process::id()));
+-        std::fs::create_dir_all(&dir).unwrap();
+-        let passwd = dir.join("passwd");
+-        std::fs::write(&passwd, "vendor_qti_diag::2901:2901::/:/bin/sh\n").unwrap();
+-        let known = accounts(&[passwd.to_str().unwrap()]);
+-        assert_eq!(account(&known, "vendor_qti_diag"), Some(2901));
+-        assert_eq!(account(&known, "system"), Some(1000));
+-        assert_eq!(account(&known, "nothing"), None);
+-    }
+-}
++use std::collections::HashMap;
++
++/// Where the phone keeps the rules for its own device nodes, and the names
++/// its own partitions give to the accounts those rules name.
++///
++/// The ramdisk's own file comes first: a recovery's `/vendor` is not
++/// mounted when the recovery service starts, so on a phone whose rules are
++/// only in its vendor partition the list would be empty and no node would
++/// get the owner its phone describes. marble keeps the `/dev/dri/*` rule
++/// that gives the display its 0666 owner in the ramdisk's file, which is
++/// what lets the recovery open the panel.
++pub const RULE_FILES: [&str; 3] = ["/system/etc/ueventd.rc", "/vendor/etc/ueventd.rc", "/odm/etc/ueventd.rc"];
++pub const PASSWD_FILES: [&str; 2] = ["/vendor/etc/passwd", "/odm/etc/passwd"];
++pub const GROUP_FILES: [&str; 2] = ["/vendor/etc/group", "/odm/etc/group"];
++
++/// The accounts Android fixes once and for all. The rules, and the init
++/// scripts of the phone's own programs, name them rather than their
++/// numbers, and a recovery has no list of its own to look them up in.
++const ACCOUNTS: [(&str, u32); 33] = [
++    ("root", 0),
++    ("system", 1000),
++    ("radio", 1001),
++    ("bluetooth", 1002),
++    ("graphics", 1003),
++    ("input", 1004),
++    ("audio", 1005),
++    ("camera", 1006),
++    ("log", 1007),
++    ("compass", 1008),
++    ("mount", 1009),
++    ("wifi", 1010),
++    ("adb", 1011),
++    ("install", 1012),
++    ("media", 1013),
++    ("dhcp", 1014),
++    ("sdcard_rw", 1015),
++    ("vpn", 1016),
++    ("keystore", 1017),
++    ("usb", 1018),
++    ("drm", 1019),
++    ("gps", 1021),
++    ("media_rw", 1023),
++    ("mtp", 1024),
++    ("drmrpc", 1026),
++    ("nfc", 1027),
++    ("audioserver", 1041),
++    ("cameraserver", 1047),
++    ("shell", 2000),
++    ("readproc", 3009),
++    ("wakelock", 3010),
++    ("uhid", 3011),
++    ("nobody", 9999),
++];
++
++/// What a rule says one or more device nodes should look like.
++#[derive(Debug, Clone, PartialEq, Eq)]
++pub struct Rule {
++    /// The node's path, which may end in `*` to stand for a family of them.
++    pub path: String,
++    pub mode: u32,
++    pub uid: u32,
++    pub gid: u32,
++}
++
++impl Rule {
++    pub fn matches(&self, node: &str) -> bool {
++        match self.path.strip_suffix('*') {
++            Some(prefix) => node.starts_with(prefix),
++            None => node == self.path,
++        }
++    }
++}
++
++/// The accounts a phone adds to the fixed ones, read from the passwd and
++/// group files on its own partitions.
++pub fn accounts(files: &[&str]) -> HashMap<String, u32> {
++    let mut out: HashMap<String, u32> = ACCOUNTS.iter().map(|&(n, id)| (n.to_string(), id)).collect();
++    for file in files {
++        let Ok(text) = std::fs::read_to_string(file) else { continue };
++        for line in text.lines() {
++            let mut fields = line.split(':');
++            let (Some(name), Some(_), Some(id)) = (fields.next(), fields.next(), fields.next()) else { continue };
++            if let Ok(id) = id.parse() {
++                out.insert(name.to_string(), id);
++            }
++        }
++    }
++    out
++}
++
++/// What a rule calls an account, as a number. The phone's own programs are
++/// given accounts of their own, numbered in their names.
++pub fn account(known: &HashMap<String, u32>, name: &str) -> Option<u32> {
++    if let Some(id) = known.get(name) {
++        return Some(*id);
++    }
++    if let Some(id) = name.strip_prefix("oem_").and_then(|n| n.parse().ok()) {
++        return Some(id);
++    }
++    #[cfg(target_os = "android")]
++    return platform_account(name);
++    #[cfg(not(target_os = "android"))]
++    None
++}
++
++#[cfg(target_os = "android")]
++fn platform_account(name: &str) -> Option<u32> {
++    use std::{ffi::CString, mem::MaybeUninit, ptr};
++    // Android's built-in AIDs (such as inet) may not appear in the phone's
++    // vendor files. Bionic supplies them through the normal account APIs.
++    let name = CString::new(name).ok()?;
++    let mut buffer = [0; 4096];
++    let mut entry = MaybeUninit::<libc::group>::uninit();
++    let mut found = ptr::null_mut();
++    let status = unsafe { libc::getgrnam_r(name.as_ptr(), entry.as_mut_ptr(), buffer.as_mut_ptr(), buffer.len(), &mut found) };
++    if status == 0 && !found.is_null() {
++        return Some(unsafe { entry.assume_init() }.gr_gid);
++    }
++    let mut entry = MaybeUninit::<libc::passwd>::uninit();
++    let mut found = ptr::null_mut();
++    let status = unsafe { libc::getpwnam_r(name.as_ptr(), entry.as_mut_ptr(), buffer.as_mut_ptr(), buffer.len(), &mut found) };
++    (status == 0 && !found.is_null()).then(|| unsafe { entry.assume_init() }.pw_uid)
++}
++
++/// The device-node rules in a ueventd file, in the order they are written:
++/// where two of them name the same node, the later one has the say. Lines
++/// about files under /sys say which attribute they are about and are left
++/// to the phone's own programs.
++pub fn rules(text: &str, known: &HashMap<String, u32>) -> Vec<Rule> {
++    let mut out = Vec::new();
++    for line in text.lines() {
++        let line = line.trim();
++        if !line.starts_with("/dev/") {
++            continue;
++        }
++        let fields: Vec<&str> = line.split_whitespace().collect();
++        let [path, mode, user, group, ..] = fields[..] else { continue };
++        let (Ok(mode), Some(uid), Some(gid)) = (u32::from_str_radix(mode.trim_start_matches('0'), 8), account(known, user), account(known, group)) else {
++            continue;
++        };
++        out.push(Rule { path: path.to_string(), mode, uid, gid });
++    }
++    out
++}
++
++/// Give every device node the owner and permissions the phone's own rules
++/// give it. A recovery's own rules were all it had when it started, so the
++/// nodes its vendor partition describes are left as the kernel made them,
++/// and programs that give up being root cannot open them.
++#[cfg(target_os = "android")]
++pub fn apply() -> anyhow::Result<usize> {
++    use anyhow::Context;
++    use std::path::Path;
++    let known = accounts(&PASSWD_FILES.iter().chain(GROUP_FILES.iter()).copied().collect::<Vec<_>>());
++    let mut rules = Vec::new();
++    for file in RULE_FILES {
++        if let Ok(text) = std::fs::read_to_string(file) {
++            rules.extend(super::ueventd::rules(&text, &known));
++        }
++    }
++    let mut changed = 0;
++    for node in nodes(Path::new("/dev"))? {
++        if let Some(rule) = rules.iter().rev().find(|r| r.matches(&node)) {
++            set(&node, rule).with_context(|| format!("give {node} the owner and permissions its phone describes"))?;
++            changed += 1;
++        }
++    }
++    Ok(changed)
++}
++
++/// Every device node under `dir`, which a recovery's /dev holds few enough
++/// of to walk whole.
++#[cfg(target_os = "android")]
++fn nodes(dir: &std::path::Path) -> anyhow::Result<Vec<String>> {
++    use anyhow::Context;
++    let mut out = Vec::new();
++    let mut stack = vec![dir.to_path_buf()];
++    while let Some(dir) = stack.pop() {
++        let listing = match std::fs::read_dir(&dir) {
++            Ok(listing) => listing,
++            Err(e) if e.kind() == std::io::ErrorKind::NotFound => continue,
++            Err(e) => return Err(e).with_context(|| format!("read {}", dir.display())),
++        };
++        for entry in listing {
++            let entry = entry.with_context(|| format!("read {}", dir.display()))?;
++            let kind = entry.file_type().with_context(|| format!("look at {}", entry.path().display()))?;
++            if kind.is_symlink() {
++                continue;
++            }
++            if kind.is_dir() {
++                stack.push(entry.path());
++            } else {
++                out.push(entry.path().to_string_lossy().into_owned());
++            }
++        }
++    }
++    Ok(out)
++}
++
++#[cfg(target_os = "android")]
++fn set(node: &str, rule: &Rule) -> anyhow::Result<()> {
++    use anyhow::Context;
++    use std::ffi::CString;
++    let path = CString::new(node)?;
++    if unsafe { libc::chown(path.as_ptr(), rule.uid, rule.gid) } != 0 {
++        return Err(std::io::Error::last_os_error()).context("set the owner");
++    }
++    if unsafe { libc::chmod(path.as_ptr(), rule.mode as libc::mode_t) } != 0 {
++        return Err(std::io::Error::last_os_error()).context("set the permissions");
++    }
++    Ok(())
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++
++    fn known() -> HashMap<String, u32> {
++        accounts(&[])
++    }
++
++    /// The ramdisk's own rules are read too, and read first: a recovery's
++    /// /vendor is not mounted when the recovery service starts, so on a phone
++    /// that keeps every rule there the list would be empty and no node would
++    /// get an owner. marble keeps the /dev/dri rule that lets the panel be
++    /// opened in the ramdisk's file.
++    #[test]
++    fn the_ramdisks_own_rules_are_read_before_the_partitions() {
++        assert_eq!(RULE_FILES.first(), Some(&"/system/etc/ueventd.rc"));
++        assert!(RULE_FILES.contains(&"/vendor/etc/ueventd.rc"));
++        // The ramdisk's rule for the panel, as marble writes it.
++        let ramdisk = rules("/dev/dri/*                0666   root       graphics\n", &known());
++        assert_eq!(ramdisk.len(), 1);
++        assert_eq!((ramdisk[0].mode, ramdisk[0].uid, ramdisk[0].gid), (0o666, 0, 1003));
++        assert!(ramdisk[0].matches("/dev/dri/card0"), "the panel is under the rule");
++        // A rule a later file gives for the same node is the one that holds.
++        let mut all = ramdisk;
++        all.extend(rules("/dev/dri/*                0640   root       system\n", &known()));
++        let found = all.iter().rev().find(|r| r.matches("/dev/dri/card0")).expect("a rule for the panel");
++        assert_eq!((found.mode, found.gid), (0o640, 1000));
++    }
++
++    #[test]
++    fn a_rule_gives_a_node_its_owner_and_permissions() {
++        let parsed = rules("/dev/smcinvoke            0660   system     drmrpc\n", &known());
++        assert_eq!(parsed, vec![Rule { path: "/dev/smcinvoke".into(), mode: 0o660, uid: 1000, gid: 1026 }]);
++    }
++
++    #[test]
++    fn lines_that_are_not_about_a_device_node_are_passed_over() {
++        let text = "# a comment\n\
++                    subsystem block\n\
++                    /sys/class/qdss_bridge/mhi_qdss  mode      0660     system   oem_2902\n\
++                    /dev/kgsl                 0666   system     system\n";
++        assert_eq!(rules(text, &known()).len(), 1);
++    }
++
++    #[test]
++    fn a_phones_own_accounts_are_read_from_its_name_for_them() {
++        let parsed = rules("/dev/diag 0660 system oem_2901\n", &known());
++        assert_eq!(parsed[0].gid, 2901);
++    }
++
++    #[test]
++    fn a_name_that_means_nothing_here_leaves_the_rule_out() {
++        assert!(rules("/dev/odd 0660 nosuchuser system\n", &known()).is_empty());
++        assert!(rules("/dev/odd 0660 system\n", &known()).is_empty());
++    }
++
++    #[test]
++    fn a_rule_can_stand_for_a_family_of_nodes() {
++        let parsed = rules("/dev/dma_heap/qcom,*      0444   system     system\n", &known());
++        assert!(parsed[0].matches("/dev/dma_heap/qcom,qseecom"));
++        assert!(!parsed[0].matches("/dev/dma_heap/system"));
++        let exact = rules("/dev/kgsl 0666 system system\n", &known());
++        assert!(exact[0].matches("/dev/kgsl"));
++        assert!(!exact[0].matches("/dev/kgsl-3d0"));
++    }
++
++    #[test]
++    fn the_later_of_two_rules_for_a_node_has_the_say() {
++        let parsed = rules("/dev/x 0600 root root\n/dev/x 0660 system drmrpc\n", &known());
++        let last = parsed.iter().rev().find(|r| r.matches("/dev/x")).expect("a rule for it");
++        assert_eq!((last.mode, last.uid, last.gid), (0o660, 1000, 1026));
++    }
++
++    #[test]
++    fn accounts_a_phone_adds_are_taken_from_its_own_files() {
++        let dir = std::env::temp_dir().join(format!("skyward-ueventd-{}", std::process::id()));
++        std::fs::create_dir_all(&dir).unwrap();
++        let passwd = dir.join("passwd");
++        std::fs::write(&passwd, "vendor_qti_diag::2901:2901::/:/bin/sh\n").unwrap();
++        let known = accounts(&[passwd.to_str().unwrap()]);
++        assert_eq!(account(&known, "vendor_qti_diag"), Some(2901));
++        assert_eq!(account(&known, "system"), Some(1000));
++        assert_eq!(account(&known, "nothing"), None);
++    }
++}
+diff --git a/crates/skyward/src/keys.rs b/crates/skyward/src/keys.rs
+index f4b7775..b65fd24 100644
+--- a/crates/skyward/src/keys.rs
++++ b/crates/skyward/src/keys.rs
+@@ -102,7 +102,17 @@ pub fn serves_elements(steps: &[Step]) -> bool {
+ pub fn start(steps: &[Step]) -> Result<()> {
+     for step in steps {
+         match step {
+-            Step::Start(program) => crate::services::start(std::slice::from_ref(program.as_ref()), None)?,
++            Step::Start(program) => {
++                // Marble has already started this exact hardware directory
++                // through init. A second instance cannot own hwbinder.
++                if program.service.path == "/mnt/system_ext/bin/hwservicemanager"
++                    && skyward_sys::prop("init.svc.hwservicemanager").as_deref() == Some("running")
++                    && skyward_sys::prop("hwservicemanager.ready").as_deref() == Some("true")
++                {
++                    continue;
++                }
++                crate::services::start(std::slice::from_ref(program.as_ref()), None)?;
++            }
+             Step::ServeElements => {
+                 let readers = skyward_omapi::start()?;
+                 skyward_sys::kmsg(&format!("{} is served, with a reader for each of {} secure elements: {}", skyward_omapi::SERVICE, readers.len(), readers.join(", ")))?;
+diff --git a/crates/skyward/src/main.rs b/crates/skyward/src/main.rs
+index c770fe4..5bae33e 100644
+--- a/crates/skyward/src/main.rs
++++ b/crates/skyward/src/main.rs
+@@ -502,6 +502,11 @@ fn lp(super_dev: &Path, slot: Option<u32>) -> Result<()> {
+ 
+ /// Load `names` from the module sources the configuration lists.
+ fn load_modules(cfg: &DeviceConfig, names: &[String]) -> Result<Vec<PathBuf>> {
++    if cfg.modules.kernel_release.is_some() {
++        let running = std::fs::read_to_string("/proc/sys/kernel/osrelease")
++            .context("read kernel release before loading modules")?;
++        anyhow::ensure!(cfg.modules.supports_kernel(&running), "kernel release does not match the configured module ABI");
++    }
+     let dirs = cfg.modules.sources.iter().map(|s| skyward_modules::source_dir(s)).collect::<Result<Vec<_>>>()?;
+     skyward_modules::load(&dirs, names)
+ }
+@@ -517,6 +522,104 @@ fn load_modules(cfg: &DeviceConfig, names: &[String]) -> Result<Vec<PathBuf>> {
+ /// The programs that use the phone's keys come after them, as `found`
+ /// among the phone's partitions: where what the partitions say could not
+ /// be made out, the phone's devices are up before that is said.
++#[cfg(target_os = "android")]
++/// Mount binderfs and create the binder device nodes the phone's hardware
++/// services (keymaster, gatekeeper, weaver) need to talk over. The binder
++/// driver is built into the kernel, but its device nodes only appear once
++/// binderfs is mounted and the BINDER_CTL_ADD ioctl tells it to make them.
++/// A recovery's init does not do this — the system's own init.rc does — so
++/// a recovery that wants to decrypt data has to do it itself.
++fn setup_binderfs() -> Result<()> {
++    use std::os::unix::fs::PermissionsExt;
++    use std::os::unix::io::AsRawFd;
++    skyward_sys::kmsg("setup_binderfs: start")?;
++    let at = Path::new("/dev/binderfs");
++    if !at.exists() {
++        std::fs::create_dir_all(at).with_context(|| format!("make {}", at.display()))?;
++    }
++    // Mount binderfs if it is not already a mount point.
++    let mounted = std::fs::read_to_string("/proc/self/mounts")
++        .map(|m| m.lines().any(|l| l.contains(" /dev/binderfs ")))
++        .unwrap_or(false);
++    if !mounted {
++        let src = std::ffi::CString::new("binder").unwrap();
++        let tgt = std::ffi::CString::new("/dev/binderfs").unwrap();
++        let fstype = std::ffi::CString::new("binder").unwrap();
++        let flags: libc::c_ulong = 0;
++        let data = std::ptr::null::<libc::c_void>();
++        let rc = unsafe { libc::mount(src.as_ptr(), tgt.as_ptr(), fstype.as_ptr(), flags, data) };
++        if rc != 0 {
++            let err = std::io::Error::last_os_error();
++            // EBUSY means it is already mounted; anything else is a real failure.
++            if err.raw_os_error() != Some(libc::EBUSY) {
++                return Err(err).context("mount binderfs on /dev/binderfs");
++            }
++        }
++        skyward_sys::kmsg("binderfs mounted on /dev/binderfs")?;
++    }
++    skyward_sys::kmsg("setup_binderfs: opening binder-control")?;
++    // The control node is the way to tell binderfs to make a device node.
++    let control = std::fs::OpenOptions::new()
++        .read(true)
++        .write(true)
++        .open("/dev/binderfs/binder-control")
++        .context("open /dev/binderfs/binder-control")?;
++    // struct binderfs_device { char name[256]; u32 major; u32 minor; };
++    #[repr(C)]
++    struct BinderFsDevice {
++        name: [u8; 256],
++        major: u32,
++        minor: u32,
++    }
++    // BINDER_CTL_ADD = _IOWR('b', 1, struct binderfs_device)
++    const BINDER_CTL_ADD: libc::c_int = 0xC108_6201u32 as libc::c_int;
++    for name in ["binder", "hwbinder", "vndbinder"] {
++        let node = at.join(name);
++        let exists = node.exists();
++        skyward_sys::kmsg(&format!("setup_binderfs: {} exists={}", node.display(), exists))?;
++        if exists {
++            continue;
++        }
++        let mut dev = BinderFsDevice {
++            name: [0u8; 256],
++            major: 0,
++            minor: 0,
++        };
++        let bytes = name.as_bytes();
++        dev.name[..bytes.len()].copy_from_slice(bytes);
++        let rc = unsafe {
++            libc::ioctl(control.as_raw_fd(), BINDER_CTL_ADD, &mut dev as *mut BinderFsDevice)
++        };
++        if rc != 0 {
++            let err = std::io::Error::last_os_error();
++            skyward_sys::kmsg(&format!("setup_binderfs: BINDER_CTL_ADD {name} failed: {err}"))?;
++            continue;
++        }
++        skyward_sys::kmsg(&format!("binderfs made /dev/binderfs/{name}"))?;
++    }
++    // The system's own init opens the drivers to every program; do the
++    // same so the services that register with the directory can run as
++    // the users their init scripts name. Also make the classic /dev/binder
++    // and /dev/hwbinder paths work: the binder library opens /dev/binder,
++    // but binderfs only creates /dev/binderfs/binder.
++    for name in ["binder", "hwbinder", "vndbinder"] {
++        let node = at.join(name);
++        if node.exists() {
++            std::fs::set_permissions(&node, std::fs::Permissions::from_mode(0o666))
++                .with_context(|| format!("open {} to every program", node.display()))?;
++        }
++        // The classic device node the binder library and every Android
++        // program expects: a symlink to the binderfs node.
++        let classic = Path::new("/dev").join(name);
++        if !classic.exists() {
++            std::os::unix::fs::symlink(&node, &classic)
++                .with_context(|| format!("point {} at {}", classic.display(), node.display()))?;
++            skyward_sys::kmsg(&format!("{} -> {}", classic.display(), node.display()))?;
++        }
++    }
++    Ok(())
++}
++
+ #[cfg(target_os = "android")]
+ fn bring_up(cfg: &DeviceConfig, slot: skyward_vab::Slot, found: Result<keys::Found>) -> Result<()> {
+     let nodes = skyward_sys::ueventd::apply()?;
+@@ -545,6 +648,67 @@ fn bring_up(cfg: &DeviceConfig, slot: skyward_vab::Slot, found: Result<keys::Fou
+     for path in load_modules(cfg, &cfg.modules.load)? {
+         skyward_sys::kmsg(&format!("loaded {}", path.display()))?;
+     }
++    if cfg.device.codename == "marble" {
++        let result = start_marble_usb();
++        skyward_sys::kmsg(&format!("Marble USB after controller load: {result:#?}"))?;
++    }
++    // A diagnostic build keeps the kernel's own log again now that the
++    // modules have probed (or failed to): what the touchscreen driver did
++    // is said only there, and the log kept at startup was taken before any
++    // of this ran.
++    #[cfg(target_os = "android")]
++    if Path::new("/skyward-diag").exists() {
++        if let Ok(text) = skyward_sys::kernel_log() {
++            let kernel = Path::new("/metadata/skyward-kernel.log");
++            let _ = std::fs::write(kernel, &text);
++            let _ = skyward_sys::kmsg(&format!("the kernel's log after the modules loaded kept in {}", kernel.display()));
++        }
++    }
++    // The SPI bus and the touch driver's own device are said plainly: a
++    // driver that loaded but did not bind to its device is why a recovery
++    // has no touchscreen, and the reason has to be readable after the fact.
++    match std::fs::read_link("/sys/bus/spi/devices/spi4.0/driver") {
++        Ok(target) => skyward_sys::kmsg(&format!("spi4.0 driver -> {}", target.display()))?,
++        Err(e) => skyward_sys::kmsg(&format!("spi4.0 has no driver: {e}"))?,
++    }
++    match std::fs::read_to_string("/sys/bus/spi/devices/spi4.0/modalias") {
++        Ok(m) => skyward_sys::kmsg(&format!("spi4.0 modalias: {}", m.trim()))?,
++        Err(e) => skyward_sys::kmsg(&format!("spi4.0 modalias not readable: {e}"))?,
++    }
++    match std::fs::read_dir("/sys/bus/spi/drivers/gtx8_spi") {
++        Ok(entries) => {
++            let names: Vec<String> = entries.flatten().map(|e| e.file_name().to_string_lossy().into_owned()).collect();
++            skyward_sys::kmsg(&format!("gtx8_spi driver holds: {}", names.join(", ")))?
++        }
++        Err(e) => skyward_sys::kmsg(&format!("gtx8_spi driver not there: {e}"))?,
++    }
++    // The input devices the modules just loaded made, named so a panel that
++    // came up but does not report touches is told apart from one that never
++    // appeared.
++    if let Ok(dir) = std::fs::read_dir("/dev/input") {
++        let names: Vec<String> = dir.flatten().map(|e| e.file_name().to_string_lossy().into_owned()).collect();
++        skyward_sys::kmsg(&format!("/dev/input holds: {}", names.join(", ")))?;
++    }
++    // The modules just loaded created device nodes the earlier pass could not
++    // have seen: msm_drm makes /dev/dri/card0 as it probes, and the panel
++    // cannot be opened without the owner this gives it. Run the rules again,
++    // now that those nodes are there.
++    match skyward_sys::ueventd::apply() {
++        Ok(nodes) => skyward_sys::kmsg(&format!("{nodes} device nodes given their owner once the modules loaded"))?,
++        Err(e) => skyward_sys::kmsg(&format!("device nodes not given their owner after the modules loaded: {e:#}"))?,
++    }
++    // What the display driver made, said plainly: a panel that is not there,
++    // or not openable, is why the recovery shows nothing, and the reason has
++    // to be readable after the fact.
++    for node in ["/dev/dri/card0", "/dev/graphics/fb0"] {
++        match std::fs::metadata(node) {
++            Ok(m) => {
++                use std::os::unix::fs::MetadataExt;
++                skyward_sys::kmsg(&format!("{node} is there, {} bytes, mode {:o}", m.size(), m.mode()))?
++            }
++            Err(e) => skyward_sys::kmsg(&format!("{node} is not there: {e}"))?,
++        }
++    }
+     if !cfg.owners.is_empty() {
+         let handed = hand_over(&cfg.owners)?;
+         skyward_sys::kmsg(&format!("{handed} of the phone's own files handed to the accounts its init gives them"))?;
+@@ -561,7 +725,14 @@ fn bring_up(cfg: &DeviceConfig, slot: skyward_vab::Slot, found: Result<keys::Fou
+     let key_programs = found.as_deref().map(keys::programs).unwrap_or_default();
+     let programs = || services.iter().map(|p| &p.service).chain(&key_programs);
+     let hardware: Vec<String> = programs().filter_map(|s| s.ready_hardware_service.clone()).collect();
++    skyward_sys::kmsg(&format!("bring_up: {} hardware services to prepare", hardware.len()))?;
+     if !hardware.is_empty() {
++        // The binder driver is compiled into the kernel, but its device
++        // nodes only appear once binderfs is mounted and told to make them.
++        // A recovery's init does not mount binderfs — the system's own does
++        // it in its init.rc — so a recovery that wants to talk to the
++        // phone's keymaster or gatekeeper over binder has to do it itself.
++        setup_binderfs().context("set up binderfs for the phone's hardware services")?;
+         secure::prepare_hardware_directory(&hardware)?;
+         skyward_sys::kmsg("the directory for the phone's hardware services can run")?;
+     }
+@@ -584,7 +755,11 @@ fn bring_up(cfg: &DeviceConfig, slot: skyward_vab::Slot, found: Result<keys::Fou
+     let mut told = registering.clone();
+     told.extend(described.into_iter().filter(|name| !registering.contains(name)));
+     if !told.is_empty() {
+-        secure::publish_descriptions(&told)?;
++        if cfg.device.codename == "marble" {
++            setup_binderfs().context("set up binderfs before starting servicemanager")?;
++            secure::prepare_runtime()?;
++        }
++        secure::publish_descriptions(&told, cfg.device.codename == "marble")?;
+         skyward_sys::kmsg(&format!("the service directory is told of {} of the phone's own services", told.len()))?;
+     }
+     let libraries = secure::libraries()?;
+@@ -733,6 +908,36 @@ fn adopt_installed_version(props: &std::collections::HashMap<String, String>) ->
+     Ok(())
+ }
+ 
++/// Keep the recovery's own log on the metadata partition, where the booted
++/// system can read it after a recovery that stopped responding.
++///
++/// A diagnostic build's only job is to leave a record of what it said before
++/// it stopped, so this runs before any of the setup the ordinary path needs —
++/// including the folder under `/tmp`, which is what a recovery that ends at
++/// once never reaches. The metadata partition is mounted by reading the
++/// kernel's own fstab, so nothing here depends on the recovery's own work.
++fn keep_diagnostic_log() -> Result<()> {
++    let at = skyward_block::fstab::mount("metadata").context("mount the metadata partition")?;
++    let kept = at.join("skyward-diag.log");
++    skyward_sys::keep_log_also(&kept).with_context(|| format!("keep the log in {}", kept.display()))?;
++    skyward_sys::kmsg(&format!("diagnostic log kept in {}", kept.display()))?;
++    // The kernel's own log says what the drivers did, which is what a
++    // recovery that comes up without a touchscreen needs to know: a module
++    // that loaded but did not probe says so only there. Reading it is only
++    // possible on the phone.
++    #[cfg(target_os = "android")]
++    {
++        let kernel = at.join("skyward-kernel.log");
++        if let Ok(text) = skyward_sys::kernel_log() {
++            std::fs::write(&kernel, text).with_context(|| format!("write {}", kernel.display()))?;
++            skyward_sys::kmsg(&format!("the kernel's log kept in {}", kernel.display()))?;
++        }
++    }
++    #[cfg(not(target_os = "android"))]
++    let _ = &at;
++    Ok(())
++}
++
+ /// The recovery service. Its own folder is made and its log kept there from
+ /// the start, and adb comes up first so a failure later on can be
+ /// inspected, file transfer joining it
+@@ -743,26 +948,76 @@ fn adopt_installed_version(props: &std::collections::HashMap<String, String>) ->
+ /// kernel log and still end the process, which init then starts again.
+ fn recovery() -> Result<()> {
+     use std::os::unix::fs::PermissionsExt;
++    // Keep the log somewhere that outlives the ramdisk before anything else
++    // runs: a recovery that ends before it can say why is a phone with a dark
++    // screen and nothing to read, which is what happened here twice. This
++    // path writes to the metadata partition, which is mounted by the kernel's
++    // own fstab read, so it does not depend on any of the setup below.
++    //
++    // Off unless /skyward-diag is in the ramdisk, so an ordinary build
++    // behaves as it always has.
++    let diag = Path::new("/skyward-diag").exists();
++    if diag && let Err(e) = keep_diagnostic_log() {
++        // Nothing to report it to yet; the kernel log is the only place.
++        let _ = skyward_sys::kmsg(&format!("the diagnostic log was not kept: {e:#}"));
++    }
+     let run = || -> Result<()> {
+         // Open to the programs the recovery runs as other users, the
+-        // supplicant among them, whatever the umask.
++        // supplicant among them, whatever the umask. The folder is under the
++        // metadata partition's `ota` directory, the one place a recovery may
++        // write: the root of a recovery is the ramdisk, which it may only
++        // read, and install scripts empty /tmp.
++        skyward_block::fstab::mount("metadata").context("mount the metadata partition for the recovery's own folder")?;
+         std::fs::create_dir_all(skyward_sys::RUN).with_context(|| format!("make {}", skyward_sys::RUN))?;
+         std::fs::set_permissions(skyward_sys::RUN, std::fs::Permissions::from_mode(0o755))
+             .with_context(|| format!("open {} to the recovery's other users", skyward_sys::RUN))?;
+         skyward_sys::keep_log(Path::new(skyward_sys::LOG))?;
+-        // A recovery that ended with a function of its own in the port took
+-        // the port with it; going through "none" takes that function off.
+-        if skyward_sys::prop("sys.usb.state").is_some_and(|s| s != "adb") {
+-            skyward_sys::usb::set("none", std::time::Duration::from_secs(5))?;
++        let cfg = DeviceConfig::load(Path::new("/").join(ramdisk::CONFIG))?;
++        // Marble's controller appears only after the vendor modules load.
++        if cfg.device.codename != "marble" {
++            // A recovery that ended with a function of its own in the port took
++            // the port with it; going through "none" takes that function off.
++            if skyward_sys::prop("sys.usb.state").is_some_and(|s| s != "adb") {
++                // A port the recovery cannot take back is still a port the pages
++                // come up without, so why it could not is told, not returned.
++                match skyward_sys::usb::set("none", std::time::Duration::from_secs(5)) {
++                    Ok(()) => {}
++                    Err(e) => skyward_sys::kmsg(&format!("the USB port was not taken to none: {e:#}"))?,
++                }
++            }
++            // Asking for adb is what starts adbd, and on a phone whose init sets
++            // its port up through configfs nothing answers until adbd has said
++            // functionfs is ready. That is a chicken and egg: adbd starts when
++            // the port is asked for adb, and the port waits for adbd. Break it
++            // by saying functionfs is ready before the port is asked: adbd says
++            // so itself once it starts, and init's configfs branch matches at
++            // once. Mount configfs first if init has not.
++            #[cfg(target_os = "android")]
++            if !Path::new("/config/usb_gadget").is_dir() {
++                let src = std::ffi::CString::new("none").unwrap();
++                let tgt = std::ffi::CString::new("/config").unwrap();
++                let fstype = std::ffi::CString::new("configfs").unwrap();
++                let rc = unsafe { libc::mount(src.as_ptr(), tgt.as_ptr(), fstype.as_ptr(), 0, std::ptr::null::<libc::c_void>()) };
++                if rc != 0 {
++                    let err = std::io::Error::last_os_error();
++                    if err.raw_os_error() != Some(libc::EBUSY) {
++                        let _ = skyward_sys::kmsg(&format!("configfs not mounted on /config: {err}"));
++                    }
++                }
++            }
++            let _ = skyward_sys::set_prop("sys.usb.configfs", "1");
++            let _ = skyward_sys::set_prop("sys.usb.ffs.ready", "1");
++            match skyward_sys::set_prop("sys.usb.config", "adb") {
++                Ok(()) => {}
++                Err(e) => skyward_sys::kmsg(&format!("the USB port was not asked for adb: {e:#}"))?,
++            }
+         }
+-        skyward_sys::set_prop("sys.usb.config", "adb")?;
+         let misc = bcb::misc();
+         let message = bcb::read(&misc)?;
+         let request = message.request();
+         if !request.work.lasts() {
+             bcb::clear(&misc)?;
+         }
+-        let cfg = DeviceConfig::load(Path::new("/").join(ramdisk::CONFIG))?;
+         skyward_sys::kmsg(&format!(
+             "{} {} recovery up, misc command {:?} args {:?}, asking for {:?}",
+             cfg.device.codename,
+@@ -819,6 +1074,14 @@ fn recovery() -> Result<()> {
+             if !matches!(request.work, bcb::Work::Fastboot | bcb::Work::WipeAb { .. } | bcb::Work::UnshareBlocks) {
+                 programs.extend(prepare(&cfg, booted_slot()?)?);
+             }
++            if cfg.device.codename == "marble" {
++                keep_marble_boot_log();
++            } else {
++                let _ = skyward_sys::set_prop("sys.usb.ffs.ready", "1");
++                if let Err(e) = skyward_sys::set_prop("sys.usb.config", "adb") {
++                    skyward_sys::kmsg(&format!("the USB port was not asked for adb again: {e:#}"))?;
++                }
++            }
+             let root = Path::new("/");
+             ui::run(&cfg, &programs, &root.join(ramdisk::FONT), &root.join(ramdisk::MONO), request, Screen::Home, None)
+         }
+@@ -864,6 +1127,53 @@ fn prepare(cfg: &DeviceConfig, slot: skyward_vab::Slot) -> Result<Vec<skyward_co
+     }
+ }
+ 
++#[cfg(target_os = "android")]
++fn start_marble_usb() -> Result<()> {
++    let timeout = std::time::Duration::from_secs(5);
++    let controller = skyward_sys::prop("sys.usb.controller").context("init set no USB controller")?;
++    let udc = Path::new("/sys/class/udc").join(&controller);
++    if !udc.exists() {
++        // Stock init asks for peripheral mode before the modular PHY can
++        // finish probing. Repeat that request once the mode node exists.
++        let platform = skyward_sys::prop("ro.boot.usb.dwc3_msm").unwrap_or_else(|| "a600000.ssusb".into());
++        let mode = Path::new("/sys/bus/platform/devices").join(platform).join("mode");
++        skyward_sys::wait_file(&mode, timeout).context("wait for the Qualcomm USB role switch")?;
++        if !udc.exists() {
++            std::fs::write(&mode, "idle").context("take the USB controller out of its early boot role")?;
++            std::fs::write(&mode, "peripheral").context("switch the USB controller to peripheral mode")?;
++        }
++    }
++    skyward_sys::wait_file(&udc, timeout)?;
++    let gadget = Path::new("/config/usb_gadget/g1");
++    anyhow::ensure!(gadget.join("functions/ffs.adb").is_dir(), "init did not create the ADB function");
++    skyward_sys::usb::switch("adb", timeout)?;
++    let binding = std::fs::read_to_string(gadget.join("UDC")).context("read the USB gadget's UDC binding")?;
++    anyhow::ensure!(binding.trim() == controller, "USB gadget bound to {:?}, expected {controller}", binding.trim());
++    Ok(())
++}
++
++#[cfg(target_os = "android")]
++fn keep_marble_boot_log() {
++    let saved = (|| -> Result<()> {
++        let log = skyward_sys::kernel_log()?;
++        let mut report = String::new();
++        for line in log.lines().filter(|line| {
++            ["init:", "servicemanager", "skyward-service:", "Marble active linker", "CANNOT LINK EXECUTABLE", "cannot locate symbol", "keymint-service-qti", "ssgtzd",
++             "dwc3", "eusb", "hsphy", "994000.i2c", "rpmh-regulator", "spmi-gpio",
++             "configfs-gadget", "functionfs", "adbd"]
++                .iter().any(|needle| line.contains(needle))
++        }) {
++            report.push_str(line);
++            report.push('\n');
++        }
++        let path = Path::new(skyward_sys::RUN).join("marble-boot.log");
++        std::fs::write(&path, report).with_context(|| format!("write {}", path.display()))
++    })();
++    if let Err(e) = saved {
++        let _ = skyward_sys::kmsg(&format!("Marble boot log could not be saved: {e:#}"));
++    }
++}
++
+ fn info(config: &str) -> Result<()> {
+     let cfg = DeviceConfig::load(config)?;
+     let i = skyward_info::collect(&cfg)?;
+diff --git a/crates/skyward/src/secure.rs b/crates/skyward/src/secure.rs
+index deefa91..99e9ae0 100644
+--- a/crates/skyward/src/secure.rs
++++ b/crates/skyward/src/secure.rs
+@@ -90,10 +90,7 @@ pub fn prepare_hardware_directory(wanted: &[String]) -> Result<()> {
+     // installed system's programs are loaded by the installed system's
+     // loader rather than by the older one a recovery carries.
+     let loader = Path::new(EARLY_LOADER);
+-    let from = bundle(RUNTIME_BUNDLE)?
+-        .map(|at| at.join(BUNDLE_LOADER))
+-        .filter(|p| p.is_file())
+-        .with_context(|| format!("the installed system carries no {RUNTIME_BUNDLE}, which holds the loader its own programs ask for"))?;
++    let from = prepare_runtime()?;
+     let dir = loader.parent().expect("the loader is in a directory");
+     fs::create_dir_all(dir).with_context(|| format!("make {}", dir.display()))?;
+     // Made under the recovery's own umask the folder is root's alone, and
+@@ -101,10 +98,13 @@ pub fn prepare_hardware_directory(wanted: &[String]) -> Result<()> {
+     // scripts name: as the system's own folder is, it is open to all.
+     fs::set_permissions(dir, std::os::unix::fs::PermissionsExt::from_mode(0o755))
+         .with_context(|| format!("open {} to every user", dir.display()))?;
+-    if loader.exists() {
+-        fs::remove_file(loader).with_context(|| format!("take away {}", loader.display()))?;
++    if fs::read_link(loader).ok().as_ref() != Some(&from) {
++        if loader.symlink_metadata().is_ok() {
++            fs::remove_file(loader).with_context(|| format!("take away {}", loader.display()))?;
++        }
++        std::os::unix::fs::symlink(&from, loader)
++            .with_context(|| format!("point {} at {}", loader.display(), from.display()))?;
+     }
+-    std::os::unix::fs::symlink(&from, loader).with_context(|| format!("point {} at {}", loader.display(), from.display()))?;
+     let driver = Path::new(HARDWARE_DRIVER);
+     if !driver.exists() {
+         std::os::unix::fs::symlink(HARDWARE_DRIVER_NODE, driver)
+@@ -125,6 +125,10 @@ pub fn prepare_hardware_directory(wanted: &[String]) -> Result<()> {
+     fs::set_permissions(RECOVERY_LABELS, std::os::unix::fs::PermissionsExt::from_mode(0o755))
+         .with_context(|| format!("open {RECOVERY_LABELS} to every user"))?;
+     fs::copy(from, &into).with_context(|| format!("copy {} to {}", from.display(), into.display()))?;
++    let manifest_dir = Path::new(RECOVERY_MANIFEST).parent().expect("the manifest is in a directory");
++    fs::create_dir_all(manifest_dir).with_context(|| format!("make {}", manifest_dir.display()))?;
++    fs::set_permissions(manifest_dir, std::os::unix::fs::PermissionsExt::from_mode(0o755))
++        .with_context(|| format!("open {} to the hardware directory", manifest_dir.display()))?;
+     fs::write(RECOVERY_MANIFEST, describe_hardware(wanted)?).with_context(|| format!("write {RECOVERY_MANIFEST}"))?;
+     fs::set_permissions(RECOVERY_MANIFEST, std::os::unix::fs::PermissionsExt::from_mode(0o644))
+         .with_context(|| format!("let every user read {RECOVERY_MANIFEST}"))?;
+@@ -166,6 +170,16 @@ pub fn libraries() -> Result<Option<PathBuf>> {
+ /// Open the bundle of this name where it lies, and give where it is. A
+ /// bundle the phone does not carry gives nothing; one already open is left
+ /// as it is.
++pub fn prepare_runtime() -> Result<PathBuf> {
++    let root = bundle(RUNTIME_BUNDLE)?
++        .context("the installed system carries no uncompressed com.android.runtime APEX")?;
++    let loader = root.join(BUNDLE_LOADER);
++    for file in ["bin/linker64", "lib64/bionic/libc.so", "lib64/bionic/libm.so", "lib64/bionic/libdl.so"] {
++        ensure!(root.join(file).is_file(), "runtime APEX has no {file}");
++    }
++    Ok(loader)
++}
++
+ fn bundle(name: &str) -> Result<Option<PathBuf>> {
+     let at = Path::new(BUNDLE_MOUNT).join(name);
+     if skyward_block::mount::is_mount_point(&at)? {
+@@ -175,9 +189,20 @@ fn bundle(name: &str) -> Result<Option<PathBuf>> {
+         return Ok(None);
+     };
+     let (offset, length) = image(&file)?;
+-    let device = skyward_block::loopdev::attach(&file, offset, length)?;
+     fs::create_dir_all(&at).with_context(|| format!("make {}", at.display()))?;
+-    skyward_block::mount::mount_ro(&device, &at)?;
++    let device = skyward_block::loopdev::attach(&file, offset, length)?;
++    let mounted = if name == RUNTIME_BUNDLE {
++        skyward_block::mount::mount(&device, &at, "ext4", &["ro".into(), "noload".into()])
++    } else {
++        skyward_block::mount::mount_ro(&device, &at).map(|_| ())
++    };
++    if let Err(error) = mounted {
++        if let Err(cleanup) = skyward_block::loopdev::detach(&device) {
++            let _ = skyward_sys::kmsg(&format!("detach failed APEX loop {}: {cleanup:#}", device.display()));
++        }
++        return Err(error).with_context(|| format!("mount installed APEX {}", file.display()));
++    }
++    skyward_sys::kmsg(&format!("mounted {} read-only at {}", file.display(), at.display()))?;
+     Ok(Some(at))
+ }
+ 
+@@ -202,7 +227,7 @@ fn image(file: &Path) -> Result<(u64, u64)> {
+ /// description of one program or in the one a whole partition shares, and
+ /// the directory reads the whole of its description directory at once, so
+ /// that one file it cannot make sense of leaves it describing nothing.
+-pub fn publish_descriptions(wanted: &[String]) -> Result<()> {
++pub fn publish_descriptions(wanted: &[String], start_directory: bool) -> Result<()> {
+     let into = Path::new(RECOVERY_DESCRIPTIONS);
+     fs::create_dir_all(into).with_context(|| format!("make {}", into.display()))?;
+     // Both directories read these as the users their init scripts name,
+@@ -228,6 +253,23 @@ pub fn publish_descriptions(wanted: &[String]) -> Result<()> {
+     fs::write(&to, skyward_programs::description::offering(&untold)?).with_context(|| format!("write {}", to.display()))?;
+     fs::set_permissions(&to, std::os::unix::fs::PermissionsExt::from_mode(0o644)).with_context(|| format!("let every user read {}", to.display()))?;
+     let rewritten = say_framework(into)?;
++    if start_directory && !crate::services::reachable() {
++        let labels = Path::new(RECOVERY_LABELS).join("plat_service_contexts");
++        let installed = Path::new("/mnt/system/system/etc/selinux/plat_service_contexts");
++        fs::copy(installed, &labels).with_context(|| format!("copy {} to {}", installed.display(), labels.display()))?;
++        let active = fs::read_to_string("/linkerconfig/ld.config.txt");
++        let configured = active.as_ref().is_ok_and(|text| text.contains("[skyward_services]"));
++        skyward_sys::kmsg(&format!("Marble active linker config: readable={}, service paths={configured}", active.is_ok()))?;
++        let hardware = start_hardware_directory();
++        let aidl = skyward_sys::set_prop("ctl.start", DIRECTORY_SERVICE)
++            .context("start the installed service directory through init")
++            .and_then(|_| answering_again(None));
++        skyward_sys::kmsg(&format!("AIDL directory: {}; HIDL directory: {}",
++            directory_state(DIRECTORY_SERVICE), directory_state("hwservicemanager")))?;
++        aidl?;
++        hardware?;
++        return Ok(());
++    }
+     // The directory reads the descriptions once and keeps to them, so one
+     // that read them before these were written has to start again to see
+     // these. One an earlier run of the recovery service had start again
+@@ -248,7 +290,7 @@ pub fn publish_descriptions(wanted: &[String]) -> Result<()> {
+         // those services again, as the installed system's init does
+         // whenever its directory restarts.
+         let registered = registered()?;
+-        let was = crate::services::running(DIRECTORY_PROGRAM);
++        let was = directory_pid();
+         skyward_sys::set_prop("ctl.restart", DIRECTORY_SERVICE).context("have the service directory start again")?;
+         answering_again(was)?;
+         register_again(&registered)?;
+@@ -259,7 +301,7 @@ pub fn publish_descriptions(wanted: &[String]) -> Result<()> {
+ /// What has registered with the service directory, each with the init
+ /// service whose process serves it; the directory's own entry is left out.
+ fn registered() -> Result<Vec<(String, String)>> {
+-    let Some(directory) = crate::services::running(DIRECTORY_PROGRAM) else { return Ok(Vec::new()) };
++    let Some(directory) = directory_pid() else { return Ok(Vec::new()) };
+     let binder = skyward_binder::driver::Binder::open()?;
+     let started = skyward_sys::props(SERVICE_PIDS);
+     let mut out = Vec::new();
+@@ -334,17 +376,44 @@ fn say_framework(dir: &Path) -> Result<usize> {
+ /// Wait until the service directory is a new process and takes calls
+ /// again. init is only asked to restart it, so for a moment the one that
+ /// has not read the new descriptions is still the one answering.
++fn directory_pid() -> Option<u32> {
++    skyward_sys::prop("init.svc_debug_pid.servicemanager")
++        .and_then(|pid| pid.parse().ok())
++        .filter(|pid| *pid != 0)
++        .or_else(|| crate::services::running(DIRECTORY_PROGRAM))
++        .or_else(|| crate::services::running("/mnt/system/system/bin/servicemanager"))
++}
++
++fn directory_state(name: &str) -> String {
++    let state = skyward_sys::prop(&format!("init.svc.{name}"));
++    let pid = skyward_sys::prop(&format!("{SERVICE_PIDS}{name}"));
++    format!("{name} state={state:?} pid={pid:?}")
++}
++
++fn start_hardware_directory() -> Result<()> {
++    const NAME: &str = "hwservicemanager";
++    skyward_sys::set_prop("ctl.start", NAME).context("start the hardware service directory through init")?;
++    let until = Instant::now() + REGISTER_TIMEOUT;
++    while Instant::now() < until {
++        if crate::services::registered_hardware(HARDWARE_DIRECTORY) {
++            return Ok(());
++        }
++        std::thread::sleep(Duration::from_millis(100));
++    }
++    anyhow::bail!("the hardware service directory did not answer: {}", directory_state(NAME));
++}
++
+ fn answering_again(was: Option<u32>) -> Result<()> {
+     let until = std::time::Instant::now() + std::time::Duration::from_secs(10);
+     loop {
+-        let now = crate::services::running(DIRECTORY_PROGRAM);
++        let now = directory_pid();
+         // Looking the directory up in itself answers nothing, and that it
+         // answers at all is the whole question.
+-        if now.is_some() && now != was && crate::services::reachable() {
++        if (was.is_none() || now.is_some() && now != was) && crate::services::reachable() {
+             return Ok(());
+         }
+         if std::time::Instant::now() >= until {
+-            anyhow::bail!("the service directory did not come back");
++            anyhow::bail!("the service directory did not answer: {}", directory_state(DIRECTORY_SERVICE));
+         }
+         std::thread::sleep(std::time::Duration::from_millis(100));
+     }
+diff --git a/crates/skyward/src/services.rs b/crates/skyward/src/services.rs
+index 52b8d47..46ba6ef 100644
+--- a/crates/skyward/src/services.rs
++++ b/crates/skyward/src/services.rs
+@@ -44,6 +44,16 @@ const WAITING_CALLERS: libc::c_int = 1 << 30;
+ /// The variable a program's loader reads the folders of its libraries
+ /// from.
+ const LIBRARY_PATH: &str = "LD_LIBRARY_PATH";
++const MARBLE_LINKER: &str = "/apex/com.android.runtime/bin/linker64";
++const MARBLE_KEYMINT: &str = "/vendor/bin/hw/android.hardware.security.keymint-service-qti";
++const MARBLE_CXX: &str = "/mnt/system/system/lib64/libc++.so";
++
++fn uses_marble_linker(path: &str) -> bool {
++    matches!(path,
++        MARBLE_KEYMINT | "/vendor/bin/ssgtzd" |
++        "/vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti")
++        && Path::new("/skyward-data-readonly").exists()
++}
+ 
+ /// Keep each program running, one thread per program: start it, and start
+ /// it again whenever it exits. They are started in the order they are
+@@ -390,9 +400,24 @@ fn run(s: &Service, who: &Credentials, given: &Given) -> Result<String> {
+ /// as `who`. Where init sets it folders of libraries of its own, they are
+ /// searched after those it is given here.
+ fn command(s: &Service, who: &Credentials, given: &Given, handed: &[(String, OwnedFd)]) -> Command {
+-    let mut cmd = Command::new(&s.path);
++    let marble = uses_marble_linker(&s.path);
++    let mut cmd = if marble {
++        let mut loader = Command::new(MARBLE_LINKER);
++        loader.arg(&s.path);
++        loader
++    } else {
++        Command::new(&s.path)
++    };
+     cmd.args(&s.args).current_dir("/").stdin(Stdio::null()).stdout(Stdio::null()).stderr(Stdio::null());
+     let mut libraries = s.libraries.clone();
++    if marble {
++        libraries.retain(|path| path != "/system/lib64");
++        libraries.insert(0, "/apex/com.android.runtime/lib64/bionic".to_string());
++        libraries.push("/mnt/system/system/lib64".to_string());
++        if let Ok(kmsg) = fs::OpenOptions::new().write(true).open("/dev/kmsg") {
++            cmd.stderr(Stdio::from(kmsg));
++        }
++    }
+     for (name, value) in &given.environment {
+         match name == LIBRARY_PATH {
+             true => libraries.push(value.clone()),
+@@ -401,8 +426,17 @@ fn command(s: &Service, who: &Credentials, given: &Given, handed: &[(String, Own
+             }
+         }
+     }
+-    if !libraries.is_empty() {
+-        cmd.env(LIBRARY_PATH, libraries.join(":"));
++    if marble && s.path.starts_with("/vendor/bin/hw/") {
++        // The packed vendor namespace keeps VNDK and system ABI libraries
++        // separate, as they are in the installed system.
++        cmd.env_remove(LIBRARY_PATH).env_remove("LD_PRELOAD");
++    } else {
++        if !libraries.is_empty() {
++            cmd.env(LIBRARY_PATH, libraries.join(":"));
++        }
++        if marble {
++            cmd.env("LD_PRELOAD", MARBLE_CXX);
++        }
+     }
+     for (variable, socket) in handed {
+         cmd.env(variable, socket.as_raw_fd().to_string());
+@@ -515,7 +549,18 @@ pub fn reachable() -> bool {
+ pub fn running(path: &str) -> Option<u32> {
+     fs::read_dir("/proc").ok()?.flatten().find_map(|e| {
+         let pid: u32 = e.file_name().to_str()?.parse().ok()?;
+-        (fs::read_link(e.path().join("exe")).ok()? == Path::new(path)).then_some(pid)
++        let directory = e.path();
++        let executable = fs::read_link(directory.join("exe")).ok()?;
++        if executable == Path::new(path) {
++            return Some(pid);
++        }
++        if executable != Path::new(MARBLE_LINKER) || !uses_marble_linker(path) {
++            return None;
++        }
++        let argv = fs::read(directory.join("cmdline")).ok()?;
++        let mut parts = argv.split(|byte| *byte == 0);
++        let first = parts.next()?;
++        (first == path.as_bytes() || (first == MARBLE_LINKER.as_bytes() && parts.next()? == path.as_bytes())).then_some(pid)
+     })
+ }
+ 

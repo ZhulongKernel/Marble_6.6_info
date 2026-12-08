@@ -1,0 +1,66 @@
+{
+  "package_sha256": "fca202dc679fdcc529f01d90e41332fe25d81b30fc01d17b051da5f594680bcd",
+  "images": {
+    "nova": {
+      "vendor_dlkm": {
+        "bytes": 295698432,
+        "sha256": "5d3c36400923c75d727a568ac9ad823cd4cb76db1a922236f2fded2904771409"
+      },
+      "vendor": {
+        "bytes": 1619030016,
+        "sha256": "7da1e89932e0c2fb5f8e016bbcc73ee0df014a2b746786d9375dbdb4d08bb496"
+      },
+      "dtbo": {
+        "bytes": 25165824,
+        "sha256": "f567e68638fbc6bd6e4aec5906fa891a93dc79c71f7b1d3966cceee15ef877c1"
+      },
+      "vendor_boot": {
+        "bytes": 100663296,
+        "sha256": "281e96107bebe41531f23d975de7359010515e10936cfc2b76b6cb1b4f06c652"
+      },
+      "boot": {
+        "bytes": 201326592,
+        "sha256": "b14e2678c2d9511d10326e040f144606f54f551add84102bf9a335d02fb59c4e"
+      },
+      "recovery": {
+        "bytes": 104857600,
+        "sha256": "18bba2f7ac2e0a7e68824fc246cdfd806acac8a8205424ddefe7fc344f8dda86"
+      },
+      "vbmeta": {
+        "bytes": 131072,
+        "sha256": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6"
+      }
+    }
+  },
+  "vbmeta_flags": 3,
+  "retained_vbmeta": [
+    "nova"
+  ],
+  "disabled_source_fixture": false,
+  "rom_profile": "hypert-os406-marble",
+  "clean_hypert_fixture": false,
+  "overwrite": {
+    "r30-widevine-qseecom-session128-diag-nova-to-r30-session128-ssgtzd-server-req-ab-rootless": {
+      "writes": [
+        "vendor_dlkm",
+        "vendor",
+        "vendor_boot",
+        "boot",
+        "recovery"
+      ],
+      "retained_vbmeta": true,
+      "sizes_unchanged": true
+    },
+    "r30-session128-ssgtzd-server-req-ab-nova-to-r30-session128-ssgtzd-server-req-ab-rootless": {
+      "writes": [
+        "vendor_dlkm",
+        "vendor_boot",
+        "boot",
+        "recovery"
+      ],
+      "retained_vbmeta": true,
+      "sizes_unchanged": true
+    }
+  },
+  "device_tested": false
+}

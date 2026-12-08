@@ -1,0 +1,24 @@
+0
+0
+slot_a_bootable_rc=0
+slot_b_bootable_rc=0
+slot_b_successful_rc=70
+b14e2678c2d9511d10326e040f144606f54f551add84102bf9a335d02fb59c4e  /dev/block/by-name/boot_a
+e4df49671a7195b7b2bf1c0a0aaa712625eb385f46d92991ca0fccb1c197d515  /dev/block/by-name/boot_b
+8cade04076d8f534e0419a2d2f33c7df6bc61e2a8ec8832d33f5c9b43fb786e6  /dev/block/by-name/vendor_boot_a
+3b545d9a62d2db8daf7d0dc55f3d56273949085748fea91bf069787e021dd0cd  /dev/block/by-name/vendor_boot_b
+15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6  /dev/block/by-name/vbmeta_a
+15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6  /dev/block/by-name/vbmeta_b
+18bba2f7ac2e0a7e68824fc246cdfd806acac8a8205424ddefe7fc344f8dda86  /dev/block/by-name/recovery_a
+a42934690520fbba51b929b1978fd2acd2262c8bec0eb59f93a1b3fdedd51b1e  /dev/block/by-name/recovery_b
+lrwxrwxrwx 1 root root 15 1970-09-23 10:44 /dev/block/mapper/vendor_dlkm_a -> /dev/block/dm-6
+    61760 .. 63751 linear super 14340152
+    63752 .. 606207 linear super 14398640
+------------------------
+  Name: vendor_dlkm_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly
+  Extents:
+------------------------
+Super partition layout:
+------------------------

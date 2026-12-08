@@ -1,0 +1,18 @@
+plugins { id 'com.android.application' version '9.0.0' }
+android {
+    namespace 'org.zeroarch.marble.soak'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'org.zeroarch.marble.soak'
+        minSdk 30
+        targetSdk 35
+        versionName '1.0'
+        versionCode 1
+    }
+}
+dependencies {
+    implementation 'androidx.media3:media3-exoplayer:1.8.0'
+    implementation 'androidx.media3:media3-exoplayer-dash:1.8.0'
+    implementation 'androidx.media3:media3-ui:1.8.0'
+    implementation 'androidx.media3:media3-datasource-okhttp:1.8.0'
+}

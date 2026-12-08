@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.zeroarch.marble.drmprobe"
+    android:versionCode="1"
+    android:versionName="1">
+    <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="35" />
+    <application android:label="Marble DRM session probe" android:allowBackup="false" />
+    <instrumentation android:name=".DrmProbe"
+        android:targetPackage="org.zeroarch.marble.drmprobe"
+        android:functionalTest="true" />
+</manifest>

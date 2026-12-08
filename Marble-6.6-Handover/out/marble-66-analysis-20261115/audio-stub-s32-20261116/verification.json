@@ -1,0 +1,22 @@
+{
+  "status": "SIGNED_MODULE_STATIC_PASS_NOT_DEVICE_TESTED",
+  "module_sha256": "71b75f3f65aea15ea536021d19f8c7a8a8c196be4069e6ce3ce78ce92f5ad49e",
+  "original_module_sha256": "fc6188f97b502747649a4d7b007b31f2fa087ca15cea1402abf166f7289a2ce3",
+  "vermagic": "6.6.144-4k-g225ffe72c6f3-dirty SMP preempt mod_unload modversions aarch64",
+  "import_crc_exactly_equal": true,
+  "imports": 6,
+  "module_certificate_verified": true,
+  "kcfi": {
+    "format": "ARM64 4-byte prefix at function-4 with $d/$x ELF mappings",
+    "typed_functions": 4,
+    "entry_type_hashes": {
+      "init_module": "0x36b1c5a6",
+      "cleanup_module": "0xa540670c"
+    },
+    "runtime_cfi_get_offset": 4,
+    "runtime_validation": false
+  },
+  "source_diff": "add S32_LE to playback and capture formats only",
+  "runtime_pcm_acceptance": false,
+  "installable_images_built": false
+}

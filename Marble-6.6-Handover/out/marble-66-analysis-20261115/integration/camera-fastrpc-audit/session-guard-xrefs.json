@@ -1,0 +1,274 @@
+{
+  "stock": {
+    "strings": [
+      [
+        143367,
+        "%s: Session already open on domain %d ! Request unsigned offload before making any RPC calls"
+      ],
+      [
+        20672,
+        "set_unsigned_pd_attribute"
+      ],
+      [
+        29848,
+        ":info: passed: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(um->domain, um->enable))\n"
+      ],
+      [
+        101873,
+        ":error: %d: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(um->domain, um->enable))\n"
+      ],
+      [
+        101960,
+        ":info: passed: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n"
+      ],
+      [
+        123170,
+        ":error: %d: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n"
+      ],
+      [
+        127767,
+        ":info: calling: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(um->domain, um->enable))\n"
+      ],
+      [
+        143166,
+        ":info: calling: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n"
+      ]
+    ],
+    "references": [
+      {
+        "adrp": "0x37f0c",
+        "add": "0x37f10",
+        "string": ":info: calling: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(um->domain, um->enable))\n",
+        "string_va": "0x1f317"
+      },
+      {
+        "adrp": "0x37f34",
+        "add": "0x37f40",
+        "string": ":error: %d: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(um->domain, um->enable))\n",
+        "string_va": "0x18df1"
+      },
+      {
+        "adrp": "0x38ad0",
+        "add": "0x38ad4",
+        "string": ":info: calling: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x22f3e"
+      },
+      {
+        "adrp": "0x38b00",
+        "add": "0x38b04",
+        "string": ":info: passed: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x18e48"
+      },
+      {
+        "adrp": "0x38b18",
+        "add": "0x38b1c",
+        "string": ":info: calling: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x22f3e"
+      },
+      {
+        "adrp": "0x38b4c",
+        "add": "0x38b50",
+        "string": ":info: passed: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x18e48"
+      },
+      {
+        "adrp": "0x38b64",
+        "add": "0x38b68",
+        "string": ":info: calling: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x22f3e"
+      },
+      {
+        "adrp": "0x38b98",
+        "add": "0x38b9c",
+        "string": ":info: passed: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x18e48"
+      },
+      {
+        "adrp": "0x38bb0",
+        "add": "0x38bb4",
+        "string": ":info: calling: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x22f3e"
+      },
+      {
+        "adrp": "0x38be4",
+        "add": "0x38be8",
+        "string": ":info: passed: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x18e48"
+      },
+      {
+        "adrp": "0x38bfc",
+        "add": "0x38c00",
+        "string": ":info: calling: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x22f3e"
+      },
+      {
+        "adrp": "0x38c30",
+        "add": "0x38c34",
+        "string": ":info: passed: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x18e48"
+      },
+      {
+        "adrp": "0x38c48",
+        "add": "0x38c4c",
+        "string": ":info: calling: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x22f3e"
+      },
+      {
+        "adrp": "0x38c7c",
+        "add": "0x38c80",
+        "string": ":info: passed: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x18e48"
+      },
+      {
+        "adrp": "0x38c94",
+        "add": "0x38c98",
+        "string": ":info: calling: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x22f3e"
+      },
+      {
+        "adrp": "0x38cc8",
+        "add": "0x38ccc",
+        "string": ":info: passed: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x18e48"
+      },
+      {
+        "adrp": "0x38ce0",
+        "add": "0x38ce4",
+        "string": ":info: calling: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x22f3e"
+      },
+      {
+        "adrp": "0x38d10",
+        "add": "0x38d18",
+        "string": ":error: %d: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x1e122"
+      },
+      {
+        "adrp": "0x39730",
+        "add": "0x39738",
+        "string": ":info: passed: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(um->domain, um->enable))\n",
+        "string_va": "0x7498"
+      },
+      {
+        "adrp": "0x3991c",
+        "add": "0x39924",
+        "string": ":info: passed: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x18e48"
+      },
+      {
+        "adrp": "0x39d04",
+        "add": "0x39d10",
+        "string": "set_unsigned_pd_attribute",
+        "string_va": "0x50c0"
+      },
+      {
+        "adrp": "0x3a290",
+        "add": "0x3a29c",
+        "string": "%s: Session already open on domain %d ! Request unsigned offload before making any RPC calls",
+        "string_va": "0x23007"
+      }
+    ]
+  },
+  "new": {
+    "strings": [
+      [
+        32168,
+        "%s: Session already open on domain %d ! Request unsigned offload before making any RPC calls"
+      ],
+      [
+        183494,
+        "Error 0x%x: %s: %s session already open on domain %d , enable %d "
+      ],
+      [
+        52170,
+        ":info: passed: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(um->domain, um->enable))\n"
+      ],
+      [
+        52486,
+        "set_unsigned_pd_attribute"
+      ],
+      [
+        62476,
+        ":error: 0x%x: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n"
+      ],
+      [
+        85385,
+        ":error: 0x%x: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(um->domain, um->enable))\n"
+      ],
+      [
+        85474,
+        ":info: calling: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n"
+      ],
+      [
+        101610,
+        ":info: passed: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n"
+      ],
+      [
+        172172,
+        ":info: calling: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(um->domain, um->enable))\n"
+      ]
+    ],
+    "references": [
+      {
+        "adrp": "0x44b94",
+        "add": "0x44b98",
+        "string": ":info: calling: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x14de2"
+      },
+      {
+        "adrp": "0x44b9c",
+        "add": "0x44ba0",
+        "string": ":info: passed: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0x18cea"
+      },
+      {
+        "adrp": "0x44f18",
+        "add": "0x44f1c",
+        "string": ":info: calling: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(um->domain, um->enable))\n",
+        "string_va": "0x2a08c"
+      },
+      {
+        "adrp": "0x44f48",
+        "add": "0x44f4c",
+        "string": ":error: 0x%x: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(um->domain, um->enable))\n",
+        "string_va": "0x14d89"
+      },
+      {
+        "adrp": "0x450e0",
+        "add": "0x450e4",
+        "string": ":error: 0x%x: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(ii, um->enable))\n",
+        "string_va": "0xf40c"
+      },
+      {
+        "adrp": "0x453f8",
+        "add": "0x453fc",
+        "string": ":info: passed: AEE_SUCCESS == (nErr = set_unsigned_pd_attribute(um->domain, um->enable))\n",
+        "string_va": "0xcbca"
+      },
+      {
+        "adrp": "0x45ebc",
+        "add": "0x45ec0",
+        "string": "set_unsigned_pd_attribute",
+        "string_va": "0xcd06"
+      },
+      {
+        "adrp": "0x45f7c",
+        "add": "0x45f80",
+        "string": "Error 0x%x: %s: %s session already open on domain %d , enable %d ",
+        "string_va": "0x2ccc6"
+      },
+      {
+        "adrp": "0x45f84",
+        "add": "0x45f88",
+        "string": "set_unsigned_pd_attribute",
+        "string_va": "0xcd06"
+      },
+      {
+        "adrp": "0x464b0",
+        "add": "0x464b4",
+        "string": "%s: Session already open on domain %d ! Request unsigned offload before making any RPC calls",
+        "string_va": "0x7da8"
+      }
+    ]
+  }
+}

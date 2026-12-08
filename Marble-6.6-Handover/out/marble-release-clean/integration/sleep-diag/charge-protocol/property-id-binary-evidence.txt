@@ -1,0 +1,1013 @@
+=== os2-qti_battery_charger_main.ko ===
+
+<WORKSPACE_ROOT>/out/marble-release-clean/integration/sleep-diag/charge-protocol/os2-qti_battery_charger_main.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+000000000000278c <xm_batt_update_work$98471c6e1b6d322082788f7ed0a47a83>:
+    278c:      	paciasp
+    2790:      	sub	sp, sp, #0x40
+    2794:      	str	x30, [x18], #0x8
+    2798:      	stp	x29, x30, [sp, #0x20]
+    279c:      	stp	x20, x19, [sp, #0x30]
+    27a0:      	add	x29, sp, #0x20
+    27a4:      	adrp	x8, 0x2000 <pen_charge_notifier_work$98471c6e1b6d322082788f7ed0a47a83+0x30>
+		00000000000027a4:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    27a8:      	ldr	x8, [x8]
+		00000000000027a8:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    27ac:      	mov	x10, #0x800a            // =32778
+    27b0:      	mov	x9, #0x5900000000       // =382252089344
+    27b4:      	movk	x10, #0x1, lsl #32
+    27b8:      	stur	x8, [x29, #-0x8]
+    27bc:      	stur	x9, [sp, #0xc]
+    27c0:      	str	wzr, [sp, #0x14]
+    27c4:      	str	x10, [sp]
+    27c8:      	sub	x8, x0, #0x28c
+    27cc:      	ldr	w8, [x8]
+    27d0:      	mov	x19, x0
+    27d4:      	sub	x0, x0, #0x4e0
+    27d8:      	mov	x1, sp
+    27dc:      	mov	w2, #0x18               // =24
+    27e0:      	str	w8, [sp, #0x8]
+    27e4:      	bl	0x27e4 <xm_batt_update_work$98471c6e1b6d322082788f7ed0a47a83+0x58>
+		00000000000027e4:  R_AARCH64_CALL26	.text+0xb04
+    27e8:      	sub	x10, x19, #0x298
+    27ec:      	adrp	x8, 0x2000 <pen_charge_notifier_work$98471c6e1b6d322082788f7ed0a47a83+0x30>
+		00000000000027ec:  R_AARCH64_ADR_PREL_PG_HI21	.bss+0x28
+    27f0:      	adrp	x9, 0x2000 <pen_charge_notifier_work$98471c6e1b6d322082788f7ed0a47a83+0x30>
+		00000000000027f0:  R_AARCH64_ADR_PREL_PG_HI21	.bss+0x2c
+    27f4:      	ldr	x10, [x10]
+    27f8:      	ldrb	w8, [x8]
+		00000000000027f8:  R_AARCH64_LDST8_ABS_LO12_NC	.bss+0x28
+    27fc:      	ldrb	w9, [x9]
+		00000000000027fc:  R_AARCH64_LDST8_ABS_LO12_NC	.bss+0x2c
+    2800:      	adrp	x0, 0x2000 <pen_charge_notifier_work$98471c6e1b6d322082788f7ed0a47a83+0x30>
+		0000000000002800:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1da
+    2804:      	ldr	w10, [x10, #0x164]
+    2808:      	adrp	x1, 0x2000 <pen_charge_notifier_work$98471c6e1b6d322082788f7ed0a47a83+0x30>
+		0000000000002808:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0xa3a
+    280c:      	orr	w8, w8, w9
+    2810:      	tst	w8, #0x1
+    2814:      	mvn	w8, w8
+    2818:      	and	w3, w8, #0x1
+    281c:      	mov	w8, #0x64               // =100
+    2820:      	mov	w11, #0x1388            // =5000
+    2824:      	mov	w9, #0x9c4              // =2500
+    2828:      	mul	w2, w10, w8
+    282c:      	add	x0, x0, #0x0
+		000000000000282c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1da
+    2830:      	add	x1, x1, #0x0
+		0000000000002830:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0xa3a
+    2834:      	csel	x20, x9, x11, ne
+    2838:      	bl	0x2838 <xm_batt_update_work$98471c6e1b6d322082788f7ed0a47a83+0xac>
+		0000000000002838:  R_AARCH64_CALL26	printk
+    283c:      	adrp	x8, 0x2000 <pen_charge_notifier_work$98471c6e1b6d322082788f7ed0a47a83+0x30>
+		000000000000283c:  R_AARCH64_ADR_PREL_PG_HI21	system_wq
+    2840:      	ldr	x1, [x8]
+		0000000000002840:  R_AARCH64_LDST64_ABS_LO12_NC	system_wq
+    2844:      	mov	w0, #0x20               // =32
+    2848:      	mov	x2, x19
+    284c:      	mov	x3, x20
+    2850:      	bl	0x2850 <xm_batt_update_work$98471c6e1b6d322082788f7ed0a47a83+0xc4>
+		0000000000002850:  R_AARCH64_CALL26	queue_delayed_work_on
+    2854:      	adrp	x9, 0x2000 <pen_charge_notifier_work$98471c6e1b6d322082788f7ed0a47a83+0x30>
+		0000000000002854:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    2858:      	ldur	x8, [x29, #-0x8]
+    285c:      	ldr	x9, [x9]
+		000000000000285c:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    2860:      	cmp	x9, x8
+    2864:      	b.ne	0x2880 <xm_batt_update_work$98471c6e1b6d322082788f7ed0a47a83+0xf4>
+    2868:      	ldp	x29, x30, [sp, #0x20]
+    286c:      	ldp	x20, x19, [sp, #0x30]
+    2870:      	ldr	x30, [x18, #-0x8]!
+    2874:      	add	sp, sp, #0x40
+    2878:      	autiasp
+    287c:      	ret
+    2880:      	bl	0x2880 <xm_batt_update_work$98471c6e1b6d322082788f7ed0a47a83+0xf4>
+		0000000000002880:  R_AARCH64_CALL26	__stack_chk_fail
+
+0000000000006cf0 <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83>:
+    6cf0:      	paciasp
+    6cf4:      	sub	sp, sp, #0x40
+    6cf8:      	str	x30, [x18], #0x8
+    6cfc:      	stp	x29, x30, [sp, #0x20]
+    6d00:      	stp	x20, x19, [sp, #0x30]
+    6d04:      	add	x29, sp, #0x20
+    6d08:      	adrp	x8, 0x6000 <restrict_cur_store$98471c6e1b6d322082788f7ed0a47a83+0xf8>
+		0000000000006d08:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    6d0c:      	ldr	x8, [x8]
+		0000000000006d0c:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    6d10:      	mov	x10, #0x800a            // =32778
+    6d14:      	mov	x9, #0x600000000        // =25769803776
+    6d18:      	movk	x10, #0x1, lsl #32
+    6d1c:      	stur	x8, [x29, #-0x8]
+    6d20:      	stur	x9, [sp, #0xc]
+    6d24:      	str	wzr, [sp, #0x14]
+    6d28:      	str	x10, [sp]
+    6d2c:      	ldr	w8, [x0, #0x24c]
+    6d30:      	sub	x20, x0, #0x8
+    6d34:      	mov	x19, x2
+    6d38:      	mov	x1, sp
+    6d3c:      	mov	w2, #0x18               // =24
+    6d40:      	mov	x0, x20
+    6d44:      	str	w8, [sp, #0x8]
+    6d48:      	bl	0x6d48 <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83+0x58>
+		0000000000006d48:  R_AARCH64_CALL26	.text+0xb04
+    6d4c:      	tbnz	w0, #0x1f, 0x6d6c <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83+0x7c>
+    6d50:      	ldr	x8, [x20, #0x248]
+    6d54:      	adrp	x2, 0x6000 <restrict_cur_store$98471c6e1b6d322082788f7ed0a47a83+0xf8>
+		0000000000006d54:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0xaec
+    6d58:      	add	x2, x2, #0x0
+		0000000000006d58:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0xaec
+    6d5c:      	mov	w1, #0x1000             // =4096
+    6d60:      	ldr	w3, [x8, #0x18]
+    6d64:      	mov	x0, x19
+    6d68:      	bl	0x6d68 <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83+0x78>
+		0000000000006d68:  R_AARCH64_CALL26	scnprintf
+    6d6c:      	adrp	x9, 0x6000 <restrict_cur_store$98471c6e1b6d322082788f7ed0a47a83+0xf8>
+		0000000000006d6c:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    6d70:      	ldur	x8, [x29, #-0x8]
+    6d74:      	ldr	x9, [x9]
+		0000000000006d74:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    6d78:      	cmp	x9, x8
+    6d7c:      	b.ne	0x6d9c <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83+0xac>
+    6d80:      	ldp	x29, x30, [sp, #0x20]
+    6d84:      	ldp	x20, x19, [sp, #0x30]
+    6d88:      	ldr	x30, [x18, #-0x8]!
+    6d8c:      	sxtw	x0, w0
+    6d90:      	add	sp, sp, #0x40
+    6d94:      	autiasp
+    6d98:      	ret
+    6d9c:      	bl	0x6d9c <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83+0xac>
+		0000000000006d9c:  R_AARCH64_CALL26	__stack_chk_fail
+
+0000000000006da0 <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83>:
+    6da0:      	paciasp
+    6da4:      	sub	sp, sp, #0x50
+    6da8:      	str	x30, [x18], #0x8
+    6dac:      	stp	x29, x30, [sp, #0x30]
+    6db0:      	stp	x20, x19, [sp, #0x40]
+    6db4:      	add	x29, sp, #0x30
+    6db8:      	adrp	x9, 0x6000 <restrict_cur_store$98471c6e1b6d322082788f7ed0a47a83+0xf8>
+		0000000000006db8:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    6dbc:      	ldr	x9, [x9]
+		0000000000006dbc:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    6dc0:      	mov	x8, x2
+    6dc4:      	mov	x20, x0
+    6dc8:      	add	x2, sp, #0xc
+    6dcc:      	mov	w1, #0xa                // =10
+    6dd0:      	mov	x0, x8
+    6dd4:      	mov	x19, x3
+    6dd8:      	stur	x9, [x29, #-0x8]
+    6ddc:      	str	wzr, [sp, #0xc]
+    6de0:      	bl	0x6de0 <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83+0x40>
+		0000000000006de0:  R_AARCH64_CALL26	kstrtoint
+    6de4:      	cbz	w0, 0x6df0 <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83+0x50>
+    6de8:      	mov	x0, #-0x16              // =-22
+    6dec:      	b	0x6e30 <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83+0x90>
+    6df0:      	ldr	w8, [sp, #0xc]
+    6df4:      	mov	x10, #0x800a            // =32778
+    6df8:      	mov	x9, #0x600000000        // =25769803776
+    6dfc:      	movk	x10, #0x1, lsl #32
+    6e00:      	sub	x0, x20, #0x8
+    6e04:      	stur	x9, [sp, #0x1c]
+    6e08:      	str	w8, [sp, #0x24]
+    6e0c:      	str	x10, [sp, #0x10]
+    6e10:      	ldr	w8, [x0, #0x258]
+    6e14:      	add	x1, sp, #0x10
+    6e18:      	mov	w2, #0x18               // =24
+    6e1c:      	str	w8, [sp, #0x18]
+    6e20:      	bl	0x6e20 <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83+0x80>
+		0000000000006e20:  R_AARCH64_CALL26	.text+0xb04
+    6e24:      	sxtw	x8, w0
+    6e28:      	cmp	w0, #0x0
+    6e2c:      	csel	x0, x8, x19, lt
+    6e30:      	adrp	x9, 0x6000 <restrict_cur_store$98471c6e1b6d322082788f7ed0a47a83+0xf8>
+		0000000000006e30:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    6e34:      	ldur	x8, [x29, #-0x8]
+    6e38:      	ldr	x9, [x9]
+		0000000000006e38:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    6e3c:      	cmp	x9, x8
+    6e40:      	b.ne	0x6e5c <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83+0xbc>
+    6e44:      	ldp	x29, x30, [sp, #0x30]
+    6e48:      	ldp	x20, x19, [sp, #0x40]
+    6e4c:      	ldr	x30, [x18, #-0x8]!
+    6e50:      	add	sp, sp, #0x50
+    6e54:      	autiasp
+    6e58:      	ret
+    6e5c:      	bl	0x6e5c <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83+0xbc>
+		0000000000006e5c:  R_AARCH64_CALL26	__stack_chk_fail
+
+0000000000009ccc <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83>:
+    9ccc:      	paciasp
+    9cd0:      	sub	sp, sp, #0x40
+    9cd4:      	str	x30, [x18], #0x8
+    9cd8:      	stp	x29, x30, [sp, #0x20]
+    9cdc:      	stp	x20, x19, [sp, #0x30]
+    9ce0:      	add	x29, sp, #0x20
+    9ce4:      	adrp	x8, 0x9000 <quick_charge_type_show$98471c6e1b6d322082788f7ed0a47a83+0x10c>
+		0000000000009ce4:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    9ce8:      	ldr	x8, [x8]
+		0000000000009ce8:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    9cec:      	mov	x10, #0x800a            // =32778
+    9cf0:      	mov	x9, #0x5700000000       // =373662154752
+    9cf4:      	movk	x10, #0x1, lsl #32
+    9cf8:      	stur	x8, [x29, #-0x8]
+    9cfc:      	stur	x9, [sp, #0xc]
+    9d00:      	str	wzr, [sp, #0x14]
+    9d04:      	str	x10, [sp]
+    9d08:      	ldr	w8, [x0, #0x24c]
+    9d0c:      	sub	x20, x0, #0x8
+    9d10:      	mov	x19, x2
+    9d14:      	mov	x1, sp
+    9d18:      	mov	w2, #0x18               // =24
+    9d1c:      	mov	x0, x20
+    9d20:      	str	w8, [sp, #0x8]
+    9d24:      	bl	0x9d24 <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83+0x58>
+		0000000000009d24:  R_AARCH64_CALL26	.text+0xb04
+    9d28:      	tbnz	w0, #0x1f, 0x9d5c <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83+0x90>
+    9d2c:      	ldr	x8, [x20, #0x248]
+    9d30:      	ldr	w8, [x8, #0x15c]
+    9d34:      	cmp	w8, #0x9
+    9d38:      	b.hi	0x9d90 <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83+0xc4>
+    9d3c:      	adrp	x9, 0x9000 <quick_charge_type_show$98471c6e1b6d322082788f7ed0a47a83+0x10c>
+		0000000000009d3c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x36d0
+    9d40:      	add	x9, x9, #0x0
+		0000000000009d40:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x36d0
+    9d44:      	ldr	x3, [x9, x8, lsl #3]
+    9d48:      	adrp	x2, 0x9000 <quick_charge_type_show$98471c6e1b6d322082788f7ed0a47a83+0x10c>
+		0000000000009d48:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x2d66
+    9d4c:      	add	x2, x2, #0x0
+		0000000000009d4c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x2d66
+    9d50:      	mov	w1, #0x1000             // =4096
+    9d54:      	mov	x0, x19
+    9d58:      	bl	0x9d58 <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83+0x8c>
+		0000000000009d58:  R_AARCH64_CALL26	scnprintf
+    9d5c:      	adrp	x9, 0x9000 <quick_charge_type_show$98471c6e1b6d322082788f7ed0a47a83+0x10c>
+		0000000000009d5c:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    9d60:      	ldur	x8, [x29, #-0x8]
+    9d64:      	ldr	x9, [x9]
+		0000000000009d64:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    9d68:      	cmp	x9, x8
+    9d6c:      	b.ne	0x9d8c <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83+0xc0>
+    9d70:      	ldp	x29, x30, [sp, #0x20]
+    9d74:      	ldp	x20, x19, [sp, #0x30]
+    9d78:      	ldr	x30, [x18, #-0x8]!
+    9d7c:      	sxtw	x0, w0
+    9d80:      	add	sp, sp, #0x40
+    9d84:      	autiasp
+    9d88:      	ret
+    9d8c:      	bl	0x9d8c <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83+0xc0>
+		0000000000009d8c:  R_AARCH64_CALL26	__stack_chk_fail
+    9d90:      	brk	#0x5512
+
+000000000000d7a8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83>:
+    d7a8:      	paciasp
+    d7ac:      	sub	sp, sp, #0x40
+    d7b0:      	str	x30, [x18], #0x8
+    d7b4:      	stp	x29, x30, [sp, #0x20]
+    d7b8:      	stp	x20, x19, [sp, #0x30]
+    d7bc:      	add	x29, sp, #0x20
+    d7c0:      	adrp	x8, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d7c0:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    d7c4:      	ldr	x8, [x8]
+		000000000000d7c4:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    d7c8:      	stur	x8, [x29, #-0x8]
+    d7cc:      	cbz	x1, 0xd8f8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x150>
+    d7d0:      	ldrb	w8, [x1, #0xc]
+    d7d4:      	cbz	w8, 0xd804 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x5c>
+    d7d8:      	adrp	x9, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d7d8:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    d7dc:      	ldur	x8, [x29, #-0x8]
+    d7e0:      	ldr	x9, [x9]
+		000000000000d7e0:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    d7e4:      	cmp	x9, x8
+    d7e8:      	b.ne	0xd910 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x168>
+    d7ec:      	ldp	x29, x30, [sp, #0x20]
+    d7f0:      	ldp	x20, x19, [sp, #0x30]
+    d7f4:      	ldr	x30, [x18, #-0x8]!
+    d7f8:      	add	sp, sp, #0x40
+    d7fc:      	autiasp
+    d800:      	ret
+    d804:      	mov	x19, x2
+    d808:      	cmp	w0, #0x2
+    d80c:      	b.eq	0xd8a0 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0xf8>
+    d810:      	cmp	w0, #0x1
+    d814:      	b.ne	0xd7d8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x30>
+    d818:      	ldr	w8, [x1]
+    d81c:      	sub	w8, w8, #0x1
+    d820:      	cmp	w8, #0x2
+    d824:      	b.hi	0xd7d8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x30>
+    d828:      	tst	w8, #0x1
+    d82c:      	mov	x10, #0x800a            // =32778
+    d830:      	and	w8, w8, #0x1
+    d834:      	adrp	x20, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d834:  R_AARCH64_ADR_PREL_PG_HI21	.bss+0x28
+    d838:      	mov	x9, #0x2a00000000       // =180388626432
+    d83c:      	movk	x10, #0x1, lsl #32
+    d840:      	cset	w11, eq
+    d844:      	strb	w8, [x20]
+		000000000000d844:  R_AARCH64_LDST8_ABS_LO12_NC	.bss+0x28
+    d848:      	stur	x9, [sp, #0xc]
+    d84c:      	str	w11, [sp, #0x14]
+    d850:      	str	x10, [sp]
+    d854:      	ldr	w8, [x19, #0x258]
+    d858:      	mov	x1, sp
+    d85c:      	mov	w2, #0x18               // =24
+    d860:      	mov	x0, x19
+    d864:      	str	w8, [sp, #0x8]
+    d868:      	bl	0xd868 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0xc0>
+		000000000000d868:  R_AARCH64_CALL26	.text+0xb04
+    d86c:      	tbz	w0, #0x1f, 0xd888 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0xe0>
+    d870:      	adrp	x1, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d870:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x28d6
+    d874:      	adrp	x0, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d874:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1723
+    d878:      	add	x1, x1, #0x0
+		000000000000d878:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x28d6
+    d87c:      	add	x0, x0, #0x0
+		000000000000d87c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1723
+    d880:      	mov	x2, x1
+    d884:      	bl	0xd884 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0xdc>
+		000000000000d884:  R_AARCH64_CALL26	printk
+    d888:      	ldrb	w8, [x20]
+		000000000000d888:  R_AARCH64_LDST8_ABS_LO12_NC	.bss+0x28
+    d88c:      	adrp	x0, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d88c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1e81
+    d890:      	add	x0, x0, #0x0
+		000000000000d890:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1e81
+    d894:      	mvn	w8, w8
+    d898:      	and	w2, w8, #0x1
+    d89c:      	b	0xd8cc <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x124>
+    d8a0:      	ldr	w8, [x1]
+    d8a4:      	sub	w8, w8, #0x1
+    d8a8:      	cmp	w8, #0x2
+    d8ac:      	b.hi	0xd7d8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x30>
+    d8b0:      	tst	w8, #0x1
+    d8b4:      	adrp	x0, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d8b4:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4f3
+    d8b8:      	and	w8, w8, #0x1
+    d8bc:      	adrp	x9, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d8bc:  R_AARCH64_ADR_PREL_PG_HI21	.bss+0x2c
+    d8c0:      	cset	w2, eq
+    d8c4:      	add	x0, x0, #0x0
+		000000000000d8c4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4f3
+    d8c8:      	strb	w8, [x9]
+		000000000000d8c8:  R_AARCH64_LDST8_ABS_LO12_NC	.bss+0x2c
+    d8cc:      	adrp	x1, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d8cc:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x28d6
+    d8d0:      	add	x1, x1, #0x0
+		000000000000d8d0:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x28d6
+    d8d4:      	bl	0xd8d4 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x12c>
+		000000000000d8d4:  R_AARCH64_CALL26	printk
+    d8d8:      	ldrb	w8, [x19, #0x826]
+    d8dc:      	cbnz	w8, 0xd7d8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x30>
+    d8e0:      	adrp	x8, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d8e0:  R_AARCH64_ADR_PREL_PG_HI21	system_wq
+    d8e4:      	ldr	x1, [x8]
+		000000000000d8e4:  R_AARCH64_LDST64_ABS_LO12_NC	system_wq
+    d8e8:      	add	x2, x19, #0x330
+    d8ec:      	mov	w0, #0x20               // =32
+    d8f0:      	bl	0xd8f0 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x148>
+		000000000000d8f0:  R_AARCH64_CALL26	queue_work_on
+    d8f4:      	b	0xd7d8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x30>
+    d8f8:      	adrp	x0, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d8f8:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1a60
+    d8fc:      	adrp	x1, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d8fc:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x28d6
+    d900:      	add	x0, x0, #0x0
+		000000000000d900:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1a60
+    d904:      	add	x1, x1, #0x0
+		000000000000d904:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x28d6
+    d908:      	bl	0xd908 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x160>
+		000000000000d908:  R_AARCH64_CALL26	printk
+    d90c:      	b	0xd7d8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x30>
+    d910:      	bl	0xd910 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x168>
+		000000000000d910:  R_AARCH64_CALL26	__stack_chk_fail
+=== os3-qti_battery_charger_main.ko ===
+
+<WORKSPACE_ROOT>/out/marble-release-clean/integration/sleep-diag/charge-protocol/os3-qti_battery_charger_main.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+000000000000278c <xm_batt_update_work$98471c6e1b6d322082788f7ed0a47a83>:
+    278c:      	paciasp
+    2790:      	sub	sp, sp, #0x40
+    2794:      	str	x30, [x18], #0x8
+    2798:      	stp	x29, x30, [sp, #0x20]
+    279c:      	stp	x20, x19, [sp, #0x30]
+    27a0:      	add	x29, sp, #0x20
+    27a4:      	adrp	x8, 0x2000 <pen_charge_notifier_work$98471c6e1b6d322082788f7ed0a47a83+0x30>
+		00000000000027a4:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    27a8:      	ldr	x8, [x8]
+		00000000000027a8:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    27ac:      	mov	x10, #0x800a            // =32778
+    27b0:      	mov	x9, #0x5900000000       // =382252089344
+    27b4:      	movk	x10, #0x1, lsl #32
+    27b8:      	stur	x8, [x29, #-0x8]
+    27bc:      	stur	x9, [sp, #0xc]
+    27c0:      	str	wzr, [sp, #0x14]
+    27c4:      	str	x10, [sp]
+    27c8:      	sub	x8, x0, #0x28c
+    27cc:      	ldr	w8, [x8]
+    27d0:      	mov	x19, x0
+    27d4:      	sub	x0, x0, #0x4e0
+    27d8:      	mov	x1, sp
+    27dc:      	mov	w2, #0x18               // =24
+    27e0:      	str	w8, [sp, #0x8]
+    27e4:      	bl	0x27e4 <xm_batt_update_work$98471c6e1b6d322082788f7ed0a47a83+0x58>
+		00000000000027e4:  R_AARCH64_CALL26	.text+0xb04
+    27e8:      	sub	x10, x19, #0x298
+    27ec:      	adrp	x8, 0x2000 <pen_charge_notifier_work$98471c6e1b6d322082788f7ed0a47a83+0x30>
+		00000000000027ec:  R_AARCH64_ADR_PREL_PG_HI21	.bss+0x28
+    27f0:      	adrp	x9, 0x2000 <pen_charge_notifier_work$98471c6e1b6d322082788f7ed0a47a83+0x30>
+		00000000000027f0:  R_AARCH64_ADR_PREL_PG_HI21	.bss+0x2c
+    27f4:      	ldr	x10, [x10]
+    27f8:      	ldrb	w8, [x8]
+		00000000000027f8:  R_AARCH64_LDST8_ABS_LO12_NC	.bss+0x28
+    27fc:      	ldrb	w9, [x9]
+		00000000000027fc:  R_AARCH64_LDST8_ABS_LO12_NC	.bss+0x2c
+    2800:      	adrp	x0, 0x2000 <pen_charge_notifier_work$98471c6e1b6d322082788f7ed0a47a83+0x30>
+		0000000000002800:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1da
+    2804:      	ldr	w10, [x10, #0x164]
+    2808:      	adrp	x1, 0x2000 <pen_charge_notifier_work$98471c6e1b6d322082788f7ed0a47a83+0x30>
+		0000000000002808:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0xa3a
+    280c:      	orr	w8, w8, w9
+    2810:      	tst	w8, #0x1
+    2814:      	mvn	w8, w8
+    2818:      	and	w3, w8, #0x1
+    281c:      	mov	w8, #0x64               // =100
+    2820:      	mov	w11, #0x1388            // =5000
+    2824:      	mov	w9, #0x9c4              // =2500
+    2828:      	mul	w2, w10, w8
+    282c:      	add	x0, x0, #0x0
+		000000000000282c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1da
+    2830:      	add	x1, x1, #0x0
+		0000000000002830:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0xa3a
+    2834:      	csel	x20, x9, x11, ne
+    2838:      	bl	0x2838 <xm_batt_update_work$98471c6e1b6d322082788f7ed0a47a83+0xac>
+		0000000000002838:  R_AARCH64_CALL26	printk
+    283c:      	adrp	x8, 0x2000 <pen_charge_notifier_work$98471c6e1b6d322082788f7ed0a47a83+0x30>
+		000000000000283c:  R_AARCH64_ADR_PREL_PG_HI21	system_wq
+    2840:      	ldr	x1, [x8]
+		0000000000002840:  R_AARCH64_LDST64_ABS_LO12_NC	system_wq
+    2844:      	mov	w0, #0x20               // =32
+    2848:      	mov	x2, x19
+    284c:      	mov	x3, x20
+    2850:      	bl	0x2850 <xm_batt_update_work$98471c6e1b6d322082788f7ed0a47a83+0xc4>
+		0000000000002850:  R_AARCH64_CALL26	queue_delayed_work_on
+    2854:      	adrp	x9, 0x2000 <pen_charge_notifier_work$98471c6e1b6d322082788f7ed0a47a83+0x30>
+		0000000000002854:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    2858:      	ldur	x8, [x29, #-0x8]
+    285c:      	ldr	x9, [x9]
+		000000000000285c:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    2860:      	cmp	x9, x8
+    2864:      	b.ne	0x2880 <xm_batt_update_work$98471c6e1b6d322082788f7ed0a47a83+0xf4>
+    2868:      	ldp	x29, x30, [sp, #0x20]
+    286c:      	ldp	x20, x19, [sp, #0x30]
+    2870:      	ldr	x30, [x18, #-0x8]!
+    2874:      	add	sp, sp, #0x40
+    2878:      	autiasp
+    287c:      	ret
+    2880:      	bl	0x2880 <xm_batt_update_work$98471c6e1b6d322082788f7ed0a47a83+0xf4>
+		0000000000002880:  R_AARCH64_CALL26	__stack_chk_fail
+
+0000000000006cf0 <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83>:
+    6cf0:      	paciasp
+    6cf4:      	sub	sp, sp, #0x40
+    6cf8:      	str	x30, [x18], #0x8
+    6cfc:      	stp	x29, x30, [sp, #0x20]
+    6d00:      	stp	x20, x19, [sp, #0x30]
+    6d04:      	add	x29, sp, #0x20
+    6d08:      	adrp	x8, 0x6000 <restrict_cur_store$98471c6e1b6d322082788f7ed0a47a83+0xf8>
+		0000000000006d08:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    6d0c:      	ldr	x8, [x8]
+		0000000000006d0c:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    6d10:      	mov	x10, #0x800a            // =32778
+    6d14:      	mov	x9, #0x600000000        // =25769803776
+    6d18:      	movk	x10, #0x1, lsl #32
+    6d1c:      	stur	x8, [x29, #-0x8]
+    6d20:      	stur	x9, [sp, #0xc]
+    6d24:      	str	wzr, [sp, #0x14]
+    6d28:      	str	x10, [sp]
+    6d2c:      	ldr	w8, [x0, #0x24c]
+    6d30:      	sub	x20, x0, #0x8
+    6d34:      	mov	x19, x2
+    6d38:      	mov	x1, sp
+    6d3c:      	mov	w2, #0x18               // =24
+    6d40:      	mov	x0, x20
+    6d44:      	str	w8, [sp, #0x8]
+    6d48:      	bl	0x6d48 <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83+0x58>
+		0000000000006d48:  R_AARCH64_CALL26	.text+0xb04
+    6d4c:      	tbnz	w0, #0x1f, 0x6d6c <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83+0x7c>
+    6d50:      	ldr	x8, [x20, #0x248]
+    6d54:      	adrp	x2, 0x6000 <restrict_cur_store$98471c6e1b6d322082788f7ed0a47a83+0xf8>
+		0000000000006d54:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0xaec
+    6d58:      	add	x2, x2, #0x0
+		0000000000006d58:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0xaec
+    6d5c:      	mov	w1, #0x1000             // =4096
+    6d60:      	ldr	w3, [x8, #0x18]
+    6d64:      	mov	x0, x19
+    6d68:      	bl	0x6d68 <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83+0x78>
+		0000000000006d68:  R_AARCH64_CALL26	scnprintf
+    6d6c:      	adrp	x9, 0x6000 <restrict_cur_store$98471c6e1b6d322082788f7ed0a47a83+0xf8>
+		0000000000006d6c:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    6d70:      	ldur	x8, [x29, #-0x8]
+    6d74:      	ldr	x9, [x9]
+		0000000000006d74:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    6d78:      	cmp	x9, x8
+    6d7c:      	b.ne	0x6d9c <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83+0xac>
+    6d80:      	ldp	x29, x30, [sp, #0x20]
+    6d84:      	ldp	x20, x19, [sp, #0x30]
+    6d88:      	ldr	x30, [x18, #-0x8]!
+    6d8c:      	sxtw	x0, w0
+    6d90:      	add	sp, sp, #0x40
+    6d94:      	autiasp
+    6d98:      	ret
+    6d9c:      	bl	0x6d9c <vbus_disable_show$98471c6e1b6d322082788f7ed0a47a83+0xac>
+		0000000000006d9c:  R_AARCH64_CALL26	__stack_chk_fail
+
+0000000000006da0 <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83>:
+    6da0:      	paciasp
+    6da4:      	sub	sp, sp, #0x50
+    6da8:      	str	x30, [x18], #0x8
+    6dac:      	stp	x29, x30, [sp, #0x30]
+    6db0:      	stp	x20, x19, [sp, #0x40]
+    6db4:      	add	x29, sp, #0x30
+    6db8:      	adrp	x9, 0x6000 <restrict_cur_store$98471c6e1b6d322082788f7ed0a47a83+0xf8>
+		0000000000006db8:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    6dbc:      	ldr	x9, [x9]
+		0000000000006dbc:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    6dc0:      	mov	x8, x2
+    6dc4:      	mov	x20, x0
+    6dc8:      	add	x2, sp, #0xc
+    6dcc:      	mov	w1, #0xa                // =10
+    6dd0:      	mov	x0, x8
+    6dd4:      	mov	x19, x3
+    6dd8:      	stur	x9, [x29, #-0x8]
+    6ddc:      	str	wzr, [sp, #0xc]
+    6de0:      	bl	0x6de0 <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83+0x40>
+		0000000000006de0:  R_AARCH64_CALL26	kstrtoint
+    6de4:      	cbz	w0, 0x6df0 <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83+0x50>
+    6de8:      	mov	x0, #-0x16              // =-22
+    6dec:      	b	0x6e30 <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83+0x90>
+    6df0:      	ldr	w8, [sp, #0xc]
+    6df4:      	mov	x10, #0x800a            // =32778
+    6df8:      	mov	x9, #0x600000000        // =25769803776
+    6dfc:      	movk	x10, #0x1, lsl #32
+    6e00:      	sub	x0, x20, #0x8
+    6e04:      	stur	x9, [sp, #0x1c]
+    6e08:      	str	w8, [sp, #0x24]
+    6e0c:      	str	x10, [sp, #0x10]
+    6e10:      	ldr	w8, [x0, #0x258]
+    6e14:      	add	x1, sp, #0x10
+    6e18:      	mov	w2, #0x18               // =24
+    6e1c:      	str	w8, [sp, #0x18]
+    6e20:      	bl	0x6e20 <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83+0x80>
+		0000000000006e20:  R_AARCH64_CALL26	.text+0xb04
+    6e24:      	sxtw	x8, w0
+    6e28:      	cmp	w0, #0x0
+    6e2c:      	csel	x0, x8, x19, lt
+    6e30:      	adrp	x9, 0x6000 <restrict_cur_store$98471c6e1b6d322082788f7ed0a47a83+0xf8>
+		0000000000006e30:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    6e34:      	ldur	x8, [x29, #-0x8]
+    6e38:      	ldr	x9, [x9]
+		0000000000006e38:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    6e3c:      	cmp	x9, x8
+    6e40:      	b.ne	0x6e5c <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83+0xbc>
+    6e44:      	ldp	x29, x30, [sp, #0x30]
+    6e48:      	ldp	x20, x19, [sp, #0x40]
+    6e4c:      	ldr	x30, [x18, #-0x8]!
+    6e50:      	add	sp, sp, #0x50
+    6e54:      	autiasp
+    6e58:      	ret
+    6e5c:      	bl	0x6e5c <vbus_disable_store$98471c6e1b6d322082788f7ed0a47a83+0xbc>
+		0000000000006e5c:  R_AARCH64_CALL26	__stack_chk_fail
+
+0000000000009ccc <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83>:
+    9ccc:      	paciasp
+    9cd0:      	sub	sp, sp, #0x40
+    9cd4:      	str	x30, [x18], #0x8
+    9cd8:      	stp	x29, x30, [sp, #0x20]
+    9cdc:      	stp	x20, x19, [sp, #0x30]
+    9ce0:      	add	x29, sp, #0x20
+    9ce4:      	adrp	x8, 0x9000 <quick_charge_type_show$98471c6e1b6d322082788f7ed0a47a83+0x10c>
+		0000000000009ce4:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    9ce8:      	ldr	x8, [x8]
+		0000000000009ce8:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    9cec:      	mov	x10, #0x800a            // =32778
+    9cf0:      	mov	x9, #0x5700000000       // =373662154752
+    9cf4:      	movk	x10, #0x1, lsl #32
+    9cf8:      	stur	x8, [x29, #-0x8]
+    9cfc:      	stur	x9, [sp, #0xc]
+    9d00:      	str	wzr, [sp, #0x14]
+    9d04:      	str	x10, [sp]
+    9d08:      	ldr	w8, [x0, #0x24c]
+    9d0c:      	sub	x20, x0, #0x8
+    9d10:      	mov	x19, x2
+    9d14:      	mov	x1, sp
+    9d18:      	mov	w2, #0x18               // =24
+    9d1c:      	mov	x0, x20
+    9d20:      	str	w8, [sp, #0x8]
+    9d24:      	bl	0x9d24 <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83+0x58>
+		0000000000009d24:  R_AARCH64_CALL26	.text+0xb04
+    9d28:      	tbnz	w0, #0x1f, 0x9d5c <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83+0x90>
+    9d2c:      	ldr	x8, [x20, #0x248]
+    9d30:      	ldr	w8, [x8, #0x15c]
+    9d34:      	cmp	w8, #0x9
+    9d38:      	b.hi	0x9d90 <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83+0xc4>
+    9d3c:      	adrp	x9, 0x9000 <quick_charge_type_show$98471c6e1b6d322082788f7ed0a47a83+0x10c>
+		0000000000009d3c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x36d0
+    9d40:      	add	x9, x9, #0x0
+		0000000000009d40:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x36d0
+    9d44:      	ldr	x3, [x9, x8, lsl #3]
+    9d48:      	adrp	x2, 0x9000 <quick_charge_type_show$98471c6e1b6d322082788f7ed0a47a83+0x10c>
+		0000000000009d48:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x2d66
+    9d4c:      	add	x2, x2, #0x0
+		0000000000009d4c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x2d66
+    9d50:      	mov	w1, #0x1000             // =4096
+    9d54:      	mov	x0, x19
+    9d58:      	bl	0x9d58 <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83+0x8c>
+		0000000000009d58:  R_AARCH64_CALL26	scnprintf
+    9d5c:      	adrp	x9, 0x9000 <quick_charge_type_show$98471c6e1b6d322082788f7ed0a47a83+0x10c>
+		0000000000009d5c:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    9d60:      	ldur	x8, [x29, #-0x8]
+    9d64:      	ldr	x9, [x9]
+		0000000000009d64:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    9d68:      	cmp	x9, x8
+    9d6c:      	b.ne	0x9d8c <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83+0xc0>
+    9d70:      	ldp	x29, x30, [sp, #0x20]
+    9d74:      	ldp	x20, x19, [sp, #0x30]
+    9d78:      	ldr	x30, [x18, #-0x8]!
+    9d7c:      	sxtw	x0, w0
+    9d80:      	add	sp, sp, #0x40
+    9d84:      	autiasp
+    9d88:      	ret
+    9d8c:      	bl	0x9d8c <typec_mode_show$98471c6e1b6d322082788f7ed0a47a83+0xc0>
+		0000000000009d8c:  R_AARCH64_CALL26	__stack_chk_fail
+    9d90:      	brk	#0x5512
+
+000000000000d7a8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83>:
+    d7a8:      	paciasp
+    d7ac:      	sub	sp, sp, #0x40
+    d7b0:      	str	x30, [x18], #0x8
+    d7b4:      	stp	x29, x30, [sp, #0x20]
+    d7b8:      	stp	x20, x19, [sp, #0x30]
+    d7bc:      	add	x29, sp, #0x20
+    d7c0:      	adrp	x8, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d7c0:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    d7c4:      	ldr	x8, [x8]
+		000000000000d7c4:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    d7c8:      	stur	x8, [x29, #-0x8]
+    d7cc:      	cbz	x1, 0xd8f8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x150>
+    d7d0:      	ldrb	w8, [x1, #0xc]
+    d7d4:      	cbz	w8, 0xd804 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x5c>
+    d7d8:      	adrp	x9, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d7d8:  R_AARCH64_ADR_PREL_PG_HI21	__stack_chk_guard
+    d7dc:      	ldur	x8, [x29, #-0x8]
+    d7e0:      	ldr	x9, [x9]
+		000000000000d7e0:  R_AARCH64_LDST64_ABS_LO12_NC	__stack_chk_guard
+    d7e4:      	cmp	x9, x8
+    d7e8:      	b.ne	0xd910 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x168>
+    d7ec:      	ldp	x29, x30, [sp, #0x20]
+    d7f0:      	ldp	x20, x19, [sp, #0x30]
+    d7f4:      	ldr	x30, [x18, #-0x8]!
+    d7f8:      	add	sp, sp, #0x40
+    d7fc:      	autiasp
+    d800:      	ret
+    d804:      	mov	x19, x2
+    d808:      	cmp	w0, #0x2
+    d80c:      	b.eq	0xd8a0 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0xf8>
+    d810:      	cmp	w0, #0x1
+    d814:      	b.ne	0xd7d8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x30>
+    d818:      	ldr	w8, [x1]
+    d81c:      	sub	w8, w8, #0x1
+    d820:      	cmp	w8, #0x2
+    d824:      	b.hi	0xd7d8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x30>
+    d828:      	tst	w8, #0x1
+    d82c:      	mov	x10, #0x800a            // =32778
+    d830:      	and	w8, w8, #0x1
+    d834:      	adrp	x20, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d834:  R_AARCH64_ADR_PREL_PG_HI21	.bss+0x28
+    d838:      	mov	x9, #0x2a00000000       // =180388626432
+    d83c:      	movk	x10, #0x1, lsl #32
+    d840:      	cset	w11, eq
+    d844:      	strb	w8, [x20]
+		000000000000d844:  R_AARCH64_LDST8_ABS_LO12_NC	.bss+0x28
+    d848:      	stur	x9, [sp, #0xc]
+    d84c:      	str	w11, [sp, #0x14]
+    d850:      	str	x10, [sp]
+    d854:      	ldr	w8, [x19, #0x258]
+    d858:      	mov	x1, sp
+    d85c:      	mov	w2, #0x18               // =24
+    d860:      	mov	x0, x19
+    d864:      	str	w8, [sp, #0x8]
+    d868:      	bl	0xd868 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0xc0>
+		000000000000d868:  R_AARCH64_CALL26	.text+0xb04
+    d86c:      	tbz	w0, #0x1f, 0xd888 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0xe0>
+    d870:      	adrp	x1, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d870:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x28d6
+    d874:      	adrp	x0, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d874:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1723
+    d878:      	add	x1, x1, #0x0
+		000000000000d878:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x28d6
+    d87c:      	add	x0, x0, #0x0
+		000000000000d87c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1723
+    d880:      	mov	x2, x1
+    d884:      	bl	0xd884 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0xdc>
+		000000000000d884:  R_AARCH64_CALL26	printk
+    d888:      	ldrb	w8, [x20]
+		000000000000d888:  R_AARCH64_LDST8_ABS_LO12_NC	.bss+0x28
+    d88c:      	adrp	x0, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d88c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1e81
+    d890:      	add	x0, x0, #0x0
+		000000000000d890:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1e81
+    d894:      	mvn	w8, w8
+    d898:      	and	w2, w8, #0x1
+    d89c:      	b	0xd8cc <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x124>
+    d8a0:      	ldr	w8, [x1]
+    d8a4:      	sub	w8, w8, #0x1
+    d8a8:      	cmp	w8, #0x2
+    d8ac:      	b.hi	0xd7d8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x30>
+    d8b0:      	tst	w8, #0x1
+    d8b4:      	adrp	x0, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d8b4:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x4f3
+    d8b8:      	and	w8, w8, #0x1
+    d8bc:      	adrp	x9, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d8bc:  R_AARCH64_ADR_PREL_PG_HI21	.bss+0x2c
+    d8c0:      	cset	w2, eq
+    d8c4:      	add	x0, x0, #0x0
+		000000000000d8c4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x4f3
+    d8c8:      	strb	w8, [x9]
+		000000000000d8c8:  R_AARCH64_LDST8_ABS_LO12_NC	.bss+0x2c
+    d8cc:      	adrp	x1, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d8cc:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x28d6
+    d8d0:      	add	x1, x1, #0x0
+		000000000000d8d0:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x28d6
+    d8d4:      	bl	0xd8d4 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x12c>
+		000000000000d8d4:  R_AARCH64_CALL26	printk
+    d8d8:      	ldrb	w8, [x19, #0x826]
+    d8dc:      	cbnz	w8, 0xd7d8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x30>
+    d8e0:      	adrp	x8, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d8e0:  R_AARCH64_ADR_PREL_PG_HI21	system_wq
+    d8e4:      	ldr	x1, [x8]
+		000000000000d8e4:  R_AARCH64_LDST64_ABS_LO12_NC	system_wq
+    d8e8:      	add	x2, x19, #0x330
+    d8ec:      	mov	w0, #0x20               // =32
+    d8f0:      	bl	0xd8f0 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x148>
+		000000000000d8f0:  R_AARCH64_CALL26	queue_work_on
+    d8f4:      	b	0xd7d8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x30>
+    d8f8:      	adrp	x0, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d8f8:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x1a60
+    d8fc:      	adrp	x1, 0xd000 <power_max_show$98471c6e1b6d322082788f7ed0a47a83+0xd4>
+		000000000000d8fc:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0x28d6
+    d900:      	add	x0, x0, #0x0
+		000000000000d900:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x1a60
+    d904:      	add	x1, x1, #0x0
+		000000000000d904:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0x28d6
+    d908:      	bl	0xd908 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x160>
+		000000000000d908:  R_AARCH64_CALL26	printk
+    d90c:      	b	0xd7d8 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x30>
+    d910:      	bl	0xd910 <screen_state_for_charge_callback$98471c6e1b6d322082788f7ed0a47a83+0x168>
+		000000000000d910:  R_AARCH64_CALL26	__stack_chk_fail
+=== qti_battery_charger_main.ko ===
+
+<WSL_HOME>/marble-release-clean/kernel/outputs/android/qti_battery_charger_main.ko:	file format elf64-littleaarch64
+
+Disassembly of section .text:
+
+00000000000022b0 <xm_batt_update_work>:
+    22b0:      	paciasp
+    22b4:      	sub	sp, sp, #0x40
+    22b8:      	stp	x29, x30, [sp, #0x20]
+    22bc:      	stp	x20, x19, [sp, #0x30]
+    22c0:      	add	x29, sp, #0x20
+    22c4:      	mrs	x8, SP_EL0
+    22c8:      	sub	x9, x0, #0x280
+    22cc:      	mov	x19, x0
+    22d0:      	ldr	x8, [x8, #0x620]
+    22d4:      	stur	x8, [x29, #-0x8]
+    22d8:      	ldr	w8, [x9]
+    22dc:      	cmp	w8, #0x5a
+    22e0:      	b.lo	0x2328 <xm_batt_update_work+0x78>
+    22e4:      	mov	x9, #0x5900000000       // =382252089344
+    22e8:      	sub	x8, x19, #0x2a8
+    22ec:      	sub	x10, x19, #0x27c
+    22f0:      	stur	x9, [sp, #0xc]
+    22f4:      	mov	x9, #0x800a             // =32778
+    22f8:      	ldr	w10, [x10]
+    22fc:      	ldr	x11, [x8]
+    2300:      	movk	x9, #0x1, lsl #32
+    2304:      	sub	x0, x19, #0x4b0
+    2308:      	str	wzr, [sp, #0x14]
+    230c:      	str	x9, [sp]
+    2310:      	str	w10, [sp, #0x8]
+    2314:      	cbz	x11, 0x231c <xm_batt_update_work+0x6c>
+    2318:      	nop
+
+0000000000006624 <screen_state_for_charge_callback>:
+    6624:      	paciasp
+    6628:      	stp	x29, x30, [sp, #-0x20]!
+    662c:      	stp	x20, x19, [sp, #0x10]
+    6630:      	mov	x29, sp
+    6634:      	cbz	x1, 0x6724 <screen_state_for_charge_callback+0x100>
+    6638:      	ldrb	w8, [x1, #0xc]
+    663c:      	cbz	w8, 0x6650 <screen_state_for_charge_callback+0x2c>
+    6640:      	ldp	x20, x19, [sp, #0x10]
+    6644:      	ldp	x29, x30, [sp], #0x20
+    6648:      	autiasp
+    664c:      	ret
+    6650:      	mov	x19, x2
+    6654:      	cmp	w0, #0x2
+    6658:      	b.eq	0x66c8 <screen_state_for_charge_callback+0xa4>
+    665c:      	cmp	w0, #0x1
+    6660:      	b.ne	0x6640 <screen_state_for_charge_callback+0x1c>
+    6664:      	ldr	w8, [x1]
+    6668:      	sub	w8, w8, #0x1
+    666c:      	cmp	w8, #0x2
+    6670:      	b.hi	0x6640 <screen_state_for_charge_callback+0x1c>
+    6674:      	ands	w8, w8, #0x1
+    6678:      	adrp	x20, 0x6000 <usb_typec_compliant_show+0xc8>
+		0000000000006678:  R_AARCH64_ADR_PREL_PG_HI21	.bss+0x2c
+    667c:      	add	x1, x19, #0x208
+    6680:      	cset	w3, eq
+    6684:      	mov	x0, x19
+    6688:      	mov	w2, #0x2a               // =42
+    668c:      	strb	w8, [x20]
+		000000000000668c:  R_AARCH64_LDST8_ABS_LO12_NC	.bss+0x2c
+    6690:      	bl	0x6690 <screen_state_for_charge_callback+0x6c>
+		0000000000006690:  R_AARCH64_CALL26	write_property_id
+    6694:      	tbz	w0, #0x1f, 0x66b0 <screen_state_for_charge_callback+0x8c>
+    6698:      	adrp	x1, 0x6000 <usb_typec_compliant_show+0xc8>
+		0000000000006698:  R_AARCH64_ADR_PREL_PG_HI21	.rodata.str1.1+0x14da
+    669c:      	add	x1, x1, #0x0
+		000000000000669c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata.str1.1+0x14da
+    66a0:      	adrp	x0, 0x6000 <usb_typec_compliant_show+0xc8>
+		00000000000066a0:  R_AARCH64_ADR_PREL_PG_HI21	.rodata.str1.1+0xdec
+    66a4:      	add	x0, x0, #0x0
+		00000000000066a4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata.str1.1+0xdec
+    66a8:      	mov	x2, x1
+    66ac:      	bl	0x66ac <screen_state_for_charge_callback+0x88>
+		00000000000066ac:  R_AARCH64_CALL26	_printk
+    66b0:      	ldrb	w8, [x20]
+		00000000000066b0:  R_AARCH64_LDST8_ABS_LO12_NC	.bss+0x2c
+    66b4:      	mov	w9, #0x1                // =1
+    66b8:      	adrp	x0, 0x6000 <usb_typec_compliant_show+0xc8>
+		00000000000066b8:  R_AARCH64_ADR_PREL_PG_HI21	.rodata.str1.1+0x1edc
+    66bc:      	add	x0, x0, #0x0
+		00000000000066bc:  R_AARCH64_ADD_ABS_LO12_NC	.rodata.str1.1+0x1edc
+    66c0:      	bic	w2, w9, w8
+    66c4:      	b	0x66f0 <screen_state_for_charge_callback+0xcc>
+    66c8:      	ldr	w8, [x1]
+    66cc:      	sub	w8, w8, #0x1
+    66d0:      	cmp	w8, #0x2
+    66d4:      	b.hi	0x6640 <screen_state_for_charge_callback+0x1c>
+    66d8:      	ands	w8, w8, #0x1
+    66dc:      	adrp	x9, 0x6000 <usb_typec_compliant_show+0xc8>
+		00000000000066dc:  R_AARCH64_ADR_PREL_PG_HI21	.bss+0x30
+    66e0:      	adrp	x0, 0x6000 <usb_typec_compliant_show+0xc8>
+		00000000000066e0:  R_AARCH64_ADR_PREL_PG_HI21	.rodata.str1.1+0x1efc
+    66e4:      	add	x0, x0, #0x0
+		00000000000066e4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata.str1.1+0x1efc
+    66e8:      	cset	w2, eq
+    66ec:      	strb	w8, [x9]
+		00000000000066ec:  R_AARCH64_LDST8_ABS_LO12_NC	.bss+0x30
+    66f0:      	adrp	x1, 0x6000 <usb_typec_compliant_show+0xc8>
+		00000000000066f0:  R_AARCH64_ADR_PREL_PG_HI21	.rodata.str1.1+0x14da
+    66f4:      	add	x1, x1, #0x0
+		00000000000066f4:  R_AARCH64_ADD_ABS_LO12_NC	.rodata.str1.1+0x14da
+    66f8:      	bl	0x66f8 <screen_state_for_charge_callback+0xd4>
+		00000000000066f8:  R_AARCH64_CALL26	_printk
+    66fc:      	ldrb	w8, [x19, #0x7fe]
+    6700:      	cbz	w8, 0x670c <screen_state_for_charge_callback+0xe8>
+    6704:      	ldrb	w8, [x19, #0x7ff]
+    6708:      	cbz	w8, 0x6640 <screen_state_for_charge_callback+0x1c>
+    670c:      	adrp	x8, 0x6000 <usb_typec_compliant_show+0xc8>
+		000000000000670c:  R_AARCH64_ADR_PREL_PG_HI21	system_wq
+    6710:      	add	x2, x19, #0x308
+    6714:      	mov	w0, #0x20               // =32
+    6718:      	ldr	x1, [x8]
+		0000000000006718:  R_AARCH64_LDST64_ABS_LO12_NC	system_wq
+    671c:      	bl	0x671c <screen_state_for_charge_callback+0xf8>
+		000000000000671c:  R_AARCH64_CALL26	queue_work_on
+    6720:      	b	0x6640 <screen_state_for_charge_callback+0x1c>
+    6724:      	adrp	x0, 0x6000 <usb_typec_compliant_show+0xc8>
+		0000000000006724:  R_AARCH64_ADR_PREL_PG_HI21	.rodata.str1.1+0x1ec1
+    6728:      	add	x0, x0, #0x0
+		0000000000006728:  R_AARCH64_ADD_ABS_LO12_NC	.rodata.str1.1+0x1ec1
+    672c:      	adrp	x1, 0x6000 <usb_typec_compliant_show+0xc8>
+		000000000000672c:  R_AARCH64_ADR_PREL_PG_HI21	.rodata.str1.1+0x14da
+    6730:      	add	x1, x1, #0x0
+		0000000000006730:  R_AARCH64_ADD_ABS_LO12_NC	.rodata.str1.1+0x14da
+    6734:      	bl	0x6734 <screen_state_for_charge_callback+0x110>
+		0000000000006734:  R_AARCH64_CALL26	_printk
+    6738:      	b	0x6640 <screen_state_for_charge_callback+0x1c>
+
+0000000000007728 <vbus_disable_show>:
+    7728:      	paciasp
+    772c:      	stp	x29, x30, [sp, #-0x20]!
+    7730:      	stp	x20, x19, [sp, #0x10]
+    7734:      	mov	x29, sp
+    7738:      	mov	x20, x0
+    773c:      	mov	x19, x2
+    7740:      	sub	x0, x0, #0x8
+    7744:      	add	x1, x20, #0x200
+    7748:      	mov	w2, #0x6                // =6
+    774c:      	bl	0x774c <vbus_disable_show+0x24>
+		000000000000774c:  R_AARCH64_CALL26	read_property_id
+    7750:      	tbnz	w0, #0x1f, 0x7770 <vbus_disable_show+0x48>
+    7754:      	ldr	x8, [x20, #0x220]
+    7758:      	adrp	x2, 0x7000 <real_type_show+0x3c>
+		0000000000007758:  R_AARCH64_ADR_PREL_PG_HI21	.rodata.str1.1+0x1e4b
+    775c:      	add	x2, x2, #0x0
+		000000000000775c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata.str1.1+0x1e4b
+    7760:      	mov	x0, x19
+    7764:      	mov	w1, #0x1000             // =4096
+    7768:      	ldr	w3, [x8, #0x18]
+    776c:      	bl	0x776c <vbus_disable_show+0x44>
+		000000000000776c:  R_AARCH64_CALL26	scnprintf
+    7770:      	sxtw	x0, w0
+    7774:      	ldp	x20, x19, [sp, #0x10]
+    7778:      	ldp	x29, x30, [sp], #0x20
+    777c:      	autiasp
+    7780:      	ret
+
+0000000000007788 <vbus_disable_store>:
+    7788:      	paciasp
+    778c:      	sub	sp, sp, #0x30
+    7790:      	stp	x29, x30, [sp, #0x10]
+    7794:      	stp	x20, x19, [sp, #0x20]
+    7798:      	add	x29, sp, #0x10
+    779c:      	mrs	x9, SP_EL0
+    77a0:      	mov	x8, x2
+    77a4:      	mov	x20, x0
+    77a8:      	ldr	x9, [x9, #0x620]
+    77ac:      	add	x2, sp, #0x4
+    77b0:      	mov	x0, x8
+    77b4:      	mov	w1, #0xa                // =10
+    77b8:      	mov	x19, x3
+    77bc:      	str	x9, [sp, #0x8]
+    77c0:      	str	wzr, [sp, #0x4]
+    77c4:      	bl	0x77c4 <vbus_disable_store+0x3c>
+		00000000000077c4:  R_AARCH64_CALL26	kstrtoint
+    77c8:      	cbz	w0, 0x77d4 <vbus_disable_store+0x4c>
+    77cc:      	mov	x0, #-0x16              // =-22
+    77d0:      	b	0x77f4 <vbus_disable_store+0x6c>
+    77d4:      	ldr	w3, [sp, #0x4]
+    77d8:      	sub	x0, x20, #0x8
+    77dc:      	add	x1, x20, #0x200
+    77e0:      	mov	w2, #0x6                // =6
+    77e4:      	bl	0x77e4 <vbus_disable_store+0x5c>
+		00000000000077e4:  R_AARCH64_CALL26	write_property_id
+    77e8:      	sxtw	x8, w0
+    77ec:      	cmp	w0, #0x0
+    77f0:      	csel	x0, x8, x19, lt
+    77f4:      	mrs	x8, SP_EL0
+    77f8:      	ldr	x8, [x8, #0x620]
+    77fc:      	ldr	x9, [sp, #0x8]
+    7800:      	cmp	x8, x9
+    7804:      	b.ne	0x781c <vbus_disable_store+0x94>
+    7808:      	ldp	x20, x19, [sp, #0x20]
+    780c:      	ldp	x29, x30, [sp, #0x10]
+    7810:      	add	sp, sp, #0x30
+    7814:      	autiasp
+    7818:      	ret
+    781c:      	bl	0x781c <vbus_disable_store+0x94>
+		000000000000781c:  R_AARCH64_CALL26	__stack_chk_fail
+
+0000000000009724 <typec_mode_show>:
+    9724:      	paciasp
+    9728:      	stp	x29, x30, [sp, #-0x20]!
+    972c:      	stp	x20, x19, [sp, #0x10]
+    9730:      	mov	x29, sp
+    9734:      	mov	x20, x0
+    9738:      	mov	x19, x2
+    973c:      	sub	x0, x0, #0x8
+    9740:      	add	x1, x20, #0x200
+    9744:      	mov	w2, #0x57               // =87
+    9748:      	bl	0x9748 <typec_mode_show+0x24>
+		0000000000009748:  R_AARCH64_CALL26	read_property_id
+    974c:      	tbnz	w0, #0x1f, 0x9780 <typec_mode_show+0x5c>
+    9750:      	ldr	x8, [x20, #0x220]
+    9754:      	ldr	w8, [x8, #0x15c]
+    9758:      	cmp	w8, #0x9
+    975c:      	b.hi	0x9794 <typec_mode_show+0x70>
+    9760:      	adrp	x9, 0x9000 <quick_charge_type_show+0x2a0>
+		0000000000009760:  R_AARCH64_ADR_PREL_PG_HI21	.rodata+0xc68
+    9764:      	add	x9, x9, #0x0
+		0000000000009764:  R_AARCH64_ADD_ABS_LO12_NC	.rodata+0xc68
+    9768:      	adrp	x2, 0x9000 <quick_charge_type_show+0x2a0>
+		0000000000009768:  R_AARCH64_ADR_PREL_PG_HI21	.rodata.str1.1+0x78f
+    976c:      	add	x2, x2, #0x0
+		000000000000976c:  R_AARCH64_ADD_ABS_LO12_NC	.rodata.str1.1+0x78f
+    9770:      	ldr	x3, [x9, x8, lsl #3]
+    9774:      	mov	x0, x19
+    9778:      	mov	w1, #0x1000             // =4096
+    977c:      	bl	0x977c <typec_mode_show+0x58>
+		000000000000977c:  R_AARCH64_CALL26	scnprintf
+    9780:      	sxtw	x0, w0
+    9784:      	ldp	x20, x19, [sp, #0x10]
+    9788:      	ldp	x29, x30, [sp], #0x20
+    978c:      	autiasp
+    9790:      	ret
+    9794:      	brk	#0x5512

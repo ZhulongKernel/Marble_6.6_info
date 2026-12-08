@@ -1,0 +1,11 @@
+libadsprpc.so RTLD_NOW PASS
+libcdsprpc.so RTLD_NOW PASS
+libsdsprpc.so RTLD_NOW PASS
+private bridge preserves actual Android ioctl failure/errno under QEMU PASS
+creating local Parcel
+created local Parcel
+writing local NativeHandle
+Binder driver '2 (No such file or directory) Opening '/dev/binder' failed' could not be opened. Error: /dev/binder. Terminating.
+libc: handling signal: 6
+libc: Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 1067245 (qemu), pid 1067245 (qemu)
+libc: failed to spawn debuggerd dispatch thread: Invalid argument

@@ -1,0 +1,43 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 3.129,
+  "command": [
+    "make",
+    "-C",
+    "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+    "O=/var/tmp/marble-smci-legacy-kbuild/build",
+    "ARCH=arm64",
+    "LLVM=<WSL_HOME>/marble66-toolchain-r510928/bin/",
+    "LLVM_IAS=1",
+    "-j4",
+    "M=/var/tmp/marble-smci-legacy-kbuild/securemsm-kernel",
+    "KERNEL_SRC=<WSL_HOME>/marble66-root-build-20261116/sm8450",
+    "KBUILD_EXTRA_SYMBOLS=/var/tmp/marble-smci-legacy-kbuild/mmrm-Module.symvers",
+    "SSG_MODULE_ROOT=/var/tmp/marble-smci-legacy-kbuild/securemsm-kernel",
+    "CONFIG_DISABLE_TEST_MODULES=y",
+    "KCFLAGS=-DSMCINVOKE_TRACE_INCLUDE_PATH=/var/tmp/marble-smci-legacy-kbuild/securemsm-kernel/smcinvoke/compat",
+    "CONFIG_CRYPTO_DEV_QCRYPTO=n",
+    "CONFIG_HW_RANDOM_MSM_LEGACY=n",
+    "modules"
+  ],
+  "compiler_version": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5)\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: <WSL_HOME>/marble66-toolchain-r510928/bin\n",
+  "compiler_sha256": "dc739fc44bb889146bd47732912cad457200af7de7c2fb5a7509b7a9974d6d67",
+  "copied_kernel_inputs_sha256": {
+    ".config": "f2bf79b241805a1423f4cbe840bc32b60f36a2451d8051f1290a1e1c2b474d4f",
+    "Module.symvers": "9beccfe3e10496dbaa049f87b94d71109d722f876a52a1b29f4d7fdaa72cc1b8",
+    "include/generated/autoconf.h": "9e1e14d7c518745ff7fd889e2ed1869c0aa76c7fd3fe0e56181e222e8aac69c0",
+    "include/generated/utsrelease.h": "17f1d9e0353858456f45eacc6274f2f86e6feb8a7ef12227c1f1825a04ff276f"
+  },
+  "shared_critical_inputs_unchanged": true,
+  "shared_build_tree_writes": false,
+  "patched_source_sha256": "db09177a221e3ec5210500b9033d9da4519b5808d41f34d2a41d0ceb2caa81ca",
+  "legacy_abi_header_sha256": "48e4a6ac3551003e29ce96775070d166d8094ff2be1a6d6b7718584330a53dab",
+  "legacy_resources_header_sha256": "cbc5747224a5cc940de8a604fbe297cb02b0f3540599d8c3d79c2a4575786ea4",
+  "legacy_publish_header_sha256": "a639ab6f8b12b0a3e8bed84573f79aee976c77eaa90b32f75d518550fe362c54",
+  "legacy_owner_header_sha256": "a1bb081540f3e2c53f83060df84462f5975be0313edcc941d9436cfb4e0c72b1",
+  "module": "/var/tmp/marble-smci-legacy-kbuild/securemsm-kernel/smcinvoke_dlkm.ko",
+  "module_sha256": "aae6bc81888950939004fdd97ebbb071066660103abdb54cb5f192e70df48452",
+  "signed_or_device_accepted": false,
+  "retained_artifact": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ese-tee-audit/legacy-smci-v3-candidate/unsigned-smcinvoke_dlkm.ko",
+  "retained_artifact_sha256": "aae6bc81888950939004fdd97ebbb071066660103abdb54cb5f192e70df48452"
+}

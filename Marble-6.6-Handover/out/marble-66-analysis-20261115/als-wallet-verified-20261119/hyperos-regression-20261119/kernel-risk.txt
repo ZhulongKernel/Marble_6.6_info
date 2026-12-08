@@ -1,0 +1,41 @@
+pstore file list
+total 0
+uptime: 7287.37
+fatal indicators in current boot
+[    8.780984] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b01 failed with error -2
+[    8.788416] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b02 failed with error -2
+[    8.809013] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b03 failed with error -2
+[    8.815634] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b04 failed with error -2
+[    8.820920] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b05 failed with error -2
+[    8.828608] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b06 failed with error -2
+[    8.832354] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b07 failed with error -2
+[    8.835327] init: Command 'exec_background /system/bin/micompactmemory ${persist.vendor.camera.provider.pid} anon' action=persist.sys.camera.cameraservice.uid_idle=1 (/system/etc/init/cameraserver.rc:3) took 0ms and failed: Could not start exec background service: Cannot find '/system/bin/micompactmemory': No such file or directory
+[    8.835380] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b08 failed with error -2
+[    8.855388] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b09 failed with error -2
+[    8.867053] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b10 failed with error -2
+[    8.872588] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b11 failed with error -2
+[    8.935705] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b12 failed with error -2
+[    8.942515] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b13 failed with error -2
+[    8.978203] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b15 failed with error -2
+[    9.001343] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b16 failed with error -2
+[    9.006658] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b17 failed with error -2
+[    9.024524] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b18 failed with error -2
+[    9.215664] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b19 failed with error -2
+[    9.552993] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b20 failed with error -2
+[    9.640696] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b22 failed with error -2
+[    9.668687] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b23 failed with error -2
+[   10.083024] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b24 failed with error -2
+[   10.119725] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b25 failed with error -2
+[   10.137027] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b26 failed with error -2
+[   10.145337] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b27 failed with error -2
+[   10.151364] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b28 failed with error -2
+[   10.158334] qcom_q6v5_pas 4080000.remoteproc-mss: Direct firmware load for modem.b29 failed with error -2
+[ 1534.131908] Call trace:
+[ 1536.974283] Call trace:
+FBE and filesystems
+file
+true
+/vendor erofs
+/vendor_dlkm erofs
+/data f2fs
+/dev/block/dm-53 400G 109G  291G  28% /mnt/pass_through/0/emulated/0/Android/data/com.xiaomi.market/files/.siexternal

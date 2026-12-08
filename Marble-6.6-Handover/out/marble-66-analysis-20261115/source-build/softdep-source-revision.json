@@ -1,0 +1,37 @@
+{
+  "workspace": "<WSL_HOME>/marble66-softdep-revision-20261116",
+  "frozen_input": "<WSL_HOME>/marble66-root-build-20261116",
+  "changes": [
+    {
+      "path": "modules/qcom/opensource/dataipa/drivers/platform/msm/ipa/ipa_v3/ipa.c",
+      "before_sha256": "14876081cab4d29aa472098556c744ee7c3a4c2ff056997308da1e6c8b1f28bf",
+      "after_sha256": "bd2ed89226c7dec615f2f2b30cb25badb16edd358abcb5e2bf701a6dfcde382b",
+      "basis": "CONFIG_QCOM_MDT_LOADER=m selects ipa_firmware_load/qcom_mdt_load/qcom_scm_pas_auth_and_reset; old subsystem_get branch is excluded. Existing real hard dependencies remain, with no invented ordering."
+    },
+    {
+      "path": "modules/qcom/opensource/dataipa/drivers/platform/msm/ipa/ipa_v3/ipa.c",
+      "before_sha256": "bd2ed89226c7dec615f2f2b30cb25badb16edd358abcb5e2bf701a6dfcde382b",
+      "after_sha256": "8f1594cfcae27be6774d15dabc16957703151f41d2736e5eecef076074966a28",
+      "basis": "Exact Makefile links arm_smmu.o including CONFIG_ARM_SMMU_QCOM objects; delivered arm_smmu.ko aliases arm,smmu-v2/qcom,qsmmu-v500 and implements sm8450-smmu-500. Preserve old branch outside this configuration."
+    },
+    {
+      "path": "modules/qcom/opensource/video-driver/driver/vidc/src/msm_vidc_probe.c",
+      "before_sha256": "3514cb138a8a67b4f3a87fbf859a2820bcc4f6b7265ac758c3d2db70a1b6b0d3",
+      "after_sha256": "cf9862cede2639cca343d30ef0d7742999ab0623e89e1d20ca85b2a990fc5b93",
+      "basis": "Current source firmware load uses MDT/SCM directly and imports both real providers. No subsystem_get/pil API path exists in video-driver. Preserve existing actual MMRM predependency."
+    },
+    {
+      "path": "pinctrl/pinctrl-waipio.c",
+      "before_sha256": "bee14688165b6e11d1fcf003da976b16a16eda9a5399ec5c0baf96170c4d2d90",
+      "after_sha256": "adabe6fe5089cccb0f2b91f75194d04c8ea67c9e8823541714fdc4d2589e6d04",
+      "basis": "Effective CONFIG_QCOM_TLMM_VM_IRQCHIP=n; driver matches only qcom,tlmm-vm-irq. Primary WAIPIO TLMM uses GIC208; virtual parent only appears in waipio-vm.dtsi. Retain predependency when VM driver is actually enabled."
+    }
+  ],
+  "frozen_build_or_stage_changed": false,
+  "pending": [
+    "Actual module compilation/modinfo/negative controls",
+    "All441 re-sign/CRC/CFI/provider gate in new stage",
+    "Independent final DT/load-order gate"
+  ],
+  "no_new_optional_forced_dependency": "MDT/SCM kept as generated hard symbol dependencies; no guessed replacement pre-order"
+}

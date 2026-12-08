@@ -1,0 +1,27 @@
+{
+  "status": "OFFLINE_COMPARISON_ONLY_NOT_FOR_INTEGRATION",
+  "libraries_sha256": {
+    "stock": "b4202c8ceb649a829f00d8d5bfd548de7bfbb42d9370056be77791e88b234c63",
+    "native": "3ff6e366a3fc38ce4b6133b2a9433ea5ae44e818aebb593fdb9ae723f1638ce0",
+    "original_qtee_impl": "19e280e1a9a496acf2bcda22a403f7cf2137e6c503c281b68ac239a591847ebb"
+  },
+  "results": {
+    "stock": {
+      "exit_code": 0,
+      "output": "EXPORTED_FD_OBJECT_CONSTRUCTION_PASS\nACTUAL_REMOTE_INVOKE_CORRECT_ABI_ENOTTY_MINUS96_NONZERO123_PROPAGATION_PASS\nORIGINAL_QTEECONNECTOR_IMPL_RTLD_NOW_WITH_SELECTED_MINK_PASS\nACTUAL_STOCK_TAL_INIT_SELECTED_MINK_SERVER_IOCTL_FAILURE_REMAINS_ERROR4_PASS\nBEGIN_REAL_BIONIC_CALLBACK_THREADS_AND_ROOT_ERROR123\nACTUAL_STOCK_TAL_ROOT_ERROR123_CFI_REAL_THREADS_CLEANUP_REMAINS_ERROR4_PASS\n"
+    },
+    "native": {
+      "exit_code": 0,
+      "output": "EXPORTED_FD_OBJECT_CONSTRUCTION_PASS\nACTUAL_REMOTE_INVOKE_CORRECT_ABI_ENOTTY_MINUS96_NONZERO123_PROPAGATION_PASS\nORIGINAL_QTEECONNECTOR_IMPL_RTLD_NOW_WITH_SELECTED_MINK_PASS\nACTUAL_STOCK_TAL_INIT_SELECTED_MINK_SERVER_IOCTL_FAILURE_REMAINS_ERROR4_PASS\nBEGIN_REAL_BIONIC_CALLBACK_THREADS_AND_ROOT_ERROR123\nACTUAL_STOCK_TAL_ROOT_ERROR123_CFI_REAL_THREADS_CLEANUP_REMAINS_ERROR4_PASS\n"
+    }
+  },
+  "stock_vendor_dependency_hashes": {
+    "libqcbor.so": "880f55ba65846a288d912594ef9c8a156166f2906d0e8a68ba14d52fa3d034f7",
+    "vendor.qti.hardware.qteeconnector@1.0.so": "4af4d234d6d8f3602bcca524bd5498a66431fe5ed3f9f2f228d84857e1f7b151",
+    "libQSEEComAPI.so": "7df6de3cda9b2c2cf839df63c365cd6814877898572a13ef86a5b34e07c79435",
+    "libGPreqcancel_svc.so": "a0064d6f2acde18dedf456fca8620e9d5db139ee3d2728a9fabdc8d7541d10dc",
+    "libminkdescriptor.so": "b4202c8ceb649a829f00d8d5bfd548de7bfbb42d9370056be77791e88b234c63"
+  },
+  "phone_or_images_modified": false,
+  "limits": "Bionic exported Object API error propagation and RTLD_NOW load only; no real TEE/DSP/binder, no AT_SECURE namespace acceptance yet, no original GP session/callback success or native ACK validation. Test Object API has a controlled ioctl boundary, library CFI remains active."
+}

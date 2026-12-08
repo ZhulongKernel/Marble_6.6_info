@@ -1,0 +1,51 @@
+11-19 15:48:13
+  mWakefulness=Awake
+  mIsPowered=true
+  mStayOn=true
+  mIsPowered=true
+    mShowingDream=false mDreamingLockscreen=false
+11-19 15:47:03.424  2119  3966 W Camera3-Device: flush: request thread failed to finish submiting one request within timeout! FORCE to FLUSH!
+11-19 15:47:03.425  1395  1704 I CamX    : [ DUMP][HAL    ] camxhaldevice.cpp:3276 LogRequest() Frame Number ## REQUEST_ERROR ## RESULT_ERROR ## BUFFER_ERROR ## Shutter ##  Metadata[Rcvd/Tot] ## Output[Rcvd/Tot(inErr)] ## Input ## S0[Rcvd/StatusOK/BufErrNotify](0xb400007e90c54138)[0] ## 
+11-19 15:47:11.647  1395 24171 E CamxDevSession@3.5-impl: requestStreamBuffers: Transaction error: Status(EX_TRANSACTION_FAILED): 'DEAD_OBJECT: '
+11-19 15:47:11.647  1395 24171 E CamxDevSession@3.5-impl: requestStreamBuffers: Transaction error: Status(EX_TRANSACTION_FAILED): 'DEAD_OBJECT: '
+11-19 15:47:11.649  1395 24118 E CamX    : [ERROR][CORE   ] camxpipeline.h:2369 SaveLastValidRequestId() Pipeline RealTimeFeatureZSLPreviewRawForThirdPartyApp_0_cam_0 Failed to find lastValidReqIdBeforeFlush 0 ReqQueueDepth 45 lastCompletedReqId 6
+11-19 15:47:11.672  1395 24172 E CamX    : [ERROR][FD     ] camxfacexm.cpp:41 ~FaceXM() FaceXM dispose
+11-19 15:47:11.750  1395  3047 E CamX    : [ERROR][SENSOR ] camxsensornode.cpp:10984 AcquireDevice() Sensor[0] [marble_ofilm_ov64b40_wide_i] Reused Sensor from cache, hCSL: 0xe60200 hSensorDevice=0x101
+11-19 15:47:11.750  1395  3047 E CamX    : [ERROR][SENSOR ] camxsensornode.cpp:6948 CreateActuatorResources() Sensor[0] Actuator config cmd size: 1200
+11-19 15:47:11.750  1395 24118 E CamX    : [ERROR][ISP    ] camxifenode.cpp:18554 FetchSensorInfo() RealTimeFeatureZSLPreviewRawForThirdPartyApp_IFE0_cam0, sendor index:1 , W:4624 x H:3472!
+11-19 15:47:11.750  1395 24118 E CamX    : [ERROR][ISP    ] camxifenode.cpp:1472 ProcessingNodeFinalizeInitialization() [debug]: IFE input w=4624,h=3472.
+11-19 15:47:11.753  1395 24118 E CamX    : [ERROR][STATS_AF] camxcafioutil.cpp:5516 GetDefaultSensorResolution() [Debug] offset [0, 0], binning [2, 2], m_sensorModeIndex 1
+11-19 15:47:11.756  1395 24368 E CamX    : [ERROR][FD     ] camxfacexm.cpp:36 FaceXM() FaceXM Init
+11-19 15:47:11.757  1395 24368 E CamX    : [ERROR][IQMod  ] camxiqinterface.cpp:669 IQSetupTriggerData() Fail to get zoom ratio, pZoomRatioData is NULL
+11-19 15:47:11.757  1395 24171 E CamxDevSession@3.5-impl: requestStreamBuffers: Transaction error: Status(EX_TRANSACTION_FAILED): 'DEAD_OBJECT: '
+11-19 15:47:11.757  1395 24373 E CamX    : [ERROR][FD     ] camxfacexm.cpp:52 getDisableXMFaceFromProperty() FaceXM getDisableXMFaceFromProperty 0
+11-19 15:47:11.768  1395 24367 E CamX    : [ERROR][ISP    ] camxifenode.cpp:18554 FetchSensorInfo() RealTimeFeatureZSLPreviewRawForThirdPartyApp_IFE0_cam0, sendor index:1 , W:4624 x H:3472!
+11-19 15:47:11.769  1395 24367 E CamX    : [ERROR][IQMod  ] camxiqinterface.cpp:669 IQSetupTriggerData() Fail to get zoom ratio, pZoomRatioData is NULL
+11-19 15:47:11.778  1395 24367 E CamX    : [ERROR][HAL    ] camxhaldevice.cpp:838 Notify() type 00000001, frame_number 10, error_code 00000004, error_stream 0xb400007e90c54138
+11-19 15:47:12.462 24398 24398 E CamX    : [ERROR][HWL    ] camxeepromdata.cpp:4474 Probe() Probe EEPROM  marble_ofilm_ov64b40_gt24p128f_wide_i_eeprom success.
+11-19 15:47:13.978 24398 24398 E CamX    : [ERROR][HWL    ] camxeepromdata.cpp:4474 Probe() Probe EEPROM  marble_sunny_s5k3p9sp04_gt24p64e_front_i_eeprom success.
+11-19 15:47:14.393 24398 24398 E CamX    : [ERROR][HWL    ] camxeepromdata.cpp:4474 Probe() Probe EEPROM  marble_ofilm_imx355_gt24p64e_ultra_i_eeprom success.
+11-19 15:47:15.248 24398 24398 E CamX    : [ERROR][HWL    ] camxeepromdata.cpp:4474 Probe() Probe EEPROM  marble_ofilm_gc02m1_p24c64f_macro_i_eeprom success.
+11-19 15:47:15.347 24398 24398 E CamX    : [ERROR][CORE   ] camxvendortags.cpp:3662 VendorTagManager() Locationmap has duplicated entry! Failed to insert org.quic.camera.geolibisGeoLibNeeded
+11-19 15:47:15.347 24398 24398 E CamX    : [ERROR][CORE   ] camxvendortags.cpp:3662 VendorTagManager() Locationmap has duplicated entry! Failed to insert com.qti.node.eisv3PerspectiveGridTransform
+11-19 15:47:15.347 24398 24398 E CamX    : [ERROR][CORE   ] camxvendortags.cpp:3662 VendorTagManager() Locationmap has duplicated entry! Failed to insert com.qti.node.eisv3EIS3Handle
+11-19 15:47:15.347 24398 24398 E CamX    : [ERROR][CORE   ] camxvendortags.cpp:3662 VendorTagManager() Locationmap has duplicated entry! Failed to insert com.qti.node.eisv3EISv3TimeIntervalSync
+11-19 15:47:15.347 24398 24398 E CamX    : [ERROR][CORE   ] camxvendortags.cpp:3662 VendorTagManager() Locationmap has duplicated entry! Failed to insert com.qti.node.gyrornnSFEAlignmentMargin
+11-19 15:47:15.347 24398 24398 E CamX    : [ERROR][CORE   ] camxvendortags.cpp:3662 VendorTagManager() Locationmap has duplicated entry! Failed to insert com.qti.node.gyrornnSFEAlignmentGrid
+11-19 15:47:15.347 24398 24398 E CamX    : [ERROR][CORE   ] camxvendortags.cpp:3662 VendorTagManager() Locationmap has duplicated entry! Failed to insert com.qti.node.gyrornnSFEAlignmentShiftOffset
+11-19 15:47:15.347 24398 24398 E CamX    : [ERROR][CORE   ] camxvendortags.cpp:3662 VendorTagManager() Locationmap has duplicated entry! Failed to insert com.qti.node.memcpySupportedFeature
+11-19 15:47:15.347 24398 24398 E CamX    : [ERROR][CORE   ] camxvendortags.cpp:3662 VendorTagManager() Locationmap has duplicated entry! Failed to insert com.qti.node.memcpyCurrentMode
+11-19 15:47:15.347 24398 24398 E CamX    : [ERROR][CORE   ] camxvendortags.cpp:3662 VendorTagManager() Locationmap has duplicated entry! Failed to insert com.qti.node.memcpyProcessedFrameNumber
+11-19 15:47:15.347 24398 24398 E CamX    : [ERROR][CORE   ] camxvendortags.cpp:3662 VendorTagManager() Locationmap has duplicated entry! Failed to insert com.qti.node.memcpyFrameDimension
+11-19 15:47:15.348 24398 24398 E CamX    : [ERROR][CORE   ] camxvendortags.cpp:3662 VendorTagManager() Locationmap has duplicated entry! Failed to insert org.quic.camera.scratchbufferdataScratchBufferData
+11-19 15:47:15.465 24398 24398 E CamX    : [ERROR][NCS    ] camxncsintfqsee.cpp:960 ProbeSensor() Requesting AKM Hall probe, Waiting max for a 1 sec
+11-19 15:47:15.468 24398 24517 E CamX    : [ERROR][NCS    ] camxncsintfqsee.cpp:2712 SetupSensorLinkOnly() Ois_manager sensor is available: numSensors 1
+11-19 15:47:15.489 24398 24398 E CamX    : [ERROR][NCS    ] camxncsintfnis.cpp:1162 Initialize() Unable to initialize CSS Service object
+11-19 15:47:15.490 24398 24398 E CamX    : [ERROR][NCS    ] camxncsintfnis.cpp:1082 GetInstance() Unable to init the NIS object
+11-19 15:47:15.580 24398 24398 E CamX    : [ERROR][HAL    ] camxchicontext.cpp:8676 InitializeStaticMetaPoolXiaomi() cpy isMDbokehsupported 0
+11-19 15:47:15.581 24398 24398 E CamX    : [ERROR][META   ] camxmetadatapool.cpp:1379 SetMetadataByTagInternal() Invalid input 0x7fc19628f0 count 0 pooltype 0 tagName  client camxContext reqId 1 pipeline camxChiContext
+11-19 15:47:15.586 24398 24398 E CamX    : [ERROR][HAL    ] camxchicontext.cpp:8676 InitializeStaticMetaPoolXiaomi() cpy isMDbokehsupported 0
+11-19 15:47:15.586 24398 24398 E CamX    : [ERROR][META   ] camxmetadatapool.cpp:1379 SetMetadataByTagInternal() Invalid input 0x7fc1962910 count 0 pooltype 0 tagName  client camxContext reqId 1 pipeline camxChiContext
+11-19 15:47:15.586 24398 24398 E CamX    : [ERROR][HAL    ] camxchicontext.cpp:8676 InitializeStaticMetaPoolXiaomi() cpy isMDbokehsupported 0
+11-19 15:47:15.586 24398 24398 E CamX    : [ERROR][HAL    ] camxchicontext.cpp:8676 InitializeStaticMetaPoolXiaomi() cpy isMDbokehsupported 0
+11-19 15:47:15.598 24398 24398 E CamX    : [ERROR][CHI    ] camxchi.cpp:3331 ChiStartCSSAONUsecase() Invalid CSS(0x0) / static settings(0xb400007bc9868020)

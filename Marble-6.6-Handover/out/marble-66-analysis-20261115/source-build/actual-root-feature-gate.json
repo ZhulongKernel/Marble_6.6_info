@@ -1,0 +1,47 @@
+{
+  "status": "STATIC_ROOT_FEATURES_PASS_ABI_AND_RUNTIME_PENDING",
+  "errors": [],
+  "features": {
+    "KSU": "y",
+    "KSU_SUSFS": "y",
+    "KPM": "y",
+    "KALLSYMS": "y",
+    "KALLSYMS_ALL": "y",
+    "PRINTK": "y",
+    "PRINTK_TIME": "y",
+    "PRINTK_CALLER": "y",
+    "IKCONFIG": "y",
+    "IKCONFIG_PROC": "y",
+    "PSTORE": "y",
+    "PSTORE_CONSOLE": "y",
+    "PSTORE_PMSG": "y",
+    "PSTORE_RAM": "y",
+    "FS_ENCRYPTION": "y",
+    "FS_ENCRYPTION_ALGS": "y",
+    "FS_ENCRYPTION_INLINE_CRYPT": "y",
+    "BLK_INLINE_ENCRYPTION": "y",
+    "BLK_INLINE_ENCRYPTION_FALLBACK": "y",
+    "DM_CRYPT": "y",
+    "DM_DEFAULT_KEY": "y",
+    "F2FS_FS": "y",
+    "F2FS_FS_COMPRESSION": "y",
+    "EXT4_FS": "y",
+    "SCSI_UFS_CRYPTO": "y"
+  },
+  "files": {
+    "<WSL_HOME>/marble66-root-build-20261116/build/.config": "f2bf79b241805a1423f4cbe840bc32b60f36a2451d8051f1290a1e1c2b474d4f",
+    "<WSL_HOME>/marble66-root-build-20261116/build/vmlinux": "207aa717b26dd1bcd94dcc151719f715b08cca1e4d8c81f72cc36d136ae8cb9e",
+    "<WSL_HOME>/marble66-root-build-20261116/build/arch/arm64/boot/Image": "c8b4d097c9271ad9ece374a29942fe19e1b21dadee38ca2008c0f3f7ffffbfc0",
+    "<WSL_HOME>/marble66-root-build-20261116/build/Image.SukiSU-SuSFS-KPM": "23d2222b853f5cfe3db9767b780fc7c8034dd1c9117ad50581888cec20341fb8",
+    "<WSL_HOME>/marble66-root-build-20261116/build/Module.symvers": "9beccfe3e10496dbaa049f87b94d71109d722f876a52a1b29f4d7fdaa72cc1b8",
+    "<WSL_HOME>/marble66-root-build-20261116/build/build-history.log": "8781f23c5da65ff4d3870f1a2a8b9439525c130cd89b7c4e365f0a1b55806136"
+  },
+  "security_config_preserved": true,
+  "pending": [
+    "rebuild/sign all required modules with a trusted candidate key OR prove donor certificate trust retained",
+    "compare symbol export availability and CRCs for every reused donor module",
+    "verify matched DT ramoops region and storage/ICE/SCM load order",
+    "stock Data decryption and SukiSU/SUSFS/KPM device runtime acceptance"
+  ],
+  "cfi_note": "CONFIG_CFI_CLANG retained; upstream KPM implements scoped KP/KPM-memory CFI exceptions"
+}

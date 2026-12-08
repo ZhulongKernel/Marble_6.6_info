@@ -1,0 +1,260 @@
+{
+  "reviewed_utc": "2026-11-15T13:24:30.407069+00:00",
+  "scope": "Offline local raw log inspection only; no phone access, no image modification, no new test.",
+  "oops": {
+    "path": "device-test\\attempt-2\\raw-crash-logs\\oops.bin",
+    "bytes": 16777216,
+    "sha256": "45c18cda8d610ee54c36bb08532e771c15d9a3c198c79552c01e56366b1c485c",
+    "layout": "Eight 2 MiB slots; little-endian index matches human-readable Index in nonempty slots.",
+    "plaintext_marker_counts": {
+      "6.6.144": 0,
+      "225ffe72": 0,
+      "printk.devkmsg=on": 0,
+      "panic=0": 0,
+      "Kernel panic": 0,
+      "Attempted to kill init": 0,
+      "CANNOT LINK EXECUTABLE": 0
+    },
+    "slots": [
+      {
+        "slot": 0,
+        "offset": 0,
+        "counter_le": 1369,
+        "all_ff": false,
+        "reason": "Restart",
+        "record_timestamp": "1970-09-16 06:46:31",
+        "five_ten_string_hits": 2,
+        "first_stage_init_hits": 1,
+        "candidate_marker_hits": 0,
+        "interpretation": "Identifiable 5.10 text; not evidence of v5 candidate"
+      },
+      {
+        "slot": 1,
+        "offset": 2097152,
+        "counter_le": 1370,
+        "all_ff": false,
+        "reason": "Restart",
+        "record_timestamp": "1970-09-16 06:51:26",
+        "five_ten_string_hits": 3,
+        "first_stage_init_hits": 1,
+        "candidate_marker_hits": 0,
+        "interpretation": "Identifiable 5.10 text; not evidence of v5 candidate"
+      },
+      {
+        "slot": 2,
+        "offset": 4194304,
+        "counter_le": 4294967295,
+        "all_ff": true,
+        "reason": null,
+        "record_timestamp": null,
+        "five_ten_string_hits": 0,
+        "first_stage_init_hits": 0,
+        "candidate_marker_hits": 0,
+        "interpretation": "Empty erased slot"
+      },
+      {
+        "slot": 3,
+        "offset": 6291456,
+        "counter_le": 1364,
+        "all_ff": false,
+        "reason": "Restart",
+        "record_timestamp": "2026-11-15 02:27:55",
+        "five_ten_string_hits": 0,
+        "first_stage_init_hits": 0,
+        "candidate_marker_hits": 0,
+        "interpretation": "Restart log fragment without candidate kernel identity; do not attribute to v5"
+      },
+      {
+        "slot": 4,
+        "offset": 8388608,
+        "counter_le": 1365,
+        "all_ff": false,
+        "reason": "Restart",
+        "record_timestamp": "2026-11-15 12:18:36",
+        "five_ten_string_hits": 0,
+        "first_stage_init_hits": 0,
+        "candidate_marker_hits": 0,
+        "interpretation": "Restart log fragment without candidate kernel identity; do not attribute to v5"
+      },
+      {
+        "slot": 5,
+        "offset": 10485760,
+        "counter_le": 1366,
+        "all_ff": false,
+        "reason": "Restart",
+        "record_timestamp": "1970-09-16 06:00:32",
+        "five_ten_string_hits": 2,
+        "first_stage_init_hits": 1,
+        "candidate_marker_hits": 0,
+        "interpretation": "Identifiable 5.10 text; not evidence of v5 candidate"
+      },
+      {
+        "slot": 6,
+        "offset": 12582912,
+        "counter_le": 1367,
+        "all_ff": false,
+        "reason": "Restart",
+        "record_timestamp": "1970-09-16 06:06:33",
+        "five_ten_string_hits": 3,
+        "first_stage_init_hits": 1,
+        "candidate_marker_hits": 0,
+        "interpretation": "Identifiable 5.10 text; not evidence of v5 candidate"
+      },
+      {
+        "slot": 7,
+        "offset": 14680064,
+        "counter_le": 1368,
+        "all_ff": false,
+        "reason": "Restart",
+        "record_timestamp": "2026-11-15 13:12:29",
+        "five_ten_string_hits": 4,
+        "first_stage_init_hits": 0,
+        "candidate_marker_hits": 0,
+        "interpretation": "Identifiable 5.10 text; not evidence of v5 candidate"
+      }
+    ]
+  },
+  "exported_last_kmsg": {
+    "sha256": "43dfeb8249a1c0a0bd040dd91cc367131004f09690636e1048c2d126e308601c",
+    "matches_attempt_1_old_record": true
+  },
+  "conclusion": "Full new console proves 86 modules loaded, metadata mounted, 7 logical devices created, then missing /dev/block/by-name/recovery_a makes AVB handle/verity setup fail; required early mounts fail and PID1 exits127/panics at1.759841 s. Proximate fatal is first-stage AVB dependency node unavailability. Recovery physically exists and was preserved.",
+  "limits": [
+    "Module loading is not full hardware functionality; logical-device creation is not filesystem mount success.",
+    "Metadata mount is not Data/CE decryption. Android boot and Data acceptance remain untested.",
+    "No gh-watchdog bite appears in new log; do not inherit old attempt1 consequence.",
+    "Diagnostic parameters are present and messages exceed ten; logging repair captured fatal, but did not repair boot.",
+    "Existing oops and old exported last_kmsg conclusions concern those files only; full new slot2 console supersedes absence-of-fatal assessment."
+  ],
+  "updated_utc": "2026-11-15T13:32:20.236447+00:00",
+  "crash_history": {
+    "path": "device-test\\attempt-2\\raw-crash-logs\\crash_history.bin",
+    "bytes": 60817408,
+    "sha256": "94ec0e4be35e13b26de7f5ebb54ef9ba77da47d43289541acc660509e449824b",
+    "compared_records": [
+      {
+        "offset": 52256,
+        "text": "51) OS3.0.5.0.VMRCNXM|2026-11-15 20:35:38|kpanic|[    1.801841][    T1] Kernel panic - not syncing: Attempted to kill init! exitcode=0x00007f00"
+      },
+      {
+        "offset": 53280,
+        "text": "52) OS3.0.5.0.VMRCNXM|2026-11-15 21:20:32|kpanic|[    1.759841][    T1] Kernel panic - not syncing: Attempted to kill init! exitcode=0x00007f00"
+      }
+    ],
+    "new_record_index": 52,
+    "new_wallclock": "2026-11-15 21:20:32",
+    "old_wallclock": "2026-11-15 20:35:38",
+    "new_panic_uptime_seconds": 1.759841,
+    "old_panic_uptime_seconds": 1.801841,
+    "delta_seconds": -0.042,
+    "same_panic_class": true,
+    "init_wait_status_hex": "0x00007f00",
+    "decoded_exit_status": 127,
+    "kernel_version_or_effective_cmdline_in_summary": false
+  },
+  "status": "FIRST_STAGE_AVB_RECOVERY_NODE_UNAVAILABLE_FATAL_CONFIRMED",
+  "assessment_before_full_console": "History-only assessment superseded by the full slot2 console.",
+  "full_console": {
+    "raw_path": "device-test\\attempt-2\\raw-crash-logs\\slot2-md_kmsg.bin",
+    "raw_bytes": 404840,
+    "raw_sha256": "dd82f60bbdc782e1fb56b4d1493361314a01614c4cc405e95b7c43c3af8bb4f1",
+    "text_path": "device-test\\attempt-2\\raw-crash-logs\\slot2-kernel-log.txt",
+    "text_bytes": 409918,
+    "text_sha256": "a10b97e827c7dfec308c30fe7d92416d67d8a3eda9b41c961f0798740d52b687",
+    "kernel": "6.6.144-android15-8-g225ffe72c6f3-4k",
+    "diagnostic_parameters_present_line": 150,
+    "parameters": [
+      "panic=0",
+      "printk.devkmsg=on"
+    ],
+    "module_load_count": 86,
+    "module_summary_line": 4613,
+    "printed_wait_set_line": 4700,
+    "printed_wait_set": [
+      "metadata",
+      "super",
+      "vbmeta_a",
+      "vbmeta_system_a"
+    ],
+    "metadata_mount_lines": [
+      4839,
+      4841,
+      4842,
+      4843,
+      4844,
+      4846,
+      4847
+    ],
+    "metadata_device": "sda17",
+    "logical_partition_count": 7,
+    "logical_partition_creation_lines": [
+      4848,
+      4850,
+      4852,
+      4854,
+      4856,
+      4858,
+      4860
+    ],
+    "fatal_chain": [
+      {
+        "line": 4863,
+        "text": "[    1.759492][    T1] init: [libfs_avb]Device path not found: /dev/block/by-name/recovery_a"
+      },
+      {
+        "line": 4864,
+        "text": "[    1.759761][    T1] init: [libfs_avb]avb_slot_verify failed, result: 2"
+      },
+      {
+        "line": 4865,
+        "text": "[    1.759768][    T1] init: Failed to open AvbHandle: No such file or directory"
+      },
+      {
+        "line": 4866,
+        "text": "[    1.759772][    T1] init: Failed to setup verity for '/system': No such file or directory"
+      },
+      {
+        "line": 4867,
+        "text": "[    1.759775][    T1] init: Failed to mount /system: No such file or directory"
+      },
+      {
+        "line": 4868,
+        "text": "[    1.759827][    T1] init: Failed to mount required partitions early ..."
+      },
+      {
+        "line": 4869,
+        "text": "[    1.759841][    T1] Kernel panic - not syncing: Attempted to kill init! exitcode=0x00007f00"
+      }
+    ],
+    "exit_group_line": 4880,
+    "watchdog_bite_present": false,
+    "last_line": "[    1.762016][    T1] ---[ end Kernel panic - not syncing: Attempted to kill init! exitcode=0x00007f00 ]---"
+  },
+  "avb_node_policy": {
+    "staged_root_flags": 0,
+    "staged_root_image": "device-test/attempt-2/vbmeta.img",
+    "chain_descriptors": [
+      {
+        "name": "recovery",
+        "rollback_index_location": 1
+      },
+      {
+        "name": "vbmeta_system",
+        "rollback_index_location": 2
+      }
+    ],
+    "descriptor_method": "Independent read-only avbtool parse of actual staged image",
+    "stock_fstab": "stock/platform/first_stage_ramdisk/fstab.qcom:38-39",
+    "stock_system_policy": "logical,first_stage_mount,avb=vbmeta_system",
+    "recovery_pretest_hash_matches_backup": true,
+    "recovery_evidence": "attempt-2/preflight.json recovery_preserved_and_matches_backup=true; forbidden write target; parent independently confirms current physical hash also matches.",
+    "interpretation": "Unavailable userspace block-device path during first-stage AVB, not proof physical recovery partition is absent or modified. Printed wait set excludes recovery_a while root chain includes recovery; audit dependency enumeration and node initialization/wait policy.",
+    "not_proven": [
+      "Wrong signing key, hash mismatch, rollback rejection or corrupted recovery",
+      "Exact code mechanism omitting or failing recovery_a readiness",
+      "Need to disable AVB, remove recovery chain or rewrite recovery"
+    ]
+  },
+  "next_offline_direction": "Parts-only recovery declaration supported by fixed AOSP15 source, stock binary xref and known-good live DT; v6 independently passes structural checks. Runtime boot/Data still unverified.",
+  "source_confirmed_dependency_mechanism": "integration/firststage-avb-source-audit/review.json"
+}

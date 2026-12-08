@@ -1,0 +1,34 @@
+PASS bare GKI, backup and restore on A
+PASS Nova, backup and restore on B
+PASS overwrite on read-only Skyward with 3 GiB RAM
+PASS first migration on read-only Skyward with 3 GiB RAM
+PASS overwrite creates legacy-compatible complete restore ZIP on B
+PASS overwrite refuses an unsafe vbmeta plan
+PASS overwrite backup remains read-only until user cancels
+PASS repair permissions of an existing backup folder
+PASS reject a symlink backup folder
+PASS Nova without backup
+PASS backup choice timeout before staging
+PASS cancel after staging
+PASS no confirmation
+PASS corrupt stage
+PASS locked bootloader
+PASS snapshot busy
+PASS insufficient super space
+PASS interrupted Recovery write and restore
+PASS TWRP empty lock properties, kernel orange
+PASS both properties missing, kernel unavailable
+PASS locked flash property wins over kernel orange
+PASS explicit vbmeta lock wins over kernel orange
+PASS kernel lock wins over unlock properties
+PASS conflicting Android and kernel verification states
+PASS explicit unlock properties conflict with kernel green
+PASS duplicate verification keys
+PASS duplicate verification keys with unlock properties
+PASS malformed orange verification key
+PASS kernel vbmeta locked even when orange
+PASS AVB-OFF with backup skipped
+PASS AVB-OFF warning and rollback
+PASS keep existing disabled vbmeta and verify rollback
+PASS vbmeta changed after staging
+PASS leave disabled vbmeta unchanged with backup skipped

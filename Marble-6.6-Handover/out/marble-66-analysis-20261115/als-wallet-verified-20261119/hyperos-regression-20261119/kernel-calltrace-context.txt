@@ -1,0 +1,125 @@
+[ 1533.001006] type=1400 audit(1795060088.457:3311): avc:  denied  { read } for  comm="main" name="u:object_r:adbd_config_prop:s0" dev="tmpfs" ino=90 scontext=u:r:priv_app:s0:c512,c768 tcontext=u:object_r:device:s0 tclass=file permissive=0 app=com.android.vending
+[ 1533.131125] KernelSU: handle umount for uid: 10156, pid: 16637
+[ 1533.205306] audit: audit_lost=1307 audit_rate_limit=5 audit_backlog_limit=64
+[ 1533.205325] audit: rate limit exceeded
+[ 1533.263775] SELinux: avc:  denied  { find } for pid=2396 uid=1000 name=vendor.xiaomi.hardware.batteryantiaging.IBatteryAntiAging/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1533.396336] KernelSU: handle umount for uid: 10171, pid: 16743
+[ 1533.411285] KernelSU: handle umount for uid: 10086, pid: 16581
+[ 1533.510303] KernelSU: handle umount for uid: 10194, pid: 16804
+[ 1533.663969] KernelSU: handle umount for uid: 10235, pid: 16777
+[ 1533.708077] binder_alloc: 14133: binder_alloc_buf size 1056768 failed, no address space
+[ 1533.708089] binder_alloc: allocated: 360 (num: 3 largest: 344), free: 1040024 (num: 1 largest: 1040024)
+[ 1533.708093] binder: cannot allocate buffer: no space left
+[ 1533.708095] binder: 6463:16448 transaction call to 14133:0 failed 416410/29201/-28, code 1 size 1056768-0 line 3558
+[ 1533.803496] SELinux: avc:  denied  { find } for pid=16637 uid=10156 name=vendor.xiaomi.hardware.micrtk.IMiCertKeyService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1533.809493] SELinux: avc:  denied  { find } for pid=16637 uid=10156 name=vendor.xiaomi.hardware.misecmedia.IMiSecMediaService/default scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1533.809765] KernelSU: handle umount for uid: 10171, pid: 16965
+[ 1533.810526] type=1400 audit(1795060089.281:3331): avc:  denied  { read } for  comm="main" name="u:object_r:adbd_config_prop:s0" dev="tmpfs" ino=90 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:device:s0 tclass=file permissive=0 app=com.milink.service
+[ 1533.813387] type=1400 audit(1795060089.285:3332): avc:  denied  { read } for  comm="main" name="u:object_r:shell_prop:s0" dev="tmpfs" ino=343 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:device:s0 tclass=file permissive=0 app=com.milink.service
+[ 1533.859746] KernelSU: handle umount for uid: 10079, pid: 16878
+[ 1533.860632] type=1400 audit(1795060089.333:3333): avc:  denied  { read } for  comm="usap64" name="u:object_r:adbd_config_prop:s0" dev="tmpfs" ino=90 scontext=u:r:priv_app:s0:c512,c768 tcontext=u:object_r:device:s0 tclass=file permissive=0 app=com.android.providers.calendar
+[ 1533.861886] type=1400 audit(1795060089.333:3334): avc:  denied  { read } for  comm="usap64" name="u:object_r:shell_prop:s0" dev="tmpfs" ino=343 scontext=u:r:priv_app:s0:c512,c768 tcontext=u:object_r:device:s0 tclass=file permissive=0 app=com.android.providers.calendar
+[ 1533.903756] init: starting service 'minetd'...
+[ 1533.905392] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1533.909795] init: failed write pid 17018 to memcg
+[ 1533.913967] init: ... started service 'minetd' has pid 17018
+[ 1533.914218] KernelSU: susfs: mark no sucompat checks for pid: '17018', exec: '/vendor/bin/minetd'
+[ 1533.915279] adsp_sleepmon: Audio: num_sessions=0,num_lpi_sessions=0,timer_pending=1
+[ 1533.917647] [Awinic][15-0035]aw882xx_mute: mute state=1
+[ 1533.917672] [Awinic][15-0035]aw882xx_mute: capture
+[ 1533.917682] [Awinic][15-0034]aw882xx_mute: mute state=1
+[ 1533.917689] [Awinic][15-0034]aw882xx_mute: capture
+[ 1533.917787] [Awinic][15-0035]aw882xx_shutdown: stream capture
+[ 1533.917794] [Awinic][15-0034]aw882xx_shutdown: stream capture
+[ 1533.917806] waipio-asoc-snd soc:spf_core_platform:sound: check_userspace_service_state: pcm_id 36 state 0
+[ 1533.921884] [Awinic][15-0035]aw882xx_mute: mute state=1
+[ 1533.921907] [Awinic][15-0035]aw882xx_device_stop: enter
+[ 1533.921915] [Awinic][15-0035]aw882xx_monitor_stop: enter
+[ 1533.922684] [Awinic][15-0035]aw882xx_dev_get_int_status: read interrupt reg = 0x0310
+[ 1533.922942] [Awinic][15-0035]aw882xx_dev_get_int_status: read interrupt reg = 0x0000
+[ 1533.922952] [Awinic][15-0035]aw882xx_dev_clear_int_status: done
+[ 1533.923129] [Awinic][15-0035]aw882xx_dev_set_intmask: done
+[ 1533.923138] [Awinic][15-0035]aw_dev_uls_hmute: enter, uls_hmute: 1
+[ 1533.923145] [Awinic][15-0035]aw_dev_mute: enter, mute: 1, cali_result: 0
+[ 1533.923650] [Awinic][15-0035]aw_pid_2032_set_volume: value 22 , 0x16
+[ 1533.924621] [Awinic][15-0035]aw_pid_2032_set_volume: value 70 , 0x56
+[ 1533.925575] [Awinic][15-0035]aw_pid_2032_set_volume: value 118 , 0x96
+[ 1533.926486] [Awinic][15-0035]aw_pid_2032_set_volume: value 166 , 0xd6
+[ 1533.927388] [Awinic][15-0035]aw_pid_2032_set_volume: value 214 , 0x116
+[ 1533.928309] [Awinic][15-0035]aw_pid_2032_set_volume: value 262 , 0x156
+[ 1533.929207] [Awinic][15-0035]aw_pid_2032_set_volume: value 310 , 0x196
+[ 1533.930104] [Awinic][15-0035]aw_pid_2032_set_volume: value 358 , 0x1d6
+[ 1533.931001] [Awinic][15-0035]aw_pid_2032_set_volume: value 406 , 0x216
+[ 1533.931905] [Awinic][15-0035]aw_pid_2032_set_volume: value 454 , 0x256
+[ 1533.932813] [Awinic][15-0035]aw_pid_2032_set_volume: value 502 , 0x296
+[ 1533.933711] [Awinic][15-0035]aw_pid_2032_set_volume: value 550 , 0x2d6
+[ 1533.934632] [Awinic][15-0035]aw_pid_2032_set_volume: value 598 , 0x316
+[ 1533.935539] [Awinic][15-0035]aw_pid_2032_set_volume: value 646 , 0x356
+[ 1533.936452] [Awinic][15-0035]aw_pid_2032_set_volume: value 694 , 0x396
+[ 1533.937367] [Awinic][15-0035]aw_pid_2032_set_volume: value 720 , 0x3c0
+[ 1533.943531] [Awinic][15-0035]aw_dev_mute: done
+[ 1533.943542] [Awinic][15-0035]aw_dev_i2s_enable: enter, i2s_enable: 0
+[ 1533.945087] [Awinic][15-0035]aw_dev_amppd: enter, amppd: 1
+[ 1533.945486] [Awinic][15-0035]aw_dev_amppd: done
+[ 1533.945491] [Awinic][15-0035]aw_dev_pwd: enter, pwd: 1
+[ 1533.945879] [Awinic][15-0035]aw_dev_pwd: done
+[ 1533.945884] [Awinic][15-0035]aw882xx_device_stop: done
+[ 1533.945891] [Awinic][15-0034]aw882xx_mute: mute state=1
+[ 1533.945896] [Awinic][15-0034]aw882xx_device_stop: enter
+[ 1533.945900] [Awinic][15-0034]aw882xx_monitor_stop: enter
+[ 1533.946140] [Awinic][15-0034]aw882xx_dev_get_int_status: read interrupt reg = 0x0310
+[ 1533.946380] [Awinic][15-0034]aw882xx_dev_get_int_status: read interrupt reg = 0x0010
+[ 1533.946386] [Awinic][15-0034]aw882xx_dev_clear_int_status: done
+[ 1533.946546] [Awinic][15-0034]aw882xx_dev_set_intmask: done
+[ 1533.946551] [Awinic][15-0034]aw_dev_uls_hmute: enter, uls_hmute: 1
+[ 1533.946556] [Awinic][15-0034]aw_dev_mute: enter, mute: 1, cali_result: 0
+[ 1533.947024] [Awinic][15-0034]aw_pid_2032_set_volume: value 22 , 0x16
+[ 1533.947973] [Awinic][15-0034]aw_pid_2032_set_volume: value 70 , 0x56
+[ 1533.948902] [Awinic][15-0034]aw_pid_2032_set_volume: value 118 , 0x96
+[ 1533.949820] [Awinic][15-0034]aw_pid_2032_set_volume: value 166 , 0xd6
+[ 1533.950749] [Awinic][15-0034]aw_pid_2032_set_volume: value 214 , 0x116
+[ 1533.950789] init: Service 'minetd' (pid 17018) exited with status 255
+[ 1533.950828] init: Sending signal 9 to service 'minetd' (pid 17018) process group...
+[ 1533.951279] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_0/pid_17018
+[ 1533.951363] init: process with updatable components 'minetd' exited 4 times in 4 minutes
+[ 1533.951671] [Awinic][15-0034]aw_pid_2032_set_volume: value 262 , 0x156
+[ 1533.952587] [Awinic][15-0034]aw_pid_2032_set_volume: value 310 , 0x196
+[ 1533.953503] [Awinic][15-0034]aw_pid_2032_set_volume: value 358 , 0x1d6
+[ 1533.953576] type=1400 audit(1795060089.393:3335): avc:  denied  { read } for  comm="minetd" name="u:object_r:vendor_system_prop:s0" dev="tmpfs" ino=552 scontext=u:r:minetd:s0 tcontext=u:object_r:vendor_system_prop:s0 tclass=file permissive=0
+[ 1533.954445] [Awinic][15-0034]aw_pid_2032_set_volume: value 406 , 0x216
+[ 1533.955371] [Awinic][15-0034]aw_pid_2032_set_volume: value 454 , 0x256
+[ 1533.956291] [Awinic][15-0034]aw_pid_2032_set_volume: value 502 , 0x296
+[ 1533.957214] [Awinic][15-0034]aw_pid_2032_set_volume: value 550 , 0x2d6
+[ 1533.958168] [Awinic][15-0034]aw_pid_2032_set_volume: value 598 , 0x316
+[ 1533.959113] [Awinic][15-0034]aw_pid_2032_set_volume: value 646 , 0x356
+[ 1533.960104] [Awinic][15-0034]aw_pid_2032_set_volume: value 694 , 0x396
+[ 1533.960398] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)
+[ 1533.960827] init: starting service 'exec 318 (/system/bin/flags_health_check UPDATABLE_CRASHING)'...
+[ 1533.961012] [Awinic][15-0034]aw_pid_2032_set_volume: value 720 , 0x3c0
+[ 1533.963833] init: failed write pid 17047 to memcg
+[ 1533.967144] [Awinic][15-0034]aw_dev_mute: done
+[ 1533.967155] [Awinic][15-0034]aw_dev_i2s_enable: enter, i2s_enable: 0
+[ 1533.968667] [Awinic][15-0034]aw_dev_amppd: enter, amppd: 1
+[ 1533.969057] [Awinic][15-0034]aw_dev_amppd: done
+[ 1533.969061] [Awinic][15-0034]aw_dev_pwd: enter, pwd: 1
+[ 1533.969480] [Awinic][15-0034]aw_dev_pwd: done
+[ 1533.969484] [Awinic][15-0034]aw882xx_device_stop: done
+[ 1533.969554] [Awinic][15-0035]aw882xx_shutdown: stream playback
+[ 1533.969556] [Awinic][15-0034]aw882xx_shutdown: stream playback
+[ 1533.969562] waipio-asoc-snd soc:spf_core_platform:sound: check_userspace_service_state: pcm_id 35 state 0
+[ 1533.993319] KernelSU: susfs: mark no sucompat checks for pid: '17047', exec: '/system/bin/flags_health_check'
+[ 1533.995292] init: ... started service 'exec 318 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 17047
+[ 1533.995348] init: SVC_EXEC service 'exec 318 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 17047 (uid 1000 gid 1000+0 context default) started; waiting...
+[ 1534.028644] init: Unable to set property 'persist.bluetooth.idmconnect.devicetype' from uid:6110 gid:6110 pid:10203: SELinux permission check failed
+[ 1534.032144] init: Service 'exec 318 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 17047) exited with status 0 waiting took 0.068000 seconds
+[ 1534.032158] init: Sending signal 9 to service 'exec 318 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 17047) process group...
+[ 1534.032355] libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_1000/pid_17047
+[ 1534.032758] init: processing action (vendor.audio.usb_cctoggle=0) from (/vendor/etc/init/hw/init.qcom.usb.rc:433)
+[ 1534.032983] BATTERY_CHG: screen_cctog_store: set screen CCtoggle status to 0
+[ 1534.125963] KernelSU: handle umount for uid: 10171, pid: 17128
+[ 1534.130721] ------------[ cut here ]------------
+[ 1534.130739] WARNING: CPU: 0 PID: 17012 at kernel/seccomp.c:576 seccomp_filter_release+0x4c/0x54
+[ 1534.130757] Modules linked in: fgetpriority(O) qca_cld3_qca6490(O) rmnet_perf(O) rmnet_shs(O) rmnet_offload(O) rmnet_aps(O) rmnet_wlan(O) rmnet_perf_tether(O) rmnet_core(O) rmnet_ctl(O) ipanetm(O) msm_drm(O) machine_dlkm(O) swr_dmic_dlkm(O) msm_kgsl(O) wcd938x_dlkm(O) ipam(O) camera(O) cnss2(O) sdhci_msm mbhc_dlkm(O) wcd9xxx_dlkm(O) lpass_cdc_va_macro_dlkm(O) lpass_cdc_wsa2_macro_dlkm(O) mhi_dev_uci spcom(O) spss_utils(O) goodix_ts(O) fsa4480_i2c snd_usb_audio_qmi lpass_cdc_wsa_macro_dlkm(O) qrtr_mhi lpass_cdc_rx_macro_dlkm(O) wsa883x_dlkm(O) slim_qcom_ngd_ctrl msm_eva(O) qti_battery_debug wl2866d_ldo qcom_spss xhci_sideband wlan_firmware_service(O) sysmon_subsystem_stats stm_p_basic stm_p_ost ucsi_qti_glink qts(O) coresight_tmc qcom_soc_wdt usb_f_gsi usb_bam swr_ctrl_dlkm(O) sys_pm_vx lpass_cdc_tx_macro_dlkm(O) tz_log_dlkm(O) i3c_master_msm_geni stm_ftrace swr_haptics_dlkm(O) qti_amoled_ecm stm_console smp2p spi_msm_geni synx_driver(O) videocc_waipio coresight_stm qseecom_dlkm(O) usb_f_qdss gh_irq_lend sync_fence(O)
+[ 1534.130927] hdcp_qseecom_dlkm(O) msm_memshare phy_msm_snps_eusb2 glink_pkt mhi qrtr_gunyah wcd938x_slave_dlkm(O) qcedev_mod_dlkm(O) qce50_dlkm(O) swr_dlkm(O) spmi_pmic_arb_debug qti_devfreq_cdev qcom_logbuf_vendor_hooks fpc1540 stub_dlkm(O) smp2p_sleepstate qcom_pm8008_regulator usb_f_cdev sg fan53555 aw862xx_haptic mi_thermal_interface repeater_i2c_eusb2 nb7vpq904m qcom_pd_mapper qrtr_smd qti_qmi_sensor_v2 qcom_i2c_pmic qsee_ipc_irq_bridge qcom_lpm qcom_stats coresight_tpdm smcinvoke_dlkm(O) governor_msm_adreno_tz qti_cpufreq_cdev nvmem_qfprom core_hang_detect usb_f_ccid bt_fm_slim(O) stmvl53l5 sensors_ssc wl2866d goodix_tee sdpm_clk rq_stats qcom_spmi_adc5 gpucc_waipio mtdblock pinctrl_lpi_dlkm(O) qcom_edac rmnet_sch(O) rmnet_mem(O) dwc3_msm qcom_hv_haptics wcd_core_dlkm(O) coresight_dummy pm8941_pwrkey msm_video(O) stm_core coresight_remote_etm audio_pkt_dlkm(O) msm_performance memlat qti_userspace_cdev rdbg qcom_spmi_temp_alarm qti_qmi_cdev pci_msm_drv lpass_cdc_dlkm(O) msm_sysstats nxp_nci(O)
+[ 1534.131099] qcom_amoled_regulator hvc_gunyah governor_gpubw_mon msm_ext_display(O) cnss_utils(O) gunyah_loader sps_drv btpower(O) msm_lmh_dcvs qcom_spmi_adc_tm5 eud qcom_vadc_common coresight_tpda mtd_blkdevs frpc_adsprpc(O) gh_mem_notifier phy_msm_ssusb_qmp phy_qcom_emu mtdoops pinctrl_spmi_mpp qcom_pon leds_qti_flash qcom_ipc_lite(O) pmic_pon_log qcom_cpufreq_hw_debug msm_sharedmem aw8697_haptic cs35l41_dlkm(O) slimbus glink_probe policy_engine mtd msm_show_epoch q6_dlkm(O) hung_task_enh pinctrl_spmi_gpio i2c_msm_geni hwmon msm_gpi leds_qti_tri_led pwm_qti_lpg heap_mem_ext_v01 lontium_lt9611uxc hdmi_dlkm(O) cdsprm msm_mmrm(O) qti_battery_charger_main msm_show_resume_irq altmode_glink drm_display_helper qcom_glink_spss gsim(O) qpnp_pbs ir_spi ddr_cdev lvstest bam_dma phy_msm_snps_hs aw882xx_dlkm(O) ehset fts_touch_spi repeater debugcc_waipio redriver camcc_waipio coresight_cti dcc_v2 coresight_funnel leds_qpnp_vibrator_ldo coresight_tgu coresight_csr coresight_replicator cnss_plat_ipc_qmi_svc(O) cpu_voltage_cooling
+[ 1534.131277] xiaomi_touch cdsp_loader(O) audio_prm_dlkm(O) coresight audpkt_ion_dlkm(O) qti_pmic_glink boot_stats adsp_sleepmon drm_dp_aux_bus cnss_prealloc(O) cnss_nl(O) bcl_soc panel_event_notifier atmel_mxt_ts adsp_loader_dlkm(O) spf_core_dlkm(O) gpr_dlkm(O) snd_event_dlkm(O) q6_notifier_dlkm(O) qcom_q6v5_pas qcom_pil_info mdt_loader qcom_ramdump qcom_q6v5 qcom_sysmon q6_pdr_dlkm(O) pdr_interface rproc_qcom_common qcom_smd qcom_glink_smem qcom_glink qcom_pdr_msg qmi_helpers nfc mac802154 ieee802154_socket ieee802154_6lowpan ieee802154 nhc_udp nhc_routing nhc_mobility nhc_ipv6 nhc_hop nhc_fragment nhc_dest 6lowpan 9pnet_fd 9pnet diag tipc l2tp_ppp l2tp_core hidp rfcomm can 8021q btsdio hci_uart btqca btbcm bluetooth ptp pps_core ftdi_sio usbserial cdc_acm usbmon xhci_pci xhci_pci_renesas r8153_ecm aqc111 cdc_ncm cdc_eem cdc_ether ax88179_178a asix usbnet r8152 rtl8150 wwan pptp pppox ppp_mppe ppp_deflate bsd_comp ppp_generic slhc slcan vcan can_dev mii macsec vcpu_stall_detector open_dice zram virtio_blk

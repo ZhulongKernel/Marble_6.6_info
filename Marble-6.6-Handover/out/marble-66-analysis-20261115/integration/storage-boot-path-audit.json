@@ -1,0 +1,41 @@
+{
+  "status": "PASS_OFFLINE_PREREQUISITES_ONLY",
+  "actual_candidate_ramdisk_checked": true,
+  "early_modules_byte_identical_to_donor": 86,
+  "official_fstab_unchanged": true,
+  "builtin_crypto_and_fs_config": [
+    "DM_DEFAULT_KEY",
+    "F2FS_FS",
+    "FS_ENCRYPTION",
+    "FS_ENCRYPTION_INLINE_CRYPT",
+    "BLK_INLINE_ENCRYPTION",
+    "BLK_INLINE_ENCRYPTION_FALLBACK",
+    "SCSI_UFSHCD",
+    "SCSI_UFS_CRYPTO"
+  ],
+  "storage_module_dependency_order": [
+    "tmecom-intf.ko",
+    "gh_msgq.ko",
+    "gh_dbl.ko",
+    "gh_arm_drv.ko",
+    "gh_rm_drv.ko",
+    "qcom-scm.ko",
+    "qcom_ice.ko",
+    "ufshcd-crypto-qti.ko",
+    "smem.ko",
+    "socinfo.ko",
+    "sched-walt.ko",
+    "debug-regulator.ko",
+    "proxy-consumer.ko",
+    "gdsc-regulator.ko",
+    "clk-qcom.ko",
+    "phy-qcom-ufs.ko",
+    "debug_symbol.ko",
+    "minidump.ko",
+    "qcom_ipc_logging.ko",
+    "ufs-qcom.ko",
+    "phy-qcom-ufs-qmp-v4-cape.ko"
+  ],
+  "module_dependency_cycles": false,
+  "runtime_probe_and_data_decryption": "UNVERIFIED"
+}

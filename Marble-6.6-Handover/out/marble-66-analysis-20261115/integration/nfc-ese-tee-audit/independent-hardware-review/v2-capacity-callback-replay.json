@@ -1,0 +1,13 @@
+{
+  "status": "REPRODUCED_MODELED_CALLBACK_CAPACITY_NO_PROGRESS",
+  "owner_header_sha256": "a1bb081540f3e2c53f83060df84462f5975be0313edcc941d9436cfb4e0c72b1",
+  "test_sha256": "8a3e4069b50cea294c8df9d3254f61dd7d7d5749cada35242541f16881a165c5",
+  "production_accept_reservation": 15,
+  "held_remote_nodes": 4082,
+  "owner_limit": 4096,
+  "callback_reservation_denied": 4082,
+  "retained_quarantine_nodes": 4082,
+  "retained_module_refs": 4082,
+  "output": "EXACT_OWNER_4082_LIMIT_BLOCKS_RESERVE15_CALLBACK_BOUNDARY_ALL4082_QUARANTINED_NO_PROGRESS_REPRODUCED\n",
+  "limits": "Exact production reserve/adopt/queue/worker functions with modeled kernel boundaries and callback timeout. Does not execute actual process_tzcb_req or secure world; establishes possible capacity cycle, not observed device behavior. Test-only teardown externally resolves quarantine and is absent from production."
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "input": "WSL uinput / evdev",
+  "menu_executable": "ARM64 qemu",
+  "cases": {
+    "down power": "Rootless",
+    "up power": "Nova",
+    "down up power": "Cancel",
+    "down down up power": "Rootless"
+  },
+  "physical_marble": false
+}

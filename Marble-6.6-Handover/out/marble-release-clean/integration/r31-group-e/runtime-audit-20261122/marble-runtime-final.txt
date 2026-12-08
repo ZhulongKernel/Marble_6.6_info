@@ -1,0 +1,548 @@
+[kernel]
+6.6.144-4k-marble-r1
+Linux version 6.6.144-4k-marble-r1 (marble@build) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Thu Nov 19 12:00:00 UTC 2026
+cat: /proc/sys/kernel/tainted: Permission denied
+CONFIG_LOCALVERSION="-4k-marble-r1"
+# CONFIG_LOCALVERSION_AUTO is not set
+CONFIG_IKCONFIG=y
+CONFIG_IKCONFIG_PROC=y
+CONFIG_MODVERSIONS=y
+CONFIG_MODULE_SIG=y
+# CONFIG_MODULE_SIG_FORCE is not set
+CONFIG_SECURITY_SELINUX=y
+CONFIG_SECURITY_SELINUX_DEVELOP=y
+CONFIG_DEBUG_FS=y
+[boot properties]
+ro.product.device=marble
+ro.boot.slot_suffix=_a
+ro.boot.verifiedbootstate=orange
+ro.boot.flash.locked=0
+ro.boot.vbmeta.device_state=
+ro.boot.veritymode=
+[boot arguments allowlist]
+/proc/cmdline
+sh: <stdin>[18]: can't open /proc/cmdline: Permission denied
+/proc/bootconfig
+grep: /proc/bootconfig: Permission denied
+[shell mount namespace]
+48 37 254:4 / /system_ext ro,relatime erofs /dev/block/dm-4
+49 37 254:2 / /product ro,relatime erofs /dev/block/dm-2
+50 37 254:5 / /vendor ro,relatime erofs /dev/block/dm-5
+51 37 254:6 / /vendor_dlkm ro,relatime erofs /dev/block/dm-6
+52 37 254:1 / /odm ro,relatime erofs /dev/block/dm-1
+120 49 0:38 / /product/overlay ro,relatime overlay overlay
+124 49 0:42 / /product/app ro,relatime overlay overlay
+128 49 0:46 / /product/priv-app ro,relatime overlay overlay
+132 49 0:50 / /product/lib ro,relatime overlay overlay
+136 49 0:54 / /product/lib64 ro,relatime overlay overlay
+140 49 0:58 / /product/bin ro,relatime overlay overlay
+144 49 0:62 / /product/framework ro,relatime overlay overlay
+148 49 0:66 / /product/media ro,relatime overlay overlay
+152 49 0:70 / /product/opcust ro,relatime overlay overlay
+156 49 0:74 / /product/data-app ro,relatime overlay overlay
+160 49 0:78 / /product/etc/sysconfig ro,relatime overlay overlay
+164 49 0:82 / /product/etc/permissions ro,relatime overlay overlay
+169 37 0:86 / /system/app ro,relatime overlay overlay
+174 37 0:91 / /system/priv-app ro,relatime overlay overlay
+178 37 0:96 / /system/framework ro,relatime overlay overlay
+182 37 0:100 / /system/etc/sysconfig ro,relatime overlay overlay
+187 37 0:104 / /system/etc/permissions ro,relatime overlay overlay
+191 49 0:109 / /product/usr ro,relatime overlay overlay
+195 49 0:113 / /product/etc/precust_theme ro,relatime overlay overlay
+199 49 0:117 / /product/etc/preferred-apps ro,relatime overlay overlay
+203 49 0:121 / /product/etc/security ro,relatime overlay overlay
+207 48 0:125 / /system_ext/etc/permissions ro,relatime overlay overlay
+358 357 0:104 /CellBroadcastServiceModulePlatform.xml /system/etc/permissions/CellBroadcastServiceModulePlatform.xml ro,relatime overlay overlay
+359 357 0:104 /GoogleDocumentsUIMiuiCn_permissions.xml /system/etc/permissions/GoogleDocumentsUIMiuiCn_permissions.xml ro,relatime overlay overlay
+360 357 0:104 /NetworkStack.xml /system/etc/permissions/NetworkStack.xml ro,relatime overlay overlay
+361 357 0:104 /TelecomUi.xml /system/etc/permissions/TelecomUi.xml ro,relatime overlay overlay
+362 357 0:104 /android.software.credentials.xml /system/etc/permissions/android.software.credentials.xml ro,relatime overlay overlay
+363 357 0:104 /android.software.live_wallpaper.xml /system/etc/permissions/android.software.live_wallpaper.xml ro,relatime overlay overlay
+364 357 0:104 /android.software.webview.xml /system/etc/permissions/android.software.webview.xml ro,relatime overlay overlay
+365 357 0:104 /android.software.window_magnification.xml /system/etc/permissions/android.software.window_magnification.xml ro,relatime overlay overlay
+366 357 0:104 /android.test.base.xml /system/etc/permissions/android.test.base.xml ro,relatime overlay overlay
+367 357 0:104 /android.test.mock.xml /system/etc/permissions/android.test.mock.xml ro,relatime overlay overlay
+368 357 0:104 /android.test.runner.xml /system/etc/permissions/android.test.runner.xml ro,relatime overlay overlay
+369 357 0:104 /com.android.future.usb.accessory.xml /system/etc/permissions/com.android.future.usb.accessory.xml ro,relatime overlay overlay
+370 357 0:104 /com.android.intentresolver.xml /system/etc/permissions/com.android.intentresolver.xml ro,relatime overlay overlay
+371 357 0:104 /com.android.location.provider.xml /system/etc/permissions/com.android.location.provider.xml ro,relatime overlay overlay
+372 357 0:104 /com.android.media.remotedisplay.xml /system/etc/permissions/com.android.media.remotedisplay.xml ro,relatime overlay overlay
+373 357 0:104 /com.android.mediadrm.signer.xml /system/etc/permissions/com.android.mediadrm.signer.xml ro,relatime overlay overlay
+374 357 0:104 /com.android.nfc_extras.xml /system/etc/permissions/com.android.nfc_extras.xml ro,relatime overlay overlay
+375 357 0:104 /com.wapi.wapicertstore.xml /system/etc/permissions/com.wapi.wapicertstore.xml ro,relatime overlay overlay
+376 357 0:104 /javax.obex.xml /system/etc/permissions/javax.obex.xml ro,relatime overlay overlay
+377 357 0:104 /org.apache.http.legacy.xml /system/etc/permissions/org.apache.http.legacy.xml ro,relatime overlay overlay
+378 357 0:104 /platform.xml /system/etc/permissions/platform.xml ro,relatime overlay overlay
+379 357 0:104 /privapp-permissions-miui-system.xml /system/etc/permissions/privapp-permissions-miui-system.xml ro,relatime overlay overlay
+380 357 0:104 /privapp-permissions-platform.xml /system/etc/permissions/privapp-permissions-platform.xml ro,relatime overlay overlay
+381 357 0:104 /privapp-permissions-qti.xml /system/etc/permissions/privapp-permissions-qti.xml ro,relatime overlay overlay
+382 357 0:104 /signature-permissions-miui-system.xml /system/etc/permissions/signature-permissions-miui-system.xml ro,relatime overlay overlay
+383 357 0:104 /system-permissions-xiaomi.xml /system/etc/permissions/system-permissions-xiaomi.xml ro,relatime overlay overlay
+384 357 0:104 /uimremoteclient.xml /system/etc/permissions/uimremoteclient.xml ro,relatime overlay overlay
+385 357 0:104 /uimremoteserver.xml /system/etc/permissions/uimremoteserver.xml ro,relatime overlay overlay
+386 357 0:104 /privapp-permissions-system-miext.xml /system/etc/permissions/privapp-permissions-system-miext.xml ro,relatime overlay overlay
+387 357 0:104 /com.tms.cosdl.xml /system/etc/permissions/com.tms.cosdl.xml ro,relatime overlay overlay
+388 357 0:104 /com.tms.nfc.xml /system/etc/permissions/com.tms.nfc.xml ro,relatime overlay overlay
+389 357 0:104 /privapp-permissions-pangu.xml /system/etc/permissions/privapp-permissions-pangu.xml ro,relatime overlay overlay
+390 357 0:104 /privapp-permissions-systemhelper.xml /system/etc/permissions/privapp-permissions-systemhelper.xml ro,relatime overlay overlay
+391 357 0:104 /security/verity_key /system/etc/permissions/security/verity_key ro,relatime overlay overlay
+392 357 0:104 /signature-permission-pangu.xml /system/etc/permissions/signature-permission-pangu.xml ro,relatime overlay overlay
+393 357 0:104 /signature-permissions-custapp.xml /system/etc/permissions/signature-permissions-custapp.xml ro,relatime overlay overlay
+434 433 0:91 /BackupRestoreConfirmation/BackupRestoreConfirmation.apk /system/priv-app/BackupRestoreConfirmation/BackupRestoreConfirmation.apk ro,relatime overlay overlay
+435 433 0:91 /BackupRestoreConfirmation/oat/arm64/BackupRestoreConfirmation.odex /system/priv-app/BackupRestoreConfirmation/oat/arm64/BackupRestoreConfirmation.odex ro,relatime overlay overlay
+436 433 0:91 /BackupRestoreConfirmation/oat/arm64/BackupRestoreConfirmation.vdex /system/priv-app/BackupRestoreConfirmation/oat/arm64/BackupRestoreConfirmation.vdex ro,relatime overlay overlay
+437 433 0:91 /BlockedNumberProvider/BlockedNumberProvider.apk /system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk ro,relatime overlay overlay
+438 433 0:91 /BlockedNumberProvider/oat/arm64/BlockedNumberProvider.odex /system/priv-app/BlockedNumberProvider/oat/arm64/BlockedNumberProvider.odex ro,relatime overlay overlay
+439 433 0:91 /BlockedNumberProvider/oat/arm64/BlockedNumberProvider.vdex /system/priv-app/BlockedNumberProvider/oat/arm64/BlockedNumberProvider.vdex ro,relatime overlay overlay
+440 433 0:91 /BuiltInPrintService/BuiltInPrintService.apk /system/priv-app/BuiltInPrintService/BuiltInPrintService.apk ro,relatime overlay overlay
+441 433 0:91 /BuiltInPrintService/oat/arm64/BuiltInPrintService.odex /system/priv-app/BuiltInPrintService/oat/arm64/BuiltInPrintService.odex ro,relatime overlay overlay
+442 433 0:91 /BuiltInPrintService/oat/arm64/BuiltInPrintService.vdex /system/priv-app/BuiltInPrintService/oat/arm64/BuiltInPrintService.vdex ro,relatime overlay overlay
+443 433 0:91 /CalendarProvider/CalendarProvider.apk /system/priv-app/CalendarProvider/CalendarProvider.apk ro,relatime overlay overlay
+444 433 0:91 /CalendarProvider/oat/arm64/CalendarProvider.odex /system/priv-app/CalendarProvider/oat/arm64/CalendarProvider.odex ro,relatime overlay overlay
+445 433 0:91 /CalendarProvider/oat/arm64/CalendarProvider.vdex /system/priv-app/CalendarProvider/oat/arm64/CalendarProvider.vdex ro,relatime overlay overlay
+446 433 0:91 /CallLogBackup/CallLogBackup.apk /system/priv-app/CallLogBackup/CallLogBackup.apk ro,relatime overlay overlay
+447 433 0:91 /CallLogBackup/oat/arm64/CallLogBackup.odex /system/priv-app/CallLogBackup/oat/arm64/CallLogBackup.odex ro,relatime overlay overlay
+448 433 0:91 /CallLogBackup/oat/arm64/CallLogBackup.vdex /system/priv-app/CallLogBackup/oat/arm64/CallLogBackup.vdex ro,relatime overlay overlay
+449 433 0:91 /CellBroadcastServiceModulePlatform/CellBroadcastServiceModulePlatform.apk /system/priv-app/CellBroadcastServiceModulePlatform/CellBroadcastServiceModulePlatform.apk ro,relatime overlay overlay
+450 433 0:91 /CellBroadcastServiceModulePlatform/oat/arm64/CellBroadcastServiceModulePlatform.odex /system/priv-app/CellBroadcastServiceModulePlatform/oat/arm64/CellBroadcastServiceModulePlatform.odex ro,relatime overlay overlay
+451 433 0:91 /CellBroadcastServiceModulePlatform/oat/arm64/CellBroadcastServiceModulePlatform.vdex /system/priv-app/CellBroadcastServiceModulePlatform/oat/arm64/CellBroadcastServiceModulePlatform.vdex ro,relatime overlay overlay
+452 433 0:91 /ContactsPicker/ContactsPicker.apk /system/priv-app/ContactsPicker/ContactsPicker.apk ro,relatime overlay overlay
+453 433 0:91 /ContactsPicker/oat/arm64/ContactsPicker.odex /system/priv-app/ContactsPicker/oat/arm64/ContactsPicker.odex ro,relatime overlay overlay
+454 433 0:91 /ContactsPicker/oat/arm64/ContactsPicker.vdex /system/priv-app/ContactsPicker/oat/arm64/ContactsPicker.vdex ro,relatime overlay overlay
+455 433 0:91 /ContactsProvider/ContactsProvider.apk /system/priv-app/ContactsProvider/ContactsProvider.apk ro,relatime overlay overlay
+456 433 0:91 /ContactsProvider/oat/arm64/ContactsProvider.odex /system/priv-app/ContactsProvider/oat/arm64/ContactsProvider.odex ro,relatime overlay overlay
+457 433 0:91 /ContactsProvider/oat/arm64/ContactsProvider.vdex /system/priv-app/ContactsProvider/oat/arm64/ContactsProvider.vdex ro,relatime overlay overlay
+458 433 0:91 /DeviceAsWebcam/DeviceAsWebcam.apk /system/priv-app/DeviceAsWebcam/DeviceAsWebcam.apk ro,relatime overlay overlay
+459 433 0:91 /DeviceAsWebcam/oat/arm64/DeviceAsWebcam.odex /system/priv-app/DeviceAsWebcam/oat/arm64/DeviceAsWebcam.odex ro,relatime overlay overlay
+460 433 0:91 /DeviceAsWebcam/oat/arm64/DeviceAsWebcam.vdex /system/priv-app/DeviceAsWebcam/oat/arm64/DeviceAsWebcam.vdex ro,relatime overlay overlay
+461 433 0:91 /DeviceDiagnostics/DeviceDiagnostics.apk /system/priv-app/DeviceDiagnostics/DeviceDiagnostics.apk ro,relatime overlay overlay
+462 433 0:91 /DeviceDiagnostics/oat/arm64/DeviceDiagnostics.odex /system/priv-app/DeviceDiagnostics/oat/arm64/DeviceDiagnostics.odex ro,relatime overlay overlay
+463 433 0:91 /DeviceDiagnostics/oat/arm64/DeviceDiagnostics.vdex /system/priv-app/DeviceDiagnostics/oat/arm64/DeviceDiagnostics.vdex ro,relatime overlay overlay
+464 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-hdpi.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-hdpi.apk ro,relatime overlay overlay
+465 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-ldpi.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-ldpi.apk ro,relatime overlay overlay
+466 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-mdpi.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-mdpi.apk ro,relatime overlay overlay
+467 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-tvdpi.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-tvdpi.apk ro,relatime overlay overlay
+468 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-xhdpi.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-xhdpi.apk ro,relatime overlay overlay
+469 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-xxhdpi.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-xxhdpi.apk ro,relatime overlay overlay
+470 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-xxxhdpi.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-xxxhdpi.apk ro,relatime overlay overlay
+471 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn.apk ro,relatime overlay overlay
+472 433 0:91 /DownloadProvider/DownloadProvider.apk /system/priv-app/DownloadProvider/DownloadProvider.apk ro,relatime overlay overlay
+473 433 0:91 /DownloadProvider/oat/arm64/DownloadProvider.odex /system/priv-app/DownloadProvider/oat/arm64/DownloadProvider.odex ro,relatime overlay overlay
+474 433 0:91 /DownloadProvider/oat/arm64/DownloadProvider.vdex /system/priv-app/DownloadProvider/oat/arm64/DownloadProvider.vdex ro,relatime overlay overlay
+475 433 0:91 /DynamicSystemInstallationService/DynamicSystemInstallationService.apk /system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk ro,relatime overlay overlay
+476 433 0:91 /DynamicSystemInstallationService/oat/arm64/DynamicSystemInstallationService.odex /system/priv-app/DynamicSystemInstallationService/oat/arm64/DynamicSystemInstallationService.odex ro,relatime overlay overlay
+477 433 0:91 /DynamicSystemInstallationService/oat/arm64/DynamicSystemInstallationService.vdex /system/priv-app/DynamicSystemInstallationService/oat/arm64/DynamicSystemInstallationService.vdex ro,relatime overlay overlay
+478 433 0:91 /E2eeContactKeysProvider/E2eeContactKeysProvider.apk /system/priv-app/E2eeContactKeysProvider/E2eeContactKeysProvider.apk ro,relatime overlay overlay
+479 433 0:91 /E2eeContactKeysProvider/oat/arm64/E2eeContactKeysProvider.odex /system/priv-app/E2eeContactKeysProvider/oat/arm64/E2eeContactKeysProvider.odex ro,relatime overlay overlay
+480 433 0:91 /E2eeContactKeysProvider/oat/arm64/E2eeContactKeysProvider.vdex /system/priv-app/E2eeContactKeysProvider/oat/arm64/E2eeContactKeysProvider.vdex ro,relatime overlay overlay
+481 433 0:91 /ExternalStorageProvider/ExternalStorageProvider.apk /system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk ro,relatime overlay overlay
+482 433 0:91 /ExternalStorageProvider/oat/arm64/ExternalStorageProvider.odex /system/priv-app/ExternalStorageProvider/oat/arm64/ExternalStorageProvider.odex ro,relatime overlay overlay
+483 433 0:91 /ExternalStorageProvider/oat/arm64/ExternalStorageProvider.vdex /system/priv-app/ExternalStorageProvider/oat/arm64/ExternalStorageProvider.vdex ro,relatime overlay overlay
+484 433 0:91 /EyeDropper/EyeDropper.apk /system/priv-app/EyeDropper/EyeDropper.apk ro,relatime overlay overlay
+485 433 0:91 /EyeDropper/oat/arm64/EyeDropper.odex /system/priv-app/EyeDropper/oat/arm64/EyeDropper.odex ro,relatime overlay overlay
+486 433 0:91 /EyeDropper/oat/arm64/EyeDropper.vdex /system/priv-app/EyeDropper/oat/arm64/EyeDropper.vdex ro,relatime overlay overlay
+487 433 0:91 /FusedLocation/FusedLocation.apk /system/priv-app/FusedLocation/FusedLocation.apk ro,relatime overlay overlay
+488 433 0:91 /FusedLocation/oat/arm64/FusedLocation.odex /system/priv-app/FusedLocation/oat/arm64/FusedLocation.odex ro,relatime overlay overlay
+489 433 0:91 /FusedLocation/oat/arm64/FusedLocation.vdex /system/priv-app/FusedLocation/oat/arm64/FusedLocation.vdex ro,relatime overlay overlay
+490 433 0:91 /HTMLViewer/HTMLViewer.apk /system/priv-app/HTMLViewer/HTMLViewer.apk ro,relatime overlay overlay
+491 433 0:91 /HTMLViewer/oat/arm64/HTMLViewer.odex /system/priv-app/HTMLViewer/oat/arm64/HTMLViewer.odex ro,relatime overlay overlay
+492 433 0:91 /HTMLViewer/oat/arm64/HTMLViewer.vdex /system/priv-app/HTMLViewer/oat/arm64/HTMLViewer.vdex ro,relatime overlay overlay
+493 433 0:91 /InputDevices/InputDevices.apk /system/priv-app/InputDevices/InputDevices.apk ro,relatime overlay overlay
+494 433 0:91 /InputDevices/oat/arm64/InputDevices.odex /system/priv-app/InputDevices/oat/arm64/InputDevices.odex ro,relatime overlay overlay
+495 433 0:91 /InputDevices/oat/arm64/InputDevices.vdex /system/priv-app/InputDevices/oat/arm64/InputDevices.vdex ro,relatime overlay overlay
+496 433 0:91 /LiveWallpapersPicker/LiveWallpapersPicker.apk /system/priv-app/LiveWallpapersPicker/LiveWallpapersPicker.apk ro,relatime overlay overlay
+497 433 0:91 /LiveWallpapersPicker/oat/arm64/LiveWallpapersPicker.odex /system/priv-app/LiveWallpapersPicker/oat/arm64/LiveWallpapersPicker.odex ro,relatime overlay overlay
+498 433 0:91 /LiveWallpapersPicker/oat/arm64/LiveWallpapersPicker.vdex /system/priv-app/LiveWallpapersPicker/oat/arm64/LiveWallpapersPicker.vdex ro,relatime overlay overlay
+499 433 0:91 /LocalTransport/LocalTransport.apk /system/priv-app/LocalTransport/LocalTransport.apk ro,relatime overlay overlay
+500 433 0:91 /LocalTransport/oat/arm64/LocalTransport.odex /system/priv-app/LocalTransport/oat/arm64/LocalTransport.odex ro,relatime overlay overlay
+501 433 0:91 /LocalTransport/oat/arm64/LocalTransport.vdex /system/priv-app/LocalTransport/oat/arm64/LocalTransport.vdex ro,relatime overlay overlay
+502 433 0:91 /ManagedProvisioning/ManagedProvisioning.apk /system/priv-app/ManagedProvisioning/ManagedProvisioning.apk ro,relatime overlay overlay
+503 433 0:91 /ManagedProvisioning/oat/arm64/ManagedProvisioning.odex /system/priv-app/ManagedProvisioning/oat/arm64/ManagedProvisioning.odex ro,relatime overlay overlay
+504 433 0:91 /ManagedProvisioning/oat/arm64/ManagedProvisioning.vdex /system/priv-app/ManagedProvisioning/oat/arm64/ManagedProvisioning.vdex ro,relatime overlay overlay
+505 433 0:91 /MmsService/MmsService.apk /system/priv-app/MmsService/MmsService.apk ro,relatime overlay overlay
+506 433 0:91 /MmsService/oat/arm64/MmsService.odex /system/priv-app/MmsService/oat/arm64/MmsService.odex ro,relatime overlay overlay
+507 433 0:91 /MmsService/oat/arm64/MmsService.vdex /system/priv-app/MmsService/oat/arm64/MmsService.vdex ro,relatime overlay overlay
+508 433 0:91 /MtpService/MtpService.apk /system/priv-app/MtpService/MtpService.apk ro,relatime overlay overlay
+509 433 0:91 /MtpService/oat/arm64/MtpService.odex /system/priv-app/MtpService/oat/arm64/MtpService.odex ro,relatime overlay overlay
+510 433 0:91 /MtpService/oat/arm64/MtpService.vdex /system/priv-app/MtpService/oat/arm64/MtpService.vdex ro,relatime overlay overlay
+511 433 0:91 /MusicFX/MusicFX.apk /system/priv-app/MusicFX/MusicFX.apk ro,relatime overlay overlay
+512 433 0:91 /MusicFX/oat/arm64/MusicFX.odex /system/priv-app/MusicFX/oat/arm64/MusicFX.odex ro,relatime overlay overlay
+513 433 0:91 /MusicFX/oat/arm64/MusicFX.vdex /system/priv-app/MusicFX/oat/arm64/MusicFX.vdex ro,relatime overlay overlay
+514 433 0:91 /NetworkStack/NetworkStack.apk /system/priv-app/NetworkStack/NetworkStack.apk ro,relatime overlay overlay
+515 433 0:91 /NetworkStack/NetworkStack.apk.prof /system/priv-app/NetworkStack/NetworkStack.apk.prof ro,relatime overlay overlay
+516 433 0:91 /NetworkStack/oat/arm64/NetworkStack.art /system/priv-app/NetworkStack/oat/arm64/NetworkStack.art ro,relatime overlay overlay
+517 433 0:91 /NetworkStack/oat/arm64/NetworkStack.odex /system/priv-app/NetworkStack/oat/arm64/NetworkStack.odex ro,relatime overlay overlay
+518 433 0:91 /NetworkStack/oat/arm64/NetworkStack.vdex /system/priv-app/NetworkStack/oat/arm64/NetworkStack.vdex ro,relatime overlay overlay
+519 433 0:91 /ONS/ONS.apk /system/priv-app/ONS/ONS.apk ro,relatime overlay overlay
+520 433 0:91 /ONS/oat/arm64/ONS.odex /system/priv-app/ONS/oat/arm64/ONS.odex ro,relatime overlay overlay
+521 433 0:91 /ONS/oat/arm64/ONS.vdex /system/priv-app/ONS/oat/arm64/ONS.vdex ro,relatime overlay overlay
+522 433 0:91 /PackageInstaller/PackageInstaller.apk /system/priv-app/PackageInstaller/PackageInstaller.apk ro,relatime overlay overlay
+523 433 0:91 /PackageInstaller/oat/arm64/PackageInstaller.odex /system/priv-app/PackageInstaller/oat/arm64/PackageInstaller.odex ro,relatime overlay overlay
+524 433 0:91 /PackageInstaller/oat/arm64/PackageInstaller.vdex /system/priv-app/PackageInstaller/oat/arm64/PackageInstaller.vdex ro,relatime overlay overlay
+525 433 0:91 /PartnerBookmarksProvider/PartnerBookmarksProvider.apk /system/priv-app/PartnerBookmarksProvider/PartnerBookmarksProvider.apk ro,relatime overlay overlay
+526 433 0:91 /PartnerBookmarksProvider/oat/arm64/PartnerBookmarksProvider.odex /system/priv-app/PartnerBookmarksProvider/oat/arm64/PartnerBookmarksProvider.odex ro,relatime overlay overlay
+527 433 0:91 /PartnerBookmarksProvider/oat/arm64/PartnerBookmarksProvider.vdex /system/priv-app/PartnerBookmarksProvider/oat/arm64/PartnerBookmarksProvider.vdex ro,relatime overlay overlay
+528 433 0:91 /PrivateSpace/PrivateSpace.apk /system/priv-app/PrivateSpace/PrivateSpace.apk ro,relatime overlay overlay
+529 433 0:91 /PrivateSpace/oat/arm64/PrivateSpace.odex /system/priv-app/PrivateSpace/oat/arm64/PrivateSpace.odex ro,relatime overlay overlay
+530 433 0:91 /PrivateSpace/oat/arm64/PrivateSpace.vdex /system/priv-app/PrivateSpace/oat/arm64/PrivateSpace.vdex ro,relatime overlay overlay
+531 433 0:91 /ProxyHandler/ProxyHandler.apk /system/priv-app/ProxyHandler/ProxyHandler.apk ro,relatime overlay overlay
+532 433 0:91 /ProxyHandler/oat/arm64/ProxyHandler.odex /system/priv-app/ProxyHandler/oat/arm64/ProxyHandler.odex ro,relatime overlay overlay
+533 433 0:91 /ProxyHandler/oat/arm64/ProxyHandler.vdex /system/priv-app/ProxyHandler/oat/arm64/ProxyHandler.vdex ro,relatime overlay overlay
+534 433 0:91 /SettingsProvider/SettingsProvider.apk /system/priv-app/SettingsProvider/SettingsProvider.apk ro,relatime overlay overlay
+535 433 0:91 /SettingsProvider/oat/arm64/SettingsProvider.odex /system/priv-app/SettingsProvider/oat/arm64/SettingsProvider.odex ro,relatime overlay overlay
+536 433 0:91 /SettingsProvider/oat/arm64/SettingsProvider.vdex /system/priv-app/SettingsProvider/oat/arm64/SettingsProvider.vdex ro,relatime overlay overlay
+537 433 0:91 /SharedStorageBackup/SharedStorageBackup.apk /system/priv-app/SharedStorageBackup/SharedStorageBackup.apk ro,relatime overlay overlay
+538 433 0:91 /SharedStorageBackup/oat/arm64/SharedStorageBackup.odex /system/priv-app/SharedStorageBackup/oat/arm64/SharedStorageBackup.odex ro,relatime overlay overlay
+539 433 0:91 /SharedStorageBackup/oat/arm64/SharedStorageBackup.vdex /system/priv-app/SharedStorageBackup/oat/arm64/SharedStorageBackup.vdex ro,relatime overlay overlay
+540 433 0:91 /Shell/Shell.apk /system/priv-app/Shell/Shell.apk ro,relatime overlay overlay
+541 433 0:91 /Shell/oat/arm64/Shell.odex /system/priv-app/Shell/oat/arm64/Shell.odex ro,relatime overlay overlay
+542 433 0:91 /Shell/oat/arm64/Shell.vdex /system/priv-app/Shell/oat/arm64/Shell.vdex ro,relatime overlay overlay
+543 433 0:91 /SoundPicker/SoundPicker.apk /system/priv-app/SoundPicker/SoundPicker.apk ro,relatime overlay overlay
+544 433 0:91 /SoundPicker/oat/arm64/SoundPicker.odex /system/priv-app/SoundPicker/oat/arm64/SoundPicker.odex ro,relatime overlay overlay
+545 433 0:91 /SoundPicker/oat/arm64/SoundPicker.vdex /system/priv-app/SoundPicker/oat/arm64/SoundPicker.vdex ro,relatime overlay overlay
+546 433 0:91 /Tag/Tag.apk /system/priv-app/Tag/Tag.apk ro,relatime overlay overlay
+547 433 0:91 /Tag/oat/arm64/Tag.odex /system/priv-app/Tag/oat/arm64/Tag.odex ro,relatime overlay overlay
+548 433 0:91 /Tag/oat/arm64/Tag.vdex /system/priv-app/Tag/oat/arm64/Tag.vdex ro,relatime overlay overlay
+549 433 0:91 /TeleService/TeleService.apk /system/priv-app/TeleService/TeleService.apk ro,relatime overlay overlay
+550 433 0:91 /Telecom/Telecom.apk /system/priv-app/Telecom/Telecom.apk ro,relatime overlay overlay
+551 433 0:91 /TelecomUi/TelecomUi.apk /system/priv-app/TelecomUi/TelecomUi.apk ro,relatime overlay overlay
+552 433 0:91 /TelecomUi/oat/arm64/TelecomUi.odex /system/priv-app/TelecomUi/oat/arm64/TelecomUi.odex ro,relatime overlay overlay
+553 433 0:91 /TelecomUi/oat/arm64/TelecomUi.vdex /system/priv-app/TelecomUi/oat/arm64/TelecomUi.vdex ro,relatime overlay overlay
+554 433 0:91 /TelephonyProvider/TelephonyProvider.apk /system/priv-app/TelephonyProvider/TelephonyProvider.apk ro,relatime overlay overlay
+555 433 0:91 /TelephonyProvider/oat/arm64/TelephonyProvider.odex /system/priv-app/TelephonyProvider/oat/arm64/TelephonyProvider.odex ro,relatime overlay overlay
+556 433 0:91 /TelephonyProvider/oat/arm64/TelephonyProvider.vdex /system/priv-app/TelephonyProvider/oat/arm64/TelephonyProvider.vdex ro,relatime overlay overlay
+557 433 0:91 /UserDictionaryProvider/UserDictionaryProvider.apk /system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk ro,relatime overlay overlay
+558 433 0:91 /UserDictionaryProvider/oat/arm64/UserDictionaryProvider.odex /system/priv-app/UserDictionaryProvider/oat/arm64/UserDictionaryProvider.odex ro,relatime overlay overlay
+559 433 0:91 /UserDictionaryProvider/oat/arm64/UserDictionaryProvider.vdex /system/priv-app/UserDictionaryProvider/oat/arm64/UserDictionaryProvider.vdex ro,relatime overlay overlay
+560 433 0:91 /SystemHelper/SystemHelper.apk /system/priv-app/SystemHelper/SystemHelper.apk ro,relatime overlay overlay
+561 433 0:91 /SystemHelper/oat/arm64/SystemHelper.odex /system/priv-app/SystemHelper/oat/arm64/SystemHelper.odex ro,relatime overlay overlay
+562 433 0:91 /SystemHelper/oat/arm64/SystemHelper.vdex /system/priv-app/SystemHelper/oat/arm64/SystemHelper.vdex ro,relatime overlay overlay
+563 433 0:91 /com.mobiletools.systemhelper/com.mobiletools.systemhelper.apk /system/priv-app/com.mobiletools.systemhelper/com.mobiletools.systemhelper.apk ro,relatime overlay overlay
+23475 38 0:6 / /dev/ynuqjbrg/ahdqdgii rw,relatime debugfs debugfs
+[policy files]
+Enforcing
+plat_pub_versioned.cil
+plat_sepolicy_vers.txt
+selinux_denial_metadata
+vendor_file_contexts
+vendor_hwservice_contexts
+vendor_mac_permissions.xml
+vendor_property_contexts
+vendor_seapp_contexts
+vendor_sepolicy.cil
+vendor_service_contexts
+vndservice_contexts
+bug_map
+mapping
+plat_file_contexts
+plat_hwservice_contexts
+plat_keystore2_key_contexts
+plat_mac_permissions.xml
+plat_property_contexts
+plat_seapp_contexts
+plat_sepolicy.cil
+plat_sepolicy_and_mapping.sha256
+plat_sepolicy_genfs_202504.cil
+plat_sepolicy_genfs_202604.cil
+plat_sepolicy_genfs_202704.cil
+plat_service_contexts
+plat_tee_service_contexts
+bug_map
+mapping
+system_ext_file_contexts
+system_ext_hwservice_contexts
+system_ext_keystore2_key_contexts
+system_ext_mac_permissions.xml
+system_ext_property_contexts
+system_ext_seapp_contexts
+system_ext_sepolicy.cil
+system_ext_sepolicy_and_mapping.sha256
+system_ext_service_contexts
+system_ext_tee_service_contexts
+userdebug_plat_sepolicy.cil
+mapping
+product_file_contexts
+product_hwservice_contexts
+product_keystore2_key_contexts
+product_mac_permissions.xml
+product_property_contexts
+product_seapp_contexts
+product_sepolicy.cil
+product_sepolicy_and_mapping.sha256
+product_service_contexts
+product_tee_service_contexts
+u:object_r:dmabuf_heap_device:s0                        /dev/dma_heap
+u:object_r:vendor_dmabuf_adsp_heap_device:s0            /dev/dma_heap/qcom,adsp
+u:object_r:vendor_dmabuf_audio_ml_heap_device:s0        /dev/dma_heap/qcom,audio-ml
+u:object_r:vendor_dmabuf_demura_heap_device:s0          /dev/dma_heap/qcom,demura
+u:object_r:vendor_dmabuf_display_heap_device:s0         /dev/dma_heap/qcom,display
+u:object_r:vendor_dmabuf_qseecom_heap_device:s0         /dev/dma_heap/qcom,qseecom
+u:object_r:vendor_dmabuf_qseecom_ta_heap_device:s0      /dev/dma_heap/qcom,qseecom-ta
+u:object_r:vendor_dmabuf_secure_cdsp_heap_device:s0     /dev/dma_heap/qcom,secure-cdsp
+u:object_r:vendor_dmabuf_secure_non_pixel:s0            /dev/dma_heap/qcom,secure-non-pixel
+u:object_r:vendor_dmabuf_secure_pixel:s0                /dev/dma_heap/qcom,secure-pixel
+u:object_r:vendor_dmabuf_secure_sp_modem_heap_device:s0 /dev/dma_heap/qcom,secure-sp-modem
+u:object_r:vendor_dmabuf_secure_sp_tz_heap_device:s0    /dev/dma_heap/qcom,secure-sp-tz
+u:object_r:vendor_dmabuf_sp_hlos_heap_device:s0         /dev/dma_heap/qcom,sp-hlos
+u:object_r:vendor_dmabuf_system_heap_device:s0          /dev/dma_heap/qcom,system
+u:object_r:vendor_dmabuf_user_contig_heap_device:s0     /dev/dma_heap/qcom,user-contig
+u:object_r:dmabuf_system_heap_device:s0                 /dev/dma_heap/system
+u:object_r:vendor_file:s0                               /vendor_dlkm
+44:vendor                                                  /vendor                ext4    ro,barrier=1,discard                                 wait,slotselect,avb,logical,first_stage_mount
+45:vendor                                                  /vendor                erofs   ro                                                   wait,slotselect,avb,logical,first_stage_mount
+46:vendor_dlkm                                             /vendor_dlkm           ext4    ro,barrier=1,discard                                 wait,slotselect,avb,logical,first_stage_mount
+47:vendor_dlkm                                             /vendor_dlkm           erofs   ro                                                   wait,slotselect,avb,logical,first_stage_mount
+[loaded module taint summary]
+[ordinary shell dmesg]
+dmesg: klogctl: Permission denied
+
+[privileged reads via already-authorized su]
+uid=0(root) gid=0(root) groups=0(root) context=u:r:ksu:s0
+[init mount namespace]
+48 37 254:4 / /system_ext ro,relatime erofs /dev/block/dm-4
+49 37 254:2 / /product ro,relatime erofs /dev/block/dm-2
+50 37 254:5 / /vendor ro,relatime erofs /dev/block/dm-5
+51 37 254:6 / /vendor_dlkm ro,relatime erofs /dev/block/dm-6
+52 37 254:1 / /odm ro,relatime erofs /dev/block/dm-1
+120 49 0:38 / /product/overlay ro,relatime overlay overlay
+124 49 0:42 / /product/app ro,relatime overlay overlay
+128 49 0:46 / /product/priv-app ro,relatime overlay overlay
+132 49 0:50 / /product/lib ro,relatime overlay overlay
+136 49 0:54 / /product/lib64 ro,relatime overlay overlay
+140 49 0:58 / /product/bin ro,relatime overlay overlay
+144 49 0:62 / /product/framework ro,relatime overlay overlay
+148 49 0:66 / /product/media ro,relatime overlay overlay
+152 49 0:70 / /product/opcust ro,relatime overlay overlay
+156 49 0:74 / /product/data-app ro,relatime overlay overlay
+160 49 0:78 / /product/etc/sysconfig ro,relatime overlay overlay
+164 49 0:82 / /product/etc/permissions ro,relatime overlay overlay
+169 37 0:86 / /system/app ro,relatime overlay overlay
+174 37 0:91 / /system/priv-app ro,relatime overlay overlay
+178 37 0:96 / /system/framework ro,relatime overlay overlay
+182 37 0:100 / /system/etc/sysconfig ro,relatime overlay overlay
+187 37 0:104 / /system/etc/permissions ro,relatime overlay overlay
+191 49 0:109 / /product/usr ro,relatime overlay overlay
+195 49 0:113 / /product/etc/precust_theme ro,relatime overlay overlay
+199 49 0:117 / /product/etc/preferred-apps ro,relatime overlay overlay
+203 49 0:121 / /product/etc/security ro,relatime overlay overlay
+207 48 0:125 / /system_ext/etc/permissions ro,relatime overlay overlay
+358 357 0:104 /CellBroadcastServiceModulePlatform.xml /system/etc/permissions/CellBroadcastServiceModulePlatform.xml ro,relatime overlay overlay
+359 357 0:104 /GoogleDocumentsUIMiuiCn_permissions.xml /system/etc/permissions/GoogleDocumentsUIMiuiCn_permissions.xml ro,relatime overlay overlay
+360 357 0:104 /NetworkStack.xml /system/etc/permissions/NetworkStack.xml ro,relatime overlay overlay
+361 357 0:104 /TelecomUi.xml /system/etc/permissions/TelecomUi.xml ro,relatime overlay overlay
+362 357 0:104 /android.software.credentials.xml /system/etc/permissions/android.software.credentials.xml ro,relatime overlay overlay
+363 357 0:104 /android.software.live_wallpaper.xml /system/etc/permissions/android.software.live_wallpaper.xml ro,relatime overlay overlay
+364 357 0:104 /android.software.webview.xml /system/etc/permissions/android.software.webview.xml ro,relatime overlay overlay
+365 357 0:104 /android.software.window_magnification.xml /system/etc/permissions/android.software.window_magnification.xml ro,relatime overlay overlay
+366 357 0:104 /android.test.base.xml /system/etc/permissions/android.test.base.xml ro,relatime overlay overlay
+367 357 0:104 /android.test.mock.xml /system/etc/permissions/android.test.mock.xml ro,relatime overlay overlay
+368 357 0:104 /android.test.runner.xml /system/etc/permissions/android.test.runner.xml ro,relatime overlay overlay
+369 357 0:104 /com.android.future.usb.accessory.xml /system/etc/permissions/com.android.future.usb.accessory.xml ro,relatime overlay overlay
+370 357 0:104 /com.android.intentresolver.xml /system/etc/permissions/com.android.intentresolver.xml ro,relatime overlay overlay
+371 357 0:104 /com.android.location.provider.xml /system/etc/permissions/com.android.location.provider.xml ro,relatime overlay overlay
+372 357 0:104 /com.android.media.remotedisplay.xml /system/etc/permissions/com.android.media.remotedisplay.xml ro,relatime overlay overlay
+373 357 0:104 /com.android.mediadrm.signer.xml /system/etc/permissions/com.android.mediadrm.signer.xml ro,relatime overlay overlay
+374 357 0:104 /com.android.nfc_extras.xml /system/etc/permissions/com.android.nfc_extras.xml ro,relatime overlay overlay
+375 357 0:104 /com.wapi.wapicertstore.xml /system/etc/permissions/com.wapi.wapicertstore.xml ro,relatime overlay overlay
+376 357 0:104 /javax.obex.xml /system/etc/permissions/javax.obex.xml ro,relatime overlay overlay
+377 357 0:104 /org.apache.http.legacy.xml /system/etc/permissions/org.apache.http.legacy.xml ro,relatime overlay overlay
+378 357 0:104 /platform.xml /system/etc/permissions/platform.xml ro,relatime overlay overlay
+379 357 0:104 /privapp-permissions-miui-system.xml /system/etc/permissions/privapp-permissions-miui-system.xml ro,relatime overlay overlay
+380 357 0:104 /privapp-permissions-platform.xml /system/etc/permissions/privapp-permissions-platform.xml ro,relatime overlay overlay
+381 357 0:104 /privapp-permissions-qti.xml /system/etc/permissions/privapp-permissions-qti.xml ro,relatime overlay overlay
+382 357 0:104 /signature-permissions-miui-system.xml /system/etc/permissions/signature-permissions-miui-system.xml ro,relatime overlay overlay
+383 357 0:104 /system-permissions-xiaomi.xml /system/etc/permissions/system-permissions-xiaomi.xml ro,relatime overlay overlay
+384 357 0:104 /uimremoteclient.xml /system/etc/permissions/uimremoteclient.xml ro,relatime overlay overlay
+385 357 0:104 /uimremoteserver.xml /system/etc/permissions/uimremoteserver.xml ro,relatime overlay overlay
+386 357 0:104 /privapp-permissions-system-miext.xml /system/etc/permissions/privapp-permissions-system-miext.xml ro,relatime overlay overlay
+387 357 0:104 /com.tms.cosdl.xml /system/etc/permissions/com.tms.cosdl.xml ro,relatime overlay overlay
+388 357 0:104 /com.tms.nfc.xml /system/etc/permissions/com.tms.nfc.xml ro,relatime overlay overlay
+389 357 0:104 /privapp-permissions-pangu.xml /system/etc/permissions/privapp-permissions-pangu.xml ro,relatime overlay overlay
+390 357 0:104 /privapp-permissions-systemhelper.xml /system/etc/permissions/privapp-permissions-systemhelper.xml ro,relatime overlay overlay
+391 357 0:104 /security/verity_key /system/etc/permissions/security/verity_key ro,relatime overlay overlay
+392 357 0:104 /signature-permission-pangu.xml /system/etc/permissions/signature-permission-pangu.xml ro,relatime overlay overlay
+393 357 0:104 /signature-permissions-custapp.xml /system/etc/permissions/signature-permissions-custapp.xml ro,relatime overlay overlay
+434 433 0:91 /BackupRestoreConfirmation/BackupRestoreConfirmation.apk /system/priv-app/BackupRestoreConfirmation/BackupRestoreConfirmation.apk ro,relatime overlay overlay
+435 433 0:91 /BackupRestoreConfirmation/oat/arm64/BackupRestoreConfirmation.odex /system/priv-app/BackupRestoreConfirmation/oat/arm64/BackupRestoreConfirmation.odex ro,relatime overlay overlay
+436 433 0:91 /BackupRestoreConfirmation/oat/arm64/BackupRestoreConfirmation.vdex /system/priv-app/BackupRestoreConfirmation/oat/arm64/BackupRestoreConfirmation.vdex ro,relatime overlay overlay
+437 433 0:91 /BlockedNumberProvider/BlockedNumberProvider.apk /system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk ro,relatime overlay overlay
+438 433 0:91 /BlockedNumberProvider/oat/arm64/BlockedNumberProvider.odex /system/priv-app/BlockedNumberProvider/oat/arm64/BlockedNumberProvider.odex ro,relatime overlay overlay
+439 433 0:91 /BlockedNumberProvider/oat/arm64/BlockedNumberProvider.vdex /system/priv-app/BlockedNumberProvider/oat/arm64/BlockedNumberProvider.vdex ro,relatime overlay overlay
+440 433 0:91 /BuiltInPrintService/BuiltInPrintService.apk /system/priv-app/BuiltInPrintService/BuiltInPrintService.apk ro,relatime overlay overlay
+441 433 0:91 /BuiltInPrintService/oat/arm64/BuiltInPrintService.odex /system/priv-app/BuiltInPrintService/oat/arm64/BuiltInPrintService.odex ro,relatime overlay overlay
+442 433 0:91 /BuiltInPrintService/oat/arm64/BuiltInPrintService.vdex /system/priv-app/BuiltInPrintService/oat/arm64/BuiltInPrintService.vdex ro,relatime overlay overlay
+443 433 0:91 /CalendarProvider/CalendarProvider.apk /system/priv-app/CalendarProvider/CalendarProvider.apk ro,relatime overlay overlay
+444 433 0:91 /CalendarProvider/oat/arm64/CalendarProvider.odex /system/priv-app/CalendarProvider/oat/arm64/CalendarProvider.odex ro,relatime overlay overlay
+445 433 0:91 /CalendarProvider/oat/arm64/CalendarProvider.vdex /system/priv-app/CalendarProvider/oat/arm64/CalendarProvider.vdex ro,relatime overlay overlay
+446 433 0:91 /CallLogBackup/CallLogBackup.apk /system/priv-app/CallLogBackup/CallLogBackup.apk ro,relatime overlay overlay
+447 433 0:91 /CallLogBackup/oat/arm64/CallLogBackup.odex /system/priv-app/CallLogBackup/oat/arm64/CallLogBackup.odex ro,relatime overlay overlay
+448 433 0:91 /CallLogBackup/oat/arm64/CallLogBackup.vdex /system/priv-app/CallLogBackup/oat/arm64/CallLogBackup.vdex ro,relatime overlay overlay
+449 433 0:91 /CellBroadcastServiceModulePlatform/CellBroadcastServiceModulePlatform.apk /system/priv-app/CellBroadcastServiceModulePlatform/CellBroadcastServiceModulePlatform.apk ro,relatime overlay overlay
+450 433 0:91 /CellBroadcastServiceModulePlatform/oat/arm64/CellBroadcastServiceModulePlatform.odex /system/priv-app/CellBroadcastServiceModulePlatform/oat/arm64/CellBroadcastServiceModulePlatform.odex ro,relatime overlay overlay
+451 433 0:91 /CellBroadcastServiceModulePlatform/oat/arm64/CellBroadcastServiceModulePlatform.vdex /system/priv-app/CellBroadcastServiceModulePlatform/oat/arm64/CellBroadcastServiceModulePlatform.vdex ro,relatime overlay overlay
+452 433 0:91 /ContactsPicker/ContactsPicker.apk /system/priv-app/ContactsPicker/ContactsPicker.apk ro,relatime overlay overlay
+453 433 0:91 /ContactsPicker/oat/arm64/ContactsPicker.odex /system/priv-app/ContactsPicker/oat/arm64/ContactsPicker.odex ro,relatime overlay overlay
+454 433 0:91 /ContactsPicker/oat/arm64/ContactsPicker.vdex /system/priv-app/ContactsPicker/oat/arm64/ContactsPicker.vdex ro,relatime overlay overlay
+455 433 0:91 /ContactsProvider/ContactsProvider.apk /system/priv-app/ContactsProvider/ContactsProvider.apk ro,relatime overlay overlay
+456 433 0:91 /ContactsProvider/oat/arm64/ContactsProvider.odex /system/priv-app/ContactsProvider/oat/arm64/ContactsProvider.odex ro,relatime overlay overlay
+457 433 0:91 /ContactsProvider/oat/arm64/ContactsProvider.vdex /system/priv-app/ContactsProvider/oat/arm64/ContactsProvider.vdex ro,relatime overlay overlay
+458 433 0:91 /DeviceAsWebcam/DeviceAsWebcam.apk /system/priv-app/DeviceAsWebcam/DeviceAsWebcam.apk ro,relatime overlay overlay
+459 433 0:91 /DeviceAsWebcam/oat/arm64/DeviceAsWebcam.odex /system/priv-app/DeviceAsWebcam/oat/arm64/DeviceAsWebcam.odex ro,relatime overlay overlay
+460 433 0:91 /DeviceAsWebcam/oat/arm64/DeviceAsWebcam.vdex /system/priv-app/DeviceAsWebcam/oat/arm64/DeviceAsWebcam.vdex ro,relatime overlay overlay
+461 433 0:91 /DeviceDiagnostics/DeviceDiagnostics.apk /system/priv-app/DeviceDiagnostics/DeviceDiagnostics.apk ro,relatime overlay overlay
+462 433 0:91 /DeviceDiagnostics/oat/arm64/DeviceDiagnostics.odex /system/priv-app/DeviceDiagnostics/oat/arm64/DeviceDiagnostics.odex ro,relatime overlay overlay
+463 433 0:91 /DeviceDiagnostics/oat/arm64/DeviceDiagnostics.vdex /system/priv-app/DeviceDiagnostics/oat/arm64/DeviceDiagnostics.vdex ro,relatime overlay overlay
+464 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-hdpi.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-hdpi.apk ro,relatime overlay overlay
+465 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-ldpi.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-ldpi.apk ro,relatime overlay overlay
+466 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-mdpi.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-mdpi.apk ro,relatime overlay overlay
+467 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-tvdpi.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-tvdpi.apk ro,relatime overlay overlay
+468 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-xhdpi.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-xhdpi.apk ro,relatime overlay overlay
+469 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-xxhdpi.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-xxhdpi.apk ro,relatime overlay overlay
+470 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-xxxhdpi.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-xxxhdpi.apk ro,relatime overlay overlay
+471 433 0:91 /DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn.apk /system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn.apk ro,relatime overlay overlay
+472 433 0:91 /DownloadProvider/DownloadProvider.apk /system/priv-app/DownloadProvider/DownloadProvider.apk ro,relatime overlay overlay
+473 433 0:91 /DownloadProvider/oat/arm64/DownloadProvider.odex /system/priv-app/DownloadProvider/oat/arm64/DownloadProvider.odex ro,relatime overlay overlay
+474 433 0:91 /DownloadProvider/oat/arm64/DownloadProvider.vdex /system/priv-app/DownloadProvider/oat/arm64/DownloadProvider.vdex ro,relatime overlay overlay
+475 433 0:91 /DynamicSystemInstallationService/DynamicSystemInstallationService.apk /system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk ro,relatime overlay overlay
+476 433 0:91 /DynamicSystemInstallationService/oat/arm64/DynamicSystemInstallationService.odex /system/priv-app/DynamicSystemInstallationService/oat/arm64/DynamicSystemInstallationService.odex ro,relatime overlay overlay
+477 433 0:91 /DynamicSystemInstallationService/oat/arm64/DynamicSystemInstallationService.vdex /system/priv-app/DynamicSystemInstallationService/oat/arm64/DynamicSystemInstallationService.vdex ro,relatime overlay overlay
+478 433 0:91 /E2eeContactKeysProvider/E2eeContactKeysProvider.apk /system/priv-app/E2eeContactKeysProvider/E2eeContactKeysProvider.apk ro,relatime overlay overlay
+479 433 0:91 /E2eeContactKeysProvider/oat/arm64/E2eeContactKeysProvider.odex /system/priv-app/E2eeContactKeysProvider/oat/arm64/E2eeContactKeysProvider.odex ro,relatime overlay overlay
+480 433 0:91 /E2eeContactKeysProvider/oat/arm64/E2eeContactKeysProvider.vdex /system/priv-app/E2eeContactKeysProvider/oat/arm64/E2eeContactKeysProvider.vdex ro,relatime overlay overlay
+481 433 0:91 /ExternalStorageProvider/ExternalStorageProvider.apk /system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk ro,relatime overlay overlay
+482 433 0:91 /ExternalStorageProvider/oat/arm64/ExternalStorageProvider.odex /system/priv-app/ExternalStorageProvider/oat/arm64/ExternalStorageProvider.odex ro,relatime overlay overlay
+483 433 0:91 /ExternalStorageProvider/oat/arm64/ExternalStorageProvider.vdex /system/priv-app/ExternalStorageProvider/oat/arm64/ExternalStorageProvider.vdex ro,relatime overlay overlay
+484 433 0:91 /EyeDropper/EyeDropper.apk /system/priv-app/EyeDropper/EyeDropper.apk ro,relatime overlay overlay
+485 433 0:91 /EyeDropper/oat/arm64/EyeDropper.odex /system/priv-app/EyeDropper/oat/arm64/EyeDropper.odex ro,relatime overlay overlay
+486 433 0:91 /EyeDropper/oat/arm64/EyeDropper.vdex /system/priv-app/EyeDropper/oat/arm64/EyeDropper.vdex ro,relatime overlay overlay
+487 433 0:91 /FusedLocation/FusedLocation.apk /system/priv-app/FusedLocation/FusedLocation.apk ro,relatime overlay overlay
+488 433 0:91 /FusedLocation/oat/arm64/FusedLocation.odex /system/priv-app/FusedLocation/oat/arm64/FusedLocation.odex ro,relatime overlay overlay
+489 433 0:91 /FusedLocation/oat/arm64/FusedLocation.vdex /system/priv-app/FusedLocation/oat/arm64/FusedLocation.vdex ro,relatime overlay overlay
+490 433 0:91 /HTMLViewer/HTMLViewer.apk /system/priv-app/HTMLViewer/HTMLViewer.apk ro,relatime overlay overlay
+491 433 0:91 /HTMLViewer/oat/arm64/HTMLViewer.odex /system/priv-app/HTMLViewer/oat/arm64/HTMLViewer.odex ro,relatime overlay overlay
+492 433 0:91 /HTMLViewer/oat/arm64/HTMLViewer.vdex /system/priv-app/HTMLViewer/oat/arm64/HTMLViewer.vdex ro,relatime overlay overlay
+493 433 0:91 /InputDevices/InputDevices.apk /system/priv-app/InputDevices/InputDevices.apk ro,relatime overlay overlay
+494 433 0:91 /InputDevices/oat/arm64/InputDevices.odex /system/priv-app/InputDevices/oat/arm64/InputDevices.odex ro,relatime overlay overlay
+495 433 0:91 /InputDevices/oat/arm64/InputDevices.vdex /system/priv-app/InputDevices/oat/arm64/InputDevices.vdex ro,relatime overlay overlay
+496 433 0:91 /LiveWallpapersPicker/LiveWallpapersPicker.apk /system/priv-app/LiveWallpapersPicker/LiveWallpapersPicker.apk ro,relatime overlay overlay
+497 433 0:91 /LiveWallpapersPicker/oat/arm64/LiveWallpapersPicker.odex /system/priv-app/LiveWallpapersPicker/oat/arm64/LiveWallpapersPicker.odex ro,relatime overlay overlay
+498 433 0:91 /LiveWallpapersPicker/oat/arm64/LiveWallpapersPicker.vdex /system/priv-app/LiveWallpapersPicker/oat/arm64/LiveWallpapersPicker.vdex ro,relatime overlay overlay
+499 433 0:91 /LocalTransport/LocalTransport.apk /system/priv-app/LocalTransport/LocalTransport.apk ro,relatime overlay overlay
+500 433 0:91 /LocalTransport/oat/arm64/LocalTransport.odex /system/priv-app/LocalTransport/oat/arm64/LocalTransport.odex ro,relatime overlay overlay
+501 433 0:91 /LocalTransport/oat/arm64/LocalTransport.vdex /system/priv-app/LocalTransport/oat/arm64/LocalTransport.vdex ro,relatime overlay overlay
+502 433 0:91 /ManagedProvisioning/ManagedProvisioning.apk /system/priv-app/ManagedProvisioning/ManagedProvisioning.apk ro,relatime overlay overlay
+503 433 0:91 /ManagedProvisioning/oat/arm64/ManagedProvisioning.odex /system/priv-app/ManagedProvisioning/oat/arm64/ManagedProvisioning.odex ro,relatime overlay overlay
+504 433 0:91 /ManagedProvisioning/oat/arm64/ManagedProvisioning.vdex /system/priv-app/ManagedProvisioning/oat/arm64/ManagedProvisioning.vdex ro,relatime overlay overlay
+505 433 0:91 /MmsService/MmsService.apk /system/priv-app/MmsService/MmsService.apk ro,relatime overlay overlay
+506 433 0:91 /MmsService/oat/arm64/MmsService.odex /system/priv-app/MmsService/oat/arm64/MmsService.odex ro,relatime overlay overlay
+507 433 0:91 /MmsService/oat/arm64/MmsService.vdex /system/priv-app/MmsService/oat/arm64/MmsService.vdex ro,relatime overlay overlay
+508 433 0:91 /MtpService/MtpService.apk /system/priv-app/MtpService/MtpService.apk ro,relatime overlay overlay
+509 433 0:91 /MtpService/oat/arm64/MtpService.odex /system/priv-app/MtpService/oat/arm64/MtpService.odex ro,relatime overlay overlay
+510 433 0:91 /MtpService/oat/arm64/MtpService.vdex /system/priv-app/MtpService/oat/arm64/MtpService.vdex ro,relatime overlay overlay
+511 433 0:91 /MusicFX/MusicFX.apk /system/priv-app/MusicFX/MusicFX.apk ro,relatime overlay overlay
+512 433 0:91 /MusicFX/oat/arm64/MusicFX.odex /system/priv-app/MusicFX/oat/arm64/MusicFX.odex ro,relatime overlay overlay
+513 433 0:91 /MusicFX/oat/arm64/MusicFX.vdex /system/priv-app/MusicFX/oat/arm64/MusicFX.vdex ro,relatime overlay overlay
+514 433 0:91 /NetworkStack/NetworkStack.apk /system/priv-app/NetworkStack/NetworkStack.apk ro,relatime overlay overlay
+515 433 0:91 /NetworkStack/NetworkStack.apk.prof /system/priv-app/NetworkStack/NetworkStack.apk.prof ro,relatime overlay overlay
+516 433 0:91 /NetworkStack/oat/arm64/NetworkStack.art /system/priv-app/NetworkStack/oat/arm64/NetworkStack.art ro,relatime overlay overlay
+517 433 0:91 /NetworkStack/oat/arm64/NetworkStack.odex /system/priv-app/NetworkStack/oat/arm64/NetworkStack.odex ro,relatime overlay overlay
+518 433 0:91 /NetworkStack/oat/arm64/NetworkStack.vdex /system/priv-app/NetworkStack/oat/arm64/NetworkStack.vdex ro,relatime overlay overlay
+519 433 0:91 /ONS/ONS.apk /system/priv-app/ONS/ONS.apk ro,relatime overlay overlay
+520 433 0:91 /ONS/oat/arm64/ONS.odex /system/priv-app/ONS/oat/arm64/ONS.odex ro,relatime overlay overlay
+521 433 0:91 /ONS/oat/arm64/ONS.vdex /system/priv-app/ONS/oat/arm64/ONS.vdex ro,relatime overlay overlay
+522 433 0:91 /PackageInstaller/PackageInstaller.apk /system/priv-app/PackageInstaller/PackageInstaller.apk ro,relatime overlay overlay
+523 433 0:91 /PackageInstaller/oat/arm64/PackageInstaller.odex /system/priv-app/PackageInstaller/oat/arm64/PackageInstaller.odex ro,relatime overlay overlay
+524 433 0:91 /PackageInstaller/oat/arm64/PackageInstaller.vdex /system/priv-app/PackageInstaller/oat/arm64/PackageInstaller.vdex ro,relatime overlay overlay
+525 433 0:91 /PartnerBookmarksProvider/PartnerBookmarksProvider.apk /system/priv-app/PartnerBookmarksProvider/PartnerBookmarksProvider.apk ro,relatime overlay overlay
+526 433 0:91 /PartnerBookmarksProvider/oat/arm64/PartnerBookmarksProvider.odex /system/priv-app/PartnerBookmarksProvider/oat/arm64/PartnerBookmarksProvider.odex ro,relatime overlay overlay
+527 433 0:91 /PartnerBookmarksProvider/oat/arm64/PartnerBookmarksProvider.vdex /system/priv-app/PartnerBookmarksProvider/oat/arm64/PartnerBookmarksProvider.vdex ro,relatime overlay overlay
+528 433 0:91 /PrivateSpace/PrivateSpace.apk /system/priv-app/PrivateSpace/PrivateSpace.apk ro,relatime overlay overlay
+529 433 0:91 /PrivateSpace/oat/arm64/PrivateSpace.odex /system/priv-app/PrivateSpace/oat/arm64/PrivateSpace.odex ro,relatime overlay overlay
+530 433 0:91 /PrivateSpace/oat/arm64/PrivateSpace.vdex /system/priv-app/PrivateSpace/oat/arm64/PrivateSpace.vdex ro,relatime overlay overlay
+531 433 0:91 /ProxyHandler/ProxyHandler.apk /system/priv-app/ProxyHandler/ProxyHandler.apk ro,relatime overlay overlay
+532 433 0:91 /ProxyHandler/oat/arm64/ProxyHandler.odex /system/priv-app/ProxyHandler/oat/arm64/ProxyHandler.odex ro,relatime overlay overlay
+533 433 0:91 /ProxyHandler/oat/arm64/ProxyHandler.vdex /system/priv-app/ProxyHandler/oat/arm64/ProxyHandler.vdex ro,relatime overlay overlay
+534 433 0:91 /SettingsProvider/SettingsProvider.apk /system/priv-app/SettingsProvider/SettingsProvider.apk ro,relatime overlay overlay
+535 433 0:91 /SettingsProvider/oat/arm64/SettingsProvider.odex /system/priv-app/SettingsProvider/oat/arm64/SettingsProvider.odex ro,relatime overlay overlay
+536 433 0:91 /SettingsProvider/oat/arm64/SettingsProvider.vdex /system/priv-app/SettingsProvider/oat/arm64/SettingsProvider.vdex ro,relatime overlay overlay
+537 433 0:91 /SharedStorageBackup/SharedStorageBackup.apk /system/priv-app/SharedStorageBackup/SharedStorageBackup.apk ro,relatime overlay overlay
+538 433 0:91 /SharedStorageBackup/oat/arm64/SharedStorageBackup.odex /system/priv-app/SharedStorageBackup/oat/arm64/SharedStorageBackup.odex ro,relatime overlay overlay
+539 433 0:91 /SharedStorageBackup/oat/arm64/SharedStorageBackup.vdex /system/priv-app/SharedStorageBackup/oat/arm64/SharedStorageBackup.vdex ro,relatime overlay overlay
+540 433 0:91 /Shell/Shell.apk /system/priv-app/Shell/Shell.apk ro,relatime overlay overlay
+541 433 0:91 /Shell/oat/arm64/Shell.odex /system/priv-app/Shell/oat/arm64/Shell.odex ro,relatime overlay overlay
+542 433 0:91 /Shell/oat/arm64/Shell.vdex /system/priv-app/Shell/oat/arm64/Shell.vdex ro,relatime overlay overlay
+543 433 0:91 /SoundPicker/SoundPicker.apk /system/priv-app/SoundPicker/SoundPicker.apk ro,relatime overlay overlay
+544 433 0:91 /SoundPicker/oat/arm64/SoundPicker.odex /system/priv-app/SoundPicker/oat/arm64/SoundPicker.odex ro,relatime overlay overlay
+545 433 0:91 /SoundPicker/oat/arm64/SoundPicker.vdex /system/priv-app/SoundPicker/oat/arm64/SoundPicker.vdex ro,relatime overlay overlay
+546 433 0:91 /Tag/Tag.apk /system/priv-app/Tag/Tag.apk ro,relatime overlay overlay
+547 433 0:91 /Tag/oat/arm64/Tag.odex /system/priv-app/Tag/oat/arm64/Tag.odex ro,relatime overlay overlay
+548 433 0:91 /Tag/oat/arm64/Tag.vdex /system/priv-app/Tag/oat/arm64/Tag.vdex ro,relatime overlay overlay
+549 433 0:91 /TeleService/TeleService.apk /system/priv-app/TeleService/TeleService.apk ro,relatime overlay overlay
+550 433 0:91 /Telecom/Telecom.apk /system/priv-app/Telecom/Telecom.apk ro,relatime overlay overlay
+551 433 0:91 /TelecomUi/TelecomUi.apk /system/priv-app/TelecomUi/TelecomUi.apk ro,relatime overlay overlay
+552 433 0:91 /TelecomUi/oat/arm64/TelecomUi.odex /system/priv-app/TelecomUi/oat/arm64/TelecomUi.odex ro,relatime overlay overlay
+553 433 0:91 /TelecomUi/oat/arm64/TelecomUi.vdex /system/priv-app/TelecomUi/oat/arm64/TelecomUi.vdex ro,relatime overlay overlay
+554 433 0:91 /TelephonyProvider/TelephonyProvider.apk /system/priv-app/TelephonyProvider/TelephonyProvider.apk ro,relatime overlay overlay
+555 433 0:91 /TelephonyProvider/oat/arm64/TelephonyProvider.odex /system/priv-app/TelephonyProvider/oat/arm64/TelephonyProvider.odex ro,relatime overlay overlay
+556 433 0:91 /TelephonyProvider/oat/arm64/TelephonyProvider.vdex /system/priv-app/TelephonyProvider/oat/arm64/TelephonyProvider.vdex ro,relatime overlay overlay
+557 433 0:91 /UserDictionaryProvider/UserDictionaryProvider.apk /system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk ro,relatime overlay overlay
+558 433 0:91 /UserDictionaryProvider/oat/arm64/UserDictionaryProvider.odex /system/priv-app/UserDictionaryProvider/oat/arm64/UserDictionaryProvider.odex ro,relatime overlay overlay
+559 433 0:91 /UserDictionaryProvider/oat/arm64/UserDictionaryProvider.vdex /system/priv-app/UserDictionaryProvider/oat/arm64/UserDictionaryProvider.vdex ro,relatime overlay overlay
+560 433 0:91 /SystemHelper/SystemHelper.apk /system/priv-app/SystemHelper/SystemHelper.apk ro,relatime overlay overlay
+561 433 0:91 /SystemHelper/oat/arm64/SystemHelper.odex /system/priv-app/SystemHelper/oat/arm64/SystemHelper.odex ro,relatime overlay overlay
+562 433 0:91 /SystemHelper/oat/arm64/SystemHelper.vdex /system/priv-app/SystemHelper/oat/arm64/SystemHelper.vdex ro,relatime overlay overlay
+563 433 0:91 /com.mobiletools.systemhelper/com.mobiletools.systemhelper.apk /system/priv-app/com.mobiletools.systemhelper/com.mobiletools.systemhelper.apk ro,relatime overlay overlay
+23475 38 0:6 / /dev/ynuqjbrg/ahdqdgii rw,relatime debugfs debugfs
+[privileged taint and bootconfig]
+4612
+loglevel=6
+log_buf_len=256K
+log_buf_len=2M
+loglevel=6
+androidboot.verifiedbootstate = "orange"
+[module taint counts]
+O 81
+[relevant compiled policy identifiers]
+6159017431b3b8c24601cd5bc9587df411583b238210f980b18279a3f6d05d50  /vendor/etc/selinux/plat_pub_versioned.cil
+fabfa66fecb9b81bd69c9f9e9cf7ef0c1b8df7e0aeed6b50d5452d0db7069449  /vendor/etc/selinux/vendor_sepolicy.cil
+[kernel warning and policy indicators]
+[    4.159394] EXT4-fs (sda30): warning: mounting unchecked fs, running e2fsck is recommended
+[    5.677064] WARNING: Unprivileged eBPF is enabled, data leaks possible via Spectre v2 BHB attacks!
+[   15.302918] capability: warning: `wpa_supplicant' uses 32-bit capabilities (legacy support in use)
+[  880.648725] WARNING: CPU: 2 PID: 16606 at kernel/sched/core.c:3431 relax_compatible_cpus_allowed_ptr+0x68/0x74
+[  880.649770] CPU: 2 PID: 16606 Comm: getprop Tainted: G S         O       6.6.144-4k-marble-r1 #1 540e6bda1de2bd520d7b5b18befdd06303cbd537
+[  880.649919] Call trace:
+[  880.648725] WARNING: CPU: 2 PID: 16606 at kernel/sched/core.c:3431 relax_compatible_cpus_allowed_ptr+0x68/0x74
+[  880.648742] Modules linked in: qca_cld3_qca6490(O) machine_dlkm(O) rmnet_shs(O) rmnet_offload(O) rmnet_perf(O) rmnet_wlan(O) rmnet_aps(O) rmnet_perf_tether(O) swr_dmic_dlkm(O) rmnet_core(O) spcom(O) wcd938x_dlkm(O) spss_utils(O) goodix_ts(O) ipanetm(O) rmnet_ctl(O) msm_eva(O) mhi_dev_uci sdhci_msm wcd9xxx_dlkm(O) lpass_cdc_wsa2_macro_dlkm(O) qcom_spss wsa883x_dlkm(O) memlat msm_kgsl(O) qts(O) qcom_soc_wdt msm_memshare spi_msm_geni snd_usb_audio_qmi msm_drm(O) smp2p qcom_hv_haptics sys_pm_vx qcom_logbuf_vendor_hooks nxp_nci(O) phy_msm_snps_eusb2 pm8941_pwrkey slim_qcom_ngd_ctrl xhci_sideband ipam(O) wcd938x_slave_dlkm(O) mtdblock msm_video(O) mtd_blkdevs mtdoops swr_haptics_dlkm(O) usb_bam qrtr_gunyah qcom_stats mbhc_dlkm(O) tz_log_dlkm(O) lpass_cdc_wsa_macro_dlkm(O) qcom_lpm lpass_cdc_va_macro_dlkm(O) lpass_cdc_rx_macro_dlkm(O) camera(O) swr_ctrl_dlkm(O) fan53555 mtd rdbg qti_qmi_cdev coresight_tmc usb_f_gsi repeater_i2c_eusb2 usb_f_qdss qcom_pd_mapper rmnet_sch(O) phy_qcom_emu stm_ftrace spmi_pmic_arb_debug fpc1540
+[  880.648930] stm_console stm_p_ost usb_f_cdev stub_dlkm(O) rmnet_mem(O) sdpm_clk msm_lmh_dcvs qti_userspace_cdev pinctrl_spmi_gpio videocc_waipio qti_battery_debug sensors_ssc wl2866d qcom_spmi_adc5 qcedev_mod_dlkm(O) nvmem_qfprom qti_qmi_sensor_v2 usb_f_ccid msm_show_resume_irq sysmon_subsystem_stats aw862xx_haptic sync_fence(O) nb7vpq904m qcom_spmi_temp_alarm goodix_tee msm_performance qcom_pm8008_regulator qcom_edac qcom_amoled_regulator stmvl53l5 qrtr_mhi stm_p_basic i2c_msm_geni swr_dlkm(O) qce50_dlkm(O) aw882xx_dlkm(O) sg smp2p_sleepstate i3c_master_msm_geni qrtr_smd rq_stats leds_qti_tri_led q6_dlkm(O) pinctrl_lpi_dlkm(O) qcom_spmi_adc_tm5 mi_thermal_interface msm_sysstats lontium_lt9611uxc qti_devfreq_cdev qti_cpufreq_cdev qcom_cpufreq_hw_debug qsee_ipc_irq_bridge pmic_pon_log sps_drv qti_amoled_ecm pwm_qti_lpg lpass_cdc_tx_macro_dlkm(O) qcom_vadc_common qcom_pon ir_spi qcom_i2c_pmic aw8697_haptic qpnp_pbs lpass_cdc_dlkm(O) pinctrl_spmi_mpp policy_engine msm_sharedmem frpc_adsprpc(O) dwc3_msm leds_qti_flash
+[  880.649106] msm_ext_display(O) wcd_core_dlkm(O) msm_show_epoch qti_battery_charger_main(O) phy_msm_ssusb_qmp wl2866d_ldo lvstest phy_msm_snps_hs leds_qpnp_vibrator_ldo repeater hdmi_dlkm(O) redriver msm_gpi cs35l41_dlkm(O) glink_pkt cpu_voltage_cooling coresight_tgu cnss2(O) hvc_gunyah synx_driver(O) audio_prm_dlkm(O) eud gh_irq_lend hdcp_qseecom_dlkm(O) heap_mem_ext_v01 wlan_firmware_service(O) smcinvoke_dlkm(O) hung_task_enh hwmon qseecom_dlkm(O) glink_probe debugcc_waipio qcom_ipc_lite(O) gsim(O) governor_msm_adreno_tz qcom_glink_spss gunyah_loader mhi fsa4480_i2c governor_gpubw_mon gpucc_waipio gh_mem_notifier coresight_dummy coresight_funnel coresight_remote_etm ucsi_qti_glink core_hang_detect coresight_cti ehset dcc_v2 msm_mmrm(O) pci_msm_drv adsp_sleepmon audio_pkt_dlkm(O) drm_dp_aux_bus drm_display_helper ddr_cdev cnss_plat_ipc_qmi_svc(O) coresight_tpdm bam_dma coresight_stm coresight_tpda bt_fm_slim(O) stm_core coresight_replicator btpower(O) coresight_csr coresight cnss_utils(O) cnss_prealloc(O)
+[  880.649281] fts_touch_spi slimbus camcc_waipio altmode_glink cnss_nl(O) xiaomi_touch boot_stats qti_pmic_glink panel_event_notifier cdsprm audpkt_ion_dlkm(O) bcl_soc cdsp_loader(O) atmel_mxt_ts adsp_loader_dlkm(O) spf_core_dlkm(O) gpr_dlkm(O) snd_event_dlkm(O) q6_notifier_dlkm(O) qcom_q6v5_pas qcom_pil_info mdt_loader qcom_ramdump qcom_q6v5 qcom_sysmon q6_pdr_dlkm(O) pdr_interface rproc_qcom_common qcom_smd qcom_glink_smem qcom_glink qcom_pdr_msg qmi_helpers nfc mac802154 ieee802154_socket ieee802154_6lowpan ieee802154 nhc_udp nhc_routing nhc_mobility nhc_ipv6 nhc_hop nhc_fragment nhc_dest 6lowpan 9pnet_fd 9pnet diag tipc l2tp_ppp l2tp_core hidp rfcomm can 8021q btsdio hci_uart btqca btbcm bluetooth ptp pps_core ftdi_sio usbserial cdc_acm usbmon xhci_pci xhci_pci_renesas r8153_ecm aqc111 cdc_ncm cdc_eem cdc_ether ax88179_178a asix usbnet r8152 rtl8150 wwan pptp pppox ppp_mppe ppp_deflate bsd_comp ppp_generic slhc slcan vcan can_dev mii macsec vcpu_stall_detector open_dice zram virtio_blk virtio_console cctrng
+[  880.649527] virtio_balloon virtio_pci virtio_pci_legacy_dev virtio_pci_modern_dev zsmalloc gzvm ufs_qcom(O) ufshcd_crypto_qti thermal_pause stub_regulator spmi_pmic_arb rtc_pm8xxx rpmh_regulator reboot_mode qti_fixed_regulator qrtr qnoc_waipio qnoc_qos qcom_tsens qcom_dma_heaps qcom_cpucp qcom_cpu_vendor_hooks qcom_spmi_pmic qti_regmap_debugfs qcom_rng qcom_reboot_reason qcom_pmu_lib qcom_llcc_pmu qcom_ipcc qcom_dload_mode qcom_cpufreq_hw pinctrl_waipio(O) pinctrl_msm qcom_pdc phy_qcom_ufs_qmp_v4_cape phy_qcom_ufs phy_generic nvmem_qcom_spmi_sdam msm_qmp qcom_aoss msm_geni_serial msm_dma_iommu_mapping memory_dump_v2 mem_buf mem_buf_dev secure_buffer hwid mem_hooks mac80211 llcc_qcom libarc4 icc_rpmh icc_debug icc_bcm_voter gh_virt_wdt qcom_wdt_core gh_ctrl gcc_waipio dispcc_waipio cqhci qcom_ice(O) tmecom_intf cpu_hotplug clk_rpmh clk_dummy clk_qcom gdsc_regulator debug_regulator proxy_consumer cfg80211 rfkill bwmon sched_walt socinfo qcom_dcvs dcvs_fp qcom_rpmh cmd_db bcl_pmic5 qcom_ipc_logging minidump smem
+[  880.649739] qcom_hwspinlock debug_symbol arm_smmu iommu_logger qcom_iommu_util qcom_scm gh_rm_drv gh_msgq gh_dbl gh_arm_drv
+[  880.649770] CPU: 2 PID: 16606 Comm: getprop Tainted: G S         O       6.6.144-4k-marble-r1 #1 540e6bda1de2bd520d7b5b18befdd06303cbd537
+[  880.649781] Hardware name: Marble based on Qualcomm Technologies, Inc SM7475 (DT)
+[  880.649787] pstate: 63400005 (nZCv daif +PAN -UAO +TCO +DIT -SSBS BTYPE=--)
+[  880.649794] pc : relax_compatible_cpus_allowed_ptr+0x68/0x74
+[  880.649807] lr : relax_compatible_cpus_allowed_ptr+0x40/0x74
+[  880.649813] sp : ffffffc0afbebb60
+[  880.649817] x29: ffffffc0afbebb80 x28: 0000000000000058 x27: ffffff878b033840
+[  880.649829] x26: 0000000000000001 x25: ffffff879122f040 x24: 0000000000000310
+[  880.649840] x23: 0000000000000001 x22: ffffff88bea91400 x21: ffffff88950a9ca0
+[  880.649850] x20: ffffff88950a9c00 x19: ffffff878b033840 x18: ffffffe7b1b1c340
+[  880.649859] x17: 000000002c969f95 x16: 000000002c969f95 x15: 0000000000000030
+[  880.649869] x14: 0000000000000030 x13: ffffffe7b0b10afc x12: 0000000000000000
+[  880.649879] x11: 0000000000000000 x10: ffffffe7ab567628 x9 : b472a2a2dc0dec00
+[  880.649889] x8 : b472a2a2dc0dec00 x7 : 0000000000000000 x6 : 000000000000003f
+[  880.649899] x5 : 0000000000000040 x4 : ffffffc0afbeb9c4 x3 : ffffff878b033840
+[  880.649908] x2 : ffffffc0afbebb18 x1 : 0000000000000000 x0 : 00000000ffffffea
+[  880.649919] Call trace:
+[  880.649922] relax_compatible_cpus_allowed_ptr+0x68/0x74
+[  880.649930] arch_setup_new_exec+0x1f4/0x208
+[active slot reads]
+b14e2678c2d9511d10326e040f144606f54f551add84102bf9a335d02fb59c4e  /dev/block/by-name/boot_a
+81b4593c5232269f841f83f4527d1c414df0b212d22aee72602a11a751b25698  /dev/block/by-name/vendor_boot_a
+3c922f75a4295570af68ece4a93b41961eabfe642a052d44468aad002d0670f4  /dev/block/mapper/vendor_dlkm_a
+AVB flags (big-endian)
+ 00 00 00 03
+15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6  /dev/block/by-name/vbmeta_a
+[AVB status queries]

@@ -1,0 +1,84 @@
+=== runtime ===
+6.6.144-4k-marble-r1
+_a
+68171fa11cdee172bc5f2d8edccb7c655eaab9a6e649eda7995887f9cafc861c  /dev/block/by-name/recovery_a
+=== mounts ===
+/dev/block/bootdevice/by-name/metadata /metadata ext4 rw,seclabel,nosuid,nodev,noatime,discard 0 0
+/dev/block/dm-3 /mnt/system erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/dm-4 /mnt/system_ext erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/dm-5 /vendor erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/loop0 /apex/com.android.vndk.v32 ext4 ro,seclabel,relatime 0 0
+/dev/block/loop1 /apex/com.android.runtime erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+=== libraries ===
+/apex/com.android.vndk.v32/lib64/libbinder.so
+/apex/com.android.vndk.v32/lib/libbinder.so
+/vendor/lib64/libbinderdebug.so
+=== loader ===
+[skyward_vendor]
+namespace.default.search.paths = /odm/${LIB}
+namespace.default.search.paths += /vendor/${LIB}
+namespace.default.search.paths += /vendor/${LIB}/hw
+namespace.default.search.paths += /vendor/${LIB}/egl
+namespace.default.asan.search.paths = /data/asan/odm/${LIB}
+namespace.default.asan.search.paths += /odm/${LIB}
+namespace.default.asan.search.paths += /data/asan/vendor/${LIB}
+namespace.default.asan.search.paths += /vendor/${LIB}
+namespace.default.asan.search.paths += /data/asan/vendor/${LIB}/hw
+namespace.default.asan.search.paths += /vendor/${LIB}/hw
+namespace.default.asan.search.paths += /data/asan/vendor/${LIB}/egl
+namespace.default.asan.search.paths += /vendor/${LIB}/egl
+namespace.default.hwasan.search.paths = /odm/${LIB}/hwasan
+namespace.default.hwasan.search.paths += /odm/${LIB}
+namespace.default.hwasan.search.paths += /vendor/${LIB}/hwasan
+namespace.default.hwasan.search.paths += /vendor/${LIB}
+namespace.default.hwasan.search.paths += /vendor/${LIB}/hw/hwasan
+namespace.default.hwasan.search.paths += /vendor/${LIB}/hw
+namespace.default.hwasan.search.paths += /vendor/${LIB}/egl/hwasan
+namespace.default.hwasan.search.paths += /vendor/${LIB}/egl
+namespace.default.links = system,vndk
+namespace.default.link.system.shared_libs = libclang_rt.asan-aarch64-android.so:libclang_rt.asan-arm-android.so:libclang_rt.hwasan-aarch64-android.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgr
+namespace.default.link.vndk.shared_libs = android.hardware.common-V2-ndk_platform.so:android.hardware.common.fmq-V1-ndk_platform.so:android.hardware.graphics.common-V2-ndk_platform.so:android.hardware.graphics.common@1.0.so:android.hardware.graphics.common@1.1
+namespace.system.search.paths = /apex/com.android.runtime/${LIB}/bionic:/mnt/system/system/${LIB}
+namespace.system.search.paths += /mnt/system_ext/${LIB}
+namespace.system.asan.search.paths = /data/asan/system/${LIB}
+namespace.system.asan.search.paths += /mnt/system/system/${LIB}
+namespace.system.asan.search.paths += /data/asan/system_ext/${LIB}
+namespace.system.asan.search.paths += /mnt/system_ext/${LIB}
+namespace.system.hwasan.search.paths = /mnt/system/system/${LIB}/hwasan
+namespace.system.hwasan.search.paths += /mnt/system/system/${LIB}
+namespace.system.hwasan.search.paths += /mnt/system_ext/${LIB}/hwasan
+namespace.system.hwasan.search.paths += /mnt/system_ext/${LIB}
+namespace.vndk.search.paths = /odm/${LIB}/vndk-sp
+namespace.vndk.search.paths += /odm/${LIB}/vndk
+namespace.vndk.search.paths += /vendor/${LIB}/vndk-sp
+namespace.vndk.search.paths += /vendor/${LIB}/vndk
+namespace.vndk.search.paths += /apex/com.android.vndk.v32/${LIB}
+namespace.vndk.asan.search.paths = /data/asan/odm/${LIB}/vndk-sp
+namespace.vndk.asan.search.paths += /odm/${LIB}/vndk-sp
+namespace.vndk.asan.search.paths += /data/asan/odm/${LIB}/vndk
+namespace.vndk.asan.search.paths += /odm/${LIB}/vndk
+namespace.vndk.asan.search.paths += /data/asan/vendor/${LIB}/vndk-sp
+namespace.vndk.asan.search.paths += /vendor/${LIB}/vndk-sp
+namespace.vndk.asan.search.paths += /data/asan/vendor/${LIB}/vndk
+namespace.vndk.asan.search.paths += /vendor/${LIB}/vndk
+namespace.vndk.asan.search.paths += /apex/com.android.vndk.v32/${LIB}
+namespace.vndk.hwasan.search.paths = /odm/${LIB}/vndk-sp/hwasan
+namespace.vndk.hwasan.search.paths += /odm/${LIB}/vndk-sp
+namespace.vndk.hwasan.search.paths += /odm/${LIB}/vndk/hwasan
+namespace.vndk.hwasan.search.paths += /odm/${LIB}/vndk
+namespace.vndk.hwasan.search.paths += /vendor/${LIB}/vndk-sp/hwasan
+namespace.vndk.hwasan.search.paths += /vendor/${LIB}/vndk-sp
+namespace.vndk.hwasan.search.paths += /vendor/${LIB}/vndk/hwasan
+namespace.vndk.hwasan.search.paths += /vendor/${LIB}/vndk
+namespace.vndk.hwasan.search.paths += /apex/com.android.vndk.v32/${LIB}/hwasan
+namespace.vndk.hwasan.search.paths += /apex/com.android.vndk.v32/${LIB}
+namespace.vndk.links = default,system
+namespace.vndk.link.system.shared_libs = libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-aarch64-android.so:libclang_rt.asan-arm-android.so:libclang_rt.hwasan-aarch64-andro
+=== processes ===
+/proc/199 recovery
+=== errors ===
+F/linker  (  644): CANNOT LINK EXECUTABLE "/vendor/bin/hw/android.hardware.security.keymint-service-qti": cannot locate symbol "_ZN7android7BBinder21setTransactionCodeMapEPKNS_19TransactionCodeDataE" referenced by "/mnt/system/system/lib64/libbinder_ndk.so"...
+F/linker  (  781): CANNOT LINK EXECUTABLE "/vendor/bin/hw/android.hardware.security.keymint-service-qti": cannot locate symbol "_ZN7android7BBinder21setTransactionCodeMapEPKNS_19TransactionCodeDataE" referenced by "/mnt/system/system/lib64/libbinder_ndk.so"...
+[   33.623422] devices not brought up: /vendor/bin/hw/android.hardware.security.keymint-service-qti registered no android.hardware.security.keymint.IKeyMintDevice/default in 20 seconds
+[   40.194654] the data partition stays closed: android.hardware.security.keymint.IKeyMintDevice/default is not running; the phone's key service has to be started first
+[   76.856134] the data partition stays closed: android.hardware.security.keymint.IKeyMintDevice/default is not running; the phone's key service has to be started first

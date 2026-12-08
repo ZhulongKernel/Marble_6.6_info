@@ -1,0 +1,27 @@
+{
+  "status": "PASS_EXISTING_HELPER_TESTS_DO_NOT_COVER_UNCLAIMED_SECURE_REFS",
+  "author_input_sha256": {
+    "smcinvoke_legacy_abi.h": "d131e0ca851ab7aced2baf4eb6d236b11ef5c0aad7699a097053ca6af64f5744",
+    "smcinvoke_legacy_resources.h": "a92e0025b96e106ebed12b447fd8361cc3c49fa74d15cf019e7e391585de96f0",
+    "smcinvoke_legacy_publish.h": "a639ab6f8b12b0a3e8bed84573f79aee976c77eaa90b32f75d518550fe362c54",
+    "test_legacy_abi.c": "a266bdb11bbd69cce723bc648db78bad4c25e98ad9757d6831eb2d4d807f6c5f",
+    "test_publication.c": "c4bff5ce417af6502ddf4d904808459348985ea16d083310ba799239722da5a3",
+    "test_marshal_generated.c": "29c4ff880d88aa4e57bca3765c17da3f8c370722052e2791b690a797f8f0ca79"
+  },
+  "candidate_source_sha256": "e1e8d0d94a1cb48d165e4f83f483f9a52e393dc66e452558abfe771d02890fd3",
+  "tests": {
+    "test_legacy_abi": {
+      "exit_code": 0,
+      "output": "LEGACY_AND_NATIVE_LAYOUT_ROUNDTRIP_CANARIES_FAULTS_BOUNDS_OVERFLOW_10000_CASES_PASS\nCALLBACK_FULL_EXTENT_AND_TABLE_PREFLIGHT_AND_17_PARTIAL_RESOURCE_ROLLBACKS_PASS\n"
+    },
+    "test_publication": {
+      "exit_code": 0,
+      "output": "NEGATIVE_COPY_HEADER_BEFORE_HASH_LOSES_CONCURRENT_RESPONSE_REPRODUCED\nEXACT_PUBLICATION_HELPER_200_REAL_PTHREAD_REENTRY_AND_COPY_FAULT_ROLLBACKS_PASS\n"
+    },
+    "test_marshal_generated": {
+      "exit_code": 0,
+      "output": "EXACT_CALLBACK_AND_INVOKE_MARSHALLERS_LEGACY_FAULT_ROLLBACK_BORROWED_FD_NATIVE_SUCCESS_CANARIES_PASS\n"
+    }
+  },
+  "limit": "Exact helper/function fixtures and model boundaries; no secure-world execution; passed tests do not resolve missing unclaimed remote OO/OI reference ownership."
+}

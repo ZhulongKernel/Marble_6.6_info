@@ -1,0 +1,1115 @@
+11-21 23:23:24.935  1728  1728 I auditd  : type=1400 audit(0.0:4499): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:30:00.427  1728  1728 I auditd  : type=1400 audit(0.0:4636): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:30:07.042  2567  3014 I am_cpu  : [800,0,kgsl-events,131714,0,90]
+11-21 23:30:07.042  2567  3014 I am_cpu  : [804,0,kgsl_devfreq_notifier,131714,0,180]
+11-21 23:30:07.042  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,131714,0,650]
+11-21 23:30:07.042  2567  3014 I am_cpu  : [1559,1000,displayfeature@,1031920,0,10]
+11-21 23:30:07.042  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,131716,2300,2070]
+11-21 23:30:07.042  2567  3014 I am_cpu  : [1914,0,mi_thermald,131716,30,280]
+11-21 23:30:36.219  1728  1728 I auditd  : type=1400 audit(0.0:5038): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:30:41.071  8591  8591 I auditd  : type=1400 audit(0.0:5314): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:30:41.071  8591  8591 I auditd  : type=1400 audit(0.0:5315): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:30:41.915  8591  8591 I auditd  : type=1400 audit(0.0:5316): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:30:41.915  8591  8591 I auditd  : type=1400 audit(0.0:5317): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:30:52.531  8591  8591 I auditd  : type=1400 audit(0.0:5450): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:30:52.531  8591  8591 I auditd  : type=1400 audit(0.0:5451): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:31:11.882  1728  1728 I auditd  : type=1400 audit(0.0:5606): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:31:12.178  8591  8591 I auditd  : type=1400 audit(0.0:5607): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:31:12.178  8591  8591 I auditd  : type=1400 audit(0.0:5608): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:31:15.155   350   350 I auditd  : avc:  denied  { find } for pid=28993 uid=10294 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_32:s0:c38,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:31:15.155   350   350 I auditd  : avc:  denied  { find } for pid=28993 uid=10294 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_32:s0:c38,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:31:15.160   350   350 I auditd  : avc:  denied  { find } for pid=28993 uid=10294 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_32:s0:c38,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:31:15.161   350   350 I auditd  : avc:  denied  { find } for pid=28993 uid=10294 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_32:s0:c38,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:31:16.818 28993 28993 I auditd  : type=1400 audit(0.0:5755): avc:  denied  { read } for  comm="ease.cloudmusic" name="u:object_r:vendor_displayfeature_prop:s0" dev="tmpfs" ino=501 scontext=u:r:untrusted_app_32:s0:c38,c257,c512,c768 tcontext=u:object_r:vendor_displayfeature_prop:s0 tclass=file permissive=0 app=com.netease.cloudmusic
+11-21 23:31:16.858  8591  8591 I auditd  : type=1400 audit(0.0:5756): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:31:16.858  8591  8591 I auditd  : type=1400 audit(0.0:5757): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:31:17.934  8591  8591 I auditd  : type=1400 audit(0.0:5790): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:31:19.918  8591  8591 I auditd  : type=1400 audit(0.0:5824): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:31:19.918  8591  8591 I auditd  : type=1400 audit(0.0:5825): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:31:21.254  1728  1728 I auditd  : type=1400 audit(0.0:5827): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:31:28.862  1728  1728 I auditd  : type=1400 audit(0.0:6005): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:31:32.074  8591  8591 I auditd  : type=1400 audit(0.0:6147): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:31:32.074  8591  8591 I auditd  : type=1400 audit(0.0:6148): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:31:34.790  8591  8591 I auditd  : type=1400 audit(0.0:6149): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:31:34.790  8591  8591 I auditd  : type=1400 audit(0.0:6150): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:31:45.374  8591  8591 I auditd  : type=1400 audit(0.0:6317): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:31:45.378  8591  8591 I auditd  : type=1400 audit(0.0:6318): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:31:52.437  2567  3014 I am_cpu  : [800,0,kgsl-events,90384,0,670]
+11-21 23:31:52.437  2567  3014 I am_cpu  : [804,0,kgsl_devfreq_notifier,90384,0,1760]
+11-21 23:31:52.437  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,90384,0,2950]
+11-21 23:31:52.437  2567  3014 I am_cpu  : [1389,1013,drm@1.4-service,2634940,0,10]
+11-21 23:31:52.438  2567  3014 I am_cpu  : [1559,1000,displayfeature@,90382,30,80]
+11-21 23:31:52.438  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,90382,15540,10710]
+11-21 23:31:52.438  2567  3014 I am_cpu  : [1914,0,mi_thermald,90381,10,80]
+11-21 23:32:54.129  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,61691,550,570]
+11-21 23:32:54.129  2567  3014 I am_cpu  : [1914,0,mi_thermald,61692,0,50]
+11-21 23:33:10.447  2567  2983 I am_cpu  : [1728,1000,surfaceflinger,16309,180,160]
+11-21 23:33:10.447  2567  2983 I am_cpu  : [1914,0,mi_thermald,16310,0,20]
+11-21 23:33:27.018  1728  1728 I auditd  : type=1400 audit(0.0:6502): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:33:29.704   350   350 I auditd  : avc:  denied  { find } for pid=29031 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:33:29.704   350   350 I auditd  : avc:  denied  { find } for pid=29031 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:33:29.710 29031 29031 I auditd  : type=1400 audit(0.0:6546): avc:  denied  { read } for  comm=".coolapk.market" name="u:object_r:vendor_displayfeature_prop:s0" dev="tmpfs" ino=501 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:vendor_displayfeature_prop:s0 tclass=file permissive=0 app=com.coolapk.market
+11-21 23:33:32.423   350   350 I auditd  : avc:  denied  { find } for pid=29031 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:33:32.423   350   350 I auditd  : avc:  denied  { find } for pid=29031 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:33:33.026   350   350 I auditd  : avc:  denied  { find } for pid=29031 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:33:33.026   350   350 I auditd  : avc:  denied  { find } for pid=29031 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:33:35.985   350   350 I auditd  : avc:  denied  { find } for pid=29031 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:33:35.985   350   350 I auditd  : avc:  denied  { find } for pid=29031 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:33:36.094   350   350 I auditd  : avc:  denied  { find } for pid=29031 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:33:36.094   350   350 I auditd  : avc:  denied  { find } for pid=29031 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:33:41.126   350   350 I auditd  : avc:  denied  { find } for pid=29031 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:33:41.126   350   350 I auditd  : avc:  denied  { find } for pid=29031 uid=10280 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-21 23:33:56.382  1728  1728 I auditd  : type=1400 audit(0.0:6825): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:34:02.810  8591  8591 I auditd  : type=1400 audit(0.0:7109): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:34:02.810  8591  8591 I auditd  : type=1400 audit(0.0:7110): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:34:10.950  8591  8591 I auditd  : type=1400 audit(0.0:7397): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:34:10.950  8591  8591 I auditd  : type=1400 audit(0.0:7398): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:34:21.474  8591  8591 I auditd  : type=1400 audit(0.0:7531): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:34:21.474  8591  8591 I auditd  : type=1400 audit(0.0:7532): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:34:23.880  2567  3014 I am_cpu  : [800,0,kgsl-events,151439,0,410]
+11-21 23:34:23.880  2567  3014 I am_cpu  : [804,0,kgsl_devfreq_notifier,151439,0,840]
+11-21 23:34:23.880  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,151439,0,1560]
+11-21 23:34:23.880  2567  3014 I am_cpu  : [1389,1013,drm@1.4-service,151441,10,10]
+11-21 23:34:23.880  2567  3014 I am_cpu  : [1559,1000,displayfeature@,151442,20,60]
+11-21 23:34:23.880  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,73442,9670,5950]
+11-21 23:34:23.880  2567  3014 I am_cpu  : [1914,0,mi_thermald,73441,20,40]
+11-21 23:35:24.356  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,60479,0,10]
+11-21 23:35:24.356  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,60479,610,690]
+11-21 23:35:24.356  2567  3014 I am_cpu  : [1914,0,mi_thermald,60479,10,50]
+11-21 23:36:28.150  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,63792,790,780]
+11-21 23:36:28.150  2567  3014 I am_cpu  : [1914,0,mi_thermald,63792,0,60]
+11-21 23:37:28.289  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,60143,720,930]
+11-21 23:37:28.289  2567  3014 I am_cpu  : [1914,0,mi_thermald,60143,10,70]
+11-21 23:38:10.518  2567  2983 I am_cpu  : [805,0,kgsl_dispatcher,166147,0,10]
+11-21 23:38:10.519  2567  2983 I am_cpu  : [1728,1000,surfaceflinger,42218,540,620]
+11-21 23:38:10.519  2567  2983 I am_cpu  : [1914,0,mi_thermald,42218,10,40]
+11-21 23:38:41.658  8591  8591 I auditd  : type=1400 audit(0.0:7769): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:38:41.658  8591  8591 I auditd  : type=1400 audit(0.0:7770): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:38:57.518  8591  8591 I auditd  : type=1400 audit(0.0:7953): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:38:57.518  8591  8591 I auditd  : type=1400 audit(0.0:7954): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:38:58.774  8591  8591 I auditd  : type=1400 audit(0.0:7955): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:38:58.774  8591  8591 I auditd  : type=1400 audit(0.0:7956): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:39:11.048  2567  3014 I am_cpu  : [800,0,kgsl-events,287190,0,400]
+11-21 23:39:11.048  2567  3014 I am_cpu  : [804,0,kgsl_devfreq_notifier,287190,0,820]
+11-21 23:39:11.048  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,60564,0,1390]
+11-21 23:39:11.048  2567  3014 I am_cpu  : [1559,1000,displayfeature@,287184,0,10]
+11-21 23:39:11.048  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,60550,8060,5150]
+11-21 23:39:11.048  2567  3014 I am_cpu  : [1914,0,mi_thermald,60550,10,40]
+11-21 23:39:11.048  2567  3014 I am_cpu  : [4962,0,kworker/R-dsi_e,0,0,0]
+11-21 23:39:21.122 29031 29031 I auditd  : type=1400 audit(0.0:7984): avc:  denied  { read } for  comm="anythink_mediat" name="u:object_r:vendor_displayfeature_prop:s0" dev="tmpfs" ino=501 scontext=u:r:untrusted_app_34:s0:c24,c257,c512,c768 tcontext=u:object_r:vendor_displayfeature_prop:s0 tclass=file permissive=0 app=com.coolapk.market
+11-21 23:39:32.322  8591  8591 I auditd  : type=1400 audit(0.0:8053): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:39:32.322  8591  8591 I auditd  : type=1400 audit(0.0:8054): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:39:36.250  8591  8591 I auditd  : type=1400 audit(0.0:8138): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:39:36.250  8591  8591 I auditd  : type=1400 audit(0.0:8139): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:39:56.026  8591  8591 I auditd  : type=1400 audit(0.0:8428): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:39:56.026  8591  8591 I auditd  : type=1400 audit(0.0:8429): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:39:58.382  8591  8591 I auditd  : type=1400 audit(0.0:8430): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:39:58.382  8591  8591 I auditd  : type=1400 audit(0.0:8431): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:40:08.910  8591  8591 I auditd  : type=1400 audit(0.0:8694): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:40:08.910  8591  8591 I auditd  : type=1400 audit(0.0:8695): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:40:52.618  2567  3014 I am_cpu  : [800,0,kgsl-events,101541,0,480]
+11-21 23:40:52.618  2567  3014 I am_cpu  : [804,0,kgsl_devfreq_notifier,101542,0,1390]
+11-21 23:40:52.618  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,101542,0,2140]
+11-21 23:40:52.618  2567  3014 I am_cpu  : [1559,1000,displayfeature@,101549,20,50]
+11-21 23:40:52.618  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,101552,10590,7510]
+11-21 23:40:52.618  2567  3014 I am_cpu  : [1914,0,mi_thermald,101551,10,70]
+11-21 23:42:31.966  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,99358,0,10]
+11-21 23:42:31.966  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,99356,1090,1130]
+11-21 23:42:31.966  2567  3014 I am_cpu  : [1914,0,mi_thermald,99357,20,70]
+11-21 23:43:10.620  2567  2983 I am_cpu  : [1728,1000,surfaceflinger,38651,450,480]
+11-21 23:43:10.620  2567  2983 I am_cpu  : [1914,0,mi_thermald,38651,10,30]
+11-21 23:44:26.146  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,114174,0,10]
+11-21 23:44:26.146  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,75524,990,1020]
+11-21 23:44:26.146  2567  3014 I am_cpu  : [1914,0,mi_thermald,75524,20,60]
+11-21 23:45:47.446  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,81300,0,10]
+11-21 23:45:47.446  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,81300,1030,1220]
+11-21 23:45:47.446  2567  3014 I am_cpu  : [1914,0,mi_thermald,81300,20,70]
+11-21 23:46:40.414  8591  8591 I auditd  : type=1400 audit(0.0:9086): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:46:40.414  8591  8591 I auditd  : type=1400 audit(0.0:9087): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:46:51.026  8591  8591 I auditd  : type=1400 audit(0.0:9221): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:46:51.026  8591  8591 I auditd  : type=1400 audit(0.0:9222): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:47:01.126  2567  3014 I am_cpu  : [800,0,kgsl-events,368506,0,90]
+11-21 23:47:01.126  2567  3014 I am_cpu  : [804,0,kgsl_devfreq_notifier,368505,0,170]
+11-21 23:47:01.126  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,73673,0,420]
+11-21 23:47:01.126  2567  3014 I am_cpu  : [1559,1000,displayfeature@,368508,20,30]
+11-21 23:47:01.126  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,73677,2730,2050]
+11-21 23:47:01.126  2567  3014 I am_cpu  : [1914,0,mi_thermald,73677,20,60]
+11-21 23:47:46.916  2567  3032 I am_cpu  : [1728,1000,surfaceflinger,45792,570,590]
+11-21 23:47:46.916  2567  3032 I am_cpu  : [1914,0,mi_thermald,45791,0,50]
+11-21 23:48:10.681  2567  2983 I am_cpu  : [1728,1000,surfaceflinger,23772,320,330]
+11-21 23:48:10.681  2567  2983 I am_cpu  : [1914,0,mi_thermald,23772,10,20]
+11-21 23:48:49.210  8591  8591 I auditd  : type=1400 audit(0.0:9564): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:48:49.210  8591  8591 I auditd  : type=1400 audit(0.0:9565): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:48:49.890  8591  8591 I auditd  : type=1400 audit(0.0:9567): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:48:49.890  8591  8591 I auditd  : type=1400 audit(0.0:9568): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:49:18.835  2567  3014 I am_cpu  : [800,0,kgsl-events,137729,0,340]
+11-21 23:49:18.835  2567  3014 I am_cpu  : [804,0,kgsl_devfreq_notifier,137729,0,830]
+11-21 23:49:18.835  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,137730,0,1360]
+11-21 23:49:18.835  2567  3014 I am_cpu  : [1559,1000,displayfeature@,137722,10,10]
+11-21 23:49:18.835  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,68156,7590,5690]
+11-21 23:49:18.835  2567  3014 I am_cpu  : [1914,0,mi_thermald,68157,0,70]
+11-21 23:49:18.836  2567  3014 I am_cpu  : [11389,0,kworker/R-dsi_e,0,0,0]
+11-21 23:50:54.927  2567  3014 I am_cpu  : [800,0,kgsl-events,96097,0,720]
+11-21 23:50:54.927  2567  3014 I am_cpu  : [804,0,kgsl_devfreq_notifier,96097,0,1980]
+11-21 23:50:54.927  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,96096,0,2990]
+11-21 23:50:54.927  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,96095,17120,14580]
+11-21 23:50:54.927  2567  3014 I am_cpu  : [1914,0,mi_thermald,96094,10,70]
+11-21 23:51:47.870  8591  8591 I auditd  : type=1400 audit(0.0:10409): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:51:47.870  8591  8591 I auditd  : type=1400 audit(0.0:10410): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:51:52.546  8591  8591 I auditd  : type=1400 audit(0.0:10544): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:51:52.550  8591  8591 I auditd  : type=1400 audit(0.0:10545): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:52:03.178  8591  8591 I auditd  : type=1400 audit(0.0:10678): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:52:03.178  8591  8591 I auditd  : type=1400 audit(0.0:10679): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:52:39.678  8591  8591 I auditd  : type=1400 audit(0.0:10826): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:52:39.678  8591  8591 I auditd  : type=1400 audit(0.0:10827): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:52:46.541  2567  3014 I am_cpu  : [800,0,kgsl-events,111600,0,620]
+11-21 23:52:46.541  2567  3014 I am_cpu  : [804,0,kgsl_devfreq_notifier,111600,0,1490]
+11-21 23:52:46.541  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,111600,0,2660]
+11-21 23:52:46.541  2567  3014 I am_cpu  : [1559,1000,displayfeature@,207700,40,60]
+11-21 23:52:46.541  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,111606,15250,11470]
+11-21 23:52:46.541  2567  3014 I am_cpu  : [1914,0,mi_thermald,111607,20,80]
+11-21 23:52:46.542  2567  3014 I am_cpu  : [15376,0,kworker/R-dsi_e,0,0,0]
+11-21 23:52:50.306  8591  8591 I auditd  : type=1400 audit(0.0:10960): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:52:50.306  8591  8591 I auditd  : type=1400 audit(0.0:10961): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:53:10.757  2567  2983 I am_cpu  : [804,0,kgsl_devfreq_notifier,24209,0,10]
+11-21 23:53:10.757  2567  2983 I am_cpu  : [805,0,kgsl_dispatcher,24209,0,10]
+11-21 23:53:10.757  2567  2983 I am_cpu  : [1559,1000,displayfeature@,24215,10,0]
+11-21 23:53:10.757  2567  2983 I am_cpu  : [1728,1000,surfaceflinger,24215,400,470]
+11-21 23:53:10.757  2567  2983 I am_cpu  : [1914,0,mi_thermald,24215,10,20]
+11-21 23:54:27.564  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,76805,1060,1120]
+11-21 23:54:27.564  2567  3014 I am_cpu  : [1914,0,mi_thermald,76805,10,90]
+11-21 23:55:32.704  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,141960,0,10]
+11-21 23:55:32.704  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,65145,810,980]
+11-21 23:55:32.704  2567  3014 I am_cpu  : [1914,0,mi_thermald,65145,0,60]
+11-21 23:55:38.754  8591  8591 I auditd  : type=1400 audit(0.0:11093): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:55:38.754  8591  8591 I auditd  : type=1400 audit(0.0:11094): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:55:49.702  1728  1728 I auditd  : type=1400 audit(0.0:11404): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:55:50.542  8591  8591 I auditd  : type=1400 audit(0.0:11406): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:55:50.546  8591  8591 I auditd  : type=1400 audit(0.0:11407): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:55:54.470  1728  1728 I auditd  : type=1400 audit(0.0:11408): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:56:12.774  1728  1728 I auditd  : type=1400 audit(0.0:11571): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:56:19.154  8591  8591 I auditd  : type=1400 audit(0.0:11625): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:56:19.154  8591  8591 I auditd  : type=1400 audit(0.0:11626): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:56:21.786 17542 17542 I auditd  : type=1400 audit(0.0:11638): avc:  denied  { read } for  comm="ble.sleeplogger" name="u:object_r:vendor_displayfeature_prop:s0" dev="tmpfs" ino=501 scontext=u:r:untrusted_app_34:s0:c163,c256,c512,c768 tcontext=u:object_r:vendor_displayfeature_prop:s0 tclass=file permissive=0 app=io.marble.sleeplogger
+11-21 23:56:24.818  8591  8591 I auditd  : type=1400 audit(0.0:11661): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:56:24.818  8591  8591 I auditd  : type=1400 audit(0.0:11662): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:56:27.474  1728  1728 I auditd  : type=1400 audit(0.0:11664): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:56:31.578  1728  1728 I auditd  : type=1400 audit(0.0:11671): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:56:34.674  8591  8591 I auditd  : type=1400 audit(0.0:11705): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:56:34.674  8591  8591 I auditd  : type=1400 audit(0.0:11706): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:56:36.038  8591  8591 I auditd  : type=1400 audit(0.0:11707): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:56:36.042  8591  8591 I auditd  : type=1400 audit(0.0:11708): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:56:41.594  8591  8591 I auditd  : type=1400 audit(0.0:11983): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:56:41.594  8591  8591 I auditd  : type=1400 audit(0.0:11984): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:56:45.920  2567  3014 I am_cpu  : [800,0,kgsl-events,239385,0,670]
+11-21 23:56:45.920  2567  3014 I am_cpu  : [804,0,kgsl_devfreq_notifier,215176,0,1450]
+11-21 23:56:45.920  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,73216,0,2740]
+11-21 23:56:45.921  2567  3014 I am_cpu  : [1559,1000,displayfeature@,215166,30,70]
+11-21 23:56:45.921  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,73216,13660,9210]
+11-21 23:56:45.921  2567  3014 I am_cpu  : [1914,0,mi_thermald,73215,0,60]
+11-21 23:56:45.922  2567  3014 I am_cpu  : [18272,0,kworker/R-dsi_e,0,0,0]
+11-21 23:56:47.590  1728  1728 I auditd  : type=1400 audit(0.0:12275): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:56:49.522  8591  8591 I auditd  : type=1400 audit(0.0:12276): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:56:49.522  8591  8591 I auditd  : type=1400 audit(0.0:12277): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-21 23:56:54.782  1728  1728 I auditd  : type=1400 audit(0.0:12278): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:57:12.198  1728  1728 I auditd  : type=1400 audit(0.0:12279): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:58:10.831  2567  2983 I am_cpu  : [800,0,kgsl-events,84903,0,330]
+11-21 23:58:10.831  2567  2983 I am_cpu  : [804,0,kgsl_devfreq_notifier,84903,0,1540]
+11-21 23:58:10.831  2567  2983 I am_cpu  : [805,0,kgsl_dispatcher,84903,0,1820]
+11-21 23:58:10.831  2567  2983 I am_cpu  : [1559,1000,displayfeature@,84907,70,250]
+11-21 23:58:10.831  2567  2983 I am_cpu  : [1728,1000,surfaceflinger,84907,15250,11790]
+11-21 23:58:10.831  2567  2983 I am_cpu  : [1914,0,mi_thermald,84908,0,90]
+11-21 23:58:55.982  1728  1728 I auditd  : type=1400 audit(0.0:12280): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-21 23:59:01.078  8591  8591 I auditd  : type=1400 audit(0.0:12341): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-21 23:59:01.078  8591  8591 I auditd  : type=1400 audit(0.0:12342): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-22 00:00:42.338  1728  1728 I auditd  : type=1400 audit(0.0:12656): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-22 00:01:03.430  1728  1728 I auditd  : type=1400 audit(0.0:12657): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-22 00:01:11.138  8591  8591 I auditd  : type=1400 audit(0.0:12699): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-22 00:01:11.138  8591  8591 I auditd  : type=1400 audit(0.0:12700): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-22 00:01:12.974  8591  8591 I auditd  : type=1400 audit(0.0:12709): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-22 00:01:12.974  8591  8591 I auditd  : type=1400 audit(0.0:12710): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-22 00:01:28.990  1728  1728 I auditd  : type=1400 audit(0.0:12715): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-22 00:01:34.138  1728  1728 I auditd  : type=1400 audit(0.0:12735): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-22 00:01:41.686  8591  8591 I auditd  : type=1400 audit(0.0:12874): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-22 00:01:41.686  8591  8591 I auditd  : type=1400 audit(0.0:12875): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-22 00:01:42.730  8591  8591 I auditd  : type=1400 audit(0.0:12876): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-22 00:01:42.730  8591  8591 I auditd  : type=1400 audit(0.0:12877): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-22 00:02:00.587  2567  3014 I am_cpu  : [800,0,kgsl-events,229715,0,3020]
+11-22 00:02:00.587  2567  3014 I am_cpu  : [804,0,kgsl_devfreq_notifier,229715,0,6670]
+11-22 00:02:00.587  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,229715,0,14770]
+11-22 00:02:00.587  2567  3014 I am_cpu  : [1559,1000,displayfeature@,229726,170,500]
+11-22 00:02:00.588  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,229732,50280,31890]
+11-22 00:02:00.588  2567  3014 I am_cpu  : [1914,0,mi_thermald,229733,20,230]
+11-22 00:02:06.866 25169 25169 I auditd  : type=1400 audit(0.0:13005): avc:  denied  { getattr } for  comm="df" path="/dev/ib_fwixd/sys/class/thermal/thermal_message/temp_state" dev="tmpfs" ino=1858 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:device:s0 tclass=file permissive=0 app=com.android.browser
+11-22 00:02:06.870 25169 25169 I auditd  : type=1400 audit(0.0:13006): avc:  denied  { getattr } for  comm="df" path="/sys/devices/virtual/thermal/thermal_message/temp_state" dev="tmpfs" ino=1858 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:device:s0 tclass=file permissive=0 app=com.android.browser
+11-22 00:02:06.870 25169 25169 I auditd  : type=1400 audit(0.0:13007): avc:  denied  { getattr } for  comm="df" path="/sys/devices/virtual/thermal/thermal_message/temp_state" dev="tmpfs" ino=1858 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:device:s0 tclass=file permissive=0 app=com.android.browser
+11-22 00:02:06.870 25169 25169 I auditd  : type=1400 audit(0.0:13008): avc:  denied  { getattr } for  comm="df" path="/sys/devices/virtual/thermal/thermal_message/market_download_limit" dev="tmpfs" ino=1862 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:device:s0 tclass=file permissive=0 app=com.android.browser
+11-22 00:02:06.870 25169 25169 I auditd  : type=1400 audit(0.0:13009): avc:  denied  { getattr } for  comm="df" path="/sys/devices/virtual/thermal/thermal_message/cpu_nolimit_temp" dev="tmpfs" ino=1864 scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:device:s0 tclass=file permissive=0 app=com.android.browser
+11-22 00:02:10.256   350   350 I auditd  : avc:  denied  { find } for pid=17828 uid=10128 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-22 00:02:10.256   350   350 I auditd  : avc:  denied  { find } for pid=17828 uid=10128 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-22 00:02:10.949   350   350 I auditd  : avc:  denied  { find } for pid=17828 uid=10128 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-22 00:02:10.949   350   350 I auditd  : avc:  denied  { find } for pid=17828 uid=10128 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:platform_app_36:s0:c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-22 00:02:12.174  8591  8591 I auditd  : type=1400 audit(0.0:13316): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-22 00:02:12.174  8591  8591 I auditd  : type=1400 audit(0.0:13317): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-22 00:02:14.358  1728  1728 I auditd  : type=1400 audit(0.0:13324): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-22 00:02:23.302  8591  8591 I auditd  : type=1400 audit(0.0:13470): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-22 00:02:23.302  8591  8591 I auditd  : type=1400 audit(0.0:13471): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-22 00:02:38.882  1728  1728 I auditd  : type=1400 audit(0.0:13548): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-22 00:02:41.990  1728  1728 I auditd  : type=1400 audit(0.0:13609): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-22 00:02:43.730  8591  8591 I auditd  : type=1400 audit(0.0:13615): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-22 00:02:43.730  8591  8591 I auditd  : type=1400 audit(0.0:13616): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-22 00:02:48.962 25671 25671 I auditd  : type=1400 audit(0.0:13686): avc:  denied  { read } for  comm="rgryph.endfield" name="u:object_r:vendor_displayfeature_prop:s0" dev="tmpfs" ino=501 scontext=u:r:untrusted_app_34:s0:c143,c256,c512,c768 tcontext=u:object_r:vendor_displayfeature_prop:s0 tclass=file permissive=0 app=com.hypergryph.endfield
+11-22 00:02:49.118  8591  8591 I auditd  : type=1400 audit(0.0:13687): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-22 00:02:49.118  8591  8591 I auditd  : type=1400 audit(0.0:13688): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-22 00:02:51.501   350   350 I auditd  : avc:  denied  { find } for pid=25671 uid=10143 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c143,c256,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-22 00:02:51.501   350   350 I auditd  : avc:  denied  { find } for pid=25671 uid=10143 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c143,c256,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-22 00:03:04.334  8591  8591 I auditd  : type=1400 audit(0.0:14680): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-22 00:03:04.334  8591  8591 I auditd  : type=1400 audit(0.0:14681): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-22 00:03:06.154  8591  8591 I auditd  : type=1400 audit(0.0:14684): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-22 00:03:06.154  8591  8591 I auditd  : type=1400 audit(0.0:14685): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-22 00:03:10.889  2567  2983 I am_cpu  : [800,0,kgsl-events,70353,0,410]
+11-22 00:03:10.889  2567  2983 I am_cpu  : [804,0,kgsl_devfreq_notifier,70353,0,1140]
+11-22 00:03:10.889  2567  2983 I am_cpu  : [805,0,kgsl_dispatcher,70353,0,1770]
+11-22 00:03:10.889  2567  2983 I am_cpu  : [1389,1013,drm@1.4-service,1727015,10,20]
+11-22 00:03:10.889  2567  2983 I am_cpu  : [1559,1000,displayfeature@,70338,80,140]
+11-22 00:03:10.889  2567  2983 I am_cpu  : [1728,1000,surfaceflinger,70331,12450,6910]
+11-22 00:03:10.889  2567  2983 I am_cpu  : [1914,0,mi_thermald,70330,40,190]
+11-22 00:04:27.602  1728  1728 I auditd  : type=1400 audit(0.0:14731): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-22 00:04:54.741  2567  3014 I am_cpu  : [800,0,kgsl-events,103749,0,180]
+11-22 00:04:54.741  2567  3014 I am_cpu  : [804,0,kgsl_devfreq_notifier,103749,0,1410]
+11-22 00:04:54.741  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,103749,0,950]
+11-22 00:04:54.742  2567  3014 I am_cpu  : [1559,1000,displayfeature@,103833,230,390]
+11-22 00:04:54.742  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,103838,14670,6740]
+11-22 00:04:54.742  2567  3014 I am_cpu  : [1914,0,mi_thermald,103838,20,130]
+11-22 00:04:55.563   350   350 I auditd  : avc:  denied  { find } for pid=26160 uid=10288 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c32,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-22 00:04:55.563   350   350 I auditd  : avc:  denied  { find } for pid=26160 uid=10288 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c32,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-22 00:04:55.564   350   350 I auditd  : avc:  denied  { find } for pid=26160 uid=10288 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c32,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-22 00:04:55.564   350   350 I auditd  : avc:  denied  { find } for pid=26160 uid=10288 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c32,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-22 00:04:56.974 26160 26160 I auditd  : type=1400 audit(0.0:14797): avc:  denied  { read } for  comm="tv.danmaku.bili" name="u:object_r:vendor_displayfeature_prop:s0" dev="tmpfs" ino=501 scontext=u:r:untrusted_app_34:s0:c32,c257,c512,c768 tcontext=u:object_r:vendor_displayfeature_prop:s0 tclass=file permissive=0 app=tv.danmaku.bili
+11-22 00:04:57.210   350   350 I auditd  : avc:  denied  { find } for pid=26160 uid=10288 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c32,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-22 00:04:57.213   350   350 I auditd  : avc:  denied  { find } for pid=26160 uid=10288 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c32,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-22 00:05:00.355   350   350 I auditd  : avc:  denied  { find } for pid=26160 uid=10288 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c32,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-22 00:05:00.355   350   350 I auditd  : avc:  denied  { find } for pid=26160 uid=10288 name=android.hardware.drm.IDrmFactory/widevine scontext=u:r:untrusted_app_34:s0:c32,c257,c512,c768 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+11-22 00:05:23.562  1728  1728 I auditd  : type=1400 audit(0.0:15060): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-22 00:05:26.750  1728  1728 I auditd  : type=1400 audit(0.0:15062): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-22 00:06:39.538  8591  8591 I auditd  : type=1400 audit(0.0:15092): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-22 00:06:39.562  8591  8591 I auditd  : type=1400 audit(0.0:15093): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-22 00:07:07.836  2567  3014 I am_cpu  : [800,0,kgsl-events,133138,0,1860]
+11-22 00:07:07.836  2567  3014 I am_cpu  : [804,0,kgsl_devfreq_notifier,133139,0,3300]
+11-22 00:07:07.836  2567  3014 I am_cpu  : [805,0,kgsl_dispatcher,133139,0,5490]
+11-22 00:07:07.836  2567  3014 I am_cpu  : [1389,1013,drm@1.4-service,236905,10,10]
+11-22 00:07:07.836  2567  3014 I am_cpu  : [1559,1000,displayfeature@,133080,280,470]
+11-22 00:07:07.836  2567  3014 I am_cpu  : [1728,1000,surfaceflinger,133080,41570,22250]
+11-22 00:07:07.836  2567  3014 I am_cpu  : [1914,0,mi_thermald,133080,10,180]
+11-22 00:07:39.566  8591  8591 I auditd  : type=1400 audit(0.0:15096): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-22 00:07:39.566  8591  8591 I auditd  : type=1400 audit(0.0:15097): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-22 00:07:44.930  1728  1728 I auditd  : type=1400 audit(0.0:15229): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-22 00:08:39.582  8591  8591 I auditd  : type=1400 audit(0.0:15243): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-22 00:08:39.582  8591  8591 I auditd  : type=1400 audit(0.0:15244): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-22 00:10:39.666  8591  8591 I auditd  : type=1400 audit(0.0:15263): avc:  denied  { read } for  comm="ThermalCollecto" name="gpuclk" dev="sysfs" ino=127022 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl_gpuclk:s0 tclass=file permissive=0
+11-22 00:10:39.666  8591  8591 I auditd  : type=1400 audit(0.0:15264): avc:  denied  { read } for  comm="ThermalCollecto" name="max_gpuclk" dev="sysfs" ino=127023 scontext=u:r:system_app:s0 tcontext=u:object_r:vendor_sysfs_kgsl:s0 tclass=file permissive=0
+11-22 00:11:18.262  1728  1728 I auditd  : type=1400 audit(0.0:15353): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-22 00:12:26.294  1728  1728 I auditd  : type=1400 audit(0.0:15439): avc:  denied  { read } for  comm="surfaceflinger" name="u:object_r:vendor_frc_prop:s0" dev="tmpfs" ino=512 scontext=u:r:surfaceflinger:s0 tcontext=u:object_r:vendor_frc_prop:s0 tclass=file permissive=0
+11-22 00:12:34.586  2567  2908 W SceneContextCollector: Failed to read /sys/class/devfreq/kgsl-busmon/max_freq
+11-22 00:12:34.586  2567  2908 W SceneContextCollector: java.io.FileNotFoundException: /sys/class/devfreq/kgsl-busmon/max_freq: open failed: EACCES (Permission denied)
+11-22 00:12:35.978  2567  2926 I ThermalObserver: Gallery hdr is disable by thermal.
+11-22 00:12:39.229  2567  5141 D SLM-SRV-SlaThermalGuard: checktemp temperature = 43797 temperature_average = 43592 isPerformanceMode = true thermal_enable_slm = true
+11-22 00:12:45.975  2567  2926 I ThermalObserver: Gallery hdr is disable by thermal.
+11-22 00:12:49.239  2567  5141 D SLM-SRV-SlaThermalGuard: checktemp temperature = 43664 temperature_average = 43671 isPerformanceMode = true thermal_enable_slm = true
+11-22 00:12:55.977  2567  2926 I ThermalObserver: Gallery hdr is disable by thermal.
+11-22 00:12:59.252  2567  5141 D SLM-SRV-SlaThermalGuard: checktemp temperature = 43634 temperature_average = 43650 isPerformanceMode = true thermal_enable_slm = true
+11-22 00:13:05.978  2567  2926 I ThermalObserver: Gallery hdr is disable by thermal.
+11-22 00:13:09.254  2567  5141 D SLM-SRV-SlaThermalGuard: checktemp temperature = 43613 temperature_average = 43655 isPerformanceMode = true thermal_enable_slm = true
+11-22 00:13:15.979  2567  2926 I ThermalObserver: Gallery hdr is disable by thermal.
+11-22 00:13:19.259  2567  5141 D SLM-SRV-SlaThermalGuard: checktemp temperature = 43572 temperature_average = 43654 isPerformanceMode = true thermal_enable_slm = true
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: HWScaleData enable flags: scale = true, direction_detection = false, detail_enhance = false, dyn_exp_disable = false
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: lut_flags: lut_swap = 0x0, lut_dir_wr = 0x0, lut_y_cir_wr = 0x0, lut_uv_cir_wr = 0x0, lut_y_sep_wr = 0x0, lut_uv_sep_wr = 0x0
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dir_lut_idx = 0, y_rgb_cir_lut_idx = 0, uv_cir_lut_idx = 0, y_rgb_sep_lut_idx = 4, uv_sep_lut_idx = 0
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 4 =========================
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 64, src_height = 352, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 99, z_order = 4, flags = 0x0
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 11, h = 346
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 93, y = 1976, w = 11, h = 197
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: HWScaleData enable flags: scale = true, direction_detection = false, detail_enhance = false, dyn_exp_disable = false
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: lut_flags: lut_swap = 0x0, lut_dir_wr = 0x0, lut_y_cir_wr = 0x0, lut_uv_cir_wr = 0x0, lut_y_sep_wr = 0x0, lut_uv_sep_wr = 0x0
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dir_lut_idx = 0, y_rgb_cir_lut_idx = 0, uv_cir_lut_idx = 0, y_rgb_sep_lut_idx = 4, uv_sep_lut_idx = 0
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 5 =========================
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 64, src_height = 64, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 118, z_order = 5, flags = 0x0
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 12, h = 60
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 971, y = 2044, w = 12, h = 60
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 6 =========================
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 320, src_height = 96, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 111, z_order = 6, flags = 0x0
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 310, h = 89
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 770, y = 2311, w = 310, h = 89
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 7 =========================
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 320, src_height = 96, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 71, z_order = 7, flags = 0x0
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 310, h = 88
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 770, y = 2312, w = 310, h = 88
+11-22 00:13:24.595  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:24.600  1474  1554 I SDM     : HWDeviceDRM::NullCommit: Null commit succeeded crtc=163
+11-22 00:13:24.602  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.604  1474  1554 D SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback topology
+11-22 00:13:24.605  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.614  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.625  1474  1990 I SDM     : HWEventsDRM::SetEventState: Setup vsync event for CRTC 163, Connector 59
+11-22 00:13:24.628  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.636  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.644  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.653  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.661  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.668  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.677  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.685  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.689  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.697  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.705  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.715  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.722  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.730  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.739  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.747  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.756  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.764  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.772  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.782  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.789  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.797  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.805  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.814  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.823  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.831  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.839  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.848  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.856  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.862  1437  1469 E ANDR-PWR-OPT: PowerHelper: isDisplayConnected() 87: Failed to open Display file /sys/class/drm/card0-DP-1/enabled
+11-22 00:13:24.864  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.872  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.883  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.892  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.897  1474  1554 E SDM     : DRMAtomicReq::Commit: drmModeAtomicCommit failed with error 22 (Invalid argument). crtc=163
+11-22 00:13:24.897  1474  1554 E SDM     : HWDeviceDRM::AtomicCommit: AtomicCommit failed with error -22 crtc 163
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: HWLayers Stack: layer_count: 8, app_layer_count: 11, gpu_target_index: 11
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: LayerStackFlags = 0x1140859394,  blend_cs = {primaries = 1, transfer = 1}
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: left_frame_roi: x = 0, y = 0, w = 1080, h = 2400
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: right_frame_roi: x = 0, y = 0, w = 0 h = 0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 0 =========================
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 1088, src_height = 2400, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 126, z_order = 0, flags = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 1080, h = 2400
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 0, y = 0, w = 1080, h = 2400
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 1 =========================
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 832, src_height = 640, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 107, z_order = 1, flags = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 124, y = 0, w = 540, h = 482
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 0, y = 1436, w = 1080, h = 964
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: HWScaleData enable flags: scale = true, direction_detection = true, detail_enhance = true, dyn_exp_disable = false
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: lut_flags: lut_swap = 0x0, lut_dir_wr = 0x0, lut_y_cir_wr = 0x0, lut_uv_cir_wr = 0x0, lut_y_sep_wr = 0x0, lut_uv_sep_wr = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dir_lut_idx = 0, y_rgb_cir_lut_idx = 0, uv_cir_lut_idx = 0, y_rgb_sep_lut_idx = 0, uv_sep_lut_idx = 0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 2 =========================
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 1088, src_height = 2400, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 122, z_order = 2, flags = 0x1
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 1080, h = 2400
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 0, y = 0, w = 1080, h = 2400
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 3 =========================
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 1664, src_height = 1088, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 103, z_order = 3, flags = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 1620, h = 1080
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 81, y = 1766, w = 925, h = 617
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: HWScaleData enable flags: scale = true, direction_detection = false, detail_enhance = false, dyn_exp_disable = false
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: lut_flags: lut_swap = 0x0, lut_dir_wr = 0x0, lut_y_cir_wr = 0x0, lut_uv_cir_wr = 0x0, lut_y_sep_wr = 0x0, lut_uv_sep_wr = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dir_lut_idx = 0, y_rgb_cir_lut_idx = 0, uv_cir_lut_idx = 0, y_rgb_sep_lut_idx = 4, uv_sep_lut_idx = 0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 4 =========================
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 64, src_height = 352, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 99, z_order = 4, flags = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 11, h = 346
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 93, y = 1976, w = 11, h = 197
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: HWScaleData enable flags: scale = true, direction_detection = false, detail_enhance = false, dyn_exp_disable = false
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: lut_flags: lut_swap = 0x0, lut_dir_wr = 0x0, lut_y_cir_wr = 0x0, lut_uv_cir_wr = 0x0, lut_y_sep_wr = 0x0, lut_uv_sep_wr = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dir_lut_idx = 0, y_rgb_cir_lut_idx = 0, uv_cir_lut_idx = 0, y_rgb_sep_lut_idx = 4, uv_sep_lut_idx = 0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 5 =========================
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 64, src_height = 64, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 118, z_order = 5, flags = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 12, h = 60
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 971, y = 2044, w = 12, h = 60
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 6 =========================
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 320, src_height = 96, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 111, z_order = 6, flags = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 310, h = 89
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 770, y = 2311, w = 310, h = 89
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 7 =========================
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 320, src_height = 96, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 71, z_order = 7, flags = 0x0
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 310, h = 88
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 770, y = 2312, w = 310, h = 88
+11-22 00:13:24.897  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:24.901  1474  1554 I SDM     : HWDeviceDRM::NullCommit: Null commit succeeded crtc=163
+11-22 00:13:24.904  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.906  1474  1554 D SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback topology
+11-22 00:13:24.907  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.920  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.934  1474  1990 I SDM     : HWEventsDRM::SetEventState: Setup vsync event for CRTC 163, Connector 59
+11-22 00:13:24.935  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.945  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.953  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.962  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.970  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.978  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.987  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:24.995  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.000  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.006  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.015  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.023  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.031  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.039  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.048  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.056  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.064  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.073  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.081  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.090  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.098  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.106  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.115  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.123  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.131  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.140  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.148  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.156  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.165  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.174  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.183  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.187  1498  1521 E ANDR-PERF-UTIL: Failed to update node /sys/class/kgsl/kgsl-3d0/min_pwrlevel with value 0
+11-22 00:13:25.190  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.196  1474  1554 D SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback topology
+11-22 00:13:25.198  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.213  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.218  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.224  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.232  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.240  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.249  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.257  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.265  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.273 25671 27350 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.drm.IDrmFactory/clearkey (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+11-22 00:13:25.273  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.275   350 19746 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.drm.IDrmFactory/clearkey": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+11-22 00:13:25.285  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.290  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.298  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.307  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.317  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.324  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.332  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.340  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.352  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.357  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.362  1437  1469 E ANDR-PWR-OPT: PowerHelper: isDisplayConnected() 87: Failed to open Display file /sys/class/drm/card0-DP-1/enabled
+11-22 00:13:25.365  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.374  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.382  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.390  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.399  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.407  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.416  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.425  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.434  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.441  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.450  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.457  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.465  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.474  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.482  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.491  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.497  1474  1554 D SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback topology
+11-22 00:13:25.499  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.510  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.516  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.524  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.532  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.543  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.549  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.557  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.566  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.574  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.583  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.591  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.599  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.613  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.617  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.624  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.633  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.641  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.649  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.658  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.666  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.674  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.683  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.691  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.699  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.708  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.716  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.724  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.733  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.741  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.750  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.758  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.766  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.775  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.783  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.791  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.800  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.806  1474  1554 D SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback topology
+11-22 00:13:25.808  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.816  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.825  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.833  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.841  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.850  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.860  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.862  1437  1469 E ANDR-PWR-OPT: PowerHelper: isDisplayConnected() 87: Failed to open Display file /sys/class/drm/card0-DP-1/enabled
+11-22 00:13:25.868  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.875  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.883  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.891  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.900  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.908  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.917  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.925  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.933  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.944  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.956  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.967  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.975  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.984  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:25.984  2567  2926 I ThermalObserver: Gallery hdr is disable by thermal.
+11-22 00:13:25.992  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.000  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.008  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.017  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.025  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.034  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.042  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.050  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.059  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.067  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.075  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.084  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.093  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.097  1498  1521 E ANDR-PERF-UTIL: Failed to update node /sys/class/kgsl/kgsl-3d0/min_pwrlevel with value 0
+11-22 00:13:26.100  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.106  1474  1554 D SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback topology
+11-22 00:13:26.109  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.117  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.125  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.134  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.142  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.151  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.159  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.167  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.175  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.186  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.192  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.201  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.209  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.217  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.226  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.234  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.242  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.251  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.259  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.267  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.275 25671 27350 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.drm.IDrmFactory/clearkey (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+11-22 00:13:26.276  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.278   350 19894 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.drm.IDrmFactory/clearkey": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+11-22 00:13:26.284  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.292  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.301  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.309  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.317  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.326  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.334  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.343  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.351  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.362  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.362  1437  1469 E ANDR-PWR-OPT: PowerHelper: isDisplayConnected() 87: Failed to open Display file /sys/class/drm/card0-DP-1/enabled
+11-22 00:13:26.368  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.376  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.384  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.393  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.401  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.407  1474  1554 D SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback topology
+11-22 00:13:26.409  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.418  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.427  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.435  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.443  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.451  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.459  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.468  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.476  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.485  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.495  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.501  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.510  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.518  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.526  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.535  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.543  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.554  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.561  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.568  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.576  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.585  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.593  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.601  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.610  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.618  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.627  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.635  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.643  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.652  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.660  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.668  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.677  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.685  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.693  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.700  1498  1521 E ANDR-PERF-UTIL: Failed to update node /sys/class/kgsl/kgsl-3d0/min_pwrlevel with value 0
+11-22 00:13:26.702  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.707  1474  1554 E SDM     : DRMAtomicReq::Commit: drmModeAtomicCommit failed with error 22 (Invalid argument). crtc=163
+11-22 00:13:26.707  1474  1554 E SDM     : HWDeviceDRM::AtomicCommit: AtomicCommit failed with error -22 crtc 163
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: HWLayers Stack: layer_count: 8, app_layer_count: 11, gpu_target_index: 11
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: LayerStackFlags = 0x1140859394,  blend_cs = {primaries = 1, transfer = 1}
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: left_frame_roi: x = 0, y = 0, w = 1080, h = 2400
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: right_frame_roi: x = 0, y = 0, w = 0 h = 0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 0 =========================
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 1088, src_height = 2400, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 126, z_order = 0, flags = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 1080, h = 2400
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 0, y = 0, w = 1080, h = 2400
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 1 =========================
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 832, src_height = 640, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 107, z_order = 1, flags = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 124, y = 0, w = 540, h = 482
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 0, y = 1436, w = 1080, h = 964
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: HWScaleData enable flags: scale = true, direction_detection = true, detail_enhance = true, dyn_exp_disable = false
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: lut_flags: lut_swap = 0x0, lut_dir_wr = 0x0, lut_y_cir_wr = 0x0, lut_uv_cir_wr = 0x0, lut_y_sep_wr = 0x0, lut_uv_sep_wr = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dir_lut_idx = 0, y_rgb_cir_lut_idx = 0, uv_cir_lut_idx = 0, y_rgb_sep_lut_idx = 0, uv_sep_lut_idx = 0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 2 =========================
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 1088, src_height = 2400, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 122, z_order = 2, flags = 0x1
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 1080, h = 2400
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 0, y = 0, w = 1080, h = 2400
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 3 =========================
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 1664, src_height = 1088, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 103, z_order = 3, flags = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 1620, h = 1080
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 81, y = 1766, w = 925, h = 617
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: HWScaleData enable flags: scale = true, direction_detection = false, detail_enhance = false, dyn_exp_disable = false
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: lut_flags: lut_swap = 0x0, lut_dir_wr = 0x0, lut_y_cir_wr = 0x0, lut_uv_cir_wr = 0x0, lut_y_sep_wr = 0x0, lut_uv_sep_wr = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dir_lut_idx = 0, y_rgb_cir_lut_idx = 0, uv_cir_lut_idx = 0, y_rgb_sep_lut_idx = 4, uv_sep_lut_idx = 0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 4 =========================
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 64, src_height = 352, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 99, z_order = 4, flags = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 11, h = 346
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 93, y = 1976, w = 11, h = 197
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: HWScaleData enable flags: scale = true, direction_detection = false, detail_enhance = false, dyn_exp_disable = false
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: lut_flags: lut_swap = 0x0, lut_dir_wr = 0x0, lut_y_cir_wr = 0x0, lut_uv_cir_wr = 0x0, lut_y_sep_wr = 0x0, lut_uv_sep_wr = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dir_lut_idx = 0, y_rgb_cir_lut_idx = 0, uv_cir_lut_idx = 0, y_rgb_sep_lut_idx = 4, uv_sep_lut_idx = 0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 5 =========================
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 64, src_height = 64, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 118, z_order = 5, flags = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 12, h = 60
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 971, y = 2044, w = 12, h = 60
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 6 =========================
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 320, src_height = 96, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 111, z_order = 6, flags = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 310, h = 89
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 770, y = 2311, w = 310, h = 89
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 7 =========================
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 320, src_height = 96, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 71, z_order = 7, flags = 0x0
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 310, h = 88
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 770, y = 2312, w = 310, h = 88
+11-22 00:13:26.707  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:26.713  1474  1554 I SDM     : HWDeviceDRM::NullCommit: Null commit succeeded crtc=163
+11-22 00:13:26.715  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.717  1474  1554 D SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback topology
+11-22 00:13:26.718  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.731  1474  6509 I SDM     : HWEventsDRM::SetEventState: Setup vsync event for CRTC 163, Connector 59
+11-22 00:13:26.733  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.741  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.749  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.757  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.765  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.774  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.782  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.790  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.796  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.802  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.810  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.824  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.828  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.835  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.844  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.852  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.860  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.862  1437  1469 E ANDR-PWR-OPT: PowerHelper: isDisplayConnected() 87: Failed to open Display file /sys/class/drm/card0-DP-1/enabled
+11-22 00:13:26.869  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.877  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.886  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.895  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.902  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.911  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.919  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.928  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.936  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.944  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.953  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.961  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.969  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.978  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.986  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:26.997  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.003  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.013  1474  1554 D SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback topology
+11-22 00:13:27.014  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.019  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.031  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.036  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.045  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.053  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.062  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.069  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.078  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.086  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.094  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.103  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.111  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.120  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.128  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.136  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.145  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.153  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.161  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.170  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.178  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.186  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.195  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.203  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.211  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.220  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.228  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.237  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.246  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.253  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.262  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.270  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.276 25671 27350 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.drm.IDrmFactory/clearkey (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+11-22 00:13:27.279  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.280   350 20043 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.drm.IDrmFactory/clearkey": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+11-22 00:13:27.287  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.295  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.303  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.309  1474  1554 D SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback topology
+11-22 00:13:27.311  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.320  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.330  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.337  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.345  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.354  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.362  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.362  1437  1469 E ANDR-PWR-OPT: PowerHelper: isDisplayConnected() 87: Failed to open Display file /sys/class/drm/card0-DP-1/enabled
+11-22 00:13:27.370  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.378  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.387  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.395  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.403  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.412  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.423  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.429  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.437  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.445  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.454  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.462  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.470  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.479  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.493  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.498  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.504  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.514  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.520  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.530  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.537  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.545  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.554  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.562  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.571  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.579  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.587  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.596  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.601  1498  1521 E ANDR-PERF-UTIL: Failed to update node /sys/class/kgsl/kgsl-3d0/min_pwrlevel with value 0
+11-22 00:13:27.604  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.610  1474  1554 D SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback topology
+11-22 00:13:27.612  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.621  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.629  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.637  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.646  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.654  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.665  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.671  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.679  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.687  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.696  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.704  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.713  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.726  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.730  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.738  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.746  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.760  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.765  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.771  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.779  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.788  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.798  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.804  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.813  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.821  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.830  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.838  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.846  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.855  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.863  1437  1469 E ANDR-PWR-OPT: PowerHelper: isDisplayConnected() 87: Failed to open Display file /sys/class/drm/card0-DP-1/enabled
+11-22 00:13:27.863  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.871  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.880  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.888  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.898  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.905  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.911  1474  1554 D SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback topology
+11-22 00:13:27.913  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.921  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.930  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.938  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.950  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.962  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.971  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.980  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.988  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:27.998  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.005  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.013  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.022  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.030  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.038  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.047  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.055  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.065  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.071  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.080  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.088  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.097  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.105  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.113  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.122  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.130  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.139  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.147  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.155  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.164  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.172  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.180  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.189  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.198  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.203  1498  1521 E ANDR-PERF-UTIL: Failed to update node /sys/class/kgsl/kgsl-3d0/min_pwrlevel with value 0
+11-22 00:13:28.206  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.214  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.220  1474  1554 D SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback topology
+11-22 00:13:28.222  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.231  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.239  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.247  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.256  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.264  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.272  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.278 25671 27350 W libbinder.ServiceManagerCppClient: Waited one second for android.hardware.drm.IDrmFactory/clearkey (is service started? Number of threads started in the threadpool: 16. Are binder threads started and available?)
+11-22 00:13:28.280  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.282   350 20183 W libc    : Unable to set property "ctl.interface_start" to "aidl/android.hardware.drm.IDrmFactory/clearkey": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+11-22 00:13:28.283   350 20184 W libc    : Unable to set property "ctl.interface_trace" to "aidl/android.hardware.drm.IDrmFactory/clearkey": PROP_ERROR_HANDLE_CONTROL_MESSAGE (0x20)
+11-22 00:13:28.289  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.297  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.306  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.314  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.320  2095  2095 I adbd    : adbd service requested 'shell,v2,TERM=dumb,raw:date +%s; date; cat /proc/uptime; getprop sys.boot_completed; getprop ro.build.version.incremental; getprop ro.boot.slot_suffix; uname -r; su -c id; sha256sum /vendor_dlkm/lib/modules/msm_drm.ko'
+11-22 00:13:28.320  2095  2095 I adbd    : in ShellService: date +%s; date; cat /proc/uptime; getprop sys.boot_completed; getprop ro.build.version.incremental; getprop ro.boot.slot_suffix; uname -r; su -c id; sha256sum /vendor_dlkm/lib/modules/msm_drm.ko
+11-22 00:13:28.325  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.331  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.339  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.347  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.356  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.363  1437  1469 E ANDR-PWR-OPT: PowerHelper: isDisplayConnected() 87: Failed to open Display file /sys/class/drm/card0-DP-1/enabled
+11-22 00:13:28.364  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.372  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.381  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.389  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.392  2567  6102 I BrightnessSynchronizerImpl: current device does not need dump operation.
+11-22 00:13:28.397  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.406  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.414  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.425  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.431  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.439  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.448  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.456  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.465  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.473  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.481  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.490  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.498  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.506  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.512  1474  1554 D SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback topology
+11-22 00:13:28.514  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.527  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.531  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.540  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.548  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.551  2095  2095 I adbd    : adbd service requested 'shell,v2,TERM=dumb,raw:dumpsys -t 10 SurfaceFlinger'
+11-22 00:13:28.551  2095  2095 I adbd    : in ShellService: dumpsys -t 10 SurfaceFlinger
+11-22 00:13:28.556  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.565  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.573  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.570 20238 20238 I auditd  : type=1400 audit(0.0:15491): avc:  denied  { read } for  comm="sha256sum" name="msm_drm.ko" dev="dm-6" ino=9594624 scontext=u:r:shell:s0 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0
+11-22 00:13:28.570 20238 20238 W sha256sum: type=1400 audit(0.0:15491): avc:  denied  { read } for  name="msm_drm.ko" dev="dm-6" ino=9594624 scontext=u:r:shell:s0 tcontext=u:object_r:vendor_file:s0 tclass=file permissive=0
+11-22 00:13:28.581  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.590  1728  3436 W SurfaceFlinger: EDID: falling back to serial number due to missing display name.
+11-22 00:13:28.590  1728  3436 W SurfaceFlinger: EDID: falling back to ASCII text due to missing serial number.
+11-22 00:13:28.591  1559  1559 D DisplayFeatureHal: getParam Node Expert, case Enable, value 0
+11-22 00:13:28.614  1728  3436 E surfaceflinger: GetServerConfigurableFlag invalid flag name 
+11-22 00:13:28.614  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.619  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.628  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.633  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.640  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.648  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.656  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.663  2567  3621 D MiuiNetworkPolicy: updateLimit mLimitEnabled=true,enabled=false,mNetworkPriorityMode=2,mThermalForceMode=0
+11-22 00:13:28.665  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.673  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.682  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.690  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.698  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.707  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.715  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.723  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.732  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.740  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.748  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.757  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.765  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.773  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.782  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.790  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.798  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.807  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.813  1474  1554 E SDM     : DRMAtomicReq::Commit: drmModeAtomicCommit failed with error 22 (Invalid argument). crtc=163
+11-22 00:13:28.813  1474  1554 E SDM     : HWDeviceDRM::AtomicCommit: AtomicCommit failed with error -22 crtc 163
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: HWLayers Stack: layer_count: 8, app_layer_count: 11, gpu_target_index: 11
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: LayerStackFlags = 0x1140859394,  blend_cs = {primaries = 1, transfer = 1}
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: left_frame_roi: x = 0, y = 0, w = 1080, h = 2400
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: right_frame_roi: x = 0, y = 0, w = 0 h = 0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 0 =========================
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 1088, src_height = 2400, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 126, z_order = 0, flags = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 1080, h = 2400
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 0, y = 0, w = 1080, h = 2400
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 1 =========================
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 832, src_height = 640, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 107, z_order = 1, flags = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 124, y = 0, w = 540, h = 482
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 0, y = 1436, w = 1080, h = 964
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: HWScaleData enable flags: scale = true, direction_detection = true, detail_enhance = true, dyn_exp_disable = false
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: lut_flags: lut_swap = 0x0, lut_dir_wr = 0x0, lut_y_cir_wr = 0x0, lut_uv_cir_wr = 0x0, lut_y_sep_wr = 0x0, lut_uv_sep_wr = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dir_lut_idx = 0, y_rgb_cir_lut_idx = 0, uv_cir_lut_idx = 0, y_rgb_sep_lut_idx = 0, uv_sep_lut_idx = 0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 2 =========================
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 1088, src_height = 2400, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 122, z_order = 2, flags = 0x1
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 1080, h = 2400
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 0, y = 0, w = 1080, h = 2400
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 3 =========================
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 1664, src_height = 1088, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 103, z_order = 3, flags = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 1620, h = 1080
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 81, y = 1766, w = 925, h = 617
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: HWScaleData enable flags: scale = true, direction_detection = false, detail_enhance = false, dyn_exp_disable = false
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: lut_flags: lut_swap = 0x0, lut_dir_wr = 0x0, lut_y_cir_wr = 0x0, lut_uv_cir_wr = 0x0, lut_y_sep_wr = 0x0, lut_uv_sep_wr = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dir_lut_idx = 0, y_rgb_cir_lut_idx = 0, uv_cir_lut_idx = 0, y_rgb_sep_lut_idx = 4, uv_sep_lut_idx = 0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 4 =========================
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 64, src_height = 352, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 99, z_order = 4, flags = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 11, h = 346
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 93, y = 1976, w = 11, h = 197
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: HWScaleData enable flags: scale = true, direction_detection = false, detail_enhance = false, dyn_exp_disable = false
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: lut_flags: lut_swap = 0x0, lut_dir_wr = 0x0, lut_y_cir_wr = 0x0, lut_uv_cir_wr = 0x0, lut_y_sep_wr = 0x0, lut_uv_sep_wr = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dir_lut_idx = 0, y_rgb_cir_lut_idx = 0, uv_cir_lut_idx = 0, y_rgb_sep_lut_idx = 4, uv_sep_lut_idx = 0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 5 =========================
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 64, src_height = 64, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 118, z_order = 5, flags = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 12, h = 60
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 971, y = 2044, w = 12, h = 60
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 6 =========================
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 320, src_height = 96, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 111, z_order = 6, flags = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 310, h = 89
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 770, y = 2311, w = 310, h = 89
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: ========================= HW_layer: 7 =========================
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_width = 320, src_height = 96, src_format = 12, src_LayerBufferFlags = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: pipe = left_pipe, pipe_id = 71, z_order = 7, flags = 0x0
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: src_rect: x = 0, y = 0, w = 310, h = 88
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: dst_rect: x = 770, y = 2312, w = 310, h = 88
+11-22 00:13:28.813  1474  1554 I SDM     : HWDeviceDRM::DumpHWLayers: excl_rect: left = 0, top = 0, right = 0, bottom = 0
+11-22 00:13:28.818  1474  1554 I SDM     : HWDeviceDRM::NullCommit: Null commit succeeded crtc=163
+11-22 00:13:28.820  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.822  1474  1554 D SDM     : HWDeviceDRM::SetupConcurrentWriteback: Tear down the Concurrent Writeback topology
+11-22 00:13:28.823  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.835  1474  6509 I SDM     : HWEventsDRM::SetEventState: Setup vsync event for CRTC 163, Connector 59
+11-22 00:13:28.838  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.845  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.854  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.862  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.863  1437  1469 E ANDR-PWR-OPT: PowerHelper: isDisplayConnected() 87: Failed to open Display file /sys/class/drm/card0-DP-1/enabled
+11-22 00:13:28.870  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.879  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.887  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.895  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.902  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.907  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null
+11-22 00:13:28.915  1728  1728 W MI-SF   : MiSurfaceFlingerImpl::setPrivacyMode AidlIntf is null

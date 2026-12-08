@@ -1,0 +1,64 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Checking the license for package Android SDK Platform-Tools in <WORKSPACE_ROOT>\out\marble-release-clean\integration\r30-widevine\listener10-ab\media3-soak\sdk\licenses
+Warning: License for package Android SDK Platform-Tools not accepted.
+WARNING: platform-tools package is not installed. Please accept the installation licence to continue
+> Task :preBuild UP-TO-DATE
+> Task :preDebugBuild UP-TO-DATE
+> Task :mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :generateDebugResources
+> Task :packageDebugResources
+> Task :processDebugNavigationResources
+> Task :javaPreCompileDebug
+> Task :generateDebugAssets UP-TO-DATE
+> Task :parseDebugLocalResources
+> Task :mergeDebugAssets
+> Task :compressDebugAssets
+> Task :generateDebugRFile
+> Task :checkDebugDuplicateClasses
+> Task :compileDebugKotlin NO-SOURCE
+
+> Task :compileDebugJavaWithJavac
+警告: 未知的枚举常量 Scope.LIBRARY_GROUP
+  原因: 找不到androidx.annotation.RestrictTo$Scope的类文件
+警告: 未知的枚举常量 Scope.LIBRARY_GROUP
+2 个警告
+
+> Task :processDebugJavaRes NO-SOURCE
+> Task :desugarDebugFileDependencies
+> Task :mergeDebugJavaResource
+> Task :mergeLibDexDebug
+> Task :checkDebugAarMetadata
+> Task :mergeExtDexDebug
+> Task :compileDebugNavigationResources
+> Task :mapDebugSourceSetPaths
+> Task :createDebugCompatibleScreenManifests
+> Task :extractDeepLinksDebug
+> Task :processDebugMainManifest
+> Task :mergeDebugResources
+> Task :processDebugManifest
+> Task :mergeDebugJniLibFolders
+> Task :mergeDebugNativeLibs NO-SOURCE
+> Task :stripDebugDebugSymbols NO-SOURCE
+> Task :validateSigningDebug
+> Task :writeDebugAppMetadata
+> Task :writeDebugSigningConfigVersions
+> Task :processDebugManifestForPackage
+> Task :processDebugResources
+> Task :dexBuilderDebug
+> Task :mergeProjectDexDebug
+> Task :packageDebug
+> Task :createDebugApkListingFileRedirect
+> Task :assembleDebug
+
+[Incubating] Problems report is available at: file:///<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-widevine/listener10-ab/media3-soak/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1m 19s
+32 actionable tasks: 32 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.7.0/userguide/configuration_cache_enabling.html

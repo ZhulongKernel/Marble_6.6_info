@@ -1,0 +1,7 @@
+{
+  "exit_code": 0,
+  "original_lib_sha256": "b4202c8ceb649a829f00d8d5bfd548de7bfbb42d9370056be77791e88b234c63",
+  "output": "ORIGINAL_MINK_EMITS_C0189801_ARG16_AND_MAPS_ENOTTY_TO_MINUS96_PASS\nORIGINAL_MINK_PROPAGATES_NONZERO_BACKEND_RESULT_123_PASS\n",
+  "real_execution": "original libminkdescriptor invoke_over_ioctl @0x5d1c under stock Bionic",
+  "controlled_boundary": "synthetic inactive context fd99, zero arguments, ioctl models ENOTTY or backend nonzero123; no TEE session called"
+}

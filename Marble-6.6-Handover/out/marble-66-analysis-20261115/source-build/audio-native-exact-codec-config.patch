@@ -1,0 +1,56 @@
+--- a/qcom/opensource/audio-kernel/config/waipioauto.conf
++++ b/qcom/opensource/audio-kernel/config/waipioauto.conf
+@@ -14,7 +14,7 @@
+ export CONFIG_PINCTRL_LPI=m
+ export CONFIG_SOUNDWIRE=m
+ export CONFIG_SOUNDWIRE_MSTR_CTRL=m
+-export CONFIG_SND_SOC_WSA881X=m
++export CONFIG_SND_SOC_WSA881X=n
+ export CONFIG_WCD9XXX_CODEC_CORE_V2=m
+ export CONFIG_MSM_CDC_PINCTRL=m
+ export CONFIG_SND_SOC_WSA883X=m
+@@ -28,8 +28,8 @@
+ export CONFIG_SND_SOC_WCD9XXX_V2=m
+ export CONFIG_SND_SOC_WCD938X=m
+ export CONFIG_SND_SOC_WCD938X_SLAVE=m
+-export CONFIG_SND_SOC_WCD937X=m
+-export CONFIG_SND_SOC_WCD937X_SLAVE=m
++export CONFIG_SND_SOC_WCD937X=n
++export CONFIG_SND_SOC_WCD937X_SLAVE=n
+ export CONFIG_SND_SOC_WCD_MBHC=m
+ export CONFIG_SND_SOC_WCD_MBHC_ADC=m
+ export CONFIG_SND_SOC_SWR_DMIC=m
+@@ -38,4 +38,4 @@
+ export CONFIG_SND_SOC_MSM_HDMI_CODEC_RX=m
+ export CONFIG_SND_SOC_AW882XX=m
+ export CONFIG_SND_SOC_CS35L41=m
+-export CONFIG_SND_SOC_CS35L43=m
++export CONFIG_SND_SOC_CS35L43=n
+--- a/qcom/opensource/audio-kernel/config/waipioautoconf.h
++++ b/qcom/opensource/audio-kernel/config/waipioautoconf.h
+@@ -20,7 +20,7 @@
+ #define CONFIG_SOUNDWIRE_MSTR_CTRL 1
+ #define CONFIG_SWRM_VER_1P7 1
+ #define CONFIG_WCD9XXX_CODEC_CORE_V2 1
+-#define CONFIG_SND_SOC_WSA881X 1
++/* CONFIG_SND_SOC_WSA881X is not selected by fixed build/waipio.bzl. */
+ #define CONFIG_MSM_CDC_PINCTRL 1
+ #define CONFIG_SND_SOC_WSA883X 1
+ #define CONFIG_SND_SOC_LPASS_CDC 1
+@@ -33,8 +33,8 @@
+ #define CONFIG_SND_SOC_WCD9XXX_V2 1
+ #define CONFIG_SND_SOC_WCD938X 1
+ #define CONFIG_SND_SOC_WCD938X_SLAVE 1
+-#define CONFIG_SND_SOC_WCD937X 1
+-#define CONFIG_SND_SOC_WCD937X_SLAVE 1
++/* CONFIG_SND_SOC_WCD937X is not selected by fixed build/waipio.bzl. */
++/* CONFIG_SND_SOC_WCD937X_SLAVE is not selected by fixed build/waipio.bzl. */
+ #define CONFIG_SND_SOC_WCD_MBHC 1
+ #define CONFIG_SND_SOC_WCD_MBHC_ADC 1
+ #define CONFIG_SND_SOC_SWR_DMIC 1
+@@ -43,4 +43,4 @@
+ #define CONFIG_SND_SOC_MSM_HDMI_CODEC_RX 1
+ #define CONFIG_SND_SOC_AW882XX 1
+ #define CONFIG_SND_SOC_CS35L41 1
+-#define CONFIG_SND_SOC_CS35L43 1
++/* CONFIG_SND_SOC_CS35L43 is not selected by fixed build/waipio.bzl. */

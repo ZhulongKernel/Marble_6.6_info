@@ -1,0 +1,50 @@
+e4c54978987a180f504fba97bd7e4de105fb2de5048b09e5378f9f9d3ae86fcf  /dev/block/mapper/vendor_dlkm_a
+  Name: vendor_dlkm_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 56495 linear super 14342144
+    56496 .. 58239 linear super 104752
+    58240 .. 58615 linear super 151176
+    58616 .. 59271 linear super 7464304
+    59272 .. 60127 linear super 9364648
+    60128 .. 61759 linear super 11176352
+    61760 .. 63751 linear super 14340152
+--
+  Name: vendor_dlkm_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly
+  Extents:
+------------------------
+Super partition layout:
+------------------------
+super: 2048 .. 104752: mi_ext_a (102704 sectors)
+super: 104752 .. 106496: vendor_dlkm_a (1744 sectors)
+super: 106496 .. 151176: odm_a (44680 sectors)
+super: 151176 .. 151552: vendor_dlkm_a (376 sectors)
+  Name: vendor_dlkm_a
+  Group: qti_dynamic_partitions_a
+  Attributes: readonly
+  Extents:
+    0 .. 56495 linear super 14342144
+    56496 .. 58239 linear super 104752
+    58240 .. 58615 linear super 151176
+    58616 .. 59271 linear super 7464304
+    59272 .. 60127 linear super 9364648
+    60128 .. 61759 linear super 11176352
+    61760 .. 63751 linear super 14340152
+--
+  Name: vendor_dlkm_b
+  Group: qti_dynamic_partitions_b
+  Attributes: readonly
+  Extents:
+------------------------
+Super partition layout:
+------------------------
+super: 2048 .. 104752: mi_ext_a (102704 sectors)
+super: 104752 .. 106496: vendor_dlkm_a (1744 sectors)
+super: 106496 .. 151176: odm_a (44680 sectors)
+super: 151176 .. 151552: vendor_dlkm_a (376 sectors)
+smcinvoke_dlkm 163840 28 hdcp_qseecom_dlkm, Live 0x0000000000000000 (O)
+qseecom_dlkm 184320 43 smcinvoke_dlkm, Live 0x0000000000000000 (O)
+MarbleD_records=0

@@ -1,0 +1,17 @@
+WSL filesystem: ext4
+Build exit code: 0
+Configuration:  PID_NS n -> y
+CONFIG_IKCONFIG=y
+CONFIG_PID_NS=y
+CONFIG_ANDROID_BINDERFS=y
+<WSL_HOME>/marble-release-clean/skyward-pidns-full.fLdMSTrm/vmlinux:               ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), statically linked, BuildID[sha1]=393885cb81c53ffe6efb7d65c9a063ae20211fd1, with debug_info, not stripped
+<WSL_HOME>/marble-release-clean/skyward-pidns-full.fLdMSTrm/arch/arm64/boot/Image: Linux kernel ARM64 boot executable Image, little-endian, 4K pages
+ffffffc080ce4734 t binderfs_fill_super
+ffffffc0801c83f0 T copy_pid_ns
+ffffffc0810f4b60 D pidns_operations
+Kernel release matches baseline: 6.6.144-4k-marble-r1
+Module signing certificate: same as baseline
+Kernel/module exports: 4861 baseline; 4861 candidate
+removed: 0
+added: 0
+changed CRC/export or namespace: 0

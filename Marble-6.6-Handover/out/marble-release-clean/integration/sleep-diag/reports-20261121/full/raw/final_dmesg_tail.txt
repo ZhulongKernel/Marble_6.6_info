@@ -1,0 +1,60 @@
+[ 1307.114936] sd 0:0:0:0: [sda] tag#15 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[ 1307.114983] sd 0:0:0:0: [sda] tag#15 CDB: opcode=0x28 28 00 00 41 d1 0b 00 00 01 00
+[ 1307.115003] I/O error, dev sda, sector 34506840 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[ 1307.116358] I/O error, dev loop39, sector 63384 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[ 1307.154999] sd 0:0:0:0: [sda] tag#13 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[ 1307.155029] sd 0:0:0:0: [sda] tag#13 CDB: opcode=0x28 28 00 00 41 d1 0b 00 00 01 00
+[ 1307.155045] I/O error, dev sda, sector 34506840 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[ 1307.155176] I/O error, dev loop39, sector 63384 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[ 1307.194942] sd 0:0:0:0: [sda] tag#15 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[ 1307.194992] sd 0:0:0:0: [sda] tag#15 CDB: opcode=0x28 28 00 00 41 d1 0b 00 00 01 00
+[ 1307.195015] I/O error, dev sda, sector 34506840 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[ 1307.196290] I/O error, dev loop39, sector 63384 op 0x0:(READ) flags 0x0 phys_seg 1 prio class 2
+[ 1307.196393] Core dump to |/bin/false disabled
+[ 1307.200224] init: Untracked process (pid: 28107 name: (crash_dump64) ppid: 1 pgrp: 28106 state: Z) received SIGBUS from uid 10127 pid 28107
+[ 1307.200295] init: Untracked process (pid: 28107 name: (crash_dump64) ppid: 1 pgrp: 28106 state: Z) did not have an associated service entry and will not be reaped
+[ 1307.230438] init: Untracked process (pid: 28109 name: (.android.camera) ppid: 1 pgrp: 28109 state: Z) exited with status 0
+[ 1307.230476] init: Untracked process (pid: 28109 name: (.android.camera) ppid: 1 pgrp: 28109 state: Z) did not have an associated service entry and will not be reaped
+[ 1307.239610] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1307.240626] SELinux: avc:  denied  { find } for pid=2880 uid=1000 name=vendor.qti.qspmhal.IQspmhal/default scontext=u:r:system_server:s0 tcontext=u:object_r:default_android_service:s0 tclass=service_manager permissive=0
+[ 1307.303418] init: starting service 'millet_monitor'...
+[ 1307.312241] init: failed write pid 28111 to memcg
+[ 1307.312920] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_28111
+[ 1307.319540] KernelSU: hook_manager: unmark 28111 exec /system_ext/bin/millet_monitor
+[ 1307.320453] init: ... started service 'millet_monitor' has pid 28111
+[ 1307.321059] init: starting service 'minetd'...
+[ 1307.322051] init: Created socket '/dev/socket/minetd', mode 666, user 0, group 1000
+[ 1307.327866] init: failed write pid 28112 to memcg
+[ 1307.328337] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_0/pid_28112
+[ 1307.332644] init: ... started service 'minetd' has pid 28112
+[ 1307.333242] KernelSU: hook_manager: unmark 28112 exec /vendor/bin/minetd
+[ 1307.358754] millet_monitor: MILLET_USER: epoll monitor init
+[ 1307.360381] millet_monitor: MILLET_EPOLL: loopback failed for type 1
+[ 1307.360410] millet_monitor: MILLET_USER: shutting down, running=1
+[ 1307.360430] millet_monitor: MILLET_USER: millet exit
+[ 1307.362041] init: Service 'millet_monitor' (pid 28111) exited with status 0
+[ 1307.362080] init: Sending SIGKILL to service 'millet_monitor' (pid 28111) process group...
+[ 1307.362636] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_28111
+[ 1307.365873] init: Service 'minetd' (pid 28112) exited with status 255
+[ 1307.365898] init: Sending SIGKILL to service 'minetd' (pid 28112) process group...
+[ 1307.366374] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_0/pid_28112
+[ 1307.366456] init: process with updatable components 'minetd' exited 4 times in 4 minutes
+[ 1307.368016] init: processing action (sys.init.updatable_crashing=1) from (/system/etc/init/flags_health_check.rc:10)
+[ 1307.368339] init: starting service 'exec 265 (/system/bin/flags_health_check UPDATABLE_CRASHING)'...
+[ 1307.372068] init: failed write pid 28116 to memcg
+[ 1307.372316] libprocessgroup: Created cgroup /sys/fs/cgroup/system/uid_1000/pid_28116
+[ 1307.374319] init: ... started service 'exec 265 (/system/bin/flags_health_check UPDATABLE_CRASHING)' has pid 28116
+[ 1307.374374] init: SVC_EXEC service 'exec 265 (/system/bin/flags_health_check UPDATABLE_CRASHING)' pid 28116 (uid 1000 gid 1000+0 context default) started; waiting...
+[ 1307.374628] KernelSU: hook_manager: unmark 28116 exec /system/bin/flags_health_check
+[ 1307.401623] init: Service 'exec 265 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 28116) exited with status 0 waiting took 0.029000 seconds
+[ 1307.401664] init: Sending SIGKILL to service 'exec 265 (/system/bin/flags_health_check UPDATABLE_CRASHING)' (pid 28116) process group...
+[ 1307.402225] libprocessgroup: Removed cgroup /sys/fs/cgroup/system/uid_1000/pid_28116
+[ 1308.224222] sd 0:0:0:0: [sda] tag#7 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[ 1308.224250] sd 0:0:0:0: [sda] tag#7 CDB: opcode=0x28 28 00 00 66 a6 6d 00 00 01 00
+[ 1308.224257] I/O error, dev sda, sector 53818216 op 0x0:(READ) flags 0x80700 phys_seg 1 prio class 2
+[ 1308.254809] sd 0:0:0:0: [sda] tag#4 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[ 1308.254825] sd 0:0:0:0: [sda] tag#4 CDB: opcode=0x28 28 00 00 2f a3 46 00 00 01 00
+[ 1308.294745] sd 0:0:0:0: [sda] tag#6 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[ 1308.294751] sd 0:0:0:0: [sda] tag#6 CDB: opcode=0x28 28 00 00 2f a6 86 00 00 01 00
+[ 1308.296124] sd 0:0:0:0: [sda] tag#19 UNKNOWN(0x2003) Result: hostbyte=0x07 driverbyte=DRIVER_OK cmd_age=0s
+[ 1308.296158] sd 0:0:0:0: [sda] tag#19 CDB: opcode=0x28 28 00 00 32 98 9f 00 00 01 00

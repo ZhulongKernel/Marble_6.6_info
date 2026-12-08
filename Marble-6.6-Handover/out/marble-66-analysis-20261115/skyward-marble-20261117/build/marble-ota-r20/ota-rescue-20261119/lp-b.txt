@@ -1,0 +1,19 @@
+slot 1: version 10.2, flags 0x1
+geometry: 3 metadata slots of 65536 bytes, logical block 4096 bytes
+device super: first sector 2048, 9663676416 bytes, alignment 4096 offset 0
+group default: max 0 bytes
+group qti_dynamic_partitions_b: max 8589934592 bytes
+partition odm_b group qti_dynamic_partitions_b attributes 0x1, 40873984 bytes
+  0 .. 79831 linear super 2048
+partition product_b group qti_dynamic_partitions_b attributes 0x1, 4694753280 bytes
+  0 .. 9169439 linear super 81880
+partition system_b group qti_dynamic_partitions_b attributes 0x1, 760135680 bytes
+  0 .. 1484639 linear super 9251320
+partition system_ext_b group qti_dynamic_partitions_b attributes 0x1, 771301376 bytes
+  0 .. 1506447 linear super 10735960
+partition vendor_b group qti_dynamic_partitions_b attributes 0x1, 1645359104 bytes
+  0 .. 3213591 linear super 12242408
+partition vendor_dlkm_b group qti_dynamic_partitions_b attributes 0x1, 29564928 bytes
+  0 .. 57743 linear super 15456000
+partition mi_ext_b group qti_dynamic_partitions_b attributes 0x1, 196558848 bytes
+  0 .. 383903 linear super 15513744

@@ -1,0 +1,106 @@
+{
+  "status": "EXACT_STOCK_OPTIONAL_FEATURE_BYPASS_STATIC_PASS_DEVICE_TEST_PENDING",
+  "scope": "Offline review only; no phone or partition changes by reviewer",
+  "inputs": {
+    "logcat.txt": {
+      "bytes": 5898477,
+      "sha256": "bf7390368036c9ae053a87b301b87ee3df70345adb0196f4dc602fd3743582b0"
+    },
+    "stock-libXMFaceFocus.so": {
+      "bytes": 4868024,
+      "sha256": "e1e0396362c59c7761f6dfcdd9882b227cf51a1569a31df0cfd5686bc66cc1c3"
+    },
+    "stock-libcamera_scene.so": {
+      "bytes": 153728,
+      "sha256": "5b4e7360b21764f004dbbf68a26cd17c9366bf3b111bf9e8df03718db2f7b3fc"
+    },
+    "XMFace-bypass-detect.asm": {
+      "bytes": 9868,
+      "sha256": "88e2f144c93d6c95b0bfddf0c29b93dea18e0aa45a0a672018f5c1f1661fcca9"
+    },
+    "XMFace-properties.asm": {
+      "bytes": 24742,
+      "sha256": "4fda57ce6e20a9bedfc3bae5bbd4b7acef080ef440c4e06b796c038d431ba1bb"
+    },
+    "XMFace-runtime.asm": {
+      "bytes": 18843,
+      "sha256": "ca2b115c52122d862a73f070d2a181322c38810cb6d967f3de31ed9cc20a94c5"
+    },
+    "stock-camera-scene.asm": {
+      "bytes": 1157131,
+      "sha256": "25ed45b044db8f7d6406e481c10c9b60836dd574d174b3ee3b631c9dc8233c54"
+    }
+  },
+  "observed_failure": [
+    {
+      "line": 1331,
+      "text": "11-16 00:12:52.275 18363 20465 I vendor.qti.camera.provider@2.7-service_64: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:3984: Created user PD on domain 3, dbg_trace 0x0, enabled attr=> RPC timeout:0, Dbg Mode:N, CRC:N, Unsigned:N, Signed:Y, Adapt QOS:N, PD dump: (Config:N, Dbg:N), Perf: (Kernel:N, DSP:N), Iregion:N, QTF:N, UAF:N userPD initmem len:0x300000, Log pkt: N"
+    },
+    {
+      "line": 1346,
+      "text": "11-16 00:12:52.277 18363 20465 E vendor.qti.camera.provider@2.7-service_64: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:3939: Error 0xffffffff: fastrpc_enable_kernel_optimizations failed for domain 3 (Bad address)"
+    },
+    {
+      "line": 2307,
+      "text": "11-16 00:12:52.647 18363 20544 E vendor.qti.camera.provider@2.7-service_64: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2784: Error 0x5: set_unsigned_pd_attribute: Signed session already open on domain 3 , enable 1 "
+    },
+    {
+      "line": 2308,
+      "text": "11-16 00:12:52.647 18363 20544 E vendor.qti.camera.provider@2.7-service_64: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2791: Error 0x5: set_unsigned_pd_attribute failed for domain 3"
+    },
+    {
+      "line": 2309,
+      "text": "11-16 00:12:52.647 18363 20544 E vendor.qti.camera.provider@2.7-service_64: vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:3210: Error 0x5: remote_session_control failed for request ID 2 (errno Success) (user err 0x5)"
+    },
+    {
+      "line": 2312,
+      "text": "11-16 00:12:52.648 18363 20544 F libc    : Fatal signal 11 (SIGSEGV), code 2 (SEGV_ACCERR), fault addr 0x74226ceca0 in tid 20544 (vendor.qti.came), pid 18363 (vendor.qti.came)"
+    }
+  ],
+  "causality_boundary": "Created signed userPD on thread20465 precedes unsigned request error5 on thread20544 and same-thread SNPE unwind SIGSEGV by1ms. This supports session-mode conflict as trigger, not proof of the underlying RPC binding defect or full exception-ABI diagnosis. Kernel optimization EFAULT and remote 0x80000600 are prior distinct errors, not permission denials.",
+  "original_supported_controls": [
+    {
+      "property": "persist.vendor.camera.facesdk.fddisable",
+      "value": "1",
+      "reads": "XMFaceProp constructor0x68684..686c4 stores atoi !=0 in byte+2",
+      "gate": "XMFaceImp::detect0x61290→612e0 isByPass0x68914→tbz612e4;true logs and jumps61318→61578;6157c/61590 returns0 at615c4 before SNPE/model detection",
+      "cost": "FaceFocus optional detection disabled; no fabricated faces, fdfake remains unchanged",
+      "lifetime": "Property captured by per-instance constructor; camera provider service restart needed for a new instance, not phone reboot"
+    },
+    {
+      "property": "persist.vendor.camera.aiscene.disable.function",
+      "value": "1",
+      "reads": "getter0xa820 reads literalVA0x1b48d;5948 calls getter and5960 stores to global35144 via GOT34f18",
+      "gate": "InitCameraSceneModel overloads55e4/5684/57f8 compare global to1 and return before real model initialization;5688 !=1 enters real SNPE path56b4..570c",
+      "cost": "AI scene classification disabled; do not claim AI runtime repaired",
+      "not_this_property": "persist.vendor.camera.aiscene.disable.debug controls logging global35140 only; do not use it as functional bypass"
+    }
+  ],
+  "CPU_fallback": {
+    "original_function": "libXMFaceFocus0xa9d40 runtime string check cpu0/gpu1/dsp2; a9ed4 calls Snpe_Util_IsRuntimeAvailableCheckOption(runtime,2); false goesa9f1c GPU test thena9f48 CPU selection",
+    "why_not_reached": "Runtime availability check itself throws/crashes during unsigned-session rejection before returningfalse",
+    "supported_runtime_property_found": false,
+    "rejected_shortcuts": [
+      "returning success for unsigned request without creating correct session",
+      "global false/success SNPE availability patch",
+      "marking stack executable or disabling CFI/SELinux",
+      "blind signed/unsigned reuse or close of another thread live session"
+    ]
+  },
+  "offline_verification": {
+    "exact_ELF_opcodes_and_literal_assertions": "PASS",
+    "actual_property_read_or_HAL_runtime_in_offline_environment": "NOT_TESTED",
+    "no_camera_fixed_claim": true
+  },
+  "parent_only_minimal_test": {
+    "preconditions": "Preserve current sensor-beneficial RPC package and brightness; save old value/presence for both exact properties; complete log capture before service restart",
+    "actions": [
+      "Set facesdk.fddisable=1 and aiscene.disable.function=1 only",
+      "Restart existing vendor.camera-provider-2-7 service, not phone, with parent-exclusive device access",
+      "Capture new PID/logcat; verify FaceFocus bypass=1, scene disabled logs and absence of prior same-thread SNPE fatal",
+      "User verifies repeated basic photo/video/back+front and wake brightness; record lost optional face/scene features"
+    ],
+    "failure": "Restore both saved values/presence using supported property handling and restart service; retain full logs; do not revert new RPC blindly because sensors improved",
+    "success_limit": "Basic camera workaround only, optional algorithms disabled; actual complete DSP/SNPE compatibility still unresolved"
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "status": "OFFLINE_ANDROID_AT_SECURE_CFI_LIFETIME_PASS_DEVICE_DISPLAY_PENDING",
+  "scope": "Private userspace SDM paired brightness/max fallback; no phone access or image modification",
+  "root_cause": {
+    "original_core_sha256": "58850fb4ddfd874803b3f430981c36ebc252dd1130245b923b36ea3272244e0d",
+    "function": "sdm::HWPeripheralDRM::SetPanelBrightness(int)",
+    "function_va": "0xb8e0c",
+    "nonzero_branch": "0xb8f5c -> 0xb91c0 skips standard brightness write",
+    "clone_open": "0xb91c0..0xb9228 via Sys::open_, O_RDWR",
+    "missing_clone_failure": "0xb922c -> 0xb9410 -> return8 without nonzero standard write",
+    "max_function": "GetHWPanelMaxBrightness at0xbb888; missing max_brightness_clone retains default255",
+    "normalized_mapping": "-1 -> off0; f in[0,1] -> round(1+(max-1)*f); preserve original code, cached level and thermal clamp",
+    "physical_evidence": "attempt4 parent bounded write307/max4095 displayed normal image; slider and nonzero wake paths remained ineffective"
+  },
+  "design": {
+    "loading": "Private DT_NEEDED, not LD_PRELOAD (composer AT_SECURE=1)",
+    "core_patch": {
+      "source_sha256": "58850fb4ddfd874803b3f430981c36ebc252dd1130245b923b36ea3272244e0d",
+      "output_sha256": "4d22ad51207b668088821c1ce1aa012d775b9a1cf8d98de6e8130aac2ba56b4b",
+      "output": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/backlight-hal-audit/libsdmcore.nodelete.so",
+      "bytes": 862976,
+      "changed_byte_offsets": [
+        132820,
+        132821,
+        132822,
+        132823,
+        132824,
+        132825,
+        132826,
+        132827,
+        132828,
+        132829,
+        132831,
+        132832,
+        132833,
+        132834,
+        132835,
+        848056
+      ],
+      "old_needed": "libhidltransport.so",
+      "new_needed": "libmb_blfix.so",
+      "dependency_chain_preserved_by_adapter_needed": "libmb_blfix.so -> libhidltransport.so + libsdmutils.so",
+      "code_headers_relocations_dynamic_layout_unchanged": true,
+      "DT_FLAGS_1": {
+        "value_file_offset": 848056,
+        "original": 1,
+        "new": 9,
+        "DF_1_NODELETE": true,
+        "reason": "Pin root libsdmcore localgroup; Bionic ignores child-only NODELETE on root unload"
+      },
+      "string_file_offset": 132817,
+      "deployment_status": "OFFLINE_ONLY_UNTESTED_ON_ANDROID"
+    },
+    "adapter_needed": [
+      "libhidltransport.so",
+      "libsdmutils.so"
+    ],
+    "no_new_dynamic_slot": true,
+    "no_code_or_relocation_patch": true,
+    "pointer": "libsdmutils exported Sys::open_ _ZN3sdm3Sys5open_E at0xd480, 8byte writable.data outside RELRO0xc000..0xd000; original relocation open@LIBC",
+    "constructor_order": "new adapter depends libsdmutils, so its ctor runs after original dependencies; save original pointer then set exact-signature CFI wrapper",
+    "fallback_only_errno": 2,
+    "paths": {
+      "/sys/class/mi_display/disp-DSI-0/brightness_clone": "/sys/class/backlight/panel0-backlight/brightness",
+      "/sys/class/mi_display/disp-DSI-0/max_brightness_clone": "/sys/class/backlight/panel0-backlight/max_brightness"
+    },
+    "preserved": [
+      "original path attempted first",
+      "all other paths/panels untouched",
+      "flags and variadic mode",
+      "EACCES/EIO and fallback errno",
+      "original scaling/cache/thermal/pwrite code",
+      "AT_SECURE/SELinux/CFI/RELRO/W^X"
+    ],
+    "cfi_type_id": "0x240acecfb1b2bc95 (int(const char*,int,...))",
+    "lifetime": {
+      "DT_FLAGS_1_NODELETE": true,
+      "rationale": "Sys::open_ is a process-global pointer into this DSO; pin adapter until process exit to avoid dlclose dangling pointers",
+      "constructor_idempotent": true,
+      "actual_AArch64_repeated_ctor_dlclose_NOLOAD_call_reload": "PASS",
+      "Android_linker_NODELETE_acceptance_pending": false,
+      "Android_actual_result": "PASS after root core DF_1_NODELETE: exact Android linker maps/dladdr, NOLOAD, actual Sys::open_ two-path fixture reads after dlclose and reopen; see image-agent backlight-linker-review/android-production.log",
+      "next": "AT_SECURE/negative controls and actual composer entry verification by image agent; device runtime remains pending",
+      "child_only_failed_sha": "01031b2b1e0aacd18d52226ecf05b5f77b0db7b64ff2967bc01126eaae94c052",
+      "root_core_DT_FLAGS_1": 9
+    }
+  },
+  "tests": {
+    "status": "PASS",
+    "architecture": "aarch64",
+    "production_code_and_cfi_executed": true,
+    "original_HAL_model_not_original_binary_execution": true,
+    "paired_fallback": true,
+    "original_node_preserved": true,
+    "errno_only_ENOENT": true,
+    "repeat_and_zero_resume": true,
+    "cfi_wrong_type_rejected": true,
+    "nodelete_unload_reload": true,
+    "repeated_constructor_idempotent": true,
+    "backend_calls": 39,
+    "production_adapter_sha256": "418b94e82414929f5529059df278f018244b965ab8ee17655b8c01ae7ca3fd4f",
+    "private_core_sha256": "4d22ad51207b668088821c1ce1aa012d775b9a1cf8d98de6e8130aac2ba56b4b",
+    "test_derivative_only_needed_tags_changed": true,
+    "elf_wx_noexecstack_relro_bindnow_pass": true,
+    "Android_secure_linker_tested": false,
+    "Android_runtime_tested": false
+  },
+  "test_limits": [
+    "AArch64 production adapter code and __cfi_check executed under QEMU with only two dependency tags neutralized in test derivative",
+    "Host fake open backend and Sys::open_ object; GLIBC loader is not Android linker acceptance",
+    "Original HAL branch model executed, not proprietary original function; regular-file fixtures ftruncate to model sysfs numerical writes",
+    "Model does not emulate full HAL fd lifetime, asynchronous thermal processing or display state transitions",
+    "Wrong-type CFI subprocess intentionally traps; its stderr is expected",
+    "No claim of secure Android loader, SELinux/DAC access or physical display acceptance yet"
+  ],
+  "integration_gate": {
+    "package_only": [
+      "libsdmcore.nodelete.so as /vendor/lib64/libsdmcore.so",
+      "libmb_blfix.so as /vendor/lib64/libmb_blfix.so"
+    ],
+    "never_package": [
+      "libmb_blfix.test-deps.so",
+      "native_harness",
+      "libsdmcore.private.so (known child-only NODELETE lifecycle failure)"
+    ],
+    "preserve_original_file_metadata": true,
+    "new_adapter_owner_mode": "root:root 0644, context matching actual original libsdmcore.so; do not broaden policy",
+    "new_adapter_default_context_advice": "vendor_file if actual composer-only original uses vendor_file; verify final EROFS inode, namespace closure and any SPHAL callers before finalizing",
+    "requires_actual_android_linker_RTLD_NOW": "PASS independent actual Android loader AT_SECURE1",
+    "requires_standard_nodes_DAC_SELinux_check_under_composer": true,
+    "physical_acceptance": [
+      "nonzero slider repeats across low/mid/high values bounded by actual max",
+      "screen off -> wake -> correct restored brightness over repeated cycles",
+      "zero/off preserved",
+      "no added AVC/CFI/dlopen fatal"
+    ],
+    "frozen_v7_untouched": true,
+    "user_main_kernel_requirement": "SukiSU Ultra + SuSFS + KPM actual rebuilt kernel remains independent mandatory gate; these userspace artifacts do not satisfy it",
+    "requires_Android_NODELETE_semantics": true,
+    "package_blocked_until_real_Bionic_lifetime_pass": false
+  },
+  "files": {
+    "backlight_compat.c": {
+      "bytes": 2020,
+      "sha256": "63d7a6293f6dca2986597a024096559a5fb9f8082ac8f2fd33c5d568c10b2e9f"
+    },
+    "libmb_blfix.so": {
+      "bytes": 11456,
+      "sha256": "418b94e82414929f5529059df278f018244b965ab8ee17655b8c01ae7ca3fd4f"
+    },
+    "libsdmcore.so": {
+      "bytes": 862976,
+      "sha256": "58850fb4ddfd874803b3f430981c36ebc252dd1130245b923b36ea3272244e0d"
+    },
+    "libsdmcore.private.so": {
+      "bytes": 862976,
+      "sha256": "01031b2b1e0aacd18d52226ecf05b5f77b0db7b64ff2967bc01126eaae94c052"
+    },
+    "patch_private_dependency.py": {
+      "bytes": 2970,
+      "sha256": "beb29c9fea26abeb3c89b709ae8c79f38ba16c205aeba6e6dd08b9fd19210c6a"
+    },
+    "build-offline.sh": {
+      "bytes": 746,
+      "sha256": "e129071ade79dc207bc0f3776a3b955bc03d605e2315f6b1282316e966a6663e"
+    },
+    "verify_and_test.py": {
+      "bytes": 3055,
+      "sha256": "79b903bdaf2a3dfc55e7123fe6d44ccf1ddf4e595517bbc97c713a161a6aa0ef"
+    },
+    "native_harness.c": {
+      "bytes": 7123,
+      "sha256": "d9d49063320e72d6b31e2800bc1e6faa1aa0d7ff3c768645a065c2d082e03e8a"
+    },
+    "native_harness": {
+      "bytes": 17144,
+      "sha256": "82c3bde10240125c361b113ecb1c7c5dba85cb9143f99134bfd61bc1b5ab1b83"
+    },
+    "libmb_blfix.test-deps.so": {
+      "bytes": 11456,
+      "sha256": "225b6696257e981473a0de73cf4862e5f0009b7ff387ae97a361bfec6858c9d1"
+    },
+    "libsdmcore.nodelete.so": {
+      "bytes": 862976,
+      "sha256": "4d22ad51207b668088821c1ce1aa012d775b9a1cf8d98de6e8130aac2ba56b4b"
+    }
+  },
+  "Android_real_linker_gate": {
+    "AT_SECURE": 1,
+    "actual_original_dependencies_and_namespace": "PASS by image agent Android loader rootfs probe",
+    "real_Sys_open_and_CFI": "PASS",
+    "paired_fallback_old_nodes": "PASS",
+    "root_core_NODELETE_maps_NOLOAD_postclose_call_reopen": "PASS",
+    "missing_adapter_negative_control": "expected dlopen failure with AT_SECURE=1",
+    "production_log_sha256": "de3a02227108b91966c9487362203ff8e1e1bc20a96711794f592302e659737c",
+    "negative_log_sha256": "5ae6028c7f09177d042a4b04a1825b652e2f68161646dffe41d4f7e4160395ea",
+    "boundary": "Linux/QEMU Android userspace with temporary fixtures, not execution on phone SELinux or actual panel"
+  },
+  "permissions_review": {
+    "status": "EXISTING_DAC_AND_STATIC_SELINUX_RULES_ALLOW_NO_POLICY_CHANGE",
+    "live_evidence": "integration/backlight-linker-review/live-access-metadata.txt",
+    "brightness": {
+      "owner": "system",
+      "group": "system",
+      "mode": "0644",
+      "context": "u:object_r:vendor_sysfs_graphics:s0",
+      "opened_flags": "O_RDWR (2)",
+      "DAC": "composer user system has owner read/write"
+    },
+    "max_brightness": {
+      "owner": "system",
+      "group": "system",
+      "mode": "0444",
+      "context": "u:object_r:vendor_sysfs_graphics:s0",
+      "opened_flags": "O_RDONLY (0)",
+      "DAC": "read permitted"
+    },
+    "composer": {
+      "context": "u:r:hal_graphics_composer_default:s0",
+      "rc": "/vendor/etc/init/vendor.qti.hardware.display.composer-service.rc",
+      "user": "system",
+      "group": [
+        "graphics",
+        "drmrpc"
+      ],
+      "capability": "SYS_NICE retained"
+    },
+    "SELinux_existing_vendor_policy": {
+      "line535": "(typeattributeset hal_graphics_composer (hal_graphics_composer_default))",
+      "line4759": "(allow hal_graphics_composer vendor_sysfs_graphics (dir (ioctl read getattr lock open watch watch_reads search)))",
+      "line4760": "(allow hal_graphics_composer vendor_sysfs_graphics (file (ioctl read write getattr lock append map open watch watch_reads)))"
+    },
+    "new_shim_metadata": {
+      "owner": "root",
+      "group": "root",
+      "mode": "0644",
+      "context": "u:object_r:vendor_file:s0 matches actual original libsdmcore.so and libsdmutils.so"
+    },
+    "security_policy_changes_required": false,
+    "boundary": "Live metadata and matching original static vendor CIL; full live merged-policy effective access not independently executed under composer domain; final on-device AVC and node write acceptance remain pending"
+  }
+}

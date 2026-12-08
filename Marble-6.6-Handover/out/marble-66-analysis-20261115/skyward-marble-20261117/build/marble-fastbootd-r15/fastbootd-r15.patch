@@ -1,0 +1,163 @@
+--- a/crates/skyward-config/src/lib.rs
++++ b/crates/skyward-config/src/lib.rs
+@@ -6,6 +6,9 @@
+ /// Recovery ramdisk files Skyward reads, adds or changes, as archive paths
+ /// (they sit under `/` once the kernel unpacks the ramdisk).
+ pub mod ramdisk {
++    /// Ramdisk-only modules for the Marble Fastbootd boot path.
++    pub const MARBLE_FASTBOOT_MODULES: &str = "lib/skyward-fastboot/modules";
++
+     /// The device configuration, copied from `devices/<codename>.toml`.
+     pub const CONFIG: &str = "skyward/device.toml";
+     /// The UI typeface.
+--- a/crates/skyward/src/main.rs
++++ b/crates/skyward/src/main.rs
+@@ -502,13 +502,17 @@
+ 
+ /// Load `names` from the module sources the configuration lists.
+ fn load_modules(cfg: &DeviceConfig, names: &[String]) -> Result<Vec<PathBuf>> {
++    let dirs = cfg.modules.sources.iter().map(|s| skyward_modules::source_dir(s)).collect::<Result<Vec<_>>>()?;
++    load_configured_modules(cfg, &dirs, names)
++}
++
++fn load_configured_modules(cfg: &DeviceConfig, dirs: &[PathBuf], names: &[String]) -> Result<Vec<PathBuf>> {
+     if cfg.modules.kernel_release.is_some() {
+         let running = std::fs::read_to_string("/proc/sys/kernel/osrelease")
+             .context("read kernel release before loading modules")?;
+         anyhow::ensure!(cfg.modules.supports_kernel(&running), "kernel release does not match the configured module ABI");
+     }
+-    let dirs = cfg.modules.sources.iter().map(|s| skyward_modules::source_dir(s)).collect::<Result<Vec<_>>>()?;
+-    skyward_modules::load(&dirs, names)
++    skyward_modules::load(dirs, names)
+ }
+ 
+ /// Start the recovery's own logd where it needs libraries of the installed
+@@ -1071,7 +1075,9 @@
+             // erasing them, which may take super with them, and undoing
+             // shared blocks, which writes to the slot's own.
+             let mut programs = cfg.services.clone();
+-            if !matches!(request.work, bcb::Work::Fastboot | bcb::Work::WipeAb { .. } | bcb::Work::UnshareBlocks) {
++            if cfg.device.codename == "marble" && request.work == bcb::Work::Fastboot {
++                prepare_marble_fastboot(&cfg)?;
++            } else if !matches!(request.work, bcb::Work::Fastboot | bcb::Work::WipeAb { .. } | bcb::Work::UnshareBlocks) {
+                 programs.extend(prepare(&cfg, booted_slot()?)?);
+             }
+             if cfg.device.codename == "marble" {
+@@ -1128,8 +1134,34 @@
+ }
+ 
+ #[cfg(target_os = "android")]
+-fn start_marble_usb() -> Result<()> {
++fn prepare_marble_fastboot(cfg: &DeviceConfig) -> Result<()> {
++    let dir = Path::new("/").join(ramdisk::MARBLE_FASTBOOT_MODULES);
++    let load = std::fs::read_to_string(dir.join("modules.load")).context("read Marble Fastbootd module list")?;
++    let names: Vec<_> = load.lines().filter(|line| !line.is_empty()).map(str::to_owned).collect();
++    anyhow::ensure!(!names.is_empty(), "Marble Fastbootd module list is empty");
++
++    // Fastbootd needs the display and USB before the UI can hand it the
++    // gadget. Take the drivers from the ramdisk and leave super unmapped.
++    std::fs::write(FIRMWARE_FALLBACK, "1").with_context(|| format!("write 1 to {FIRMWARE_FALLBACK}"))?;
++    if let Some(firmware) = &cfg.firmware {
++        mount_firmware(&firmware.partition)?;
++    }
++    for path in load_configured_modules(cfg, &[dir], &names)? {
++        skyward_sys::kmsg(&format!("Marble Fastbootd loaded {}", path.display()))?;
++    }
++    skyward_sys::ueventd::apply()?;
+     let timeout = std::time::Duration::from_secs(5);
++    skyward_sys::wait_file(Path::new("/dev/dri/card0"), timeout).context("wait for the Marble Fastbootd display")?;
++    wait_marble_udc(timeout)?;
++    anyhow::ensure!(
++        Path::new("/config/usb_gadget/g1/functions/ffs.fastboot").is_dir(),
++        "init did not create the Fastboot function"
++    );
++    skyward_sys::kmsg("Marble Fastbootd display and USB controller are ready")
++}
++
++#[cfg(target_os = "android")]
++fn wait_marble_udc(timeout: std::time::Duration) -> Result<String> {
+     let controller = skyward_sys::prop("sys.usb.controller").context("init set no USB controller")?;
+     let udc = Path::new("/sys/class/udc").join(&controller);
+     if !udc.exists() {
+@@ -1144,6 +1176,13 @@
+         }
+     }
+     skyward_sys::wait_file(&udc, timeout)?;
++    Ok(controller)
++}
++
++#[cfg(target_os = "android")]
++fn start_marble_usb() -> Result<()> {
++    let timeout = std::time::Duration::from_secs(5);
++    let controller = wait_marble_udc(timeout)?;
+     let gadget = Path::new("/config/usb_gadget/g1");
+     anyhow::ensure!(gadget.join("functions/ffs.adb").is_dir(), "init did not create the ADB function");
+     skyward_sys::usb::switch("adb", timeout)?;
+--- a/crates/skyward-pack/src/main.rs
++++ b/crates/skyward-pack/src/main.rs
+@@ -73,6 +73,9 @@
+         /// from the booted system. Diagnostic builds only.
+         #[arg(long)]
+         diag: bool,
++        /// Marble's staged Fastbootd drivers, dependencies and load list.
++        #[arg(long)]
++        marble_fastboot_modules: Option<PathBuf>,
+         #[arg(long)]
+         out: PathBuf,
+     },
+@@ -130,7 +133,7 @@
+             img.kernel = BootImage::read(&kernel)?.kernel;
+             write(&out, &img, &img.to_bytes()?)
+         }
+-        Cmd::Recovery { stock, binary, system_init, config, font, mono, mono_license, diag, out } => {
++        Cmd::Recovery { stock, binary, system_init, config, font, mono, mono_license, diag, marble_fastboot_modules, out } => {
+             let size = partition_size(&stock)?;
+             let mut img = BootImage::read(&stock)?;
+             let mut rd = Ramdisk::decode(&img.ramdisk)?;
+@@ -141,6 +144,10 @@
+             }
+             let read = |p: &PathBuf| std::fs::read(p).with_context(|| format!("read {}", p.display()));
+             let device = skyward_config::DeviceConfig::load(&config)?;
++            if let Some(modules) = &marble_fastboot_modules {
++                ensure!(device.device.codename == "marble", "Marble Fastbootd modules are only for Marble");
++                add_marble_fastboot_modules(&mut rd, modules)?;
++            }
+             if device.device.codename == "marble" {
+                 add_marble_runtime(&mut rd)?;
+                 rd.add("skyward-data-readonly", 0o644, Vec::new())?;
+@@ -210,6 +217,23 @@
+ /// Take the recovery partition out of the stock build's full update package
+ /// on its server, reading only what that partition takes of it, and write it
+ /// to `out` once its SHA-256 is the one the configuration names.
++fn add_marble_fastboot_modules(rd: &mut Ramdisk, directory: &Path) -> Result<()> {
++    for name in ["modules.load", "modules.dep", "msm_drm.ko", "dwc3-msm.ko"] {
++        ensure!(directory.join(name).is_file(), "Marble Fastbootd modules lack {name}");
++    }
++    let mut files = std::fs::read_dir(directory)?.collect::<std::io::Result<Vec<_>>>()?;
++    files.sort_by_key(|entry| entry.file_name());
++    for entry in files {
++        ensure!(entry.file_type()?.is_file(), "not a regular file: {}", entry.path().display());
++        let name = entry.file_name();
++        let name = name.to_str().context("invalid Fastbootd module filename")?;
++        ensure!(name.ends_with(".ko") || matches!(name, "modules.load" | "modules.dep" | "modules.options"),
++                "unexpected Fastbootd module file {name}");
++        rd.add(&format!("{}/{name}", paths::MARBLE_FASTBOOT_MODULES), 0o644, std::fs::read(entry.path())?)?;
++    }
++    Ok(())
++}
++
+ fn add_marble_runtime(rd: &mut Ramdisk) -> Result<()> {
+     const INIT: &str = "system/etc/init/hw/init.rc";
+     rd.mkdir("apex/com.android.runtime")?;
+@@ -226,6 +250,11 @@
+     let usb_default = "    setprop sys.usb.configfs 0\n";
+     anyhow::ensure!(init.matches(usb_default).count() == 1, "unexpected stock USB setup");
+     let mut init = init.replacen(usb_default, "    setprop sys.usb.configfs 1\n    setprop sys.usb.controller a600000.dwc3\n", 1);
++    // The daemon's linker and FunctionFS errors should remain visible in
++    // the kernel ring even when the Android log service is unavailable.
++    let fastboot = "    seclabel u:r:fastbootd:s0\n";
++    ensure!(init.matches(fastboot).count() == 1, "unexpected stock Fastbootd service");
++    init = init.replacen(fastboot, &format!("{fastboot}    stdio_to_kmsg\n"), 1);
+     init.push_str(include_str!("marble-runtime.rc"));
+     rd.replace(INIT, init.into_bytes())?;
+ 

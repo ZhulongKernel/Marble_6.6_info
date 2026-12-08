@@ -1,0 +1,162 @@
+{
+  "status": "OFFLINE_ONLY_NOT_DEVICE_TESTED",
+  "images": {
+    "skyward_recovery": {
+      "path": "skyward-marble-20261117\\build\\recovery-skyward-marble-6.6.img",
+      "sha256": "08786976947d425a644198ed530c364ec3d90e37ae9d7f01901c5eb511dc76cb",
+      "size": 104857600,
+      "has_footer": true,
+      "original_image_size": 44453888,
+      "vbmeta_offset": 44453888,
+      "vbmeta_size": 512,
+      "algorithm": 0,
+      "authentication_block_bytes": 0,
+      "flags": 0,
+      "rollback_index": 0,
+      "release_string": "skyward-pack",
+      "descriptors": [
+        "AvbHashDescriptor:recovery"
+      ],
+      "chained_partitions": []
+    },
+    "stock_recovery": {
+      "path": "stock\\recovery.img",
+      "sha256": "707cc936e55169fcfc208b4faa92bea27310067b1cfebd6d8965ba2ffe400303",
+      "size": 104857600,
+      "has_footer": true,
+      "original_image_size": 23588864,
+      "vbmeta_offset": 23588864,
+      "vbmeta_size": 1856,
+      "algorithm": 1,
+      "authentication_block_bytes": 320,
+      "flags": 0,
+      "rollback_index": 1,
+      "release_string": "avbtool 1.3.0",
+      "descriptors": [
+        "AvbHashDescriptor:recovery",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:"
+      ],
+      "chained_partitions": []
+    },
+    "device_vbmeta_a": {
+      "path": "device-readonly\\boot-backups\\20261115T114714Z\\vbmeta_a.img",
+      "sha256": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6",
+      "size": 131072,
+      "has_footer": false,
+      "original_image_size": null,
+      "vbmeta_offset": null,
+      "vbmeta_size": null,
+      "algorithm": 1,
+      "authentication_block_bytes": 320,
+      "flags": 3,
+      "rollback_index": 0,
+      "release_string": "avbtool 1.3.0",
+      "descriptors": [
+        "AvbChainPartitionDescriptor:recovery",
+        "AvbChainPartitionDescriptor:vbmeta_system",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbHashDescriptor:boot",
+        "AvbHashDescriptor:dtbo",
+        "AvbHashDescriptor:vendor_boot",
+        "AvbHashtreeDescriptor:mi_ext",
+        "AvbHashtreeDescriptor:odm",
+        "AvbHashtreeDescriptor:vendor",
+        "AvbHashtreeDescriptor:vendor_dlkm"
+      ],
+      "chained_partitions": [
+        "recovery",
+        "vbmeta_system"
+      ]
+    },
+    "ota_vbmeta": {
+      "path": "stock\\vbmeta.img",
+      "sha256": "98a364b65306cee5d4cdbcb7494ddd6065c76e3268c1ca885fbf8f2b38e94719",
+      "size": 8192,
+      "has_footer": false,
+      "original_image_size": null,
+      "vbmeta_offset": null,
+      "vbmeta_size": null,
+      "algorithm": 1,
+      "authentication_block_bytes": 320,
+      "flags": 0,
+      "rollback_index": 0,
+      "release_string": "avbtool 1.3.0",
+      "descriptors": [
+        "AvbChainPartitionDescriptor:recovery",
+        "AvbChainPartitionDescriptor:vbmeta_system",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbPropertyDescriptor:",
+        "AvbHashDescriptor:boot",
+        "AvbHashDescriptor:dtbo",
+        "AvbHashDescriptor:vendor_boot",
+        "AvbHashtreeDescriptor:mi_ext",
+        "AvbHashtreeDescriptor:odm",
+        "AvbHashtreeDescriptor:vendor",
+        "AvbHashtreeDescriptor:vendor_dlkm"
+      ],
+      "chained_partitions": [
+        "recovery",
+        "vbmeta_system"
+      ]
+    }
+  },
+  "verdict": {
+    "skyward_footer_parses": true,
+    "skyward_vbmeta_algorithm_numeric": 0,
+    "skyward_vbmeta_algorithm_is_none": true,
+    "skyward_authentication_block_bytes": 0,
+    "skyward_unsigned_by_design": true,
+    "skyward_vbmeta_flags": 0,
+    "device_vbmeta_flags": 3,
+    "device_avb_verification_disabled": true,
+    "device_chained_partitions": [
+      "recovery",
+      "vbmeta_system"
+    ],
+    "recovery_is_chained_partition": true,
+    "vbmeta_regen_required": false
+  },
+  "notes": [
+    "Skyward 在 recovery 分区末尾写入自己的 vbmeta（algorithm=NONE、认证块 0 字节）和 AVB footer。",
+    "设备当前 vbmeta_a 的 flags=3，即 AVB 校验与 dm-verity 均已关闭。",
+    "recovery 在 vbmeta_a 中是链式分区（chain partition），其链公钥与顶层公钥相同。",
+    "只要 vbmeta_a 保持 flags=3，链式 recovery 描述符就不会被强制校验，因此未签名的 Skyward footer 可以启动。",
+    "只有在把 AVB 重新启用（flags=0）时才需要重新生成 vbmeta；当前配置下不需要。",
+    "本次结论为纯离线静态核对，未经设备或 bootloader 实测。"
+  ]
+}

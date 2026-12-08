@@ -1,0 +1,1277 @@
+2026-11-22T14:04:43.289+08:00 connect
+11-22 14:04:43.786  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:43.786  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:43.787  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:43.878  2205  2205 I PackageWatchdog: Updated health check state for package com.android.networkstack: INACTIVE -> PASSED
+11-22 14:04:43.938  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:44.019  2205  2205 I Watchdog: Pausing HandlerChecker: main thread for reason: packagemanagermain. Pause count: 1
+11-22 14:04:44.023  2205  2205 I boot_progress_pms_start: 10680
+11-22 14:04:44.113  1531  1820 I QC2CompStore: Created component(c2.qti.hevc.decoder) id(0)
+11-22 14:04:44.127  1531  1820 I QC2CompStore: Deleting component(c2.qti.hevc.decoder) id(0)
+11-22 14:04:44.132  1531  1753 I QC2CompStore: Created component(c2.qti.hevc.encoder) id(1)
+11-22 14:04:44.147  1531  1753 I QC2CompStore: Deleting component(c2.qti.hevc.encoder) id(1)
+11-22 14:04:44.171  1531  1531 I QC2CompStore: Created component(c2.qti.hevc.decoder.secure) id(2)
+11-22 14:04:44.189  1531  1753 I QC2CompStore: Deleting component(c2.qti.hevc.decoder.secure) id(2)
+11-22 14:04:44.438  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:44.485  2205  2205 I boot_progress_pms_system_scan_start: 11142
+11-22 14:04:44.522   352   352 I hwservicemanager: getTransport: Cannot find entry android.system.suspend@1.0::ISystemSuspend/default in either framework or device VINTF manifest.
+11-22 14:04:44.523   352   352 I hwservicemanager: getTransport: Cannot find entry android.system.suspend@1.0::ISystemSuspend/default in either framework or device VINTF manifest.
+11-22 14:04:44.554   933   943 I vold    : handleDiskChanged Disk:254:53 changed
+11-22 14:04:44.571  1531  1753 I QC2CompStore: Created interface(c2.qti.avc.decoder) id(3)
+11-22 14:04:44.577  1531  1765 I QC2CompStore: Created interface(c2.qti.avc.decoder.low_latency) id(4)
+11-22 14:04:44.583  1531  1765 I QC2CompStore: Created interface(c2.qti.avc.decoder.secure) id(5)
+11-22 14:04:44.588  1531  1755 I QC2CompStore: Created interface(c2.qti.hevc.decoder) id(6)
+11-22 14:04:44.594  1531  1753 I QC2CompStore: Created interface(c2.qti.hevc.decoder.low_latency) id(7)
+11-22 14:04:44.600  1531  1765 I QC2CompStore: Created interface(c2.qti.hevc.decoder.secure) id(8)
+11-22 14:04:44.605  1531  3152 I QC2CompStore: Created interface(c2.qti.vp9.decoder) id(9)
+11-22 14:04:44.609  1531  1765 I QC2CompStore: Created interface(c2.qti.vp9.decoder.low_latency) id(10)
+11-22 14:04:44.615  1531  1753 I QC2CompStore: Created interface(c2.qti.vp9.decoder.secure) id(11)
+11-22 14:04:44.619  1531  1755 I QC2CompStore: Created interface(c2.qti.avc.encoder) id(12)
+11-22 14:04:44.623  1531  1820 I QC2CompStore: Created interface(c2.qti.avc.encoder.secure) id(13)
+11-22 14:04:44.625  1531  1755 I QC2CompStore: Created interface(c2.qti.hevc.encoder) id(14)
+11-22 14:04:44.629  1531  3153 I QC2CompStore: Created interface(c2.qti.hevc.encoder.secure) id(15)
+11-22 14:04:44.630  1531  1753 I QC2CompStore: Created interface(c2.qti.hevc.encoder.cq) id(16)
+11-22 14:04:44.633  1531  3156 I QC2CompStore: Created interface(c2.qti.heic.encoder) id(17)
+11-22 14:04:44.640  1531  1820 E QC2CompStore: Failed to locate interface with name c2.qti.alac.sw.decoder
+11-22 14:04:44.640  1533  1533 I QC2AudioCompStore: Created interface(c2.qti.alac.sw.decoder) id(0)
+11-22 14:04:44.642  1531  3153 E QC2CompStore: Failed to locate interface with name c2.qti.ape.sw.decoder
+11-22 14:04:44.642  1533  1575 I QC2AudioCompStore: Created interface(c2.qti.ape.sw.decoder) id(1)
+11-22 14:04:44.644  1531  1753 E QC2CompStore: Failed to locate interface with name c2.qti.evrc.sw.decoder
+11-22 14:04:44.644  1533  3160 I QC2AudioCompStore: Created interface(c2.qti.evrc.sw.decoder) id(2)
+11-22 14:04:44.645  1531  1753 E QC2CompStore: Failed to locate interface with name c2.qti.qcelp.sw.decoder
+11-22 14:04:44.646  1533  1533 I QC2AudioCompStore: Created interface(c2.qti.qcelp.sw.decoder) id(3)
+11-22 14:04:44.647  1531  1753 E QC2CompStore: Failed to locate interface with name c2.qti.flac.sw.decoder
+11-22 14:04:44.647  1533  1533 I QC2AudioCompStore: Created interface(c2.qti.flac.sw.decoder) id(4)
+11-22 14:04:44.648  1531  1753 E QC2CompStore: Failed to locate interface with name c2.qti.dsd.sw.decoder
+11-22 14:04:44.649  1533  1533 I QC2AudioCompStore: Created interface(c2.qti.dsd.sw.decoder) id(5)
+11-22 14:04:44.649  1531  1753 E QC2CompStore: Failed to locate interface with name c2.qti.aac.hw.decoder
+11-22 14:04:44.650  1533  1575 I QC2AudioCompStore: Created interface(c2.qti.aac.hw.decoder) id(6)
+11-22 14:04:44.650  1533  1574 I QC2AudioCompStore: Created interface(c2.qti.aac.hw.decoder) id(7)
+11-22 14:04:44.651  1531  1753 E QC2CompStore: Failed to locate interface with name c2.qti.alac.hw.decoder
+11-22 14:04:44.651  1533  3163 I QC2AudioCompStore: Created interface(c2.qti.alac.hw.decoder) id(8)
+11-22 14:04:44.652  1531  1753 E QC2CompStore: Failed to locate interface with name c2.qti.amrwbplus.hw.decoder
+11-22 14:04:44.653  1533  1574 I QC2AudioCompStore: Created interface(c2.qti.amrwbplus.hw.decoder) id(9)
+11-22 14:04:44.653  1531  1753 E QC2CompStore: Failed to locate interface with name c2.qti.ape.hw.decoder
+11-22 14:04:44.654  1533  3163 I QC2AudioCompStore: Created interface(c2.qti.ape.hw.decoder) id(10)
+11-22 14:04:44.655  1531  1753 E QC2CompStore: Failed to locate interface with name c2.qti.wma.hw.decoder
+11-22 14:04:44.656  1533  3163 I QC2AudioCompStore: Created interface(c2.qti.wma.hw.decoder) id(11)
+11-22 14:04:44.657  1531  1753 E QC2CompStore: Failed to locate interface with name c2.qti.aac.hw.encoder
+11-22 14:04:44.657  1533  1574 I QC2AudioCompStore: Created interface(c2.qti.aac.hw.encoder) id(12)
+11-22 14:04:44.658  1533  1574 I QC2AudioCompStore: Created interface(c2.qti.aac.hw.encoder) id(13)
+11-22 14:04:44.659  1531  1753 E QC2CompStore: Failed to locate interface with name c2.qti.amrnb.hw.encoder
+11-22 14:04:44.660  1533  3163 I QC2AudioCompStore: Created interface(c2.qti.amrnb.hw.encoder) id(14)
+11-22 14:04:44.660  1531  1753 E QC2CompStore: Failed to locate interface with name c2.qti.amrwb.hw.encoder
+11-22 14:04:44.660  1533  1574 I QC2AudioCompStore: Created interface(c2.qti.amrwb.hw.encoder) id(15)
+11-22 14:04:44.661  1531  1753 E QC2CompStore: Failed to locate interface with name c2.qti.evrc.hw.encoder
+11-22 14:04:44.661  1533  3163 I QC2AudioCompStore: Created interface(c2.qti.evrc.hw.encoder) id(16)
+11-22 14:04:44.662  1531  1753 E QC2CompStore: Failed to locate interface with name c2.qti.qcelp.hw.encoder
+11-22 14:04:44.662  1533  1533 I QC2AudioCompStore: Created interface(c2.qti.qcelp.hw.encoder) id(17)
+11-22 14:04:44.662  1531  1753 E QC2CompStore: Failed to locate interface with name c2.dolby.decoder.hevc
+11-22 14:04:44.662  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.dolby.decoder.hevc
+11-22 14:04:44.672  1531  1753 I QC2CompStore: Created component(c2.qti.hevc.decoder) id(18)
+11-22 14:04:44.697  1531  3156 E QC2CompStore: Failed to locate interface with name c2.dolby.encoder.hevc
+11-22 14:04:44.697  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.dolby.encoder.hevc
+11-22 14:04:44.697  1531  3156 I QC2CompStore: Deleting component(c2.qti.hevc.decoder) id(18)
+11-22 14:04:44.703  1531  1753 I QC2CompStore: Created component(c2.qti.hevc.encoder) id(19)
+11-22 14:04:44.727  1531  3156 E QC2CompStore: Failed to locate interface with name c2.dolby.decoder.hevc.secure
+11-22 14:04:44.727  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.dolby.decoder.hevc.secure
+11-22 14:04:44.727  1531  1753 I QC2CompStore: Deleting component(c2.qti.hevc.encoder) id(19)
+11-22 14:04:44.731  1531  3156 I QC2CompStore: Created component(c2.qti.hevc.decoder.secure) id(20)
+11-22 14:04:44.756  1531  1753 E QC2CompStore: Failed to locate interface with name c2.android.aac.decoder
+11-22 14:04:44.757  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.aac.decoder
+11-22 14:04:44.757  1531  3153 I QC2CompStore: Deleting component(c2.qti.hevc.decoder.secure) id(20)
+11-22 14:04:44.762  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.aac.encoder
+11-22 14:04:44.762  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.aac.encoder
+11-22 14:04:44.766  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.amrnb.decoder
+11-22 14:04:44.766  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.amrnb.decoder
+11-22 14:04:44.767  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.amrnb.encoder
+11-22 14:04:44.767  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.amrnb.encoder
+11-22 14:04:44.769  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.amrwb.decoder
+11-22 14:04:44.769  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.amrwb.decoder
+11-22 14:04:44.772  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.amrwb.encoder
+11-22 14:04:44.772  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.amrwb.encoder
+11-22 14:04:44.774  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.apv.decoder
+11-22 14:04:44.774  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.apv.decoder
+11-22 14:04:44.777  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.apv.encoder
+11-22 14:04:44.778  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.apv.encoder
+11-22 14:04:44.783  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.av1-dav1d.decoder
+11-22 14:04:44.784  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.av1-dav1d.decoder
+11-22 14:04:44.787  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:44.787  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:44.787  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:44.787  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.av1.decoder
+11-22 14:04:44.788  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.av1.decoder
+11-22 14:04:44.791  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.av1.encoder
+11-22 14:04:44.791  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.av1.encoder
+11-22 14:04:44.801  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.avc.decoder
+11-22 14:04:44.801  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.avc.decoder
+11-22 14:04:44.804  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.avc.encoder
+11-22 14:04:44.805  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.avc.encoder
+11-22 14:04:44.816  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.flac.decoder
+11-22 14:04:44.816  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.flac.decoder
+11-22 14:04:44.819  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.flac.encoder
+11-22 14:04:44.819  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.flac.encoder
+11-22 14:04:44.822  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.g711.alaw.decoder
+11-22 14:04:44.822  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.g711.alaw.decoder
+11-22 14:04:44.825  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.g711.mlaw.decoder
+11-22 14:04:44.825  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.g711.mlaw.decoder
+11-22 14:04:44.828  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.gsm.decoder
+11-22 14:04:44.829  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.gsm.decoder
+11-22 14:04:44.830  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.h263.decoder
+11-22 14:04:44.831  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.h263.decoder
+11-22 14:04:44.832  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.h263.encoder
+11-22 14:04:44.832  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.h263.encoder
+11-22 14:04:44.834  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.hevc.decoder
+11-22 14:04:44.835  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.hevc.decoder
+11-22 14:04:44.839  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.hevc.encoder
+11-22 14:04:44.839  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.hevc.encoder
+11-22 14:04:44.843  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.iamf.decoder
+11-22 14:04:44.843  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.iamf.decoder
+11-22 14:04:44.846  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.mp3.decoder
+11-22 14:04:44.846  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.mp3.decoder
+11-22 14:04:44.847  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.mpeg2.decoder
+11-22 14:04:44.848  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.mpeg2.decoder
+11-22 14:04:44.851  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.mpeg4.decoder
+11-22 14:04:44.851  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.mpeg4.decoder
+11-22 14:04:44.855  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.mpeg4.encoder
+11-22 14:04:44.855  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.mpeg4.encoder
+11-22 14:04:44.859  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.opus.decoder
+11-22 14:04:44.859  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.opus.decoder
+11-22 14:04:44.862  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.opus.encoder
+11-22 14:04:44.862  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.opus.encoder
+11-22 14:04:44.865  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.raw.decoder
+11-22 14:04:44.865  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.raw.decoder
+11-22 14:04:44.869  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.vorbis.decoder
+11-22 14:04:44.869  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.vorbis.decoder
+11-22 14:04:44.871  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.vp8.decoder
+11-22 14:04:44.871  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.vp8.decoder
+11-22 14:04:44.873  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.vp8.encoder
+11-22 14:04:44.874  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.vp8.encoder
+11-22 14:04:44.877  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.vp9.decoder
+11-22 14:04:44.877  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.vp9.decoder
+11-22 14:04:44.880  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.vp9.encoder
+11-22 14:04:44.880  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.vp9.encoder
+11-22 14:04:44.884  1531  3153 E QC2CompStore: Failed to locate interface with name c2.android.xheaac.encoder
+11-22 14:04:44.884  1533  1574 E QC2AudioCompStore: Failed to locate interface with name c2.android.xheaac.encoder
+11-22 14:04:44.938  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:45.038  2205  2205 I boot_progress_pms_data_scan_start: 11696
+11-22 14:04:45.439  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:45.492   352   352 I hwservicemanager: getTransport: Cannot find entry android.system.suspend@1.0::ISystemSuspend/default in either framework or device VINTF manifest.
+11-22 14:04:45.698  2205  2205 I boot_progress_pms_scan_end: 12355
+11-22 14:04:45.790  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:45.790  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:45.790  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:45.939  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:45.976  2205  2205 I boot_progress_pms_ready: 12634
+11-22 14:04:45.992  2205  2205 I Watchdog: Resuming HandlerChecker: main thread for reason: packagemanagermain. Pause count: 0
+11-22 14:04:46.051  2205  2205 D SystemServerTiming: InitWatchdog
+11-22 14:04:46.072  2205  2205 I Watchdog: Pausing HandlerChecker: main thread for reason: idmap creation may be slow. Pause count: 1
+11-22 14:04:46.187  2205  2205 I Watchdog: Resuming HandlerChecker: main thread for reason: idmap creation may be slow. Pause count: 0
+11-22 14:04:46.319  2205  2205 I PackageWatchdog: Syncing state, reason: added new observer
+11-22 14:04:46.319  2205  2205 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+11-22 14:04:46.319  2205  2957 I PackageWatchdog: Saving observer state to file
+11-22 14:04:46.439  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:46.532  2205  2205 V VintfHalVibratorManager: Loading default IVibrator service.
+11-22 14:04:46.544  3497  3497 E idmap2  : Failed to open APK '/product/overlay/CcmMiuiFrameworkResOverlay.apk': I/O error
+11-22 14:04:46.544  3497  3497 E idmap2  : Failed to open APK '/product/overlay/FrameworkExtResCustomizedRegionOverlay.apk': I/O error
+11-22 14:04:46.544  3497  3497 E idmap2  : Failed to open APK '/product/overlay/MiuiProcessResOverlay.apk': I/O error
+11-22 14:04:46.544  3497  3497 E idmap2  : Failed to open APK '/product/overlay/MiuiDefaultConfigOverlay.apk': I/O error
+11-22 14:04:46.733  2205  2905 D ShortcutFunctionManager: init config,function=power_off_or_reboot, supportActions=[long_press_power_key, key_combination_power_volume_up]
+11-22 14:04:46.779  1306  1306 D nativeloader: Load libvintf_jni.so using system ns (caller=/system/framework/framework.jar!classes3.dex): ok
+11-22 14:04:46.790  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:46.790  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:46.790  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:46.820  2205  2205 E SystemServerI: reboot init app level
+11-22 14:04:46.820  2205  2928 I am_wtf  : [0,2205,system_server,-1,SystemServerI,reboot init app level]
+11-22 14:04:46.821  2205  2205 E SystemServerI: reboot init app anr level
+11-22 14:04:46.824  2205  2928 I am_wtf  : [0,2205,system_server,-1,SystemServerI,reboot init app anr level]
+11-22 14:04:46.931  2205  2205 I Watchdog: Pausing HandlerChecker: main thread for reason: dexopt. Pause count: 1
+11-22 14:04:46.933  2205  2205 I Watchdog: Resuming HandlerChecker: main thread for reason: dexopt. Pause count: 0
+11-22 14:04:46.933  2205  2205 D SystemServerTiming: StartLockSettingsService
+11-22 14:04:46.933  2205  2205 I SystemServiceManager: Starting com.android.server.locksettings.LockSettingsService$Lifecycle
+11-22 14:04:46.942  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:46.951   352   352 I hwservicemanager: getTransport: Cannot find entry android.hardware.oemlock@1.0::IOemLock/default in either framework or device VINTF manifest.
+11-22 14:04:47.442  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:47.445   352   352 I hwservicemanager: getTransport: Cannot find entry android.hardware.usb.gadget@1.0::IUsbGadget/default in either framework or device VINTF manifest.
+11-22 14:04:47.619  2205  2205 D NightRebootController: Night reboot alarm scheduled at Mon Nov 23 03:00:00 GMT+08:00 2026
+11-22 14:04:47.619  2205  2205 I NightRebootController: NightRebootController initialized
+11-22 14:04:47.621  2205  2758 D SceneContextCollector: warmUpCaches: windowMode=FullScreen backShellTemp=29 ambientTemp=-1 socTemp=59 cpuLoad=0.1775 freeMem=13508321280 freeDisk=240271937536 freqLimitFlags=8 bootReason=reboot,
+11-22 14:04:47.742   933  1030 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/nr_kdamonds,uid=0,gid=1000, mode=0660
+11-22 14:04:47.742   933  3827 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:47.742   933  3827 D vold    : /system/bin/chown
+11-22 14:04:47.742   933  3827 D vold    :     0:1000
+11-22 14:04:47.742   933  3827 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/nr_kdamonds
+11-22 14:04:47.743  2205  2205 I SystemServiceManager: Starting com.miui.server.keymint.SEUpdateMgmtService
+11-22 14:04:47.756   933  3827 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:47.756   933  3827 D vold    : /system/bin/chmod
+11-22 14:04:47.756   933  3827 D vold    :     0660
+11-22 14:04:47.756   933  3827 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/nr_kdamonds
+11-22 14:04:47.781   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/pid,uid=0,gid=1000, mode=0660
+11-22 14:04:47.781   933  3842 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:47.781   933  3842 D vold    : /system/bin/chown
+11-22 14:04:47.781   933  3842 D vold    :     0:1000
+11-22 14:04:47.781   933  3842 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/pid
+11-22 14:04:47.790   933  3842 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:47.790   933  3842 D vold    : /system/bin/chmod
+11-22 14:04:47.790   933  3842 D vold    :     0660
+11-22 14:04:47.790   933  3842 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/pid
+11-22 14:04:47.791  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:47.791  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:47.791  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:47.799   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/state,uid=0,gid=1000, mode=0660
+11-22 14:04:47.799   933  3848 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:47.799   933  3848 D vold    : /system/bin/chown
+11-22 14:04:47.799   933  3848 D vold    :     0:1000
+11-22 14:04:47.799   933  3848 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/state
+11-22 14:04:47.807   933  3848 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:47.808   933  3848 D vold    : /system/bin/chmod
+11-22 14:04:47.808   933  3848 D vold    :     0660
+11-22 14:04:47.808   933  3848 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/state
+11-22 14:04:47.823   933   933 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/nr_contexts,uid=0,gid=1000, mode=0660
+11-22 14:04:47.823   933  3864 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:47.823   933  3864 D vold    : /system/bin/chown
+11-22 14:04:47.824   933  3864 D vold    :     0:1000
+11-22 14:04:47.824   933  3864 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/nr_contexts
+11-22 14:04:47.832  2205  2205 D SystemServerTiming: StartRebootReadinessManagerService
+11-22 14:04:47.833  2205  2205 I SystemServiceManager: Starting com.android.server.scheduling.RebootReadinessManagerService$Lifecycle
+11-22 14:04:47.836   933  3864 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:47.836   933  3864 D vold    : /system/bin/chmod
+11-22 14:04:47.836   933  3864 D vold    :     0660
+11-22 14:04:47.836   933  3864 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/nr_contexts
+11-22 14:04:47.848   933   933 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/sample_us,uid=0,gid=1000, mode=0660
+11-22 14:04:47.848   933  3893 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:47.848   933  3893 D vold    : /system/bin/chown
+11-22 14:04:47.848   933  3893 D vold    :     0:1000
+11-22 14:04:47.848   933  3893 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/sample_us
+11-22 14:04:47.860   933  3893 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:47.860   933  3893 D vold    : /system/bin/chmod
+11-22 14:04:47.860   933  3893 D vold    :     0660
+11-22 14:04:47.860   933  3893 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/sample_us
+11-22 14:04:47.871   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/aggr_us,uid=0,gid=1000, mode=0660
+11-22 14:04:47.872   933  3921 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:47.872   933  3921 D vold    : /system/bin/chown
+11-22 14:04:47.872   933  3921 D vold    :     0:1000
+11-22 14:04:47.872   933  3921 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/aggr_us
+11-22 14:04:47.877  2205  2205 D SystemServerTiming: MakeLockSettingsServiceReady
+11-22 14:04:47.882   352   352 I hwservicemanager: getTransport: Cannot find entry android.hardware.authsecret@1.0::IAuthSecret/default in either framework or device VINTF manifest.
+11-22 14:04:47.882  2205  2205 I LockSettingsService: Device doesn't implement AuthSecret HAL
+11-22 14:04:47.884  2205  2205 D SystemServerTiming: OnBootPhase_480_com.android.server.locksettings.LockSettingsService$Lifecycle
+11-22 14:04:47.885   933  3921 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:47.885   933  3921 D vold    : /system/bin/chmod
+11-22 14:04:47.885   933  3921 D vold    :     0660
+11-22 14:04:47.885   933  3921 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/aggr_us
+11-22 14:04:47.888  2205  2205 D SystemServerTiming: OnBootPhase_480_com.miui.server.keymint.SEUpdateMgmtService
+11-22 14:04:47.892  2205  2205 D SystemServerTiming: OnBootPhase_480_com.android.server.scheduling.RebootReadinessManagerService$Lifecycle
+11-22 14:04:47.896   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/update_us,uid=0,gid=1000, mode=0660
+11-22 14:04:47.896   933  3943 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:47.896   933  3943 D vold    : /system/bin/chown
+11-22 14:04:47.896   933  3943 D vold    :     0:1000
+11-22 14:04:47.896   933  3943 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/update_us
+11-22 14:04:47.899   352   352 I hwservicemanager: getTransport: Cannot find entry android.hardware.power.stats@1.0::IPowerStats/default in either framework or device VINTF manifest.
+11-22 14:04:47.912   933  3943 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:47.912   933  3943 D vold    : /system/bin/chmod
+11-22 14:04:47.912   933  3943 D vold    :     0660
+11-22 14:04:47.912   933  3943 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/intervals/update_us
+11-22 14:04:47.926   933   933 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/nr_regions/min,uid=0,gid=1000, mode=0660
+11-22 14:04:47.927   933  3972 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:47.927   933  3972 D vold    : /system/bin/chown
+11-22 14:04:47.927   933  3972 D vold    :     0:1000
+11-22 14:04:47.927   933  3972 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/nr_regions/min
+11-22 14:04:47.942   933  3972 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:47.942   933  3972 D vold    : /system/bin/chmod
+11-22 14:04:47.942   933  3972 D vold    :     0660
+11-22 14:04:47.942   933  3972 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/nr_regions/min
+11-22 14:04:47.942  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:47.968   933   933 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/nr_regions/max,uid=0,gid=1000, mode=0660
+11-22 14:04:47.968   933  4011 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:47.968   933  4011 D vold    : /system/bin/chown
+11-22 14:04:47.968   933  4011 D vold    :     0:1000
+11-22 14:04:47.968   933  4011 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/nr_regions/max
+11-22 14:04:47.985   933  4011 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:47.985   933  4011 D vold    : /system/bin/chmod
+11-22 14:04:47.985   933  4011 D vold    :     0660
+11-22 14:04:47.985   933  4011 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/monitoring_attrs/nr_regions/max
+11-22 14:04:47.994  2205  2205 D SystemServerTiming: OnBootPhase_500_com.android.server.locksettings.LockSettingsService$Lifecycle
+11-22 14:04:48.001   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/nr_schemes,uid=0,gid=1000, mode=0660
+11-22 14:04:48.002   933  4035 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.002   933  4035 D vold    : /system/bin/chown
+11-22 14:04:48.002   933  4035 D vold    :     0:1000
+11-22 14:04:48.002   933  4035 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/nr_schemes
+11-22 14:04:48.024   933  4035 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.024   933  4035 D vold    : /system/bin/chmod
+11-22 14:04:48.024   933  4035 D vold    :     0660
+11-22 14:04:48.024   933  4035 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/nr_schemes
+11-22 14:04:48.034   352   352 I hwservicemanager: getTransport: Cannot find entry android.hardware.wifi@1.6::IWifi/default in either framework or device VINTF manifest.
+11-22 14:04:48.046   933  3851 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/sz/min,uid=0,gid=1000, mode=0660
+11-22 14:04:48.047   933  4074 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.047   933  4074 D vold    : /system/bin/chown
+11-22 14:04:48.047   933  4074 D vold    :     0:1000
+11-22 14:04:48.047   933  4074 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/sz/min
+11-22 14:04:48.069   933  4074 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.069   933  4074 D vold    : /system/bin/chmod
+11-22 14:04:48.069   933  4074 D vold    :     0660
+11-22 14:04:48.069   933  4074 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/sz/min
+11-22 14:04:48.088   933  1030 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/sz/max,uid=0,gid=1000, mode=0660
+11-22 14:04:48.089   933  4112 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.089   933  4112 D vold    : /system/bin/chown
+11-22 14:04:48.089   933  4112 D vold    :     0:1000
+11-22 14:04:48.089   933  4112 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/sz/max
+11-22 14:04:48.102   933  4112 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.102   933  4112 D vold    : /system/bin/chmod
+11-22 14:04:48.102   933  4112 D vold    :     0660
+11-22 14:04:48.102   933  4112 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/sz/max
+11-22 14:04:48.111  2205  2205 D SystemServerTiming: OnBootPhase_500_com.miui.server.keymint.SEUpdateMgmtService
+11-22 14:04:48.112  2205  2205 D SystemServerTiming: OnBootPhase_500_com.android.server.scheduling.RebootReadinessManagerService$Lifecycle
+11-22 14:04:48.118   933   933 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/nr_accesses/min,uid=0,gid=1000, mode=0660
+11-22 14:04:48.119   933  4162 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.119   933  4162 D vold    : /system/bin/chown
+11-22 14:04:48.119   933  4162 D vold    :     0:1000
+11-22 14:04:48.119   933  4162 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/nr_accesses/min
+11-22 14:04:48.134   933  4162 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.134   933  4162 D vold    : /system/bin/chmod
+11-22 14:04:48.134   933  4162 D vold    :     0660
+11-22 14:04:48.134   933  4162 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/nr_accesses/min
+11-22 14:04:48.158   933   933 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/nr_accesses/max,uid=0,gid=1000, mode=0660
+11-22 14:04:48.159   933  4241 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.159   933  4241 D vold    : /system/bin/chown
+11-22 14:04:48.159   933  4241 D vold    :     0:1000
+11-22 14:04:48.159   933  4241 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/nr_accesses/max
+11-22 14:04:48.169   933  4241 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.170   933  4241 D vold    : /system/bin/chmod
+11-22 14:04:48.170   933  4241 D vold    :     0660
+11-22 14:04:48.170   933  4241 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/nr_accesses/max
+11-22 14:04:48.186   933   942 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/age/min,uid=0,gid=1000, mode=0660
+11-22 14:04:48.186   933  4279 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.186   933  4279 D vold    : /system/bin/chown
+11-22 14:04:48.186   933  4279 D vold    :     0:1000
+11-22 14:04:48.186   933  4279 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/age/min
+11-22 14:04:48.194  2205  2205 D ArtService: systemReady: mShouldCommitPreRebootStagedFiles=false, mShouldRunPostUnattendedRebootJob=false
+11-22 14:04:48.206   933  4279 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.206   933  4279 D vold    : /system/bin/chmod
+11-22 14:04:48.206   933  4279 D vold    :     0660
+11-22 14:04:48.206   933  4279 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/age/min
+11-22 14:04:48.221   933   933 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/age/max,uid=0,gid=1000, mode=0660
+11-22 14:04:48.223   933  4357 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.223   933  4357 D vold    : /system/bin/chown
+11-22 14:04:48.223   933  4357 D vold    :     0:1000
+11-22 14:04:48.223   933  4357 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/age/max
+11-22 14:04:48.248   933  4357 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.248   933  4357 D vold    : /system/bin/chmod
+11-22 14:04:48.248   933  4357 D vold    :     0660
+11-22 14:04:48.248   933  4357 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/access_pattern/age/max
+11-22 14:04:48.266   933  4434 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/action,uid=0,gid=1000, mode=0660
+11-22 14:04:48.267   933  4463 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.267   933  4463 D vold    : /system/bin/chown
+11-22 14:04:48.267   933  4463 D vold    :     0:1000
+11-22 14:04:48.267   933  4463 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/action
+11-22 14:04:48.277   933  4463 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.277   933  4463 D vold    : /system/bin/chmod
+11-22 14:04:48.277   933  4463 D vold    :     0660
+11-22 14:04:48.277   933  4463 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/0/contexts/0/schemes/0/action
+11-22 14:04:48.283  2205  2205 D SystemServerTiming: OnBootPhase_520_com.android.server.locksettings.LockSettingsService$Lifecycle
+11-22 14:04:48.295   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/pid,uid=0,gid=1000, mode=0660
+11-22 14:04:48.296   933  4523 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.296   933  4523 D vold    : /system/bin/chown
+11-22 14:04:48.296   933  4523 D vold    :     0:1000
+11-22 14:04:48.296   933  4523 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/pid
+11-22 14:04:48.296  2205  2205 D SystemServerTiming: OnBootPhase_520_com.miui.server.keymint.SEUpdateMgmtService
+11-22 14:04:48.296  2205  2205 D SystemServerTiming: OnBootPhase_520_com.android.server.scheduling.RebootReadinessManagerService$Lifecycle
+11-22 14:04:48.306   933  4523 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.306   933  4523 D vold    : /system/bin/chmod
+11-22 14:04:48.306   933  4523 D vold    :     0660
+11-22 14:04:48.306   933  4523 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/pid
+11-22 14:04:48.320   933   942 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/state,uid=0,gid=1000, mode=0660
+11-22 14:04:48.320   933  4577 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.320   933  4577 D vold    : /system/bin/chown
+11-22 14:04:48.320   933  4577 D vold    :     0:1000
+11-22 14:04:48.320   933  4577 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/state
+11-22 14:04:48.346   933  4577 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.346   933  4577 D vold    : /system/bin/chmod
+11-22 14:04:48.346   933  4577 D vold    :     0660
+11-22 14:04:48.346   933  4577 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/state
+11-22 14:04:48.358   933   933 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/nr_contexts,uid=0,gid=1000, mode=0660
+11-22 14:04:48.359   933  4674 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.359   933  4674 D vold    : /system/bin/chown
+11-22 14:04:48.359   933  4674 D vold    :     0:1000
+11-22 14:04:48.359   933  4674 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/nr_contexts
+11-22 14:04:48.375   933  4674 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.375   933  4674 D vold    : /system/bin/chmod
+11-22 14:04:48.375   933  4674 D vold    :     0660
+11-22 14:04:48.375   933  4674 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/nr_contexts
+11-22 14:04:48.386   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/sample_us,uid=0,gid=1000, mode=0660
+11-22 14:04:48.386   933  4731 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.386   933  4731 D vold    : /system/bin/chown
+11-22 14:04:48.386   933  4731 D vold    :     0:1000
+11-22 14:04:48.386   933  4731 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/sample_us
+11-22 14:04:48.394   933  4731 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.394   933  4731 D vold    : /system/bin/chmod
+11-22 14:04:48.394   933  4731 D vold    :     0660
+11-22 14:04:48.394   933  4731 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/sample_us
+11-22 14:04:48.399  2205  2205 I boot_progress_ams_ready: 15057
+11-22 14:04:48.427   933  1030 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/aggr_us,uid=0,gid=1000, mode=0660
+11-22 14:04:48.429   933  4786 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.429   933  4786 D vold    : /system/bin/chown
+11-22 14:04:48.429   933  4786 D vold    :     0:1000
+11-22 14:04:48.429   933  4786 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/aggr_us
+11-22 14:04:48.443  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:48.448   933  4786 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.448   933  4786 D vold    : /system/bin/chmod
+11-22 14:04:48.448   933  4786 D vold    :     0660
+11-22 14:04:48.448   933  4786 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/aggr_us
+11-22 14:04:48.479   933  1030 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/update_us,uid=0,gid=1000, mode=0660
+11-22 14:04:48.479   933  4869 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.479   933  4869 D vold    : /system/bin/chown
+11-22 14:04:48.479   933  4869 D vold    :     0:1000
+11-22 14:04:48.479   933  4869 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/update_us
+11-22 14:04:48.486  2205  2205 D SystemServerTiming: OnBootPhase_550_com.android.server.locksettings.LockSettingsService$Lifecycle
+11-22 14:04:48.501   933  4869 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.501   933  4869 D vold    : /system/bin/chmod
+11-22 14:04:48.502   933  4869 D vold    :     0660
+11-22 14:04:48.502   933  4869 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/intervals/update_us
+11-22 14:04:48.525   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/nr_regions/min,uid=0,gid=1000, mode=0660
+11-22 14:04:48.525   933  4911 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.525   933  4911 D vold    : /system/bin/chown
+11-22 14:04:48.525   933  4911 D vold    :     0:1000
+11-22 14:04:48.525   933  4911 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/nr_regions/min
+11-22 14:04:48.547   933  4911 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.547   933  4911 D vold    : /system/bin/chmod
+11-22 14:04:48.547   933  4911 D vold    :     0660
+11-22 14:04:48.547   933  4911 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/nr_regions/min
+11-22 14:04:48.576   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/nr_regions/max,uid=0,gid=1000, mode=0660
+11-22 14:04:48.577   933  4963 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.577   933  4963 D vold    : /system/bin/chown
+11-22 14:04:48.577   933  4963 D vold    :     0:1000
+11-22 14:04:48.577   933  4963 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/nr_regions/max
+11-22 14:04:48.599   933  4963 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.599   933  4963 D vold    : /system/bin/chmod
+11-22 14:04:48.599   933  4963 D vold    :     0660
+11-22 14:04:48.599   933  4963 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/monitoring_attrs/nr_regions/max
+11-22 14:04:48.621   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:04:48.621   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:04:48.622   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 1 records below.
+11-22 14:04:48.622   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:04:48.121 UTC Pending: 500.371302ms Overdue 372.292µs for r#TRUSTED_ENVIRONMENT
+11-22 14:04:48.622   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:04:48.625   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/nr_schemes,uid=0,gid=1000, mode=0660
+11-22 14:04:48.626   933  5020 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.626   933  5020 D vold    : /system/bin/chown
+11-22 14:04:48.626   933  5020 D vold    :     0:1000
+11-22 14:04:48.626   933  5020 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/nr_schemes
+11-22 14:04:48.636  2205  2205 D SystemServerTiming: OnBootPhase_550_com.miui.server.keymint.SEUpdateMgmtService
+11-22 14:04:48.643  2205  2205 D SystemServerTiming: OnBootPhase_550_com.android.server.scheduling.RebootReadinessManagerService$Lifecycle
+11-22 14:04:48.653   933  5020 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.653   933  5020 D vold    : /system/bin/chmod
+11-22 14:04:48.653   933  5020 D vold    :     0660
+11-22 14:04:48.653   933  5020 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/nr_schemes
+11-22 14:04:48.670   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/sz/min,uid=0,gid=1000, mode=0660
+11-22 14:04:48.670   933  5075 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.670   933  5075 D vold    : /system/bin/chown
+11-22 14:04:48.670   933  5075 D vold    :     0:1000
+11-22 14:04:48.670   933  5075 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/sz/min
+11-22 14:04:48.692   933  5075 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.692   933  5075 D vold    : /system/bin/chmod
+11-22 14:04:48.692   933  5075 D vold    :     0660
+11-22 14:04:48.692   933  5075 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/sz/min
+11-22 14:04:48.700  1531  3153 I QC2CompStore: Setting heap usage to system
+11-22 14:04:48.707  1531  3153 I QC2CompStore: Setting heap usage to system
+11-22 14:04:48.709   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/sz/max,uid=0,gid=1000, mode=0660
+11-22 14:04:48.709   933  5108 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.709   933  5108 D vold    : /system/bin/chown
+11-22 14:04:48.709   933  5108 D vold    :     0:1000
+11-22 14:04:48.709   933  5108 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/sz/max
+11-22 14:04:48.722  1531  3153 I QC2CompStore: Setting heap usage to system
+11-22 14:04:48.730  1531  3153 I QC2CompStore: Setting heap usage to system
+11-22 14:04:48.733   933  5108 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.733   933  5108 D vold    : /system/bin/chmod
+11-22 14:04:48.733   933  5108 D vold    :     0660
+11-22 14:04:48.733   933  5108 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/sz/max
+11-22 14:04:48.761   933  3851 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/nr_accesses/min,uid=0,gid=1000, mode=0660
+11-22 14:04:48.761   933  5154 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.761   933  5154 D vold    : /system/bin/chown
+11-22 14:04:48.761   933  5154 D vold    :     0:1000
+11-22 14:04:48.761   933  5154 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/nr_accesses/min
+11-22 14:04:48.790   933  5154 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.790   933  5154 D vold    : /system/bin/chmod
+11-22 14:04:48.790   933  5154 D vold    :     0660
+11-22 14:04:48.790   933  5154 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/nr_accesses/min
+11-22 14:04:48.791  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:48.791  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:48.791  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:48.807  1531  3153 I QC2CompStore: Setting heap usage to system
+11-22 14:04:48.816   933   933 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/nr_accesses/max,uid=0,gid=1000, mode=0660
+11-22 14:04:48.817   933  5214 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.817   933  5214 D vold    : /system/bin/chown
+11-22 14:04:48.817   933  5214 D vold    :     0:1000
+11-22 14:04:48.817   933  5214 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/nr_accesses/max
+11-22 14:04:48.817  1531  3153 I QC2CompStore: Setting heap usage to system
+11-22 14:04:48.823  1531  3153 I QC2CompStore: Setting heap usage to system
+11-22 14:04:48.844   933  5214 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.844   933  5214 D vold    : /system/bin/chmod
+11-22 14:04:48.844   933  5214 D vold    :     0660
+11-22 14:04:48.844   933  5214 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/nr_accesses/max
+11-22 14:04:48.873   933  1030 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/age/min,uid=0,gid=1000, mode=0660
+11-22 14:04:48.874   933  5278 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.874   933  5278 D vold    : /system/bin/chown
+11-22 14:04:48.874   933  5278 D vold    :     0:1000
+11-22 14:04:48.874   933  5278 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/age/min
+11-22 14:04:48.885  1531  3153 I QC2CompStore: Setting heap usage to system
+11-22 14:04:48.902  1531  3153 I QC2CompStore: Setting heap usage to system
+11-22 14:04:48.902   933  5278 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.902   933  5278 D vold    : /system/bin/chmod
+11-22 14:04:48.902   933  5278 D vold    :     0660
+11-22 14:04:48.902   933  5278 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/age/min
+11-22 14:04:48.912   933   942 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/age/max,uid=0,gid=1000, mode=0660
+11-22 14:04:48.912   933  5325 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.912   933  5325 D vold    : /system/bin/chown
+11-22 14:04:48.912   933  5325 D vold    :     0:1000
+11-22 14:04:48.912   933  5325 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/age/max
+11-22 14:04:48.943   933  5325 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.943   933  5325 D vold    : /system/bin/chmod
+11-22 14:04:48.943   933  5325 D vold    :     0660
+11-22 14:04:48.943   933  5325 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/access_pattern/age/max
+11-22 14:04:48.943  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:48.954   933   933 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/action,uid=0,gid=1000, mode=0660
+11-22 14:04:48.955   933  5385 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.955   933  5385 D vold    : /system/bin/chown
+11-22 14:04:48.955   933  5385 D vold    :     0:1000
+11-22 14:04:48.955   933  5385 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/action
+11-22 14:04:48.973   933  5385 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:48.973   933  5385 D vold    : /system/bin/chmod
+11-22 14:04:48.973   933  5385 D vold    :     0660
+11-22 14:04:48.973   933  5385 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/1/contexts/0/schemes/0/action
+11-22 14:04:48.987   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/pid,uid=0,gid=1000, mode=0660
+11-22 14:04:48.988   933  5417 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:48.988   933  5417 D vold    : /system/bin/chown
+11-22 14:04:48.988   933  5417 D vold    :     0:1000
+11-22 14:04:48.988   933  5417 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/pid
+11-22 14:04:49.014   933  5417 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.014   933  5417 D vold    : /system/bin/chmod
+11-22 14:04:49.014   933  5417 D vold    :     0660
+11-22 14:04:49.014   933  5417 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/pid
+11-22 14:04:49.041   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/state,uid=0,gid=1000, mode=0660
+11-22 14:04:49.043   933  5471 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:49.043   933  5471 D vold    : /system/bin/chown
+11-22 14:04:49.043   933  5471 D vold    :     0:1000
+11-22 14:04:49.043   933  5471 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/state
+11-22 14:04:49.075   933  5471 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.075   933  5471 D vold    : /system/bin/chmod
+11-22 14:04:49.075   933  5471 D vold    :     0660
+11-22 14:04:49.075   933  5471 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/state
+11-22 14:04:49.102   933  1030 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/nr_contexts,uid=0,gid=1000, mode=0660
+11-22 14:04:49.103   933  5540 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:49.103   933  5540 D vold    : /system/bin/chown
+11-22 14:04:49.103   933  5540 D vold    :     0:1000
+11-22 14:04:49.103   933  5540 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/nr_contexts
+11-22 14:04:49.119   933  5540 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.119   933  5540 D vold    : /system/bin/chmod
+11-22 14:04:49.119   933  5540 D vold    :     0660
+11-22 14:04:49.119   933  5540 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/nr_contexts
+11-22 14:04:49.123   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:04:49.123   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:04:49.123   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 14:04:49.123   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:04:48.121 UTC Pending: 1.001890781s Overdue 501.891562ms for r#TRUSTED_ENVIRONMENT
+11-22 14:04:49.123   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:04:48.122 UTC Pending: 1.00137125s Overdue 501.371406ms for r#TRUSTED_ENVIRONMENT
+11-22 14:04:49.123   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:04:49.148   933   942 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/sample_us,uid=0,gid=1000, mode=0660
+11-22 14:04:49.148   933  5596 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:49.148   933  5596 D vold    : /system/bin/chown
+11-22 14:04:49.148   933  5596 D vold    :     0:1000
+11-22 14:04:49.148   933  5596 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/sample_us
+11-22 14:04:49.172   933  5596 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.172   933  5596 D vold    : /system/bin/chmod
+11-22 14:04:49.172   933  5596 D vold    :     0660
+11-22 14:04:49.172   933  5596 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/sample_us
+11-22 14:04:49.198   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/aggr_us,uid=0,gid=1000, mode=0660
+11-22 14:04:49.198   933  5658 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:49.198   933  5658 D vold    : /system/bin/chown
+11-22 14:04:49.198   933  5658 D vold    :     0:1000
+11-22 14:04:49.198   933  5658 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/aggr_us
+11-22 14:04:49.206   933  5658 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.206   933  5658 D vold    : /system/bin/chmod
+11-22 14:04:49.206   933  5658 D vold    :     0660
+11-22 14:04:49.206   933  5658 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/aggr_us
+11-22 14:04:49.226   933   942 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/update_us,uid=0,gid=1000, mode=0660
+11-22 14:04:49.226   933  5683 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:49.226   933  5683 D vold    : /system/bin/chown
+11-22 14:04:49.226   933  5683 D vold    :     0:1000
+11-22 14:04:49.226   933  5683 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/update_us
+11-22 14:04:49.237   933  5683 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.237   933  5683 D vold    : /system/bin/chmod
+11-22 14:04:49.237   933  5683 D vold    :     0660
+11-22 14:04:49.237   933  5683 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/intervals/update_us
+11-22 14:04:49.259   933  1030 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/nr_regions/min,uid=0,gid=1000, mode=0660
+11-22 14:04:49.259   933  5726 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:49.259   933  5726 D vold    : /system/bin/chown
+11-22 14:04:49.259   933  5726 D vold    :     0:1000
+11-22 14:04:49.259   933  5726 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/nr_regions/min
+11-22 14:04:49.280   933  5726 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.280   933  5726 D vold    : /system/bin/chmod
+11-22 14:04:49.280   933  5726 D vold    :     0660
+11-22 14:04:49.280   933  5726 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/nr_regions/min
+11-22 14:04:49.290   933   933 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/nr_regions/max,uid=0,gid=1000, mode=0660
+11-22 14:04:49.291   933  5770 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:49.291   933  5770 D vold    : /system/bin/chown
+11-22 14:04:49.291   933  5770 D vold    :     0:1000
+11-22 14:04:49.291   933  5770 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/nr_regions/max
+11-22 14:04:49.303   933  5770 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.303   933  5770 D vold    : /system/bin/chmod
+11-22 14:04:49.303   933  5770 D vold    :     0660
+11-22 14:04:49.303   933  5770 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/monitoring_attrs/nr_regions/max
+11-22 14:04:49.309  2205  2205 D SystemServerTiming: OnBootPhase_600_com.android.server.locksettings.LockSettingsService$Lifecycle
+11-22 14:04:49.322   933  3851 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/nr_schemes,uid=0,gid=1000, mode=0660
+11-22 14:04:49.322   933  5825 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:49.322   933  5825 D vold    : /system/bin/chown
+11-22 14:04:49.322   933  5825 D vold    :     0:1000
+11-22 14:04:49.322   933  5825 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/nr_schemes
+11-22 14:04:49.334   933  5825 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.335   933  5825 D vold    : /system/bin/chmod
+11-22 14:04:49.335   933  5825 D vold    :     0660
+11-22 14:04:49.335   933  5825 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/nr_schemes
+11-22 14:04:49.360   933  4434 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/sz/min,uid=0,gid=1000, mode=0660
+11-22 14:04:49.360   933  5869 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:49.360   933  5869 D vold    : /system/bin/chown
+11-22 14:04:49.360   933  5869 D vold    :     0:1000
+11-22 14:04:49.360   933  5869 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/sz/min
+11-22 14:04:49.370   933  5869 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.370   933  5869 D vold    : /system/bin/chmod
+11-22 14:04:49.370   933  5869 D vold    :     0660
+11-22 14:04:49.370   933  5869 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/sz/min
+11-22 14:04:49.396   933   941 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/sz/max,uid=0,gid=1000, mode=0660
+11-22 14:04:49.396   933  5922 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:49.396   933  5922 D vold    : /system/bin/chown
+11-22 14:04:49.396   933  5922 D vold    :     0:1000
+11-22 14:04:49.396   933  5922 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/sz/max
+11-22 14:04:49.407   933  5922 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.407   933  5922 D vold    : /system/bin/chmod
+11-22 14:04:49.408   933  5922 D vold    :     0660
+11-22 14:04:49.408   933  5922 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/sz/max
+11-22 14:04:49.430  2205  2205 D SystemServerTiming: OnBootPhase_600_com.miui.server.keymint.SEUpdateMgmtService
+11-22 14:04:49.434   933  3851 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/nr_accesses/min,uid=0,gid=1000, mode=0660
+11-22 14:04:49.434   933  5979 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:49.434   933  5979 D vold    : /system/bin/chown
+11-22 14:04:49.434   933  5979 D vold    :     0:1000
+11-22 14:04:49.434   933  5979 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/nr_accesses/min
+11-22 14:04:49.443  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:49.445  2205  2205 D SystemServerTiming: OnBootPhase_600_com.android.server.scheduling.RebootReadinessManagerService$Lifecycle
+11-22 14:04:49.446  2205  2205 I PackageWatchdog: Syncing state, reason: health check state enabled
+11-22 14:04:49.446  2205  2957 I PackageWatchdog: Saving observer state to file
+11-22 14:04:49.457   933  5979 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.457   933  5979 D vold    : /system/bin/chmod
+11-22 14:04:49.457   933  5979 D vold    :     0660
+11-22 14:04:49.457   933  5979 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/nr_accesses/min
+11-22 14:04:49.473   933   933 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/nr_accesses/max,uid=0,gid=1000, mode=0660
+11-22 14:04:49.473   933  6039 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:49.473   933  6039 D vold    : /system/bin/chown
+11-22 14:04:49.473   933  6039 D vold    :     0:1000
+11-22 14:04:49.473   933  6039 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/nr_accesses/max
+11-22 14:04:49.490  2205  4881 I ExtM    : init vold
+11-22 14:04:49.496   933  6039 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.496   933  6039 D vold    : /system/bin/chmod
+11-22 14:04:49.496   933  6039 D vold    :     0660
+11-22 14:04:49.496   933  6039 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/nr_accesses/max
+11-22 14:04:49.497  2205  2205 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.locksettings.LockSettingsService$Lifecycle
+11-22 14:04:49.504  2205  2205 D MidiService: onStartOrUnlockUser 0 matchDirectBootUnaware: false
+11-22 14:04:49.505  2205  2205 D SystemServerTimingAsync: ssm.onStartUser-0_com.miui.server.keymint.SEUpdateMgmtService
+11-22 14:04:49.505  2205  2205 D SystemServerTimingAsync: ssm.onStartUser-0_com.android.server.scheduling.RebootReadinessManagerService$Lifecycle
+11-22 14:04:49.512   933   933 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/age/min,uid=0,gid=1000, mode=0660
+11-22 14:04:49.513   933  6102 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:49.513   933  6102 D vold    : /system/bin/chown
+11-22 14:04:49.513   933  6102 D vold    :     0:1000
+11-22 14:04:49.513   933  6102 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/age/min
+11-22 14:04:49.523   933  6102 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.523   933  6102 D vold    : /system/bin/chmod
+11-22 14:04:49.523   933  6102 D vold    :     0660
+11-22 14:04:49.523   933  6102 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/age/min
+11-22 14:04:49.534   933   933 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/age/max,uid=0,gid=1000, mode=0660
+11-22 14:04:49.534   933  6134 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:49.534   933  6134 D vold    : /system/bin/chown
+11-22 14:04:49.534   933  6134 D vold    :     0:1000
+11-22 14:04:49.534   933  6134 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/age/max
+11-22 14:04:49.544   933  6134 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.544   933  6134 D vold    : /system/bin/chmod
+11-22 14:04:49.544   933  6134 D vold    :     0660
+11-22 14:04:49.544   933  6134 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/access_pattern/age/max
+11-22 14:04:49.556   933   933 D vold    : fixupSysfsFile:path=/sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/action,uid=0,gid=1000, mode=0660
+11-22 14:04:49.556   933  6172 W vold    : fixupSysfsFile - Chown ...
+11-22 14:04:49.556   933  6172 D vold    : /system/bin/chown
+11-22 14:04:49.556   933  6172 D vold    :     0:1000
+11-22 14:04:49.556   933  6172 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/action
+11-22 14:04:49.562   933  6172 W vold    : fixupSysfsFile - Chmod ...
+11-22 14:04:49.562   933  6172 D vold    : /system/bin/chmod
+11-22 14:04:49.562   933  6172 D vold    :     0660
+11-22 14:04:49.562   933  6172 D vold    :     /sys/kernel/mm/damon/admin/kdamonds/2/contexts/0/schemes/0/action
+11-22 14:04:49.580  2205  2929 I Watchdog: Interesting Java process com.android.bluetooth started. Pid 6092
+11-22 14:04:49.600  2205  2928 I system_server: getFrameworkHalManifest: Reading VINTF information.
+11-22 14:04:49.606  2205  2928 I system_server: getDeviceHalManifest: Reading VINTF information.
+11-22 14:04:49.624  2205  2928 I system_server: getDeviceHalManifest: Successfully processed VINTF information
+11-22 14:04:49.624  2205  2928 I system_server: getFrameworkHalManifest: Successfully processed VINTF information
+11-22 14:04:49.625  2205  2928 I system_server: getFrameworkCompatibilityMatrix: Reading VINTF information.
+11-22 14:04:49.657  6262  6262 W libc    : Access denied finding property "persist.reboot.coredump"
+11-22 14:04:49.657  2205  2928 I system_server: getFrameworkCompatibilityMatrix: Successfully processed VINTF information
+11-22 14:04:49.657  2205  2928 I system_server: getDeviceCompatibilityMatrix: Reading VINTF information.
+11-22 14:04:49.657  2205  2928 I system_server: getDeviceCompatibilityMatrix: Successfully processed VINTF information
+11-22 14:04:49.698   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:04:49.698   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:04:49.698   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 14:04:49.698   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:04:48.121 UTC Pending: 1.576685208s Overdue 1.076685937s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:49.698   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:04:48.122 UTC Pending: 1.576164687s Overdue 1.076164843s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:49.698   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:04:49.740  2205  2929 I Watchdog: Interesting Java process com.android.phone started. Pid 6470
+11-22 14:04:49.792  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:49.792  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:49.792  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:49.846  2205  2205 D SystemServerTiming: starting com.android.server.scheduling.RebootReadinessManagerService$Lifecycle
+11-22 14:04:49.846  2205  2205 I SystemServiceManager: Starting com.android.server.scheduling.RebootReadinessManagerService$Lifecycle
+11-22 14:04:49.846  2205  2205 I SystemServiceManager: Not starting an already started service com.android.server.scheduling.RebootReadinessManagerService$Lifecycle
+11-22 14:04:49.851  2205  2205 D SystemServerTiming: UpdateWatchdogTimeout
+11-22 14:04:49.851  2205  2205 I Watchdog: Watchdog timeout updated to 60000 millis
+11-22 14:04:49.910  2205  2205 I PackageWatchdog: Syncing health check requests for packages: {}
+11-22 14:04:49.943  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:50.337  1531  3153 I QC2CompStore: Created component(c2.qti.hevc.decoder) id(21)
+11-22 14:04:50.380   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:04:50.380   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:04:50.380   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 14:04:50.380   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:04:48.121 UTC Pending: 2.258620572s Overdue 1.75862151s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:50.380   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:04:48.122 UTC Pending: 2.258112031s Overdue 1.758112291s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:50.380   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:04:50.381   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:04:50.381   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:04:50.381   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 14:04:50.381   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:04:48.121 UTC Pending: 2.25949276s Overdue 1.759493541s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:50.381   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:04:48.122 UTC Pending: 2.258969947s Overdue 1.758970104s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:50.381   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:04:50.423   352   352 I hwservicemanager: getTransport: Cannot find entry android.hardware.bluetooth@1.1::IBluetoothHci/default in either framework or device VINTF manifest.
+11-22 14:04:50.437  2205  2205 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+11-22 14:04:50.443  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:50.445  1531  3156 I QC2CompStore: Setting heap usage to system
+11-22 14:04:50.458  1531  6974 I QC2CompStore: Setting heap usage to system
+11-22 14:04:50.469  2205  2205 I PackageWatchdog: Syncing health check requests for packages: {}
+11-22 14:04:50.485  2205  6043 D PackageWatchdog: Received supported packages [PackageConfig{com.android.networkstack, 86400000}]
+11-22 14:04:50.497  2205  3385 I ActivityManager: unbindService [ android.ext.services/.watchdog.ExplicitHealthCheckServiceImpl ] from PID:0
+11-22 14:04:50.556  2205  2911 I boot_progress_enable_screen: 17214
+11-22 14:04:50.698  6551  6927 I flutter : [Info]RemoteTransitionWatchDog ding visible: true
+11-22 14:04:50.792  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:50.792  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:50.792  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:50.944  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:50.984   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:04:50.984   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:04:50.984   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 14:04:50.984   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:04:48.121 UTC Pending: 2.863127916s Overdue 2.363128697s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:50.984   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:04:48.122 UTC Pending: 2.862607083s Overdue 2.362607291s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:50.984   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:04:50.990   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:04:50.990   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:04:50.990   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 14:04:50.990   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:04:48.121 UTC Pending: 2.868417239s Overdue 2.36841802s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:50.990   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:04:48.122 UTC Pending: 2.867895728s Overdue 2.367895885s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:50.990   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:04:51.009  6551  6927 I flutter : isAppStoreEnabled result, true
+11-22 14:04:51.029   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:04:51.029   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:04:51.029   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 14:04:51.029   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:04:48.121 UTC Pending: 2.907384114s Overdue 2.407385051s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:51.029   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:04:48.122 UTC Pending: 2.906878906s Overdue 2.406879114s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:51.029   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:04:51.030   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:04:51.030   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:04:51.030   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 14:04:51.031   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:04:48.121 UTC Pending: 2.90989302s Overdue 2.409893905s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:51.031   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:04:48.122 UTC Pending: 2.909418645s Overdue 2.409418853s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:51.031   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:04:51.444  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:51.699  1579  1579 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 14:04:51.699  1579  1579 E QCOM-OEMCrypto: ICPZLicense_check returned error : -99
+11-22 14:04:51.699  1579  1579 I QCOM-OEMCrypto: License: Widevine: YES CPZ: NO
+11-22 14:04:51.792  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:51.792  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:51.792  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:51.946  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:52.446  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:51.161  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:51.161  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:51.161  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:51.308  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:51.673  8519  8519 E XpanReceiver: read db failed after reboot! android.database.sqlite.SQLiteCantOpenDatabaseException: Cannot open database [unable to open database file (code 14 SQLITE_CANTOPEN): No such file or directory] '/data/user/0/vendor.qti.bluetooth.xpan/databases/xpan.db' with flags 0x10000001: Directory /data/user/0/vendor.qti.bluetooth.xpan/databases doesn't exist
+11-22 14:04:51.809  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:51.871  6551  6927 I flutter : [Info]RemoteTransitionWatchDog ding visible: false
+11-22 14:04:51.925  1531  3156 I QC2CompStore: Setting heap usage to system
+11-22 14:04:51.935  1531  3156 I QC2CompStore: Setting heap usage to system
+11-22 14:04:52.161  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:52.161  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:52.161  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:52.162  1531  3156 I QC2CompStore: Setting heap usage to system
+11-22 14:04:52.168  1531  3156 I QC2CompStore: Setting heap usage to system
+11-22 14:04:52.309  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:52.810  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:53.161  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:53.161  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:53.161  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:53.310  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:53.524 10586 10586 W libc    : Access denied finding property "persist.reboot.coredump"
+11-22 14:04:53.803 10918 10918 I ##XLogger##: com.xiaomi.finddevice.v2.RebootClearStorage::clearAllAfterRebootCompleted@SourceFile:6, thread:2--clear all when reboot completed
+11-22 14:04:53.810  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:53.880   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:04:53.880   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:04:53.880   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 14:04:53.880   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:04:46.483 UTC Pending: 7.397402028s Overdue 6.897402966s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:53.880   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:04:46.484 UTC Pending: 7.396892653s Overdue 6.896892914s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:53.880   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:04:54.161  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:54.161  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:54.161  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:54.311  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:54.391   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:04:54.391   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:04:54.391   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 3 records below.
+11-22 14:04:54.391   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:04:46.483 UTC Pending: 7.907924893s Overdue 7.407925622s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:54.391   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:04:46.484 UTC Pending: 7.907514007s Overdue 7.407514163s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:54.391   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(11) IKeystoreSecurityLevel::generateKey Started: 11-22 06:04:49.391 UTC Pending: 5.000300258s Overdue 300.518µs for r#TRUSTED_ENVIRONMENT
+11-22 14:04:54.391   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:04:54.811  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:55.162  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:55.162  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:55.162  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:55.311  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:55.351  2205  3596 I Watchdog: Pausing of HandlerChecker: monitor thread for reason: #onReset might be slow. Pause end time: 53646
+11-22 14:04:55.351  2205  2911 D ActivityManagerTiming: OnBootPhase_1000_com.android.server.locksettings.LockSettingsService$Lifecycle
+11-22 14:04:55.351  2205  3596 I StorageManagerService: Resetting vold...
+11-22 14:04:55.351   933  4966 I vold    : emulated;0 destroy++
+11-22 14:04:55.351   933  4966 I vold    : emulated;0 destroy--
+11-22 14:04:55.351   933  4966 I vold    : AbortFuseConnections()++
+11-22 14:04:55.351   933  4966 I vold    : AbortFuseConnections()--
+11-22 14:04:55.352  2205  3596 I StorageManagerService: Reset vold
+11-22 14:04:55.352   933  4966 I vold    : onUserAdded: 0
+11-22 14:04:55.354  2205  3625 I RebootEscrowManager: No reboot escrow data found for system user
+11-22 14:04:55.354  2205  3625 I RebootEscrowManager: No reboot escrow data found for users, skipping loading escrow data
+11-22 14:04:55.450  2205  2911 I EffectScopeAppStore: initAllAppsForUserLocked: userId=0 size=77 disabledCount=0
+11-22 14:04:55.450  2205  2911 I EffectScopeAppStore: initAllAppsForUserLocked: userId=999 size=0 disabledCount=0
+11-22 14:04:55.462  2205  2911 D ActivityManagerTiming: OnBootPhase_1000_com.miui.server.keymint.SEUpdateMgmtService
+11-22 14:04:55.485  2205  2911 D ActivityManagerTiming: OnBootPhase_1000_com.android.server.scheduling.RebootReadinessManagerService$Lifecycle
+11-22 14:04:55.502   352   352 I hwservicemanager: getTransport: Cannot find entry android.system.suspend@1.0::ISystemSuspend/default in either framework or device VINTF manifest.
+11-22 14:04:55.506   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:04:55.506   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:04:55.506   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 4 records below.
+11-22 14:04:55.506   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:04:46.483 UTC Pending: 9.023064163s Overdue 8.523064944s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:55.506   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:04:46.484 UTC Pending: 9.022543799s Overdue 8.522543955s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:55.506   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(11) IKeystoreSecurityLevel::generateKey Started: 11-22 06:04:49.391 UTC Pending: 6.115326403s Overdue 1.115326611s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:55.506   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(11) KeystoreSecurityLevel::generate_key: calling IKeyMintDevice::generateKey Started: 11-22 06:04:49.391 UTC Pending: 6.114573122s Overdue 1.114573226s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:55.506   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:04:55.514  2205  2911 D UserController: maybeUnlockUser: userId = 0
+11-22 14:04:55.514  2205  2911 D LockSettingsService: Not unlocking CE storage for user 0 yet because user is secured
+11-22 14:04:55.514  2205  3625 D LockSettingsService: loadStateForBootState
+11-22 14:04:55.595  2205  2911 I ActivityManager: Send ForceGC message to schedule forceGCAfterRebooting after delay 400s
+11-22 14:04:55.600  1007  1007 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 14:04:55.602  1007  1007 E trusted_app_loader: TZCOM_ERROR(4):-99 at SMCInvokeInit : 227
+11-22 14:04:55.811  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:56.006   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:04:56.006   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:04:56.006   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 4 records below.
+11-22 14:04:56.006   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:04:46.483 UTC Pending: 9.523284684s Overdue 9.023285465s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:56.006   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:04:46.484 UTC Pending: 9.52276359s Overdue 9.022763746s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:56.006   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(11) IKeystoreSecurityLevel::generateKey Started: 11-22 06:04:49.391 UTC Pending: 6.615545987s Overdue 1.615546195s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:56.006   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(11) KeystoreSecurityLevel::generate_key: calling IKeyMintDevice::generateKey Started: 11-22 06:04:49.391 UTC Pending: 6.614792705s Overdue 1.614792809s for r#TRUSTED_ENVIRONMENT
+11-22 14:04:56.006   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:04:56.163  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:56.163  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:56.163  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:56.311  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:56.812  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:57.163  1354  1354 E SmcInvoke_MinkDescriptor: ioctl SERVER_REQ with buf_len 4096 failed ret = -1, errno = 25
+11-22 14:04:57.163  1354  1354 E SmcInvoke_TZCom: TZCom_getRootEnvObject ret=1
+11-22 14:04:57.163  1354  1354 I ssgtzd  : failed to get client env object, retrying
+11-22 14:04:57.312  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:57.468  1579  1579 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 14:04:57.470  1579  1579 E trusted_app_loader: TZCOM_ERROR(3):-99 at SMCInvokeInit : 170
+11-22 14:04:57.812  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:58.163  1354  1354 E ssgtzd  : failed to get client env object
+11-22 14:04:58.163  1354  1354 E ssgtzd  : Unable to continue, going dormant
+11-22 14:04:58.312  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:58.390   352   352 I hwservicemanager: getTransport: Cannot find entry vendor.qti.memory.pasrmanager@1.1::IPasrManager/pasrhal in either framework or device VINTF manifest.
+11-22 14:04:58.812  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:59.062  1425  1866 D QSEECOMAPI: QSEECom_get_handle sb_length = 0x400
+11-22 14:04:59.247  2205  7331 D SyntheticPasswordManager: No weaver slot found for protector c29756b0a9b98e1e, user 0. Skipping Weaver warm-up.
+11-22 14:04:59.313  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:04:59.813  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:00.313  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:00.813  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:00.850  2205  7339 D LockSettingsService: checkCredential begin userId = 0
+11-22 14:05:00.850  2205  7339 D LockSettingsService: checkCredential:doVerifycrdential
+11-22 14:05:00.850  2205  7339 D LockSettingsService: doVerifyCredential
+11-22 14:05:00.851  2205  7339 I LockSettingsService: Verifying lockscreen credential for user 0
+11-22 14:05:00.851  2205  7339 D LockSettingsService: doVerifyCredential: verifyCredentialWithHardware
+11-22 14:05:00.851  2205  7339 D SyntheticPasswordManager: unlockLskfBasedProtector begin, userId = 0
+11-22 14:05:00.874   352   352 I hwservicemanager: getTransport: Cannot find entry android.hardware.weaver@1.0::IWeaver/default in either framework or device VINTF manifest.
+11-22 14:05:00.874  2205  7339 W SyntheticPasswordManager: Device does not support weaver
+11-22 14:05:00.875  2205  7339 E SyntheticPasswordManager: ! Special Version !
+11-22 14:05:00.875  2205  7339 D SyntheticPasswordManager: Start Verify1
+11-22 14:05:00.875  2205 18882 D MiSightJni: MiSight: Java_com_miui_misight_MiSight_nativeSendEvent enter called. '{"gatekeeper_verify":"0"}'
+11-22 14:05:00.875  2205 18882 D MiEvent : flatten EventId 904001006 -t 1795327500 -paraList {"gatekeeper_verify":"0"}
+11-22 14:05:00.875  2744  2744 D gatekeeperd: verify_challenge userId = 100000
+11-22 14:05:00.876  2744  2744 D gatekeeperd: hw_device->verify userId
+11-22 14:05:01.314  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:01.814  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:02.314  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:02.815  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:02.904  1007  1007 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 14:05:02.906  1007  1007 E trusted_app_loader: TZCOM_ERROR(4):-99 at SMCInvokeInit : 227
+11-22 14:05:03.315  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:03.815  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:04.315  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:04.768  1579  1579 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 14:05:04.769  1579  1579 E trusted_app_loader: TZCOM_ERROR(3):-99 at SMCInvokeInit : 170
+11-22 14:05:04.816  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:05.316  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:05.816  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:06.317  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:06.817  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:07.317  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:07.818  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:08.318  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:08.818  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:09.319  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:09.819  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:10.200  1007  1007 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 14:05:10.201  1007  1007 E trusted_app_loader: TZCOM_ERROR(4):-99 at SMCInvokeInit : 227
+11-22 14:05:10.319  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:10.819  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:11.319  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:11.820  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:12.032  1579  1579 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 14:05:12.033  1579  1579 E trusted_app_loader: TZCOM_ERROR(3):-99 at SMCInvokeInit : 170
+11-22 14:05:12.320  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:12.820  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:13.320  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:13.821  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:14.321  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:14.821  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:15.321  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:15.822  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:16.322  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:16.822  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:17.322  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:17.496  1007  1007 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 14:05:17.497  1007  1007 E trusted_app_loader: TZCOM_ERROR(4):-99 at SMCInvokeInit : 227
+11-22 14:05:17.748   921   921 E QSEECOMAPI: Error::send command ioctl failed. ret = -1, errno = 16
+11-22 14:05:17.748   921   921 E KeyMasterHalDevice: keymint_begin_operation
+11-22 14:05:17.748   921   921 W libbinder.Binder: Binder transaction to android.hardware.security.keymint.IKeyMintDevice, function: UNKNOWN_FUNCTION_NAME, code: 10, took 31264ms. Data bytes: 404 Reply bytes: 20 Flags: 48
+11-22 14:05:17.749   996  1028 W libbinder.BpBinder: PerfMonitor binderTransact: time=31265ms interface=android.hardware.security.keymint.IKeyMintDevice code=10
+11-22 14:05:17.749   996  1028 I keystore2: system/security/keystore2/watchdog/src/lib.rs:265 - Watchdog complete for: ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:04:46.484 UTC Pending: 31.265169103s Overdue 30.765169311s for r#TRUSTED_ENVIRONMENT
+11-22 14:05:17.749   996  1028 I keystore2: system/security/keystore2/watchdog/src/lib.rs:265 - Watchdog complete for: ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:04:46.483 UTC Pending: 31.265744259s Overdue 30.765744988s for r#TRUSTED_ENVIRONMENT
+11-22 14:05:17.754   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:05:17.754   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:05:17.754   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 14:05:17.754   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(11) IKeystoreSecurityLevel::generateKey Started: 11-22 06:04:49.391 UTC Pending: 28.363586968s Overdue 23.363587228s for r#TRUSTED_ENVIRONMENT
+11-22 14:05:17.754   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(11) KeystoreSecurityLevel::generate_key: calling IKeyMintDevice::generateKey Started: 11-22 06:04:49.391 UTC Pending: 28.362837593s Overdue 23.362837697s for r#TRUSTED_ENVIRONMENT
+11-22 14:05:17.754   996  1026 I keystore2: system/security/keystore2/watchdog/src/lib.rs:249 - Severe timeout reported: IKeystoreSecurityLevel::generateKey (pending: 28.363578062s)
+11-22 14:05:17.754   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:05:17.823  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:17.939 11020 12247 I Niel-TestNet: execute: result={"code":0,"status":"OK","description":"success","data":[{"packageName":"com.miui.powerkeeper","category":16,"url":""},{"packageName":"com.android.settings","category":16,"url":""},{"packageName":"com.android.phone","category":16,"url":""},{"packageName":"com.android.settings","category":16,"url":""},{"packageName":"com.android.stk","category":16,"url":""},{"packageName":"com.android.systemui","category":16,"url":""},{"packageName":"com.miui.powerkeeper","category":16,"url":""},{"packageName":"com.android.provision","category":16,"url":""},{"packageName":"com.xiaomi.account","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0d9b03592022547b028dd034c384da8b71f2097af"},{"packageName":"com.miui.backup","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/015666028363c468ab7e6f31712de3bb68d57271c"},{"packageName":"com.android.contacts","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/04729470b1a62a71359c15f39a61ad0e5b0424a7a"},{"packageName":"com.miui.bugreport","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0f3355f9a8573e39044dcb2eb1535430360416158"},{"packageName":"com.miui.cloudbackup","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/063dd5ec64a8b4c838ad1c83bd6ba20ca915d4a37"},{"packageName":"com.android.mms","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0888b5d5b6b32dfa7acd9dbcf49a44de9bd408288"},{"packageName":"com.android.contacts","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/04729470b1a62a71359c15f39a61ad0e5b0424a7a"},{"packageName":"com.miui.securitycenter","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/068754c057e7aeb0e9e5e65731eb38de47740fd6d"},{"packageName":"com.miui.securitymanager","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/068754c057e7aeb0e9e5e65731eb38de47740fd6d"},{"packageName":"com.android.camera","category":6,"url":"http://file.market.xiaomi.com/download/AppStore/03ec9bea1245f41b5a805d8eda38f04ccdb586eb2"},{"packageName":"com.miui.weather2","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0b37928377828498b8eace90a6675ff3dbd57a794"},{"packageName":"com.android.thememanager","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/013a562fe0b8f4c3c91bd118841a6e0f9425376fa"},{"packageName":"com.miui.themestore","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/013a562fe0b8f4c3c91bd118841a6e0f9425376fa"},{"packageName":"com.miui.home","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0f2c9e9a7ff154273892b3fe27ff7eb54d4068cc3"},{"packageName":"com.mi.android.globallauncher","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/00f48527691067c4c76b9728f7d737152d6417281"},{"packageName":"com.android.updater","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/092f9144b776a4c381414ffa770270536d6c59359"},{"packageName":"com.miui.backup","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/015666028363c468ab7e6f31712de3bb68d57271c"},{"packageName":"com.miui.cloudbackup","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/063dd5ec64a8b4c838ad1c83bd6ba20ca915d4a37"},{"packageName":"com.xiaomi.account","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0d9b03592022547b028dd034c384da8b71f2097af"},{"packageName":"com.miui.voiceassist","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0ff590079c54241c89ebf350c57bbb0267a0e8f7c"},{"packageName":"com.miui.bugreport","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0f3355f9a8573e39044dcb2eb1535430360416158"},{"packageName":"com.miui.miservice","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/09344fb7834ff4cbfb9b1adc4f51de2d253de93e5"},{"packageName":"com.miui.screenrecorder","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0b73a5e3b86e54c5050e7b0cad1ca9a69eb43edc6"},{"packageName":"com.android.deskclock","category":2,"url":
+11-22 14:05:17.939 11020 11020 D NetCategoryUtils: onSuccess: result:{"code":0,"status":"OK","description":"success","data":[{"packageName":"com.miui.powerkeeper","category":16,"url":""},{"packageName":"com.android.settings","category":16,"url":""},{"packageName":"com.android.phone","category":16,"url":""},{"packageName":"com.android.settings","category":16,"url":""},{"packageName":"com.android.stk","category":16,"url":""},{"packageName":"com.android.systemui","category":16,"url":""},{"packageName":"com.miui.powerkeeper","category":16,"url":""},{"packageName":"com.android.provision","category":16,"url":""},{"packageName":"com.xiaomi.account","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0d9b03592022547b028dd034c384da8b71f2097af"},{"packageName":"com.miui.backup","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/015666028363c468ab7e6f31712de3bb68d57271c"},{"packageName":"com.android.contacts","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/04729470b1a62a71359c15f39a61ad0e5b0424a7a"},{"packageName":"com.miui.bugreport","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0f3355f9a8573e39044dcb2eb1535430360416158"},{"packageName":"com.miui.cloudbackup","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/063dd5ec64a8b4c838ad1c83bd6ba20ca915d4a37"},{"packageName":"com.android.mms","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0888b5d5b6b32dfa7acd9dbcf49a44de9bd408288"},{"packageName":"com.android.contacts","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/04729470b1a62a71359c15f39a61ad0e5b0424a7a"},{"packageName":"com.miui.securitycenter","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/068754c057e7aeb0e9e5e65731eb38de47740fd6d"},{"packageName":"com.miui.securitymanager","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/068754c057e7aeb0e9e5e65731eb38de47740fd6d"},{"packageName":"com.android.camera","category":6,"url":"http://file.market.xiaomi.com/download/AppStore/03ec9bea1245f41b5a805d8eda38f04ccdb586eb2"},{"packageName":"com.miui.weather2","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0b37928377828498b8eace90a6675ff3dbd57a794"},{"packageName":"com.android.thememanager","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/013a562fe0b8f4c3c91bd118841a6e0f9425376fa"},{"packageName":"com.miui.themestore","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/013a562fe0b8f4c3c91bd118841a6e0f9425376fa"},{"packageName":"com.miui.home","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0f2c9e9a7ff154273892b3fe27ff7eb54d4068cc3"},{"packageName":"com.mi.android.globallauncher","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/00f48527691067c4c76b9728f7d737152d6417281"},{"packageName":"com.android.updater","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/092f9144b776a4c381414ffa770270536d6c59359"},{"packageName":"com.miui.backup","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/015666028363c468ab7e6f31712de3bb68d57271c"},{"packageName":"com.miui.cloudbackup","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/063dd5ec64a8b4c838ad1c83bd6ba20ca915d4a37"},{"packageName":"com.xiaomi.account","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0d9b03592022547b028dd034c384da8b71f2097af"},{"packageName":"com.miui.voiceassist","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0ff590079c54241c89ebf350c57bbb0267a0e8f7c"},{"packageName":"com.miui.bugreport","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0f3355f9a8573e39044dcb2eb1535430360416158"},{"packageName":"com.miui.miservice","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/09344fb7834ff4cbfb9b1adc4f51de2d253de93e5"},{"packageName":"com.miui.screenrecorder","category":2,"url":"http://file.market.xiaomi.com/download/AppStore/0b73a5e3b86e54c5050e7b0cad1ca9a69eb43edc6"},{"packageName":"com.android.deskclock","category":2,
+11-22 14:05:18.323  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:18.823  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:19.323  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:19.324  1579  1579 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 14:05:19.324  1579  1579 E trusted_app_loader: TZCOM_ERROR(3):-99 at SMCInvokeInit : 170
+11-22 14:05:19.824  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:20.324  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:20.825  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:21.325  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:21.826  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:22.326  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:22.826  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:23.326  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:25.429  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:25.929  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:26.383  1007  1007 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 14:05:26.384  1007  1007 E trusted_app_loader: TZCOM_ERROR(4):-99 at SMCInvokeInit : 227
+11-22 14:05:26.430  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:26.930  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:27.430  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:27.931  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:28.223  1579  1579 E SmcInvoke_MinkDescriptor: Error::ioctl call to INVOKE failed with ret = -1, result = 0, errno = 16
+11-22 14:05:28.224  1579  1579 E trusted_app_loader: TZCOM_ERROR(3):-99 at SMCInvokeInit : 170
+11-22 14:05:28.224  1579  1579 E QCOM-OEMCrypto: Error at load_trusted_app : 74
+11-22 14:05:28.224  1579  1579 E QCOM-OEMCrypto: Error at trusted_app_load : 146
+11-22 14:05:28.224  1579  1579 E QCOM-OEMCrypto: TA Result : 10 OEMCryptoResult : 1
+11-22 14:05:28.224  1579  1579 E QCOM-OEMCrypto: Error at _oecc01 : 396
+11-22 14:05:28.224  1579  1579 E WVLib   : initializate oemcrypto fail
+11-22 14:05:28.224  1579  1579 D MTService: This device support widevine l1, but keybox check error
+11-22 14:05:28.227  1579  1579 D QSEECOMAPI: QSEECom_get_handle sb_length = 0x8080
+11-22 14:05:28.431  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:28.931  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:29.432  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:29.932  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:30.432  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:30.932  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:31.433  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:31.933  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:32.433  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:32.934  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:33.434  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:33.687  1003  1003 E QSEECOMAPI: Error::send command ioctl failed. ret = -1, errno = 16
+11-22 14:05:33.687  2744  2744 D gatekeeperd: hw_device->verify failed with error
+11-22 14:05:33.687  2744  2744 D gatekeeperd: verify_finish userId = 100000
+11-22 14:05:33.687  2744  2744 W libbinder.Binder: Binder transaction to android.service.gatekeeper.IGateKeeperService, function: verifyChallenge, code: 3, took 31209ms. Data bytes: 252 Reply bytes: 12 Flags: 48
+11-22 14:05:33.687  2205  7339 W libbinder.BpBinder: PerfMonitor binderTransact: time=31209ms interface=android.service.gatekeeper.IGateKeeperService code=3
+11-22 14:05:33.688  2205  7339 D LockSettingsService: reportResultToSoftwareRateLimiter
+11-22 14:05:33.718  2205  7318 D SyntheticPasswordManager: No weaver slot found for protector c29756b0a9b98e1e, user 0. Skipping Weaver warm-up.
+11-22 14:05:33.935  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:34.436  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:34.936  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:35.436  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:35.937  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:36.437  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:36.937  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:37.438  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:37.938  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:38.438  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:38.939  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:39.439  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:39.939  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:40.439  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:40.940  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:41.440  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:41.941  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:42.441  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:42.942  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:43.442  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:43.942  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:44.443  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:44.943  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:45.443  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:45.943  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:46.444  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:46.944  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:47.444  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:47.945  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:48.445  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:48.945  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:49.446  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:49.859   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:05:49.859   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:05:49.859   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 4 records below.
+11-22 14:05:49.859   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(11) IKeystoreSecurityLevel::generateKey Started: 11-22 06:04:50.993 UTC Pending: 58.865242216s Overdue 53.865242528s for r#TRUSTED_ENVIRONMENT
+11-22 14:05:49.859   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(11) KeystoreSecurityLevel::generate_key: calling IKeyMintDevice::generateKey Started: 11-22 06:04:50.994 UTC Pending: 58.864519872s Overdue 53.864520132s for r#TRUSTED_ENVIRONMENT
+11-22 14:05:49.859   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:05:19.357 UTC Pending: 30.50177103s Overdue 30.001771446s for r#TRUSTED_ENVIRONMENT
+11-22 14:05:49.859   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:05:19.357 UTC Pending: 30.501588947s Overdue 30.001589207s for r#TRUSTED_ENVIRONMENT
+11-22 14:05:49.859   996  1026 I keystore2: system/security/keystore2/watchdog/src/lib.rs:251 - Severe timeout skipped: IKeystoreSecurityLevel::generateKey (already reported today)
+11-22 14:05:49.859   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:05:49.946  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:50.071   921   921 E QSEECOMAPI: Error::send command ioctl failed. ret = -1, errno = 16
+11-22 14:05:50.071   921   921 E KeyMasterHalDevice: keymint_generate_key
+11-22 14:05:50.071   921   921 W libbinder.Binder: Binder transaction to android.hardware.security.keymint.IKeyMintDevice, function: UNKNOWN_FUNCTION_NAME, code: 3, took 30720ms. Data bytes: 396 Reply bytes: 20 Flags: 48
+11-22 14:05:50.071   996  1027 W libbinder.BpBinder: PerfMonitor binderTransact: time=59077ms interface=android.hardware.security.keymint.IKeyMintDevice code=3
+11-22 14:05:50.071   996  1027 I keystore2: system/security/keystore2/watchdog/src/lib.rs:265 - Watchdog complete for: ThreadId(11) KeystoreSecurityLevel::generate_key: calling IKeyMintDevice::generateKey Started: 11-22 06:04:50.994 UTC Pending: 59.076888362s Overdue 54.07688857s for r#TRUSTED_ENVIRONMENT
+11-22 14:05:50.072   996  1027 I keystore2: system/security/keystore2/watchdog/src/lib.rs:265 - Watchdog complete for: ThreadId(11) IKeystoreSecurityLevel::generateKey Started: 11-22 06:04:50.993 UTC Pending: 59.078579716s Overdue 54.078580028s for r#TRUSTED_ENVIRONMENT
+11-22 14:05:50.446  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:50.946  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:51.447  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:51.947  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:52.447  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:52.948  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:53.448  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:53.948  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:54.449  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:54.949  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:55.449  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:55.950  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:56.450  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:56.950  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:57.451  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:57.951  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:58.451  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:58.952  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:59.452  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:05:59.953  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:00.454  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:00.954  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:01.454  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:01.955  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:02.455  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:02.956  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:03.456  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:03.956  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:04.457  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:04.957  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:05.457  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:05.957  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:06.458  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:06.958  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:07.458  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:07.959  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:08.459  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:08.959  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:09.460  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:09.960  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:10.460  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:10.960  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:11.461  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:11.961  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:12.461  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:12.961  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:13.462  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:13.962  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:14.462  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:14.963  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:15.463  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:15.963  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:16.463  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:16.964  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:17.464  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:17.964  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:18.464  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:18.965  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:19.465  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:19.859   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:160 - ### Keystore Watchdog report - BEGIN ###
+11-22 14:06:19.859   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:169 - When extracting from a bug report, please include this header
+11-22 14:06:19.859   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:170 - and all 2 records below.
+11-22 14:06:19.859   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:05:19.357 UTC Pending: 60.502152164s Overdue 60.002152737s for r#TRUSTED_ENVIRONMENT
+11-22 14:06:19.859   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:212 - ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:05:19.357 UTC Pending: 60.5020018s Overdue 60.002002008s for r#TRUSTED_ENVIRONMENT
+11-22 14:06:19.859   996  1026 I keystore2: system/security/keystore2/watchdog/src/lib.rs:251 - Severe timeout skipped: IKeystoreSecurityLevel::createOperation (already reported today)
+11-22 14:06:19.859   996  1026 W keystore2: system/security/keystore2/watchdog/src/lib.rs:255 - ### Keystore Watchdog report - END ###
+11-22 14:06:19.965  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:20.465  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:20.795   921   921 E QSEECOMAPI: Error::send command ioctl failed. ret = -1, errno = 16
+11-22 14:06:20.795   921   921 E KeyMasterHalDevice: keymint_begin_operation
+11-22 14:06:20.795   921   921 W libbinder.Binder: Binder transaction to android.hardware.security.keymint.IKeyMintDevice, function: UNKNOWN_FUNCTION_NAME, code: 10, took 30723ms. Data bytes: 404 Reply bytes: 20 Flags: 48
+11-22 14:06:20.795   996  1028 W libbinder.BpBinder: PerfMonitor binderTransact: time=61438ms interface=android.hardware.security.keymint.IKeyMintDevice code=10
+11-22 14:06:20.795   996  1028 I keystore2: system/security/keystore2/watchdog/src/lib.rs:265 - Watchdog complete for: ThreadId(7) KeystoreSecurityLevel::create_operation: calling IKeyMintDevice::begin Started: 11-22 06:05:19.357 UTC Pending: 61.437869768s Overdue 60.937870081s for r#TRUSTED_ENVIRONMENT
+11-22 14:06:20.795   996  1028 I keystore2: system/security/keystore2/watchdog/src/lib.rs:265 - Watchdog complete for: ThreadId(7) IKeystoreSecurityLevel::createOperation Started: 11-22 06:05:19.357 UTC Pending: 61.438189404s Overdue 60.938189768s for r#TRUSTED_ENVIRONMENT
+11-22 14:06:20.966  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:21.466  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:21.966  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:22.466  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:22.967  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:23.467  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:23.968  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:24.468  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:24.968  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:25.468  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:25.968  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:26.469  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:26.969  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:27.469  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:27.969  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:28.470  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:28.970  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:29.470  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:29.971  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:30.471  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:30.972  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:31.472  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:31.972  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:32.472  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:32.973  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:33.473  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:33.973  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:34.474  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:34.974  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:35.474  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:35.939  2155  2155 I adbd    : adbd service requested 'shell,v2,TERM=dumb,raw:printf "boot_completed="; getprop sys.boot_completed; printf "ce_available="; getprop sys.user.0.ce_available; timeout 4 cmd activity get-started-user-state 0; printf "boot_id="; cat /proc/sys/kernel/random/boot_id; printf "uptime="; cat /proc/uptime; printf "slot="; getprop ro.boot.slot_suffix; printf "ssgtzd="; getprop init.svc.ssgtzd'
+11-22 14:06:35.939  2155  2155 I adbd    : in ShellService: printf "boot_completed="; getprop sys.boot_completed; printf "ce_available="; getprop sys.user.0.ce_available; timeout 4 cmd activity get-started-user-state 0; printf "boot_id="; cat /proc/sys/kernel/random/boot_id; printf "uptime="; cat /proc/uptime; printf "slot="; getprop ro.boot.slot_suffix; printf "ssgtzd="; getprop init.svc.ssgtzd
+11-22 14:06:35.975  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:36.475  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:36.975  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:37.475  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:37.976  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:38.476  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:38.976  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:39.477  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:39.977  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:40.477  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:40.977  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:41.478  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:41.978  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:42.478  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:42.979  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:43.479  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:43.979  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:44.480  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:44.980  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:45.480  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:45.980  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:46.481  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:46.981  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:47.481  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:47.981  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:48.482  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:48.982  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:49.484  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:49.984  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:50.484  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:50.706  2155  2155 I adbd    : adbd service requested 'shell,v2,TERM=dumb:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-b' 'main' '-b' 'system' '-b' 'crash' '-v' 'threadtime' '-s' 'LockSettingsService:V' 'LockSettingsStorage:V' 'SyntheticPasswordManager:V' 'GateKeeper:V' 'Weaver:V' 'KeyMint:V' 'keystore2:V' 'vold:V' 'vold_prepare_subdirs:V' 'StorageManagerService:I' 'ActivityManager:I' 'ssgtzd:V' 'SmcInvoke:V' 'MINK_UTILS:V' 'TUI-Listener:V' '*:S''
+11-22 14:06:50.706  2155  2155 I adbd    : in ShellService: export ANDROID_LOG_TAGS=''; exec logcat '-d' '-b' 'main' '-b' 'system' '-b' 'crash' '-v' 'threadtime' '-s' 'LockSettingsService:V' 'LockSettingsStorage:V' 'SyntheticPasswordManager:V' 'GateKeeper:V' 'Weaver:V' 'KeyMint:V' 'keystore2:V' 'vold:V' 'vold_prepare_subdirs:V' 'StorageManagerService:I' 'ActivityManager:I' 'ssgtzd:V' 'SmcInvoke:V' 'MINK_UTILS:V' 'TUI-Listener:V' '*:S'
+11-22 14:06:50.985  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:51.485  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:51.985  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:52.485  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:52.986  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:53.486  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:53.986  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:54.486  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:54.988  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:55.488  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:55.988  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:56.488  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:56.989  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:57.489  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:57.989  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:58.489  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:58.990  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:59.490  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:06:59.859   996  1026 I keystore2: system/security/keystore2/watchdog/src/lib.rs:424 - Watchdog thread idle -> terminating. Have a great day.
+11-22 14:06:59.991  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:00.491  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:00.991  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:01.492  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:01.992  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:02.492  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:02.993  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:03.493  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:03.993  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:04.494  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:04.994  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:05.353  2155  2155 I adbd    : adbd service requested 'shell,v2,TERM=dumb,raw:su -c "ps -A | grep -iE \"ssgtzd|keymint|keymaster|gatekeeper|qseecomd|vold|keystore2\"" '
+11-22 14:07:05.353  2155  2155 I adbd    : in ShellService: su -c "ps -A | grep -iE \"ssgtzd|keymint|keymaster|gatekeeper|qseecomd|vold|keystore2\"" 
+11-22 14:07:05.495  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:05.995  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:06.495  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:06.995  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:07.496  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:07.996  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:08.496  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:08.996  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:09.497  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:09.997  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:10.497  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:10.997  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:11.498  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:11.998  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:12.499  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:12.999  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:13.500  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:14.000  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:14.500  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:15.000  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:15.501  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:16.001  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:16.501  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:17.001  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:17.502  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:18.002  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:18.502  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:19.003  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:19.503  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:20.003  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:20.503  2815  2827 E TUI-Listener: MINK_UTILS: registerService: Failed to connect to ssgtzd, retrying in 500 ms
+11-22 14:07:20.523  2155  2155 I adbd    : adbd service requested 'reboot:recovery'
+11-22 14:07:20.547 13400 13400 W libc    : [SPRD_DBG]__system_property_set(sys.powerctl,reboot,recovery),pid = 13400,proc = /system/bin/reboot
+11-22 14:07:20.596  2815  2815 E TUI-Listener: MINK_UTILS: deregisterService: Invalid MINK Interface for ssgtzd 
+11-22 14:07:20.600  2782  2836 I qcc-trd : Calling reboot mutex lock
+11-22 14:07:20.600  2782  2836 I qcc-trd : Calling reboot mutex unlock
+11-22 14:07:20.695  1354  1354 E ssgtzd  : Interrupted with 15 signal, gracefully exiting
+11-22 14:07:30.510   933   942 I vold    : AbortFuseConnections()++
+11-22 14:07:30.510   933   942 I vold    : AbortFuseConnections()--
+11-22 14:07:30.534   933   942 I vold    : shutdown()++
+11-22 14:07:30.534   933   942 I vold    : shutdown()--, rtn: 0
+2026-11-22T14:07:30.116+08:00 exit=255

@@ -1,0 +1,8 @@
+"""Record the host-side test and disk scope without copying private data into release ELFs."""
+from pathlib import Path
+import subprocess,hashlib,json,re
+out=Path(__file__).resolve().parent; log=(out/'r20-tests.log').read_text(); events=re.findall(r'^test result: (\w+)\. (\d+) passed; (\d+) failed; (\d+) ignored; (\d+) measured; (\d+) filtered out;',log,re.M); assert events and all(x[0]=='ok' for x in events); summary={key:sum(int(x[i]) for x in events) for i,key in enumerate(('status','passed','failed','ignored','measured','filtered_out')) if i};assert summary['passed']>=881 and summary['failed']==0
+subprocess.run(['sha256sum','-c',str(out/'components.sha256')],cwd=out/'components',stdout=subprocess.PIPE,check=True)
+assert json.loads((out/'component-audit.json').read_text())['passed']; original=json.loads((out/'original-image-audit.json').read_text());assert original['kernel']['format']=='absent'
+rows=[tuple(map(int,s.split())) for s in (out/'usage.tsv').read_text().splitlines()[1:]]; disk=lambda p:int(subprocess.check_output(['du','-sx','--block-size=1',str(p)]).split()[0]); allocated=disk(out)+disk(Path('<WSL_HOME>/marble-release-clean/recovery'));peak=max(max(w+h for t,w,h in rows),allocated);assert peak<5*1024**3
+print(json.dumps(dict(offline_workspace_release=summary,test_groups=len(events),test_log_sha256=hashlib.sha256(log.encode()).hexdigest(),wsl_and_windows_task_paths_allocated_bytes=allocated,sampled_peak_allocated_bytes=peak,sampling_note='Directory allocated blocks (du); not an exclusive measurement of the shared WSL VHDX on NTFS.',device_tested=False,image_repacked=False),indent=2))

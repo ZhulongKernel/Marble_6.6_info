@@ -1,0 +1,407 @@
+{
+  "status": "PASS_ACTUAL_SIGNED_DEFAULT_DT_NO_TLMM_VM_IRQ_DEPENDENCY",
+  "input_sha256": {
+    "vendor_boot.img": "e9729bd2cce1a90be16507afdf595d964a1b2ded949643ae146a3ecebf20cad6",
+    "dtbo.img": "fa35b3b3b9299cd20afe52eef80be43ceb4629e0e26029a32e44c5dde1c0c5c3"
+  },
+  "base_count": 4,
+  "overlay_count": 9,
+  "applicable_combinations": 17,
+  "all_no_qcom_tlmm_vm_irq_compatible": true,
+  "all_primary_tlmm_irq_parent_gic_spi208": true,
+  "selected_default_source": "candidate-v7-combined-hal",
+  "rows": [
+    {
+      "base": 0,
+      "overlay": 1,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 0,
+      "overlay": 2,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 0,
+      "overlay": 3,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 0,
+      "overlay": 4,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 0,
+      "overlay": 5,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 0,
+      "overlay": 6,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 0,
+      "overlay": 8,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 1,
+      "overlay": 1,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 1,
+      "overlay": 2,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 1,
+      "overlay": 3,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 1,
+      "overlay": 5,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 1,
+      "overlay": 6,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 1,
+      "overlay": 8,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 2,
+      "overlay": 0,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 2,
+      "overlay": 7,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 3,
+      "overlay": 0,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    },
+    {
+      "base": 3,
+      "overlay": 7,
+      "tlmm_vm_irq_compatible_nodes": [],
+      "pinctrl": [
+        {
+          "path": "/soc/pinctrl@f000000",
+          "compatible": [
+            "qcom,waipio-pinctrl"
+          ],
+          "status": [],
+          "interrupts": [
+            0,
+            208,
+            4
+          ],
+          "interrupt_parent": "/soc/interrupt-controller@17100000",
+          "interrupt_parent_compatible": [
+            "arm,gic-v3"
+          ]
+        }
+      ]
+    }
+  ],
+  "limit": "Binary topology only; not new-kernel live DT capture or proof for an alternate DTBO"
+}

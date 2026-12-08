@@ -1,0 +1,11 @@
+{
+  "status": "OFFLINE_SOURCE_CANDIDATE_REQUIRES_COMPILATION_AND_REVIEW",
+  "baseline_sha256": "50e015ca4b632a3bafb49f73a78b435223f106cc0d64429c610347acfc814661",
+  "patched_sha256": "e1e8d0d94a1cb48d165e4f83f483f9a52e393dc66e452558abfe771d02890fd3",
+  "header_sha256": "d131e0ca851ab7aced2baf4eb6d236b11ef5c0aad7699a097053ca6af64f5744",
+  "native_build_tree_modified": false,
+  "source": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\integration\\nfc-ese-tee-audit\\legacy-smci-candidate\\source\\smcinvoke\\compat\\smcinvoke.c",
+  "patch": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\integration\\nfc-ese-tee-audit\\legacy-smci-candidate\\legacy-smcinvoke.patch",
+  "preserved_security": "context type, rootenv op restrictions, credentials object check, object handles, FD and buffer validation, permission checks and secure-world operations unchanged",
+  "native_ack_limit": "existing native ACK ioctl size8 still encounters existing size4 check; legacy size4 now dispatches to existing validated handler. Native ACK bug intentionally not bundled."
+}

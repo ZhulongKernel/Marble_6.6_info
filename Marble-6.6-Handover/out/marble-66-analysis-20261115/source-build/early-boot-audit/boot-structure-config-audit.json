@@ -1,0 +1,2266 @@
+{
+  "status": "OFFLINE_READ_ONLY_NOT_RUNTIME_CAUSE_PROOF",
+  "rows": {
+    "candidate-v7-combined-hal": {
+      "boot": {
+        "sha256": "73be08f2278d30e17b4f26beabf3d55d5389817ff084d44c967be765e972b6d0",
+        "header_version": 4,
+        "header_bytes": 1584,
+        "masked_header_sha256": "747cd82d96d798899b4b76f883eb62b5899d94cd14a4134ced0585107f27ce56",
+        "ramdisk_sha256": "9cce5e72d95d18a7947697b41b34cee1bde57dd93a22152e70146126f2053ac6",
+        "ramdisk_bytes": 1380093,
+        "kernel": {
+          "bytes": 37263872,
+          "sha256": "24c16d27941b62d6bf6b3feee74d66734c7f53f6cbeb9a6aff0db7819e431ae0",
+          "first64": "4d5a40fa19407514000000000000000000004502000000000a0000000000000000000000000000000000000000000000000000000000000041524d6440000000",
+          "code0": "0xfa405a4d",
+          "code1": "0x14754019",
+          "code1_is_unconditional_B": true,
+          "branch_target": 30736488,
+          "branch_target_inside_file": true,
+          "entry_bytes": "526a0094666a0094896a0094f30000b4000000901f2003d5013f00104217ffb0",
+          "text_offset": 0,
+          "image_size": 38076416,
+          "flags": 10,
+          "ARM64_magic": "0x644d5241",
+          "pe_offset": 64,
+          "pe_machine": "0xaa64",
+          "pe_entry_RVA": 31176024,
+          "pe_size_of_image": 38076416,
+          "pe_size_of_headers": 65536,
+          "pe_sections": [
+            {
+              "name": ".text",
+              "virtual_size": 34734080,
+              "virtual_address": 65536,
+              "raw_size": 34734080,
+              "raw_offset": 65536,
+              "raw_end": 34799616,
+              "raw_within_file": true
+            },
+            {
+              "name": ".data",
+              "virtual_size": 3276800,
+              "virtual_address": 34799616,
+              "raw_size": 2464256,
+              "raw_offset": 34799616,
+              "raw_end": 37263872,
+              "raw_within_file": true
+            }
+          ]
+        }
+      },
+      "vendor_boot": {
+        "sha256": "e9729bd2cce1a90be16507afdf595d964a1b2ded949643ae146a3ecebf20cad6",
+        "masked_header_sha256": "11c27ba1cfecbd2a2759e4c022ec4c2e2bdab83014b8af548f39e02e9a1c3923",
+        "ramdisk_bytes": 3095470,
+        "cpio_entries": 99,
+        "KO_count": 86,
+        "non_KO_sha256": {
+          "avb": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "avb/q-gsi.avbpubkey": "07b37325316fd483765d474aafcaca908b4de4773e16ed87aed415c15f71fb98",
+          "avb/r-gsi.avbpubkey": "4706b8d2ffd46c5759d9431b8bf95f5c0544f4f6c87bbe35ff591325eb1783f5",
+          "avb/s-gsi.avbpubkey": "ec60e13d92331e2c2d5d1372a5d7f2131861dc602815fd87c0637d14790b4538",
+          "first_stage_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "first_stage_ramdisk/fstab.qcom": "c19019a181e72c4f773d5f3db29df03a2a153c85f15ac2487e97b76c02ace372",
+          "lib": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "lib/modules": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "lib/modules/modules.alias": "e738cd0e021cc4f09e94125f3171739b5fd7b55dbbeb734f90827f39719c9d69",
+          "lib/modules/modules.blocklist": "1fd4e3e5e5a13920c2fa75f0cdb7149869ceef6c194f2516ce977c0e492cb706",
+          "lib/modules/modules.dep": "90891ef7555a214b3e529af7f349dc2c3adf938c18803a7f111674faca1d974c",
+          "lib/modules/modules.load": "79425d5a2d38fab40415769ccd286d0735db9acaeb06f73d5d6abe74251b9c1a",
+          "lib/modules/modules.softdep": "7a57f3b3c275f877a786a05ab049c780288e40083425328b48c31d5075ea2526"
+        },
+        "DTB_sha256": "315dffd5efbf9d9f047231f71b06aa4c1b1a45b0af86d1679fe8d4052af6b618",
+        "table_masked_sha256": "e54bf6e78a0255752df6239205bf07791af138667ad121e1cd05c2cc0310bd58",
+        "bootconfig_sha256": "fbab70e49b81a2c679a7802d8e27712323ed79a2a7116bab037cf29b5198cba6"
+      },
+      "avb": {
+        "boot.img": {
+          "header": {
+            "magic": "41564230",
+            "required_libavb_version_major": 1,
+            "required_libavb_version_minor": 0,
+            "authentication_data_block_size": 320,
+            "auxiliary_data_block_size": 704,
+            "algorithm_type": 1,
+            "hash_offset": 0,
+            "hash_size": 32,
+            "signature_offset": 32,
+            "signature_size": 256,
+            "public_key_offset": 184,
+            "public_key_size": 520,
+            "public_key_metadata_offset": 704,
+            "public_key_metadata_size": 0,
+            "descriptors_offset": 0,
+            "descriptors_size": 184,
+            "rollback_index": 0,
+            "flags": 0,
+            "rollback_index_location": 0,
+            "release_string": "avbtool 1.2.0"
+          },
+          "key_sha256": "5ecab19376ee4217eaf88e43bd6c7656271e6a02f5f0f5096a79c8e66c6c6120",
+          "signature_valid": true,
+          "footer": {
+            "magic": "41564266",
+            "version_major": 1,
+            "version_minor": 0,
+            "original_image_size": 38649856,
+            "vbmeta_offset": 38649856,
+            "vbmeta_size": 1280
+          },
+          "descriptors": [
+            {
+              "type": "AvbHashDescriptor",
+              "encoded_sha256": "e56c85ee5d45337ff981af7b8a7a6bc9ca6cf668e51e2bcadf7ff95f35c5fb39",
+              "partition_name": "boot",
+              "image_size": 38649856,
+              "flags": 0,
+              "hash_algorithm": "sha256",
+              "payload_verified": true
+            }
+          ]
+        },
+        "vendor_boot.img": {
+          "header": {
+            "magic": "41564230",
+            "required_libavb_version_major": 1,
+            "required_libavb_version_minor": 0,
+            "authentication_data_block_size": 320,
+            "auxiliary_data_block_size": 768,
+            "algorithm_type": 1,
+            "hash_offset": 0,
+            "hash_size": 32,
+            "signature_offset": 32,
+            "signature_size": 256,
+            "public_key_offset": 192,
+            "public_key_size": 520,
+            "public_key_metadata_offset": 712,
+            "public_key_metadata_size": 0,
+            "descriptors_offset": 0,
+            "descriptors_size": 192,
+            "rollback_index": 0,
+            "flags": 0,
+            "rollback_index_location": 0,
+            "release_string": "avbtool 1.2.0"
+          },
+          "key_sha256": "5ecab19376ee4217eaf88e43bd6c7656271e6a02f5f0f5096a79c8e66c6c6120",
+          "signature_valid": true,
+          "footer": {
+            "magic": "41564266",
+            "version_major": 1,
+            "version_minor": 0,
+            "original_image_size": 5115904,
+            "vbmeta_offset": 5115904,
+            "vbmeta_size": 1344
+          },
+          "descriptors": [
+            {
+              "type": "AvbHashDescriptor",
+              "encoded_sha256": "15227dedf858e6f53d3720e46b4d1b5b052e632cb8b10ce9eb44fd964bbe28f3",
+              "partition_name": "vendor_boot",
+              "image_size": 5115904,
+              "flags": 0,
+              "hash_algorithm": "sha256",
+              "payload_verified": true
+            }
+          ]
+        },
+        "vbmeta.img": {
+          "header": {
+            "magic": "41564230",
+            "required_libavb_version_major": 1,
+            "required_libavb_version_minor": 0,
+            "authentication_data_block_size": 320,
+            "auxiliary_data_block_size": 5696,
+            "algorithm_type": 1,
+            "hash_offset": 0,
+            "hash_size": 32,
+            "signature_offset": 32,
+            "signature_size": 256,
+            "public_key_offset": 5144,
+            "public_key_size": 520,
+            "public_key_metadata_offset": 5664,
+            "public_key_metadata_size": 0,
+            "descriptors_offset": 0,
+            "descriptors_size": 5144,
+            "rollback_index": 0,
+            "flags": 0,
+            "rollback_index_location": 0,
+            "release_string": "avbtool 1.3.0"
+          },
+          "key_sha256": "5ecab19376ee4217eaf88e43bd6c7656271e6a02f5f0f5096a79c8e66c6c6120",
+          "signature_valid": true,
+          "footer": null,
+          "descriptors": [
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "9213cd8c86a8b5132431d688c201763dc18fabe996311f3fa38dcc12d30548d1"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "55674431b47bfa866f92120712c92da00afb1a6ebb176fcdf2fda259aabd1146"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "ca0ed5f104bc64c9deb9030ee0cc1d8fe3aa7809a95eda642c87d279225d5285"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "ca0ed5f104bc64c9deb9030ee0cc1d8fe3aa7809a95eda642c87d279225d5285"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "2a6218d85774d18bb1be7c43733b4ae669b3913611662dd416ad4a20da2ec2b4"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "b270e2b59082f92ec30bb4e2819343bbf4072e5e024c175ec9101dc84952887e"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "fa2968f12fec5ab4a59b35174f4382a327c87c9dafbb253cca5f6e8078e60c73"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "ea458d3357aabd29cb3b491f43230f975a0541e71598a1cc1be0ae5e83bb0db9"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "360cea0ccbf827550695d91728d7b74c2dd7db24a366640526703b805562ca13"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "d67c1963ca381883052a292df9fa30c13d21e63ea85f0aae623b3a3d9d4f7fec"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "5658fbc17b9213a50d13a3187fc3f1ae1f19ac8d28f2343d9c487d888c530d62"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "d88625979122e107a0d99e63f0f4c4ffeec6b7a8204a16f09173f58cfecd8e7d"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "170fa945960a494d557e244ebe80dc3f427830eba11f1eb782c6474eaafdd1a6"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "170fa945960a494d557e244ebe80dc3f427830eba11f1eb782c6474eaafdd1a6"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "40703265b6fe283c977b4ec185d73f28ee2fdac687181df167f1960ecff31c0f"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "f11c7c09981ee50dc550aaf77e916bcce99af6adfb339ae892dcb0b32968a0fb"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "4d5d27c796eeacd43115edffc086a42ae72499991018e9a05db9278286d8702b"
+            },
+            {
+              "type": "AvbChainPartitionDescriptor",
+              "encoded_sha256": "b66ae306add8232dd2bf3033c5125d2a7e2c97d7a8b25be4b557d9bb572a3b0c",
+              "partition_name": "recovery",
+              "rollback_index_location": 1
+            },
+            {
+              "type": "AvbChainPartitionDescriptor",
+              "encoded_sha256": "f822314455d2a010009432bb4c16b1d01f6c694802cae9fe220ce4234c180404",
+              "partition_name": "vbmeta_system",
+              "rollback_index_location": 2
+            },
+            {
+              "type": "AvbHashDescriptor",
+              "encoded_sha256": "e56c85ee5d45337ff981af7b8a7a6bc9ca6cf668e51e2bcadf7ff95f35c5fb39",
+              "partition_name": "boot",
+              "image_size": 38649856,
+              "flags": 0,
+              "hash_algorithm": "sha256",
+              "payload_verified": true
+            },
+            {
+              "type": "AvbHashDescriptor",
+              "encoded_sha256": "35fdfc5c2de1a642e93dbbda9af2665c6998cab35aba0a0a28e0be6a991998b5",
+              "partition_name": "dtbo",
+              "image_size": 2727936,
+              "flags": 0,
+              "hash_algorithm": "sha256",
+              "payload_verified": true
+            },
+            {
+              "type": "AvbHashDescriptor",
+              "encoded_sha256": "15227dedf858e6f53d3720e46b4d1b5b052e632cb8b10ce9eb44fd964bbe28f3",
+              "partition_name": "vendor_boot",
+              "image_size": 5115904,
+              "flags": 0,
+              "hash_algorithm": "sha256",
+              "payload_verified": true
+            },
+            {
+              "type": "AvbHashtreeDescriptor",
+              "encoded_sha256": "ae0946c676248a35ddc3265e726297975d91569d11ff58aecbf045e2eb90853c",
+              "partition_name": "mi_ext",
+              "image_size": 193470464,
+              "flags": 0,
+              "hash_algorithm": "sha256"
+            },
+            {
+              "type": "AvbHashtreeDescriptor",
+              "encoded_sha256": "70240f1e5383634d530896b4e0a85a5e3ab0eb6cf3eeb80ac8ac7bd08b48f5a6",
+              "partition_name": "odm",
+              "image_size": 23371776,
+              "flags": 0,
+              "hash_algorithm": "sha256"
+            },
+            {
+              "type": "AvbHashtreeDescriptor",
+              "encoded_sha256": "38bd26bfe5d4c44d488e853237267ad2e44977aa0c22d1bd06f512a7d3e4701f",
+              "partition_name": "vendor",
+              "image_size": 1602777088,
+              "flags": 0,
+              "hash_algorithm": "sha256"
+            },
+            {
+              "type": "AvbHashtreeDescriptor",
+              "encoded_sha256": "e2007922ea01446e26d62f747c0dacf0df0690685bb9189aa6a66a6c8e0d2083",
+              "partition_name": "vendor_dlkm",
+              "image_size": 32784384,
+              "flags": 0,
+              "hash_algorithm": "sha256"
+            }
+          ]
+        }
+      }
+    },
+    "candidate-new-kernel-final": {
+      "boot": {
+        "sha256": "5cdd217a6078ec3fc2a722fd253ff20b221e13e21812e0c832452a32ac21264e",
+        "header_version": 4,
+        "header_bytes": 1584,
+        "masked_header_sha256": "747cd82d96d798899b4b76f883eb62b5899d94cd14a4134ced0585107f27ce56",
+        "ramdisk_sha256": "9cce5e72d95d18a7947697b41b34cee1bde57dd93a22152e70146126f2053ac6",
+        "ramdisk_bytes": 1380093,
+        "kernel": {
+          "bytes": 51375728,
+          "sha256": "23d2222b853f5cfe3db9767b780fc7c8034dd1c9117ad50581888cec20341fb8",
+          "first64": "4d5a40faffdfc214000000000000000000807c03000000000a0000000000000000000000000000000000000000000000000000000000000041524d6440000000",
+          "code0": "0xfa405a4d",
+          "code1": "0x14c2dfff",
+          "code1_is_unconditional_B": true,
+          "branch_target": 51085312,
+          "branch_target_inside_file": true,
+          "entry_bytes": "e9030091ebfffff06b4116916b0120917f010091e92bbfa9b50000145f0000f1",
+          "text_offset": 0,
+          "image_size": 58490880,
+          "flags": 10,
+          "ARM64_magic": "0x644d5241",
+          "pe_offset": 64,
+          "pe_machine": "0xaa64",
+          "pe_entry_RVA": 30588672,
+          "pe_size_of_image": 58195968,
+          "pe_size_of_headers": 65536,
+          "pe_sections": [
+            {
+              "name": ".text",
+              "virtual_size": 34144256,
+              "virtual_address": 65536,
+              "raw_size": 34144256,
+              "raw_offset": 65536,
+              "raw_end": 34209792,
+              "raw_within_file": true
+            },
+            {
+              "name": ".data",
+              "virtual_size": 23986176,
+              "virtual_address": 34209792,
+              "raw_size": 16869888,
+              "raw_offset": 34209792,
+              "raw_end": 51079680,
+              "raw_within_file": true
+            }
+          ]
+        }
+      },
+      "vendor_boot": {
+        "sha256": "931ac12c7004359dd999a9879c0ba830a6041feb604cb36c77e854ed5189567c",
+        "masked_header_sha256": "11c27ba1cfecbd2a2759e4c022ec4c2e2bdab83014b8af548f39e02e9a1c3923",
+        "ramdisk_bytes": 28497098,
+        "cpio_entries": 99,
+        "KO_count": 86,
+        "non_KO_sha256": {
+          "avb": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "avb/q-gsi.avbpubkey": "07b37325316fd483765d474aafcaca908b4de4773e16ed87aed415c15f71fb98",
+          "avb/r-gsi.avbpubkey": "4706b8d2ffd46c5759d9431b8bf95f5c0544f4f6c87bbe35ff591325eb1783f5",
+          "avb/s-gsi.avbpubkey": "ec60e13d92331e2c2d5d1372a5d7f2131861dc602815fd87c0637d14790b4538",
+          "first_stage_ramdisk": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "first_stage_ramdisk/fstab.qcom": "c19019a181e72c4f773d5f3db29df03a2a153c85f15ac2487e97b76c02ace372",
+          "lib": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "lib/modules": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "lib/modules/modules.alias": "44c35e806c5a7b15883f1f5cc2700e8ae797de08f6421500ba75cab44d9970fe",
+          "lib/modules/modules.blocklist": "1fd4e3e5e5a13920c2fa75f0cdb7149869ceef6c194f2516ce977c0e492cb706",
+          "lib/modules/modules.dep": "540a6ed6a91b8bb3cbb1b8f253282f755912fc6208a59084a49b8ea1a3f66794",
+          "lib/modules/modules.load": "79425d5a2d38fab40415769ccd286d0735db9acaeb06f73d5d6abe74251b9c1a",
+          "lib/modules/modules.softdep": "f5cfe126a69a75cc6f98dee0850e6a3ea78a5713807c0fcc1aa51b93c5de3464"
+        },
+        "DTB_sha256": "315dffd5efbf9d9f047231f71b06aa4c1b1a45b0af86d1679fe8d4052af6b618",
+        "table_masked_sha256": "e54bf6e78a0255752df6239205bf07791af138667ad121e1cd05c2cc0310bd58",
+        "bootconfig_sha256": "fbab70e49b81a2c679a7802d8e27712323ed79a2a7116bab037cf29b5198cba6"
+      },
+      "avb": {
+        "boot.img": {
+          "header": {
+            "magic": "41564230",
+            "required_libavb_version_major": 1,
+            "required_libavb_version_minor": 0,
+            "authentication_data_block_size": 320,
+            "auxiliary_data_block_size": 704,
+            "algorithm_type": 1,
+            "hash_offset": 0,
+            "hash_size": 32,
+            "signature_offset": 32,
+            "signature_size": 256,
+            "public_key_offset": 184,
+            "public_key_size": 520,
+            "public_key_metadata_offset": 704,
+            "public_key_metadata_size": 0,
+            "descriptors_offset": 0,
+            "descriptors_size": 184,
+            "rollback_index": 0,
+            "flags": 0,
+            "rollback_index_location": 0,
+            "release_string": "avbtool 1.2.0"
+          },
+          "key_sha256": "5ecab19376ee4217eaf88e43bd6c7656271e6a02f5f0f5096a79c8e66c6c6120",
+          "signature_valid": true,
+          "footer": {
+            "magic": "41564266",
+            "version_major": 1,
+            "version_minor": 0,
+            "original_image_size": 52760576,
+            "vbmeta_offset": 52760576,
+            "vbmeta_size": 1280
+          },
+          "descriptors": [
+            {
+              "type": "AvbHashDescriptor",
+              "encoded_sha256": "af5e5da8e4ed6182be5847deee10174cdd25c1ce03a9dc769b8bb15e46dfb9c2",
+              "partition_name": "boot",
+              "image_size": 52760576,
+              "flags": 0,
+              "hash_algorithm": "sha256",
+              "payload_verified": true
+            }
+          ]
+        },
+        "vendor_boot.img": {
+          "header": {
+            "magic": "41564230",
+            "required_libavb_version_major": 1,
+            "required_libavb_version_minor": 0,
+            "authentication_data_block_size": 320,
+            "auxiliary_data_block_size": 768,
+            "algorithm_type": 1,
+            "hash_offset": 0,
+            "hash_size": 32,
+            "signature_offset": 32,
+            "signature_size": 256,
+            "public_key_offset": 192,
+            "public_key_size": 520,
+            "public_key_metadata_offset": 712,
+            "public_key_metadata_size": 0,
+            "descriptors_offset": 0,
+            "descriptors_size": 192,
+            "rollback_index": 0,
+            "flags": 0,
+            "rollback_index_location": 0,
+            "release_string": "avbtool 1.2.0"
+          },
+          "key_sha256": "5ecab19376ee4217eaf88e43bd6c7656271e6a02f5f0f5096a79c8e66c6c6120",
+          "signature_valid": true,
+          "footer": {
+            "magic": "41564266",
+            "version_major": 1,
+            "version_minor": 0,
+            "original_image_size": 30519296,
+            "vbmeta_offset": 30519296,
+            "vbmeta_size": 1344
+          },
+          "descriptors": [
+            {
+              "type": "AvbHashDescriptor",
+              "encoded_sha256": "827707289502c8b1b9350254ba413643570091be72108ad4760ae3cbe8661ea9",
+              "partition_name": "vendor_boot",
+              "image_size": 30519296,
+              "flags": 0,
+              "hash_algorithm": "sha256",
+              "payload_verified": true
+            }
+          ]
+        },
+        "vbmeta.img": {
+          "header": {
+            "magic": "41564230",
+            "required_libavb_version_major": 1,
+            "required_libavb_version_minor": 0,
+            "authentication_data_block_size": 320,
+            "auxiliary_data_block_size": 5696,
+            "algorithm_type": 1,
+            "hash_offset": 0,
+            "hash_size": 32,
+            "signature_offset": 32,
+            "signature_size": 256,
+            "public_key_offset": 5144,
+            "public_key_size": 520,
+            "public_key_metadata_offset": 5664,
+            "public_key_metadata_size": 0,
+            "descriptors_offset": 0,
+            "descriptors_size": 5144,
+            "rollback_index": 0,
+            "flags": 0,
+            "rollback_index_location": 0,
+            "release_string": "avbtool 1.3.0"
+          },
+          "key_sha256": "5ecab19376ee4217eaf88e43bd6c7656271e6a02f5f0f5096a79c8e66c6c6120",
+          "signature_valid": true,
+          "footer": null,
+          "descriptors": [
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "9213cd8c86a8b5132431d688c201763dc18fabe996311f3fa38dcc12d30548d1"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "55674431b47bfa866f92120712c92da00afb1a6ebb176fcdf2fda259aabd1146"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "ca0ed5f104bc64c9deb9030ee0cc1d8fe3aa7809a95eda642c87d279225d5285"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "ca0ed5f104bc64c9deb9030ee0cc1d8fe3aa7809a95eda642c87d279225d5285"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "2a6218d85774d18bb1be7c43733b4ae669b3913611662dd416ad4a20da2ec2b4"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "b270e2b59082f92ec30bb4e2819343bbf4072e5e024c175ec9101dc84952887e"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "fa2968f12fec5ab4a59b35174f4382a327c87c9dafbb253cca5f6e8078e60c73"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "ea458d3357aabd29cb3b491f43230f975a0541e71598a1cc1be0ae5e83bb0db9"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "360cea0ccbf827550695d91728d7b74c2dd7db24a366640526703b805562ca13"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "d67c1963ca381883052a292df9fa30c13d21e63ea85f0aae623b3a3d9d4f7fec"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "5658fbc17b9213a50d13a3187fc3f1ae1f19ac8d28f2343d9c487d888c530d62"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "d88625979122e107a0d99e63f0f4c4ffeec6b7a8204a16f09173f58cfecd8e7d"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "170fa945960a494d557e244ebe80dc3f427830eba11f1eb782c6474eaafdd1a6"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "170fa945960a494d557e244ebe80dc3f427830eba11f1eb782c6474eaafdd1a6"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "40703265b6fe283c977b4ec185d73f28ee2fdac687181df167f1960ecff31c0f"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "f11c7c09981ee50dc550aaf77e916bcce99af6adfb339ae892dcb0b32968a0fb"
+            },
+            {
+              "type": "AvbPropertyDescriptor",
+              "encoded_sha256": "4d5d27c796eeacd43115edffc086a42ae72499991018e9a05db9278286d8702b"
+            },
+            {
+              "type": "AvbChainPartitionDescriptor",
+              "encoded_sha256": "b66ae306add8232dd2bf3033c5125d2a7e2c97d7a8b25be4b557d9bb572a3b0c",
+              "partition_name": "recovery",
+              "rollback_index_location": 1
+            },
+            {
+              "type": "AvbChainPartitionDescriptor",
+              "encoded_sha256": "f822314455d2a010009432bb4c16b1d01f6c694802cae9fe220ce4234c180404",
+              "partition_name": "vbmeta_system",
+              "rollback_index_location": 2
+            },
+            {
+              "type": "AvbHashDescriptor",
+              "encoded_sha256": "af5e5da8e4ed6182be5847deee10174cdd25c1ce03a9dc769b8bb15e46dfb9c2",
+              "partition_name": "boot",
+              "image_size": 52760576,
+              "flags": 0,
+              "hash_algorithm": "sha256",
+              "payload_verified": true
+            },
+            {
+              "type": "AvbHashDescriptor",
+              "encoded_sha256": "35fdfc5c2de1a642e93dbbda9af2665c6998cab35aba0a0a28e0be6a991998b5",
+              "partition_name": "dtbo",
+              "image_size": 2727936,
+              "flags": 0,
+              "hash_algorithm": "sha256",
+              "payload_verified": true
+            },
+            {
+              "type": "AvbHashDescriptor",
+              "encoded_sha256": "827707289502c8b1b9350254ba413643570091be72108ad4760ae3cbe8661ea9",
+              "partition_name": "vendor_boot",
+              "image_size": 30519296,
+              "flags": 0,
+              "hash_algorithm": "sha256",
+              "payload_verified": true
+            },
+            {
+              "type": "AvbHashtreeDescriptor",
+              "encoded_sha256": "ae0946c676248a35ddc3265e726297975d91569d11ff58aecbf045e2eb90853c",
+              "partition_name": "mi_ext",
+              "image_size": 193470464,
+              "flags": 0,
+              "hash_algorithm": "sha256"
+            },
+            {
+              "type": "AvbHashtreeDescriptor",
+              "encoded_sha256": "70240f1e5383634d530896b4e0a85a5e3ab0eb6cf3eeb80ac8ac7bd08b48f5a6",
+              "partition_name": "odm",
+              "image_size": 23371776,
+              "flags": 0,
+              "hash_algorithm": "sha256"
+            },
+            {
+              "type": "AvbHashtreeDescriptor",
+              "encoded_sha256": "38bd26bfe5d4c44d488e853237267ad2e44977aa0c22d1bd06f512a7d3e4701f",
+              "partition_name": "vendor",
+              "image_size": 1602777088,
+              "flags": 0,
+              "hash_algorithm": "sha256"
+            },
+            {
+              "type": "AvbHashtreeDescriptor",
+              "encoded_sha256": "9ca49ec0ff1ce31b804e11813a4c6927bae319f8c455283815753a23cb49452b",
+              "partition_name": "vendor_dlkm",
+              "image_size": 307503104,
+              "flags": 0,
+              "hash_algorithm": "sha256"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "config_diff": {
+    "CONFIG_ARCH_CAPE": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_ARCH_WAIPIO": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_ARM_QCOM_CPUFREQ_HW": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_ARM_QCOM_CPUFREQ_HW_DEBUG": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_ARM_SMMU": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_ARM_SMMU_CONTEXT_FAULT_RETRY": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_ARM_SMMU_DISABLE_BYPASS_BY_DEFAULT": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_ARM_SMMU_QCOM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_BQ_FG_UPDATE": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_BQ_FUEL_GAUGE": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_CFG80211": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_CFG80211_CRDA_SUPPORT": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_CFG80211_DEFAULT_PS": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_CFG80211_REQUIRE_SIGNED_REGDB": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_CFG80211_USE_KERNEL_REGDB_KEYS": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_CHR_DEV_SG": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_COMMON_CLK_QCOM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_CORESIGHT": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_CORESIGHT_CSR": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_CORESIGHT_CTI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_CORESIGHT_DUMMY": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_CORESIGHT_LINKS_AND_SINKS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_CORESIGHT_LINK_AND_SINK_TMC": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_CORESIGHT_REMOTE_ETM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_CORESIGHT_STM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_CORESIGHT_TGU": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_CORESIGHT_TPDA": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_CORESIGHT_TPDM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_CPU_IDLE_GOV_QCOM_LPM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_CRYPTO_DEV_QCOM_RNG": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_DEVFREQ_GOV_QCOM_ADRENO_TZ": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_DEVFREQ_GOV_QCOM_GPUBW_MON": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_DRM_DISPLAY_DP_HELPER": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_DRM_DISPLAY_HELPER": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_DRM_DP_AUX_BUS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_DRM_LONTIUM_LT9611UXC": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_DRM_MSM_HELPER": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_DYNAMIC_DEBUG": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_EDAC_QCOM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_FINGERPRINT_FPC_1540": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_FINGERPRINT_GOODIX_TEE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_FW_LOADER_DEBUG": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_GENERIC_TRACER": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_GH_ARM64_DRV": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_GH_CTRL": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_GH_DBL": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_GH_IRQ_LEND": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_GH_MEM_NOTIFIER": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_GH_MSGQ": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_GH_RM_DRV": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_GH_SECURE_VM_LOADER": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_GH_VIRT_WATCHDOG": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_GUNYAH_DRIVERS": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_HAVE_CHARGE_TEMP": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_HVC_GUNYAH": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_HWMON": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_HWSPINLOCK_QCOM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_I2C_EUSB2_REPEATER": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_I2C_MSM_GENI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_I3C_MASTER_MSM_GENI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_INPUT_AW862XX_HAPTIC": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_INPUT_AW86927_HAPTIC": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_INPUT_FINGERPRINT": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_INPUT_PM8941_PWRKEY": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_INPUT_QCOM_HV_HAPTICS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_INTERCONNECT_QCOM_BCM_VOTER": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_INTERCONNECT_QCOM_DEBUG": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_INTERCONNECT_QCOM_QOS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_INTERCONNECT_QCOM_RPMH": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_INTERCONNECT_QCOM_RPMH_POSSIBLE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_INTERCONNECT_QCOM_WAIPIO": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_IOMMU_IO_PGTABLE_FAST": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_IPC_LOGGING": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_IPC_LOG_MINIDUMP_BUFFERS": {
+      "baseline": "n",
+      "new": "16"
+    },
+    "CONFIG_IR_SPI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_KPM": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_KSU_FEATURE_ADBROOT": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_KSU_SUSFS": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_KSU_SUSFS_ENABLE_LOG": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_KSU_SUSFS_HIDE_KSU_SUSFS_SYMBOLS": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_KSU_SUSFS_OPEN_REDIRECT": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_KSU_SUSFS_PRIORITY_UID_FILTER": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_KSU_SUSFS_SPOOF_CMDLINE_OR_BOOTCONFIG": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_KSU_SUSFS_SPOOF_UNAME": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_KSU_SUSFS_SUS_KSTAT": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_KSU_SUSFS_SUS_MAP": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_KSU_SUSFS_SUS_MOUNT": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_KSU_SUSFS_SUS_PATH": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_LDO_WL2866D": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_LEDS_QPNP_VIBRATOR_LDO": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_LEDS_QTI_FLASH": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_LEDS_QTI_TRI_LED": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_LOG_BUF_SHIFT": {
+      "baseline": "17",
+      "new": "22"
+    },
+    "CONFIG_MAC80211": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MAC80211_HAS_RC": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_MAC80211_RC_DEFAULT": {
+      "baseline": "n",
+      "new": "\"minstrel_ht\""
+    },
+    "CONFIG_MAC80211_RC_DEFAULT_MINSTREL": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_MAC80211_RC_MINSTREL": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_MEM_SHARE_QMI_SERVICE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MFD_I2C_PMIC": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MFD_SPMI_PMIC": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MHI_BUS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MHI_BUS_MISC": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_MHI_UCI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MINIDUMP_MAX_ENTRIES": {
+      "baseline": "n",
+      "new": "200"
+    },
+    "CONFIG_MI_HARDWARE_ID": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MI_THERMAL_INTERFACE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MI_THERMAL_MULTI_CHARGE": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_MI_WIRELESS": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_MMC_CQHCI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MMC_CRYPTO_QTI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MMC_SDHCI_MSM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MSM_BOOT_STATS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MSM_CORE_HANG_DETECT": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MSM_GPI_DMA": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MSM_HSUSB_PHY": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MSM_PERFORMANCE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MSM_QMP": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MSM_RDBG": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MSM_SYSSTATS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MSM_TMECOM_QMP": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MTD": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MTD_BLKDEVS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MTD_BLOCK": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MTD_BLOCK2MTD": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MTD_CFI_I1": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_MTD_CFI_I2": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_MTD_MAP_BANK_WIDTH_1": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_MTD_MAP_BANK_WIDTH_2": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_MTD_MAP_BANK_WIDTH_4": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_MTD_OF_PARTS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_MTD_OOPS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_NL80211_TESTMODE": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_NOP_USB_XCEIV": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_NVMEM_QCOM_QFPROM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_NVMEM_SPMI_SDAM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_PAHOLE_VERSION": {
+      "baseline": "125",
+      "new": "131"
+    },
+    "CONFIG_PANIC_TIMEOUT": {
+      "baseline": "-1",
+      "new": "0"
+    },
+    "CONFIG_PCI_MSM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_PDR_INDICATION_NOTIF_TIMEOUT": {
+      "baseline": "3000",
+      "new": "9000"
+    },
+    "CONFIG_PHY_QCOM_UFS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_PHY_QCOM_UFS_V4_CAPE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_PHY_QCOM_UFS_V4_WAIPIO": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_PINCTRL_MSM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_PINCTRL_QCOM_SPMI_PMIC": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_PINCTRL_WAIPIO": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_POWER_RESET_QCOM_DOWNLOAD_MODE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_POWER_RESET_QCOM_DOWNLOAD_MODE_DEFAULT": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_POWER_RESET_QCOM_PON": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_POWER_RESET_QCOM_REBOOT_REASON": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_PWM_QTI_LPG": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_ADSP_SLEEPMON": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_AOSS_QMP": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_BAM_DMA": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_BWMON": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_CDSP_RM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_CLK_RPMH": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_COMMAND_DB": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_CPUCP": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_CPUSS_SLEEP_STATS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_CPU_VENDOR_HOOKS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_DCC_V2": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_DCVS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_DCVS_FP": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_DEBUG_SYMBOL": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_DMABUF_HEAPS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_DMABUF_HEAPS_CARVEOUT": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_DMABUF_HEAPS_CMA": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_DMABUF_HEAPS_PAGE_POOL_REFILL": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_DMABUF_HEAPS_SYSTEM": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_DMABUF_HEAPS_SYSTEM_SECURE": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_EUD": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_FORCE_WDOG_BITE_ON_PANIC": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_FSA4480_I2C": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_GDSC_REGULATOR": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_GLINK": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_GLINK_PKT": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_HUNG_TASK_ENH": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_INLINE_CRYPTO_ENGINE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_IOMMU_DEBUG": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_IOMMU_UTIL": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_IPCC": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_IRQ_STAT": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_LAZY_MAPPING": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_LLCC": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_LLCC_PERFMON": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_LLCC_PMU": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_LOGBUF_VENDOR_HOOKS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_MDT_LOADER": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_MEMLAT": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_MEMORY_DUMP_V2": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_MEM_BUF": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_MEM_BUF_DEV": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_MEM_HOOKS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_MINIDUMP": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_MINIDUMP_FTRACE": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_MINIDUMP_PANIC_DUMP": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_MINIDUMP_PANIC_KTASK_STACK": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_MINIDUMP_PSTORE": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_PANEL_EVENT_NOTIFIER": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_PANIC_ON_NOTIF_TIMEOUT": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_PANIC_ON_PDR_NOTIF_TIMEOUT": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_PDC": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_PDR_HELPERS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_PDR_MSG": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_PD_MAPPER": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_PIL_INFO": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_PMU_LIB": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_Q6V5_COMMON": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_Q6V5_PAS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_QMI_HELPERS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_RAMDUMP": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_RPMH": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_RPMH_TIMEOUT": {
+      "baseline": "n",
+      "new": "5000"
+    },
+    "CONFIG_QCOM_RPROC_COMMON": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_RUN_QUEUE_STATS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_SCM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_SECURE_BUFFER": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_SHOW_RESUME_IRQ": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_SMEM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_SMP2P": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_SMP2P_SLEEPSTATE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_SOCINFO": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_SOC_WATCHDOG": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_SPMI_ADC5": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_SPMI_ADC_TM5": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_SPMI_TEMP_ALARM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_SPSS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_SPSS_AC_RESTRICTION": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_STATS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_SYSMON": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_SYSMON_SUBSYSTEM_STATS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_TSENS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_VADC_COMMON": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QCOM_WATCHDOG_BARK_TIME": {
+      "baseline": "n",
+      "new": "11000"
+    },
+    "CONFIG_QCOM_WATCHDOG_IPI_PING": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_WATCHDOG_PET_TIME": {
+      "baseline": "n",
+      "new": "9360"
+    },
+    "CONFIG_QCOM_WATCHDOG_WAKEUP_ENABLE": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QCOM_WDT_CORE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QPNP_PBS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QRTR": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QRTR_GUNYAH": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QRTR_MHI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QRTR_NODE_ID": {
+      "baseline": "n",
+      "new": "1"
+    },
+    "CONFIG_QRTR_SMD": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QRTR_WAKEUP_MS": {
+      "baseline": "n",
+      "new": "0"
+    },
+    "CONFIG_QSEE_IPC_IRQ_BRIDGE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTEE_SHM_BRIDGE": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_QTI_ALTMODE_GLINK": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_BATTERY_CHARGER": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_BATTERY_GLINK_DEBUG": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_BCL_PMIC5": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_BCL_SOC_DRIVER": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_CHARGER_ULOG_GLINK": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_CPUCP_LOG": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_CPUFREQ_CDEV": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_CPU_HOTPLUG_COOLING_DEVICE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_CPU_PAUSE_COOLING_DEVICE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_CPU_VOLTAGE_COOLING_DEVICE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_DDR_COOLING_DEVICE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_DEVFREQ_CDEV": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_IOMMU_SUPPORT": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_PMIC_GLINK": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_PMIC_PON_LOG": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_POLICY_ENGINE_SENSOR": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_QMI_COOLING_DEVICE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_QMI_SENSOR_V2": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_SDPM_CLOCK_MONITOR": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_SYS_PM_VX": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_THERMAL_LIMITS_DCVS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_QTI_USERSPACE_CDEV": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_REBOOT_MODE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_REGMAP_QTI_DEBUGFS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_REGULATOR_DEBUG_CONTROL": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_REGULATOR_FAN53555": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_REGULATOR_PROXY_CONSUMER": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_REGULATOR_QCOM_AMOLED": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_REGULATOR_QCOM_PM8008": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_REGULATOR_QTI_FIXED_VOLTAGE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_REGULATOR_RPMH": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_REGULATOR_STUB": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_REGULATOR_WL2866D": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_RPMSG_QCOM_GLINK": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_RPMSG_QCOM_GLINK_SMEM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_RPMSG_QCOM_GLINK_SPSS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_RPMSG_QCOM_SMD": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_RPROC_SSR_NOTIF_TIMEOUT": {
+      "baseline": "10000",
+      "new": "20000"
+    },
+    "CONFIG_RPROC_SYSMON_NOTIF_TIMEOUT": {
+      "baseline": "10000",
+      "new": "20000"
+    },
+    "CONFIG_RTC_DRV_PM8XXX": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SCHED_WALT": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SCSI_UFS_CRYPTO_QTI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SCSI_UFS_QCOM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SENSORS_QTI_AMOLED_ECM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SENSORS_SSC": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SERIAL_MSM_GENI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SHOW_SUSPEND_EPOCH": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SLIMBUS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SLIM_QCOM_NGD_CTRL": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SM_CAMCC_WAIPIO": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SM_DEBUGCC_WAIPIO": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SM_DISPCC_WAIPIO": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SM_GCC_WAIPIO": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SM_GPUCC_WAIPIO": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SM_VIDEOCC_WAIPIO": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SND_SOC_HDMI_CODEC": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SND_USB_AUDIO_QMI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SPI_MSM_GENI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SPMI_MSM_PMIC_ARB": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SPMI_MSM_PMIC_ARB_DEBUG": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SPS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_SPS_SUPPORT_NDP_BAM": {
+      "baseline": "n",
+      "new": "y"
+    },
+    "CONFIG_STM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_STMVL53L5": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_STM_PROTO_BASIC": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_STM_PROTO_OST": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_STM_SOURCE_CONSOLE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_STM_SOURCE_FTRACE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_TOUCHSCREEN_ATMEL_MXT": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_TOUCHSCREEN_ST_FTS_V521_SPI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_TOUCHSCREEN_SYNAPTICS_TCM_CORE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_TOUCHSCREEN_SYNAPTICS_TCM_REFLASH": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_TOUCHSCREEN_SYNAPTICS_TCM_S3907": {
+      "baseline": "y",
+      "new": "m"
+    },
+    "CONFIG_TOUCHSCREEN_SYNAPTICS_TCM_SPI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_TOUCHSCREEN_XIAOMI_TOUCHFEATURE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_UCSI_QTI_GLINK": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_UIO_MSM_SHAREDMEM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_BAM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_CONFIGFS_F_CCID": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_CONFIGFS_F_CDEV": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_CONFIGFS_F_GSI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_CONFIGFS_F_QDSS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_DWC3_HAPS": {
+      "baseline": "y",
+      "new": "n"
+    },
+    "CONFIG_USB_DWC3_MSM": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_DWC3_OF_SIMPLE": {
+      "baseline": "y",
+      "new": "n"
+    },
+    "CONFIG_USB_DWC3_QCOM": {
+      "baseline": "y",
+      "new": "n"
+    },
+    "CONFIG_USB_EHSET_TEST_FIXTURE": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_F_CCID": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_F_CDEV": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_F_FS_IPC_LOGGING": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_F_GSI": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_F_QDSS": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_LINK_LAYER_TEST": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_MSM_EUSB2_PHY": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_MSM_SSPHY_QMP": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_QCOM_EMU_PHY": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_REDRIVER": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_REDRIVER_NB7VPQ904M": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_REPEATER": {
+      "baseline": "n",
+      "new": "m"
+    },
+    "CONFIG_USB_XHCI_SIDEBAND": {
+      "baseline": "n",
+      "new": "m"
+    }
+  },
+  "KPM": {
+    "raw": {
+      "bytes": 51079680,
+      "sha256": "c8b4d097c9271ad9ece374a29942fe19e1b21dadee38ca2008c0f3f7ffffbfc0",
+      "first64": "4d5a40fa19087314000000000000000000007803000000000a0000000000000000000000000000000000000000000000000000000000000041524d6440000000",
+      "code0": "0xfa405a4d",
+      "code1": "0x14730819",
+      "code1_is_unconditional_B": true,
+      "branch_target": 30154856,
+      "branch_target_inside_file": true,
+      "entry_bytes": "876200949b620094be620094f30000b4000000901f2003d5013f0010a21bfff0",
+      "text_offset": 0,
+      "image_size": 58195968,
+      "flags": 10,
+      "ARM64_magic": "0x644d5241",
+      "pe_offset": 64,
+      "pe_machine": "0xaa64",
+      "pe_entry_RVA": 30588672,
+      "pe_size_of_image": 58195968,
+      "pe_size_of_headers": 65536,
+      "pe_sections": [
+        {
+          "name": ".text",
+          "virtual_size": 34144256,
+          "virtual_address": 65536,
+          "raw_size": 34144256,
+          "raw_offset": 65536,
+          "raw_end": 34209792,
+          "raw_within_file": true
+        },
+        {
+          "name": ".data",
+          "virtual_size": 23986176,
+          "virtual_address": 34209792,
+          "raw_size": 16869888,
+          "raw_offset": 34209792,
+          "raw_end": 51079680,
+          "raw_within_file": true
+        }
+      ]
+    },
+    "post": {
+      "bytes": 51375728,
+      "sha256": "23d2222b853f5cfe3db9767b780fc7c8034dd1c9117ad50581888cec20341fb8",
+      "first64": "4d5a40faffdfc214000000000000000000807c03000000000a0000000000000000000000000000000000000000000000000000000000000041524d6440000000",
+      "code0": "0xfa405a4d",
+      "code1": "0x14c2dfff",
+      "code1_is_unconditional_B": true,
+      "branch_target": 51085312,
+      "branch_target_inside_file": true,
+      "entry_bytes": "e9030091ebfffff06b4116916b0120917f010091e92bbfa9b50000145f0000f1",
+      "text_offset": 0,
+      "image_size": 58490880,
+      "flags": 10,
+      "ARM64_magic": "0x644d5241",
+      "pe_offset": 64,
+      "pe_machine": "0xaa64",
+      "pe_entry_RVA": 30588672,
+      "pe_size_of_image": 58195968,
+      "pe_size_of_headers": 65536,
+      "pe_sections": [
+        {
+          "name": ".text",
+          "virtual_size": 34144256,
+          "virtual_address": 65536,
+          "raw_size": 34144256,
+          "raw_offset": 65536,
+          "raw_end": 34209792,
+          "raw_within_file": true
+        },
+        {
+          "name": ".data",
+          "virtual_size": 23986176,
+          "virtual_address": 34209792,
+          "raw_size": 16869888,
+          "raw_offset": 34209792,
+          "raw_end": 51079680,
+          "raw_within_file": true
+        }
+      ]
+    },
+    "embedded_post_exact": true,
+    "changed_ranges_inside_original_file": [
+      [
+        4,
+        7
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        15722316,
+        15722318
+      ],
+      [
+        15722624,
+        15722626
+      ],
+      [
+        15722664,
+        15722666
+      ],
+      [
+        15723348,
+        15723350
+      ],
+      [
+        15723504,
+        15723506
+      ],
+      [
+        15723896,
+        15723898
+      ],
+      [
+        15723936,
+        15723938
+      ],
+      [
+        15724204,
+        15724206
+      ],
+      [
+        15724216,
+        15724218
+      ],
+      [
+        15724520,
+        15724522
+      ],
+      [
+        15724592,
+        15724594
+      ],
+      [
+        15725096,
+        15725098
+      ],
+      [
+        15725316,
+        15725318
+      ],
+      [
+        15725504,
+        15725506
+      ],
+      [
+        15725608,
+        15725610
+      ],
+      [
+        15725640,
+        15725642
+      ],
+      [
+        15725748,
+        15725750
+      ],
+      [
+        15725896,
+        15725898
+      ],
+      [
+        15725940,
+        15725942
+      ],
+      [
+        15726224,
+        15726226
+      ],
+      [
+        15726276,
+        15726278
+      ],
+      [
+        15726356,
+        15726358
+      ]
+    ],
+    "append_bytes": 296048,
+    "raw_bytes": 51079680
+  },
+  "comparisons": {
+    "boot_header_only_kernel_size_changes": true,
+    "boot_ramdisk_identical": true,
+    "vendor_header_only_ramdisk_size_changes": true,
+    "DTB_unchanged": true,
+    "table_identity_unchanged": true,
+    "bootconfig_unchanged": true
+  },
+  "phone_access": false,
+  "product_artifacts_modified": false
+}

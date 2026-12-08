@@ -1,0 +1,60 @@
+[  170.013980] ufshcd-qcom 1d84000.ufshc: No record of resume_fail
+[  170.013984] ufshcd-qcom 1d84000.ufshc: No record of suspend_fail
+[  170.013988] ufshcd-qcom 1d84000.ufshc: No record of wlun resume_fail
+[  170.013993] ufshcd-qcom 1d84000.ufshc: No record of wlun suspend_fail
+[  170.013996] ufshcd-qcom 1d84000.ufshc: dev_reset[0] = 0x0 at 879687 us
+[  170.014002] ufshcd-qcom 1d84000.ufshc: dev_reset[1] = 0x0 at 157889298 us
+[  170.014008] ufshcd-qcom 1d84000.ufshc: dev_reset[2] = 0x0 at 160300762 us
+[  170.014013] ufshcd-qcom 1d84000.ufshc: dev_reset[3] = 0x0 at 162732419 us
+[  170.014019] ufshcd-qcom 1d84000.ufshc: dev_reset[4] = 0x0 at 165164643 us
+[  170.014024] ufshcd-qcom 1d84000.ufshc: dev_reset[5] = 0x0 at 167596690 us
+[  170.014029] ufshcd-qcom 1d84000.ufshc: dev_reset: total cnt=6
+[  170.014034] ufshcd-qcom 1d84000.ufshc: host_reset[0] = 0xffffff92 at 160299302 us
+[  170.014040] ufshcd-qcom 1d84000.ufshc: host_reset[1] = 0xffffff92 at 162730963 us
+[  170.014045] ufshcd-qcom 1d84000.ufshc: host_reset[2] = 0xffffff92 at 165163191 us
+[  170.014050] ufshcd-qcom 1d84000.ufshc: host_reset[3] = 0xffffff92 at 167595234 us
+[  170.014055] ufshcd-qcom 1d84000.ufshc: host_reset: total cnt=4
+[  170.014059] ufshcd-qcom 1d84000.ufshc: No record of task_abort
+[  170.014068] ufshcd-qcom 1d84000.ufshc: HW_H8_ENTER_CNT=0
+[  170.014074] ufshcd-qcom 1d84000.ufshc: HW_H8_EXIT_CNT=0
+[  170.014080] ufshcd-qcom 1d84000.ufshc: SW_H8_ENTER_CNT=0
+[  170.014086] ufshcd-qcom 1d84000.ufshc: SW_H8_EXIT_CNT=0
+[  170.014092] ufshcd-qcom 1d84000.ufshc: SW_AFTER_HW_H8_ENTER_CNT=0
+[  170.015408] UFS_TEST_BUS 00000000
+[  170.028338] ufshcd-qcom 1d84000.ufshc: ufshcd_host_reset_and_restore: Host init failed -110
+[  170.028369] ufs_device_wlun 0:0:0:49488: ufshcd_wl_resume failed: -110
+[  170.028376] ufs_device_wlun 0:0:0:49488: PM: dpm_run_callback(): scsi_bus_resume+0x0/0xc4 returns -110
+[  170.028480] ufs_device_wlun 0:0:0:49488: PM: failed to resume async: error -110
+[  311.871448] ufshcd-qcom 1d84000.ufshc: ufshcd_clkscale_enable_store: failed to scale clocks up -16
+[  632.028591] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+[  633.531431] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+[  635.035030] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+[  635.035104] ufshcd-qcom 1d84000.ufshc: ufshcd_read_desc_param: Failed reading descriptor. desc_id 9, desc_index 0, param_offset 2, ret -11
+[  636.540147] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+[  638.044373] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+[  639.549743] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+[  639.549828] ufshcd-qcom 1d84000.ufshc: ufshcd_read_desc_param: Failed reading descriptor. desc_id 9, desc_index 0, param_offset 3, ret -11
+[  641.051384] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+[  642.556383] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+[  644.058879] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+[  644.058916] ufshcd-qcom 1d84000.ufshc: ufshcd_read_desc_param: Failed reading descriptor. desc_id 9, desc_index 0, param_offset 4, ret -11
+[  645.723030] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 3 failed, index 0, err = -11
+[  647.228203] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 5 failed, index 0, err = -11
+[  648.731332] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 0 failed, index 0, err = -11
+[  650.236003] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 11 failed, index 0, err = -11
+[  651.740299] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 2 failed, index 0, err = -11
+[  653.243420] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 13 failed, index 0, err = -11
+[  654.748193] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 14 failed, index 0, err = -11
+[  656.250948] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 20 failed, index 0, err = -11
+[  657.754878] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 7 failed, index 0, err = -11
+[  659.258830] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 8 failed, index 0, err = -11
+[  660.762854] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 12 failed, index 0, err = -11
+[  662.268383] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 4 failed, index 0, err = -11
+[  663.770924] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 22 failed, index 0, err = -11
+[  665.274926] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 21 failed, index 0, err = -11
+[  666.779076] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 6 failed, index 0, err = -11
+[  668.283005] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 10 failed, index 0, err = -11
+[  669.788210] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 29 failed, index 0, err = -11
+[  671.291114] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 31 failed, index 0, err = -11
+[  672.795331] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 28 failed, index 0, err = -11
+[  674.299017] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 30 failed, index 0, err = -11

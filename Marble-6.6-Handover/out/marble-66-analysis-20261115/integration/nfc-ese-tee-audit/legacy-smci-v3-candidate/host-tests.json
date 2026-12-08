@@ -1,0 +1,46 @@
+{
+  "test_legacy_abi": {
+    "exit_code": 0,
+    "source_sha256": "1b4f8f511d6df585ef9d601ab242152029b646f2229a89fde4b53dc4ff9e9101",
+    "compiler_flags": [
+      "clang-21",
+      "-O1",
+      "-g",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unused-function",
+      "-fsanitize=address,undefined",
+      "-pthread",
+      "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ese-tee-audit/legacy-smci-v3-candidate/test_legacy_abi.c",
+      "-o",
+      "/var/tmp/marble-smci-test_legacy_abi"
+    ],
+    "output": "LEGACY_AND_NATIVE_LAYOUT_ROUNDTRIP_CANARIES_FAULTS_BOUNDS_OVERFLOW_10000_CASES_PASS\nCALLBACK_FULL_EXTENT_AND_TABLE_PREFLIGHT_AND_17_PARTIAL_RESOURCE_ROLLBACKS_PASS\n"
+  },
+  "test_publication": {
+    "exit_code": 0,
+    "source_sha256": "281ece26dcf78488abf1f3b794e1711754c0fcda1983397e9220eb4a7e9a0a59",
+    "compiler_flags": [
+      "clang-21",
+      "-O1",
+      "-g",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-Wno-unused-function",
+      "-fsanitize=address,undefined",
+      "-pthread",
+      "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ese-tee-audit/legacy-smci-v3-candidate/test_publication.c",
+      "-o",
+      "/var/tmp/marble-smci-test_publication"
+    ],
+    "output": "NEGATIVE_COPY_HEADER_BEFORE_HASH_LOSES_CONCURRENT_RESPONSE_REPRODUCED\nEXACT_PUBLICATION_HELPER_200_REAL_PTHREAD_REENTRY_AND_COPY_FAULT_ROLLBACKS_PASS\n"
+  },
+  "actual_production_helpers_sha256": {
+    "smcinvoke_legacy_abi.h": "48e4a6ac3551003e29ce96775070d166d8094ff2be1a6d6b7718584330a53dab",
+    "smcinvoke_legacy_resources.h": "cbc5747224a5cc940de8a604fbe297cb02b0f3540599d8c3d79c2a4575786ea4",
+    "smcinvoke_legacy_publish.h": "a639ab6f8b12b0a3e8bed84573f79aee976c77eaa90b32f75d518550fe362c54"
+  },
+  "limits": "Actual helper code with modeled kernel copy/fd/hash/refcount boundaries; publication uses real host pthreads. No secure-world or full running kernel proof."
+}

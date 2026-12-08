@@ -1,0 +1,35 @@
+--- official/vendor_boot/first_stage_ramdisk/fstab.qcom
++++ DRAFT-DO-NOT-FLASH/vendor_boot/first_stage_ramdisk/fstab.qcom
+@@ -37,6 +37,7 @@
+ #<src>                                                 <mnt_point>            <type>  <mnt_flags and options>                            <fs_mgr_flags>
+ system                                                  /system                ext4    ro,barrier=1,discard                                 wait,slotselect,avb=vbmeta_system,logical,first_stage_mount,avb_keys=/avb/q-gsi.avbpubkey:/avb/r-gsi.avbpubkey:/avb/s-gsi.avbpubkey
+ system                                                  /system                erofs   ro                                                   wait,slotselect,avb=vbmeta_system,logical,first_stage_mount,avb_keys=/avb/q-gsi.avbpubkey:/avb/r-gsi.avbpubkey:/avb/s-gsi.avbpubkey
++system_dlkm                                             /system_dlkm           ext4    ro,barrier=1,discard                                 wait,slotselect,avb=vbmeta_system,logical,first_stage_mount
+ system_ext                                              /system_ext            ext4    ro,barrier=1,discard                                 wait,slotselect,avb=vbmeta_system,logical,first_stage_mount
+ system_ext                                              /system_ext            erofs   ro                                                   wait,slotselect,avb=vbmeta_system,logical,first_stage_mount
+ product                                                 /product               ext4    ro,barrier=1,discard                                 wait,slotselect,avb=vbmeta_system,logical,first_stage_mount
+--- official/vendor/etc/init/hw/init.qti.kernel.rc
++++ DRAFT-DO-NOT-FLASH/vendor/etc/init/hw/init.qti.kernel.rc
+@@ -32,6 +32,7 @@
+ import /vendor/etc/init/hw/init.qti.kernel.test.rc
+ 
+ on early-init
++    exec_start gki.modprobe
+     start vendor.modprobe
+ 
+     # Mount tracefs in /sys/kernel/tracing as CONFIG_DEBUG_FS might be
+@@ -181,6 +182,14 @@
+     group root
+     disabled
+ 
++service gki.modprobe /vendor/bin/modprobe -b -s --all=/system_dlkm/lib/modules/modules.load
++    class main
++    user root
++    group root system
++    disabled
++    seclabel u:r:vendor_modprobe:s0
++    oneshot
++
+ service vendor.modprobe /vendor/bin/vendor_modprobe.sh
+     class main
+     user root

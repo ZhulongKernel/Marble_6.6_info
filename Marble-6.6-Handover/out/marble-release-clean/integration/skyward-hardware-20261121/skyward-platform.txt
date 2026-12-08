@@ -1,0 +1,38 @@
+--- panel properties ---
+qcom,mdss-brightness-default-level  00 00 01 33
+qcom,mdss-brightness-max-level  00 00 0f ff
+qcom,mdss-dsi-panel-peak-brightness  00 40 16 40
+qcom,mdss-dsi-bl-max-level  00 00 0f ff
+mi,doze-hbm-dbv-level  00 00 00 f5
+--- module dependencies ---
+pci-msm-drv.ko: clk-qcom.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_ipc_logging.ko minidump.ko smem.ko debug_symbol.ko gh_rm_drv.ko gh_msgq.ko gh_dbl.ko gh_arm_drv.ko
+qcom-hv-haptics.ko: qpnp-pbs.ko qti_battery_charger_main.ko panel_event_notifier.ko qti_pmic_glink.ko pdr_interface.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_ipc_logging.ko minidump.ko smem.ko debug_symbol.ko gh_rm_drv.ko gh_msgq.ko gh_dbl.ko gh_arm_drv.ko qcom_pdr_msg.ko qmi_helpers.ko
+wlan_firmware_service.ko: qmi_helpers.ko
+cnss2.ko: wlan_firmware_service.ko cnss_prealloc.ko cnss_utils.ko memory_dump_v2.ko cnss_plat_ipc_qmi_svc.ko mhi.ko pci-msm-drv.ko hwid.ko clk-qcom.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko cmd-db.ko pinctrl-msm.ko qcom_iommu_util.ko qcom-scm.ko qcom_ramdump.ko qcom_aoss.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_ipc_logging.ko minidump.ko smem.ko debug_symbol.ko gh_rm_drv.ko gh_msgq.ko gh_dbl.ko gh_arm_drv.ko qmi_helpers.ko
+qca_cld3_qca6490.ko: cnss2.ko wlan_firmware_service.ko cnss_prealloc.ko cnss_utils.ko memory_dump_v2.ko cnss_plat_ipc_qmi_svc.ko cnss_nl.ko mhi.ko pci-msm-drv.ko cfg80211.ko hwid.ko clk-qcom.ko gdsc-regulator.ko debug-regulator.ko proxy-consumer.ko cmd-db.ko rfkill.ko pinctrl-msm.ko qcom_iommu_util.ko qcom-scm.ko qcom_ramdump.ko qcom_aoss.ko rproc_qcom_common.ko qcom_smd.ko qcom_glink_smem.ko qcom_glink.ko qcom_ipc_logging.ko minidump.ko smem.ko debug_symbol.ko gh_rm_drv.ko gh_msgq.ko gh_dbl.ko gh_arm_drv.ko qmi_helpers.ko
+qpnp-pbs.ko:
+drwxr-xr-x  2 root   root    4096 2026-11-21 07:16 /metadata/ota/skyward/run
+drwxrwx--x 32 root   system  4096 2026-09-24 14:25 /mnt/vendor/persist
+drwxr-xr-x  4 root   shell    253 2009-01-01 00:00 /vendor/etc/wifi
+dr-xr-x---  2 system system 16384 2011-07-05 17:30 /vendor/firmware/qca6490
+amss.bin
+amss20.bin
+bd_m16t.elf
+bd_m16tgf.elf
+bd_m16tgfgl.elf
+bd_m16tgfin.elf
+bd_m16tgl.elf
+bd_m16tin.elf
+m3.bin
+regdb.bin
+regdb_xiaomi.bin
+/sys/bus/platform/devices/b0000000.qcom,cnss-qca6490
+/sys/bus/platform/devices/soc:mhi_qrtr_cnss
+/sys/bus/spmi/devices/0-00
+/sys/bus/spmi/devices/0-01
+/sys/bus/spmi/devices/0-02
+/sys/bus/spmi/devices/0-03
+/sys/bus/spmi/devices/0-04
+/sys/bus/spmi/devices/0-07
+/sys/bus/spmi/devices/spmi-0
+/sys/bus/spmi/devices/spmi-1

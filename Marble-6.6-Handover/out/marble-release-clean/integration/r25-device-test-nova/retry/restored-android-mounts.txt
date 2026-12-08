@@ -1,0 +1,10 @@
+1
+_a
+green
+enforcing
+reboot,
+encrypted
+file
+Unknown command: is-user-unlocked
+11-20 20:53:25.093  2362  2362 I adbd    : adbd service requested 'shell,v2,TERM=dumb,raw:getprop sys.boot_completed; getprop ro.boot.slot_suffix; getprop ro.boot.verifiedbootstate; getprop ro.boot.veritymode; getprop ro.boot.bootreason; getprop ro.crypto.state; getprop ro.crypto.type; cmd user is-user-unlocked 0; dumpsys user | grep -m 1 "User #0: state="; ls -l /sys/fs/pstore; logcat -b all -d -t 3500 | grep -i -E "mountFstab|create_crypto_blk_dev|dm-default-key|fs_mgr_mount_all|F2FS.*(mount|checkpoint)|MetadataCrypt:|wrappedkey" | tail -65'
+11-20 20:53:25.093  2362  2362 I adbd    : in ShellService: getprop sys.boot_completed; getprop ro.boot.slot_suffix; getprop ro.boot.verifiedbootstate; getprop ro.boot.veritymode; getprop ro.boot.bootreason; getprop ro.crypto.state; getprop ro.crypto.type; cmd user is-user-unlocked 0; dumpsys user | grep -m 1 "User #0: state="; ls -l /sys/fs/pstore; logcat -b all -d -t 3500 | grep -i -E "mountFstab|create_crypto_blk_dev|dm-default-key|fs_mgr_mount_all|F2FS.*(mount|checkpoint)|MetadataCrypt:|wrappedkey" | tail -65

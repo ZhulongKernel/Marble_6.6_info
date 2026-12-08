@@ -1,0 +1,33 @@
+{
+  "status": "OFFLINE_COMPATIBILITY_CANDIDATE_VERIFIED_NOT_CAMERA_ACCEPTED",
+  "candidate_sha256": "b043faa34779c3c82264e3415a66b96db5ce55024d270ad80dc8bd55ac4107f7",
+  "changed_bytes": 4,
+  "actual_public_API_cases": {
+    "stock": 96,
+    "new": 192,
+    "candidate": 192
+  },
+  "only_behavioral_deltas": 64,
+  "matched_stock_common_cases": 96,
+  "real_original_HTP_caller_versions": [
+    68,
+    69
+  ],
+  "HTP_conflict_behavior": {
+    "stock": "14 -> caller0",
+    "new": "5 -> caller6",
+    "candidate": "14 -> caller0"
+  },
+  "secure_sphal_positive_ELFs": 5,
+  "secure_missing_dependency_negatives": 2,
+  "red_baseline_exit": 80,
+  "device_or_image_writes": false,
+  "runtime_acceptance_required": [
+    "Candidate hash present in independently built signed candidate; preserve sensor guard patch and other required ROM changes",
+    "First real camera invocation without either bypass: preview, capture and repeated app/provider restart",
+    "Actual DSP capability query, signed session creation, true unsigned/signed fallback behavior and RPC invokes must work; returning14 does not create unsigned PD",
+    "Confirm no SNPE error5 at this guard, no provider death or unwind crash, and actual camera output in logs",
+    "Exercise unrelated real SNPE failures and exception unwinding; this test proves only the original HTP error-code branch returns normally",
+    "Check final kernel/module ABI, actual SELinux labels, SPHAL dependencies and retained OEM Fastboot recovery"
+  ]
+}

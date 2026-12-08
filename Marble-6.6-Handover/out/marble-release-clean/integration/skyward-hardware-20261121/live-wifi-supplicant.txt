@@ -1,0 +1,33 @@
+--- state
+down
+root           217     1  485576  89320 do_sys_poll         0 S recovery
+--- runtime path
+drwxr-xr-x 3 root root 4096 2026-11-21 07:54 /metadata/ota/skyward/run/supplicant
+drwxrwx--- 2 wifi wifi 4096 2026-11-21 07:54 /metadata/ota/skyward/run/supplicant/sockets
+--- messages
+[   13.032918] Marble active linker config: readable=true, service paths=true
+[  247.311000] loaded /vendor_dlkm/lib/modules/wlan_firmware_service.ko
+[  247.311338] loaded /vendor_dlkm/lib/modules/wlan_firmware_service.ko
+[  267.358252] the WLAN did not come up: the driver made no wlan0 in 20 seconds
+[  554.983150] the WLAN did not come up: wpa_supplicant ended as it started: exit status: 255
+[  246.784653] cnss: Platform driver probed successfully.
+[  247.311614] cnss: WLAN register driver deferred for Calibration
+[  247.311910] wlan_hdd_state wlan major(495) initialized
+[  248.263924] cnss: QMI WLFW service connected, state: 0x42c00009
+[  254.803398] cnss: QMI WLFW service disconnected, state: 0x32ca0000
+[  255.758288] cnss: QMI WLFW service connected, state: 0x46c20011
+[  255.874285] cnss: Failed to probe host driver, err = -1
+[  255.940931] cnss: QMI WLFW service disconnected, state: 0x36ca0010
+[  267.360726] skyward: the WLAN did not come up: the driver made no wlan0 in 20 seconds
+[  531.554573] wlan_hdd_state wlan major(495) initialized
+[  531.568142] cnss: QMI WLFW service connected, state: 0x46c20011
+[  542.283896] cnss: QMI WLFW service disconnected, state: 0x36ca0100
+[  554.378632] cnss: QMI WLFW service connected, state: 0x46c20141
+[  554.873175] type=1400 audit(1795247684.300:1785): avc: denied { create } for comm="wlan" name="supplicant" scontext=u:r:recovery:s0 tcontext=u:object_r:ota_metadata_file:s0 tclass=dir permissive=1
+[  554.873255] type=1400 audit(1795247684.300:1786): avc: denied { setattr } for comm="wlan" name="supplicant" dev="sda17" ino=285 scontext=u:r:recovery:s0 tcontext=u:object_r:ota_metadata_file:s0 tclass=dir permissive=1
+[  554.879001] type=1400 audit(1795247684.304:1788): avc: denied { execute_no_trans } for comm="wlan" path="/vendor/bin/hw/wpa_supplicant" dev="dm-5" ino=738586 scontext=u:r:recovery:s0 tcontext=u:object_r:hal_wifi_supplicant_default_exec:s0 tclass=file permissive=1
+[  554.915217] type=1400 audit(1795247684.344:1791): avc: denied { create } for comm="wpa_supplicant" scontext=u:r:recovery:s0 tcontext=u:r:recovery:s0 tclass=qipcrtr_socket permissive=1
+[  554.921660] capability: warning: `wpa_supplicant' uses 32-bit capabilities (legacy support in use)
+[  554.985678] skyward: the WLAN did not come up: wpa_supplicant ended as it started: exit status: 255
+[  582.563673] type=1400 audit(1795247711.992:1800): avc: denied { getattr } for comm="ls" path="/metadata/ota/skyward/run/supplicant" dev="sda17" ino=285 scontext=u:r:su:s0 tcontext=u:object_r:ota_metadata_file:s0 tclass=dir permissive=1
+ls: /metadata/ota/skyward/run/supplicant/sockets/wlan0: No such file or directory

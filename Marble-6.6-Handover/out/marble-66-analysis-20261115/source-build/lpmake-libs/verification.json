@@ -1,0 +1,27 @@
+{
+  "repository": "https://android.googlesource.com/kernel/prebuilts/build-tools",
+  "commit": "c2c3319b5293bab98e2367a27e993773e698f886",
+  "linux_x86_lib64_tree": "0db817f97eb18742ec88dbe1cb80160665a27ded",
+  "tool": {
+    "path": "linux-x86/bin/lpmake",
+    "blob": "38553a44abd08692afe35a27948b4a5fefa32211",
+    "bytes": 40608
+  },
+  "libraries": {
+    "libbase.so": "702df8eb39c85b4a261c434c151023185158c520",
+    "libc++.so": "ff78ec59f6e86314a4760a38af8d7901ca7f1ed3",
+    "liblog.so": "8372fa37d3c9192b68c6c9726cca8f0761c107c9",
+    "liblp.so": "8e05c486d7b288daf498b19438074bdce947e033",
+    "libcrypto-host.so": "c8314bd7957ab982b6a48f504c2b20d98a1d2458",
+    "libcrypto_utils.so": "61733575a290eef154310927342a4643cd5acdee",
+    "libext4_utils.so": "8aa52ecf795dcda9c659926ca79a13de341c08fd",
+    "libsparse-host.so": "fc00762bfb9e8d37339ab656045221bd30c7e23f",
+    "libz-host.so": "6a5ef2b806f741adf9a0637cac954ab890a8b92a"
+  },
+  "verification": {
+    "raw_git_blob_hashes": "PASS",
+    "ldd_unresolved": 0,
+    "lpmake_help": "PASS"
+  },
+  "runtime_note": "Requires LD_LIBRARY_PATH pointing to this directory; standard glibc host libraries are supplied by the Linux host."
+}

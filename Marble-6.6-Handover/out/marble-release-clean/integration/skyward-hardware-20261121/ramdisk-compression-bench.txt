@@ -1,0 +1,41 @@
+CONFIG_RD_GZIP=y
+# CONFIG_RD_BZIP2 is not set
+# CONFIG_RD_LZMA is not set
+# CONFIG_RD_XZ is not set
+# CONFIG_RD_LZO is not set
+CONFIG_RD_LZ4=y
+CONFIG_RD_ZSTD=y
+CONFIG_DECOMPRESS_GZIP=y
+CONFIG_DECOMPRESS_LZ4=y
+CONFIG_DECOMPRESS_ZSTD=y
+partition	104857600	100.00 MiB
+stock LZ4 payload	75081270	71.60 MiB
+lib/skyward-fastboot	57222448	54.57 MiB
+system/bin	21109353	20.13 MiB
+skyward/MiSansVF.ttf	20093424	19.16 MiB
+system/lib64	15831136	15.10 MiB
+res/images	8363428	7.98 MiB
+sbin/bash	2342560	2.23 MiB
+vendor/lib	1643456	1.57 MiB
+sepolicy	1212780	1.16 MiB
+skyward/system-init	1041432	0.99 MiB
+skyward/KirkMono-Regular.ttf	270456	0.26 MiB
+lib/skyward-fastboot/modules/msm_drm.ko	29576169	28.21 MiB
+skyward/MiSansVF.ttf	20093424	19.16 MiB
+system/bin/recovery	8874264	8.46 MiB
+lib/skyward-fastboot/modules/clk-qcom.ko	2778977	2.65 MiB
+system/lib64/librecovery_ui_ext.so	2628240	2.51 MiB
+sbin/bash	2342560	2.23 MiB
+system/bin/update_engine_sideload	2279136	2.17 MiB
+system/bin/adbd	2241104	2.14 MiB
+system/bin/init	2075152	1.98 MiB
+system/bin/linker64	1818472	1.73 MiB
+res/images/wipe_data_menu_header_text.png	1542770	1.47 MiB
+system/lib64/libc.so	1368344	1.30 MiB
+cpio uncompressed	129860028	123.84 MiB
+Zstandard level 15	59616197	56.85 MiB
+Zstandard level 15 free before AVB	45237307	43.14 MiB
+XZ CRC32 dict=8MiB	52871160	50.42 MiB
+XZ CRC32 dict=8MiB free before AVB	51982344	49.57 MiB
+Gzip level 9	66024276	62.97 MiB
+Gzip level 9 free before AVB	38829228	37.03 MiB

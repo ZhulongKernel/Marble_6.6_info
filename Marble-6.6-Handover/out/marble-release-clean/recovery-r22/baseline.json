@@ -1,0 +1,42 @@
+{
+  "r20_to_r21_content_changed": [
+    "system/bin/recovery"
+  ],
+  "r21_source_files_changed": [
+    "crates/skyward-install/src/logs.rs",
+    "crates/skyward-sys/src/lib.rs"
+  ],
+  "r21_source_hashes_verified": 14102,
+  "r21_to_r22_additions": [
+    "sbin",
+    "sbin/bash"
+  ],
+  "r21_entries_identical_count": 969,
+  "r22_entries": 971,
+  "r22_original_sha256": "b47b08359b890e714b2f10fedd92825de6855c5ddd44e559e0b10b7ae3489ec2",
+  "avb_public_sha256": "7728e30f50bfa5cea165f473175a08803f6a8346642b5aa10913e9d9e6defef6",
+  "parent_snapshots": {
+    "marble-ota-r18/recovery-only-preflight/vbmeta_a.img": "c67f1b0f32b4f814030b3c6746ea6a9789f57e48b27483f7bdb80a3bcb6743ca",
+    "marble-bash-r22/device-test-20261120/vbmeta_a.img": "221e8bbca5bda941248d179bf769991d7e2fd75e2dcd41e3b405b543f9cccb85"
+  },
+  "ubuntu_deb": "bash-static_5.3-2ubuntu1_arm64.deb",
+  "deb_sha256": "f035c6b3990592de4df92ec79465c22cd7cb814a15987fca091abd8a27f5e74b",
+  "ubuntu_inrelease_verified": true,
+  "ubuntu_index_sha256": "6d9808157b5ee63b0cfcea5ce0e87bfb62ae4fa730a9d49c6054726afea48c7b",
+  "ubuntu_pkg_source": "bash",
+  "bash_sha256": "51ba778ca51d3931bb0362c361e91ad04c149182cbc06848b5b93915b2bbac19",
+  "bash_all_known_workstation_hits": [],
+  "bash_generic_path_samples": [],
+  "bash_linkage": {
+    "elf_ident": "7f454c460201010300000000000000000200b700",
+    "interp": [],
+    "needed": [],
+    "import_count": 0,
+    "imports_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "shebang_empty_root_offline_smoke": "ui_print bash=5.3.9(1)-release ok\nui_print\n",
+  "recovery_module_layout_same_as_r20": true,
+  "rebuilt_module_inputs_verified": 71,
+  "kernel_acceptance_sha256": "a1bf3b73aa20ccd56e7f7af5dc0037f10a539e6977dfb79eb2297b04733a849b",
+  "recovery_msm_drm_sha256": "c1c7702cdec4415190fbc35325d2fd4263dfa796d9e5a9351988dc7aee533c00"
+}

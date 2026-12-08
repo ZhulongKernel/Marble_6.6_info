@@ -1,0 +1,294 @@
+{
+  "status": "RESEARCH_ONLY_NOT_INTEGRATION_READY",
+  "verified_source_files": [
+    {
+      "label": "dash",
+      "repo": "Project-Hikari-MewType/android_kernel_xiaomi_dash_device_modules-EX",
+      "commit": "0bb531a3429272962a05e5bd750c39cb726c2792",
+      "path": "drivers/misc/xiaomi/minet/Kconfig",
+      "expected_blob": "7f8dbfa373245258389d58b4a3d9c94cc064fa3f",
+      "bytes": 385,
+      "sha256": "d2dd08989d591b8d21e04e37dabc5fcea432b63da46fd5ea41ba0f40aa768124",
+      "local_path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\minet-research-sources\\dash\\tree\\drivers\\misc\\xiaomi\\minet\\Kconfig"
+    },
+    {
+      "label": "dash",
+      "repo": "Project-Hikari-MewType/android_kernel_xiaomi_dash_device_modules-EX",
+      "commit": "0bb531a3429272962a05e5bd750c39cb726c2792",
+      "path": "drivers/misc/xiaomi/minet/Makefile",
+      "expected_blob": "da0fe5ffda539272a534f50efe3d23a7c913cbc5",
+      "bytes": 31,
+      "sha256": "bba82971507f36bd6bd7f873cca9257a6e870ad3e44ebd040c8f4a5609c7899a",
+      "local_path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\minet-research-sources\\dash\\tree\\drivers\\misc\\xiaomi\\minet\\Makefile"
+    },
+    {
+      "label": "dash",
+      "repo": "Project-Hikari-MewType/android_kernel_xiaomi_dash_device_modules-EX",
+      "commit": "0bb531a3429272962a05e5bd750c39cb726c2792",
+      "path": "drivers/misc/xiaomi/minet/minet.c",
+      "expected_blob": "bfc371eb178c48583ab4215f4c2fa003441180e4",
+      "bytes": 32742,
+      "sha256": "5e609d66ae4f423cab2de76528654ed6bb736604f4c52a9274f8c8253cceb5bf",
+      "local_path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\minet-research-sources\\dash\\tree\\drivers\\misc\\xiaomi\\minet\\minet.c"
+    },
+    {
+      "label": "dada",
+      "repo": "klarnet2009/dada-closed-modules",
+      "commit": "3c6328d3485aa7a630fe39af99f5a7d3e6e4f58e",
+      "path": "ported/minet/BUILD.bazel",
+      "expected_blob": "c0746f14e78dc373ec859dd19c3dec2cbfefc5f5",
+      "bytes": 547,
+      "sha256": "7ce562eaa3ed2f613ed190106da7ab44531c0d2cf2231611bbcc3e1d49e83660",
+      "local_path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\minet-research-sources\\dada\\tree\\ported\\minet\\BUILD.bazel"
+    },
+    {
+      "label": "dada",
+      "repo": "klarnet2009/dada-closed-modules",
+      "commit": "3c6328d3485aa7a630fe39af99f5a7d3e6e4f58e",
+      "path": "ported/minet/STATUS.md",
+      "expected_blob": "8090dc16268e7227155ddf27bfc3408f54b34c42",
+      "bytes": 16381,
+      "sha256": "7d573170950f1a9477822ccde486185ee2f00241d8e83fd3733c5bcdb4c0a41c",
+      "local_path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\minet-research-sources\\dada\\tree\\ported\\minet\\STATUS.md"
+    },
+    {
+      "label": "dada",
+      "repo": "klarnet2009/dada-closed-modules",
+      "commit": "3c6328d3485aa7a630fe39af99f5a7d3e6e4f58e",
+      "path": "ported/minet/minet_core.c",
+      "expected_blob": "3282df47d7535bf51f0d31cf78ba20d910603649",
+      "bytes": 20378,
+      "sha256": "f2d82106f363dc7730dcc735d81b7d5fbbb8494937fb97a197ad7d18bdf3d869",
+      "local_path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\minet-research-sources\\dada\\tree\\ported\\minet\\minet_core.c"
+    },
+    {
+      "label": "dada",
+      "repo": "klarnet2009/dada-closed-modules",
+      "commit": "3c6328d3485aa7a630fe39af99f5a7d3e6e4f58e",
+      "path": "ported/minet/minet_debug.h",
+      "expected_blob": "f6b49abb84c72f01834c39f5abf84d10f0a37e49",
+      "bytes": 1084,
+      "sha256": "3e698e480a729274bab65e37340bfa0c88bdcd631185240d171b3e1a650b98da",
+      "local_path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\minet-research-sources\\dada\\tree\\ported\\minet\\minet_debug.h"
+    },
+    {
+      "label": "dada",
+      "repo": "klarnet2009/dada-closed-modules",
+      "commit": "3c6328d3485aa7a630fe39af99f5a7d3e6e4f58e",
+      "path": "ported/minet/minet_defconfig",
+      "expected_blob": "4099b45cd2d4d67ad6471629380a27ded606dacb",
+      "bytes": 53,
+      "sha256": "7c740299cb51f3132b7ee6279bb77849115669f309d201e038b4e13bcf742fbe",
+      "local_path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\minet-research-sources\\dada\\tree\\ported\\minet\\minet_defconfig"
+    },
+    {
+      "label": "dada",
+      "repo": "klarnet2009/dada-closed-modules",
+      "commit": "3c6328d3485aa7a630fe39af99f5a7d3e6e4f58e",
+      "path": "ported/minet/minet_idletimer.c",
+      "expected_blob": "ba5758fa1eebbb5ffa2fe1fb33698a058ba05efe",
+      "bytes": 9262,
+      "sha256": "388c57764a26453e920cc4ee53bb63b9fb0ac1b391f1f357b1bf17dcfcfaff63",
+      "local_path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\minet-research-sources\\dada\\tree\\ported\\minet\\minet_idletimer.c"
+    },
+    {
+      "label": "dada",
+      "repo": "klarnet2009/dada-closed-modules",
+      "commit": "3c6328d3485aa7a630fe39af99f5a7d3e6e4f58e",
+      "path": "ported/minet/minet_nl.c",
+      "expected_blob": "5b493adfb62280850f875ad0d8a7e82f1871e498",
+      "bytes": 5265,
+      "sha256": "096769121e168fa0e01bb97699c2f11016a7de9e06f19765abe09d503e5e9205",
+      "local_path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\minet-research-sources\\dada\\tree\\ported\\minet\\minet_nl.c"
+    },
+    {
+      "label": "dada",
+      "repo": "klarnet2009/dada-closed-modules",
+      "commit": "3c6328d3485aa7a630fe39af99f5a7d3e6e4f58e",
+      "path": "ported/minet/minet_nl.h",
+      "expected_blob": "f794d93330ab51ed654314a0f69b9f75fc76713c",
+      "bytes": 889,
+      "sha256": "d61ccf9ef3ba2338d7a08282816708ad046374110d11412a139505a432214129",
+      "local_path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\minet-research-sources\\dada\\tree\\ported\\minet\\minet_nl.h"
+    },
+    {
+      "label": "dada",
+      "repo": "klarnet2009/dada-closed-modules",
+      "commit": "3c6328d3485aa7a630fe39af99f5a7d3e6e4f58e",
+      "path": "ported/minet/minet_tc.c",
+      "expected_blob": "e8479a26e348d4fa2968a2b085fcd1d2dbb824d3",
+      "bytes": 9408,
+      "sha256": "8602c37a96132485ff8148b054384bfa0b4b741889197e92c6a6298f5bbdff28",
+      "local_path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\minet-research-sources\\dada\\tree\\ported\\minet\\minet_tc.c"
+    },
+    {
+      "label": "dada",
+      "repo": "klarnet2009/dada-closed-modules",
+      "commit": "3c6328d3485aa7a630fe39af99f5a7d3e6e4f58e",
+      "path": "ported/minet/minet_tc.h",
+      "expected_blob": "9a8139a76745f3aaec658c48d78a644ae3c750cc",
+      "bytes": 2673,
+      "sha256": "f4a0c97592003d0c5e78821e55eed3e2dcf005f94631392bc0e4adec2dd9b005",
+      "local_path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\minet-research-sources\\dada\\tree\\ported\\minet\\minet_tc.h"
+    },
+    {
+      "label": "dada",
+      "repo": "klarnet2009/dada-closed-modules",
+      "commit": "3c6328d3485aa7a630fe39af99f5a7d3e6e4f58e",
+      "path": "LICENSE",
+      "expected_blob": "3912109b5cd65a68039d473c11c9f7ac2303e06d",
+      "bytes": 18011,
+      "sha256": "e6d6a009505e345fe949e1310334fcb0747f28dae2856759de102ab66b722cb4",
+      "local_path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\minet-research-sources\\dada\\tree\\LICENSE"
+    },
+    {
+      "label": "dada",
+      "repo": "klarnet2009/dada-closed-modules",
+      "commit": "3c6328d3485aa7a630fe39af99f5a7d3e6e4f58e",
+      "path": "README.md",
+      "expected_blob": "74895ce7b5c97c0800e2b26aae0dbe989d2c6b19",
+      "bytes": 49103,
+      "sha256": "6b084dd5ad03c72c8662852abf5c2989c2bf184a909bf18fc7ed61a7d1d22545",
+      "local_path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\source-build\\minet-research-sources\\dada\\tree\\README.md"
+    }
+  ],
+  "official_marble_header": {
+    "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/48952ed36228217531482b39d5bef13e7fd808ec/include/net/genetlink.h",
+    "git_blob": "d66f0f397f2ed4765522bb03af21741f81e69d4a",
+    "sha256": "2837222fcec75bb715dabd3b105147d3342b2fb49c9402140cb272f44799500b"
+  },
+  "stock_module": {
+    "path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\stock\\dlkm-files\\minet.ko",
+    "sha256": "5511962ebcfe04f6ab0edb17ca23f206143d4b3be9cb097152f089619f9df36c",
+    "family": {
+      "name": "minet_genl",
+      "version": 1,
+      "maxattr": 1,
+      "netnsok_parallel_flags": 0,
+      "n_ops": 1,
+      "n_small_ops": 0,
+      "n_mcgrps": 1
+    },
+    "operation": {
+      "cmd": 1,
+      "internal_flags": 0,
+      "flags": 1,
+      "validate": 3
+    },
+    "hooks": [
+      {
+        "pf": 2,
+        "hooknum": 1,
+        "priority": 1
+      },
+      {
+        "pf": 2,
+        "hooknum": 3,
+        "priority": -1
+      },
+      {
+        "pf": 10,
+        "hooknum": 1,
+        "priority": 1
+      },
+      {
+        "pf": 10,
+        "hooknum": 3,
+        "priority": -1
+      }
+    ],
+    "policy_symbol_size": 32,
+    "policy_in_zero_BSS": true
+  },
+  "userspace": {
+    "path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\stock\\selected\\bin\\minetd",
+    "sha256": "8b8a9616e6b9ed075b58941c3551cc2c7368cddf5fb0b1844b7ab8de72ecfb73",
+    "send_cmd_version_attr": [
+      1,
+      1,
+      1
+    ],
+    "send_VA": "0x5328..0x5358",
+    "add_single_uid_VA": "0x6164..0x61ac",
+    "delete_single_uid_VA": "0x62fc..0x6348",
+    "receive_maxattr": 1,
+    "receive_VA": "0x5428..0x5454",
+    "record_stride": 56,
+    "receive_uid_count_offsets": [
+      4,
+      8
+    ],
+    "receive_consumer_VA": "0x698c,0x67c8"
+  },
+  "wire": {
+    "endianness": "LE for scalar fields; IPv4/IPv6 address arrays retain network byte order",
+    "request_header": {
+      "version_u16": 0,
+      "operation_u16": 2,
+      "count_u32": 4,
+      "uid_u32_array": 8
+    },
+    "request_ops": {
+      "1": "add",
+      "2": "delete",
+      "3": "clear"
+    },
+    "report_header": {
+      "version_u16": 0,
+      "reserved_u16": 2,
+      "uid_u32": 4,
+      "count_u16": 8,
+      "reserved_u16_2": 10,
+      "records": 12
+    },
+    "record_size": 56,
+    "record": {
+      "protocol_u8": 0,
+      "reserved_u8": 1,
+      "family_u16": 2,
+      "peer_port_u16_host_order": 4,
+      "host_port_u16_host_order": 6,
+      "peer_addr_16bytes": 8,
+      "host_addr_16bytes": 24,
+      "rx_packets_u32": 40,
+      "rx_bytes_u32": 44,
+      "tx_packets_u32": 48,
+      "tx_bytes_u32": 52
+    },
+    "notification": {
+      "cmd": 2,
+      "attr": 1,
+      "portid": 0,
+      "multicast_group": "minet_event"
+    }
+  },
+  "differences": {
+    "dash_dada_both": [
+      "maxattr4 rather than stock1",
+      "four request operations1/3/5/6 rather than stock cmd1 only",
+      "TC limiter and IDLETIMER subsystem absent from old Marble ELF",
+      "dada ThinLTO/codegen equivalence claims target other stock binaries and are not imported"
+    ],
+    "not_proven": [
+      "All packet filters and conntrack/socket UID corner cases compatible",
+      "miwill_genl second-family availability",
+      "Full daemon startup or feature success",
+      "Concurrency, failure recovery, actual suspend/wakeup effect"
+    ]
+  },
+  "no_module_built_or_loaded": true,
+  "frozen_build_stage_changed": false,
+  "phone_access": false,
+  "extra_official_layout_headers": [
+    {
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/48952ed36228217531482b39d5bef13e7fd808ec/include/linux/netfilter.h",
+      "git_blob": "a12c285222a8bf89190ae85774d59b9995a0faeb",
+      "sha256": "737a7950ca2bee20c84e46b13629c30bed0604c7bf39727ff50a61a672ed14ec"
+    },
+    {
+      "url": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource/blob/48952ed36228217531482b39d5bef13e7fd808ec/include/uapi/linux/genetlink.h",
+      "git_blob": "d83f214b4134ab518ecc37318d506df3de987ead",
+      "sha256": "1889f6093e973e173dc7702a754336eb14a38d0d4d840eb225b3dac1d4986ad3"
+    }
+  ]
+}

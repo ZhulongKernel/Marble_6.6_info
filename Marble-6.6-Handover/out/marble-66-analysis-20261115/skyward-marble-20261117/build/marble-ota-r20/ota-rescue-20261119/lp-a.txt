@@ -1,0 +1,35 @@
+slot 0: version 10.2, flags 0x1
+geometry: 3 metadata slots of 65536 bytes, logical block 4096 bytes
+device super: first sector 2048, 9663676416 bytes, alignment 4096 offset 0
+group default: max 0 bytes
+group qti_dynamic_partitions_a: max 8589934592 bytes
+group qti_dynamic_partitions_b: max 8589934592 bytes
+partition odm_a group qti_dynamic_partitions_a attributes 0x1, 40873984 bytes
+  0 .. 79831 linear super 2048
+partition odm_b group qti_dynamic_partitions_b attributes 0x1, 0 bytes
+partition product_a group qti_dynamic_partitions_a attributes 0x1, 4694753280 bytes
+  0 .. 9169439 linear super 81920
+partition product_b group qti_dynamic_partitions_b attributes 0x1, 0 bytes
+partition system_a group qti_dynamic_partitions_a attributes 0x1, 760135680 bytes
+  0 .. 1484639 linear super 9252864
+partition system_b group qti_dynamic_partitions_b attributes 0x1, 0 bytes
+partition system_ext_a group qti_dynamic_partitions_a attributes 0x1, 771301376 bytes
+  0 .. 1506447 linear super 10737664
+partition system_ext_b group qti_dynamic_partitions_b attributes 0x1, 0 bytes
+partition vendor_a group qti_dynamic_partitions_a attributes 0x1, 1615413248 bytes
+  0 .. 3154727 linear super 12244992
+  3154728 .. 3154767 linear super 81880
+  3154768 .. 3155103 linear super 9251360
+partition vendor_b group qti_dynamic_partitions_b attributes 0x1, 0 bytes
+partition vendor_dlkm_a group qti_dynamic_partitions_a attributes 0x1, 310988800 bytes
+  0 .. 57743 linear super 15460352
+  57744 .. 62095 linear super 15456000
+  62096 .. 63743 linear super 15518096
+  63744 .. 605351 linear super 15903648
+  605352 .. 606519 linear super 9251696
+  606520 .. 606679 linear super 10737504
+  606680 .. 607399 linear super 12244112
+partition vendor_dlkm_b group qti_dynamic_partitions_b attributes 0x1, 0 bytes
+partition mi_ext_a group qti_dynamic_partitions_a attributes 0x1, 196558848 bytes
+  0 .. 383903 linear super 15519744
+partition mi_ext_b group qti_dynamic_partitions_b attributes 0x1, 0 bytes

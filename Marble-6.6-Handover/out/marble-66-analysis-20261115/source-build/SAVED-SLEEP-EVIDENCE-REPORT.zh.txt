@@ -1,0 +1,13 @@
+本报告只分析已经保存的证据，没有访问手机，没有修改已冻结构建或模块阶段。
+
+本次实时采集原文件仍在追加。分析先按每个文件单次读取形成 saved-sleep-log-snapshot，记录各字节快照SHA；这些文件不构成同时刻的全设备快照。去除ANSI颜色并对重复窗口的相同行去重后，在保留的内核窗口约uptime4126.84–7492.49秒中，flags_health_check UPDATABLE_CRASHING有999次启动和999次正常退出，全部status0；退出等待10–60毫秒，中位27毫秒。日志明确可见minetd或CIT服务失败后init记录updatable_crashing，再启动flags检查并正常退出。因此反复调用本身有实证；其自身反复崩溃或导致睡死没有实证。
+
+minetd与CIT应分开。快照内minetd有672次status255，启动间隔中位约5.00977秒，671条vendor_system_prop读取SELinux拒绝。保存的logcat另直接记录main→Failed to resolve netlink family.→minetd_nl_init err。官方stock minetd的只读LLVM反汇编确认首个family为minet_genl、组minet_event；该解析失败返回负数，main返回-1与255相符。另一个miwill_genl分支在首个成功后才执行，目前日志不能证明已经到达。二进制包含应用UID、流统计、socket优先级、TCP拥塞与MiWill流量规则接口，小米init RC创建minetd socket及数据目录并设置TCP缓冲；据此可把它归为小米应用网络监控/控制扩展，但不能仅靠字符串声称每项功能都在当前设备启用。SELinux拒绝同时存在，不能把它单独认定为255的原因；已保存错误直接指向family解析。当前本地6.6完整源码/441模块未找到minet，stock minet.ko只匹配5.10.160，绝不加载或复用。官方marble-s-oss固定提交48952ed36228217531482b39d5bef13e7fd808ec的net、drivers/net、drivers/misc、drivers/staging和drivers/mihw完整目录元数据中没有minet命名实现。没有已核验的匹配源码可供安全编译，仍需真正实现/协议来源；这不等于证明互联网任何位置都没有源码。详情minet-service-forensics.json。
+
+CIT在同一固定窗口有423次signal11。已有logcat含algo::frameBufferCallback+104、frameBufferManager::capture/threadLoop栈。它与minet的netlink初始化失败是不同的用户态问题；不能据其重复发生断言导致内核休眠失败。更早attempt-4的backlight-failure-confirmed.json还明确记录过“框架Awake/ON但亮度节点0、OS继续响应、一次标准背光写入可见画面”的另一类黑屏，不能将其等同本次需要长按电源恢复的事件。
+
+三个保留power trace窗口约5264.19–6181.96秒、6183.75–7492.34秒以及重叠恢复快照6183.75–6214.21秒，只含wakeup_source_activate/deactivate，没有suspend_resume或device_pm_callback事件；采集设置文件确实记载这些事件已开启。内核保留窗口也没有PM suspend entry/exit、panic、BUG、RCU stall或hung-task标志。wakeup_source活动主要涉及IPA/网络等，但激活次数不等于持锁时长，也不等于设备完成了一次系统休眠后唤醒。只能说保留下来的窗口没有捕获实际系统suspend/resume，不能据此说用户未尝试息屏、历史从未休眠或排除失败时间在窗口之外。USB连接本身会改变休眠行为。已有framework快照显示Awake并持有wake/display suspend blocker；这是采集时状态，不是失败时状态。
+
+对已有睡死事件，suspend-shutdown-20261116-power/read-only-findings.json保留了用户确认“故障后长按电源重启”。PMIC的KPDPWR_N_S2/HARD_RESET与这次恢复动作相符，不能解释其前因。该次重启后的pstore为空；latest可提取minidump时间为前一天2026-11-15 21:52:12，文件哈希a20d362fcc242b359b4903ea92a62c5dd2a7b68273a97a907bff043569527997，不能当本次故障现场。当前boot早期可见unclean文件系统回放、GPU AHB报错及system_suspend读取若干wakeup节点遭SELinux拒绝；它们发生在重启后的日志，无法放回故障前建立因果。s2idle被选择、deep可用、power-key wakeup开关开启，均不等于真实休眠/唤醒链已验收。
+
+可复核文件：saved-sleep-evidence-audit.json及saved-sleep-log-snapshot/snapshot-manifest.json，minet-service-forensics.json、minetd-disassembly.txt，原device-test各记录。本报告没有证明睡死根因，也没有把上述服务异常或电源事件归因为根因。

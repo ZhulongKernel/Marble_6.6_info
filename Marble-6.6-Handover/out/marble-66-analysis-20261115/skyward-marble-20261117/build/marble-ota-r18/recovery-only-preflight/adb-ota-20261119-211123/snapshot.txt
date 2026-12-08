@@ -1,0 +1,60 @@
+== boot/mount identity ==
+Thu Nov 19 13:11:20 GMT 2026
+208.13 1651.94
+_a
+uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid) context=u:r:su:s0
+9bfdac813aea4451ea713072c38af2443926816621b55dc4769abcabf310bd87  /dev/block/by-name/recovery_a
+c67f1b0f32b4f814030b3c6746ea6a9789f57e48b27483f7bdb80a3bcb6743ca  /dev/block/by-name/vbmeta_a
+== pids ==
+  199 recovery                    recovery
+  292 linker64                    linker64 /mnt/system_ext/bin/hwservicemanager
+  294 linker64                    linker64 /mnt/system/system/bin/servicemanager
+  324 adbd                        adbd --root_seclabel=u:r:su:s0 --device_banner=recovery
+  379 grep                        grep -E recovery|servicemanager|update_engine|snapuserd
+== dry-run mount and marker ==
+-rwxr-xr-x 1 root root 2279136 1970-01-01 00:00 /system/bin/update_engine_sideload
+bab6496de6c9c3a149caf5ca99f9ecac6dd19275803c0b4e7f96398e1cbaca76  /system/bin/update_engine_sideload
+== APEX loop backing ==
+/sys/block/loop0/loop/backing_file /tmp/.tmpkSyV2m (deleted)
+/sys/block/loop1/loop/backing_file /tmp/.tmpyPhrha (deleted)
+== mountinfo ==
+1 1 0:2 / / rw shared:1 - rootfs rootfs rw,seclabel,size=7450584k,nr_inodes=1862646
+17 1 0:18 / /dev rw,nosuid,relatime shared:2 - tmpfs tmpfs rw,seclabel,size=7734572k,nr_inodes=1933643,mode=755
+18 17 0:19 / /dev/pts rw,relatime shared:3 - devpts devpts rw,seclabel,mode=600,ptmxmode=000
+19 1 0:20 / /proc rw,relatime shared:4 - proc proc rw,gid=3009,hidepid=invisible
+20 1 0:21 / /sys rw,relatime shared:5 - sysfs sysfs rw,seclabel
+21 20 0:16 / /sys/fs/selinux rw,relatime shared:6 - selinuxfs selinuxfs rw
+22 1 0:22 / /mnt rw,nosuid,nodev,noexec,relatime shared:7 - tmpfs tmpfs rw,seclabel,size=7734572k,nr_inodes=1933643,mode=755,gid=1000
+23 1 0:23 / /apex rw,nosuid,nodev,noexec,relatime - tmpfs tmpfs rw,seclabel,size=7734572k,nr_inodes=1933643,mode=755
+24 1 0:24 / /linkerconfig rw,nosuid,nodev,noexec,relatime - tmpfs tmpfs rw,seclabel,size=7734572k,nr_inodes=1933643,mode=755
+25 22 0:22 /user /mnt/installer rw,nosuid,nodev,noexec,relatime shared:8 master:7 - tmpfs tmpfs rw,seclabel,size=7734572k,nr_inodes=1933643,mode=755,gid=1000
+26 22 0:22 /user /mnt/androidwritable rw,nosuid,nodev,noexec,relatime shared:9 master:7 - tmpfs tmpfs rw,seclabel,size=7734572k,nr_inodes=1933643,mode=755,gid=1000
+27 20 0:25 / /sys/fs/cgroup rw,nosuid,nodev,noexec,relatime shared:10 - cgroup2 none rw
+28 1 0:26 / /tmp rw,relatime shared:11 - tmpfs tmpfs rw,seclabel,size=7734572k,nr_inodes=1933643
+29 1 0:17 / /config rw,relatime shared:12 - configfs none rw
+30 17 0:27 / /dev/usb-ffs/adb rw,relatime shared:13 - functionfs adb rw,seclabel
+31 17 0:28 / /dev/usb-ffs/fastboot rw,relatime shared:14 - functionfs fastboot rw,seclabel
+32 1 8:71 / /vendor/firmware_mnt ro,relatime shared:15 - vfat /dev/block/bootdevice/by-name/modem_a ro,context=u:object_r:firmware_file:s0,uid=1000,gid=1000,fmask=0337,dmask=0227,codepage=437,iocharset=iso8859-1,shortname=lower,errors=remount-ro
+33 1 8:71 /image /vendor/firmware ro,relatime shared:15 - vfat /dev/block/bootdevice/by-name/modem_a ro,context=u:object_r:firmware_file:s0,uid=1000,gid=1000,fmask=0337,dmask=0227,codepage=437,iocharset=iso8859-1,shortname=lower,errors=remount-ro
+34 17 0:29 / /dev/usb-ffs/mtp rw,relatime shared:16 - functionfs mtp rw,seclabel
+35 1 259:1 / /metadata rw,nosuid,nodev,noatime shared:17 - ext4 /dev/block/bootdevice/by-name/metadata rw,seclabel,discard
+43 23 7:0 / /apex/com.android.vndk.v32 ro,relatime - ext4 /dev/block/loop0 ro,seclabel
+44 1 8:71 / /firmware ro,relatime shared:15 - vfat /dev/block/bootdevice/by-name/modem_a ro,context=u:object_r:firmware_file:s0,uid=1000,gid=1000,fmask=0337,dmask=0227,codepage=437,iocharset=iso8859-1,shortname=lower,errors=remount-ro
+45 22 8:87 / /mnt/vendor/persist rw,nosuid,nodev,noatime shared:24 - ext4 /dev/block/bootdevice/by-name/persist rw,seclabel
+47 17 0:31 / /dev/binderfs rw,relatime shared:25 - binder binder rw,max=1048576
+48 23 7:8 / /apex/com.android.runtime ro,relatime - ext4 /dev/block/loop1 ro,seclabel,norecovery
+49 1 254:7 / /data ro,nosuid,nodev,noatime shared:26 - f2fs /dev/block/dm-7 ro,lazytime,seclabel,background_gc=on,gc_merge,norecovery,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,noflush_merge,barrier,extent_cache,age_extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,reserve_node=0,resuid=0,resgid=1065,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,atgc,memory=normal,errors=continue,lookup_mode=perf
+50 1 254:7 /media/0 /sdcard ro,nosuid,nodev,noatime shared:26 - f2fs /dev/block/dm-7 ro,lazytime,seclabel,background_gc=on,gc_merge,norecovery,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,noflush_merge,barrier,extent_cache,age_extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,reserve_node=0,resuid=0,resgid=1065,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,atgc,memory=normal,errors=continue,lookup_mode=perf
+== logs available ==
+/metadata/ota/skyward/run:
+total 1788
+drwxr-xr-x 2 root root    4096 2026-11-18 15:40 .
+drwx------ 4 root root    4096 2026-11-19 13:10 ..
+-rw------- 1 root root   85708 2026-11-19 13:08 marble-boot.log
+-rw------- 1 root root 1731724 2026-11-19 13:10 recovery.log
+
+/tmp:
+total 0
+drwxrwxr-x  2 root shell   60 2026-11-19 13:08 .
+drwxrwxrwt 37 root root  1260 2026-11-19 13:08 ..
+-rw-rw-rw-  1 root root     0 2026-11-19 13:08 r18-ota-preflight-engine

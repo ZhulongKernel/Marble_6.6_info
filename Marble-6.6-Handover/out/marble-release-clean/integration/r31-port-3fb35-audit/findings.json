@@ -1,0 +1,466 @@
+{
+  "archive": "N12Turbo_移植17 4.0.6.0[3FB35].zip",
+  "archive_bytes": 5677868113,
+  "entries": [
+    {
+      "path": "bin/android/busybox",
+      "bytes": 2102536
+    },
+    {
+      "path": "bin/android/zstd",
+      "bytes": 1478552
+    },
+    {
+      "path": "bin/windows/adb.exe",
+      "bytes": 6641760
+    },
+    {
+      "path": "bin/windows/AdbWinApi.dll",
+      "bytes": 108128
+    },
+    {
+      "path": "bin/windows/AdbWinUsbApi.dll",
+      "bytes": 73312
+    },
+    {
+      "path": "bin/windows/fastboot.exe",
+      "bytes": 2050144
+    },
+    {
+      "path": "bin/windows/zstd.exe",
+      "bytes": 1601409
+    },
+    {
+      "path": "images/abl.img",
+      "bytes": 204800
+    },
+    {
+      "path": "images/aop.img",
+      "bytes": 237568
+    },
+    {
+      "path": "images/aop_config.img",
+      "bytes": 16384
+    },
+    {
+      "path": "images/bluetooth.img",
+      "bytes": 2240512
+    },
+    {
+      "path": "images/boot.img",
+      "bytes": 201326592
+    },
+    {
+      "path": "images/cpucp.img",
+      "bytes": 159744
+    },
+    {
+      "path": "images/cust.img",
+      "bytes": 364544
+    },
+    {
+      "path": "images/devcfg.img",
+      "bytes": 57344
+    },
+    {
+      "path": "images/dsp.img",
+      "bytes": 67108864
+    },
+    {
+      "path": "images/dtbo.img",
+      "bytes": 24117248
+    },
+    {
+      "path": "images/featenabler.img",
+      "bytes": 98304
+    },
+    {
+      "path": "images/hyp.img",
+      "bytes": 1257472
+    },
+    {
+      "path": "images/imagefv.img",
+      "bytes": 6299648
+    },
+    {
+      "path": "images/keymaster.img",
+      "bytes": 372736
+    },
+    {
+      "path": "images/modem.img",
+      "bytes": 275222528
+    },
+    {
+      "path": "images/qupfw.img",
+      "bytes": 53248
+    },
+    {
+      "path": "images/recovery.img",
+      "bytes": 104857600
+    },
+    {
+      "path": "images/shrm.img",
+      "bytes": 65536
+    },
+    {
+      "path": "images/super.img.zst",
+      "bytes": 5423314261
+    },
+    {
+      "path": "images/tz.img",
+      "bytes": 3911680
+    },
+    {
+      "path": "images/uefi.img",
+      "bytes": 2760704
+    },
+    {
+      "path": "images/uefisecapp.img",
+      "bytes": 176128
+    },
+    {
+      "path": "images/vbmeta.img",
+      "bytes": 8192
+    },
+    {
+      "path": "images/vbmeta_system.img",
+      "bytes": 4096
+    },
+    {
+      "path": "images/vendor_boot.img",
+      "bytes": 100663296
+    },
+    {
+      "path": "images/xbl.img",
+      "bytes": 1093632
+    },
+    {
+      "path": "images/xbl_config.img",
+      "bytes": 114688
+    },
+    {
+      "path": "images/xbl_ramdump.img",
+      "bytes": 872448
+    },
+    {
+      "path": "META-INF/com/google/android/update-binary",
+      "bytes": 7042
+    },
+    {
+      "path": "windows-driver(驱动)/fastboot-driver.zip",
+      "bytes": 9462346
+    },
+    {
+      "path": "Windows-Flash.bat",
+      "bytes": 4015
+    },
+    {
+      "path": "刷前必须看(包含刷机教程).txt",
+      "bytes": 2959
+    }
+  ],
+  "boot_hashes": {
+    "boot": "2aaab7297fe9e6afbf6a3090aa80f4c9bada4bb3d43903278db8c45b6af86d2a",
+    "dtbo": "a128cd14300455860a0b97fedfadca7e16182ffcb04abe6a4fff15013becc98b",
+    "vendor_boot": "f6671452a10c2f0574fde7f6f12e30a4ff94df76bacf1679b4da761b9d89dfcc",
+    "vbmeta": "7dadf15a704f5465c76d36922aec18aef4633b9635db1a966bbc672acdd1f1c5",
+    "vbmeta_system": "aa8495ec6a7cb85aac7be8068c97260040159aed54a79f84a5ed4bac7aba8c2b",
+    "recovery": "6df2fed3e22674b92b5b2e4dae8c8985c7d6f3568fae2174fcdf4b8cdb5cdc8a"
+  },
+  "vendor_boot_layout": [
+    4,
+    4096,
+    23773587,
+    6675213,
+    108,
+    1,
+    108,
+    85
+  ],
+  "kernel": "5.10.237-Fuutao-Qn_miao-source-gc28e50058",
+  "kernel_sha256": "80e2007352c83cf00590a6264fe69da7da592ed5772c88daae918cdabd8289c2",
+  "source_pair": [
+    "103a0963f4d2366b8a65f80459a3f008dd6051ea94d965a8b99b2416beb4f31c",
+    "a3485c19893fc6215b19b196843eabfc1058b42944b3ccbe7c09e9960c0b39ae"
+  ],
+  "accepted_pairs": [
+    {
+      "dtb": "4f61675722e69c5b1e01533db80da73fb64c6461552f22065e808db590df2093",
+      "dtbo": "ecd6b1a4acdd0a2b7a053376917ebf174739dae5728a2d73e4d55b75672fc12c",
+      "profile": null
+    },
+    {
+      "dtb": "55bcf7336fbb81440fb25be9e51197f5d15f0b3dbb4f492cd5f7b2a3c3675383",
+      "dtbo": "9a4b9dea8b26776da09776a8203332ae25aa90a5d4fe877a0791385ed826e706",
+      "profile": "os2-215-marble"
+    },
+    {
+      "dtb": "f998a19cd58f06b41baf073aae25359562d0fd0d86f5215df4508fe3d63c04cf",
+      "dtbo": "daaa8833c3bf0335416a2b1d8e8e01fe2e01caf07c77bf9bc9927399b94d345b",
+      "profile": "hypert-os406-marble"
+    }
+  ],
+  "avb": {
+    "vbmeta": {
+      "flags": 2,
+      "key_metadata_bytes": 0,
+      "algorithm_type": 1,
+      "descriptors": [
+        [
+          "AvbChainPartitionDescriptor",
+          "recovery"
+        ],
+        [
+          "AvbChainPartitionDescriptor",
+          "vbmeta_system"
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbHashDescriptor",
+          "boot"
+        ],
+        [
+          "AvbHashDescriptor",
+          "dtbo"
+        ],
+        [
+          "AvbHashDescriptor",
+          "vendor_boot"
+        ],
+        [
+          "AvbHashtreeDescriptor",
+          "mi_ext"
+        ],
+        [
+          "AvbHashtreeDescriptor",
+          "odm"
+        ],
+        [
+          "AvbHashtreeDescriptor",
+          "vendor"
+        ],
+        [
+          "AvbHashtreeDescriptor",
+          "vendor_dlkm"
+        ]
+      ]
+    },
+    "vbmeta_system": {
+      "flags": 2,
+      "key_metadata_bytes": 0,
+      "algorithm_type": 1,
+      "descriptors": [
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbPropertyDescriptor",
+          ""
+        ],
+        [
+          "AvbHashtreeDescriptor",
+          "product"
+        ],
+        [
+          "AvbHashtreeDescriptor",
+          "system"
+        ],
+        [
+          "AvbHashtreeDescriptor",
+          "system_ext"
+        ]
+      ]
+    }
+  },
+  "super_bytes": 9126805504,
+  "group_limits": {
+    "default": 0,
+    "qti_dynamic_partitions_a": 7021498368,
+    "qti_dynamic_partitions_b": 7021498368
+  },
+  "logical": {
+    "mi_ext_a": {
+      "bytes": 52789248,
+      "group": "qti_dynamic_partitions_a",
+      "extents": 1
+    },
+    "mi_product_a": {
+      "bytes": 4096,
+      "group": "qti_dynamic_partitions_a",
+      "extents": 1
+    },
+    "odm_a": {
+      "bytes": 23527424,
+      "group": "qti_dynamic_partitions_a",
+      "extents": 1
+    },
+    "product_a": {
+      "bytes": 3222429696,
+      "group": "qti_dynamic_partitions_a",
+      "extents": 1
+    },
+    "system_a": {
+      "bytes": 1013866496,
+      "group": "qti_dynamic_partitions_a",
+      "extents": 1
+    },
+    "system_ext_a": {
+      "bytes": 981467136,
+      "group": "qti_dynamic_partitions_a",
+      "extents": 1
+    },
+    "vendor_a": {
+      "bytes": 1693343744,
+      "group": "qti_dynamic_partitions_a",
+      "extents": 1
+    },
+    "vendor_dlkm_a": {
+      "bytes": 34070528,
+      "group": "qti_dynamic_partitions_a",
+      "extents": 1
+    },
+    "mi_ext_b": {
+      "bytes": 0,
+      "group": "qti_dynamic_partitions_b",
+      "extents": 0
+    },
+    "mi_product_b": {
+      "bytes": 0,
+      "group": "qti_dynamic_partitions_b",
+      "extents": 0
+    },
+    "odm_b": {
+      "bytes": 0,
+      "group": "qti_dynamic_partitions_b",
+      "extents": 0
+    },
+    "product_b": {
+      "bytes": 0,
+      "group": "qti_dynamic_partitions_b",
+      "extents": 0
+    },
+    "system_b": {
+      "bytes": 0,
+      "group": "qti_dynamic_partitions_b",
+      "extents": 0
+    },
+    "system_ext_b": {
+      "bytes": 0,
+      "group": "qti_dynamic_partitions_b",
+      "extents": 0
+    },
+    "vendor_b": {
+      "bytes": 0,
+      "group": "qti_dynamic_partitions_b",
+      "extents": 0
+    },
+    "vendor_dlkm_b": {
+      "bytes": 0,
+      "group": "qti_dynamic_partitions_b",
+      "extents": 0
+    }
+  },
+  "a_group_free_bytes": 0,
+  "super_decoded_bytes": 9126805504,
+  "logical_hashes": {
+    "vendor": "a5c543026af3c15309cb463bfcaffa33b5e231bc24b2dea28c08bb71a0b132cd",
+    "vendor_dlkm": "7e089ee243e5e9e8053b02394f4e0c2b4d69c5d46588eed5b707f11ec3d372fd"
+  },
+  "archive_sha256": "38a07632141df67d6edc2269ef61682c09e2e7106ba711927e11d5a8acbd65c5"
+}

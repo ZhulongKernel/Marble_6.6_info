@@ -1,0 +1,27 @@
+{
+  "tested_at": "2026-11-19T15:50:41.179553+08:00",
+  "mode": "sync",
+  "rounds": [
+    {
+      "expected_bytes": 2097152,
+      "received_bytes": 2097152,
+      "phone_sha256_match": true,
+      "push_seconds": 0.27,
+      "pull_seconds": 0.226,
+      "sha256_match": true
+    },
+    {
+      "expected_bytes": 8388608,
+      "received_bytes": 8388608,
+      "phone_sha256_match": true,
+      "push_seconds": 0.492,
+      "pull_seconds": 0.416,
+      "sha256_match": true
+    }
+  ],
+  "same_boot": null,
+  "same_usb_transport": null,
+  "temporary_file_removed": false,
+  "failure": "CalledProcessError",
+  "pending_cleanup_dir": "/data/local/tmp/marble-usb-check.8ruFBW"
+}

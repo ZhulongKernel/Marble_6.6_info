@@ -1,0 +1,34 @@
+== release and boot ==
+6.6.144-4k-g225ffe72c6f3-dirty
+1
+true
+_a
+== suspend stats ==
+/sys/power/mem_sleep [s2idle] deep
+/sys/power/suspend_stats/success 60
+/sys/power/suspend_stats/fail 18
+/sys/power/suspend_stats/failed_freeze 14
+/sys/power/suspend_stats/failed_suspend 2
+/sys/power/suspend_stats/failed_resume 0
+/sys/power/suspend_stats/last_failed_dev alarmtimer.0.auto
+/sys/power/suspend_stats/last_failed_errno -16
+/sys/class/android_usb/android0/state CONFIGURED
+== persistent crash records ==
+== relevant recent kernel warnings ==
+[  159.031373] PM: suspend exit
+[  159.132853] PM: suspend entry (s2idle)
+[  159.514912] PM: suspend exit
+[  159.617008] PM: suspend entry (s2idle)
+[  160.000599] PM: suspend exit
+[  177.507621] WARNING: CPU: 2 PID: 12084 at kernel/seccomp.c:576 seccomp_filter_release+0x4c/0x54
+[  177.508657] pc : seccomp_filter_release+0x4c/0x54
+[  177.508809] seccomp_filter_release+0x4c/0x54
+[  436.626112] msm-dwc3 a600000.ssusb: Not in LPM after disconnect, forcing suspend...
+[  447.495053] WARNING: CPU: 6 PID: 13831 at kernel/seccomp.c:576 seccomp_filter_release+0x4c/0x54
+[  447.495457] pc : seccomp_filter_release+0x4c/0x54
+[  447.495518] seccomp_filter_release+0x4c/0x54
+[  454.591652] WARNING: CPU: 7 PID: 16804 at kernel/seccomp.c:576 seccomp_filter_release+0x4c/0x54
+[  454.592011] pc : seccomp_filter_release+0x4c/0x54
+[  454.592065] seccomp_filter_release+0x4c/0x54
+[  735.050168] msm-dwc3 a600000.ssusb: Not in LPM after disconnect, forcing suspend...
+[  798.150224] msm-dwc3 a600000.ssusb: Not in LPM after disconnect, forcing suspend...

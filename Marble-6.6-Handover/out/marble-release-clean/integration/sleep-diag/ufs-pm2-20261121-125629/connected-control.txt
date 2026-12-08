@@ -1,0 +1,51 @@
+1795237261.543711851
+1
+15
+ | ExtendM                        |    916 | Native | Inactive |           10 |       2017ms |        504ms |          --- |          --- |          --- |                  --- |        1886461ms | 
+ | PowerManagerService.WakeLocks  |   2419 | Native | Active   |           28 |     980516ms |     462536ms |          --- |          --- |          --- |                  --- |        1989342ms | 
+ | suspend_stats_lock             |  20336 | Native | Inactive |            1 |          1ms |          1ms |          --- |          --- |          --- |                  --- |        1465415ms | 
+ | SensorService_wakelock         |   2419 | Native | Inactive |           11 |        217ms |        133ms |          --- |          --- |          --- |                  --- |        1419995ms | 
+ | PowerManagerService.Broadcasts |   2419 | Native | Inactive |           11 |       9651ms |       4001ms |          --- |          --- |          --- |                  --- |        1409049ms | 
+ | IdleMaint                      |    916 | Native | Inactive |           14 |      30603ms |      30567ms |          --- |          --- |          --- |                  --- |        1405792ms | 
+ | PowerManagerService.Display    |   2419 | Native | Active   |           12 |     649131ms |     584205ms |          --- |          --- |          --- |                  --- |        1989342ms | 
+ | PowerManager.SuspendLockout    |   2419 | Native | Active   |           12 |     649136ms |     584206ms |          --- |          --- |          --- |                  --- |        1989342ms | 
+ | SuspendControl.TotalSuspendDelay |    983 | Native | Inactive |            1 |        100ms |        100ms |          --- |          --- |          --- |                  --- |          22134ms | 
+ | SuspendControl.NormalSuspendDelay |    983 | Native | Inactive |            1 |        100ms |        100ms |          --- |          --- |          --- |                  --- |          22134ms | 
+ | PowerManagerService.Booting    |   2419 | Native | Inactive |            1 |      10769ms |      10769ms |          --- |          --- |          --- |                  --- |          20754ms | 
+ | bluetooth_gd_timer             |   4801 | Native | Inactive |            1 |       1018ms |       1018ms |          --- |          --- |          --- |                  --- |          16745ms | 
+ | ApmOutput                      |   1638 | Native | Inactive |          493 |        201ms |          5ms |          --- |          --- |          --- |                  --- |          15601ms | 
+ | ApmAudio                       |   1638 | Native | Inactive |            9 |         53ms |         17ms |          --- |          --- |          --- |                  --- |           9027ms | 
+ | ucsi-source-psy-soc:qcom,pmic_glink:qcom,ucsi1 |    --- | Kernel | Inactive |            2 |         16ms |         12ms |            2 |            0 |            0 |                  0ms |        1408807ms | 
+ | event0                         |    --- | Kernel | Inactive |            0 |          0ms |          0ms |            0 |            0 |            0 |                  0ms |              0ms | 
+          printf-21321   [006] .....  1748.458667: tracing_mark_write: MARBLE SAMPLE30   mWakefulness=Awake
+          printf-21329   [007] .....  1748.505913: tracing_mark_write: MARBLE SAMPLE30   mStayOn=true
+          printf-21332   [007] .....  1748.553907: tracing_mark_write: MARBLE SAMPLE30   mHoldingWakeLockSuspendBlocker=true
+          printf-21334   [007] .....  1748.579194: tracing_mark_write: MARBLE SAMPLE30   mHoldingDisplaySuspendBlocker=true
+          printf-21340   [007] .....  1748.629084: tracing_mark_write: MARBLE SAMPLE30   PARTIAL_WAKE_LOCK                 '*job*r/com.android.vending/com.google.android.finsky.scheduler.process.mainimpl.PhoneskyJobServiceMain' ACQ=-2m20s932ms LONG (uid=1000 isFrozen=false isAttributedUidCached=false pid=2419 pkg=android ws=WorkSource{ chains=WorkChain{(10121), (1000, JobScheduler)}} powerGroupId=0)
+          printf-21341   [007] .....  1748.652794: tracing_mark_write: MARBLE SAMPLE30   PARTIAL_WAKE_LOCK                 '*gms_scheduler*/com.google.android.gms/.auth.folsom.service.FolsomPublicKeyUpdateService' ACQ=-20s343ms (uid=10135 isFrozen=false isAttributedUidCached=false pid=5836 pkg=com.google.android.gms ws=WorkSource{10135 com.google.android.gms} powerGroupId=0)
+          printf-21349   [007] .....  1748.851392: tracing_mark_write: MARBLE SAMPLE30 mWakefulness=1
+          printf-21350   [007] .....  1748.875723: tracing_mark_write: MARBLE SAMPLE30 suspend attempts: 0
+          printf-21537   [007] .....  1804.051708: tracing_mark_write: MARBLE SAMPLE85 wall=1795237076.283202703 uptime=1804.00 12954.59 boot=ee7fbfdf-770b-4e91-8bb5-9c5d8476ffbf
+          printf-21542   [007] .....  1804.122868: tracing_mark_write: MARBLE SAMPLE85 /sys/class/power_supply/usb/online=1
+          printf-21570   [007] .....  1804.555805: tracing_mark_write: MARBLE SAMPLE85   mWakefulness=Awake
+          printf-21578   [006] .....  1804.601561: tracing_mark_write: MARBLE SAMPLE85   mStayOn=true
+          printf-21581   [005] .....  1804.650920: tracing_mark_write: MARBLE SAMPLE85   mHoldingWakeLockSuspendBlocker=true
+          printf-21582   [007] .....  1804.675449: tracing_mark_write: MARBLE SAMPLE85   mHoldingDisplaySuspendBlocker=true
+          printf-21584   [007] .....  1804.725784: tracing_mark_write: MARBLE SAMPLE85   PARTIAL_WAKE_LOCK                 '*job*r/com.android.vending/com.google.android.finsky.scheduler.process.mainimpl.PhoneskyJobServiceMain' ACQ=-3m17s34ms LONG (uid=1000 isFrozen=false isAttributedUidCached=false pid=2419 pkg=android ws=WorkSource{ chains=WorkChain{(10121), (1000, JobScheduler)}} powerGroupId=0)
+          printf-21585   [007] .....  1804.753807: tracing_mark_write: MARBLE SAMPLE85   PARTIAL_WAKE_LOCK                 '*gms_scheduler*/com.google.android.gms/.auth.folsom.service.FolsomPublicKeyUpdateService' ACQ=-1m16s444ms LONG (uid=10135 isFrozen=false isAttributedUidCached=false pid=5836 pkg=com.google.android.gms ws=WorkSource{10135 com.google.android.gms} powerGroupId=0)
+          printf-21593   [007] .....  1804.958039: tracing_mark_write: MARBLE SAMPLE85 mWakefulness=1
+          printf-21594   [007] .....  1804.984439: tracing_mark_write: MARBLE SAMPLE85 suspend attempts: 0
+          printf-21770   [007] .....  1860.164227: tracing_mark_write: MARBLE SAMPLE140 wall=1795237132.393408671 uptime=1860.11 13336.73 boot=ee7fbfdf-770b-4e91-8bb5-9c5d8476ffbf
+          printf-21775   [007] .....  1860.236606: tracing_mark_write: MARBLE SAMPLE140 /sys/class/power_supply/usb/online=1
+          printf-21813   [007] .....  1860.676724: tracing_mark_write: MARBLE SAMPLE140   mWakefulness=Awake
+          printf-21825   [007] .....  1860.726660: tracing_mark_write: MARBLE SAMPLE140   mStayOn=true
+          printf-21831   [007] .....  1860.773780: tracing_mark_write: MARBLE SAMPLE140   mHoldingWakeLockSuspendBlocker=true
+          printf-21832   [007] .....  1860.798345: tracing_mark_write: MARBLE SAMPLE140   mHoldingDisplaySuspendBlocker=true
+          printf-21835   [007] .....  1860.850003: tracing_mark_write: MARBLE SAMPLE140   PARTIAL_WAKE_LOCK                 '*job*r/com.android.vending/com.google.android.finsky.scheduler.process.mainimpl.PhoneskyJobServiceMain' ACQ=-4m13s161ms LONG (uid=1000 isFrozen=false isAttributedUidCached=false pid=2419 pkg=android ws=WorkSource{ chains=WorkChain{(10121), (1000, JobScheduler)}} powerGroupId=0)
+          printf-21836   [007] .....  1860.876592: tracing_mark_write: MARBLE SAMPLE140   PARTIAL_WAKE_LOCK                 '*gms_scheduler*/com.google.android.gms/.auth.folsom.service.FolsomPublicKeyUpdateService' ACQ=-2m12s571ms LONG (uid=10135 isFrozen=false isAttributedUidCached=false pid=5836 pkg=com.google.android.gms ws=WorkSource{10135 com.google.android.gms} powerGroupId=0)
+          printf-21837   [007] .....  1860.901585: tracing_mark_write: MARBLE SAMPLE140   PARTIAL_WAKE_LOCK                 'IntentOp:.chimera.container.InitConfigOperation' ACQ=-27s593ms (uid=10135 isFrozen=false isAttributedUidCached=false pid=6540 pkg=com.google.android.gms ws=WorkSource{10135 com.google.android.gms} powerGroupId=0)
+          printf-21841   [007] .....  1860.925767: tracing_mark_write: MARBLE SAMPLE140   PARTIAL_WAKE_LOCK                 'IntentOp:.inappreach.receiver.StorageChangedIntentOperation' ACQ=-27s439ms (uid=10135 isFrozen=false isAttributedUidCached=false pid=6540 pkg=com.google.android.gms ws=WorkSource{10135 com.google.android.gms} powerGroupId=0)
+          printf-21850   [007] .....  1861.122849: tracing_mark_write: MARBLE SAMPLE140 mWakefulness=1
+          printf-21851   [007] .....  1861.148137: tracing_mark_write: MARBLE SAMPLE140 suspend attempts: 0
+# Available triggers:
+# traceon traceoff stacktrace enable_event disable_event enable_hist disable_hist hist

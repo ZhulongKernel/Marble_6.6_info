@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.skyward.webview.firstframe"
+    android:versionCode="1"
+    android:versionName="0.1.0">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="35" />
+    <application
+        android:allowBackup="false"
+        android:debuggable="true"
+        android:label="Skyward WebView 首帧试验"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name="org.skyward.webview.FrameProbeActivity" android:exported="true" />
+    </application>
+</manifest>

@@ -1,0 +1,118 @@
+{
+  "package_sha256": "851bf774ac276e0b8c537c214ea114a89fc44661d6a092adcf2806350c30d287",
+  "images": {
+    "rootless": {
+      "vendor_dlkm": {
+        "bytes": 296747008,
+        "sha256": "02090169336a813c715360413b549ba706bc351f9098a61fdbd851b5a53bcb17"
+      },
+      "vendor": {
+        "bytes": 1619030016,
+        "sha256": "846bf3f9526b7daee9cdae5106df69b739cee34bf2ccfa86c45db9d18fcb5fbf"
+      },
+      "dtbo": {
+        "bytes": 25165824,
+        "sha256": "f567e68638fbc6bd6e4aec5906fa891a93dc79c71f7b1d3966cceee15ef877c1"
+      },
+      "vendor_boot": {
+        "bytes": 100663296,
+        "sha256": "81b4593c5232269f841f83f4527d1c414df0b212d22aee72602a11a751b25698"
+      },
+      "boot": {
+        "bytes": 201326592,
+        "sha256": "36d45af05ac1cf71890029885a38df1e3d8eeef84acfd05c7c2a22172a3de5dd"
+      },
+      "recovery": {
+        "bytes": 104857600,
+        "sha256": "18bba2f7ac2e0a7e68824fc246cdfd806acac8a8205424ddefe7fc344f8dda86"
+      },
+      "vbmeta": {
+        "bytes": 131072,
+        "sha256": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6"
+      }
+    },
+    "nova": {
+      "vendor_dlkm": {
+        "bytes": 296747008,
+        "sha256": "f5b8716ceb64b81e0919c0974d1d9cc05b5fbbab8dda5ba9f40559fbd4762133"
+      },
+      "vendor": {
+        "bytes": 1619030016,
+        "sha256": "e62ffb88520c3187f15f09a950f321dd83f4e85a92f0cbcd9754fbac2b3cdf27"
+      },
+      "dtbo": {
+        "bytes": 25165824,
+        "sha256": "f567e68638fbc6bd6e4aec5906fa891a93dc79c71f7b1d3966cceee15ef877c1"
+      },
+      "vendor_boot": {
+        "bytes": 100663296,
+        "sha256": "81b4593c5232269f841f83f4527d1c414df0b212d22aee72602a11a751b25698"
+      },
+      "boot": {
+        "bytes": 201326592,
+        "sha256": "b14e2678c2d9511d10326e040f144606f54f551add84102bf9a335d02fb59c4e"
+      },
+      "recovery": {
+        "bytes": 104857600,
+        "sha256": "18bba2f7ac2e0a7e68824fc246cdfd806acac8a8205424ddefe7fc344f8dda86"
+      },
+      "vbmeta": {
+        "bytes": 131072,
+        "sha256": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6"
+      }
+    }
+  },
+  "vbmeta_flags": 3,
+  "retained_vbmeta": [
+    "rootless",
+    "nova"
+  ],
+  "disabled_source_fixture": false,
+  "rom_profile": "hypert-os406-marble",
+  "clean_hypert_fixture": false,
+  "overwrite": {
+    "r30-previous-rootless-to-r30-nova": {
+      "writes": [
+        "vendor_dlkm",
+        "vendor",
+        "vendor_boot",
+        "boot",
+        "recovery"
+      ],
+      "retained_vbmeta": true,
+      "sizes_unchanged": true
+    },
+    "r30-rootless-to-r30-nova": {
+      "writes": [
+        "vendor_dlkm",
+        "vendor_boot",
+        "boot",
+        "recovery"
+      ],
+      "retained_vbmeta": true,
+      "sizes_unchanged": true
+    },
+    "r30-previous-nova-to-r30-rootless": {
+      "writes": [
+        "vendor_dlkm",
+        "vendor",
+        "vendor_boot",
+        "boot",
+        "recovery"
+      ],
+      "retained_vbmeta": true,
+      "sizes_unchanged": true
+    },
+    "r30-nova-to-r30-rootless": {
+      "writes": [
+        "vendor_dlkm",
+        "vendor_boot",
+        "boot",
+        "recovery"
+      ],
+      "retained_vbmeta": true,
+      "sizes_unchanged": true
+    }
+  },
+  "device_tested": false
+}

@@ -1,0 +1,100 @@
+{
+  "source": "<WSL_HOME>/marble66-root-build-20261116/sm8450",
+  "build": "<WSL_HOME>/marble66-root-build-20261116/build",
+  "toolchain": "<WSL_HOME>/marble66-toolchain-r510928",
+  "status": "MAIN_COMPILED_EXTERNAL_MODULES_AND_KPM_PENDING",
+  "steps": [
+    {
+      "name": "olddefconfig-pinned",
+      "returncode": 0,
+      "seconds": 1.48,
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/olddefconfig-pinned.log"
+    },
+    {
+      "name": "effective-config-pinned",
+      "returncode": 0,
+      "seconds": 0.17,
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/effective-config-pinned.log"
+    },
+    {
+      "name": "headers-install",
+      "returncode": 0,
+      "seconds": 0.22,
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/headers-install.log"
+    },
+    {
+      "name": "build",
+      "returncode": 0,
+      "seconds": 51.3,
+      "log": "<WSL_HOME>/marble66-root-build-20261116/build/build.log"
+    }
+  ],
+  "tool_versions": {
+    "clang": {
+      "realpath": "<WSL_HOME>/marble66-toolchain-r510928/bin/clang",
+      "sha256": "dc739fc44bb889146bd47732912cad457200af7de7c2fb5a7509b7a9974d6d67",
+      "version": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5)\nTarget: x86_64-unknown-linux-gnu\nThread model: posix\nInstalledDir: <WSL_HOME>/marble66-toolchain-r510928/bin\n"
+    },
+    "ld.lld": {
+      "realpath": "<WSL_HOME>/marble66-toolchain-r510928/bin/lld",
+      "sha256": "27fdf99341929eab1f615a3172169b8dadd117b76a05b0abfa0a21873d1626a0",
+      "version": "LLD 18.0.0 (compatible with GNU linkers)\n"
+    },
+    "llvm-ar": {
+      "realpath": "<WSL_HOME>/marble66-toolchain-r510928/bin/llvm-ar",
+      "sha256": "e25c6645e81d962ac7f62afea59ff6f6b5bab22abe8818da91dffb479b2ebfce",
+      "version": "LLVM (http://llvm.org/):\n  LLVM version 18.0.0\n  Optimized build.\n"
+    },
+    "llvm-nm": {
+      "realpath": "<WSL_HOME>/marble66-toolchain-r510928/bin/llvm-nm",
+      "sha256": "06e6634e0abe46ce464e09907955d5202451f7c545896e4c56162b721e74e3a6",
+      "version": "llvm-nm, compatible with GNU nm\nLLVM (http://llvm.org/):\n  LLVM version 18.0.0\n  Optimized build.\n"
+    },
+    "llvm-objcopy": {
+      "realpath": "<WSL_HOME>/marble66-toolchain-r510928/bin/llvm-objcopy",
+      "sha256": "3dd6467f1cee466c7c5dc3de2038001bde68816323bcbe2ac0f003fc8fbd402c",
+      "version": "llvm-objcopy, compatible with GNU objcopy\nLLVM (http://llvm.org/):\n  LLVM version 18.0.0\n  Optimized build.\n"
+    },
+    "llvm-objdump": {
+      "realpath": "<WSL_HOME>/marble66-toolchain-r510928/bin/llvm-objdump",
+      "sha256": "69ca024968a739227642d90c4f93a6536a376fb7c2b76594437c541db6f0833b",
+      "version": "LLVM (http://llvm.org/):\n  LLVM version 18.0.0\n  Optimized build.\n\n\n  Registered Targets:\n    aarch64    - AArch64 (little endian)\n    aarch64_32 - AArch64 (little endian ILP32)\n    aarch64_be - AArch64 (big endian)\n    arm        - ARM\n    arm64      - ARM64 (little endian)\n    arm64_32   - ARM64 (little endian ILP32)\n    armeb      - ARM (big endian)\n    bpf        - BPF (host endian)\n    bpfeb      - BPF (big endian)\n    bpfel      - BPF (little endian)\n    riscv32    - 32-bit RISC-V\n    riscv64    - 64-bit RISC-V\n    thumb      - Thumb\n    thumbeb    - Thumb (big endian)\n    wasm32     - WebAssembly 32-bit\n    wasm64     - WebAssembly 64-bit\n    x86        - 32-bit X86: Pentium-Pro and above\n    x86-64     - 64-bit X86: EM64T and AMD64\n"
+    },
+    "llvm-ranlib": {
+      "realpath": "<WSL_HOME>/marble66-toolchain-r510928/bin/llvm-ar",
+      "sha256": "e25c6645e81d962ac7f62afea59ff6f6b5bab22abe8818da91dffb479b2ebfce",
+      "version": "LLVM (http://llvm.org/):\n  LLVM version 18.0.0\n  Optimized build.\n"
+    },
+    "llvm-readelf": {
+      "realpath": "<WSL_HOME>/marble66-toolchain-r510928/bin/llvm-readobj",
+      "sha256": "b77c11795ea1363e5420dc7f0253de40592b8047e336b340b39a832176c412e3",
+      "version": "LLVM (http://llvm.org/):\n  LLVM version 18.0.0\n  Optimized build.\n"
+    },
+    "llvm-readobj": {
+      "realpath": "<WSL_HOME>/marble66-toolchain-r510928/bin/llvm-readobj",
+      "sha256": "b77c11795ea1363e5420dc7f0253de40592b8047e336b340b39a832176c412e3",
+      "version": "LLVM (http://llvm.org/):\n  LLVM version 18.0.0\n  Optimized build.\n"
+    },
+    "llvm-strip": {
+      "realpath": "<WSL_HOME>/marble66-toolchain-r510928/bin/llvm-objcopy",
+      "sha256": "3dd6467f1cee466c7c5dc3de2038001bde68816323bcbe2ac0f003fc8fbd402c",
+      "version": "llvm-strip, compatible with GNU strip\nLLVM (http://llvm.org/):\n  LLVM version 18.0.0\n  Optimized build.\n"
+    }
+  },
+  "current_step": "build",
+  "config_sha256": "f2bf79b241805a1423f4cbe840bc32b60f36a2451d8051f1290a1e1c2b474d4f",
+  "artifacts": {
+    "arch/arm64/boot/Image": {
+      "bytes": 51079680,
+      "sha256": "c8b4d097c9271ad9ece374a29942fe19e1b21dadee38ca2008c0f3f7ffffbfc0"
+    },
+    "vmlinux": {
+      "bytes": 192517632,
+      "sha256": "207aa717b26dd1bcd94dcc151719f715b08cca1e4d8c81f72cc36d136ae8cb9e"
+    },
+    "Module.symvers": {
+      "bytes": 302916,
+      "sha256": "9beccfe3e10496dbaa049f87b94d71109d722f876a52a1b29f4d7fdaa72cc1b8"
+    }
+  }
+}

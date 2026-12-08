@@ -1,0 +1,108 @@
+--- a/qcom_wdt_core.c
++++ b/qcom_wdt_core.c
+@@ -35,6 +35,9 @@
+ #include <linux/suspend.h>
+ #include <linux/notifier.h>
+ 
++/* Limit ordinary pet tracing to the boot window. Emergency paths always log. */
++#define WDT_DIAG_BOOT_NS (60ULL * NSEC_PER_SEC)
++
+ #define MASK_SIZE        32
+ 
+ static struct msm_watchdog_data *wdog_data;
+@@ -269,6 +272,8 @@
+ 	struct msm_watchdog_data *wdog_dd = container_of(this,
+ 				struct msm_watchdog_data, panic_blk);
+ 
++	pr_emerg("WDT128 phase=panic event=%lu now=%llu last_pet=%llu\n",
++		  event, sched_clock(), READ_ONCE(wdog_dd->last_pet));
+ 	wdog_dd->in_panic = true;
+ 	if (WDOG_BITE_EARLY_PANIC) {
+ 		pr_info("Triggering early bite\n");
+@@ -339,6 +344,8 @@
+ {
+ 	struct msm_watchdog_data *wdog_dd = container_of(this,
+ 				struct msm_watchdog_data, restart_blk);
++	pr_emerg("WDT128 phase=restart event=%lu now=%llu last_pet=%llu in_panic=%u\n",
++		  event, sched_clock(), READ_ONCE(wdog_dd->last_pet), wdog_dd->in_panic);
+ 	if (WDOG_BITE_ON_PANIC && wdog_dd->in_panic) {
+ 		/*
+ 		 * Trigger a watchdog bite here and if this fails,
+@@ -525,10 +532,18 @@
+ 	smp_mb();
+ 	for_each_cpu(cpu, cpu_online_mask) {
+ 		if (!wdog_dd->cpu_idle_pc_state[cpu]) {
++			int ipi_ret;
++			bool trace = wdog_dd->thread_start < WDT_DIAG_BOOT_NS;
++
+ 			wdog_dd->ping_start[cpu] = sched_clock();
+-			smp_call_function_single(cpu,
+-						 qcom_wdt_keep_alive_response,
+-						 wdog_dd, 1);
++			if (trace)
++				pr_notice("WDT128 phase=ipi-enter target_cpu=%d now=%llu\n",
++					   cpu, wdog_dd->ping_start[cpu]);
++			ipi_ret = smp_call_function_single(cpu, qcom_wdt_keep_alive_response,
++							   wdog_dd, 1);
++			if (trace)
++				pr_notice("WDT128 phase=ipi-exit target_cpu=%d ret=%d now=%llu\n",
++					   cpu, ipi_ret, sched_clock());
+ 		}
+ 	}
+ }
+@@ -581,9 +596,18 @@
+ 		wdog_dd->user_pet_complete = !wdog_dd->user_pet_enabled;
+ 
+ 		if (wdog_dd->enabled) {
++			bool trace = wdog_dd->thread_start < WDT_DIAG_BOOT_NS;
++			int pet_ret;
++
+ 			delay_time = msecs_to_jiffies(wdog_dd->pet_time);
+-			wdog_dd->ops->reset_wdt(wdog_dd);
++			if (trace)
++				pr_notice("WDT128 phase=pet-enter now=%llu last_pet=%llu\n",
++					   sched_clock(), wdog_dd->last_pet);
++			pet_ret = wdog_dd->ops->reset_wdt(wdog_dd);
+ 			wdog_dd->last_pet = sched_clock();
++			if (trace || pet_ret)
++				pr_notice("WDT128 phase=pet-exit ret=%d now=%llu\n",
++					   pet_ret, wdog_dd->last_pet);
+ 		}
+ 		/* Check again before scheduling
+ 		 * Could have been changed on other cpu
+@@ -668,6 +692,8 @@
+ {
+ 	if (!wdog_data)
+ 		return;
++	pr_emerg("WDT128 phase=bite-enter now=%llu last_pet=%llu\n",
++		  sched_clock(), READ_ONCE(wdog_data->last_pet));
+ 	compute_irq_count();
+ 	dev_err(wdog_data->dev, "Causing a QCOM Apps Watchdog bite!\n");
+ 	wdog_data->ops->show_wdt_status(wdog_data);
+@@ -686,7 +712,6 @@
+ 		udelay(1);
+ 
+ }
+-EXPORT_SYMBOL(qcom_wdt_trigger_bite);
+ 
+ static irqreturn_t qcom_wdt_bark_handler(int irq, void *dev_id)
+ {
+@@ -695,6 +720,8 @@
+ 	unsigned long long t = sched_clock();
+ 	unsigned long long tp = wdog_dd->last_pet;
+ 
++	pr_emerg("WDT128 phase=bark irq=%d now=%llu last_pet=%llu\n",
++		  irq, t, tp);
+ 	nanosec_rem = do_div(t, 1000000000);
+ 	dev_info(wdog_dd->dev, "QCOM Apps Watchdog bark! Now = %lu.%06lu\n",
+ 			(unsigned long) t, nanosec_rem / 1000);
+@@ -827,6 +854,9 @@
+ 	wdog_dd->ops->reset_wdt(wdog_dd);
+ 	wdog_dd->last_pet = sched_clock();
+ 	wdog_dd->enabled = true;
++	pr_notice("WDT128 phase=armed now=%llu pet_ms=%u bark_ms=%u bite_ms=%u\n",
++		   wdog_dd->last_pet, wdog_dd->pet_time, wdog_dd->bark_time,
++		   wdog_dd->bark_time + 3000);
+ 
+ 	qcom_wdt_init_sysfs(wdog_dd);
+ 

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "installer_cases": [
+    "rootless + backup + restore",
+    "Nova without backup",
+    "cancel kernel",
+    "cancel final after backup",
+    "no hardware confirmation",
+    "damaged delta",
+    "wrong slot",
+    "locked bootloader",
+    "active snapshot",
+    "insufficient super space",
+    "interrupted recovery write then restore"
+  ],
+  "arm64_key_events": "PASS",
+  "physical_device_tested": false
+}

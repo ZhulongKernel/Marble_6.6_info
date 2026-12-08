@@ -1,0 +1,123 @@
+{
+  "status": "OFFLINE_CANDIDATE_NOT_DEVICE_ACCEPTED",
+  "target": {
+    "path": "/vendor/lib64/hw/consumerir.qcom.so",
+    "architecture": "ELF64 AArch64",
+    "owner": "root:root",
+    "mode": "0644",
+    "selinux_context": "u:object_r:vendor_file:s0"
+  },
+  "original": {
+    "path": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/stock/lib64/hw/consumerir.qcom.so",
+    "bytes": 11112,
+    "sha256": "9161157bc7b63e956c5f70c3419ece29b8fe9927900d47e6e9d08114fed43880"
+  },
+  "candidate": {
+    "path": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/consumerir.qcom.lirc-candidate.so",
+    "bytes": 6792,
+    "sha256": "21fbb7191c571f110ae919d39cd3a5d77b8fc0495c265d4ae00ec5c38566f596"
+  },
+  "source": {
+    "path": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/consumerir_lirc.c",
+    "bytes": 4026,
+    "sha256": "3d51403203c020cc44b8634cf6f9335703320a188f45b0e46c38802908071417"
+  },
+  "abi_header": {
+    "path": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/ir_hal_abi.h",
+    "bytes": 1441,
+    "sha256": "e6bd97fdbb85c9f66ecad98cb0bb2f59a00b77e70b7379d5146b5c2a8d4c240f"
+  },
+  "owning_service": {
+    "path": "/mnt/marble-vendor-original/bin/hw/android.hardware.ir@1.0-service",
+    "bytes": 15456,
+    "sha256": "9387912adac8af4e6fa23a7eb002478e839e2f556689e6c8eab2c2c736b73436"
+  },
+  "owning_service_elf": {
+    "path": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/ir-owning-service-elf.txt",
+    "bytes": 3022,
+    "sha256": "b451732ea1e0687534e66bf0820d9c820c87cd680a36c4025cdcac95e5d51252"
+  },
+  "owning_service_live_maps_evidence": {
+    "path": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/device-test/current-observation-20261116/ir-service-bitness.txt",
+    "bytes": 1020,
+    "sha256": "6867e30016e177dd0f9bd5560436a683ec14a35a0405b49574354296dad0394a"
+  },
+  "runtime_test_inputs": [
+    {
+      "path": "/var/tmp/marble-ir-lirc-offline/rootfs/apex/com.android.runtime/bin/linker64",
+      "bytes": 2277864,
+      "sha256": "b7d436c5196c1e79b78e8d09f1eccaab364e0d6b057b8e1af2ec6c3ff0a9d745"
+    },
+    {
+      "path": "/var/tmp/marble-ir-lirc-offline/rootfs/system/lib64/libc.so",
+      "bytes": 1187872,
+      "sha256": "fbec6160da8345e628b90851afd36043397e57520559c55d5aec5d06642db450"
+    },
+    {
+      "path": "/var/tmp/marble-ir-lirc-offline/rootfs/qemu",
+      "bytes": 7108312,
+      "sha256": "e1dc1eb07f2c205a22ac489240578d14d396d767a35bb3734a5ef12f1848ed20"
+    },
+    {
+      "path": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/ir_android_harness",
+      "bytes": 18008,
+      "sha256": "290c473aecf763cc5eff004f65f4ead7f73d5e55c62c441d30faec14b18d48c6"
+    }
+  ],
+  "tests": {
+    "original_negative": {
+      "path": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/ir-stock-negative.log",
+      "bytes": 67,
+      "sha256": "bb2e3709b65e3799064981780f77cfefc7ccd5e113ba78f7b7bee2e0805f6156"
+    },
+    "exact_candidate_android_loader_mock_boundary": {
+      "path": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/ir-candidate-positive.log",
+      "bytes": 242,
+      "sha256": "7458e6a4f412284bbc6dd20b88f466a5eea41dfd7c4ebbd321cca814f8a14464"
+    },
+    "exact_saved_kernel_tx_source": {
+      "path": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/ir-saved-driver-test.json",
+      "bytes": 318,
+      "sha256": "f707f5e0139286b1c3ea6728560445fd44f0f83dd89e67982341306c7d0b2da5"
+    },
+    "candidate_elf": {
+      "path": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/ir-candidate-elf.txt",
+      "bytes": 6633,
+      "sha256": "fa1dcd54efac9590e0d5fe3006ace754a89f41accf8a1ef6df22379a224c9175"
+    }
+  },
+  "required_access_control": {
+    "ueventd_line": "/dev/lirc0 0660 system system",
+    "file_contexts_line": "/dev/lirc0 u:object_r:ir_spi_device:s0",
+    "fragments": [
+      {
+        "path": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/candidate-ueventd.fragment.rc",
+        "bytes": 185,
+        "sha256": "d4ebea40350873b109bcba133b2188636461518e9279ff64a2f6359d5533cb55"
+      },
+      {
+        "path": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/integration/nfc-ir-audit/candidate-file_contexts.fragment",
+        "bytes": 193,
+        "sha256": "c32e47fed54b882edc874d44a76de0f9731c56c5b14fb299e2b40e31c63a9718"
+      }
+    ],
+    "no_additional_allow_rules_added": true,
+    "live_policy_and_lirc_ioctls_verified": false
+  },
+  "scope": {
+    "phone_modified": false,
+    "existing_images_modified": false,
+    "replaces_only_current_64_bit_owner": true,
+    "32_bit_legacy_module_kept": true,
+    "single_service_owner_required": true,
+    "cross_process_carrier_write_serialization_provided": false,
+    "same_process_transaction_lock": true
+  },
+  "remaining_acceptance_gates": [
+    "Confirm one sole IR owner with no simultaneous root/direct LIRC senders; lock serializes only same-process calls.",
+    "Integrate only into a new reviewed candidate, preserving existing images and rollback.",
+    "Verify actual service selection, full loader/CFI and enforcing access to native LIRC ioctls.",
+    "Measure waveform/carrier/duty cycle or verify with actual receiver, including odd/even patterns.",
+    "Validate regulator/SPI and normal suspend/resume behavior on hardware."
+  ]
+}

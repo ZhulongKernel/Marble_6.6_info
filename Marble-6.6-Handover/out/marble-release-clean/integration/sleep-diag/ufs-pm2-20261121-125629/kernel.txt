@@ -1,0 +1,116 @@
+1795238854.902923223
+3582.63 26037.92
+ee7fbfdf-770b-4e91-8bb5-9c5d8476ffbf
+
+----- Suspend Stats -----
+success: 0
+fail: 27
+failed_freeze: 9
+failed_prepare: 0
+failed_suspend: 0
+failed_suspend_late: 0
+failed_suspend_noirq: 0
+failed_resume: 0
+failed_resume_early: 0
+failed_resume_noirq: 0
+last_hw_sleep: 0
+total_hw_sleep: 0
+max_hw_sleep: 0
+
+Last Failures:
+    last_failed_dev: 
+    last_failed_errno: -16
+    last_failed_step: freeze
+----------
+
+
+Suspend Info:
+suspend attempts: 27
+failed suspends: 27
+short suspends: 0
+total suspend time: 0 ms
+short suspend time: 0 ms
+suspend overhead: 0 ms
+failed suspend overhead: 8266 ms
+new backoffs: 1
+backoff continuations: 26
+total sleep time between suspends: 1122300 ms
+suspend duration bins: [ 0 0 0 0 0 0 ]
+consecutive bad suspend bins: [ 0 0 0 0 0 ]
+max backoff continuations: 17
+new bad suspends: 1
+early recovery bad suspends: 0
+break even duration: 0 ms
+
+  AC powered: false
+  USB powered: true
+  Wireless powered: false
+  Dock powered: false
+  Max charging voltage: 5000000
+  status: 2
+  voltage: 4445
+15
+<3>[    3.545500] pmic_glink soc:qcom,pmic_glink: Failed to create device link (0x180) with a600000.ssusb
+<3>[ 1221.470488] BATTERY_CHG: battery_chg_write: Error, timed out sending message
+<3>[ 1221.470653] PMIC_GLINK: pmic_glink_write: Error in sending data for client battery_charger
+<4>[ 1222.249876] cctrng virtio_balloon virtio_pci virtio_pci_legacy_dev virtio_pci_modern_dev zsmalloc gzvm ufs_qcom ufshcd_crypto_qti thermal_pause stub_regulator spmi_pmic_arb rtc_pm8xxx rpmh_regulator reboot_mode qti_fixed_regulator qrtr qnoc_waipio qnoc_qos qcom_tsens qcom_dma_heaps qcom_cpucp qcom_cpu_vendor_hooks qcom_spmi_pmic qti_regmap_debugfs qcom_rng qcom_reboot_reason qcom_pmu_lib qcom_llcc_pmu qcom_ipcc qcom_dload_mode qcom_cpufreq_hw pinctrl_waipio(O) pinctrl_msm qcom_pdc phy_qcom_ufs_qmp_v4_cape phy_qcom_ufs phy_generic nvmem_qcom_spmi_sdam msm_qmp qcom_aoss msm_geni_serial msm_dma_iommu_mapping memory_dump_v2 mem_buf mem_buf_dev secure_buffer hwid mem_hooks mac80211 llcc_qcom libarc4 icc_rpmh icc_debug icc_bcm_voter gh_virt_wdt qcom_wdt_core gh_ctrl gcc_waipio dispcc_waipio cqhci qcom_ice tmecom_intf cpu_hotplug clk_rpmh clk_dummy clk_qcom gdsc_regulator debug_regulator proxy_consumer cfg80211 rfkill bwmon sched_walt socinfo qcom_dcvs dcvs_fp qcom_rpmh cmd_db bcl_pmic5 qcom_ipc_logging minidump smem
+<4>[ 1238.850978] cctrng virtio_balloon virtio_pci virtio_pci_legacy_dev virtio_pci_modern_dev zsmalloc gzvm ufs_qcom ufshcd_crypto_qti thermal_pause stub_regulator spmi_pmic_arb rtc_pm8xxx rpmh_regulator reboot_mode qti_fixed_regulator qrtr qnoc_waipio qnoc_qos qcom_tsens qcom_dma_heaps qcom_cpucp qcom_cpu_vendor_hooks qcom_spmi_pmic qti_regmap_debugfs qcom_rng qcom_reboot_reason qcom_pmu_lib qcom_llcc_pmu qcom_ipcc qcom_dload_mode qcom_cpufreq_hw pinctrl_waipio(O) pinctrl_msm qcom_pdc phy_qcom_ufs_qmp_v4_cape phy_qcom_ufs phy_generic nvmem_qcom_spmi_sdam msm_qmp qcom_aoss msm_geni_serial msm_dma_iommu_mapping memory_dump_v2 mem_buf mem_buf_dev secure_buffer hwid mem_hooks mac80211 llcc_qcom libarc4 icc_rpmh icc_debug icc_bcm_voter gh_virt_wdt qcom_wdt_core gh_ctrl gcc_waipio dispcc_waipio cqhci qcom_ice tmecom_intf cpu_hotplug clk_rpmh clk_dummy clk_qcom gdsc_regulator debug_regulator proxy_consumer cfg80211 rfkill bwmon sched_walt socinfo qcom_dcvs dcvs_fp qcom_rpmh cmd_db bcl_pmic5 qcom_ipc_logging minidump smem
+<3>[ 2140.094607] BATTERY_CHG: battery_chg_write: Error, timed out sending message
+<3>[ 2140.095157] PMIC_GLINK: pmic_glink_write: Error in sending data for client battery_charger
+<3>[ 2140.095225] PMIC_GLINK: pmic_glink_write: Error in sending data for client battery_charger
+<3>[ 2140.095426] PMIC_GLINK: pmic_glink_write: Error in sending data for client battery_charger
+<4>[ 2140.151417] cctrng virtio_balloon virtio_pci virtio_pci_legacy_dev virtio_pci_modern_dev zsmalloc gzvm ufs_qcom ufshcd_crypto_qti thermal_pause stub_regulator spmi_pmic_arb rtc_pm8xxx rpmh_regulator reboot_mode qti_fixed_regulator qrtr qnoc_waipio qnoc_qos qcom_tsens qcom_dma_heaps qcom_cpucp qcom_cpu_vendor_hooks qcom_spmi_pmic qti_regmap_debugfs qcom_rng qcom_reboot_reason qcom_pmu_lib qcom_llcc_pmu qcom_ipcc qcom_dload_mode qcom_cpufreq_hw pinctrl_waipio(O) pinctrl_msm qcom_pdc phy_qcom_ufs_qmp_v4_cape phy_qcom_ufs phy_generic nvmem_qcom_spmi_sdam msm_qmp qcom_aoss msm_geni_serial msm_dma_iommu_mapping memory_dump_v2 mem_buf mem_buf_dev secure_buffer hwid mem_hooks mac80211 llcc_qcom libarc4 icc_rpmh icc_debug icc_bcm_voter gh_virt_wdt qcom_wdt_core gh_ctrl gcc_waipio dispcc_waipio cqhci qcom_ice tmecom_intf cpu_hotplug clk_rpmh clk_dummy clk_qcom gdsc_regulator debug_regulator proxy_consumer cfg80211 rfkill bwmon sched_walt socinfo qcom_dcvs dcvs_fp qcom_rpmh cmd_db bcl_pmic5 qcom_ipc_logging minidump smem
+<6>[ 2320.295506] PM: suspend entry (s2idle)
+<6>[ 2320.320072] PM: suspend exit
+<6>[ 2320.812082] PM: suspend entry (s2idle)
+<6>[ 2320.831069] PM: suspend exit
+<6>[ 2321.335857] PM: suspend entry (s2idle)
+<6>[ 2321.664585] PM: suspend exit
+<6>[ 2323.605302] PM: suspend entry (s2idle)
+<6>[ 2323.623136] PM: suspend exit
+<6>[ 2325.262607] PM: suspend entry (s2idle)
+<6>[ 2325.539570] PM: suspend exit
+<6>[ 2329.264260] PM: suspend entry (s2idle)
+<6>[ 2329.264506] PM: suspend exit
+<6>[ 2335.736205] PM: suspend entry (s2idle)
+<6>[ 2336.121875] PM: suspend exit
+<6>[ 2349.101493] PM: suspend entry (s2idle)
+<6>[ 2349.467982] PM: suspend exit
+<6>[ 2375.348119] PM: suspend entry (s2idle)
+<6>[ 2375.723408] PM: suspend exit
+<6>[ 2426.928133] PM: suspend entry (s2idle)
+<6>[ 2427.317834] PM: suspend exit
+<6>[ 2487.472408] PM: suspend entry (s2idle)
+<6>[ 2487.490891] PM: suspend exit
+<6>[ 2547.780727] PM: suspend entry (s2idle)
+<6>[ 2547.799349] PM: suspend exit
+<6>[ 2608.300553] PM: suspend entry (s2idle)
+<6>[ 2608.300762] PM: suspend exit
+<6>[ 2668.381711] PM: suspend entry (s2idle)
+<6>[ 2668.381999] PM: suspend exit
+<6>[ 2728.664764] PM: suspend entry (s2idle)
+<6>[ 2728.682834] PM: suspend exit
+<6>[ 2788.688223] PM: suspend entry (s2idle)
+<6>[ 2788.706782] PM: suspend exit
+<6>[ 2848.826930] PM: suspend entry (s2idle)
+<6>[ 2848.847012] PM: suspend exit
+<6>[ 2908.864664] PM: suspend entry (s2idle)
+<6>[ 2908.882766] PM: suspend exit
+<6>[ 2968.888410] PM: suspend entry (s2idle)
+<6>[ 2968.906933] PM: suspend exit
+<6>[ 3028.910971] PM: suspend entry (s2idle)
+<6>[ 3028.930760] PM: suspend exit
+<6>[ 3088.963783] PM: suspend entry (s2idle)
+<6>[ 3088.982903] PM: suspend exit
+<6>[ 3149.092874] PM: suspend entry (s2idle)
+<6>[ 3149.487169] PM: suspend exit
+<6>[ 3209.491449] PM: suspend entry (s2idle)
+<6>[ 3209.847824] PM: suspend exit
+<6>[ 3269.855062] PM: suspend entry (s2idle)
+<6>[ 3269.874796] PM: suspend exit
+<6>[ 3329.880806] PM: suspend entry (s2idle)
+<6>[ 3330.172583] PM: suspend exit
+<6>[ 3390.176648] PM: suspend entry (s2idle)
+<6>[ 3390.194874] PM: suspend exit
+<6>[ 3450.289383] PM: suspend entry (s2idle)
+<6>[ 3450.306892] PM: suspend exit

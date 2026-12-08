@@ -1,0 +1,68 @@
+00000000000accdc <algo::displayInfoCallback(displayInfo)>:
+   accdc: d503233f     	paciasp
+   acce0: d10603ff     	sub	sp, sp, #0x180
+   acce4: a9127bfd     	stp	x29, x30, [sp, #0x120]
+   acce8: a9136ffc     	stp	x28, x27, [sp, #0x130]
+   accec: a91467fa     	stp	x26, x25, [sp, #0x140]
+   accf0: a9155ff8     	stp	x24, x23, [sp, #0x150]
+   accf4: a91657f6     	stp	x22, x21, [sp, #0x160]
+   accf8: a9174ff4     	stp	x20, x19, [sp, #0x170]
+   accfc: 910483fd     	add	x29, sp, #0x120
+   acd00: d53bd059     	mrs	x25, TPIDR_EL0
+   acd04: f9401728     	ldr	x8, [x25, #0x28]
+   acd08: aa0103f4     	mov	x20, x1
+   acd0c: aa0003f3     	mov	x19, x0
+   acd10: f81e83a8     	stur	x8, [x29, #-0x18]
+   acd14: 94005d7f     	bl	0xc4310 <atrace_get_enabled_tags@plt>
+   acd18: 37001ce0     	tbnz	w0, #0x0, 0xad0b4 <algo::displayInfoCallback(displayInfo)+0x3d8>
+   acd1c: aa1303f5     	mov	x21, x19
+   acd20: f84a8ea8     	ldr	x8, [x21, #0xa8]!
+   acd24: f94006a9     	ldr	x9, [x21, #0x8]
+   acd28: cb080128     	sub	x8, x9, x8
+   acd2c: b201f3e9     	mov	x9, #-0x5555555555555556 // =-6148914691236517206
+   acd30: 9345fd08     	asr	x8, x8, #5
+   acd34: f2955569     	movk	x9, #0xaaab
+   acd38: 9b097d08     	mul	x8, x8, x9
+   acd3c: f100f51f     	cmp	x8, #0x3d
+   acd40: 540001e3     	b.lo	0xacd7c <algo::displayInfoCallback(displayInfo)+0xa0>
+   acd44: 910a6276     	add	x22, x19, #0x298
+   acd48: aa1603e0     	mov	x0, x22
+   acd4c: 94005e1d     	bl	0xc45c0 <pthread_mutex_lock@plt>
+   acd50: a94aa277     	ldp	x23, x8, [x19, #0xa8]
+   acd54: 910182e1     	add	x1, x23, #0x60
+   acd58: eb010118     	subs	x24, x8, x1
+   acd5c: 54000080     	b.eq	0xacd6c <algo::displayInfoCallback(displayInfo)+0x90>
+   acd60: aa1703e0     	mov	x0, x23
+   acd64: aa1803e2     	mov	x2, x24
+   acd68: 94005c62     	bl	0xc3ef0 <memmove@plt>
+   acd6c: 8b1802e8     	add	x8, x23, x24
+   acd70: f9005a68     	str	x8, [x19, #0xb0]
+   acd74: aa1603e0     	mov	x0, x22
+   acd78: 94005e16     	bl	0xc45d0 <pthread_mutex_unlock@plt>
+   acd7c: b9400288     	ldr	w8, [x20]
+   acd80: 3100051f     	cmn	w8, #0x1
+   acd84: 54000220     	b.eq	0xacdc8 <algo::displayInfoCallback(displayInfo)+0xec>
+   acd88: 910a6276     	add	x22, x19, #0x298
+   acd8c: aa1603e0     	mov	x0, x22
+   acd90: 94005e0c     	bl	0xc45c0 <pthread_mutex_lock@plt>
+   acd94: a94b2668     	ldp	x8, x9, [x19, #0xb0]
+   acd98: eb09011f     	cmp	x8, x9
+   acd9c: 54000200     	b.eq	0xacddc <algo::displayInfoCallback(displayInfo)+0x100>
+   acda0: ad400281     	ldp	q1, q0, [x20]
+   acda4: ad000101     	stp	q1, q0, [x8]
+   acda8: ad420281     	ldp	q1, q0, [x20, #0x40]
+   acdac: ad410a83     	ldp	q3, q2, [x20, #0x20]
+   acdb0: ad020101     	stp	q1, q0, [x8, #0x40]
+   acdb4: ad010903     	stp	q3, q2, [x8, #0x20]
+   acdb8: f9405a68     	ldr	x8, [x19, #0xb0]
+   acdbc: 91018108     	add	x8, x8, #0x60
+   acdc0: f9005a68     	str	x8, [x19, #0xb0]
+   acdc4: 14000009     	b	0xacde8 <algo::displayInfoCallback(displayInfo)+0x10c>
+   acdc8: b9400a88     	ldr	w8, [x20, #0x8]
+   acdcc: 3100051f     	cmn	w8, #0x1
+   acdd0: 54000480     	b.eq	0xace60 <algo::displayInfoCallback(displayInfo)+0x184>
+   acdd4: b905d268     	str	w8, [x19, #0x5d0]
+   acdd8: 14000013     	b	0xace24 <algo::displayInfoCallback(displayInfo)+0x148>
+   acddc: aa1503e0     	mov	x0, x21
+   acde0: aa1403e1     	mov	x1, x20
+   acde4: 94005dff     	bl	0xc45e0 <_ZNSt3__16vectorI11displayInfoNS_9allocatorIS1_EEE21__push_back_slow_pathIRKS1_EEvOT_@plt>

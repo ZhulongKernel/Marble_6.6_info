@@ -1,0 +1,11 @@
+{
+  "exit_code": 90,
+  "negative_without_lock": true,
+  "tested_elf_sha256": "65b914e8192c212e3534b31009a20cd90216fd7d239187e9d028de4167fec875",
+  "candidate_sha256": "21fbb7191c571f110ae919d39cd3a5d77b8fc0495c265d4ae00ec5c38566f596",
+  "harness_source_sha256": "f5f55080cdfa37f36d0f05dd2d3b796207c4060fef7e103048187b017b1b20fd",
+  "output": "CONCURRENCY_ASSERT_FAILED line=015\n",
+  "real_runtime": "actual stock Android linker, Bionic pthread_create/join and candidate HMI callbacks",
+  "controlled_boundaries": "device open/ioctl/write/close, tail nanosleep gate, and sched_yield counter wrapping real AArch64 syscall124",
+  "limit": "same-process serialization verified; not cross-process, cancellation or real device scheduling/waveform"
+}

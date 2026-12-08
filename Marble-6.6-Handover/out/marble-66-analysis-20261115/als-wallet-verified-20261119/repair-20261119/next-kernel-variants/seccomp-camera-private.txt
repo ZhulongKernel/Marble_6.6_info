@@ -1,0 +1,47 @@
+configuration_sha256=9452f87a668546c071d87630e76ccd95eda45de23d85541e881b765187844877
+
+== front ==
+since=11-19 18:47:39.000
+2127
+1400
+binder_dispatcher_started=true
+enumerated camera=0 facing=0 requested_usable=0
+enumerated camera=1 facing=1 requested_usable=1
+submitted camera=1 dimensions=640x480 format=34 usage=256 sequence=0
+  11-19 18:47:42 : Device 1 is open. Client instance dump:
+    Device status: ACTIVE
+      Consumer name: ImageReader-640x480f22u256m4-9543-0
+      Dims: 640 x 480, format 0x22, dataspace 0x0
+      Combined usage: 0x20100, max HAL buffers: 8
+    In-flight requests:
+camera=1 facing=front 640x480 frames=340 span_seconds=11.712 max_gap_ms=99.9 ordered=1 device_error=0 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=341 partial=341 complete=341 failed=0 lost=0 consumer_events=340 acquired=340 hardware_buffers=340 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=0
+11-19 18:47:52.042  2127  4745 I Camera3-Device: CameraServiceWatchdog watch close process
+11-19 18:47:52.120  2127  4745 I CameraLatencyHistogram: Stream 0 dequeueBuffer latency histogram (344) samples:
+matched_buffer_lines=2
+2127
+1400
+
+== back ==
+since=11-19 18:48:10.000
+2127
+1400
+binder_dispatcher_started=true
+enumerated camera=0 facing=0 requested_usable=1
+submitted camera=0 dimensions=640x480 format=34 usage=256 sequence=0
+  11-19 18:48:14 : Device 0 is open. Client instance dump:
+    Device status: ACTIVE
+      Consumer name: ImageReader-640x480f22u256m4-14843-0
+      Dims: 640 x 480, format 0x22, dataspace 0x0
+      Combined usage: 0x20100, max HAL buffers: 8
+    In-flight requests:
+camera=0 facing=back 640x480 frames=353 span_seconds=11.686 max_gap_ms=33.3 ordered=1 device_error=0 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=355 partial=354 complete=354 failed=0 lost=0 consumer_events=353 acquired=353 hardware_buffers=353 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=0
+11-19 18:48:23.216  2127  2467 I Camera3-Device: CameraServiceWatchdog watch close process
+11-19 18:48:23.306  2127  2467 I CameraLatencyHistogram: Stream 0 dequeueBuffer latency histogram (361) samples:
+matched_buffer_lines=2
+2127
+1400
+measurement_complete=true

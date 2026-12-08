@@ -1,0 +1,1430 @@
+{
+  "libadsprpc.so": {
+    "old_export_count": 44,
+    "new_export_count": 49,
+    "comparison_includes_symbol_versions": true,
+    "missing": [],
+    "changed_binding_type_or_visibility": {},
+    "old_exports": {
+      "remote_handle_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_session_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mem_map": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_munmap64": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_to_fd": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_invoke": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mmap64": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_read": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_dma_handle": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_open": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_async_get_status": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write_early_wakeup_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_invoke_async": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_deinit": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_create": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_read_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_get_stat": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "__cfi_check": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_set_mode": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_free": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_peek_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_dma_handle_attr": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_invoke_async": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_buf": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_munmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_open": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_fd": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_munmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_invoke": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_export": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_peek": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_buf_attr": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_init": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_release_async_job": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_mmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mem_unmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_alloc": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      }
+    },
+    "new_exports": {
+      "remote_handle_invoke_async": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_fd2": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_init": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_create": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_peek_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_open": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_buf": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_dma_handle": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_invoke_async": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write_early_wakeup_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_alloc": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_buf_attr": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mem_unmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_release_async_job": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_set_mode": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mem_map": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_munmap64": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_to_fd": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_read": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_peek": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_free": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_fd": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_munmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_export": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_session_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_invoke": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_buf_attr2": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_munmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mmap64": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_deinit": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_alloc2": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "__cfi_check": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_mmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "HAP_debug_v2": {
+        "type": "FUNC",
+        "bind": "WEAK",
+        "visibility": "DEFAULT"
+      },
+      "HAP_debug_runtime": {
+        "type": "FUNC",
+        "bind": "WEAK",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_invoke": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_open": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_dma_handle_attr": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_async_get_status": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_read_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_get_stat": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      }
+    }
+  },
+  "libcdsprpc.so": {
+    "old_export_count": 44,
+    "new_export_count": 49,
+    "comparison_includes_symbol_versions": true,
+    "missing": [],
+    "changed_binding_type_or_visibility": {},
+    "old_exports": {
+      "remote_handle_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_session_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mem_map": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_munmap64": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_to_fd": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_invoke": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mmap64": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_read": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_dma_handle": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_open": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_async_get_status": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write_early_wakeup_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_invoke_async": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_deinit": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_create": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_read_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_get_stat": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "__cfi_check": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_set_mode": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_free": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_peek_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_dma_handle_attr": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_invoke_async": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_buf": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_munmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_open": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_fd": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_munmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_invoke": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_export": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_peek": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_buf_attr": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_init": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_release_async_job": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_mmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mem_unmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_alloc": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      }
+    },
+    "new_exports": {
+      "remote_handle_invoke_async": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_fd2": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_init": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_create": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_peek_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_open": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_buf": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_dma_handle": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_invoke_async": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write_early_wakeup_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_alloc": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_buf_attr": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mem_unmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_release_async_job": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_set_mode": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mem_map": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_munmap64": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_to_fd": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_read": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_peek": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_free": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_fd": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_munmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_export": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_session_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_invoke": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_buf_attr2": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_munmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mmap64": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_deinit": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_alloc2": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "__cfi_check": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_mmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "HAP_debug_v2": {
+        "type": "FUNC",
+        "bind": "WEAK",
+        "visibility": "DEFAULT"
+      },
+      "HAP_debug_runtime": {
+        "type": "FUNC",
+        "bind": "WEAK",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_invoke": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_open": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_dma_handle_attr": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_async_get_status": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_read_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_get_stat": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      }
+    }
+  },
+  "libsdsprpc.so": {
+    "old_export_count": 44,
+    "new_export_count": 49,
+    "comparison_includes_symbol_versions": true,
+    "missing": [],
+    "changed_binding_type_or_visibility": {},
+    "old_exports": {
+      "remote_handle_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_session_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mem_map": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_munmap64": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_to_fd": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_invoke": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mmap64": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_read": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_dma_handle": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_open": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_async_get_status": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write_early_wakeup_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_invoke_async": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_deinit": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_create": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_read_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_get_stat": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "__cfi_check": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_set_mode": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_free": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_peek_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_dma_handle_attr": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_invoke_async": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_buf": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_munmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_open": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_fd": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_munmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_invoke": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_export": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_peek": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_buf_attr": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_init": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_release_async_job": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_mmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mem_unmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_alloc": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      }
+    },
+    "new_exports": {
+      "remote_handle_invoke_async": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_fd2": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_init": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_create": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_peek_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_open": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_buf": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_dma_handle": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_invoke_async": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write_early_wakeup_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_alloc": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_buf_attr": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mem_unmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_release_async_job": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_set_mode": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mem_map": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_munmap64": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_to_fd": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_read": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_peek": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_free": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_fd": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_munmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_export": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_write": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_session_control": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_invoke": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_buf_attr2": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_munmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_mmap64": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_deinit": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "rpcmem_alloc2": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "__cfi_check": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_mmap": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_close": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "HAP_debug_v2": {
+        "type": "FUNC",
+        "bind": "WEAK",
+        "visibility": "DEFAULT"
+      },
+      "HAP_debug_runtime": {
+        "type": "FUNC",
+        "bind": "WEAK",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle_invoke": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_handle64_open": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "remote_register_dma_handle_attr": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "fastrpc_async_get_status": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_read_noblock": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      },
+      "dspqueue_get_stat": {
+        "type": "FUNC",
+        "bind": "GLOBAL",
+        "visibility": "DEFAULT"
+      }
+    }
+  }
+}

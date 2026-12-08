@@ -1,0 +1,15 @@
+{
+  "basis": "Pinned target.bzl define_waipio selects Goodix/QTS and listed local_defines; native config mistakenly selected old FTS/Synaptics/Novatek. Exact441 requires goodix_ts and qts. No global kernel config changed.",
+  "files": [
+    {
+      "path": "qcom/opensource/touch-drivers/config/gki_waipiotouch.conf",
+      "before_sha256": "7c68459c0ed198069b9d6bcab9f37b826969c90d2bb4844fcd815abec2fc6e4b",
+      "after_sha256": "776b3bc7eb62185895b84ba8408c9100391fe054ef04800f7c942f64df41371a"
+    },
+    {
+      "path": "qcom/opensource/touch-drivers/config/gki_waipiotouchconf.h",
+      "before_sha256": "58e418d95ce96c9badd7eeaeb1e81af781c7b10aa600cf43abe04037f87ebe75",
+      "after_sha256": "2d3c3ab99fe6629eec5feeb4c47c9aefb4aa7e50ab4750d90f4b5823393eac6a"
+    }
+  ]
+}

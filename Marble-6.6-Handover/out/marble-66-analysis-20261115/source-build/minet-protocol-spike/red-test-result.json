@@ -1,0 +1,27 @@
+{
+  "scope": "HOST_ONLY_THROWAWAY_NO_KERNEL_MODULE_NO_NETWORK",
+  "compiler": "cc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "command": [
+    "/usr/bin/cc",
+    "-std=c11",
+    "-O1",
+    "-g",
+    "-Wall",
+    "-Wextra",
+    "-fsanitize=address,undefined",
+    "-fno-omit-frame-pointer",
+    "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/source-build/minet-protocol-spike/test_protocol.c",
+    "-o",
+    "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/source-build/minet-protocol-spike/test_protocol"
+  ],
+  "compile_exit": 0,
+  "compile_stdout": "",
+  "compile_stderr": "",
+  "run_exit": -6,
+  "stdout": "",
+  "stderr": "test_protocol: <WORKSPACE_ROOT>/out/marble-66-analysis-20261115/source-build/minet-protocol-spike/test_protocol.c:10: main: Assertion `decode_request(add,sizeof(add),&r)==0' failed.\n",
+  "inputs": {
+    "test_protocol.c": "d7a7887f4374cd8d09761c2abd99a2724c6cd45499320703e1a738ccf823143f",
+    "protocol.c": "ae9fba2fc4b381bd5e55c16cff83dc9c23adf3bc36bc9458f9b6177ef516c7ae"
+  }
+}

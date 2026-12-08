@@ -1,0 +1,16 @@
+OS3.0.5.0.VMRCNXM
+6.6.144-4k-g225ffe72c6f3-dirty
+Filename				Type		Size		Used		Priority
+/dev/block/zram0                        partition	16777212	0		-2
+disksize: 17179869184
+comp_algorithm: lzo [lzo-rle] lz4 zstd 
+backing_dev: /dev/block/loop43
+mm_stat:     4096       74    12288        0    12288        0        0        0        0
+bd_stat:        0        0        0
+[    2.202288] modprobe: Loaded kernel module /vendor_dlkm/lib/modules/zsmalloc.ko
+[    2.239341] modprobe: Loaded kernel module /vendor_dlkm/lib/modules/zram.ko
+[   11.036955] zram: setup backing device /dev/block/loop43
+[   11.072091] Adding 16777212k swap on /dev/block/zram0.  Priority:-2 extents:1 across:16777212k SS
+[   22.594802] zram: Cannot change disksize for initialized device
+/system_ext/etc/init/perfservice.rc:18:    # Run swapon command to enable zram
+/system_ext/etc/init/perfservice.rc:19:    swapon_all /vendor/etc/fstab.default

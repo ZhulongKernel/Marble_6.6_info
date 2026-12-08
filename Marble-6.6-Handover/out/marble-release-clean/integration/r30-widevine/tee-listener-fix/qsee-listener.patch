@@ -1,0 +1,60 @@
+--- a/qseecom/qseecom.c
++++ b/qseecom/qseecom.c
+@@ -96,6 +96,8 @@
+ 
+ #define QSEECOM_SEND_CMD_CRYPTO_TIMEOUT	2000
+ #define QSEECOM_LOAD_APP_CRYPTO_TIMEOUT	2000
++#define QSEECOM_LISTENER_CONTINUE_LIMIT	128
++#define QSEECOM_LISTENER_CONTINUE_DELAY_MS	20
+ #define TWO 2
+ #define QSEECOM_UFS_ICE_CE_NUM 10
+ #define QSEECOM_SDCC_ICE_CE_NUM 20
+@@ -2460,6 +2462,7 @@
+ 	struct qseecom_continue_blocked_request_ireq ireq;
+ 	struct qseecom_command_scm_resp continue_resp;
+ 	unsigned int session_id;
++	unsigned int continuations = 0;
+ 	sigset_t new_sigset;
+ 	unsigned long flags;
+ 	bool found_app = false;
+@@ -2525,6 +2528,9 @@
+ 			ptr_app->app_blocked = true;
+ 			mutex_unlock(&listener_access_lock);
+ 			mutex_unlock(&app_access_lock);
++			/* A repeated blocked response needs scheduling time for listeners. */
++			if (continuations)
++				msleep(QSEECOM_LISTENER_CONTINUE_DELAY_MS);
+ 			wait_event_interruptible(
+ 				list_ptr->listener_block_app_wq,
+ 				!list_ptr->listener_in_use);
+@@ -2558,18 +2564,23 @@
+ 				&ireq, sizeof(ireq),
+ 				&continue_resp, sizeof(continue_resp));
+ 			qseecom.smcinvoke_support = true;
+-			if (ret) {
+-				pr_err("unblock app %d or session %d fail\n",
+-					data->client.app_id, session_id);
+-				mutex_unlock(&listener_access_lock);
+-				goto exit;
+-			}
+ 		}
+ 		mutex_unlock(&listener_access_lock);
++		if (ret) {
++			pr_err("unblock app %d or session %d failed: %d\n",
++			       data->client.app_id, session_id, ret);
++			goto exit;
++		}
+ 		resp->result = continue_resp.result;
+ 		resp->resp_type = continue_resp.resp_type;
+ 		resp->data = continue_resp.data;
+-		pr_err("unblock resp = %d\n", resp->result);
++		if (resp->result == QSEOS_RESULT_BLOCKED_ON_LISTENER &&
++		    ++continuations >= QSEECOM_LISTENER_CONTINUE_LIMIT) {
++			pr_err_ratelimited("app %u remains blocked on listener %u\n",
++					   data->client.app_id, resp->data);
++			ret = -ETIMEDOUT;
++			goto exit;
++		}
+ 	} while (resp->result == QSEOS_RESULT_BLOCKED_ON_LISTENER);
+ 
+ 	if (resp->result != QSEOS_RESULT_INCOMPLETE) {

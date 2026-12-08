@@ -1,0 +1,84 @@
+{
+  "status": "NARROW_RPC_NODE_AND_LIBRARY_LABEL_PLAN_PASS_DSP_SESSION_RUNTIME_PENDING",
+  "scope": "Offline candidate plan only; no phone, policy or image changed",
+  "exact_node_mapping": [
+    {
+      "path": "/dev/fastrpc-adsp-secure",
+      "type": "vendor_xdsp_device",
+      "mode": "0644",
+      "owner": "system",
+      "group": "system"
+    },
+    {
+      "path": "/dev/fastrpc-cdsp-secure",
+      "type": "vendor_xdsp_device",
+      "mode": "0644",
+      "owner": "system",
+      "group": "system"
+    },
+    {
+      "path": "/dev/fastrpc-sdsp-secure",
+      "type": "vendor_xdsp_device",
+      "mode": "0644",
+      "owner": "system",
+      "group": "system"
+    },
+    {
+      "path": "/dev/fastrpc-cdsp",
+      "type": "vendor_qdsp_device",
+      "mode": "0664",
+      "owner": "system",
+      "group": "system"
+    }
+  ],
+  "labels_reuse_existing_types": true,
+  "new_rpc_open_flags": "0x800 = O_RDONLY|O_NONBLOCK; no chr_file write requested",
+  "no_new_allow_rules_required_for_reviewed_domains": true,
+  "reviewed_domains": [
+    "hal_camera_default",
+    "hal_sensors_default",
+    "vendor_sensors",
+    "vendor_adsprpcd",
+    "vendor_cdsprpcd"
+  ],
+  "original_policy_evidence": {
+    "vendor_file_contexts359_361": "all original 3RPC libraries same_process_hal_file",
+    "vendor_file_contexts925": "/dev/adsprpc-smd vendor_qdsp_device",
+    "vendor_file_contexts993": "/dev/adsprpc-smd-secure vendor_xdsp_device",
+    "vendor_CIL4603": "camera -> vendor_xdsp_device ioctl read getattr lock map open watch watch_reads",
+    "vendor_CIL4982": "sensors -> vendor_xdsp_device ioctl read getattr lock map open watch watch_reads",
+    "vendor_CIL6274": "vendor_sensors -> vendor_xdsp_device same",
+    "vendor_CIL4136_4137_4227_4228": "RPC daemons both types read/ioctl/open",
+    "camera_qdsp": "base_typeattr_499 member hal_camera_default; allow reviewed in original report4579"
+  },
+  "extended_ioctl_permissions": "Prior complete platform/systemext/product/vendor CIL audit found no xperm tuple restricting qdsp/xdsp types or their attributes; original generic chr_file ioctl allows apply. This is static original policy, not live merged-policy execution. nr8 ABI mismatch is not solved by SELinux.",
+  "exact_new_library_contexts": {
+    "/vendor/lib64/libmrpc_heap.so": "u:object_r:same_process_hal_file:s0",
+    "/vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so": "u:object_r:same_process_hal_file:s0",
+    "/vendor/lib64/android.hardware.common-V2-ndk.so": "u:object_r:same_process_hal_file:s0"
+  },
+  "existing_replacements_contexts": "Retain existing same_process_hal_file for libadsprpc.so/libcdsprpc.so/libsdsprpc.so, root:root0644",
+  "stock_context_binary_cache": "No /vendor/etc/selinux/vendor_file_contexts.bin in actual original RO vendor; text input present",
+  "fragments": {
+    "candidate-file-contexts.fragment": {
+      "sha256": "a9754762196a936a437ce812781976d38f8b043b9d40eaecbcbb9deabdf1ae8a",
+      "applied": false
+    },
+    "candidate-ueventd.fragment": {
+      "sha256": "19b3f6c202f57838a2dda5371c3dbd856d5f4a5b98c3e0475cd693a25853bf90",
+      "applied": false
+    }
+  },
+  "DSP_evidence_file": "dsp-assets-review.json",
+  "firmware_state": "ADSP/CDSP/SDSP main firmwares up with RPMSG on6.6; shell files now captured and match actual /vendor/dsp/domain/shell fallback. Shell ABI and true DSP session remain pending.",
+  "must_still_verify": [
+    "Actual integrated vendor file-context lookup for all 7 precise paths plus unchanged old rules",
+    "Final 4 live device inodes type/mode/owner after uevent recreation or reboot",
+    "Nonempty FD Parcel (SPHAL AT_SECURE=1 entry now independently passed by builder)",
+    "User-PD shell selection, DSP session/invoke/mmap/FD, SNPE and repeated actual camera capture",
+    "32bit/MDSP users are outside 3ARM64 replacements, do not claim global RPC compatibility"
+  ],
+  "no_Data_keymint_metadata_or_firmware_change": true,
+  "camera_fixed_claim": false,
+  "aidl_and_shell_control_flow_review": "aidl-and-dsp-shell-review.json"
+}

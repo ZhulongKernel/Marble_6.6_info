@@ -1,0 +1,82 @@
+stay_on_while_plugged_in=15
+  AC powered: true
+  USB powered: false
+  Wireless powered: false
+  Dock powered: false
+  status: 2
+  mWakefulness=Dozing
+  mIsPowered=true
+  mStayOn=true
+  mHoldingWakeLockSuspendBlocker=false
+  mHoldingDisplaySuspendBlocker=false
+Wake Locks: size=1
+Suspend Blockers: size=5
+  mIsPowered=true
+mWakefulness=3
+Can't find service: suspend_control_internal
+Can't find service: suspend_control_internal
+/sys/power/mem_sleep [s2idle] deep
+/sys/power/suspend_stats/success 0
+/sys/power/suspend_stats/fail 0
+/sys/class/rtc/rtc0/wakealarm /sys/kernel/tracing/instances/marble_r30_sleep
+
+
+Wake Locks: size=1
+  DOZE_WAKE_LOCK                    'dream:doze' ACQ=-2m32s128ms (uid=1000 isFrozen=false isAttributedUidCached=false pid=2137 pkg=android powerGroupId=0)
+
+Suspend Blockers: size=5
+  PowerManagerService.Booting: ref count=0 []
+  PowerManagerService.WakeLocks: ref count=0 []
+  PowerManagerService.Display: ref count=0 []
+  PowerManagerService.Broadcasts: ref count=0 []
+  PowerManagerService.WirelessChargerDetector: ref count=0 []
+
+Display Power: com.android.server.power.PowerManagerService$3@70463b4
+  android.system.suspend.ISystemSuspend/default
+RTC name: rtc-pm8xxx c42d000.qcom,spmi:qcom,pmk8350@0:rtc@6100
+-rw-r--r-- 1 root root 4096 2026-11-22 09:03 /sys/class/rtc/rtc0/wakealarm
+enabled
+rtc_time	: 18:35:00
+rtc_date	: 1970-09-22
+alrm_time	: 00:00:00
+alrm_date	: 1970-01-01
+alarm_IRQ	: no
+alrm_pending	: no
+update IRQ enabled	: no
+periodic IRQ enabled	: no
+periodic IRQ frequency	: 1
+max user IRQ frequency	: 64
+24hr		: yes
+
+
+-rw-r--r-- 1 system system 4096 1970-09-23 02:32 /sys/power/wakeup_count
+-r--r--r-- 1 root root 4096 1970-09-23 02:32 /sys/kernel/wakeup_reasons/last_resume_reason
+ls: /sys/kernel/debug/wakeup_sources: No such file or directory
+-rw-rw---- 1 radio wakelock 4096 1970-09-23 02:32 /sys/power/wake_lock
+-rw-r----- 1 root readtracefs 0 2026-11-22 09:01 /sys/kernel/tracing/instances/marble_r30_sleep/trace_clock
+    glink-IPCRTR-2979    [000] d..1.   182.000476: wakeup_source_activate: qrtr_ws state=0x22fb0002
+    glink-IPCRTR-2979    [000] d..1.   182.003203: wakeup_source_activate: qrtr_ws state=0x22fc0002
+    glink-IPCRTR-2979    [000] d..1.   186.510475: wakeup_source_activate: qrtr_ws state=0x22fd0002
+    glink-IPCRTR-2979    [000] d..1.   186.510634: wakeup_source_activate: qrtr_ws state=0x22fe0002
+    glink-IPCRTR-2979    [000] d..1.   186.510740: wakeup_source_activate: qrtr_ws state=0x22ff0002
+    glink-IPCRTR-2979    [000] d..1.   186.510836: wakeup_source_activate: qrtr_ws state=0x23000002
+    glink-IPCRTR-2979    [000] d..1.   186.510898: wakeup_source_activate: qrtr_ws state=0x23010002
+    glink-IPCRTR-2979    [000] d..1.   186.514537: wakeup_source_activate: qrtr_ws state=0x23020002
+          <idle>-0       [003] d.h4.   187.709157: wakeup_source_activate: [timerfd] state=0x23030002
+ health@2.1-serv-1326    [000] d..1.   187.709289: wakeup_source_activate: eventpoll state=0x23030003
+ health@2.1-serv-1326    [000] d..1.   187.709320: wakeup_source_activate: [timerfd] state=0x23040003
+ health@2.1-serv-1326    [002] d..1.   187.759575: wakeup_source_activate: eventpoll state=0x23050003
+    kworker/0:12-1689    [000] d..3.   189.153213: wakeup_source_activate: NETLINK state=0x23070002
+ health@2.1-serv-1326    [000] d..1.   189.153751: wakeup_source_activate: eventpoll state=0x23070003
+ health@2.1-serv-1326    [000] d..1.   189.153762: wakeup_source_activate: NETLINK state=0x23080003
+ health@2.1-serv-1326    [000] d..1.   189.153813: wakeup_source_activate: eventpoll state=0x23090003
+
+
+Test start: Sun Nov 22 09:04:10 CST 2026
+Temporary stay-on value: 0
+  mWakefulness=Dozing
+  mStayOn=false
+  mHoldingWakeLockSuspendBlocker=false
+  mHoldingDisplaySuspendBlocker=false
+mWakefulness=3
+

@@ -1,0 +1,203 @@
+=== Environment ===
+Linux localhost 6.6.144-4k-marble-r1 #1 SMP PREEMPT Thu Nov 19 12:00:00 UTC 2026 aarch64 Toybox
+ro.product.device=marble
+ro.board.platform=taro
+ro.hardware=qcom
+ro.build.version.release=17
+ro.build.version.sdk=37
+ro.mi.os.version.incremental=OS4.0.6.0.XPCCNXM
+ro.boot.slot_suffix=_a
+ro.boot.verifiedbootstate=orange
+ro.boot.flash.locked=0
+ro.boot.vbmeta.device_state=
+ro.boot.veritymode=
+sys.boot_completed=1
+init.svc.vendor.drm-widevine-hal-1-4=
+Enforcing
+    State: RUNNING_LOCKED
+  Started users state: [0=RUNNING_LOCKED]
+
+=== DRM services ===
+DM       Y android.hardware.drm@1.0::ICryptoFactory/clearkey                                                      N/A        1310   
+DM       Y android.hardware.drm@1.0::ICryptoFactory/wfdhdcp                                                       N/A        2208   
+DM       Y android.hardware.drm@1.0::ICryptoFactory/widevine                                                      N/A        1318   
+DM       Y android.hardware.drm@1.0::IDrmFactory/clearkey                                                         N/A        1310   
+DM       Y android.hardware.drm@1.0::IDrmFactory/wfdhdcp                                                          N/A        2208   
+DM       Y android.hardware.drm@1.0::IDrmFactory/widevine                                                         N/A        1318   
+DM       Y android.hardware.drm@1.1::ICryptoFactory/clearkey                                                      N/A        1310   
+DM       Y android.hardware.drm@1.1::ICryptoFactory/wfdhdcp                                                       N/A        2208   
+DM       Y android.hardware.drm@1.1::ICryptoFactory/widevine                                                      N/A        1318   
+DM       Y android.hardware.drm@1.1::IDrmFactory/clearkey                                                         N/A        1310   
+DM       Y android.hardware.drm@1.1::IDrmFactory/wfdhdcp                                                          N/A        2208   
+DM       Y android.hardware.drm@1.1::IDrmFactory/widevine                                                         N/A        1318   
+DM       Y android.hardware.drm@1.2::ICryptoFactory/clearkey                                                      N/A        1310   
+DM       Y android.hardware.drm@1.2::ICryptoFactory/wfdhdcp                                                       N/A        2208   
+DM       Y android.hardware.drm@1.2::ICryptoFactory/widevine                                                      N/A        1318   
+DM       Y android.hardware.drm@1.2::IDrmFactory/clearkey                                                         N/A        1310   
+DM       Y android.hardware.drm@1.2::IDrmFactory/wfdhdcp                                                          N/A        2208   
+DM       Y android.hardware.drm@1.2::IDrmFactory/widevine                                                         N/A        1318   
+DM,FC    Y android.hardware.drm@1.3::ICryptoFactory/clearkey                                                      N/A        1310   
+DM,FC    Y android.hardware.drm@1.3::ICryptoFactory/wfdhdcp                                                       N/A        2208   
+
+=== DRM dump (level, framework and active counters) ===
+Can't find service: media.drm
+
+
+=== Crash details for the shell probe ===
+E/AndroidRuntime(11904): PID: 11904
+E/AndroidRuntime(11904): java.lang.IllegalArgumentException: application package name cannot be null
+E/AndroidRuntime(11904): 	at android.media.MediaDrm.native_setup(Native Method)
+E/AndroidRuntime(11904): 	at android.media.MediaDrm.<init>(MediaDrm.java:300)
+E/AndroidRuntime(11904): 	at WidevineProbe.main(WidevineProbe.java:12)
+E/AndroidRuntime(11904): 	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+E/AndroidRuntime(11904): 	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:390)
+E/AndroidRuntime(11904): Couldn't report crash. Here's the crash:
+E/AndroidRuntime(11904): java.lang.IllegalArgumentException: application package name cannot be null
+E/AndroidRuntime(11904): 	at android.media.MediaDrm.native_setup(Native Method)
+E/AndroidRuntime(11904): 	at android.media.MediaDrm.<init>(MediaDrm.java:300)
+E/AndroidRuntime(11904): 	at WidevineProbe.main(WidevineProbe.java:12)
+E/AndroidRuntime(11904): 	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+E/AndroidRuntime(11904): 	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:390)
+E/AndroidRuntime(11904): Error reporting crash. Here's the error:
+E/AndroidRuntime(11904): java.lang.RuntimeException: Bad file descriptor
+E/AndroidRuntime(11904): 	at android.os.BinderProxy.transactNative(Native Method)
+E/AndroidRuntime(11904): 	at android.os.BinderProxy.transact(BinderProxy.java:769)
+E/AndroidRuntime(11904): 	at android.os.IServiceManager$Stub$Proxy.checkService2(IServiceManager.java:589)
+E/AndroidRuntime(11904): 	at android.os.ServiceManagerProxy.checkService2(ServiceManagerNative.java:81)
+E/AndroidRuntime(11904): 	at android.os.ServiceManagerProxy.getService2(ServiceManagerNative.java:70)
+E/AndroidRuntime(11904): 	at android.os.ServiceManager.rawGetService(ServiceManager.java:394)
+E/AndroidRuntime(11904): 	at android.os.ServiceManager.getService(ServiceManager.java:156)
+E/AndroidRuntime(11904): 	at android.app.ActivityManager$4.create(ActivityManager.java:6133)
+E/AndroidRuntime(11904): 	at android.app.ActivityManager$4.create(ActivityManager.java:6130)
+E/AndroidRuntime(11904): 	at android.util.Singleton.maybeCreate(Singleton.java:55)
+E/AndroidRuntime(11904): 	at android.util.Singleton.get(Singleton.java:46)
+E/AndroidRuntime(11904): 	at android.app.ActivityManager.getService(ActivityManager.java:6121)
+E/AndroidRuntime(11904): 	at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:185)
+E/AndroidRuntime(11904): 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1098)
+
+=== Vendor interface hashes ===
+3e70233453a8b327e02ec1f46a1eda223d81c1e448e43e9da579424b26e3972a  /vendor/bin/hw/android.hardware.drm@1.4-service.widevine
+b4202c8ceb649a829f00d8d5bfd548de7bfbb42d9370056be77791e88b234c63  /vendor/lib64/libminkdescriptor.so
+a663a6dfdc82b0a262846d21c6264dc62c6071412e2cbabab3e7ff30fc346b08  /vendor/lib64/liboemcrypto.so
+b496332bf909b72fb8c9fd96c90fdb775fd51a630272806d6f7b1dd2460477ac  /vendor_dlkm/lib/modules/smcinvoke_dlkm.ko
+
+=== DTB hardware selectors and relevant reserved nodes ===
+ro.boot.dtb_idx=0
+ro.boot.dtbo_idx=0
+ro.boot.hwname=
+cdsp_secure_heap_region@80c00000   00 00 00 00 80 c0 00 00 00 00 00 00 04 60 00 00 no-map
+hyp_region@80000000   00 00 00 00 80 00 00 00 00 00 00 00 00 60 00 00 no-map
+hyp_reserved_region@e0a00000   00 00 00 00 e0 a0 00 00 00 00 00 00 00 10 00 00 no-map
+spu_tz_shared_mem@8bb80000   00 00 00 00 8b b8 00 00 00 00 00 00 00 06 00 00 no-map
+tz_stat_region@e8800000   00 00 00 00 e8 80 00 00 00 00 00 00 00 10 00 00 no-map
+
+
+=== Effective policy, DRM process ===
+uid=0(root) gid=0(root) groups=0(root) context=u:r:ksu:s0
+Enforcing
+u:r:kernel:s0                  root           562     2          0      0 smcinvoke_postprocess_kthread_func 0 S [smcinvoke_shmbridge_postprocess]
+u:r:kernel:s0                  root           563     2          0      0 smcinvoke_postprocess_kthread_func 0 S [smcinvoke_object_postprocess]
+u:r:kernel:s0                  root           677     2          0      0 __qseecom_unregister_listener_kthread_func 0 S [qseecom-unreg-lsnr]
+u:r:kernel:s0                  root           678     2          0      0 __qseecom_unload_app_kthread_func 0 S [qseecom-unload-ta]
+u:r:vendor_hal_keymint_qti:s0  system         845     1   10863992   8732 binder_thread_read  0 S android.hardware.security.keymint-service-qti
+u:r:tee:s0                     system         846     1   11059644   6884 sigsuspend          0 S qseecomd
+u:r:vendor_hal_qseecom_default:s0 system      847     1   10812924   6008 binder_thread_read  0 S vendor.qti.hardware.qseecom@1.0-service
+u:r:vendor_hal_qteeconnector_qti:s0 system    933     1   11037936   7892 binder_thread_read  0 S vendor.qti.hardware.qteeconnector@1.0-service
+u:r:vendor_hal_drm_clearkey:s0 media         1310     1   10953744   9028 binder_thread_read  0 S android.hardware.drm@1.4-service.clearkey
+u:r:vendor_hal_drm_widevine:s0 media         1318     1   10895096  10280 binder_thread_read  0 S android.hardware.drm@1.4-service.widevine
+u:r:vendor_wfdhdcphalservice_qti:s0 system   2208     1   10922532   8584 binder_thread_read  0 S wfdhdcphalservice
+DM       Y android.hardware.drm@1.0::ICryptoFactory/widevine                                                      0/3        1318   
+DM       Y android.hardware.drm@1.0::IDrmFactory/widevine                                                         0/3        1318   
+DM       Y android.hardware.drm@1.1::ICryptoFactory/widevine                                                      0/3        1318   
+DM       Y android.hardware.drm@1.1::IDrmFactory/widevine                                                         0/3        1318   
+DM       Y android.hardware.drm@1.2::ICryptoFactory/widevine                                                      0/3        1318   
+DM       Y android.hardware.drm@1.2::IDrmFactory/widevine                                                         0/3        1318   
+DM,FC    Y android.hardware.drm@1.3::ICryptoFactory/widevine                                                      0/3        1318   
+DM,FC    Y android.hardware.drm@1.3::IDrmFactory/widevine                                                         0/3        1318   
+DM,FC    Y android.hardware.drm@1.4::ICryptoFactory/widevine                                                      0/3        1318   
+DM,FC    Y android.hardware.drm@1.4::IDrmFactory/widevine                                                         0/3        1318   
+
+=== TEE / secure memory nodes ===
+crw-rw---- 1 system drmrpc u:object_r:tee_device:s0  487,   0 1970-09-23 02:32 /dev/qseecom
+crw-rw---- 1 system drmrpc u:object_r:tee_device:s0  496,   0 1970-09-23 02:32 /dev/smcinvoke
+absent: /dev/tee*
+absent: /dev/qtee*
+absent: /dev/ion
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_adsp_heap_device:s0  248,   5 1970-09-23 02:32 /dev/dma_heap/qcom,adsp
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_audio_ml_heap_device:s0  248,  14 1970-09-23 02:32 /dev/dma_heap/qcom,audio-ml
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_demura_heap_device:s0  248,  13 1970-09-23 02:32 /dev/dma_heap/qcom,demura
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_display_heap_device:s0  248,  12 1970-09-23 02:32 /dev/dma_heap/qcom,display
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_qseecom_heap_device:s0  248,  10 1970-09-23 02:32 /dev/dma_heap/qcom,qseecom
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_qseecom_ta_heap_device:s0  248,  11 1970-09-23 02:32 /dev/dma_heap/qcom,qseecom-ta
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_secure_cdsp_heap_device:s0  248,   4 1970-09-23 02:32 /dev/dma_heap/qcom,secure-cdsp
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_secure_non_pixel:s0  248,   3 1970-09-23 02:32 /dev/dma_heap/qcom,secure-non-pixel
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_secure_pixel:s0  248,   2 1970-09-23 02:32 /dev/dma_heap/qcom,secure-pixel
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_secure_sp_modem_heap_device:s0  248,   8 1970-09-23 02:32 /dev/dma_heap/qcom,secure-sp-modem
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_secure_sp_tz_heap_device:s0  248,   9 1970-09-23 02:32 /dev/dma_heap/qcom,secure-sp-tz
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_sp_hlos_heap_device:s0  248,   7 1970-09-23 02:32 /dev/dma_heap/qcom,sp-hlos
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_system_heap_device:s0  248,   0 1970-09-23 02:32 /dev/dma_heap/qcom,system
+cr--r--r-- 1 system system u:object_r:vendor_dmabuf_user_contig_heap_device:s0  248,   6 1970-09-23 02:32 /dev/dma_heap/qcom,user-contig
+cr--r--r-- 1 system system u:object_r:dmabuf_system_heap_device:s0  248,   1 1970-09-23 02:32 /dev/dma_heap/system
+msm_drm 3211264 16 - Live 0x0000000000000000 (O)
+qsee_ipc_irq_bridge 24576 0 - Live 0x0000000000000000
+qseecom_dlkm 184320 42 - Live 0x0000000000000000 (O)
+smcinvoke_dlkm 159744 57 hdcp_qseecom_dlkm, Live 0x0000000000000000 (O)
+qcom_dma_heaps 57344 169 msm_sysstats,[permanent], Live 0x0000000000000000
+tmecom_intf 28672 2 tz_log_dlkm,qcom_ice, Live 0x0000000000000000
+qcom_scm 94208 35 msm_kgsl,camera,ipam,msm_drm,msm_sharedmem,qcom_spss,msm_video,msm_memshare,tz_log_dlkm,msm_eva,qseecom_dlkm,governor_msm_adreno_tz,eud,qrtr_gunyah,phy_msm_snps_hs,hdcp_qseecom_dlkm,phy_msm_snps_eusb2,frpc_adsprpc,smcinvoke_dlkm,coresight_tpdm,gunyah_loader,core_hang_detect,audpkt_ion_dlkm,qcom_q6v5_pas,mdt_loader,qcom_dma_heaps,qcom_dload_mode,pinctrl_msm,qcom_pdc,memory_dump_v2,secure_buffer,qcom_wdt_core,qcom_ice,arm_smmu,qcom_iommu_util, Live 0x0000000000000000
+total 0
+--w------- 1 root root 4096 2026-11-22 09:11 bind
+lrwxrwxrwx 1 root root    0 2026-11-22 09:11 firmware:qcom_smcinvoke -> ../../../../devices/platform/firmware:qcom_smcinvoke
+lrwxrwxrwx 1 root root    0 2026-11-22 09:11 module -> ../../../../module/smcinvoke_dlkm
+--w------- 1 root root 4096 2026-11-22 09:11 uevent
+--w------- 1 root root 4096 2026-11-22 09:11 unbind
+
+=== Widevine process device fds and loaded libraries ===
+/vendor/bin/hw/android.hardware.drm@1.4-service.widevine
+/vendor/bin/hw/android.hardware.drm@1.4-service.widevine
+
+=== Boot parameters (only verification status) ===
+androidboot.verifiedbootstate = "orange"
+
+=== Kernel evidence (filtered) ===
+[    0.000000] OF: reserved mem: initialized node qseecom_region, compatible id shared-dma-pool
+[    0.000000] OF: reserved mem: 0x00000000fa800000..0x00000000fbbfffff (20480 KiB) map reusable qseecom_region
+[    0.000000] OF: reserved mem: initialized node qseecom_ta_region, compatible id shared-dma-pool
+[    0.000000] OF: reserved mem: 0x00000000f9800000..0x00000000fa7fffff (16384 KiB) map reusable qseecom_ta_region
+[    0.560033] qcom_secure_system_heap_create: DMA-BUF Heap: Created 'qcom,secure-pixel'
+[    0.560083] qcom_secure_system_heap_create: DMA-BUF Heap: Created 'qcom,secure-non-pixel'
+[    0.561681] platform soc:qcom,dma-heaps:qcom,qseecom: assigned reserved memory node qseecom_region
+[    0.561967] platform soc:qcom,dma-heaps:qcom,qseecom_ta: assigned reserved memory node qseecom_ta_region
+[    0.597312] qcom_dma_heap_probe: DMA-BUF Heap: Created qcom,qseecom
+[    0.597323] qcom_dma_heap_probe: DMA-BUF Heap: Created qcom,qseecom-ta
+[    2.830373] modprobe: Loading module /vendor_dlkm/lib/modules/smcinvoke_dlkm.ko with args ''
+[    2.916501] smcinvoke: smcinvoke_start_adci_thread: ADCI feature is not supported on this chipsets, ret = 2
+[    2.916515] smcinvoke: smcinvoke_postprocess_kthread_func: kthread(worker_thread) processed, worker_thread type is 2 
+[    2.969062] modprobe: Loaded kernel module /vendor_dlkm/lib/modules/smcinvoke_dlkm.ko
+[    2.969086] modprobe: Loading module /vendor_dlkm/lib/modules/hdcp_qseecom_dlkm.ko with args ''
+[    3.217543] modprobe: Loading module /vendor_dlkm/lib/modules/qseecom_dlkm.ko with args ''
+[    3.261410] QSEECOM: qseecom_init_control: qseecom.qsee_version = 0x1402000
+[    3.261452] qseecom soc:qseecom@c1700000: assigned reserved memory node qseecom_region
+[    3.261459] QSEECOM: qseecom_retrieve_ce_data: Device does not support PFE/FDE
+[    3.313626] modprobe: Loaded kernel module /vendor_dlkm/lib/modules/qseecom_dlkm.ko
+[    3.373469] modprobe: Loading module /vendor_dlkm/lib/modules/smcinvoke_dlkm.ko with args ''
+[    4.354349] QSEECOM: qseecom_load_app: App (eseservice) does'nt exist, loading apps for first time
+[    4.400509] QSEECOM: qseecom_load_app: App with id 4 (eseservice) now loaded
+[    6.283637] QSEECOM: qseecom_load_app: App (ic3) does'nt exist, loading apps for first time
+[    6.329728] QSEECOM: qseecom_load_app: App with id 5 (ic3) now loaded
+[    6.367271] QSEECOM: qseecom_load_app: App (miriskm) does'nt exist, loading apps for first time
+[    6.400139] QSEECOM: qseecom_load_app: App with id 6 (miriskm) now loaded
+[    6.470704] QSEECOM: qseecom_load_app: App (misa) does'nt exist, loading apps for first time
+[    6.497337] QSEECOM: qseecom_load_app: App with id 7 (misa) now loaded
+[    6.622271] QSEECOM: qseecom_load_app: App (soter64) does'nt exist, loading apps for first time
+[    6.661312] QSEECOM: qseecom_load_app: App with id 8 (soter64) now loaded
+[    6.676856] QSEECOM: qseecom_load_app: App (mfido) does'nt exist, loading apps for first time
+[    6.720273] QSEECOM: qseecom_load_app: App with id 9 (mfido) now loaded
+[    6.841821] QSEECOM: qseecom_ioctl: Invalid IOCTL: 0x970b
+[    6.916991] QSEECOM: qseecom_ioctl: Invalid IOCTL: 0x970c
+[    6.955043] QSEECOM: qseecom_load_app: App (mlipay) does'nt exist, loading apps for first time
+[    6.984734] QSEECOM: qseecom_load_app: App with id 10 (mlipay) now loaded
+[    6.987503] QSEECOM: qseecom_ioctl: Invalid IOCTL: 0x970b
+[    6.999789] QSEECOM: qseecom_ioctl: Invalid IOCTL: 0x970c
+[    9.393302] QSEECOM: qseecom_load_app: App (gfmar) does'nt exist, loading apps for first time
+[    9.525129] QSEECOM: qseecom_load_app: App with id 14 (gfmar) now loaded

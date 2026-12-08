@@ -1,0 +1,91 @@
+   Compiling libc v0.2.191
+   Compiling version_check v0.9.5
+   Compiling typenum v1.20.1
+   Compiling cfg-if v1.0.5
+   Compiling proc-macro2 v1.0.107
+   Compiling subtle v2.6.1
+   Compiling quote v1.0.47
+   Compiling generic-array v0.14.7
+   Compiling unicode-ident v1.0.27
+   Compiling cpufeatures v0.2.17
+   Compiling find-msvc-tools v0.1.14
+   Compiling shlex v2.0.1
+   Compiling cc v1.8.0
+   Compiling anyhow v1.0.104
+   Compiling vcpkg v0.2.15
+   Compiling pkg-config v0.3.34
+   Compiling inout v0.1.4
+   Compiling block-buffer v0.10.4
+   Compiling serde_core v1.0.229
+   Compiling syn v3.0.9
+   Compiling syn v2.0.119
+   Compiling getrandom v0.2.17
+   Compiling rand_core v0.6.4
+   Compiling serde v1.0.229
+   Compiling crypto-common v0.1.7
+   Compiling foldhash v0.2.0
+   Compiling cipher v0.4.4
+   Compiling digest v0.10.7
+   Compiling universal-hash v0.5.1
+   Compiling opaque-debug v0.3.1
+   Compiling zerocopy v0.8.63
+   Compiling hmac v0.12.1
+   Compiling polyval v0.6.2
+   Compiling libsqlite3-sys v0.38.2
+   Compiling hashbrown v0.17.1
+   Compiling hashlink v0.12.2
+   Compiling ghash v0.5.1
+   Compiling pbkdf2 v0.12.2
+   Compiling sha2 v0.10.9
+   Compiling serde_derive v1.0.229
+   Compiling aes v0.8.4
+   Compiling ctr v0.9.2
+   Compiling salsa20 v0.10.2
+   Compiling aead v0.5.2
+   Compiling zerocopy-derive v0.8.63
+   Compiling fallible-iterator v0.3.0
+   Compiling bitflags v2.13.2
+   Compiling fallible-streaming-iterator v0.1.9
+   Compiling smallvec v1.16.3
+   Compiling hex v0.4.3
+   Compiling aes-gcm v0.10.3
+   Compiling scrypt v0.11.0
+   Compiling skyward-binder v0.3.1 (<WSL_HOME>/marble-release-clean/recovery-legacy-vold-20261121/source/crates/skyward-binder)
+   Compiling skyward-block v0.3.1 (<WSL_HOME>/marble-release-clean/recovery-legacy-vold-20261121/source/crates/skyward-block)
+   Compiling rusqlite v0.40.2
+   Compiling skyward-crypto v0.3.1 (<WSL_HOME>/marble-release-clean/recovery-legacy-vold-20261121/source/crates/skyward-crypto)
+    Finished `release` profile [optimized] target(s) in 28.57s
+     Running unittests src/lib.rs (<WSL_HOME>/marble-release-clean/recovery-r22/target/release/build/skyward-crypto/067e5e091fda53f2/out/skyward_crypto-067e5e091fda53f2)
+
+running 3 tests
+test keystore::tests::legacy_none_uses_the_existing_credential_secret ... FAILED
+test keystore::tests::legacy_descriptors_reject_invalid_content_and_wrapping ... FAILED
+test keystore::tests::legacy_nopassword_preserves_the_hardware_binding ... FAILED
+
+failures:
+
+---- keystore::tests::legacy_none_uses_the_existing_credential_secret stdout ----
+
+thread 'keystore::tests::legacy_none_uses_the_existing_credential_secret' (602118) panicked at crates/skyward-crypto/src/keystore.rs:264:48:
+called `Result::unwrap()` on an `Err` value: <WSL_HOME>/marble-release-clean/recovery-legacy-vold-20261121/tmp/skyward-keystore-602116-legacy-user-secret was written by an Android too old for Skyward to read
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+---- keystore::tests::legacy_descriptors_reject_invalid_content_and_wrapping stdout ----
+
+thread 'keystore::tests::legacy_descriptors_reject_invalid_content_and_wrapping' (602117) panicked at crates/skyward-crypto/src/keystore.rs:277:13:
+<WSL_HOME>/marble-release-clean/recovery-legacy-vold-20261121/tmp/skyward-keystore-602116-legacy-invalid was written by an Android too old for Skyward to read
+
+---- keystore::tests::legacy_nopassword_preserves_the_hardware_binding stdout ----
+
+thread 'keystore::tests::legacy_nopassword_preserves_the_hardware_binding' (602119) panicked at crates/skyward-crypto/src/keystore.rs:245:41:
+called `Result::unwrap()` on an `Err` value: <WSL_HOME>/marble-release-clean/recovery-legacy-vold-20261121/tmp/skyward-keystore-602116-legacy-metadata was written by an Android too old for Skyward to read
+
+
+failures:
+    keystore::tests::legacy_descriptors_reject_invalid_content_and_wrapping
+    keystore::tests::legacy_none_uses_the_existing_credential_secret
+    keystore::tests::legacy_nopassword_preserves_the_hardware_binding
+
+test result: FAILED. 0 passed; 3 failed; 0 ignored; 0 measured; 45 filtered out; finished in 0.01s
+
+error: test failed, to rerun pass `-p skyward-crypto --lib`

@@ -1,0 +1,69 @@
+#!/system/bin/sh
+# Experimental device-bound installer. Offline validation only; do not publish as tested.
+umask 077
+OUTFD="$2"
+ZIP="$3"
+case "$OUTFD" in ''|*[!0-9]*) exit 1;; esac
+ui() { printf 'ui_print %s\nui_print\n' "$1" > "/proc/self/fd/$OUTFD"; }
+fail() { ui "ERROR: $1"; ui 'Do not reboot. Restore the backed-up original partitions from the computer.'; exit 1; }
+export PATH=/system/bin:/sbin:/vendor/bin
+test "$(id -u)" = 0 || fail 'Recovery root required'
+test "$(getprop ro.boot.slot_suffix)" = '_a' || fail 'Only verified slot A is supported'
+test "$(getprop ro.boot.serialno)" = '<DEVICE_SERIAL_1>' || fail 'Wrong device or unavailable serial'
+test -f "$ZIP" || fail 'Package not found'
+for cmd in unzip sha256sum dd blockdev lptools bootctl timeout grep; do command -v "$cmd" >/dev/null 2>&1 || fail "Missing $cmd"; done
+sumfile() { set -- $(sha256sum "$1"); echo "$1"; }
+sumzip() { set -- $(unzip -p "$ZIP" "images/$1.img" | sha256sum); echo "$1"; }
+checkblock() { test -b "$1" || fail "No block device: $1"; test "$(blockdev --getsize64 "$1")" = "$2" || fail "Unexpected size: $1"; test "$(sumfile "$1")" = "$3" || fail "Unexpected source: $1"; }
+checkzip() { test "$(sumzip "$1")" = "$2" || fail "Bad package item: $1"; }
+test "$(sumfile /system/bin/lptools)" = '2770fc79668cb38d2967193453f08180192eb72da9a929c890357fddd6fa0dab' || fail 'Recovery lptools differs'
+checkblock /dev/block/by-name/recovery_a 104857600 5af2485e67ac04310b1f285571509b1adc8af082524cfe9652747a4ac17c0724
+test "$(blockdev --getsize64 /dev/block/by-name/super)" = 9663676416 || fail 'Unexpected super size'
+snapshot=$(timeout 15 bootctl get-snapshot-merge-status 2>/dev/null) || fail 'Cannot inspect snapshot state'
+test "$snapshot" = none || fail 'Snapshot state is not confirmed idle'
+ui 'Checking package and source partition hashes...'
+checkzip boot_a 73be08f2278d30e17b4f26beabf3d55d5389817ff084d44c967be765e972b6d0
+checkzip vendor_boot_a e9729bd2cce1a90be16507afdf595d964a1b2ded949643ae146a3ecebf20cad6
+checkzip dtbo_a fa35b3b3b9299cd20afe52eef80be43ceb4629e0e26029a32e44c5dde1c0c5c3
+checkzip vendor_a b635af29b54c6d3d8c6a2c44ac4ba307fbb4d086d703df61493f8396d36c0167
+checkzip vendor_dlkm_a 8677e75c951d22874be37a2aaebef99327fd0f8813d6e2b291d123072f659ecf
+checkzip vbmeta_system_a 19257a52de8eafe1af783e2ca9e3a98e1a643533e567521bb5721939f9d0dcd5
+checkzip vbmeta_a 38b62e0e4473bff994a2e87a3637eafb6028b883ca20d743ce1eabeee11419ac
+for part in vendor_a vendor_dlkm_a; do
+ test -b "/dev/block/mapper/$part" || lptools map "$part" || fail "Cannot map $part"
+done
+checkblock /dev/block/mapper/vendor_a 1645359104 d55742a96f98b8a5c4be9da23042299d611bface24310624f800112e6a6bbcb0
+checkblock /dev/block/mapper/vendor_dlkm_a 29564928 21e8f07084ddf9625ca106fef20cea77eb97a1af5157c9a9ff200f5d3f3a667d
+checkblock /dev/block/by-name/boot_a 201326592 46e894b6145f6a59bf265020cf41661d68ef2a8265a5b93591ff03ef8f2bda6f
+checkblock /dev/block/by-name/vendor_boot_a 100663296 f15e0c9c5a0115b9ecf64990f0fde924d67d298ec7caf7474585d5acdc0d4071
+checkblock /dev/block/by-name/dtbo_a 25165824 004fa2f8afaa45b2e1702b913dd09627c6a01dbcad89c5513b2c385e8e50364f
+checkblock /dev/block/by-name/vbmeta_system_a 131072 ade393ada8d10c18319362aa27d751fd9795f4258f1525dcf5f493a8b700c2b3
+checkblock /dev/block/by-name/vbmeta_a 131072 15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6
+grep -q ' /vendor ' /proc/mounts && fail 'Unmount vendor in Recovery first'
+grep -q ' /vendor_dlkm ' /proc/mounts && fail 'Unmount vendor_dlkm in Recovery first'
+ui 'Updating dynamic partitions. Do not interrupt.'
+lptools unmap vendor_a || fail 'Cannot unmap vendor'
+lptools unmap vendor_dlkm_a || fail 'Cannot unmap vendor_dlkm'
+lptools resize vendor_a 1615413248 || fail 'Cannot resize vendor'
+lptools resize vendor_dlkm_a 33054720 || fail 'Cannot resize vendor_dlkm'
+lptools map vendor_a || fail 'Cannot remap vendor'
+lptools map vendor_dlkm_a || fail 'Cannot remap vendor_dlkm'
+test "$(blockdev --getsize64 /dev/block/mapper/vendor_a)" = 1615413248 || fail 'Wrong vendor mapping'
+test "$(blockdev --getsize64 /dev/block/mapper/vendor_dlkm_a)" = 33054720 || fail 'Wrong vendor_dlkm mapping'
+write_image() {
+ name="$1"; device="$2"; expected="$3"
+ ui "Writing $name..."
+ unzip -p "$ZIP" "images/$name.img" | dd of="$device" bs=1048576 2>/tmp/marble-dd.log || fail "Write failed: $name"
+ sync || fail 'Sync failed'
+ test "$(sumfile "$device")" = "$expected" || fail "Readback failed: $name"
+}
+write_image vendor_dlkm_a /dev/block/mapper/vendor_dlkm_a 8677e75c951d22874be37a2aaebef99327fd0f8813d6e2b291d123072f659ecf
+write_image vendor_a /dev/block/mapper/vendor_a b635af29b54c6d3d8c6a2c44ac4ba307fbb4d086d703df61493f8396d36c0167
+write_image boot_a /dev/block/by-name/boot_a 73be08f2278d30e17b4f26beabf3d55d5389817ff084d44c967be765e972b6d0
+write_image vendor_boot_a /dev/block/by-name/vendor_boot_a e9729bd2cce1a90be16507afdf595d964a1b2ded949643ae146a3ecebf20cad6
+write_image dtbo_a /dev/block/by-name/dtbo_a fa35b3b3b9299cd20afe52eef80be43ceb4629e0e26029a32e44c5dde1c0c5c3
+write_image vbmeta_system_a /dev/block/by-name/vbmeta_system_a 19257a52de8eafe1af783e2ca9e3a98e1a643533e567521bb5721939f9d0dcd5
+write_image vbmeta_a /dev/block/by-name/vbmeta_a 38b62e0e4473bff994a2e87a3637eafb6028b883ca20d743ce1eabeee11419ac
+ui 'Images written and read back. No automatic reboot.'
+ui 'Camera baseline requires prior persist camera fallback settings.'
+exit 0

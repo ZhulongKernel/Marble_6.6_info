@@ -1,0 +1,29 @@
+Verifying image /var/tmp/marble-r1-sign.InG3c9/boot/boot.img using key at <WSL_HOME>/marble-verified-20261119/keys/avb-test-rsa2048.pem
+vbmeta: Successfully verified footer and SHA256_RSA2048 vbmeta struct in /var/tmp/marble-r1-sign.InG3c9/boot/boot.img
+boot: Successfully verified sha256 hash of /var/tmp/marble-r1-sign.InG3c9/boot/boot.img for image of 52461568 bytes
+boot: Successfully verified sha256 hash of /var/tmp/marble-r1-sign.InG3c9/boot/boot.img for image of 52461568 bytes
+{
+  "scope": "boot",
+  "status": "SIGNATURE_AND_PAYLOAD_VERIFIED_OFFLINE",
+  "outputs": {
+    "boot_a.img": {
+      "sha256": "d2f1cd91729ebee52b6e41b93043897cc56deabc2de653405d6720d26cb1af8a",
+      "bytes": 201326592
+    },
+    "vbmeta_a.img": {
+      "sha256": "15c69cc5cee922e11c074e6ecf53b7cc0e029d983bed141703dbb2b4ccb0eb9e",
+      "bytes": 131072
+    }
+  },
+  "same_root_key_used_by_live_baseline": true,
+  "root_flags": 0,
+  "changed_descriptors": [
+    "boot"
+  ],
+  "device_tested": false,
+  "rollback": {
+    "boot_a.img": "a5cabaccd441e3a20712c8bdae99ce64bd9f476a48d0ca075c6ba52869945dda",
+    "vbmeta_a.img": "c67f1b0f32b4f814030b3c6746ea6a9789f57e48b27483f7bdb80a3bcb6743ca"
+  },
+  "ramdisk_and_other_boot_header_fields_preserved": true
+}

@@ -1,0 +1,145 @@
+{
+  "status": "INDEPENDENT_CAMERA_RPC_FINAL_OFFLINE_PASS_RUNTIME_PENDING",
+  "candidate": "candidate-v7-backlight-camera-rpc",
+  "actual_signed_image_RO_mounts_verified": true,
+  "old_entries": 5123,
+  "new_entries": 5126,
+  "added": [
+    "lib64/android.hardware.common-V2-ndk.so",
+    "lib64/libmrpc_heap.so",
+    "lib64/vendor.qti.hardware.dsp-V1-ndk.so"
+  ],
+  "modified": [
+    "etc/selinux/vendor_file_contexts",
+    "etc/ueventd.rc",
+    "lib64/libadsprpc.so",
+    "lib64/libcdsprpc.so",
+    "lib64/libsdsprpc.so"
+  ],
+  "removed": [],
+  "all_old_inode_metadata_preserved": true,
+  "all_other_content_and_metadata_unchanged": true,
+  "new_dependencies_metadata_matches_original_RPC": true,
+  "precise_final_contexts_actual_libselinux": {
+    "/dev/fastrpc-adsp-secure": "u:object_r:vendor_xdsp_device:s0",
+    "/dev/fastrpc-cdsp-secure": "u:object_r:vendor_xdsp_device:s0",
+    "/dev/fastrpc-sdsp-secure": "u:object_r:vendor_xdsp_device:s0",
+    "/dev/fastrpc-cdsp": "u:object_r:vendor_qdsp_device:s0",
+    "/vendor/lib64/libmrpc_heap.so": "u:object_r:same_process_hal_file:s0",
+    "/vendor/lib64/vendor.qti.hardware.dsp-V1-ndk.so": "u:object_r:same_process_hal_file:s0",
+    "/vendor/lib64/android.hardware.common-V2-ndk.so": "u:object_r:same_process_hal_file:s0"
+  },
+  "all_original_vendor_and_old_device_contexts_unchanged": true,
+  "exact_fragment_only_context_and_ueventd_changes": true,
+  "brightness_fix_preserved": true,
+  "original_touch_modules_Data_keymint_firmware_unchanged": true,
+  "AVB": {
+    "all_signatures_keys_flags_rollback_chain_descriptors_preserved": true,
+    "root_only_vendor_payload_descriptor_changed": true,
+    "full_vendor_hashtree_recomputed_pass": true,
+    "nodes": [
+      {
+        "partition": "vbmeta",
+        "flags": 0,
+        "signature_valid": true,
+        "key_sha256": "5ecab19376ee4217eaf88e43bd6c7656271e6a02f5f0f5096a79c8e66c6c6120",
+        "rollback_index": 0,
+        "header_rollback_location": 0,
+        "parent_chain_rollback_location": null
+      },
+      {
+        "partition": "recovery",
+        "flags": 0,
+        "signature_valid": true,
+        "key_sha256": "7728e30f50bfa5cea165f473175a08803f6a8346642b5aa10913e9d9e6defef6",
+        "rollback_index": 1,
+        "header_rollback_location": 0,
+        "parent_chain_rollback_location": 1
+      },
+      {
+        "partition": "vbmeta_system",
+        "flags": 0,
+        "signature_valid": true,
+        "key_sha256": "c5d3c71bc70d58e3e0409ca9d9b34c0dbac1d2f09a5de948a4b8f090f1926965",
+        "rollback_index": 1777593600,
+        "header_rollback_location": 0,
+        "parent_chain_rollback_location": 2
+      }
+    ]
+  },
+  "images": {
+    "boot.img": {
+      "sha256": "73be08f2278d30e17b4f26beabf3d55d5389817ff084d44c967be765e972b6d0",
+      "bytes": 201326592,
+      "check": "exact frozen baseline inode"
+    },
+    "dtbo.img": {
+      "sha256": "fa35b3b3b9299cd20afe52eef80be43ceb4629e0e26029a32e44c5dde1c0c5c3",
+      "bytes": 25165824,
+      "check": "exact frozen baseline inode"
+    },
+    "mi_ext.img": {
+      "sha256": "5f3379ae53bc055b0007bd67007dab929c6a96a601b3f60448a9ba0a6ba89a7d",
+      "bytes": 196558848,
+      "check": "exact frozen baseline inode"
+    },
+    "odm.img": {
+      "sha256": "d229e2368ce0569b084656c2f04c4adac5eb49d1ade04b829b7fdbf22cce9973",
+      "bytes": 40873984,
+      "check": "exact frozen baseline inode"
+    },
+    "product.img": {
+      "sha256": "084aa0618f37c0b492ad369cc67fb5fa3322476cc231fa35cc313f6b18a24bf9",
+      "bytes": 4694753280,
+      "check": "exact frozen baseline inode"
+    },
+    "recovery.img": {
+      "sha256": "5af2485e67ac04310b1f285571509b1adc8af082524cfe9652747a4ac17c0724",
+      "bytes": 104857600,
+      "check": "exact frozen baseline inode"
+    },
+    "system.img": {
+      "sha256": "9bfefd6b0349ae636e8331d1db190efbb9210c13a5d7fb930dac75601ed6d65e",
+      "bytes": 760135680,
+      "check": "exact frozen baseline inode"
+    },
+    "system_ext.img": {
+      "sha256": "716b6a64ccf7fb526f4c5de6837b826915f61348dc1624bd31e2dd1d4ef90ad1",
+      "bytes": 771301376,
+      "check": "exact frozen baseline inode"
+    },
+    "vbmeta.img": {
+      "sha256": "55f7d0b190cab2b0e208eef7ec57055d0d4c901a1203e5970335dac15d98064f",
+      "bytes": 8192,
+      "check": "full independently recomputed hash"
+    },
+    "vbmeta_system.img": {
+      "sha256": "a2e388e867bbf3618ae3eb0711bba0ceaf94174a3efd67b1017b660320cbca33",
+      "bytes": 4096,
+      "check": "exact frozen baseline inode"
+    },
+    "vendor.img": {
+      "sha256": "b635af29b54c6d3d8c6a2c44ac4ba307fbb4d086d703df61493f8396d36c0167",
+      "bytes": 1615413248,
+      "check": "full independently recomputed hash"
+    },
+    "vendor_boot.img": {
+      "sha256": "e9729bd2cce1a90be16507afdf595d964a1b2ded949643ae146a3ecebf20cad6",
+      "bytes": 100663296,
+      "check": "exact frozen baseline inode"
+    },
+    "vendor_dlkm.img": {
+      "sha256": "8677e75c951d22874be37a2aaebef99327fd0f8813d6e2b291d123072f659ecf",
+      "bytes": 33054720,
+      "check": "exact frozen baseline inode"
+    }
+  },
+  "runtime_limitations": [
+    "required SukiSU Ultra/SuSFS/KPM kernel and matching modules not supplied by this package",
+    "32-bit/MDSP compatibility absent",
+    "DSP, nonempty FD/Binder and camera runtime verification absent",
+    "node mapping and exact new-library label changes not integrated or image-verified"
+  ],
+  "camera_fixed": false,
+  "no_phone_access_by_reviewer": true
+}

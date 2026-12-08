@@ -1,0 +1,60 @@
+uid=2000(shell) gid=2000(shell) groups=2000(shell),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:shell:s0
+_a
+unknown
+6.6.144-4k-marble-r1
+/sys/class/input/event0/device 
+/sys/class/input/event1/device 
+/sys/class/input/event10/device 
+/sys/class/input/event11/device 
+/sys/class/input/event2/device 
+/sys/class/input/event3/device 
+/sys/class/input/event4/device 
+/sys/class/input/event5/device 
+/sys/class/input/event6/device 
+/sys/class/input/event7/device 
+/sys/class/input/event8/device 
+/sys/class/input/event9/device 
+/sys/class/net/dummy0
+/sys/class/net/erspan0
+/sys/class/net/gre0
+/sys/class/net/gretap0
+/sys/class/net/ifb0
+/sys/class/net/ifb1
+/sys/class/net/ip6_vti0
+/sys/class/net/ip6gre0
+/sys/class/net/ip6tnl0
+/sys/class/net/ip_vti0
+/sys/class/net/lo
+/sys/class/net/p2p0
+/sys/class/net/r_rmnet_data0
+/sys/class/net/r_rmnet_data1
+/sys/class/net/r_rmnet_data2
+/sys/class/net/r_rmnet_data3
+/sys/class/net/rmnet_data0
+/sys/class/net/rmnet_data1
+/sys/class/net/rmnet_data2
+/sys/class/net/rmnet_data3
+/sys/class/net/rmnet_data4
+/sys/class/net/rmnet_data5
+/sys/class/net/rmnet_ipa0
+/sys/class/net/sit0
+/sys/class/net/tunl0
+/sys/class/net/wifi-aware0
+/sys/class/net/wlan0
+/sys/module/aw862xx_haptic
+/sys/module/aw8697_haptic
+/sys/module/cnss2
+/sys/module/cnss_nl
+/sys/module/cnss_plat_ipc_qmi_svc
+/sys/module/cnss_prealloc
+/sys/module/cnss_utils
+/sys/module/qca_cld3_qca6490
+/sys/module/qcom_hv_haptics
+/sys/module/swr_haptics_dlkm
+47 37 259:1 / /metadata rw,nosuid,nodev,noatime shared:9 - ext4 /dev/block/by-name/metadata rw,seclabel,discard
+50 37 254:5 / /vendor ro,relatime shared:12 - erofs /dev/block/dm-5 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+51 37 254:6 / /vendor_dlkm ro,relatime shared:13 - erofs /dev/block/dm-6 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+211 50 8:71 / /vendor/firmware_mnt ro,relatime shared:59 - vfat /dev/block/sde7 ro,context=u:object_r:firmware_file:s0,uid=1000,gid=1000,fmask=0337,dmask=0227,codepage=437,iocharset=iso8859-1,shortname=lower,errors=remount-ro
+215 50 8:72 / /vendor/bt_firmware ro,relatime shared:61 - vfat /dev/block/sde8 ro,context=u:object_r:bt_firmware_file:s0,uid=1002,gid=3002,fmask=0337,dmask=0227,codepage=437,iocharset=iso8859-1,shortname=lower,errors=remount-ro
+--- relevant recovery diagnostics
+--- kernel driver diagnostics

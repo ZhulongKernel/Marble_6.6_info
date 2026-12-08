@@ -1,0 +1,68 @@
+{
+  "status": "PASS_OFFLINE_ANDROID_SECURE_LINKER",
+  "artifacts": {
+    "libsdmcore.nodelete.so": {
+      "bytes": 862976,
+      "sha256": "4d22ad51207b668088821c1ce1aa012d775b9a1cf8d98de6e8130aac2ba56b4b"
+    },
+    "libmb_blfix.so": {
+      "bytes": 11456,
+      "sha256": "418b94e82414929f5529059df278f018244b965ab8ee17655b8c01ae7ca3fd4f"
+    }
+  },
+  "actual_production_core_byte_equal_to_executed_test_copy": true,
+  "actual_stock_Android_linker64_and_system_APEX_VNDK_libraries": true,
+  "actual_device_vendor_namespace_configuration": true,
+  "namespace_configuration_sha256": "f5a0b287756a220d64bfbb34c8edc1f04c19da413432db1ab2b15686d094016a",
+  "AT_SECURE_1_observed_and_asserted": true,
+  "secure_exec_mechanism": "temporary local static-QEMU file capability + unprivileged uid65534; capability removed by trap",
+  "observed_run_android_sh_exit_code": 0,
+  "RTLD_NOW_full_actual_core_dependency_closure": "PASS",
+  "actual_stock_libsdmutils_Sys_open_pointer_replaced": "PASS",
+  "actual_shim_correct_type_CFI_check_executed": "PASS",
+  "both_exact_missing_clone_fallback_paths": "PASS",
+  "existing_clones_not_redirected": "PASS",
+  "foreign_panel_not_redirected": "PASS",
+  "lifetime": "core existing DT_FLAGS_1 NOW|NODELETE pins tested local group: actual maps + dladdr + dlclose + NOLOAD + post-close open/read + reopen PASS",
+  "missing_shim_negative_control_expected_and_observed_exit": 71,
+  "no_preloaded_or_test_dependency_substitute_used": true,
+  "earlier_shim_only_NODELETE_failed_Bionic_lifetime": {
+    "core_sha256": "01031b2b1e0aacd18d52226ecf05b5f77b0db7b64ff2967bc01126eaae94c052",
+    "dladdr_after_group_dlclose": 0,
+    "result": "REJECTED; final core adds one existing flag byte"
+  },
+  "device_runtime_tested": false,
+  "Android_SELinux_and_real_sysfs_access": "not emulated; separate live metadata/static policy review required",
+  "fixture_limits": "regular files exercise production open adapter and write path; no physical screen or full proprietary HAL function execution claim",
+  "group_lifetime_limit": "standalone core local group tested; directly executable-linked composer group is process-lifetime; arbitrary third-party parent dlopen roots are not generally proven",
+  "evidence": {
+    "android-production.log": {
+      "bytes": 779,
+      "sha256": "56dcbdbcfbe6bd7534960b0d3b3c8912cc8f859272d0138fac5783931c1711eb"
+    },
+    "android-secure-production.log": {
+      "bytes": 779,
+      "sha256": "243ffd8979f60ab6171799c73ed588cc845bd767636f96e26b9f25ed38f680dc"
+    },
+    "android-secure-missing-shim.log": {
+      "bytes": 139,
+      "sha256": "5ae6028c7f09177d042a4b04a1825b652e2f68161646dffe41d4f7e4160395ea"
+    },
+    "namespace-closure.json": {
+      "bytes": 1116614,
+      "sha256": "fad7220464c0f2edfc6cd9c396026fffd176c984fe5c350bb00a540c6291777f"
+    },
+    "core-nodelete-variant.json": {
+      "bytes": 449,
+      "sha256": "791e289d8e5096a316b048fe1eb7b4eb6a751647736588401dcace5cfd68f761"
+    },
+    "android_bl_probe.c": {
+      "bytes": 4946,
+      "sha256": "a8eb060c1269eba9786625c5dabfc62a8862729c345e8e237713f833174a0bd1"
+    },
+    "run-android.sh": {
+      "bytes": 2495,
+      "sha256": "b7d444cbc1c984c8845085cc44592aba8f3248355c27b218fe7cc6e427a1435b"
+    }
+  }
+}

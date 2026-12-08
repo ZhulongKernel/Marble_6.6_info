@@ -1,0 +1,89 @@
+--- a/qseecom/qseecom.c
++++ b/qseecom/qseecom.c
+@@ -5504,6 +5504,9 @@
+ 	return ret;
+ }
+ 
++#endif
++
++#if IS_ENABLED(CONFIG_QSEECOM) || defined(MARBLE_NATIVE_QSEECOM_LISTENER)
+ static int __qseecom_process_listener_from_smcinvoke(uint32_t *result,
+ 		u64 *response_type, unsigned int *data)
+ {
+@@ -5550,6 +5553,10 @@
+ 	return ret;
+ }
+ 
++#endif
++
++#if IS_ENABLED(CONFIG_QSEECOM)
++
+ #if IS_ENABLED(CONFIG_QSEECOM)
+ #if IS_ENABLED(CONFIG_QSEECOM_PROXY)
+ const static struct qseecom_drv_ops qseecom_driver_ops = {
+@@ -5587,13 +5594,6 @@
+ }
+ EXPORT_SYMBOL_GPL(qseecom_send_command);
+ 
+-int qseecom_process_listener_from_smcinvoke(uint32_t *result,
+-		u64 *response_type, unsigned int *data)
+-{
+-	return __qseecom_process_listener_from_smcinvoke(result,
+-			response_type, data);
+-}
+-EXPORT_SYMBOL_GPL(qseecom_process_listener_from_smcinvoke);
+ 
+ 
+ #endif
+@@ -5632,6 +5632,17 @@
+ 	return ret;
+ }
+ EXPORT_SYMBOL(qseecom_set_bandwidth);
++#endif
++
++#if (IS_ENABLED(CONFIG_QSEECOM) || defined(MARBLE_NATIVE_QSEECOM_LISTENER)) && \
++	!IS_ENABLED(CONFIG_QSEECOM_PROXY)
++int qseecom_process_listener_from_smcinvoke(uint32_t *result,
++		u64 *response_type, unsigned int *data)
++{
++	return __qseecom_process_listener_from_smcinvoke(result,
++			response_type, data);
++}
++EXPORT_SYMBOL_GPL(qseecom_process_listener_from_smcinvoke);
+ #endif
+ 
+ static int qseecom_send_resp(void)
+--- a/smcinvoke/compat/smcinvoke_kernel.c
++++ b/smcinvoke/compat/smcinvoke_kernel.c
+@@ -515,6 +515,7 @@
+ 				  Object_NULL, Object_NULL);
+ }
+ 
++#if IS_ENABLED(CONFIG_QSEECOM_PROXY) || !defined(MARBLE_NATIVE_QSEECOM_LISTENER)
+ static int __qseecom_process_listener_from_smcinvoke(uint32_t *result,
+ 		u64 *response_type, unsigned int *data)
+ {
+@@ -522,6 +523,7 @@
+ 	pr_debug("%s is not supported by compat\n", __func__);
+ 	return -EOPNOTSUPP;
+ }
++#endif
+ 
+ #if IS_ENABLED(CONFIG_QSEECOM_PROXY)
+ const static struct qseecom_drv_ops qseecom_driver_ops = {
+@@ -558,6 +560,7 @@
+ }
+ EXPORT_SYMBOL_GPL(qseecom_send_command);
+ 
++#ifndef MARBLE_NATIVE_QSEECOM_LISTENER
+ int qseecom_process_listener_from_smcinvoke(uint32_t *result,
+ 		u64 *response_type, unsigned int *data)
+ {
+@@ -565,6 +568,7 @@
+ 			response_type, data);
+ }
+ EXPORT_SYMBOL_GPL(qseecom_process_listener_from_smcinvoke);
++#endif
+ #endif
+ 
+ #endif

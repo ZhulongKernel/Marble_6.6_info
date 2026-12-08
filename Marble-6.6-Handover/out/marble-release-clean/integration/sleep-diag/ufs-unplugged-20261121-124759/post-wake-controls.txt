@@ -1,0 +1,50 @@
+uid=0(root) gid=0(root) groups=0(root) context=u:r:ksu:s0
+--- Android suspend service ---
+
+----- Suspend Stats -----
+success: 0
+fail: 0
+failed_freeze: 0
+failed_prepare: 0
+failed_suspend: 0
+failed_suspend_late: 0
+failed_suspend_noirq: 0
+failed_resume: 0
+failed_resume_early: 0
+failed_resume_noirq: 0
+last_hw_sleep: 0
+total_hw_sleep: 0
+max_hw_sleep: 0
+
+Last Failures:
+    last_failed_dev: 
+    last_failed_errno: 0
+    last_failed_step: 
+----------
+
+
+Suspend Info:
+suspend attempts: 0
+failed suspends: 0
+short suspends: 0
+total suspend time: 0 ms
+short suspend time: 0 ms
+suspend overhead: 0 ms
+failed suspend overhead: 0 ms
+new backoffs: 0
+backoff continuations: 0
+total sleep time between suspends: 0 ms
+suspend duration bins: [ 0 0 0 0 0 0 ]
+consecutive bad suspend bins: [ 0 0 0 0 0 ]
+max backoff continuations: 0
+new bad suspends: 0
+early recovery bad suspends: 0
+break even duration: 0 ms
+
+--- Android power flags ---
+  mWakefulness=Awake
+  mStayOn=true
+  mHoldingWakeLockSuspendBlocker=true
+  mHoldingDisplaySuspendBlocker=true
+mWakefulness=1
+--- UFS and suspend printk ---

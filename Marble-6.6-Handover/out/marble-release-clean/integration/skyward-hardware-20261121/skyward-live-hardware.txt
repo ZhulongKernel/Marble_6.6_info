@@ -1,0 +1,51 @@
+uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid) context=u:r:su:s0
+_a
+unknown
+6.6.144-4k-marble-r1
+/sys/class/backlight/panel0-backlight/brightness=307
+/sys/class/backlight/panel0-backlight/max_brightness=4095
+/sys/module/msm_drm/parameters/dsi_display0=qcom,mdss_dsi_m16t_36_0d_0b_dsc_vid:
+/sys/class/input/event0/device gpio-keys 0 
+/sys/class/input/event1/device pmic_pwrkey 0 
+/sys/class/input/event2/device pmic_resin 0 
+/sys/class/input/event3/device pmic_pwrkey_bark 0 
+/sys/class/input/event4/device pmic_pwrkey_resin_bark 0 
+/sys/class/input/event5/device uinput-goodix 0 
+/sys/class/input/event6/device goodix_ts 0 
+/sys/class/net/dummy0
+/sys/class/net/erspan0
+/sys/class/net/gre0
+/sys/class/net/gretap0
+/sys/class/net/ifb0
+/sys/class/net/ifb1
+/sys/class/net/ip6_vti0
+/sys/class/net/ip6gre0
+/sys/class/net/ip6tnl0
+/sys/class/net/ip_vti0
+/sys/class/net/lo
+/sys/class/net/sit0
+/sys/class/net/tunl0
+32 41 8:55 / /vendor/firmware_mnt ro,relatime shared:15 - vfat /dev/block/bootdevice/by-name/modem_a ro,context=u:object_r:firmware_file:s0,uid=1000,gid=1000,fmask=0337,dmask=0227,codepage=437,iocharset=iso8859-1,shortname=lower,errors=remount-ro
+33 41 8:55 /image /vendor/firmware ro,relatime shared:15 - vfat /dev/block/bootdevice/by-name/modem_a ro,context=u:object_r:firmware_file:s0,uid=1000,gid=1000,fmask=0337,dmask=0227,codepage=437,iocharset=iso8859-1,shortname=lower,errors=remount-ro
+35 1 259:1 / /metadata rw,nosuid,nodev,noatime shared:17 - ext4 /dev/block/bootdevice/by-name/metadata rw,seclabel,discard
+41 1 254:5 / /vendor ro,relatime - erofs /dev/block/dm-5 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+42 1 254:6 / /vendor_dlkm ro,relatime shared:23 - erofs /dev/block/dm-6 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+44 1 8:55 / /firmware ro,relatime shared:15 - vfat /dev/block/bootdevice/by-name/modem_a ro,context=u:object_r:firmware_file:s0,uid=1000,gid=1000,fmask=0337,dmask=0227,codepage=437,iocharset=iso8859-1,shortname=lower,errors=remount-ro
+-rw------- 1 root root    33890 2026-11-21 07:16 /dev/skyward-recovery.log
+-rwxr-xr-x 1 root shell 3515472 2009-01-01 00:00 /vendor/bin/hw/wpa_supplicant
+/vendor_dlkm/lib/modules/aw862xx_haptic.ko
+/vendor_dlkm/lib/modules/aw8697-haptic.ko
+/vendor_dlkm/lib/modules/qcom-hv-haptics.ko
+/vendor_dlkm/lib/modules/swr_haptics_dlkm.ko
+/vendor_dlkm/lib/modules/qca_cld3_qca6490.ko
+--- relevant recovery diagnostics
+[   13.791622] the motor is not there: no input device takes force-feedback effects
+[   13.798930] the backlight is not there: panel qcom,mdss_dsi_m16t_36_0d_0b_dsc_vid gives its normal maximum as none of [("mi,normal-max-brightness-clone", "mi,max-brightness-clone"), ("mi,max-brightness-normal", "qcom,mdss-dsi-bl-max-level"), ("mi,mdss-dsi-fac-bl-max-level", "qcom,mdss-dsi-bl-max-level")]
+--- kernel driver diagnostics
+[    0.432573] platform regulatory.0: Direct firmware load for regulatory.db failed with error -2
+[   12.841729] goodix_ts goodix_ts.0: Direct firmware load for goodix_cfg_group_TM_Second.bin failed with error -2
+[   13.047062] goodix_ts goodix_ts.0: Direct firmware load for goodix_cfg_group_TM_Second.bin failed with error -2
+[   13.251394] goodix_ts goodix_ts.0: Direct firmware load for goodix_cfg_group_TM_Second.bin failed with error -2
+[   13.458985] goodix_ts goodix_ts.0: Direct firmware load for goodix_firmware_TM_Second.bin failed with error -2
+[   13.666961] goodix_ts goodix_ts.0: Direct firmware load for goodix_firmware_TM_Second.bin failed with error -2
+[   13.874934] goodix_ts goodix_ts.0: Direct firmware load for goodix_firmware_TM_Second.bin failed with error -2

@@ -1,0 +1,302 @@
+{
+  "kernel_commit": "225ffe72c6f3d2a285bb682b33157d9b85daf52b",
+  "status": "PASS",
+  "scope": "patch applicability subset only; NOT build input",
+  "files": [
+    {
+      "path": "Kconfig",
+      "mode": "100644",
+      "git_blob": "2066ad68dd4f0f67cfc91c0b0b4e7f934e886475",
+      "bytes": 704,
+      "sha256": "3d0be5a6909a3ef550ef894e71d05c694eefa7ff0c1a1d7dcc3c0dcdfcfb5d27"
+    },
+    {
+      "path": "Makefile",
+      "mode": "100644",
+      "git_blob": "9c9b89d28bc3f258bd3c0c4a69723fee80859785",
+      "bytes": 72022,
+      "sha256": "c64db5af15c18c1b46701fb95391e47628884810df0f92b6ed7ed506bcf9db2a"
+    },
+    {
+      "path": "block/blk-crypto.c",
+      "mode": "100644",
+      "git_blob": "a49c424d143dcf644ae280f2d0dbdfae38a77b98",
+      "bytes": 14057,
+      "sha256": "2d73eb4c68c15ebef047fd075a1657a374808eeb2c8e506f1329da61f415dcb9"
+    },
+    {
+      "path": "block/ioprio.c",
+      "mode": "100644",
+      "git_blob": "b5a942519a797ceab4729231dd7c673e50ab0613",
+      "bytes": 5964,
+      "sha256": "6e8856d9bb1dfaf293bd5a9f9086e426aa3c3e6e7f48e75c7c85156202eaca43"
+    },
+    {
+      "path": "drivers/Kconfig",
+      "mode": "100644",
+      "git_blob": "a2874c223f36db206ec7c885495d3ac845a0c878",
+      "bytes": 4064,
+      "sha256": "d0f5971e085cb288b7440d7a0540a080feef936cb6c62f420192b11918da740a"
+    },
+    {
+      "path": "drivers/Makefile",
+      "mode": "100644",
+      "git_blob": "6e38c08997d7a2580afb6d5de4675016e689d5c0",
+      "bytes": 5702,
+      "sha256": "229b416d9208d8c377ee62af6250e062be3379cdeaca28a3cd72a2cf5599a4ea"
+    },
+    {
+      "path": "drivers/firmware/qcom_scm.c",
+      "mode": "100644",
+      "git_blob": "7bbaf60befa1ee455af51093fcc775b149ffc5f9",
+      "bytes": 73410,
+      "sha256": "9e42a30154a1e6544922f328c1571576a4101f51f28289381d9f588d76e36cba"
+    },
+    {
+      "path": "drivers/input/input.c",
+      "mode": "100644",
+      "git_blob": "9bb1d3de723ee133a24a4a82d06b18b93eb84e63",
+      "bytes": 71040,
+      "sha256": "2a58d451737223f11e4fe9dcafc539d4b4b68cc74b47605b3b80177bf0c27d36"
+    },
+    {
+      "path": "drivers/kernelsu/Kconfig",
+      "mode": "100644",
+      "git_blob": "88e228117f102e86708efbab11629f552671557c",
+      "bytes": 1342,
+      "sha256": "411ed68b70d4757fd8ee8cd74769942ae92dda4699d78247ed1f526506cdca73"
+    },
+    {
+      "path": "drivers/kernelsu/Makefile",
+      "mode": "100644",
+      "git_blob": "f3485588554bf4ae5f98708bef13c9b94c82d7f2",
+      "bytes": 1064,
+      "sha256": "773cfa3ba121f7c68e715ba7de2fc9598a935ae052e7ebf57705929fc283c4bb"
+    },
+    {
+      "path": "drivers/md/dm-default-key.c",
+      "mode": "100644",
+      "git_blob": "e48969ce10e3ad5e60a7712c9997028064c3ba61",
+      "bytes": 12292,
+      "sha256": "80cb1301d7877c0bc2c60e502577fb52c9b063c676688b53a82f6d090cea9778"
+    },
+    {
+      "path": "drivers/soc/qcom/ice.c",
+      "mode": "100644",
+      "git_blob": "c4214ef896a1d5102c52b1e053f623a9b9cfee1e",
+      "bytes": 24067,
+      "sha256": "ab85b07b4389d5ea8b50b13de4973dbecc4d19b2dd527249847c3732d47363cf"
+    },
+    {
+      "path": "drivers/ufs/host/ufs-qcom.c",
+      "mode": "100644",
+      "git_blob": "0b589d22409e3d9e89c001a42a3f49e80de702a6",
+      "bytes": 178555,
+      "sha256": "7661e021b57ac9df557c5630f0edddb1cf3afb9b043ab56291761082e18e5aae"
+    },
+    {
+      "path": "drivers/ufs/host/ufshcd-crypto-qti.c",
+      "mode": "100644",
+      "git_blob": "a808183964123fdaed03f448b48c48e223943201",
+      "bytes": 6904,
+      "sha256": "eaf7a2140d247872602fda4ecf0a2a0db4387e22168f16ad463911673be67309"
+    },
+    {
+      "path": "fs/Makefile",
+      "mode": "100644",
+      "git_blob": "c6963a9a4d0ae021b5bc33e63413c2e926d1a00b",
+      "bytes": 4695,
+      "sha256": "9ba831e35b31462ce0623a4751863d2abaf6f4b1285a89c92c89a4c5cef8c5dd"
+    },
+    {
+      "path": "fs/crypto/inline_crypt.c",
+      "mode": "100644",
+      "git_blob": "a79fc885601adf4579964ca5dadae7ba1aba33eb",
+      "bytes": 16779,
+      "sha256": "60385d30d28e8006275f7fcff84687578567afaf4158dfeabf4e28993a62305f"
+    },
+    {
+      "path": "fs/exec.c",
+      "mode": "100644",
+      "git_blob": "8dc93215b9c9b86c503eff653ed3e821a0b2ba4f",
+      "bytes": 54532,
+      "sha256": "3cb4e85eddb0d7d466cc671c9108d9173981ac5206b36c19312458610922bcd9"
+    },
+    {
+      "path": "fs/namei.c",
+      "mode": "100644",
+      "git_blob": "b31b583f18789cc8043770f0ed99b03e1c4856a8",
+      "bytes": 143412,
+      "sha256": "8b0900f144bc09ea98b7784638c673df46a1d61587657d240a72e57cd086a8f2"
+    },
+    {
+      "path": "fs/namespace.c",
+      "mode": "100644",
+      "git_blob": "97fc4227773ff4f5255306892934daf329815604",
+      "bytes": 128886,
+      "sha256": "512dfd837d490180cf22071f9a40151746886675d9bc9f3b91e4fe24c36c11d4"
+    },
+    {
+      "path": "fs/notify/fdinfo.c",
+      "mode": "100644",
+      "git_blob": "1aa7de55094cd98a123ec3b23147759a7f013784",
+      "bytes": 4079,
+      "sha256": "a71589d0cbf32709fe1cc8f7b8cf777ab1c2d8dc65b1e946fc7fa125ebfe17da"
+    },
+    {
+      "path": "fs/open.c",
+      "mode": "100644",
+      "git_blob": "b799e77848ee2abdf6c0a2e40af105c08ac4f11c",
+      "bytes": 42446,
+      "sha256": "c28302b65fe0f3776b6eb12a8016c8afd55b2be1ced8f12c235f3b4da6e343e3"
+    },
+    {
+      "path": "fs/proc/base.c",
+      "mode": "100644",
+      "git_blob": "cf20a8f08d606618448cc42ef3aed6b052faf627",
+      "bytes": 101741,
+      "sha256": "1654263be12af6a88156fa2dcd86bb7f18292ee173eef1dbb1217a1fd9f46bf2"
+    },
+    {
+      "path": "fs/proc/bootconfig.c",
+      "mode": "100644",
+      "git_blob": "2e244ada1f970b40dfc11417e5fd43579074d42f",
+      "bytes": 2021,
+      "sha256": "5b6ffb8273bfb3a317ad65034b0e10ff3d7e05038dec68accfd09a0840947309"
+    },
+    {
+      "path": "fs/proc/fd.c",
+      "mode": "100644",
+      "git_blob": "4297287f6ca09d6ecbace9f521ad741ee63505a8",
+      "bytes": 9402,
+      "sha256": "5e959fe6d6e74bada2d47d0286761fc5360f81659ef097a94bb983587ba13056"
+    },
+    {
+      "path": "fs/proc/task_mmu.c",
+      "mode": "100644",
+      "git_blob": "052e6d7bc62d21d90f29935b31c7624762411c1a",
+      "bytes": 57430,
+      "sha256": "6d4dd9a1829cd3dee37af6f493b4b381fa582c87a7d159c36796bf0c02a39036"
+    },
+    {
+      "path": "fs/proc_namespace.c",
+      "mode": "100644",
+      "git_blob": "250eb5bf7b522b16476165de34917c5dbc2f8365",
+      "bytes": 8301,
+      "sha256": "07a819793943c13b8423e43b33c6a623e64151213320c1ac3971477a5a19e718"
+    },
+    {
+      "path": "fs/read_write.c",
+      "mode": "100644",
+      "git_blob": "06649023585c17b0031ae066d0d1b8ca8f819e49",
+      "bytes": 41892,
+      "sha256": "0b53dc9827aaac8ef8b29fe6442a84457a60e9af9fa20a6ec6171d6e10cedb3c"
+    },
+    {
+      "path": "fs/readdir.c",
+      "mode": "100644",
+      "git_blob": "c8c46e29443139d1e496bbb2236e4faf6af9effa",
+      "bytes": 15384,
+      "sha256": "494ec14b74292487cc95d26cbdf9dba5b8442c9b839d033742ecf6c3cdca3f2c"
+    },
+    {
+      "path": "fs/stat.c",
+      "mode": "100644",
+      "git_blob": "517fa4ed885e82926be81e5949a86d71013e2b05",
+      "bytes": 23630,
+      "sha256": "c82d3e263e9a2425b616758d681f4b791e5149008e6a7702edc353cb8dbf2541"
+    },
+    {
+      "path": "fs/statfs.c",
+      "mode": "100644",
+      "git_blob": "2a37f9f3dba1f421cced281056906298024e71be",
+      "bytes": 9964,
+      "sha256": "7257764b8e3ab4183e3c26713c3f0492770abdc57a8773bb91eb8736bf8cd3fb"
+    },
+    {
+      "path": "fs/super.c",
+      "mode": "100644",
+      "git_blob": "2d8303d32ccf6097609b7b1310363ac50a044fd4",
+      "bytes": 58111,
+      "sha256": "322c2d20804463d45a49147a9ef5ff7994bd1f4d1bda0b3936f9f665af3a536f"
+    },
+    {
+      "path": "include/linux/blk-crypto.h",
+      "mode": "100644",
+      "git_blob": "ada83076ba3fe0d69bec4f84c22676f092812c01",
+      "bytes": 7714,
+      "sha256": "e73f45fb84261e9a748b441a140f1f1d1433063f1c3737c6e0260c14899ea50f"
+    },
+    {
+      "path": "include/linux/fscrypt.h",
+      "mode": "100644",
+      "git_blob": "095f6db56dd0b9e25df1e4b6922c0b0174a12dd0",
+      "bytes": 34388,
+      "sha256": "17aa93b195c8a00d39cb3cd5a13dbaab2fd7b5ee493ef47e3c46fac00ae57213"
+    },
+    {
+      "path": "kernel/kallsyms.c",
+      "mode": "100644",
+      "git_blob": "cd44e9c427533015dc1e3ad32817d3242c040f4b",
+      "bytes": 24250,
+      "sha256": "cfef2586996aebf6d07545ae373e7475a348f1d1f9f52b9bdbaf554b1d4a23ea"
+    },
+    {
+      "path": "kernel/reboot.c",
+      "mode": "100644",
+      "git_blob": "344ceaf5ed130975305528f90b8ab0a802202b16",
+      "bytes": 33054,
+      "sha256": "2ac6cc43f7b33f0153b031e441de7aa126c1c89936c544226fe8706fcb01913a"
+    },
+    {
+      "path": "kernel/sys.c",
+      "mode": "100644",
+      "git_blob": "c6b0141e413544a3f0522e9e03d1907fdad6b841",
+      "bytes": 71019,
+      "sha256": "0f5b0272bf1796260948bbcaafed582fa80d7065d2fbc51014bb9bab084ce69e"
+    },
+    {
+      "path": "mm/memory.c",
+      "mode": "100644",
+      "git_blob": "1f8011193ac2793f280dac369bc961ad6178cf1b",
+      "bytes": 192690,
+      "sha256": "ccf0f1d89b35705ed91faf31a5b619334b07e14f4bcf5673514cb3d34975b41d"
+    },
+    {
+      "path": "security/selinux/avc.c",
+      "mode": "100644",
+      "git_blob": "8e40b0941d1c8f05fbc338f78b9483d05e862894",
+      "bytes": 32110,
+      "sha256": "8a93a20217bcf2e8121d6795510968e846b858ba7fd88b378575558afc36eb37"
+    },
+    {
+      "path": "security/selinux/hooks.c",
+      "mode": "100644",
+      "git_blob": "3f4c1bfec0160268a4048710b02ad8fe3c29e880",
+      "bytes": 197754,
+      "sha256": "980f007fecab66df9a9d9f2dd903817103b533f7b777ce7e79fd5d4302b0fb80"
+    },
+    {
+      "path": "security/selinux/selinuxfs.c",
+      "mode": "100644",
+      "git_blob": "b8c2634579116ad6ca5d0c05ef85fe064097ec53",
+      "bytes": 50845,
+      "sha256": "3ea9eb9bb06a28c16b5a23fe9c606518baf25abb02a4161960ca61cff890b939"
+    },
+    {
+      "path": "security/selinux/ss/services.c",
+      "mode": "100644",
+      "git_blob": "e5d143145c0a700ab4e6f2608b30c26679a0a95c",
+      "bytes": 97092,
+      "sha256": "0c029d30caff26eb7b647d5a1a8ecbc2ee243cec3ee91b727d52aaeef01c8ddb"
+    },
+    {
+      "path": "security/selinux/status.c",
+      "mode": "100644",
+      "git_blob": "dffca22ce6f747429c48cf84b3ccf4f810e1f61c",
+      "bytes": 3354,
+      "sha256": "900d3c231fbe0f03d749bda56af0f281ddeb320b1a75d5c6534aa23434c3951c"
+    }
+  ],
+  "not_in_tree": []
+}

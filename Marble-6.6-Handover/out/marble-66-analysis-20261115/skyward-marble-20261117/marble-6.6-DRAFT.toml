@@ -1,0 +1,82 @@
+# Draft for this phone only; generated from its live 6.6 module graph.
+# Requires stock OS3.0.5.0 recovery and the currently installed 6.6 vendor_dlkm.
+# Not a supported or device-tested configuration; do not flash.
+[device]
+codename = "marble"
+brand = "Redmi"
+model = "23049RAD8C"
+ab = true
+os_version_prop = "ro.mi.os.version.incremental"
+
+[display]
+width = 1080
+height = 2400
+density = 440
+
+[modules]
+kernel_release = "6.6.144-4k-g225ffe72c6f3-dirty"
+# The full current vendor_dlkm holds the dependencies in the same directory.
+sources = ["vendor_dlkm"]
+# Skyward's load() handles hard dependencies; the explicit order also supplies
+# known pre-softdeps and the experimental eUSB2-before-controller constraint.
+load = [
+    "msm_dma_iommu_mapping",
+    "spmi-pmic-arb",
+    "msm_ext_display",
+    "qcom_hwspinlock",
+    "smem",
+    "qcom_smd",
+    "debug_symbol",
+    "gh_msgq",
+    "gh_dbl",
+    "gh_arm_drv",
+    "gh_rm_drv",
+    "minidump",
+    "qcom_ipc_logging",
+    "qcom_glink",
+    "qcom_glink_smem",
+    "rproc_qcom_common",
+    "qmi_helpers",
+    "qcom_pdr_msg",
+    "pdr_interface",
+    "qti_pmic_glink",
+    "altmode-glink",
+    "qcom-scm",
+    "secure_buffer",
+    "mem_buf_dev",
+    "smcinvoke_dlkm",
+    "hdcp_qseecom_dlkm",
+    "drm_display_helper",
+    "ucsi_qti_glink",
+    "qti-regmap-debugfs",
+    "fsa4480-i2c",
+    "mdt_loader",
+    "gunyah_loader",
+    "gh_irq_lend",
+    "gh_mem_notifier",
+    "phy-generic",
+    "phy-msm-snps-hs",
+    "phy-msm-ssusb-qmp",
+    "eud",
+    "repeater",
+    "repeater-i2c-eusb2",
+    "phy-msm-snps-eusb2",
+    "redriver",
+    "debug-regulator",
+    "proxy-consumer",
+    "gdsc-regulator",
+    "clk-qcom",
+    "dwc3-msm",
+    "panel_event_notifier",
+    "llcc-qcom",
+    "msm-mmrm",
+    "cmd-db",
+    "qcom_rpmh",
+    "qcom-pdc",
+    "pinctrl-msm",
+    "qcom_iommu_util",
+    "msm_drm",
+    "qts",
+    "xiaomi_touch",
+    "goodix_ts",
+]

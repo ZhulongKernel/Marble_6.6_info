@@ -1,0 +1,8 @@
+11-22 16:12:48.391  2229  2906 I am_user_state_changed: [0,1]
+11-22 16:36:31.116   964   964 E QSEECOMAPI: Error::send command ioctl failed. ret = -1, errno = 16
+11-22 16:36:31.116  2475  2475 D gatekeeperd: hw_device->verify failed with error
+11-22 16:36:31.116  2475  2475 D gatekeeperd: verify_finish userId = 100000
+11-22 16:36:31.116  2475  2475 W libbinder.Binder: Binder transaction to android.service.gatekeeper.IGateKeeperService, function: verifyChallenge, code: 3, took 57679ms. Data bytes: 252 Reply bytes: 12 Flags: 48
+11-22 16:36:31.117  2229  8096 W libbinder.BpBinder: PerfMonitor binderTransact: time=57680ms interface=android.service.gatekeeper.IGateKeeperService code=3
+11-22 16:36:31.117  2229  8096 D LockSettingsService: reportResultToSoftwareRateLimiter
+11-22 16:36:31.140  2229  3464 D SyntheticPasswordManager: No weaver slot found for protector c29756b0a9b98e1e, user 0. Skipping Weaver warm-up.

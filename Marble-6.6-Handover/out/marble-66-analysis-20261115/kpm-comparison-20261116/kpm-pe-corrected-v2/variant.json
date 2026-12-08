@@ -1,0 +1,23 @@
+{
+  "name": "kpm-pe-corrected-v2",
+  "kernel_sha256": "2e18cd2fdd3406bde12210845a26682e4f99c78de55c3e1286aee52827aeef44",
+  "kernel_bytes": 51376128,
+  "details": {
+    "KPM_payload_applied": true,
+    "PE_adjustment": {
+      "old_raw_size": 16869888,
+      "new_raw_size": 17166336,
+      "old_virtual_size": 23986176,
+      "new_virtual_size": 24313856,
+      "old_flags": "0xc0000040",
+      "new_flags": "0xe0000040",
+      "old_PE_image_size": 58195968,
+      "new_PE_image_size": 58523648,
+      "arm64_image_size": 58490880,
+      "padding_bytes": 400,
+      "security_warning": "PE .data becomes writable and executable; EFI runtime not validated"
+    }
+  },
+  "shared_other_partitions": "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/candidate-new-kernel-final",
+  "device_tested": false
+}

@@ -1,0 +1,283 @@
+use anyhow::{anyhow, bail, Context, Result};
+use std::collections::{BTreeMap, BTreeSet};
+use std::fs;
+use std::path::{Path, PathBuf};
+
+pub mod modprobe;
+
+/// Where a module source's files are in the recovery: the vendor_boot
+/// ramdisk's modules under /lib/modules, the vendor_dlkm and vendor
+/// partitions where they are mounted, and the kernel's own modules in
+/// system_dlkm, which it also keeps in one folder.
+pub fn source_dir(source: &str) -> Result<PathBuf> {
+    Ok(PathBuf::from(match source {
+        "vendor_boot" => "/lib/modules",
+        "vendor_dlkm" => "/vendor_dlkm/lib/modules",
+        "vendor" => "/vendor/lib/modules",
+        "system_dlkm" => "/system_dlkm/flatten/lib/modules",
+        _ => bail!("unknown module source {source:?}"),
+    }))
+}
+
+/// Load `names` (module names without `.ko`) with their dependencies. Each
+/// comes from the first of `dirs` that holds it, and its dependencies from
+/// that directory's modules.dep; a module the kernel already has counts as
+/// loaded. Returns the files loaded, dependencies first.
+///
+/// Each module is given the settings the kernel's command line and the
+/// source's `modules.options` name for it. Without them a driver that has no
+/// default for a required parameter does not come up: `msm_drm` takes the
+/// panel to drive as `msm_drm.dsi_display0=<node>:<config>`, which the
+/// bootloader puts on the command line, and a display driver loaded without
+/// it probes nothing and leaves the screen dark.
+pub fn load(dirs: &[PathBuf], names: &[String]) -> Result<Vec<PathBuf>> {
+    let cmdline = fs::read_to_string("/proc/cmdline").unwrap_or_default();
+    let mut options: BTreeMap<String, String> = BTreeMap::new();
+    for (module, option) in modprobe::cmdline_options(&cmdline) {
+        if let Some(module) = modprobe::canonical(&module) {
+            options.entry(module).and_modify(|o| {
+                o.push(' ');
+                o.push_str(&option);
+            }).or_insert(option);
+        }
+    }
+    let mut loaded = Vec::new();
+    for name in names {
+        let file = format!("{name}.ko");
+        let dir = dirs
+            .iter()
+            .find(|d| d.join(&file).is_file())
+            .ok_or_else(|| anyhow!("{file} is in none of {dirs:?}"))?;
+        // A module's settings may also be in the source's own modules.options,
+        // as Android's libmodprobe reads them.
+        for line in fs::read_to_string(dir.join("modules.options")).unwrap_or_default().lines() {
+            let mut args = line.split(' ').filter(|a| !a.is_empty());
+            if args.next() != Some("options") {
+                continue;
+            }
+            let Some(module) = args.next().and_then(modprobe::canonical) else {
+                continue;
+            };
+            let settings = args.collect::<Vec<_>>().join(" ");
+            if !settings.is_empty() {
+                options.entry(module).or_insert(settings);
+            }
+        }
+        let graph = parse_dep(dir)?;
+        for m in graph.load_order(std::slice::from_ref(&file)) {
+            let path = graph
+                .resolve_path(&m)
+                .ok_or_else(|| anyhow!("{m} is listed in {}/modules.dep but missing", dir.display()))?;
+            let settings = modprobe::canonical(&m).and_then(|k| options.get(&k).cloned()).unwrap_or_default();
+            insmod(&path, &settings)?;
+            loaded.push(path);
+        }
+    }
+    Ok(loaded)
+}
+
+/// A `modules.dep` graph: each module file mapped to the module files it
+/// depends on. Keys and values are reduced to bare file names so the graph is
+/// independent of where the modules were sourced from (GKI devices keep them
+/// in several places: vendor_boot ramdisk, vendor_dlkm, vendor).
+#[derive(Debug, Default)]
+pub struct ModuleGraph {
+    pub base: PathBuf,
+    pub deps: BTreeMap<String, Vec<String>>,
+}
+
+pub fn parse_dep(base: impl AsRef<Path>) -> Result<ModuleGraph> {
+    let base = base.as_ref().to_path_buf();
+    let dep_path = base.join("modules.dep");
+    let text = fs::read_to_string(&dep_path)
+        .with_context(|| format!("read {}", dep_path.display()))?;
+    let mut deps = BTreeMap::new();
+    for line in text.lines() {
+        let line = line.trim();
+        if line.is_empty() {
+            continue;
+        }
+        let Some((lhs, rhs)) = line.split_once(':') else {
+            continue;
+        };
+        let name = basename(lhs.trim());
+        let ds = rhs.split_whitespace().map(basename).collect();
+        deps.insert(name, ds);
+    }
+    Ok(ModuleGraph { base, deps })
+}
+
+fn basename(p: &str) -> String {
+    Path::new(p)
+        .file_name()
+        .map(|s| s.to_string_lossy().into_owned())
+        .unwrap_or_else(|| p.to_string())
+}
+
+impl ModuleGraph {
+    /// Topologically ordered load list. With an empty `requested`, every module
+    /// in the graph is scheduled; otherwise only the requested modules and
+    /// their transitive dependencies, dependencies first.
+    pub fn load_order(&self, requested: &[String]) -> Vec<String> {
+        let mut order = Vec::new();
+        let mut seen = BTreeSet::new();
+        let list: Vec<String> = if requested.is_empty() {
+            self.deps.keys().cloned().collect()
+        } else {
+            requested.to_vec()
+        };
+        for m in list {
+            self.visit(&m, &mut seen, &mut order);
+        }
+        order
+    }
+
+    fn visit(&self, m: &str, seen: &mut BTreeSet<String>, order: &mut Vec<String>) {
+        if !seen.insert(m.to_string()) {
+            return;
+        }
+        if let Some(ds) = self.deps.get(m) {
+            for d in ds {
+                self.visit(d, seen, order);
+            }
+        }
+        order.push(m.to_string());
+    }
+
+    pub fn resolve_path(&self, module: &str) -> Option<PathBuf> {
+        let direct = self.base.join(module);
+        if direct.exists() {
+            return Some(direct);
+        }
+        find_file(&self.base, module)
+    }
+}
+
+fn find_file(dir: &Path, name: &str) -> Option<PathBuf> {
+    let rd = fs::read_dir(dir).ok()?;
+    for e in rd.flatten() {
+        let p = e.path();
+        if p.is_dir() {
+            if let Some(f) = find_file(&p, name) {
+                return Some(f);
+            }
+        } else if p.file_name().map(|s| s == name).unwrap_or(false) {
+            return Some(p);
+        }
+    }
+    None
+}
+
+/// Hand the open module `file` to the kernel with the settings `params`.
+#[cfg(target_os = "android")]
+fn finit_module(file: &fs::File, params: &str) -> std::io::Result<()> {
+    use std::os::unix::io::AsRawFd;
+    let params = std::ffi::CString::new(params).map_err(|e| std::io::Error::new(std::io::ErrorKind::InvalidInput, e))?;
+    let rc = unsafe { libc::syscall(libc::SYS_finit_module, file.as_raw_fd(), params.as_ptr(), 0 as libc::c_int) };
+    if rc != 0 {
+        return Err(std::io::Error::last_os_error());
+    }
+    Ok(())
+}
+
+#[cfg(not(target_os = "android"))]
+fn finit_module(_file: &fs::File, _params: &str) -> std::io::Result<()> {
+    Err(std::io::Error::new(std::io::ErrorKind::Unsupported, "modules are loaded only on the phone"))
+}
+
+pub fn insmod(path: impl AsRef<Path>, params: &str) -> Result<()> {
+    let path = path.as_ref();
+    let f = fs::File::open(path).with_context(|| format!("open {}", path.display()))?;
+    match finit_module(&f, params) {
+        Ok(()) => Ok(()),
+        // Already loaded is success for our purposes.
+        Err(e) if e.raw_os_error() == Some(libc::EEXIST) => Ok(()),
+        Err(e) => Err(e).with_context(|| format!("finit_module {}", path.display())),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn orders_dependencies_first() {
+        let mut deps = BTreeMap::new();
+        deps.insert("a.ko".to_string(), vec!["b.ko".to_string()]);
+        deps.insert("b.ko".to_string(), vec!["c.ko".to_string()]);
+        deps.insert("c.ko".to_string(), vec![]);
+        let g = ModuleGraph { base: PathBuf::new(), deps };
+        let order = g.load_order(&["a.ko".to_string()]);
+        assert_eq!(order, vec!["c.ko", "b.ko", "a.ko"]);
+    }
+
+    #[test]
+    fn strips_paths_to_basenames() {
+        assert_eq!(basename("kernel/drivers/foo/bar.ko"), "bar.ko");
+    }
+
+    /// The settings a module is loaded with: the command line's
+    /// `module.option=value` words and the source's `modules.options` lines,
+    /// keyed by the name the kernel knows the module by.
+    fn settings(cmdline: &str, options_file: &str) -> BTreeMap<String, String> {
+        let mut options: BTreeMap<String, String> = BTreeMap::new();
+        for (module, option) in modprobe::cmdline_options(cmdline) {
+            if let Some(module) = modprobe::canonical(&module) {
+                options.entry(module).and_modify(|o| {
+                    o.push(' ');
+                    o.push_str(&option);
+                }).or_insert(option);
+            }
+        }
+        for line in options_file.lines() {
+            let mut args = line.split(' ').filter(|a| !a.is_empty());
+            if args.next() != Some("options") {
+                continue;
+            }
+            let Some(module) = args.next().and_then(modprobe::canonical) else {
+                continue;
+            };
+            let settings = args.collect::<Vec<_>>().join(" ");
+            if !settings.is_empty() {
+                options.entry(module).or_insert(settings);
+            }
+        }
+        options
+    }
+
+    /// marble's own command line, as its bootloader passes it: the display
+    /// driver is told which panel to drive, and without that it drives none.
+    const MARBLE_CMDLINE: &str = "console=ttyMSM0,115200n8 loglevel=6 kpti=0 \
+        msm_drm.dsi_display0=qcom,mdss_dsi_m16t_36_0d_0b_dsc_vid: msm_drm.oled_wp=0000000000000000 \
+        msm_drm.debugpolicy=0x20 rootwait ro init=/init\n";
+
+    #[test]
+    fn a_module_is_given_the_settings_the_command_line_names_for_it() {
+        let s = settings(MARBLE_CMDLINE, "");
+        // All three of msm_drm's settings, joined as the kernel takes them.
+        assert_eq!(
+            s.get("msm_drm").map(String::as_str),
+            Some("dsi_display0=qcom,mdss_dsi_m16t_36_0d_0b_dsc_vid: oled_wp=0000000000000000 debugpolicy=0x20")
+        );
+        // Another module gets none of them.
+        assert!(s.get("dwc3_msm").is_none());
+    }
+
+    #[test]
+    fn modules_options_supplies_settings_the_command_line_does_not() {
+        let s = settings("other.thing=1\n", "options msm_drm debugpolicy=0x20\noptions foo bar=2\n");
+        assert_eq!(s.get("msm_drm").map(String::as_str), Some("debugpolicy=0x20"));
+        assert_eq!(s.get("foo").map(String::as_str), Some("bar=2"));
+    }
+
+    #[test]
+    fn the_command_line_wins_over_modules_options() {
+        let s = settings(MARBLE_CMDLINE, "options msm_drm debugpolicy=0xff\n");
+        // The command line already gave msm_drm its settings, so the file's
+        // line for it is not used.
+        assert_eq!(
+            s.get("msm_drm").map(String::as_str),
+            Some("dsi_display0=qcom,mdss_dsi_m16t_36_0d_0b_dsc_vid: oled_wp=0000000000000000 debugpolicy=0x20")
+        );
+    }
+}

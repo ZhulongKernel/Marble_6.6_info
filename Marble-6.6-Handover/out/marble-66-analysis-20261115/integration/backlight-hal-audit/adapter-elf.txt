@@ -1,0 +1,126 @@
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           AArch64
+  Version:                           0x1
+  Entry point address:               0x0
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          9984 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         12
+  Size of section headers:           64 (bytes)
+  Number of section headers:         23
+  Section header string table index: 21
+
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 12 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  PHDR           0x000040 0x0000000000000040 0x0000000000000040 0x0002a0 0x0002a0 R   0x8
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x000674 0x000674 R   0x4000
+  LOAD           0x001000 0x0000000000005000 0x0000000000005000 0x0010d0 0x0010d0 R E 0x4000
+  LOAD           0x0020d0 0x000000000000a0d0 0x000000000000a0d0 0x0001a0 0x000f30 RW  0x4000
+  LOAD           0x002270 0x000000000000e270 0x000000000000e270 0x000000 0x000008 RW  0x4000
+  DYNAMIC        0x0020d8 0x000000000000a0d8 0x000000000000a0d8 0x000160 0x000160 RW  0x8
+  GNU_RELRO      0x0020d0 0x000000000000a0d0 0x000000000000a0d0 0x0001a0 0x000f30 R   0x1
+  GNU_EH_FRAME   0x0005a8 0x00000000000005a8 0x00000000000005a8 0x00002c 0x00002c R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x0
+  GNU_PROPERTY   0x000308 0x0000000000000308 0x0000000000000308 0x000020 0x000020 R   0x8
+  NOTE           0x0002e0 0x00000000000002e0 0x00000000000002e0 0x000024 0x000024 R   0x4
+  NOTE           0x000308 0x0000000000000308 0x0000000000000308 0x000020 0x000020 R   0x8
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     
+   01     .note.gnu.build-id .note.gnu.property .dynsym .gnu.hash .dynstr .rela.dyn .rela.plt .rodata .eh_frame_hdr .eh_frame 
+   02     .text .plt 
+   03     .init_array .dynamic .got .got.plt .relro_padding 
+   04     .bss 
+   05     .dynamic 
+   06     .init_array .dynamic .got .got.plt .relro_padding 
+   07     .eh_frame_hdr 
+   08     
+   09     .note.gnu.property 
+   10     .note.gnu.build-id 
+   11     .note.gnu.property 
+   None   .comment .symtab .shstrtab .strtab 
+Dynamic section at offset 0x20d8 contains 22 entries:
+  Tag                Type              Name/Value
+  0x0000000000000001 (NEEDED)          Shared library: [libhidltransport.so]
+  0x0000000000000001 (NEEDED)          Shared library: [libsdmutils.so]
+  0x000000000000000e (SONAME)          Library soname: [libmb_blfix.so]
+  0x000000000000001e (FLAGS)           BIND_NOW 
+  0x000000006ffffffb (FLAGS_1)         NOW NODELETE 
+  0x0000000000000007 (RELA)            0x460
+  0x0000000000000008 (RELASZ)          72 (bytes)
+  0x0000000000000009 (RELAENT)         24 (bytes)
+  0x000000006ffffff9 (RELACOUNT)       1
+  0x0000000000000017 (JMPREL)          0x4a8
+  0x0000000000000002 (PLTRELSZ)        48 (bytes)
+  0x0000000000000003 (PLTGOT)          0xa248
+  0x0000000000000014 (PLTREL)          RELA
+  0x0000000070000001 (AARCH64_BTI_PLT) 0
+  0x0000000000000006 (SYMTAB)          0x328
+  0x000000000000000b (SYMENT)          24 (bytes)
+  0x0000000000000005 (STRTAB)          0x3dc
+  0x000000000000000a (STRSZ)           128 (bytes)
+  0x000000006ffffef5 (GNU_HASH)        0x3b8
+  0x0000000000000019 (INIT_ARRAY)      0xa0d0
+  0x000000000000001b (INIT_ARRAYSZ)    8 (bytes)
+  0x0000000000000000 (NULL)            0x0
+
+Symbol table '.dynsym' contains 6 entries:
+   Num:    Value          Size Type    Bind   Vis       Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT   UND 
+     1: 0000000000000000     0 OBJECT  GLOBAL DEFAULT   UND _ZN3sdm3Sys5open_E
+     2: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT   UND __cfi_slowpath
+     3: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT   UND __errno
+     4: 0000000000006000   112 FUNC    GLOBAL DEFAULT    11 __cfi_check
+     5: 0000000000006078     8 FUNC    GLOBAL DEFAULT    11 marble_sdm_open_compat
+
+Symbol table '.symtab' contains 25 entries:
+   Num:    Value          Size Type    Bind   Vis       Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT   UND 
+     1: 0000000000000000     0 FILE    LOCAL  DEFAULT   ABS ld-temp.o
+     2: 0000000000005000    60 FUNC    LOCAL  DEFAULT    11 install_private_adapter.cfi
+     3: 0000000000005000     0 NOTYPE  LOCAL  DEFAULT    11 $x
+     4: 000000000000e270     8 OBJECT  LOCAL  DEFAULT    18 original_open
+     5: 000000000000503c     0 NOTYPE  LOCAL  DEFAULT    11 $x
+     6: 0000000000005250     0 NOTYPE  LOCAL  DEFAULT    11 $x
+     7: 0000000000006000     0 NOTYPE  LOCAL  DEFAULT    11 $x
+     8: 0000000000006070     0 NOTYPE  LOCAL  DEFAULT    11 $x
+     9: 0000000000006078     0 NOTYPE  LOCAL  DEFAULT    11 $x
+    10: 000000000000a0d0     0 NOTYPE  LOCAL  DEFAULT    13 $d
+    11: 0000000000006070     8 FUNC    LOCAL  DEFAULT    11 install_private_adapter
+    12: 000000000000e270     0 NOTYPE  LOCAL  DEFAULT    18 $d
+    13: 00000000000004d8     0 NOTYPE  LOCAL  DEFAULT     8 $d
+    14: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT    19 $d
+    15: 00000000000005d8     0 NOTYPE  LOCAL  DEFAULT    10 $d
+    16: 0000000000005250    36 FUNC    LOCAL  HIDDEN     11 __cfi_check_fail
+    17: 000000000000503c   532 FUNC    LOCAL  HIDDEN     11 marble_sdm_open_compat.cfi
+    18: 0000000000006078     1 FUNC    LOCAL  HIDDEN     11 __typeid__ZTSFiPKcizE_global_addr
+    19: 000000000000a0d8     0 NOTYPE  LOCAL  HIDDEN     14 _DYNAMIC
+    20: 0000000000000000     0 OBJECT  GLOBAL DEFAULT   UND _ZN3sdm3Sys5open_E
+    21: 0000000000006000   112 FUNC    GLOBAL DEFAULT    11 __cfi_check
+    22: 0000000000006078     8 FUNC    GLOBAL DEFAULT    11 marble_sdm_open_compat
+    23: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT   UND __cfi_slowpath
+    24: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT   UND __errno
+Displaying notes found in: .note.gnu.build-id
+  Owner                Data size 	Description
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)
+    Build ID: 61238926e0a35bf91e097a679635e1898b1972cb
+
+Displaying notes found in: .note.gnu.property
+  Owner                Data size 	Description
+  GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0 (property note)
+    Properties:    aarch64 feature: BTI, PAC, GCS
+

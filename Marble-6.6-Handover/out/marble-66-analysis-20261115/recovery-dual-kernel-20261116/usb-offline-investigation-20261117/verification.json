@@ -1,0 +1,17 @@
+{
+  "status": "OFFLINE_CONFIG_EXPERIMENT_DO_NOT_FLASH",
+  "original_sha256": "9806bd0b2f064b494bf94b4a60a8996c54673b4bad8496a312a5e52eb619cb47",
+  "modified_sha256": "6f479184526e01867cd56931bcabcf4b8f6ce2298819960575e8b594df63d575",
+  "test": {
+    "duplicate_early_mounts_removed": true,
+    "device_rc_still_creates_and_mounts_both_functions": true,
+    "pstore_mount_preserved": true,
+    "other_text_unchanged": true
+  },
+  "limitations": [
+    "No Android init execution, no USB hardware test, no kernel module load test.",
+    "Does not resolve missing USB controller availability or repeated property triggers.",
+    "Does not diagnose or fix recovery SIGSEGV.",
+    "No boot image or flashable package created."
+  ]
+}

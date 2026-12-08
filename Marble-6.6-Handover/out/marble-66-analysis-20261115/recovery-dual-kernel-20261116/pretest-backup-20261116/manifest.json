@@ -1,0 +1,28 @@
+{
+  "status": "PASS_READONLY_LIVE_BACKUP",
+  "serial": "<DEVICE_SERIAL_1>",
+  "slot": "a",
+  "partitions": {
+    "boot_a": {
+      "bytes": 201326592,
+      "sha256": "a5cabaccd441e3a20712c8bdae99ce64bd9f476a48d0ca075c6ba52869945dda",
+      "path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\recovery-dual-kernel-20261116\\pretest-backup-20261116\\boot_a.img"
+    },
+    "vendor_boot_a": {
+      "bytes": 100663296,
+      "sha256": "931ac12c7004359dd999a9879c0ba830a6041feb604cb36c77e854ed5189567c",
+      "path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\recovery-dual-kernel-20261116\\pretest-backup-20261116\\vendor_boot_a.img"
+    },
+    "recovery_a": {
+      "bytes": 104857600,
+      "sha256": "5af2485e67ac04310b1f285571509b1adc8af082524cfe9652747a4ac17c0724",
+      "path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\recovery-dual-kernel-20261116\\pretest-backup-20261116\\recovery_a.img"
+    },
+    "vbmeta_a": {
+      "bytes": 131072,
+      "sha256": "4a62cb3e6c35c198212eedc24408b180150abf4e0a5a2d7d956f6d19b89d1eb3",
+      "path": "<WORKSPACE_ROOT>\\out\\marble-66-analysis-20261115\\recovery-dual-kernel-20261116\\pretest-backup-20261116\\vbmeta_a.img"
+    }
+  },
+  "recovery_candidate_flashed": false
+}

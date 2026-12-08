@@ -1,0 +1,1241 @@
+POWER MANAGER (dumpsys power)
+
+Power Manager State:
+  Settings power_manager_constants:
+    no_cached_wake_locks=true
+  mDirty=0x0
+  mWakefulness=Asleep
+  mWakefulnessChanging=false
+  mIsPowered=true
+  mPlugType=1
+  mBatteryLevel=85
+  mDreamsBatteryLevelDrain=0
+  mDockState=0
+  mStayOn=false
+  mProximityPositive=false
+  mBootCompleted=true
+  mSystemReady=true
+  mEnhancedDischargeTimeElapsed=0
+  mLastEnhancedDischargeTimeUpdatedElapsed=0
+  mEnhancedDischargePredictionIsPersonalized=false
+  mUseAutoSuspend=true
+  mHalAutoSuspendModeEnabled=true
+  mHalInteractiveModeEnabled=false
+  mWakeLockSummary=0x0
+  mNotifyLongScheduled=+20s655ms
+  mNotifyLongDispatched=-39s386ms
+  mNotifyLongNextCheck=(none)
+  mRequestWaitForNegativeProximity=false
+  mInterceptedPowerKeyForProximity=false
+  mSandmanScheduled=false
+  mBatteryLevelLow=false
+  mLightDeviceIdleMode=false
+  mDeviceIdleMode=false
+  mDeviceIdleWhitelist=[1000, 1001, 2000, 6101, 6102, 10069, 10070, 10072, 10082, 10114, 10115, 10119, 10128, 10142, 10149, 10151, 10153, 10154, 10157, 10162, 10166, 10167, 10172, 10174, 10184, 10185, 10193, 10195, 10211, 10212, 10226, 10234, 10248, 10252, 10259, 10261, 10262, 10266, 10267, 10293, 10299, 10309, 10316]
+  mDeviceIdleTempWhitelist=[1000]
+  mLowPowerStandbyActive=false
+  mLastWakeTime=663249 (93923 ms ago)
+  mLastSleepTime=726204 (30968 ms ago)
+  mLastSleepReason=timeout
+  mLastGlobalWakeTimeRealtime=816741 (in 59569 ms)
+  mLastGlobalSleepTimeRealtime=879687 (in 122515 ms)
+  mLastInteractivePowerHintTime=666199 (90973 ms ago)
+  mLastScreenBrightnessBoostTime=0 (757172 ms ago)
+  mScreenBrightnessBoostInProgress=false
+  mHoldingWakeLockSuspendBlocker=false
+  mHoldingDisplaySuspendBlocker=false
+  mLastFlipTime=0
+  mIsFaceDown=false
+
+Settings and Configuration:
+  mDecoupleHalAutoSuspendModeFromDisplayConfig=true
+  mDecoupleHalInteractiveModeFromDisplayConfig=false
+  mWakeUpWhenPluggedOrUnpluggedConfig=true
+  mWakeUpWhenPluggedOrUnpluggedInTheaterModeConfig=false
+  mTheaterModeEnabled=false
+  mKeepDreamingWhenUnplugging=false
+  mGlobalForceDisableWakelocks=false
+  mGroupsToForceDisableWakelocks={}
+  mSuspendWhenScreenOffDueToProximityConfig=false
+  mDreamsSupportedConfig=false
+  mDreamsEnabledByDefaultConfig=true
+  mDreamsActivatedOnSleepByDefaultConfig=false
+  mDreamsActivatedOnDockByDefaultConfig=true
+  mDreamsActivatedWhilePosturedByDefaultConfig=false
+  mDreamsActivatedOnlyWhileWirelessChargingConfig=false
+  mDreamsEnabledOnBatteryConfig=false
+  mDreamsBatteryLevelMinimumWhenPoweredConfig=-1
+  mDreamsBatteryLevelMinimumWhenNotPoweredConfig=15
+  mDreamsBatteryLevelDrainCutoffConfig=5
+  mDreamsEnabledSetting=true
+  mDreamsActivateOnSleepSetting=false
+  mDreamsActivateOnDockSetting=true
+  mDreamsActivateWhilePosturedSetting=false
+  mDreamsOnlyOnWirelessChargingSetting=false
+  mDozeAfterScreenOff=true
+  mBrightWhenDozingConfig=false
+  mAttentiveWarningDurationConfig=30000
+  mStayOnWhilePluggedInSetting=0
+  mUserActivityTimeoutOverrideFromWindowManager=-1
+  mUserInactiveOverrideFromWindowManager=false
+  mDozeScreenStateOverrideFromDreamManager=2
+  mDrawWakeLockOverrideFromSidekick=false
+  mDozeScreenBrightnessOverrideFromDreamManager=NaN
+  mUseNormalBrightnessForDoze=false
+  mScreenBrightnessMinimum=8.54597E-4
+  mScreenBrightnessMaximum=1.0
+  mScreenBrightnessDefault=0.07496032
+  mDoubleTapWakeEnabled=false
+  mForegroundProfile=0
+  mUserId=0
+  mWakeUpDelegate=null
+
+Attentive timeout: -1 ms
+Sleep timeout: -1 ms
+Screen off timeout: 60000 ms
+Screen dim duration: 17999 ms
+mScreenProjectionEnabled: false
+mHangUpEnabled: false
+mSynergyModeEnable: false
+mIsKeyguardHasShownWhenExitHangup: true
+mSituatedDimmingDueToSynergy: false
+mLastRequestDimmingTime: 0
+mPendingSetDirtyDueToRequestDimming: false
+mUserActivityTimeoutOverrideFromMirrorManager: -1
+mSituatedDimmingDueToAttention: false
+mTouchInteractiveUnavailable: false
+mIsPowerSuperSaveModeEnabled: false
+mIsPowerSaveModeEnabled: false
+mAlwaysOnEnabled: false
+mIsFullAod: false
+mIsSubFullAod: false
+mBeingHangUp: false
+mDisableRotationDueToHangUp: false
+
+mIsFreeFormOrSplitWindowMode: false
+
+UID states (changing=false changed=false):
+  UID 1000:   ACTIVE  count=0 state=0
+  UID 1001:   ACTIVE  count=0 state=0
+  UID 1002:   ACTIVE  count=0 state=0
+  UID 1027:   ACTIVE  count=0 state=0
+  UID 1068:   ACTIVE  count=0 state=0
+  UID 1073:   ACTIVE  count=0 state=0
+  UID 6110: INACTIVE  count=0 state=19
+  UID u0a65:   ACTIVE  count=0 state=0
+  UID u0a75: INACTIVE  count=0 state=19
+  UID u0a84: INACTIVE  count=0 state=19
+  UID u0a91: INACTIVE  count=0 state=19
+  UID u0a98:   ACTIVE  count=0 state=0
+  UID u0a100:   ACTIVE  count=0 state=0
+  UID u0a101:   ACTIVE  count=0 state=0
+  UID u0a103:   ACTIVE  count=0 state=0
+  UID u0a122:   ACTIVE  count=0 state=6
+  UID u0a128:   ACTIVE  count=0 state=6
+  UID u0a142: INACTIVE  count=0 state=19
+  UID u0a151: INACTIVE  count=0 state=19
+  UID u0a154: INACTIVE  count=0 state=8
+  UID u0a157:   ACTIVE  count=0 state=4
+  UID u0a169:   ACTIVE  count=0 state=6
+  UID u0a170:   ACTIVE  count=0 state=0
+  UID u0a172:   ACTIVE  count=0 state=6
+  UID u0a174:   ACTIVE  count=0 state=5
+  UID u0a185: INACTIVE  count=0 state=19
+  UID u0a193:   ACTIVE  count=0 state=0
+  UID u0a195:   ACTIVE  count=0 state=0
+  UID u0a203:   ACTIVE  count=0 state=0
+  UID u0a221:   ACTIVE  count=0 state=0
+  UID u0a223: INACTIVE  count=0 state=19
+  UID u0a255: INACTIVE  count=0 state=19
+  UID u0a260:   ACTIVE  count=0 state=0
+  UID u0a261: INACTIVE  count=0 state=19
+  UID u0a266: INACTIVE  count=0 state=19
+  UID u0a318:   ACTIVE  count=0 state=5
+
+Looper state:
+  Looper (PowerManagerService, tid 76) {7b2238c}
+    (MessageQueue is using DeliQueue implementation)
+    Message 0: { when=+4m29s42ms what=3 target=com.android.server.display.AutomaticBrightnessController$AutomaticBrightnessHandler async=true heapIndex=1 }
+    Message 1: { when=+20s655ms what=4 target=android.os.Handler async=true heapIndex=0 }
+    (Total messages: 2, polling=true, quitting=false)
+    Dump time: 2026-11-21 13:41:56.253 GMT+08:00
+    Package: system_server
+    Current looper: Looper (PowerManagerService, tid=3214)
+
+
+Wake Locks: size=0
+
+Suspend Blockers: size=5
+  PowerManagerService.Booting: ref count=0 []
+  PowerManagerService.WakeLocks: ref count=0 []
+  PowerManagerService.Display: ref count=0 []
+  PowerManagerService.Broadcasts: ref count=0 []
+  PowerManagerService.WirelessChargerDetector: ref count=0 []
+
+Display Power: com.android.server.power.PowerManagerService$3@7f5fad5
+
+ScreenTimeoutConstants: 
+  mAttentiveTimeoutConfig=-1
+  mAttentiveTimeoutSetting=-1
+  mMinimumScreenOffTimeoutConfig=6000
+  mMaximumScreenDimDurationConfig=18000
+  mMaximumScreenDimRatioConfig=0.29999995
+  mMaximumScreenOffTimeoutFromDeviceAdmin=9223372036854775807 (enforced=false)
+  mScreenOffTimeoutSetting=60000
+  mSleepTimeoutSetting=-1
+
+Battery saving stats:
+  Battery Saver is currently: OFF
+    Times full enabled: 0
+    Times adaptive enabled: 0
+  
+  Drain stats:
+                     Battery saver OFF                          ON
+  NonDoze NonIntr:      2m      0mAh(  0%)      0.0mAh/h          0m      0mAh(  0%)      0.0mAh/h
+             Intr:      2m     30mAh(  1%)    739.1mAh/h          0m      0mAh(  0%)      0.0mAh/h
+  Deep    NonIntr:      2m      6mAh(  0%)    126.4mAh/h          0m      0mAh(  0%)      0.0mAh/h
+             Intr:      0m      0mAh(  0%)      0.0mAh/h          0m      0mAh(  0%)      0.0mAh/h
+  Light   NonIntr:      0m      0mAh(  0%)      0.0mAh/h          0m      0mAh(  0%)      0.0mAh/h
+             Intr:      0m      0mAh(  0%)      0.0mAh/h          0m      0mAh(  0%)      0.0mAh/h
+
+Battery saver policy (*NOTE* they only apply when battery saver is ON):
+  Settings: battery_saver_constants
+    value: 
+  Settings: (overlay)
+    value: 
+  DeviceConfig: battery_saver
+    N/A
+  mAccessibilityEnabled=false
+  mAutomotiveProjectionActive=false
+  mPolicyLevel=0
+  
+  Policy 'default full'
+    advertise_is_enabled=true
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=true
+    defer_keyvalue_backup=true
+    enable_firewall=true
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=0.5
+    location_mode=3
+    force_all_apps_standby=true
+    force_background_check=true
+    disable_optional_sensors=true
+    disable_aod=true
+    soundtrigger_mode=1
+    enable_quick_doze=true
+    enable_night_mode=false
+  
+  Policy 'current full'
+    advertise_is_enabled=true
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=true
+    defer_keyvalue_backup=true
+    enable_firewall=true
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=0.5
+    location_mode=3
+    force_all_apps_standby=true
+    force_background_check=true
+    disable_optional_sensors=true
+    disable_aod=true
+    soundtrigger_mode=1
+    enable_quick_doze=true
+    enable_night_mode=false
+  
+  Policy 'default adaptive'
+    advertise_is_enabled=false
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=false
+    defer_keyvalue_backup=false
+    enable_firewall=false
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=1.0
+    location_mode=0
+    force_all_apps_standby=false
+    force_background_check=false
+    disable_optional_sensors=false
+    disable_aod=false
+    soundtrigger_mode=0
+    enable_quick_doze=false
+    enable_night_mode=false
+  
+  Policy 'current adaptive'
+    advertise_is_enabled=false
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=false
+    defer_keyvalue_backup=false
+    enable_firewall=false
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=1.0
+    location_mode=0
+    force_all_apps_standby=false
+    force_background_check=false
+    disable_optional_sensors=false
+    disable_aod=false
+    soundtrigger_mode=0
+    enable_quick_doze=false
+    enable_night_mode=false
+  
+  Policy 'effective'
+    advertise_is_enabled=false
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=false
+    defer_keyvalue_backup=false
+    enable_firewall=false
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=1.0
+    location_mode=0
+    force_all_apps_standby=false
+    force_background_check=false
+    disable_optional_sensors=false
+    disable_aod=false
+    soundtrigger_mode=0
+    enable_quick_doze=false
+    enable_night_mode=false
+
+Battery saver state machine:
+  Enabled=false
+    full=false
+    adaptive=false
+  mState=1
+  mLastChangedIntReason=0
+  mLastChangedStrReason=null
+  mBootCompleted=true
+  mSettingsLoaded=true
+  mBatteryStatusSet=true
+  mIsPowered=true
+  mBatteryLevel=85
+  mIsBatteryLevelLow=false
+  mSettingAutomaticBatterySaver=0
+  mSettingBatterySaverEnabled=false
+  mSettingBatterySaverEnabledSticky=false
+  mSettingBatterySaverStickyAutoDisableEnabled=true
+  mSettingBatterySaverStickyAutoDisableThreshold=90
+  mSettingBatterySaverTriggerThreshold=0
+  mBatterySaverStickyBehaviourDisabled=false
+  mBatterySaverTurnedOffNotificationEnabled=true
+  mDynamicPowerSavingsDefaultDisableThreshold=80
+  mDynamicPowerSavingsDisableThreshold=80
+  mDynamicPowerSavingsEnableBatterySaver=false
+  mLastAdaptiveBatterySaverChangedExternallyElapsed=0
+AttentionDetector:
+ mIsSettingEnabled=true
+ mMaxExtensionMillis=900000
+ mPreDimCheckDurationMillis=2000
+ mEffectivePostDimTimeout=17999
+ mLastUserActivityTime(excludingAttention)=666199
+ mAttentionServiceSupported=true
+ mRequested=false
+
+Profile power states: size=0
+Power Group User Activity:
+groupId: 0
+userActivitySummary=0x0
+mWakeLockSummary=0x0
+lastUserActivityTime=666199 (90976 ms ago)
+lastUserActivityTimeNoChangeLights=0 (757175 ms ago)
+mLastWakeReason=1
+mLastSleepReason=2
+mDimDuration=-1
+mWakefulness=0
+mIsDefaultGroupAdjacent=false
+mSupportsSandman=true
+mDreamManagerAttemptedDozing=true
+mScreenOffTimeout=-1
+
+Wireless Charger Detector State:
+  mGravitySensor={Sensor name="gravity  Non-wakeup", vendor="QTI", version=1, type=9, maxRange=156.91, resolution=0.01, power=0.515, minDelay=5000}
+  mPoweredWirelessly=false
+  mAtRest=false
+  mRestX=0.0, mRestY=0.0, mRestZ=0.0
+  mDetectionInProgress=false
+  mDetectionStartTime=0 (never)
+  mMustUpdateRestPosition=false
+  mTotalSamples=0
+  mMovingSamples=0
+  mFirstSampleX=0.0, mFirstSampleY=0.0, mFirstSampleZ=0.0
+  mLastSampleX=0.0, mLastSampleY=0.0, mLastSampleZ=0.0
+Notifier:
+Partial Wakelock Log:
+Wake Lock Log
+  11-21 13:27:23.655 - 10115 (com.miui.cloudbackup) - ACQ *job*r/com.miui.cloudbackup/.cloudcontrol.FetchCloudConfigJobService (partial)
+  11-21 13:27:22.222 - 10154 (com.xiaomi.metoknlp) - ACQ com.xiaomi.location.b.c.e (partial)
+  11-21 13:27:22.499 - 6110 (com.xiaomi.finddevice) - ACQ :FindDeviceJobExecutorWakeLock (partial)
+  11-21 13:27:20.439 - 6102 (com.android.updater) - ACQ fiid-sync (partial)
+  11-21 13:27:05.281 - 1000 (System) - ACQ ActivityManager-Sleep (partial)
+  11-21 13:27:23.657 - 10115 (com.miui.cloudbackup) - ACQ *job*r/com.miui.cloudbackup/.cloudcontrol.FetchCloudConfigJobService (partial)
+  11-21 13:27:23.667 - 10115 (com.miui.cloudbackup) - REL *job*r/com.miui.cloudbackup/.cloudcontrol.FetchCloudConfigJobService
+  11-21 13:27:23.668 - 10115 (com.miui.cloudbackup) - ACQ *job*r/com.miui.cloudbackup/.service.QuotaWarningNotificationCheckJobService (partial)
+  11-21 13:27:23.669 - 10115 (com.miui.cloudbackup) - ACQ *job*r/com.miui.cloudbackup/.service.QuotaWarningNotificationCheckJobService (partial)
+  11-21 13:27:23.670 - 10115 (com.miui.cloudbackup) - REL *job*r/com.miui.cloudbackup/.service.QuotaWarningNotificationCheckJobService
+  11-21 13:27:23.672 - 10115 (com.miui.cloudbackup) - ACQ *job*r/com.miui.cloudbackup/.service.NotBackupNotificationCheckJobService (partial)
+  11-21 13:27:23.672 - 10115 (com.miui.cloudbackup) - ACQ *job*r/com.miui.cloudbackup/.service.NotBackupNotificationCheckJobService (partial)
+  11-21 13:27:23.674 - 10115 (com.miui.cloudbackup) - REL *job*r/com.miui.cloudbackup/.service.NotBackupNotificationCheckJobService
+  11-21 13:27:23.677 - 10115 (com.miui.cloudbackup) - ACQ *job*r/com.miui.cloudbackup/.service.RecommendWeChatBackupCheckJobService (partial)
+  11-21 13:27:23.678 - 10115 (com.miui.cloudbackup) - ACQ *job*r/com.miui.cloudbackup/.service.RecommendWeChatBackupCheckJobService (partial)
+  11-21 13:27:23.680 - 10115 (com.miui.cloudbackup) - REL *job*r/com.miui.cloudbackup/.service.RecommendWeChatBackupCheckJobService
+  11-21 13:27:23.693 - 10115 (com.miui.cloudbackup) - REL *job*r/com.miui.cloudbackup/.service.QuotaWarningNotificationCheckJobService
+  11-21 13:27:23.707 - 10115 (com.miui.cloudbackup) - REL *job*r/com.miui.cloudbackup/.service.NotBackupNotificationCheckJobService
+  11-21 13:27:23.728 - 10115 (com.miui.cloudbackup) - REL *job*r/com.miui.cloudbackup/.service.RecommendWeChatBackupCheckJobService
+  11-21 13:27:23.733 - 10115 (com.miui.cloudbackup) - REL *job*r/com.miui.cloudbackup/.cloudcontrol.FetchCloudConfigJobService
+  11-21 13:27:23.847 - 6110 (com.xiaomi.finddevice) - ACQ NotificationManagerService:post:com.xiaomi.finddevice (partial)
+  11-21 13:27:23.853 - 6110 (com.xiaomi.finddevice) - REL NotificationManagerService:post:com.xiaomi.finddevice
+  11-21 13:27:23.854 - 6110 (com.xiaomi.finddevice) - ACQ NotificationManagerService:post:com.xiaomi.finddevice (partial)
+  11-21 13:27:23.860 - 6110 (com.xiaomi.finddevice) - REL NotificationManagerService:post:com.xiaomi.finddevice
+  11-21 13:27:23.928 - 6110 (com.xiaomi.finddevice) - REL :FindDeviceJobExecutorWakeLock
+  11-21 13:27:23.963 - 6110 (com.xiaomi.finddevice) - ACQ NotificationManagerService:post:com.xiaomi.finddevice (partial)
+  11-21 13:27:23.968 - 6110 (com.xiaomi.finddevice) - REL NotificationManagerService:post:com.xiaomi.finddevice
+  11-21 13:27:23.998 - 6110 (com.xiaomi.finddevice) - ACQ *job*r/com.xiaomi.finddevice/.v2.job.BatchJobService (partial)
+  11-21 13:27:23.998 - 6110 (com.xiaomi.finddevice) - ACQ *job*r/com.xiaomi.finddevice/.v2.job.BatchJobService (partial)
+  11-21 13:27:24.001 - 6110 (com.xiaomi.finddevice) - REL *job*r/com.xiaomi.finddevice/.v2.job.BatchJobService
+  11-21 13:27:24.002 - 6110 (com.xiaomi.finddevice) - REL *job*r/com.xiaomi.finddevice/.v2.job.BatchJobService
+  11-21 13:27:24.010 - 6110 (com.xiaomi.finddevice) - ACQ :FindDeviceJobExecutorWakeLock (partial)
+  11-21 13:27:24.317 - 1041 (com.xiaomi.finddevice) - REL AudioMix
+  11-21 13:27:24.322 - 1041 (com.xiaomi.finddevice) - REL AudioMix
+  11-21 13:27:24.329 - 1041 (com.xiaomi.finddevice) - REL AudioMix
+  11-21 13:27:24.683 - 6110 (com.xiaomi.finddevice) - REL :FindDeviceJobExecutorWakeLock
+  11-21 13:27:24.704 - 10261 (com.xiaomi.aicr) - ACQ NotificationManagerService:post:com.xiaomi.aicr (partial)
+  11-21 13:27:24.706 - 10261 (com.xiaomi.aicr) - REL NotificationManagerService:post:com.xiaomi.aicr
+  11-21 13:27:24.729 - 6110 (com.xiaomi.finddevice) - ACQ NotificationManagerService:post:com.xiaomi.finddevice (partial)
+  11-21 13:27:24.738 - 6110 (com.xiaomi.finddevice) - REL NotificationManagerService:post:com.xiaomi.finddevice
+  11-21 13:27:24.747 - 6110 (com.xiaomi.finddevice) - ACQ :FindDeviceJobExecutorWakeLock (partial)
+  11-21 13:27:24.824 - 1041 (com.xiaomi.finddevice) - ACQ AudioMix (partial)
+  11-21 13:27:24.824 - 1041 (com.xiaomi.finddevice) - ACQ AudioMix (partial)
+  11-21 13:27:24.824 - 1041 (com.xiaomi.finddevice) - ACQ AudioMix (partial)
+  11-21 13:27:24.824 - 1041 (com.xiaomi.finddevice) - ACQ AudioMix (partial)
+  11-21 13:27:25.237 - 10154 (com.xiaomi.metoknlp) - REL com.xiaomi.location.b.c.e
+  11-21 13:27:25.588 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:27:25.592 - 1000 (System) - REL NetworkStats
+  11-21 13:27:25.685 - 6110 (com.xiaomi.finddevice) - REL :FindDeviceJobExecutorWakeLock
+  11-21 13:27:25.896 - 6110 (com.xiaomi.finddevice) - REL *job*r/com.xiaomi.finddevice/.v2.job.BatchJobService
+  11-21 13:27:26.072 - 1027 (com.android.nfc,...) - ACQ NotificationManagerService:post:com.miui.tsmclient (partial)
+  11-21 13:27:26.078 - 1027 (com.android.nfc,...) - REL NotificationManagerService:post:com.miui.tsmclient
+  11-21 13:27:26.079 - 1027 (com.android.nfc,...) - ACQ NotificationManagerService:post:com.miui.tsmclient (partial)
+  11-21 13:27:26.082 - 1027 (com.android.nfc,...) - REL NotificationManagerService:post:com.miui.tsmclient
+  11-21 13:27:26.095 - 1027 (com.android.nfc,...) - ACQ NotificationManagerService:post:com.miui.tsmclient (partial)
+  11-21 13:27:26.101 - 1027 (com.android.nfc,...) - REL NotificationManagerService:post:com.miui.tsmclient
+  11-21 13:27:26.194 - 1027 (com.android.nfc,...) - ACQ NotificationManagerService:post:com.miui.tsmclient (partial)
+  11-21 13:27:26.201 - 1027 (com.android.nfc,...) - ACQ NotificationManagerService:post:com.miui.tsmclient (partial)
+  11-21 13:27:26.203 - 1027 (com.android.nfc,...) - REL NotificationManagerService:post:com.miui.tsmclient
+  11-21 13:27:26.207 - 1027 (com.android.nfc,...) - REL NotificationManagerService:post:com.miui.tsmclient
+  11-21 13:27:26.825 - 1041 (com.android.nfc,...) - REL AudioMix
+  11-21 13:27:26.832 - 1041 (com.android.nfc,...) - REL AudioMix
+  11-21 13:27:26.832 - 1041 (com.android.nfc,...) - REL AudioMix
+  11-21 13:27:26.842 - 1041 (com.android.nfc,...) - REL AudioMix
+  11-21 13:27:27.083 - 10069 (com.android.providers.calendar) - ACQ *alarm* (partial)
+  11-21 13:27:27.093 - 10069 (com.android.providers.calendar) - ACQ *job*e/com.android.providers.calendar/.CalendarProviderJobService (partial)
+  11-21 13:27:27.093 - 10069 (com.android.providers.calendar) - ACQ *job*e/com.android.providers.calendar/.CalendarProviderJobService (partial)
+  11-21 13:27:27.097 - 10069 (com.android.providers.calendar) - REL *job*e/com.android.providers.calendar/.CalendarProviderJobService
+  11-21 13:27:27.098 - 10069 (com.android.providers.calendar) - REL *alarm*
+  11-21 13:27:27.128 - 10069 (com.android.providers.calendar) - REL *job*e/com.android.providers.calendar/.CalendarProviderJobService
+  11-21 13:27:29.268 - 10174 (com.miui.voiceassist) - ACQ *job*r/com.miui.voiceassist/androidx.work.impl.background.systemjob.SystemJobService (partial)
+  11-21 13:27:29.269 - 10174 (com.miui.voiceassist) - ACQ *job*r/com.miui.voiceassist/androidx.work.impl.background.systemjob.SystemJobService (partial)
+  11-21 13:27:29.277 - 10174 (com.miui.voiceassist) - REL *job*r/com.miui.voiceassist/androidx.work.impl.background.systemjob.SystemJobService
+  11-21 13:27:29.520 - 10174 (com.miui.voiceassist) - REL *job*r/com.miui.voiceassist/androidx.work.impl.background.systemjob.SystemJobService
+  11-21 13:27:29.776 - 1000 (System) - ACQ NotificationManagerService:post:com.miui.securitycenter (partial)
+  11-21 13:27:29.784 - 1000 (System) - REL NotificationManagerService:post:com.miui.securitycenter
+  11-21 13:27:29.806 - 1041 (System) - ACQ AudioMix (partial)
+  11-21 13:27:29.806 - 1041 (System) - ACQ AudioMix (partial)
+  11-21 13:27:29.806 - 1041 (System) - ACQ AudioMix (partial)
+  11-21 13:27:29.806 - 1041 (System) - ACQ AudioMix (partial)
+  11-21 13:27:30.023 - 10185 (com.lbe.security.miui) - ACQ NotificationManagerService:post:com.lbe.security.miui (partial)
+  11-21 13:27:30.027 - 10261 (com.xiaomi.aicr) - ACQ NotificationManagerService:post:com.xiaomi.aicr (partial)
+  11-21 13:27:30.031 - 10185 (com.lbe.security.miui) - REL NotificationManagerService:post:com.lbe.security.miui
+  11-21 13:27:30.047 - 10261 (com.xiaomi.aicr) - REL NotificationManagerService:post:com.xiaomi.aicr
+  11-21 13:27:30.273 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:27:30.292 - 1000 (System) - REL NetworkStats
+  11-21 13:27:30.813 - 1000 (System) - ACQ SyncLoopWakeLock (partial)
+  11-21 13:27:30.815 - 10174 (com.miui.voiceassist) - ACQ *job*r/@SyncManager@voiceassist/com.xiaomi:android (partial)
+  11-21 13:27:30.815 - 10174 (com.miui.voiceassist) - ACQ *job*r/@SyncManager@voiceassist/com.xiaomi:android (partial)
+  11-21 13:27:30.817 - 10174 (com.miui.voiceassist) - REL *job*r/@SyncManager@voiceassist/com.xiaomi:android
+  11-21 13:27:30.817 - 1000 (System) - REL SyncLoopWakeLock
+  11-21 13:27:30.818 - 1000 (System) - ACQ SyncLoopWakeLock (partial)
+  11-21 13:27:30.821 - 10174 (com.miui.voiceassist) - ACQ *sync*/voiceassist/com.xiaomi (partial)
+  11-21 13:27:30.824 - 1000 (System) - REL SyncLoopWakeLock
+  11-21 13:27:30.828 - 1000 (System) - ACQ SyncLoopWakeLock (partial)
+  11-21 13:27:30.828 - 1000 (System) - REL SyncLoopWakeLock
+  11-21 13:27:31.140 - 6102 (com.android.updater) - REL fiid-sync
+  11-21 13:27:31.218 - 10250 (com.qti.ltebc) - ACQ *alarm* (partial)
+  11-21 13:27:31.304 - 10250 (com.qti.ltebc) - REL *alarm*
+  11-21 13:27:31.369 - 1000 (System) - ACQ SyncLoopWakeLock (partial)
+  11-21 13:27:31.370 - 10174 (com.miui.voiceassist) - REL *job*r/@SyncManager@voiceassist/com.xiaomi:android
+  11-21 13:27:31.373 - 10174 (com.miui.voiceassist) - REL *sync*/voiceassist/com.xiaomi
+  11-21 13:27:31.375 - 1000 (System) - REL SyncLoopWakeLock
+  11-21 13:27:31.808 - 1041 (System) - REL AudioMix
+  11-21 13:27:31.809 - 1041 (System) - REL AudioMix
+  11-21 13:27:31.810 - 1041 (System) - REL AudioMix
+  11-21 13:27:31.810 - 1041 (System) - REL AudioMix
+  11-21 13:27:36.588 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:27:36.589 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:27:36.589 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:27:36.597 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:27:36.597 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:27:36.598 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:27:39.212 - 6110 (com.xiaomi.finddevice) - REL *job*r/com.xiaomi.finddevice/.coreserver.CoreWorkJobService
+  11-21 13:27:42.880 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:27:42.897 - 1000 (System) - REL NetworkStats
+  11-21 13:27:45.612 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:27:45.615 - 1000 (System) - REL *alarm*
+  11-21 13:27:48.064 - 10195 (com.qti.phone,...) - ACQ QcrilOemhookMsgTunnel (partial)
+  11-21 13:27:48.071 - 10195 (com.qti.phone,...) - REL QcrilOemhookMsgTunnel
+  11-21 13:27:51.804 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:27:51.816 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:27:51.827 - 1002 (com.xiaomi.bluetooth,...) - ACQ *job*r/@SyncManager@com.android.bluetooth.ble.app.headsetdata.provider/com.xiaomi:android (partial)
+  11-21 13:27:51.828 - 1002 (com.xiaomi.bluetooth,...) - ACQ *job*r/@SyncManager@com.android.bluetooth.ble.app.headsetdata.provider/com.xiaomi:android (partial)
+  11-21 13:27:51.831 - 1002 (com.xiaomi.bluetooth,...) - REL *job*r/@SyncManager@com.android.bluetooth.ble.app.headsetdata.provider/com.xiaomi:android
+  11-21 13:27:51.832 - 1000 (System) - REL NetworkStats
+  11-21 13:27:51.834 - 1000 (System) - ACQ SyncLoopWakeLock (partial)
+  11-21 13:27:51.835 - 1002 (com.xiaomi.bluetooth,...) - ACQ *sync*/com.android.bluetooth.ble.app.headsetdata.provider/com.xiaomi (partial)
+  11-21 13:27:51.837 - 1000 (System) - REL *alarm*
+  11-21 13:27:51.838 - 1000 (System) - REL SyncLoopWakeLock
+  11-21 13:27:51.846 - 1000 (System) - ACQ SyncLoopWakeLock (partial)
+  11-21 13:27:51.847 - 1000 (System) - REL SyncLoopWakeLock
+  11-21 13:27:51.874 - 1000 (System) - ACQ SyncLoopWakeLock (partial)
+  11-21 13:27:51.874 - 1002 (com.xiaomi.bluetooth,...) - REL *job*r/@SyncManager@com.android.bluetooth.ble.app.headsetdata.provider/com.xiaomi:android
+  11-21 13:27:51.879 - 1002 (com.xiaomi.bluetooth,...) - REL *sync*/com.android.bluetooth.ble.app.headsetdata.provider/com.xiaomi
+  11-21 13:27:51.881 - 1000 (System) - ACQ DownloadManager (partial)
+  11-21 13:27:51.885 - 1000 (System) - REL SyncLoopWakeLock
+  11-21 13:27:52.606 - 1000 (System) - REL DownloadManager
+  11-21 13:27:52.645 - 1000 (System) - ACQ DownloadManager (partial)
+  11-21 13:27:52.664 - 1000 (System) - ACQ DownloadManager (partial)
+  11-21 13:27:53.030 - 1000 (System) - REL DownloadManager
+  11-21 13:27:53.063 - 1000 (System) - ACQ DownloadManager (partial)
+  11-21 13:27:53.329 - 1000 (System) - REL DownloadManager
+  11-21 13:27:53.355 - 1000 (System) - ACQ DownloadManager (partial)
+  11-21 13:27:53.434 - 1000 (System) - REL DownloadManager
+  11-21 13:27:53.744 - 1000 (System) - REL DownloadManager
+  11-21 13:27:54.480 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:27:54.497 - 1000 (System) - REL NetworkStats
+  11-21 13:27:57.948 - 1041 (System) - ACQ AudioMix (partial)
+  11-21 13:27:59.953 - 1041 (System) - REL AudioMix
+  11-21 13:28:00.002 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:28:00.005 - 1000 (System) - REL *alarm*
+  11-21 13:28:08.606 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:28:08.608 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:28:08.608 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:28:08.616 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:28:08.617 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:28:08.617 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:28:17.659 - 1000 (System) - ACQ ActivityManager-Sleep (partial)
+  11-21 13:28:17.691 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:28:17.692 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:28:17.692 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:28:17.693 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:28:17.693 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:28:17.693 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:28:17.697 - 1000 (System) - REL ActivityManager-Sleep
+  11-21 13:28:17.710 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:28:17.710 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:28:17.711 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:28:17.711 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:28:17.711 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:28:17.711 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:28:17.875 - 1000 (System) - ACQ dream:dream (partial)
+  11-21 13:28:17.879 - 1000 (System) - ACQ show keyguard (partial)
+  11-21 13:28:17.885 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:28:17.885 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:28:17.892 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:28:17.911 - 1000 (System) - REL show keyguard
+  11-21 13:28:17.916 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:28:17.922 - 1000 (System) - ACQ CamoptUserBehaviorManager (partial)
+  11-21 13:28:17.923 - 1000 (System) - REL CamoptUserBehaviorManager
+  11-21 13:28:18.041 - 1000 (System) - ACQ WifiSuspend (partial)
+  11-21 13:28:18.046 - 1000 (System) - REL WifiSuspend
+  11-21 13:28:18.094 - 1000 (System) - ACQ Doze (partial)
+  11-21 13:28:18.269 - 1000 (System) - ACQ AODBatteryMeterView (draw)
+  11-21 13:28:18.274 - 1000 (System) - ACQ AODUpdatePositionController:cpu (partial)
+  11-21 13:28:18.274 - 1000 (System) - ACQ AODUpdatePositionController:draw (draw)
+  11-21 13:28:18.286 - 1000 (System) - ACQ DozeService (partial)
+  11-21 13:28:18.289 - 1000 (System) - ACQ dream:doze (doze)
+  11-21 13:28:18.289 - 1000 (System) - REL dream:dream
+  11-21 13:28:18.291 - 1000 (System) - ACQ Scrims (partial)
+  11-21 13:28:18.371 - 1000 (System) - REL AODBatteryMeterView
+  11-21 13:28:18.387 - 1000 (System) - REL Doze
+  11-21 13:28:18.393 - 1000 (System) - REL Scrims
+  11-21 13:28:19.108 - 1000 (System) - REL AODUpdatePositionController:cpu
+  11-21 13:28:19.110 - 1000 (System) - REL AODUpdatePositionController:draw
+  11-21 13:28:19.288 - 1000 (System) - REL DozeService
+  11-21 13:29:17.033 - 1000 (System) - ACQ DozeHost (partial)
+  11-21 13:29:17.035 - 1000 (System) - ACQ Doze (partial)
+  11-21 13:29:17.037 - 1000 (System) - REL DozeHost
+  11-21 13:29:17.057 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:29:17.057 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:29:17.058 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:29:17.059 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:29:17.059 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:29:17.059 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:29:17.084 - 1001 (com.xiaomi.ecc,...) - ACQ RILJ_ACK_WL (partial)
+  11-21 13:29:17.085 - 10098 (com.qualcomm.qti.cne,...) - ACQ IWLAN_PROXY_WL (partial)
+  11-21 13:29:17.086 - 1001 (com.xiaomi.ecc,...) - ACQ RILJ_ACK_WL (partial)
+  11-21 13:29:17.087 - 10098 (com.qualcomm.qti.cne,...) - ACQ IWLAN_PROXY_WL (partial)
+  11-21 13:29:17.090 - 10098 (com.qualcomm.qti.cne,...) - REL IWLAN_PROXY_WL
+  11-21 13:29:17.092 - 10098 (com.qualcomm.qti.cne,...) - REL IWLAN_PROXY_WL
+  11-21 13:29:17.096 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:29:17.096 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:29:17.098 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:29:17.107 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:29:17.107 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:29:17.107 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:29:17.111 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:29:17.111 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:29:17.111 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:29:17.113 - 10098 (com.qualcomm.qti.cne,...) - ACQ IWLAN_PROXY_WL (partial)
+  11-21 13:29:17.116 - 10098 (com.qualcomm.qti.cne,...) - REL IWLAN_PROXY_WL
+  11-21 13:29:17.119 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:29:17.119 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:29:17.119 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:29:17.136 - 1000 (System) - ACQ wake-and-unlock:wakelock (partial)
+  11-21 13:29:17.141 - 1000 (System) - ACQ LockoutResetMonitor:SendLockoutReset (partial)
+  11-21 13:29:17.141 - 1000 (System) - ACQ lockoutResetCallback (partial)
+  11-21 13:29:17.142 - 1000 (System) - REL LockoutResetMonitor:SendLockoutReset
+  11-21 13:29:17.146 - 1000 (System) - REL wake-and-unlock:wakelock
+  11-21 13:29:17.148 - 1000 (System) - ACQ fingerprint (partial)
+  11-21 13:29:17.149 - 1000 (System) - REL lockoutResetCallback
+  11-21 13:29:17.269 - 1000 (System) - REL dream:doze
+  11-21 13:29:17.273 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:29:17.274 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:29:17.277 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:29:17.288 - 1001 (com.xiaomi.ecc,...) - REL RILJ_ACK_WL
+  11-21 13:29:17.306 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:29:17.307 - 1001 (com.xiaomi.ecc,...) - REL RILJ_ACK_WL
+  11-21 13:29:17.322 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:29:17.327 - 1000 (System) - REL *alarm*
+  11-21 13:29:17.421 - 1000 (System) - REL Doze
+  11-21 13:29:18.142 - 10046 (me.weishu.kernelsu) - ACQ *launch* (partial)
+  11-21 13:29:18.149 - 1000 (System) - REL fingerprint
+  11-21 13:29:18.722 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:29:18.732 - 1000 (System) - REL NetworkStats
+  11-21 13:29:18.973 - 10046 (me.weishu.kernelsu) - REL *launch*
+  11-21 13:29:19.038 - 1000 (System) - ACQ DozeHost (partial)
+  11-21 13:29:19.038 - 1000 (System) - REL DozeHost
+  11-21 13:29:23.208 - 10146 (com.miui.screenshot) - ACQ NotificationManagerService:post:com.miui.screenshot (partial)
+  11-21 13:29:23.234 - 10146 (com.miui.screenshot) - REL NotificationManagerService:post:com.miui.screenshot
+  11-21 13:29:23.234 - 1041 (com.miui.screenshot) - ACQ AudioMix (partial)
+  11-21 13:29:23.235 - 1041 (com.miui.screenshot) - ACQ AudioMix (partial)
+  11-21 13:29:23.235 - 1041 (com.miui.screenshot) - ACQ AudioMix (partial)
+  11-21 13:29:23.235 - 1041 (com.miui.screenshot) - ACQ AudioMix (partial)
+  11-21 13:29:23.335 - 10146 (com.miui.screenshot) - ACQ *vibrator* (partial)
+  11-21 13:29:23.477 - 10146 (com.miui.screenshot) - REL *vibrator*
+  11-21 13:29:24.716 - 6110 (com.xiaomi.finddevice) - ACQ *job*r/com.xiaomi.finddevice/.coreserver.CoreWorkJobService (partial)
+  11-21 13:29:24.716 - 6110 (com.xiaomi.finddevice) - ACQ *job*r/com.xiaomi.finddevice/.coreserver.CoreWorkJobService (partial)
+  11-21 13:29:24.718 - 6110 (com.xiaomi.finddevice) - REL *job*r/com.xiaomi.finddevice/.coreserver.CoreWorkJobService
+  11-21 13:29:24.719 - 6110 (com.xiaomi.finddevice) - ACQ *job*r/com.xiaomi.finddevice/.coreserver.CoreWorkJobService (partial)
+  11-21 13:29:24.719 - 6110 (com.xiaomi.finddevice) - ACQ *job*r/com.xiaomi.finddevice/.coreserver.CoreWorkJobService (partial)
+  11-21 13:29:24.720 - 6110 (com.xiaomi.finddevice) - REL *job*r/com.xiaomi.finddevice/.coreserver.CoreWorkJobService
+  11-21 13:29:24.749 - 6110 (com.xiaomi.finddevice) - ACQ *job*r/com.xiaomi.finddevice/androidx.work.impl.background.systemjob.SystemJobService (partial)
+  11-21 13:29:24.749 - 6110 (com.xiaomi.finddevice) - ACQ *job*r/com.xiaomi.finddevice/androidx.work.impl.background.systemjob.SystemJobService (partial)
+  11-21 13:29:24.754 - 6110 (com.xiaomi.finddevice) - REL *job*r/com.xiaomi.finddevice/androidx.work.impl.background.systemjob.SystemJobService
+  11-21 13:29:24.799 - 6110 (com.xiaomi.finddevice) - ACQ *job*r/com.xiaomi.finddevice/.coreserver.CoreWorkJobService (partial)
+  11-21 13:29:24.800 - 6110 (com.xiaomi.finddevice) - ACQ *job*r/com.xiaomi.finddevice/.coreserver.CoreWorkJobService (partial)
+  11-21 13:29:24.801 - 6110 (com.xiaomi.finddevice) - REL *job*r/com.xiaomi.finddevice/.coreserver.CoreWorkJobService
+  11-21 13:29:24.812 - 6110 (com.xiaomi.finddevice) - ACQ NotificationManagerService:post:com.xiaomi.finddevice (partial)
+  11-21 13:29:24.832 - 6110 (com.xiaomi.finddevice) - REL *job*r/com.xiaomi.finddevice/.coreserver.CoreWorkJobService
+  11-21 13:29:24.834 - 6110 (com.xiaomi.finddevice) - REL *job*r/com.xiaomi.finddevice/androidx.work.impl.background.systemjob.SystemJobService
+  11-21 13:29:24.836 - 6110 (com.xiaomi.finddevice) - REL NotificationManagerService:post:com.xiaomi.finddevice
+  11-21 13:29:24.936 - 6110 (com.xiaomi.finddevice) - REL *job*r/com.xiaomi.finddevice/.coreserver.CoreWorkJobService
+  11-21 13:29:25.029 - 10255 (com.android.intentresolver) - ACQ *launch* (partial)
+  11-21 13:29:25.243 - 1041 (com.android.intentresolver) - REL AudioMix
+  11-21 13:29:25.244 - 1041 (com.android.intentresolver) - REL AudioMix
+  11-21 13:29:25.248 - 1041 (com.android.intentresolver) - REL AudioMix
+  11-21 13:29:25.254 - 1041 (com.android.intentresolver) - REL AudioMix
+  11-21 13:29:25.374 - 10146 (com.miui.screenshot) - ACQ *job*r/#FontStatsWorker#@androidx.work.systemjobscheduler@com.miui.screenshot/androidx.work.impl.background.systemjob.SystemJobService (partial)
+  11-21 13:29:25.374 - 10146 (com.miui.screenshot) - ACQ *job*r/#FontStatsWorker#@androidx.work.systemjobscheduler@com.miui.screenshot/androidx.work.impl.background.systemjob.SystemJobService (partial)
+  11-21 13:29:25.387 - 10146 (com.miui.screenshot) - REL *job*r/#FontStatsWorker#@androidx.work.systemjobscheduler@com.miui.screenshot/androidx.work.impl.background.systemjob.SystemJobService
+  11-21 13:29:25.758 - 10146 (com.miui.screenshot) - REL *job*r/#FontStatsWorker#@androidx.work.systemjobscheduler@com.miui.screenshot/androidx.work.impl.background.systemjob.SystemJobService
+  11-21 13:29:25.986 - 10174 (com.miui.voiceassist) - ACQ *job*r/com.miui.voiceassist/androidx.work.impl.background.systemjob.SystemJobService (partial)
+  11-21 13:29:25.986 - 10174 (com.miui.voiceassist) - ACQ *job*r/com.miui.voiceassist/androidx.work.impl.background.systemjob.SystemJobService (partial)
+  11-21 13:29:25.992 - 10113 (com.miui.mishare.connectivity) - ACQ NotificationManagerService:post:com.miui.mishare.connectivity (partial)
+  11-21 13:29:25.994 - 10174 (com.miui.voiceassist) - REL *job*r/com.miui.voiceassist/androidx.work.impl.background.systemjob.SystemJobService
+  11-21 13:29:26.075 - 10113 (com.miui.mishare.connectivity) - REL NotificationManagerService:post:com.miui.mishare.connectivity
+  11-21 13:29:26.101 - 10255 (com.android.intentresolver) - REL *launch*
+  11-21 13:29:26.206 - 10174 (com.miui.voiceassist) - REL *job*r/com.miui.voiceassist/androidx.work.impl.background.systemjob.SystemJobService
+  11-21 13:29:26.231 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:29:26.237 - 1041 (System) - ACQ AudioMix (partial)
+  11-21 13:29:26.237 - 1041 (System) - ACQ AudioMix (partial)
+  11-21 13:29:26.237 - 1041 (System) - ACQ AudioMix (partial)
+  11-21 13:29:26.238 - 1041 (System) - ACQ AudioMix (partial)
+  11-21 13:29:26.238 - 1000 (System) - REL NetworkStats
+  11-21 13:29:26.451 - 10221 (com.android.providers.media.module) - ACQ *alarm* (partial)
+  11-21 13:29:26.469 - 10221 (com.android.providers.media.module) - REL *alarm*
+  11-21 13:29:26.472 - 10221 (com.android.providers.media.module) - ACQ *job*r/#ProactiveSyncWorker#@androidx.work.systemjobscheduler@com.android.providers.media.module/androidx.work.impl.background.systemjob.SystemJobService (partial)
+  11-21 13:29:26.473 - 10221 (com.android.providers.media.module) - ACQ *job*r/#ProactiveSyncWorker#@androidx.work.systemjobscheduler@com.android.providers.media.module/androidx.work.impl.background.systemjob.SystemJobService (partial)
+  11-21 13:29:26.477 - 10221 (com.android.providers.media.module) - REL *job*r/#ProactiveSyncWorker#@androidx.work.systemjobscheduler@com.android.providers.media.module/androidx.work.impl.background.systemjob.SystemJobService
+  11-21 13:29:26.527 - 10221 (com.android.providers.media.module) - REL *job*r/#ProactiveSyncWorker#@androidx.work.systemjobscheduler@com.android.providers.media.module/androidx.work.impl.background.systemjob.SystemJobService
+  11-21 13:29:26.549 - 1000 (System) - ACQ SyncLoopWakeLock (partial)
+  11-21 13:29:26.554 - 10174 (com.miui.voiceassist) - ACQ *job*r/@SyncManager@voiceassist/com.xiaomi:android (partial)
+  11-21 13:29:26.555 - 10174 (com.miui.voiceassist) - ACQ *job*r/@SyncManager@voiceassist/com.xiaomi:android (partial)
+  11-21 13:29:26.557 - 10174 (com.miui.voiceassist) - REL *job*r/@SyncManager@voiceassist/com.xiaomi:android
+  11-21 13:29:26.557 - 1000 (System) - REL SyncLoopWakeLock
+  11-21 13:29:26.559 - 1000 (System) - ACQ SyncLoopWakeLock (partial)
+  11-21 13:29:26.561 - 10174 (com.miui.voiceassist) - ACQ *sync*/voiceassist/com.xiaomi (partial)
+  11-21 13:29:26.563 - 1000 (System) - REL SyncLoopWakeLock
+  11-21 13:29:26.567 - 1000 (System) - ACQ SyncLoopWakeLock (partial)
+  11-21 13:29:26.567 - 1000 (System) - REL SyncLoopWakeLock
+  11-21 13:29:26.807 - 10113 (com.miui.mishare.connectivity) - ACQ NotificationManagerService:post:com.miui.mishare.connectivity (partial)
+  11-21 13:29:26.819 - 10113 (com.miui.mishare.connectivity) - REL NotificationManagerService:post:com.miui.mishare.connectivity
+  11-21 13:29:26.821 - 10113 (com.miui.mishare.connectivity) - ACQ *vibrator* (partial)
+  11-21 13:29:26.953 - 1041 (com.miui.mishare.connectivity) - REL AudioMix
+  11-21 13:29:26.953 - 10113 (com.miui.mishare.connectivity) - ACQ AudioMix (partial)
+  11-21 13:29:27.159 - 10255 (com.android.intentresolver) - ACQ *launch* (partial)
+  11-21 13:29:27.192 - 10046 (me.weishu.kernelsu) - REL *launch*
+  11-21 13:29:27.218 - 10113 (com.miui.mishare.connectivity) - ACQ *launch* (partial)
+  11-21 13:29:27.227 - 10113 (com.miui.mishare.connectivity) - REL *vibrator*
+  11-21 13:29:27.267 - 10113 (com.miui.mishare.connectivity) - ACQ *vibrator* (partial)
+  11-21 13:29:27.331 - 1000 (System) - ACQ SyncLoopWakeLock (partial)
+  11-21 13:29:27.334 - 10174 (com.miui.voiceassist) - REL *job*r/@SyncManager@voiceassist/com.xiaomi:android
+  11-21 13:29:27.337 - 10174 (com.miui.voiceassist) - REL *sync*/voiceassist/com.xiaomi
+  11-21 13:29:27.340 - 10113 (com.miui.mishare.connectivity) - REL *vibrator*
+  11-21 13:29:27.343 - 1000 (System) - REL SyncLoopWakeLock
+  11-21 13:29:27.365 - 10113 (com.miui.mishare.connectivity) - REL *launch*
+  11-21 13:29:27.877 - 10113 (com.miui.mishare.connectivity) - ACQ NotificationManagerService:post:com.miui.mishare.connectivity (partial)
+  11-21 13:29:27.890 - 10113 (com.miui.mishare.connectivity) - REL NotificationManagerService:post:com.miui.mishare.connectivity
+  11-21 13:29:28.243 - 1041 (com.miui.mishare.connectivity) - REL AudioMix
+  11-21 13:29:28.247 - 1041 (com.miui.mishare.connectivity) - REL AudioMix
+  11-21 13:29:28.247 - 1041 (com.miui.mishare.connectivity) - REL AudioMix
+  11-21 13:29:28.461 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:29:28.470 - 1000 (System) - REL NetworkStats
+  11-21 13:29:28.660 - 10113 (com.miui.mishare.connectivity) - REL AudioMix
+  11-21 13:29:28.660 - 1041 (com.miui.mishare.connectivity) - ACQ AudioMix (partial)
+  11-21 13:29:28.802 - 10113 (com.miui.mishare.connectivity) - ACQ NotificationManagerService:post:com.miui.mishare.connectivity (partial)
+  11-21 13:29:28.812 - 10113 (com.miui.mishare.connectivity) - REL NotificationManagerService:post:com.miui.mishare.connectivity
+  11-21 13:29:29.306 - 10113 (com.miui.mishare.connectivity) - ACQ NotificationManagerService:post:com.miui.mishare.connectivity (partial)
+  11-21 13:29:29.311 - 10113 (com.miui.mishare.connectivity) - REL NotificationManagerService:post:com.miui.mishare.connectivity
+  11-21 13:29:29.539 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:29:29.542 - 1000 (System) - REL NetworkStats
+  11-21 13:29:29.665 - 10113 (com.miui.mishare.connectivity) - ACQ *launch* (partial)
+  11-21 13:29:29.699 - 10046 (me.weishu.kernelsu) - REL *launch*
+  11-21 13:29:30.098 - 10113 (com.miui.mishare.connectivity) - ACQ *vibrator* (partial)
+  11-21 13:29:30.104 - 10113 (com.miui.mishare.connectivity) - ACQ NotificationManagerService:post:com.miui.mishare.connectivity (partial)
+  11-21 13:29:30.117 - 10113 (com.miui.mishare.connectivity) - REL NotificationManagerService:post:com.miui.mishare.connectivity
+  11-21 13:29:30.295 - 10113 (com.miui.mishare.connectivity) - REL *vibrator*
+  11-21 13:29:30.660 - 1041 (com.miui.mishare.connectivity) - REL AudioMix
+  11-21 13:29:31.780 - 10142 (com.miui.cloudservice,...) - ACQ push:micloudpush.pushmessage (partial)
+  11-21 13:29:31.908 - 10142 (com.miui.cloudservice,...) - REL push:micloudpush.pushmessage
+  11-21 13:29:32.389 - 10142 (com.miui.cloudservice,...) - ACQ push:micloudpush.pushmessage (partial)
+  11-21 13:29:32.404 - 10142 (com.miui.cloudservice,...) - REL push:micloudpush.pushmessage
+  11-21 13:29:34.445 - 10142 (com.miui.cloudservice,...) - ACQ push:micloudpush.pushmessage (partial)
+  11-21 13:29:34.493 - 10142 (com.miui.cloudservice,...) - REL push:micloudpush.pushmessage
+  11-21 13:29:34.853 - 10142 (com.miui.cloudservice,...) - ACQ push:micloudpush.pushmessage (partial)
+  11-21 13:29:34.887 - 10142 (com.miui.cloudservice,...) - REL push:micloudpush.pushmessage
+  11-21 13:29:38.864 - 1000 (System) - ACQ PhoneWindowManager.mPowerKeyWakeLock (partial)
+  11-21 13:29:38.972 - 10128 (com.miui.home) - ACQ *launch* (partial)
+  11-21 13:29:38.991 - 10128 (com.miui.home) - REL *launch*
+  11-21 13:29:38.999 - 1000 (System) - REL PhoneWindowManager.mPowerKeyWakeLock
+  11-21 13:29:39.171 - 1000 (System) - ACQ *vibrator* (partial)
+  11-21 13:29:39.295 - 1000 (System) - REL *vibrator*
+  11-21 13:29:39.562 - 1000 (System) - ACQ ActivityManager-Sleep (partial)
+  11-21 13:29:39.579 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:29:39.579 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:29:39.579 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:29:39.581 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:29:39.582 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:29:39.583 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:29:39.586 - 1000 (System) - REL ActivityManager-Sleep
+  11-21 13:29:39.598 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:29:39.598 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:29:39.598 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:29:39.598 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:29:39.598 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:29:39.599 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:29:39.760 - 1000 (System) - ACQ dream:dream (partial)
+  11-21 13:29:39.767 - 1000 (System) - ACQ show keyguard (partial)
+  11-21 13:29:39.775 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:29:39.775 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:29:39.776 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:29:39.793 - 1000 (System) - ACQ CamoptUserBehaviorManager (partial)
+  11-21 13:29:39.793 - 1000 (System) - REL CamoptUserBehaviorManager
+  11-21 13:29:39.801 - 1000 (System) - ACQ updateTime:animationHelper (draw)
+  11-21 13:29:39.802 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:29:39.804 - 1000 (System) - REL show keyguard
+  11-21 13:29:39.887 - 1000 (System) - ACQ Doze (partial)
+  11-21 13:29:39.896 - 1000 (System) - ACQ AODUpdatePositionController:cpu (partial)
+  11-21 13:29:39.896 - 1000 (System) - ACQ AODUpdatePositionController:draw (draw)
+  11-21 13:29:39.899 - 1000 (System) - ACQ DozeService (partial)
+  11-21 13:29:39.900 - 1000 (System) - ACQ dream:doze (doze)
+  11-21 13:29:39.904 - 1000 (System) - REL dream:dream
+  11-21 13:29:39.906 - 1000 (System) - ACQ Scrims (partial)
+  11-21 13:29:39.919 - 1000 (System) - ACQ AODView (draw)
+  11-21 13:29:39.938 - 1000 (System) - ACQ WifiSuspend (partial)
+  11-21 13:29:39.943 - 1000 (System) - REL WifiSuspend
+  11-21 13:29:40.000 - 1000 (System) - REL Doze
+  11-21 13:29:40.007 - 1000 (System) - REL Scrims
+  11-21 13:29:40.698 - 1000 (System) - REL AODUpdatePositionController:cpu
+  11-21 13:29:40.701 - 1000 (System) - REL AODUpdatePositionController:draw
+  11-21 13:29:40.902 - 1000 (System) - REL DozeService
+  11-21 13:29:41.661 - 1000 (System) - REL AODView
+  11-21 13:29:41.664 - 1000 (System) - REL updateTime:animationHelper
+  11-21 13:29:42.205 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:29:42.220 - 1000 (System) - REL NetworkStats
+  11-21 13:29:48.957 - 10113 (com.miui.mishare.connectivity) - ACQ NotificationManagerService:post:com.miui.mishare.connectivity (partial)
+  11-21 13:29:48.978 - 10113 (com.miui.mishare.connectivity) - REL NotificationManagerService:post:com.miui.mishare.connectivity
+  11-21 13:29:56.032 - 6110 (com.xiaomi.finddevice) - REL *job*r/com.xiaomi.finddevice/.coreserver.CoreWorkJobService
+  11-21 13:30:22.548 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:30:22.551 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:30:22.551 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:30:22.559 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:30:22.559 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:30:22.560 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:30:26.845 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:30:26.866 - 1000 (System) - REL *alarm*
+  11-21 13:31:20.168 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:31:20.194 - 10146 (com.miui.screenshot) - ACQ *job*r/#CleanWorker#@androidx.work.systemjobscheduler@com.miui.screenshot/androidx.work.impl.background.systemjob.SystemJobService (partial)
+  11-21 13:31:20.196 - 10146 (com.miui.screenshot) - ACQ *job*r/#CleanWorker#@androidx.work.systemjobscheduler@com.miui.screenshot/androidx.work.impl.background.systemjob.SystemJobService (partial)
+  11-21 13:31:20.202 - 10146 (com.miui.screenshot) - REL *job*r/#CleanWorker#@androidx.work.systemjobscheduler@com.miui.screenshot/androidx.work.impl.background.systemjob.SystemJobService
+  11-21 13:31:20.248 - 10146 (com.miui.screenshot) - REL *job*r/#CleanWorker#@androidx.work.systemjobscheduler@com.miui.screenshot/androidx.work.impl.background.systemjob.SystemJobService
+  11-21 13:31:20.343 - 1000 (System) - REL NetworkStats
+  11-21 13:31:40.323 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:31:40.338 - 1000 (System) - ACQ deviceidle_going_idle (partial)
+  11-21 13:31:40.339 - 1000 (System) - REL *alarm*
+  11-21 13:31:40.392 - 1000 (System) - REL deviceidle_going_idle
+  11-21 13:32:10.328 - 10142 (com.miui.cloudservice,...) - ACQ *job*r/com.miui.cloudservice/.alipay.provision.KeyStoreJobService (partial)
+  11-21 13:32:10.329 - 10142 (com.miui.cloudservice,...) - ACQ *job*r/com.miui.cloudservice/.alipay.provision.KeyStoreJobService (partial)
+  11-21 13:32:10.337 - 10142 (com.miui.cloudservice,...) - REL *job*r/com.miui.cloudservice/.alipay.provision.KeyStoreJobService
+  11-21 13:32:18.378 - 10142 (com.miui.cloudservice,...) - REL *job*r/com.miui.cloudservice/.alipay.provision.KeyStoreJobService
+  11-21 13:33:54.273 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:33:54.274 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:33:54.274 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:33:54.283 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:33:54.283 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:33:54.285 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:34:30.955 - 1000 (System) - ACQ DozeHost (partial)
+  11-21 13:34:30.955 - 1000 (System) - ACQ Doze (partial)
+  11-21 13:34:30.958 - 1000 (System) - REL DozeHost
+  11-21 13:34:30.971 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:34:30.971 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:34:30.971 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:34:30.980 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:34:30.981 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:34:30.981 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:34:30.994 - 1001 (com.xiaomi.ecc,...) - ACQ RILJ_ACK_WL (partial)
+  11-21 13:34:31.001 - 10098 (com.qualcomm.qti.cne,...) - ACQ IWLAN_PROXY_WL (partial)
+  11-21 13:34:31.005 - 10098 (com.qualcomm.qti.cne,...) - REL IWLAN_PROXY_WL
+  11-21 13:34:31.006 - 1001 (com.xiaomi.ecc,...) - ACQ RILJ_ACK_WL (partial)
+  11-21 13:34:31.010 - 10098 (com.qualcomm.qti.cne,...) - ACQ IWLAN_PROXY_WL (partial)
+  11-21 13:34:31.014 - 10098 (com.qualcomm.qti.cne,...) - REL IWLAN_PROXY_WL
+  11-21 13:34:31.015 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:34:31.015 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:34:31.015 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:34:31.021 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:34:31.021 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:34:31.021 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:34:31.027 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:34:31.028 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:34:31.028 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:34:31.029 - 10098 (com.qualcomm.qti.cne,...) - ACQ IWLAN_PROXY_WL (partial)
+  11-21 13:34:31.031 - 10098 (com.qualcomm.qti.cne,...) - REL IWLAN_PROXY_WL
+  11-21 13:34:31.036 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:34:31.036 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:34:31.037 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:34:31.082 - 1000 (System) - ACQ wake-and-unlock:wakelock (partial)
+  11-21 13:34:31.087 - 1000 (System) - ACQ LockoutResetMonitor:SendLockoutReset (partial)
+  11-21 13:34:31.088 - 1000 (System) - ACQ lockoutResetCallback (partial)
+  11-21 13:34:31.088 - 1000 (System) - REL LockoutResetMonitor:SendLockoutReset
+  11-21 13:34:31.094 - 1000 (System) - REL wake-and-unlock:wakelock
+  11-21 13:34:31.096 - 1000 (System) - ACQ fingerprint (partial)
+  11-21 13:34:31.096 - 1000 (System) - REL lockoutResetCallback
+  11-21 13:34:31.193 - 1000 (System) - REL dream:doze
+  11-21 13:34:31.201 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:34:31.201 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:34:31.201 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:34:31.207 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:34:31.208 - 1000 (System) - REL *alarm*
+  11-21 13:34:31.208 - 1001 (com.xiaomi.ecc,...) - REL RILJ_ACK_WL
+  11-21 13:34:31.218 - 1001 (com.xiaomi.ecc,...) - REL RILJ_ACK_WL
+  11-21 13:34:31.227 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:34:31.228 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:34:31.229 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:34:31.229 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:34:31.230 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:34:31.230 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:34:31.248 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:34:31.248 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:34:31.249 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:34:31.348 - 1000 (System) - REL Doze
+  11-21 13:34:32.097 - 1000 (System) - REL fingerprint
+  11-21 13:34:32.685 - 1041 (System) - ACQ AudioMix (partial)
+  11-21 13:34:32.804 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:34:32.821 - 1000 (System) - REL NetworkStats
+  11-21 13:34:32.958 - 1000 (System) - ACQ DozeHost (partial)
+  11-21 13:34:32.959 - 1000 (System) - REL DozeHost
+  11-21 13:34:34.196 - 10128 (com.miui.home) - ACQ *vibrator* (partial)
+  11-21 13:34:34.269 - 10128 (com.miui.home) - REL *vibrator*
+  11-21 13:34:34.686 - 1041 (com.miui.home) - REL AudioMix
+  11-21 13:34:34.872 - 1000 (System) - ACQ *launch* (partial)
+  11-21 13:34:37.316 - 10128 (com.miui.home) - REL *launch*
+  11-21 13:34:37.980 - 1000 (System) - ACQ *launch* (partial)
+  11-21 13:34:38.763 - 10128 (com.miui.home) - REL *launch*
+  11-21 13:34:39.438 - 1000 (System) - ACQ *launch* (partial)
+  11-21 13:34:40.254 - 10128 (com.miui.home) - REL *launch*
+  11-21 13:34:41.101 - 10046 (me.weishu.kernelsu) - ACQ *launch* (partial)
+  11-21 13:34:41.665 - 10046 (me.weishu.kernelsu) - REL *launch*
+  11-21 13:34:42.096 - 10128 (com.miui.home) - ACQ *vibrator* (partial)
+  11-21 13:34:42.167 - 10128 (com.miui.home) - REL *vibrator*
+  11-21 13:34:42.431 - 1000 (System) - ACQ *launch* (partial)
+  11-21 13:34:43.375 - 10128 (com.miui.home) - ACQ *vibrator* (partial)
+  11-21 13:34:43.385 - 1000 (System) - REL *launch*
+  11-21 13:34:43.444 - 10128 (com.miui.home) - REL *vibrator*
+  11-21 13:34:44.054 - 10128 (com.miui.home) - ACQ *vibrator* (partial)
+  11-21 13:34:44.119 - 10128 (com.miui.home) - REL *vibrator*
+  11-21 13:34:44.356 - 10128 (com.miui.home) - ACQ *vibrator* (partial)
+  11-21 13:34:44.423 - 10128 (com.miui.home) - REL *vibrator*
+  11-21 13:34:45.032 - 10150 (net.imknown.android.forefrontinfo) - ACQ *launch* (partial)
+  11-21 13:34:55.039 - 10128 (com.miui.home) - REL *launch*
+  11-21 13:35:00.004 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:35:00.009 - 1000 (System) - REL *alarm*
+  11-21 13:35:01.487 - 10128 (com.miui.home) - ACQ *vibrator* (partial)
+  11-21 13:35:01.559 - 10128 (com.miui.home) - REL *vibrator*
+  11-21 13:35:02.530 - 10128 (com.miui.home) - ACQ *vibrator* (partial)
+  11-21 13:35:02.595 - 10128 (com.miui.home) - REL *vibrator*
+  11-21 13:35:03.756 - 10128 (com.miui.home) - ACQ *vibrator* (partial)
+  11-21 13:35:03.822 - 10128 (com.miui.home) - REL *vibrator*
+  11-21 13:35:04.496 - 10128 (com.miui.home) - ACQ *vibrator* (partial)
+  11-21 13:35:04.561 - 10128 (com.miui.home) - REL *vibrator*
+  11-21 13:35:05.086 - 10046 (me.weishu.kernelsu) - ACQ *launch* (partial)
+  11-21 13:35:12.511 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:35:12.529 - 1000 (System) - REL NetworkStats
+  11-21 13:35:14.886 - 1000 (System) - ACQ NotificationManagerService:post:android (partial)
+  11-21 13:35:14.891 - 1000 (System) - ACQ NotificationManagerService:post:android (partial)
+  11-21 13:35:14.900 - 1000 (System) - REL NotificationManagerService:post:android
+  11-21 13:35:14.906 - 1000 (System) - REL NotificationManagerService:post:android
+  11-21 13:35:15.095 - 10128 (com.miui.home) - REL *launch*
+  11-21 13:35:15.385 - 1041 (com.miui.home) - ACQ AudioMix (partial)
+  11-21 13:35:15.386 - 1041 (com.miui.home) - ACQ AudioMix (partial)
+  11-21 13:35:15.386 - 1041 (com.miui.home) - ACQ AudioMix (partial)
+  11-21 13:35:15.387 - 1041 (com.miui.home) - ACQ AudioMix (partial)
+  11-21 13:35:15.482 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:35:15.482 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:35:15.482 - 1000 (System) - ACQ *telephony-radio* (partial)
+  11-21 13:35:15.484 - 1000 (System) - REL *telephony-radio*
+  11-21 13:35:15.484 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:35:15.485 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:35:16.872 - 1000 (System) - ACQ ActivityManager-Sleep (partial)
+  11-21 13:35:16.983 - 1000 (System) - REL ActivityManager-Sleep
+  11-21 13:35:17.393 - 1041 (System) - REL AudioMix
+  11-21 13:35:17.393 - 1041 (System) - REL AudioMix
+  11-21 13:35:17.393 - 1041 (System) - REL AudioMix
+  11-21 13:35:17.404 - 1041 (System) - REL AudioMix
+  11-21 13:35:41.402 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:35:41.403 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:35:41.403 - 1000 (System) - ACQ *telephony-radio* (partial)
+  11-21 13:35:41.408 - 1000 (System) - REL *telephony-radio*
+  11-21 13:35:41.408 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:35:41.409 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:35:41.428 - 1000 (System) - ACQ PhoneWindowManager.mPowerKeyWakeLock (partial)
+  11-21 13:35:41.567 - 1000 (System) - REL PhoneWindowManager.mPowerKeyWakeLock
+  11-21 13:35:41.715 - 1000 (System) - ACQ PhoneWindowManager.mPowerKeyWakeLock (partial)
+  11-21 13:35:41.722 - 1000 (System) - ACQ *vibrator* (partial)
+  11-21 13:35:41.789 - 1000 (System) - REL *vibrator*
+  11-21 13:35:41.814 - 1000 (System) - REL PhoneWindowManager.mPowerKeyWakeLock
+  11-21 13:35:42.404 - 1000 (System) - ACQ PhoneWindowManager.mPowerKeyWakeLock (partial)
+  11-21 13:35:42.561 - 1000 (System) - REL PhoneWindowManager.mPowerKeyWakeLock
+  11-21 13:35:43.065 - 1000 (System) - ACQ PhoneWindowManager.mPowerKeyWakeLock (partial)
+  11-21 13:35:43.088 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:35:43.089 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:35:43.090 - 1000 (System) - ACQ CamoptUserBehaviorManager (partial)
+  11-21 13:35:43.090 - 1000 (System) - REL CamoptUserBehaviorManager
+  11-21 13:35:43.091 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:35:43.116 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:35:43.183 - 1000 (System) - ACQ WifiSuspend (partial)
+  11-21 13:35:43.189 - 1000 (System) - REL WifiSuspend
+  11-21 13:35:43.230 - 1000 (System) - REL PhoneWindowManager.mPowerKeyWakeLock
+  11-21 13:35:46.189 - 1000 (System) - ACQ NotificationManagerService:post:android (partial)
+  11-21 13:35:46.193 - 1000 (System) - ACQ NotificationManagerService:post:android (partial)
+  11-21 13:35:46.201 - 1000 (System) - REL NotificationManagerService:post:android
+  11-21 13:35:46.212 - 1000 (System) - REL NotificationManagerService:post:android
+  11-21 13:35:46.338 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:35:46.355 - 1000 (System) - REL NetworkStats
+  11-21 13:36:00.004 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:36:00.007 - 1000 (System) - REL *alarm*
+  11-21 13:36:15.061 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:36:15.068 - 1000 (System) - REL *alarm*
+  11-21 13:36:16.668 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:36:16.683 - 1000 (System) - REL *alarm*
+  11-21 13:36:24.505 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:36:24.529 - 1000 (System) - REL NetworkStats
+  11-21 13:36:45.608 - 10172 (com.xiaomi.xmsf) - ACQ *alarm* (partial)
+  11-21 13:36:45.632 - 10172 (com.xiaomi.xmsf) - REL *alarm*
+  11-21 13:36:46.694 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:36:46.705 - 1000 (System) - REL *alarm*
+  11-21 13:37:00.005 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:37:00.011 - 1000 (System) - REL *alarm*
+  11-21 13:37:06.489 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:37:06.513 - 1000 (System) - REL NetworkStats
+  11-21 13:37:11.283 - 1000 (System) - ACQ PhoneWindowManager.mPowerKeyWakeLock (partial)
+  11-21 13:37:11.457 - 1000 (System) - REL PhoneWindowManager.mPowerKeyWakeLock
+  11-21 13:37:12.623 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:37:12.624 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:37:12.624 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:37:12.627 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:37:12.628 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:37:12.628 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:37:12.648 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:37:12.648 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:37:12.649 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:37:12.650 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:37:12.650 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:37:12.651 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:37:12.822 - 1000 (System) - ACQ dream:dream (partial)
+  11-21 13:37:12.836 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:37:12.838 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:37:12.840 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:37:12.850 - 1000 (System) - ACQ CamoptUserBehaviorManager (partial)
+  11-21 13:37:12.851 - 1000 (System) - REL CamoptUserBehaviorManager
+  11-21 13:37:12.867 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:37:12.987 - 1000 (System) - ACQ WifiSuspend (partial)
+  11-21 13:37:12.995 - 1000 (System) - REL WifiSuspend
+  11-21 13:37:16.714 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:37:16.735 - 1000 (System) - REL *alarm*
+  11-21 13:37:17.847 - 1000 (System) - REL dream:dream
+  11-21 13:37:46.747 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:37:46.763 - 1000 (System) - REL *alarm*
+  11-21 13:38:10.351 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:38:10.353 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:38:10.353 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:38:10.362 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:38:10.362 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:38:10.363 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:38:16.771 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:38:16.780 - 1000 (System) - REL *alarm*
+  11-21 13:38:23.795 - 1000 (System) - ACQ PhoneWindowManager.mPowerKeyWakeLock (partial)
+  11-21 13:38:23.824 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:38:23.825 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:38:23.826 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:38:23.838 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:38:23.838 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:38:23.838 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:38:23.841 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:38:23.841 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:38:23.841 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:38:23.856 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:38:23.872 - 1001 (com.xiaomi.ecc,...) - ACQ RILJ_ACK_WL (partial)
+  11-21 13:38:23.873 - 1001 (com.xiaomi.ecc,...) - ACQ RILJ_ACK_WL (partial)
+  11-21 13:38:23.876 - 10098 (com.qualcomm.qti.cne,...) - ACQ IWLAN_PROXY_WL (partial)
+  11-21 13:38:23.882 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:38:23.882 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:38:23.883 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:38:23.885 - 10098 (com.qualcomm.qti.cne,...) - REL IWLAN_PROXY_WL
+  11-21 13:38:23.888 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:38:23.888 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:38:23.888 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:38:23.889 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:38:23.889 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:38:23.889 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:38:23.891 - 10098 (com.qualcomm.qti.cne,...) - ACQ IWLAN_PROXY_WL (partial)
+  11-21 13:38:23.893 - 10098 (com.qualcomm.qti.cne,...) - REL IWLAN_PROXY_WL
+  11-21 13:38:23.903 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:38:23.903 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:38:23.903 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:38:23.914 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:38:23.914 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:38:23.914 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:38:23.915 - 10098 (com.qualcomm.qti.cne,...) - ACQ IWLAN_PROXY_WL (partial)
+  11-21 13:38:23.917 - 10098 (com.qualcomm.qti.cne,...) - REL IWLAN_PROXY_WL
+  11-21 13:38:23.925 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:38:23.926 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:38:23.927 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:38:23.943 - 1000 (System) - REL PhoneWindowManager.mPowerKeyWakeLock
+  11-21 13:38:24.075 - 1001 (com.xiaomi.ecc,...) - REL RILJ_ACK_WL
+  11-21 13:38:24.103 - 1001 (com.xiaomi.ecc,...) - REL RILJ_ACK_WL
+  11-21 13:38:46.791 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:38:46.798 - 1000 (System) - REL *alarm*
+  11-21 13:38:46.997 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:38:47.017 - 1000 (System) - REL NetworkStats
+  11-21 13:39:00.003 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:39:00.005 - 1000 (System) - REL *alarm*
+  11-21 13:39:16.806 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:39:16.820 - 1000 (System) - REL *alarm*
+  11-21 13:39:27.139 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:39:27.140 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:39:27.140 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:39:27.143 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:39:27.143 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:39:27.143 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:39:27.144 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:39:27.145 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:39:27.145 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:39:27.147 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:39:27.148 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:39:27.148 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:39:27.166 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:39:27.166 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:39:27.167 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:39:27.168 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:39:27.168 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:39:27.168 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:39:27.333 - 1000 (System) - ACQ dream:dream (partial)
+  11-21 13:39:27.351 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:39:27.352 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:39:27.353 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:39:27.367 - 1000 (System) - ACQ CamoptUserBehaviorManager (partial)
+  11-21 13:39:27.367 - 1000 (System) - REL CamoptUserBehaviorManager
+  11-21 13:39:27.388 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:39:27.500 - 1000 (System) - ACQ WifiSuspend (partial)
+  11-21 13:39:27.509 - 1000 (System) - REL WifiSuspend
+  11-21 13:39:32.359 - 1000 (System) - REL dream:dream
+  11-21 13:39:42.031 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:39:42.034 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:39:42.035 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:39:42.046 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:39:42.046 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:39:42.047 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:39:46.828 - 10127 (com.android.camera) - ACQ *alarm* (partial)
+  11-21 13:39:46.847 - 1000 (System) - REL *alarm*
+  11-21 13:39:46.850 - 10127 (com.android.camera) - ACQ *job*r/#SettingUploadWorker#@androidx.work.systemjobscheduler@com.android.camera/androidx.work.impl.background.systemjob.SystemJobService (partial)
+  11-21 13:39:46.852 - 10127 (com.android.camera) - ACQ *job*r/#SettingUploadWorker#@androidx.work.systemjobscheduler@com.android.camera/androidx.work.impl.background.systemjob.SystemJobService (partial)
+  11-21 13:39:46.863 - 10127 (com.android.camera) - REL *job*r/#SettingUploadWorker#@androidx.work.systemjobscheduler@com.android.camera/androidx.work.impl.background.systemjob.SystemJobService
+  11-21 13:39:47.545 - 10127 (com.android.camera) - REL *job*r/#SettingUploadWorker#@androidx.work.systemjobscheduler@com.android.camera/androidx.work.impl.background.systemjob.SystemJobService
+  11-21 13:40:16.859 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:40:16.873 - 1000 (System) - REL *alarm*
+  11-21 13:40:22.340 - 1000 (System) - ACQ PhoneWindowManager.mPowerKeyWakeLock (partial)
+  11-21 13:40:22.362 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:40:22.363 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:40:22.363 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:40:22.385 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:40:22.385 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:40:22.385 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:40:22.388 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:40:22.389 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:40:22.389 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:40:22.404 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:40:22.413 - 1001 (com.xiaomi.ecc,...) - ACQ RILJ_ACK_WL (partial)
+  11-21 13:40:22.416 - 1001 (com.xiaomi.ecc,...) - ACQ RILJ_ACK_WL (partial)
+  11-21 13:40:22.418 - 10098 (com.qualcomm.qti.cne,...) - ACQ IWLAN_PROXY_WL (partial)
+  11-21 13:40:22.423 - 10098 (com.qualcomm.qti.cne,...) - REL IWLAN_PROXY_WL
+  11-21 13:40:22.425 - 10098 (com.qualcomm.qti.cne,...) - ACQ IWLAN_PROXY_WL (partial)
+  11-21 13:40:22.431 - 10098 (com.qualcomm.qti.cne,...) - REL IWLAN_PROXY_WL
+  11-21 13:40:22.435 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:40:22.435 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:40:22.436 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:40:22.444 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:40:22.445 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:40:22.446 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:40:22.455 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:40:22.455 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:40:22.455 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:40:22.459 - 10098 (com.qualcomm.qti.cne,...) - ACQ IWLAN_PROXY_WL (partial)
+  11-21 13:40:22.460 - 10098 (com.qualcomm.qti.cne,...) - REL IWLAN_PROXY_WL
+  11-21 13:40:22.464 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:40:22.464 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:40:22.465 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:40:22.521 - 1000 (System) - REL PhoneWindowManager.mPowerKeyWakeLock
+  11-21 13:40:22.617 - 1001 (com.xiaomi.ecc,...) - REL RILJ_ACK_WL
+  11-21 13:40:22.646 - 1001 (com.xiaomi.ecc,...) - REL RILJ_ACK_WL
+  11-21 13:40:23.399 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:40:23.417 - 1000 (System) - REL NetworkStats
+  11-21 13:40:46.885 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:40:46.897 - 1000 (System) - REL *alarm*
+  11-21 13:41:00.003 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:41:00.006 - 1000 (System) - REL *alarm*
+  11-21 13:41:11.424 - 1000 (System) - ACQ NetworkStats (partial)
+  11-21 13:41:11.448 - 1000 (System) - REL NetworkStats
+  11-21 13:41:16.907 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:41:16.918 - 1000 (System) - REL *alarm*
+  11-21 13:41:26.323 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:41:26.323 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:41:26.323 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:41:26.326 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:41:26.326 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:41:26.326 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:41:26.341 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:41:26.341 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:41:26.341 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:41:26.343 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:41:26.343 - 1001 (com.xiaomi.ecc,...) - ACQ *telephony-radio* (partial)
+  11-21 13:41:26.343 - 1001 (com.xiaomi.ecc,...) - REL *telephony-radio*
+  11-21 13:41:26.508 - 1000 (System) - ACQ dream:dream (partial)
+  11-21 13:41:26.522 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:41:26.523 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:41:26.524 - 1027 (com.android.nfc,...) - ACQ NfcService:mRoutingWakeLock (partial)
+  11-21 13:41:26.531 - 1000 (System) - ACQ CamoptUserBehaviorManager (partial)
+  11-21 13:41:26.532 - 1000 (System) - REL CamoptUserBehaviorManager
+  11-21 13:41:26.545 - 1027 (com.android.nfc,...) - REL NfcService:mRoutingWakeLock
+  11-21 13:41:26.651 - 1000 (System) - ACQ WifiSuspend (partial)
+  11-21 13:41:26.657 - 1000 (System) - REL WifiSuspend
+  11-21 13:41:31.527 - 1000 (System) - REL dream:dream
+  11-21 13:41:46.928 - 1000 (System) - ACQ *alarm* (partial)
+  11-21 13:41:46.939 - 1000 (System) - REL *alarm*
+  -
+  Events: 796, Time-Resets: 122
+  Buffer, Bytes used: 3071
+  Tag Database: size(128), entries: 115, Bytes used: 12616
+
+Full Wakelock Log:
+Wake Lock Log
+  -
+  Events: 0, Time-Resets: 0
+  Buffer, Bytes used: 0
+  Tag Database: size(16), entries: 0, Bytes used: 128
+
+
+Wakefulness Session Observer:
+default timeout: 60000
+override timeout: -1
+  Wakefulness Session Power Group powerGroupId: 0
+    current wakefulness: 3
+    current user activity event: 2
+    current user activity duration: 93427
+    previous user activity event: 0
+    previous user activity duration: 93975
+    is in override timeout: false
+    mIsInteractive: false
+    current screen policy: 0
+    current screen policy duration: 31026
+    previous screen policy: 2
+    past screen policy duration: 18007
+
+FaceDownDetector:
+  mFaceDown=false
+  mActive=false
+  mLastFlipTime=0
+  mSensorMaxLatencyMicros=2000000
+  mUserInteractionBackoffMillis=60000
+  mPreviousResultTime=0
+  mPreviousResultType=1
+  mMillisSaved=0
+  mZAccelerationThreshold=-9.5
+  mAccelerationThreshold=0.2
+  mTimeThreshold=PT1S
+  mEnabledOverride=true
+AmbientDisplaySuppressionController:
+ ambientDisplaySuppressed=false
+ mSuppressionTokens={}
+ mSuppressions={}
+
+Low Power Standby Controller:
+  mIsActive=false
+  mIsEnabled=false
+  mSupportedConfig=false
+  mEnabledByDefaultConfig=false
+  mStandbyTimeoutConfig=0
+  mEnableCustomPolicy=false
+  Allowed UIDs=[]
+  
+  UID allowed reasons:
+
+ScreenTimeoutOverridePolicy:
+  mScreenTimeoutOverrideConfig=-1
+  mLastAutoReleaseReason=-1
+PowerManagerFlags:
+ enable_early_screen_timeout_detector:                 true (def:true)
+ per_display_wake_by_touch:                            true (def:true)
+ lock_on_unplug:                                       true (def:true)
+ disable_frozen_process_wakelocks:                     true (def:true)
+ partial_sleep_wakelocks:                              true (def:true)
+ separate_timeouts_flicker:                            true (def:true)
+ wait_for_user_boot_complete:                          false (def:false)

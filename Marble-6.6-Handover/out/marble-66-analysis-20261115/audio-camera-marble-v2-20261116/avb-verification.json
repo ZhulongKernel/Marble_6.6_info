@@ -1,0 +1,25 @@
+{
+  "status": "PASS_ALL_AVB_NODES_AND_PAYLOADS_OFFLINE_ONLY",
+  "variants": {
+    "existing-recovery": {
+      "verified_nodes": [
+        "vbmeta",
+        "recovery",
+        "vbmeta_system"
+      ],
+      "root_flags": 0,
+      "recovery_sha256": "5af2485e67ac04310b1f285571509b1adc8af082524cfe9652747a4ac17c0724"
+    },
+    "recovery-v2": {
+      "verified_nodes": [
+        "vbmeta",
+        "recovery",
+        "vbmeta_system"
+      ],
+      "root_flags": 0,
+      "recovery_sha256": "172e747187f8f4f997deee6114a6fed574dddb067be45eb3b101b75da50838db"
+    }
+  },
+  "payload_descriptors_verified": 12,
+  "device_or_bootloader_tested": false
+}

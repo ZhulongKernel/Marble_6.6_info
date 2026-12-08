@@ -1,0 +1,581 @@
+{
+  "status": "OFFLINE_DTB_LAYOUT_TESTED_NOT_PACKAGED_NOT_BOOTED",
+  "current_live": {
+    "address": "0xa7000000",
+    "size": 4194304,
+    "console": 2097152,
+    "pmsg": 2097152,
+    "record": 0
+  },
+  "experiment": {
+    "address": "0xa7000000",
+    "size": 4194304,
+    "record": 1048576,
+    "console": 1048576,
+    "pmsg": 2097152,
+    "mtdoops_pmsg": 2097152
+  },
+  "overlay_count": 9,
+  "matrix_pairs": 36,
+  "applicable_pairs": 17,
+  "all_other_properties_unchanged": true,
+  "based_on_kernel_layout": "fs/pstore/ram.c: dmesg then console then pmsg; drivers/mtd/mtdoops.c locates pmsg from end of reserved region",
+  "limitations": [
+    "prior console data changes layout and may be lost; pmsg address/size and mtdoops node remain unchanged",
+    "RAM persistence across power cycles or hard resets is unproven",
+    "must ensure firmware/bootloader does not depend on old layout",
+    "does not capture an unresponsive kernel without a panic or reset preserving memory",
+    "no on-device test, no boot image or DTBO created"
+  ],
+  "overlays": [
+    {
+      "overlay": 0,
+      "ramoops_node": "/fragment@25/__overlay__/ramoops@0xa7000000",
+      "mtdoops_node": "/fragment@19/__overlay__/mtdoops_pmsg@0xa7000000",
+      "semantic_diff": {
+        "added": {
+          "/fragment@25/__overlay__/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/fragment@25/__overlay__/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      },
+      "sha256": "ce5bfaf5ba0cb1c96a572d8f41ebb631d1d2593db59d89525e21d2915203bb45"
+    },
+    {
+      "overlay": 1,
+      "ramoops_node": "/fragment@27/__overlay__/ramoops@0xa7000000",
+      "mtdoops_node": "/fragment@16/__overlay__/mtdoops_pmsg@0xa7000000",
+      "semantic_diff": {
+        "added": {
+          "/fragment@27/__overlay__/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/fragment@27/__overlay__/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      },
+      "sha256": "982cd64e754fdc62d6b289c23a4200b180000ea52de82c696c89bbaf379f7c07"
+    },
+    {
+      "overlay": 2,
+      "ramoops_node": "/fragment@27/__overlay__/ramoops@0xa7000000",
+      "mtdoops_node": "/fragment@16/__overlay__/mtdoops_pmsg@0xa7000000",
+      "semantic_diff": {
+        "added": {
+          "/fragment@27/__overlay__/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/fragment@27/__overlay__/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      },
+      "sha256": "d87de3ec6fd8ccb49440ce1e79808b771c741c53fb31f7362a7ad530c893368b"
+    },
+    {
+      "overlay": 3,
+      "ramoops_node": "/fragment@27/__overlay__/ramoops@0xa7000000",
+      "mtdoops_node": "/fragment@16/__overlay__/mtdoops_pmsg@0xa7000000",
+      "semantic_diff": {
+        "added": {
+          "/fragment@27/__overlay__/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/fragment@27/__overlay__/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      },
+      "sha256": "efc32f8b07e4ca6d002569d3d89c3e0f5ce5d74fc29647a8fb35ff256ddfbf17"
+    },
+    {
+      "overlay": 4,
+      "ramoops_node": "/fragment@27/__overlay__/ramoops@0xa7000000",
+      "mtdoops_node": "/fragment@16/__overlay__/mtdoops_pmsg@0xa7000000",
+      "semantic_diff": {
+        "added": {
+          "/fragment@27/__overlay__/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/fragment@27/__overlay__/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      },
+      "sha256": "24c34ac4f98897975d106d071364e26ffd7fdad8c7b323e7034cff23485662ab"
+    },
+    {
+      "overlay": 5,
+      "ramoops_node": "/fragment@27/__overlay__/ramoops@0xa7000000",
+      "mtdoops_node": "/fragment@16/__overlay__/mtdoops_pmsg@0xa7000000",
+      "semantic_diff": {
+        "added": {
+          "/fragment@27/__overlay__/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/fragment@27/__overlay__/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      },
+      "sha256": "b53f9618ac63d3af2b09c311a7ac3fac68e64eda87827ad0b418da61495b4e9b"
+    },
+    {
+      "overlay": 6,
+      "ramoops_node": "/fragment@27/__overlay__/ramoops@0xa7000000",
+      "mtdoops_node": "/fragment@16/__overlay__/mtdoops_pmsg@0xa7000000",
+      "semantic_diff": {
+        "added": {
+          "/fragment@27/__overlay__/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/fragment@27/__overlay__/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      },
+      "sha256": "73bdf4dd4d2bacb558761ef410155da8ede761a65bcd4030a412738a366d4b11"
+    },
+    {
+      "overlay": 7,
+      "ramoops_node": "/fragment@25/__overlay__/ramoops@0xa7000000",
+      "mtdoops_node": "/fragment@19/__overlay__/mtdoops_pmsg@0xa7000000",
+      "semantic_diff": {
+        "added": {
+          "/fragment@25/__overlay__/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/fragment@25/__overlay__/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      },
+      "sha256": "a45080904205ec0ff0598095b1afeefffbf452d25cc321ea99ef436e839a26fd"
+    },
+    {
+      "overlay": 8,
+      "ramoops_node": "/fragment@27/__overlay__/ramoops@0xa7000000",
+      "mtdoops_node": "/fragment@16/__overlay__/mtdoops_pmsg@0xa7000000",
+      "semantic_diff": {
+        "added": {
+          "/fragment@27/__overlay__/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/fragment@27/__overlay__/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      },
+      "sha256": "3ac89348740b1f80e57535628d1d7f666df8095d034c88e4f235826b2ca16e47"
+    }
+  ],
+  "matrix": [
+    {
+      "base": 0,
+      "overlay": 0,
+      "applicable": false
+    },
+    {
+      "base": 0,
+      "overlay": 1,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 0,
+      "overlay": 2,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 0,
+      "overlay": 3,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 0,
+      "overlay": 4,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 0,
+      "overlay": 5,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 0,
+      "overlay": 6,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 0,
+      "overlay": 7,
+      "applicable": false
+    },
+    {
+      "base": 0,
+      "overlay": 8,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 1,
+      "overlay": 0,
+      "applicable": false
+    },
+    {
+      "base": 1,
+      "overlay": 1,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 1,
+      "overlay": 2,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 1,
+      "overlay": 3,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 1,
+      "overlay": 4,
+      "applicable": false
+    },
+    {
+      "base": 1,
+      "overlay": 5,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 1,
+      "overlay": 6,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 1,
+      "overlay": 7,
+      "applicable": false
+    },
+    {
+      "base": 1,
+      "overlay": 8,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 2,
+      "overlay": 0,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 2,
+      "overlay": 1,
+      "applicable": false
+    },
+    {
+      "base": 2,
+      "overlay": 2,
+      "applicable": false
+    },
+    {
+      "base": 2,
+      "overlay": 3,
+      "applicable": false
+    },
+    {
+      "base": 2,
+      "overlay": 4,
+      "applicable": false
+    },
+    {
+      "base": 2,
+      "overlay": 5,
+      "applicable": false
+    },
+    {
+      "base": 2,
+      "overlay": 6,
+      "applicable": false
+    },
+    {
+      "base": 2,
+      "overlay": 7,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 2,
+      "overlay": 8,
+      "applicable": false
+    },
+    {
+      "base": 3,
+      "overlay": 0,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 3,
+      "overlay": 1,
+      "applicable": false
+    },
+    {
+      "base": 3,
+      "overlay": 2,
+      "applicable": false
+    },
+    {
+      "base": 3,
+      "overlay": 3,
+      "applicable": false
+    },
+    {
+      "base": 3,
+      "overlay": 4,
+      "applicable": false
+    },
+    {
+      "base": 3,
+      "overlay": 5,
+      "applicable": false
+    },
+    {
+      "base": 3,
+      "overlay": 6,
+      "applicable": false
+    },
+    {
+      "base": 3,
+      "overlay": 7,
+      "applicable": true,
+      "semantic_diff": {
+        "added": {
+          "/reserved-memory/ramoops@0xa7000000/record-size": "00100000"
+        },
+        "removed": {},
+        "changed": {
+          "/reserved-memory/ramoops@0xa7000000/console-size": [
+            "00200000",
+            "00100000"
+          ]
+        }
+      }
+    },
+    {
+      "base": 3,
+      "overlay": 8,
+      "applicable": false
+    }
+  ],
+  "every_merged_delta_exact_ramoops_property_names_verified": true
+}

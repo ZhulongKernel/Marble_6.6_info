@@ -1,0 +1,22 @@
+Checking rebuilt a.img on read-only /dev/loop7
+PASS signed QSEECom module, 104 matching import CRCs across both kernel builds
+Checking rebuilt vendor_dlkm.img on read-only /dev/loop6
+Verifying image /var/tmp/marble-group-c-stage-sib0pto3/vendor_dlkm.img using embedded public key
+vbmeta: Successfully verified footer and NONE vbmeta struct in /var/tmp/marble-group-c-stage-sib0pto3/vendor_dlkm.img
+vendor_dlkm: Successfully verified sha256 hashtree of /var/tmp/marble-group-c-stage-sib0pto3/vendor_dlkm.img for image of 293728256 bytes
+
+Checking rebuilt vendor_dlkm.img on read-only /dev/loop7
+{
+  "variant": "C",
+  "file": "vendor_dlkm_a-r30-listener10-C.img",
+  "sha256": "59d8c48e66f1511295df0e3eb6041e73c8eb0421d40b209be72e1ef478e63b46",
+  "bytes": 310378496,
+  "base_image_sha256": "bac79dfdf5475e689cba6e302304f4f4676bc976b3af6939a1ea2d4311b6a5f7",
+  "module_sha256": "c03bcf98b8a3bb078ff0cdad9744c7895b894b13fa068dbecd5fa343feec4be8",
+  "qseecom_sha256": "d030c3a6942bb4abb0941c2b6c6213cb2b6b0367e7a4a17caccfb6538e36aa93",
+  "import_crcs": 104,
+  "changed_paths": [
+    "lib/modules/smcinvoke_dlkm.ko"
+  ],
+  "inventory_entries": 458
+}

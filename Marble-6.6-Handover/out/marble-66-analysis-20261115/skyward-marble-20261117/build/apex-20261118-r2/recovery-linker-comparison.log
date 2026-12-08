@@ -1,0 +1,32 @@
+DIAG: ramdisk linker and recovery/vendor library paths
+	linux-vdso.so.1 => [vdso] (0x7ee7c110c000)
+CANNOT LINK EXECUTABLE "<WSL_HOME>/skyward-linker-compare.kbDh9D/diag-linker64": library "libvintf.so" not found: needed by main executable
+linker: CANNOT LINK EXECUTABLE "<WSL_HOME>/skyward-linker-compare.kbDh9D/diag-linker64": library "libvintf.so" not found: needed by main executable
+
+DIAG status: 1
+
+APEX: Android 15 linker, bionic and installed system libraries
+	linux-vdso.so.1 => [vdso] (0x7421803b3000)
+	libbase.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/libbase.so (0x74217d481000)
+	libvintf.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/libvintf.so (0x74217d4c6000)
+	libcutils.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/libcutils.so (0x74217d883000)
+	liblog.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/liblog.so (0x74217d65a000)
+	libselinux.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/libselinux.so (0x74217d6d3000)
+	libbinder.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/libbinder.so (0x74216a27e000)
+	libutils.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/libutils.so (0x74217d6a2000)
+	libc++.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/libc++.so (0x74216e4ad000)
+	libc.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/apex/lib64/bionic/libc.so (0x74216c4a8000)
+	libm.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/apex/lib64/bionic/libm.so (0x74217d781000)
+	libdl.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/apex/lib64/bionic/libdl.so (0x74217d417000)
+	libtinyxml2.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/libtinyxml2.so (0x74217d843000)
+	libz.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/libz.so (0x74217d3c5000)
+	libpcre2.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/libpcre2.so (0x74217d5a5000)
+	libpackagelistparser.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/libpackagelistparser.so (0x74217d46a000)
+	libutilscallstack.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/libutilscallstack.so (0x74217d606000)
+	libapexsupport.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/libapexsupport.so (0x74217d749000)
+	libvndksupport.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/libvndksupport.so (0x74217d7fa000)
+	libunwindstack.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/libunwindstack.so (0x742168cb8000)
+	libdl_android.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/apex/lib64/bionic/libdl_android.so (0x74217d733000)
+	liblzma.so => <WSL_HOME>/skyward-linker-compare.kbDh9D/system/system/lib64/liblzma.so (0x74217d80d000)
+APEX status: 0
+Ext4 evidence directory: <WSL_HOME>/skyward-linker-compare.kbDh9D

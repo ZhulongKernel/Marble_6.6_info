@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "compiler_sha256": "dc739fc44bb889146bd47732912cad457200af7de7c2fb5a7509b7a9974d6d67",
+  "expected_entry_hashes": {
+    "init_module": 917620134,
+    "cleanup_module": 2772461324
+  },
+  "positive": {
+    "format": "ARM64 4-byte prefix at function-4 with $d/$x ELF mappings",
+    "typed_functions": 2,
+    "entry_type_hashes": {
+      "init_module": "0x36b1c5a6",
+      "cleanup_module": "0xa540670c"
+    },
+    "runtime_cfi_get_offset": 4,
+    "runtime_validation": false
+  },
+  "negative_rejections": {
+    "same compiler without KCFI": "No actual AArch64 KCFI prefix/mapping pairs: <WSL_HOME>/marble66-root-build-20261116/build/kcfi-fixture/unprotected.o",
+    "zeroed actual CFI hash": "Zero KCFI prefix",
+    "wrong function type hash": "Wrong init_module CFI type hash in <WSL_HOME>/marble66-root-build-20261116/build/kcfi-fixture/protected.o"
+  },
+  "kernel_source_basis": "include/linux/cfi.h cfi_get_offset() returns4 and cfi_get_func_hash reads that preceding u32; no ARM64 override",
+  "scope": "Real ARM64 ELF prefix metadata; proves neither runtime behavior nor every indirect-call path",
+  "data_only_positive": {
+    "format": "Data-only ELF: zero defined functions and no nonzero executable bytes",
+    "typed_functions": 0,
+    "applicability": "No function entry targets exist; CFI prefix not applicable",
+    "runtime_validation": false
+  }
+}

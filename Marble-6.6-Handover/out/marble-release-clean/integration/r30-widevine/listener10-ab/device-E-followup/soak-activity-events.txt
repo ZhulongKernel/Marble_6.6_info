@@ -1,0 +1,211 @@
+         1795340713.798  2312 28244 I snet_event_log: extractNativeLibraries duration: 0ms org.zeroarch.marble.soak
+         1795340714.077  2312  2312 I notification_cancel_all: [1000,2312,org.zeroarch.marble.soak,0,0,0,5,NULL]
+         1795340714.600  2312  9287 I wm_create_activity: [0,243465944,212,org.zeroarch.marble.soak/.PlaybackActivity,NULL,NULL,NULL,268435456]
+         1795340714.673  2312  2935 I am_proc_start: [0,18316,10231,org.zeroarch.marble.soak,next-top-activity,{org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity}]
+         1795340714.721  2312  5465 I am_proc_bound: [0,18316,org.zeroarch.marble.soak]
+         1795340714.913  2312 10464 I wm_restart_activity: [0,243465944,212,org.zeroarch.marble.soak/.PlaybackActivity]
+         1795340714.915  2312 10464 I input_focus: displayId :0, focusApplication has changed to ActivityRecord{243465944 u0 org.zeroarch.marble.soak/.PlaybackActivity t212}
+         1795340714.916  2312 10464 I wm_set_resumed_activity: [0,org.zeroarch.marble.soak/.PlaybackActivity,realStartActivityLocked - onActivityStateChanged]
+         1795340715.038 18316 18316 I auditd  : type=1400 audit(0.0:26507): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_displayfeature_prop:s0" dev="tmpfs" ino=501 scontext=u:r:untrusted_app_34:s0:c231,c256,c512,c768 tcontext=u:object_r:vendor_displayfeature_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340715.176 18316 18316 I wm_on_create_called: [0,243465944,org.zeroarch.marble.soak.PlaybackActivity,performCreate,218]
+         1795340715.177 18316 18316 I wm_on_start_called: [0,243465944,org.zeroarch.marble.soak.PlaybackActivity,handleStartActivity,0]
+         1795340715.186 18316 18316 I wm_on_resume_called: [0,243465944,org.zeroarch.marble.soak.PlaybackActivity,RESUME_ACTIVITY,8]
+         1795340715.239  2312  2884 I input_focus: [Focus request ac9ebdb org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=UpdateInputWindows]
+         1795340715.241  1668  3520 I input_focus: sf.setTransactionState transactionId:9929964392155 focusRequests:ac9ebdb org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340715.238 18316 18316 I auditd  : type=1400 audit(0.0:26508): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c231,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340715.238 18316 18316 I auditd  : type=1400 audit(0.0:26509): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c231,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340715.250 18316 18316 I auditd  : type=1400 audit(0.0:26510): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c231,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340715.250 18316 18316 I auditd  : type=1400 audit(0.0:26511): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c231,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340715.257  1668  3511 I input_focus: sf.updateInputFlinger focusRequest:ac9ebdb org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340715.258  2312 10659 I input_focus: [displayId :0, Focus receive :ac9ebdb org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=setFocusedWindow]
+         1795340715.258  2312 10659 I input_focus: [At display 0,ignore set focus to ac9ebdb org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,because NOT_VISIBLE,from setFocusedWindow.]
+         1795340715.299 18316 18316 I wm_on_top_resumed_gained_called: [243465944,org.zeroarch.marble.soak.PlaybackActivity,topStateChangedWhenResumed]
+         1795340715.299  2312  2603 I sysui_multi_action: [319,61,321,125,322,721,325,1902,757,761,758,7,759,1,806,org.zeroarch.marble.soak,871,org.zeroarch.marble.soak.PlaybackActivity,904,com.android.shell,905,0,945,145,1320,12,1321,1]
+         1795340715.300  2312  2603 I wm_activity_launch_time: [0,243465944,org.zeroarch.marble.soak/.PlaybackActivity,721]
+         1795340715.313  2312  9287 I input_focus: [At display 0,focus update to ac9ebdb org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,from setInputWindows.]
+         1795340715.313  2312  3544 I input_focus: [Focus entering ac9ebdb org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=Window became focusable. Previous reason: NOT_VISIBLE]
+         1795340715.314 18316 18316 I input_focus: ViewRootImpl focus=true for org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340715.330 18316 18316 I input_focus: handleWindowFocusChanged:org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity mView:com.android.internal.policy.DecorView{e7a5ba9 V.E...... R....... 0,0-1080,2400}[PlaybackActivity]
+         1795340715.362 18316 18316 I wm_on_idle_called: org.zeroarch.marble.soak.PlaybackActivity
+         1795340715.433  2312 10464 I pm_critical_info: Uninstall pkg: org.zeroarch.marble.soak u0 flags:2 from u2000/28525 of null
+         1795340715.444  2312  2934 I am_kill : [0,18316,org.zeroarch.marble.soak,0,stop org.zeroarch.marble.soak due to deletePackageX,242120]
+         1795340715.449  2312  2934 I wm_finish_activity: [0,243465944,212,org.zeroarch.marble.soak/.PlaybackActivity,proc died without state saved]
+         1795340715.493  2312  9841 I input_focus: [At display 0,ignore set focus to ac9ebdb org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,because NO_WINDOW,from setInputWindows.]
+         1795340715.811  2312  2312 I notification_cancel_all: [1000,2312,org.zeroarch.marble.soak,0,0,0,5,NULL]
+         1795340716.226  2312  5465 I wm_task_removed: [212,212,0,removeChild, last child = ActivityRecord{243465944 u0 org.zeroarch.marble.soak/.PlaybackActivity t-1 f}} in Task{8410123 #212 type=standard A=10231:org.zeroarch.marble.soak}]
+         1795340740.165  2312 28633 I snet_event_log: extractNativeLibraries duration: 0ms org.zeroarch.marble.soak
+         1795340740.437  2312  2312 I notification_cancel_all: [1000,2312,org.zeroarch.marble.soak,0,0,0,5,NULL]
+         1795340740.872  2312  7581 I wm_create_activity: [0,145382243,214,org.zeroarch.marble.soak/.PlaybackActivity,NULL,NULL,NULL,268435456]
+         1795340740.911  2312  2935 I am_proc_start: [0,18317,10245,org.zeroarch.marble.soak,next-top-activity,{org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity}]
+         1795340740.983  2312 10464 I am_proc_bound: [0,18317,org.zeroarch.marble.soak]
+         1795340741.175  2312  8206 I wm_restart_activity: [0,145382243,214,org.zeroarch.marble.soak/.PlaybackActivity]
+         1795340741.177  2312  8206 I input_focus: displayId :0, focusApplication has changed to ActivityRecord{145382243 u0 org.zeroarch.marble.soak/.PlaybackActivity t214}
+         1795340741.177  2312  8206 I wm_set_resumed_activity: [0,org.zeroarch.marble.soak/.PlaybackActivity,realStartActivityLocked - onActivityStateChanged]
+         1795340741.354 18317 18317 I auditd  : type=1400 audit(0.0:26531): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_displayfeature_prop:s0" dev="tmpfs" ino=501 scontext=u:r:untrusted_app_34:s0:c245,c256,c512,c768 tcontext=u:object_r:vendor_displayfeature_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340741.508 18317 18317 I wm_on_create_called: [0,145382243,org.zeroarch.marble.soak.PlaybackActivity,performCreate,301]
+         1795340741.510 18317 18317 I wm_on_start_called: [0,145382243,org.zeroarch.marble.soak.PlaybackActivity,handleStartActivity,0]
+         1795340741.524 18317 18317 I wm_on_resume_called: [0,145382243,org.zeroarch.marble.soak.PlaybackActivity,RESUME_ACTIVITY,13]
+         1795340741.588  2312  2884 I input_focus: [Focus request 965e973 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=UpdateInputWindows]
+         1795340741.590 18317 18317 I auditd  : type=1400 audit(0.0:26533): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c245,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340741.590 18317 18317 I auditd  : type=1400 audit(0.0:26534): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c245,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340741.597  1668  1868 I input_focus: sf.setTransactionState transactionId:9929964392361 focusRequests:965e973 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340741.600  1668  3511 I input_focus: sf.updateInputFlinger focusRequest:965e973 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340741.600  2312  9852 I input_focus: [displayId :0, Focus receive :965e973 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=setFocusedWindow]
+         1795340741.600  2312  9852 I input_focus: [At display 0,ignore set focus to 965e973 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,because NOT_VISIBLE,from setFocusedWindow.]
+         1795340741.602 18317 18317 I auditd  : type=1400 audit(0.0:26535): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c245,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340741.651 18317 18317 I wm_on_top_resumed_gained_called: [145382243,org.zeroarch.marble.soak.PlaybackActivity,topStateChangedWhenResumed]
+         1795340741.655  2312  2603 I sysui_multi_action: [319,64,321,106,322,800,325,1929,757,761,758,7,759,1,806,org.zeroarch.marble.soak,871,org.zeroarch.marble.soak.PlaybackActivity,904,com.android.shell,905,0,945,133,1320,12,1321,1]
+         1795340741.657  2312  2603 I wm_activity_launch_time: [0,145382243,org.zeroarch.marble.soak/.PlaybackActivity,800]
+         1795340741.668  2312  7581 I input_focus: [At display 0,focus update to 965e973 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,from setInputWindows.]
+         1795340741.668  2312  3544 I input_focus: [Focus entering 965e973 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=Window became focusable. Previous reason: NOT_VISIBLE]
+         1795340741.690 18317 18317 I input_focus: ViewRootImpl focus=true for org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340741.706 18317 18317 I input_focus: handleWindowFocusChanged:org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity mView:com.android.internal.policy.DecorView{e7a5ba9 V.E...... R....... 0,0-1080,2400}[PlaybackActivity]
+         1795340741.725 18317 18317 I wm_on_idle_called: org.zeroarch.marble.soak.PlaybackActivity
+         1795340748.458 18317 18317 I auditd  : type=1400 audit(0.0:26539): avc:  denied  { getopt } for  comm="FinalizerDaemon" path="/dev/socket/usap_pool_primary" scontext=u:r:untrusted_app_34:s0:c245,c256,c512,c768 tcontext=u:r:zygote:s0 tclass=unix_stream_socket permissive=0 app=org.zeroarch.marble.soak
+         1795340803.291  2312 10659 I pm_critical_info: Uninstall pkg: org.zeroarch.marble.soak u0 flags:2 from u2000/29059 of null
+         1795340803.312  2312  2934 I am_kill : [0,18317,org.zeroarch.marble.soak,0,stop org.zeroarch.marble.soak due to deletePackageX,389660]
+         1795340803.443  2312  4407 I input_focus: [At display 0,ignore set focus to 965e973 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,because NO_WINDOW,from setInputWindows.]
+         1795340803.457  2312  2934 I wm_finish_activity: [0,145382243,214,org.zeroarch.marble.soak/.PlaybackActivity,proc died without state saved]
+         1795340803.463  2312  2934 I wm_task_removed: [214,214,0,removeChild, last child = ActivityRecord{145382243 u0 org.zeroarch.marble.soak/.PlaybackActivity t-1 f}} in Task{994d58e #214 type=standard A=10245:org.zeroarch.marble.soak}]
+         1795340803.823  2312  2312 I notification_cancel_all: [1000,2312,org.zeroarch.marble.soak,0,0,0,5,NULL]
+         1795340821.883  2312 29233 I snet_event_log: extractNativeLibraries duration: 0ms org.zeroarch.marble.soak
+         1795340822.169  2312  2312 I notification_cancel_all: [1000,2312,org.zeroarch.marble.soak,0,0,0,5,NULL]
+         1795340822.798  2312  4990 I wm_create_activity: [0,171940060,216,org.zeroarch.marble.soak/.PlaybackActivity,NULL,NULL,NULL,268435456]
+         1795340822.880  2312  2935 I am_proc_start: [0,28571,10252,org.zeroarch.marble.soak,next-top-activity,{org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity}]
+         1795340822.983  2312  2495 I am_proc_bound: [0,28571,org.zeroarch.marble.soak]
+         1795340823.139  2312  3402 I wm_restart_activity: [0,171940060,216,org.zeroarch.marble.soak/.PlaybackActivity]
+         1795340823.140  2312  3402 I input_focus: displayId :0, focusApplication has changed to ActivityRecord{171940060 u0 org.zeroarch.marble.soak/.PlaybackActivity t216}
+         1795340823.142  2312  3402 I wm_set_resumed_activity: [0,org.zeroarch.marble.soak/.PlaybackActivity,realStartActivityLocked - onActivityStateChanged]
+         1795340823.238 28571 28571 I auditd  : type=1400 audit(0.0:26561): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_displayfeature_prop:s0" dev="tmpfs" ino=501 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_displayfeature_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340823.373 28571 28571 I wm_on_create_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,performCreate,206]
+         1795340823.375 28571 28571 I wm_on_start_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,handleStartActivity,0]
+         1795340823.386 28571 28571 I wm_on_resume_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,RESUME_ACTIVITY,10]
+         1795340823.451  2312  2884 I input_focus: [Focus request e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=UpdateInputWindows]
+         1795340823.450 28571 28571 I auditd  : type=1400 audit(0.0:26562): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340823.450 28571 28571 I auditd  : type=1400 audit(0.0:26563): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340823.459  1668  9912 I input_focus: sf.setTransactionState transactionId:9929964392552 focusRequests:e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340823.466  1668  3511 I input_focus: sf.updateInputFlinger focusRequest:e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340823.466  2312  8216 I input_focus: [displayId :0, Focus receive :e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=setFocusedWindow]
+         1795340823.466  2312  8216 I input_focus: [At display 0,ignore set focus to e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,because NO_WINDOW,from setFocusedWindow.]
+         1795340823.466  2312  3402 I input_focus: [At display 0,ignore set focus to e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,because NOT_VISIBLE,from setInputWindows.]
+         1795340823.462 28571 28571 I auditd  : type=1400 audit(0.0:26564): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340823.514 28571 28571 I wm_on_top_resumed_gained_called: [171940060,org.zeroarch.marble.soak.PlaybackActivity,topStateChangedWhenResumed]
+         1795340823.515  2312  2603 I sysui_multi_action: [319,64,321,125,322,732,325,2011,757,761,758,7,759,1,806,org.zeroarch.marble.soak,871,org.zeroarch.marble.soak.PlaybackActivity,904,com.android.shell,905,0,945,206,1320,12,1321,1]
+         1795340823.518  2312  2603 I wm_activity_launch_time: [0,171940060,org.zeroarch.marble.soak/.PlaybackActivity,732]
+         1795340823.523  2312  8216 I input_focus: [At display 0,focus update to e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,from setInputWindows.]
+         1795340823.523  2312  3544 I input_focus: [Focus entering e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=Window became focusable. Previous reason: NOT_VISIBLE]
+         1795340823.525 28571 28571 I input_focus: ViewRootImpl focus=true for org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340823.530 28571 28571 I input_focus: handleWindowFocusChanged:org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity mView:com.android.internal.policy.DecorView{e7a5ba9 V.E...... R.....ID 0,0-1080,2400}[PlaybackActivity]
+         1795340823.579 28571 28571 I wm_on_idle_called: org.zeroarch.marble.soak.PlaybackActivity
+         1795340827.254 28571 28571 I auditd  : type=1400 audit(0.0:26568): avc:  denied  { read } for  comm="ExoPlayer:Playb" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340838.822 28571 28571 I auditd  : type=1400 audit(0.0:26569): avc:  denied  { getopt } for  comm="FinalizerDaemon" path="/dev/socket/usap_pool_primary" scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:r:zygote:s0 tclass=unix_stream_socket permissive=0 app=org.zeroarch.marble.soak
+         1795340961.499  2312  3544 I input_interaction: Interaction with: [e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,{touchableRegion=[0,0][1080,2400], inputConfig=0x0}, PointerEventDispatcher0,[Gesture Monitor] MultiTaskSwitch,[Gesture Monitor] swipe-up,[Gesture Monitor] miui-gesture], on displayId 0
+         1795340987.130  2312  3544 I wm_pause_activity: [0,171940060,org.zeroarch.marble.soak/.PlaybackActivity,userLeaving=true,pauseBackTasks]
+         1795340987.134  2312  3544 I wm_add_to_stopping: [0,171940060,org.zeroarch.marble.soak/.PlaybackActivity,makeInvisible]
+         1795340987.159 28571 28571 I wm_on_top_resumed_lost_called: [171940060,org.zeroarch.marble.soak.PlaybackActivity,topStateChangedWhenResumed]
+         1795340987.191 28571 28571 I wm_on_paused_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,performPause,9]
+         1795340987.288  2312  3544 I input_focus: [Focus leaving e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=Waiting for window because NO_WINDOW]
+         1795340987.291 28571 28571 I input_focus: ViewRootImpl focus=false for org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340987.305 28571 28571 I input_focus: handleWindowFocusChanged:org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity mView:com.android.internal.policy.DecorView{e7a5ba9 V.E...... R....... 0,0-1080,2400 aid=1073741824}[PlaybackActivity]
+         1795340987.449  2312  2628 I am_pss  : [28571,10252,org.zeroarch.marble.soak,250867712,230141952,0,458747904,0,2,27]
+         1795340988.383  2312  8216 I wm_add_to_stopping: [0,171940060,org.zeroarch.marble.soak/.PlaybackActivity,makeInvisible]
+         1795340988.395  2312  2883 I wm_stop_activity: [0,171940060,org.zeroarch.marble.soak/.PlaybackActivity]
+         1795340988.466 28571 28571 I auditd  : type=1400 audit(0.0:26600): avc:  denied  { read } for  comm="ExoPlayer:Place" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340988.466 28571 28571 I auditd  : type=1400 audit(0.0:26601): avc:  denied  { read } for  comm="ExoPlayer:Place" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340988.466 28571 28571 I auditd  : type=1400 audit(0.0:26602): avc:  denied  { read } for  comm="ExoPlayer:Playb" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340988.531 28571 28571 I wm_on_stop_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,STOP_ACTIVITY_ITEM,1]
+         1795340992.394  2312  4771 I input_focus: displayId :0, focusApplication has changed to ActivityRecord{171940060 u0 org.zeroarch.marble.soak/.PlaybackActivity t216}
+         1795340992.398  2312  4771 I wm_set_resumed_activity: [0,org.zeroarch.marble.soak/.PlaybackActivity,resumeTopActivity - onActivityStateChanged]
+         1795340992.402  2312  4771 I wm_resume_activity: [0,171940060,216,org.zeroarch.marble.soak/.PlaybackActivity]
+         1795340992.409 28571 28571 I wm_on_restart_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,,0]
+         1795340992.410 28571 28571 I wm_on_start_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,handleStartActivity,0]
+         1795340992.462 28571 28571 I wm_on_resume_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,RESUME_ACTIVITY,49]
+         1795340992.466 28571 28571 I wm_on_top_resumed_gained_called: [171940060,org.zeroarch.marble.soak.PlaybackActivity,topStateChangedWhenResumed]
+         1795340992.474 28571 28571 I auditd  : type=1400 audit(0.0:26605): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340992.478 28571 28571 I auditd  : type=1400 audit(0.0:26606): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340992.482 28571 28571 I auditd  : type=1400 audit(0.0:26607): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340992.486 28571 28571 I auditd  : type=1400 audit(0.0:26608): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340992.486 28571 28571 I auditd  : type=1400 audit(0.0:26609): avc:  denied  { read } for  comm="ExoPlayer:Playb" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340992.500  2312  2884 I input_focus: [Focus request e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=UpdateInputWindows]
+         1795340992.511 28571 28571 I wm_on_idle_called: org.zeroarch.marble.soak.PlaybackActivity
+         1795340992.523  1668  9912 I input_focus: sf.setTransactionState transactionId:9929964392853 focusRequests:e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340992.529  1668  3511 I input_focus: sf.updateInputFlinger focusRequest:e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340992.530  2312  6455 I input_focus: [displayId :0, Focus receive :e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=setFocusedWindow]
+         1795340992.530  2312  6455 I input_focus: [At display 0,ignore set focus to e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,because NO_WINDOW,from setFocusedWindow.]
+         1795340992.536  2312  2603 I sysui_multi_action: [319,73,321,97,322,193,325,2180,757,761,758,9,759,4,806,org.zeroarch.marble.soak,871,org.zeroarch.marble.soak.PlaybackActivity,904,com.android.shell,905,0,1320,12,1321,1]
+         1795340992.541  2312  4382 I input_focus: [At display 0,ignore set focus to e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,because NOT_VISIBLE,from setInputWindows.]
+         1795340992.576  2312  9903 I input_focus: [At display 0,focus update to e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,from setInputWindows.]
+         1795340992.577  2312  3544 I input_focus: [Focus entering e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=Window became focusable. Previous reason: NOT_VISIBLE]
+         1795340992.587 28571 28571 I input_focus: ViewRootImpl focus=true for org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340992.588 28571 28571 I input_focus: handleWindowFocusChanged:org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity mView:com.android.internal.policy.DecorView{e7a5ba9 V.E...... R....... 0,0-1080,2400 aid=1073741824}[PlaybackActivity]
+         1795340996.683  2312  3544 I input_focus: [Focus leaving e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=setFocusedWindow]
+         1795340996.686 28571 28571 I input_focus: ViewRootImpl focus=false for org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340996.687 28571 28571 I input_focus: handleWindowFocusChanged:org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity mView:com.android.internal.policy.DecorView{e7a5ba9 V.E...... R....... 0,0-1080,2400 aid=1073741824}[PlaybackActivity]
+         1795340997.732 28571 28571 I wm_on_top_resumed_lost_called: [171940060,org.zeroarch.marble.soak.PlaybackActivity,topStateChangedWhenResumed]
+         1795340997.733  2312  3400 I wm_pause_activity: [0,171940060,org.zeroarch.marble.soak/.PlaybackActivity,userLeaving=false,makeInvisible]
+         1795340997.743 28571 28571 I wm_on_paused_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,performPause,6]
+         1795340997.745  2312  9903 I wm_add_to_stopping: [0,171940060,org.zeroarch.marble.soak/.PlaybackActivity,completePauseLocked]
+         1795340997.750  2312  2883 I wm_stop_activity: [0,171940060,org.zeroarch.marble.soak/.PlaybackActivity]
+         1795340997.762 28571 28571 I auditd  : type=1400 audit(0.0:26634): avc:  denied  { read } for  comm="ExoPlayer:Playb" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340997.831 28571 28571 I wm_on_stop_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,STOP_ACTIVITY_ITEM,1]
+         1795340998.984  2312  4382 I input_focus: displayId :0, focusApplication has changed to ActivityRecord{171940060 u0 org.zeroarch.marble.soak/.PlaybackActivity t216}
+         1795340998.986  2312  4382 I wm_set_resumed_activity: [0,org.zeroarch.marble.soak/.PlaybackActivity,resumeTopActivity - onActivityStateChanged]
+         1795340998.989  2312  4382 I wm_resume_activity: [0,171940060,216,org.zeroarch.marble.soak/.PlaybackActivity]
+         1795340998.995 28571 28571 I wm_on_restart_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,,0]
+         1795340998.996 28571 28571 I wm_on_start_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,handleStartActivity,1]
+         1795340999.008 28571 28571 I wm_on_resume_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,RESUME_ACTIVITY,10]
+         1795340999.009 28571 28571 I wm_on_top_resumed_gained_called: [171940060,org.zeroarch.marble.soak.PlaybackActivity,topStateChangedWhenResumed]
+         1795340999.006 28571 28571 I auditd  : type=1400 audit(0.0:26635): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340999.010 28571 28571 I auditd  : type=1400 audit(0.0:26636): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340999.010 28571 28571 I auditd  : type=1400 audit(0.0:26637): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340999.014 28571 28571 I auditd  : type=1400 audit(0.0:26638): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340999.014 28571 28571 I auditd  : type=1400 audit(0.0:26639): avc:  denied  { read } for  comm="ExoPlayer:Playb" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795340999.034 28571 28571 I wm_on_idle_called: org.zeroarch.marble.soak.PlaybackActivity
+         1795340999.066  2312  2884 I input_focus: [Focus request e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=UpdateInputWindows]
+         1795340999.074  1668  1869 I input_focus: sf.setTransactionState transactionId:9929964393161 focusRequests:e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340999.077  1668  3511 I input_focus: sf.updateInputFlinger focusRequest:e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340999.078  2312  4382 I input_focus: [displayId :0, Focus receive :e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=setFocusedWindow]
+         1795340999.078  2312  4382 I input_focus: [At display 0,ignore set focus to e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,because NO_WINDOW,from setFocusedWindow.]
+         1795340999.082  2312  6455 I input_focus: [At display 0,ignore set focus to e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,because NOT_VISIBLE,from setInputWindows.]
+         1795340999.088  2312  2603 I sysui_multi_action: [319,32,321,99,322,119,325,2187,757,761,758,9,759,4,806,org.zeroarch.marble.soak,871,org.zeroarch.marble.soak.PlaybackActivity,904,com.android.shell,905,0,1320,12,1321,1]
+         1795340999.098  2312  5523 I input_focus: [At display 0,focus update to e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,from setInputWindows.]
+         1795340999.098  2312  3544 I input_focus: [Focus entering e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=Window became focusable. Previous reason: NOT_VISIBLE]
+         1795340999.099 28571 28571 I input_focus: ViewRootImpl focus=true for org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795340999.099 28571 28571 I input_focus: handleWindowFocusChanged:org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity mView:com.android.internal.policy.DecorView{e7a5ba9 V.E...... R....... 0,0-1080,2400 aid=1073741824}[PlaybackActivity]
+         1795341000.109  2312  3544 I input_interaction: Interaction with: [e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,{touchableRegion=[0,0][1080,2400], inputConfig=0x0}, PointerEventDispatcher0,[Gesture Monitor] MultiTaskSwitch,[Gesture Monitor] swipe-up,[Gesture Monitor] miui-gesture], on displayId 0
+         1795341088.089  2312  3544 I wm_pause_activity: [0,171940060,org.zeroarch.marble.soak/.PlaybackActivity,userLeaving=true,pauseBackTasks]
+         1795341088.093  2312  3544 I wm_add_to_stopping: [0,171940060,org.zeroarch.marble.soak/.PlaybackActivity,makeInvisible]
+         1795341088.119 28571 28571 I wm_on_top_resumed_lost_called: [171940060,org.zeroarch.marble.soak.PlaybackActivity,topStateChangedWhenResumed]
+         1795341088.133 28571 28571 I wm_on_paused_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,performPause,9]
+         1795341088.197  2312  3544 I input_focus: [Focus leaving e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=Waiting for window because NO_WINDOW]
+         1795341088.201 28571 28571 I input_focus: ViewRootImpl focus=false for org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795341088.204 28571 28571 I input_focus: handleWindowFocusChanged:org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity mView:com.android.internal.policy.DecorView{e7a5ba9 V.E...... R....... 0,0-1080,2400 aid=1073741824}[PlaybackActivity]
+         1795341088.333  2312  2628 I am_pss  : [28571,10252,org.zeroarch.marble.soak,258149376,236007424,0,473518080,0,2,28]
+         1795341089.342  2312  5523 I wm_add_to_stopping: [0,171940060,org.zeroarch.marble.soak/.PlaybackActivity,makeInvisible]
+         1795341089.359  2312  2883 I wm_stop_activity: [0,171940060,org.zeroarch.marble.soak/.PlaybackActivity]
+         1795341089.362 28571 28571 I auditd  : type=1400 audit(0.0:26664): avc:  denied  { read } for  comm="ExoPlayer:Playb" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795341089.410 28571 28571 I wm_on_stop_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,STOP_ACTIVITY_ITEM,0]
+         1795341093.370  2312  5523 I input_focus: displayId :0, focusApplication has changed to ActivityRecord{171940060 u0 org.zeroarch.marble.soak/.PlaybackActivity t216}
+         1795341093.375  2312  5523 I wm_set_resumed_activity: [0,org.zeroarch.marble.soak/.PlaybackActivity,resumeTopActivity - onActivityStateChanged]
+         1795341093.379  2312  5523 I wm_resume_activity: [0,171940060,216,org.zeroarch.marble.soak/.PlaybackActivity]
+         1795341093.386 28571 28571 I wm_on_restart_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,,0]
+         1795341093.387 28571 28571 I wm_on_start_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,handleStartActivity,1]
+         1795341093.416 28571 28571 I wm_on_resume_called: [0,171940060,org.zeroarch.marble.soak.PlaybackActivity,RESUME_ACTIVITY,26]
+         1795341093.419 28571 28571 I wm_on_top_resumed_gained_called: [171940060,org.zeroarch.marble.soak.PlaybackActivity,topStateChangedWhenResumed]
+         1795341093.434 28571 28571 I auditd  : type=1400 audit(0.0:26668): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795341093.438 28571 28571 I auditd  : type=1400 audit(0.0:26669): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795341093.450 28571 28571 I auditd  : type=1400 audit(0.0:26670): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795341093.454 28571 28571 I auditd  : type=1400 audit(0.0:26671): avc:  denied  { read } for  comm="rch.marble.soak" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795341093.454 28571 28571 I auditd  : type=1400 audit(0.0:26672): avc:  denied  { read } for  comm="ExoPlayer:Playb" name="u:object_r:vendor_display_prop:s0" dev="tmpfs" ino=500 scontext=u:r:untrusted_app_34:s0:c252,c256,c512,c768 tcontext=u:object_r:vendor_display_prop:s0 tclass=file permissive=0 app=org.zeroarch.marble.soak
+         1795341093.479 28571 28571 I wm_on_idle_called: org.zeroarch.marble.soak.PlaybackActivity
+         1795341093.500  2312  2884 I input_focus: [Focus request e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=UpdateInputWindows]
+         1795341093.511  1668  9912 I input_focus: sf.setTransactionState transactionId:9929964393550 focusRequests:e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795341093.516  2312  2603 I sysui_multi_action: [319,72,321,142,322,194,325,2281,757,761,758,9,759,4,806,org.zeroarch.marble.soak,871,org.zeroarch.marble.soak.PlaybackActivity,904,com.android.shell,905,0,1320,12,1321,1]
+         1795341093.523  1668  3511 I input_focus: sf.updateInputFlinger focusRequest:e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795341093.523  2312  4407 I input_focus: [displayId :0, Focus receive :e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=setFocusedWindow]
+         1795341093.524  2312  4407 I input_focus: [At display 0,ignore set focus to e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,because NO_WINDOW,from setFocusedWindow.]
+         1795341093.537  2312  5523 I input_focus: [At display 0,ignore set focus to e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,because NOT_VISIBLE,from setInputWindows.]
+         1795341093.562  2312  5523 I input_focus: [At display 0,focus update to e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,from setInputWindows.]
+         1795341093.563  2312  3544 I input_focus: [Focus entering e9e4678 org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity,reason=Window became focusable. Previous reason: NOT_VISIBLE]
+         1795341093.565 28571 28571 I input_focus: ViewRootImpl focus=true for org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity
+         1795341093.566 28571 28571 I input_focus: handleWindowFocusChanged:org.zeroarch.marble.soak/org.zeroarch.marble.soak.PlaybackActivity mView:com.android.internal.policy.DecorView{e7a5ba9 V.E...... R....... 0,0-1080,2400 aid=1073741824}[PlaybackActivity]

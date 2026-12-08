@@ -1,0 +1,13 @@
+{
+  "fixed_local_headers_sha256": {
+    "smcinvoke_object.h": "73cf1b00c352b978ee5276e178fb830a6cd0d51635887e0d142e9d123548c18a",
+    "smci_object.h": "14c0a46c60cc7115dc4284d9ea62bffe860e6ef913e946ef32ae487cdf6ba03a"
+  },
+  "observations": [
+    "Object release op is 0xffff and consumes an Object; retain is 0xfffe",
+    "Counts expose four-bit OI/OO slots",
+    "Headers define Object_NOT_RETAINED/Object_CONSUMED annotations but do not specify cross-world callback transport ownership before ACCEPT or on prequeue errors",
+    "Actual original callback worker releases accepted OI after a dispatched method error; original-callback-probe.json"
+  ],
+  "unresolved": "No proof whether secure caller rolls back OI on kernel kmemdup/txn allocation, invalid/defunct server or timeout before ACCEPT. Do not issue speculative RELEASE on these paths."
+}

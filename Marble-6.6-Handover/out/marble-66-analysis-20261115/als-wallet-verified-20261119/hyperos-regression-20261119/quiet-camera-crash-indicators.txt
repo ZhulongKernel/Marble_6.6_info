@@ -1,0 +1,47 @@
+time=11-19 15:48:38
+[init.svc.cameraserver]: [running]
+[init.svc_debug_pid.cameraserver]: [24322]
+11-19 15:47:11.444  2119 24269 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 24269 (CameraServiceWa), pid 2119 (cameraserver)
+11-19 15:47:11.607 24311 24311 F DEBUG   : Cmdline: /system/bin/cameraserver
+11-19 15:47:11.607 24311 24311 F DEBUG   : pid: 2119, tid: 24269, name: CameraServiceWa  >>> /system/bin/cameraserver <<<
+11-19 15:47:11.607 24311 24311 F DEBUG   : Abort message: 'CameraServiceWatchdog triggering abort during flush'
+11-19 15:47:11.607 24311 24311 F DEBUG   :       #01 pc 00000000001fb0ac  /system/bin/cameraserver (android::CameraServiceWatchdog::threadLoop()+440) (BuildId: 27da03e716040af4925a6224b683fb82)
+11-19 15:47:11.778  1395 24367 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 24367 (HwBinder:1395_2), pid 1395 (vendor.qti.came)
+11-19 15:47:11.973 24388 24388 F DEBUG   : Cmdline: /vendor/bin/hw/vendor.qti.camera.provider@2.7-service_64
+11-19 15:47:11.973 24388 24388 F DEBUG   : pid: 1395, tid: 24367, name: HwBinder:1395_2  >>> /vendor/bin/hw/vendor.qti.camera.provider@2.7-service_64 <<<
+11-19 15:47:11.973 24388 24388 F DEBUG   : Abort message: 'Failed HIDL return status not checked. Usually this happens because of a transport error (error parceling, binder driver, or from unparceling). If you see this in code calling into "Bn" classes in for a HAL server process, then it is likely that the code there is returning transport errors there (as opposed to errors defined within its protocol). Error is: Status(EX_TRANSACTION_FAILED): 'DEAD_OBJECT: ''
+11-19 15:47:11.973 24388 24388 F DEBUG   :       #05 pc 000000000001a9c0  /vendor/lib64/camx.device@3.4-impl.so (android::hardware::camera::device::V3_4::implementation::CameraDeviceSession::ResultBatcher_3_4::invokeProcessCaptureResultCallback_3_4(android::hardware::hidl_vec<android::hardware::camera::device::V3_4::CaptureResult>&, bool)+600) (BuildId: d565192d743b4417879a4e7838954117)
+11-19 15:47:11.973 24388 24388 F DEBUG   :       #06 pc 000000000001a20c  /vendor/lib64/camx.device@3.4-impl.so (android::hardware::camera::device::V3_4::implementation::CameraDeviceSession::ResultBatcher_3_4::processOneCaptureResult_3_4(android::hardware::camera::device::V3_4::CaptureResult&)+232) (BuildId: d565192d743b4417879a4e7838954117)
+11-19 15:47:11.973 24388 24388 F DEBUG   :       #07 pc 00000000000198a8  /vendor/lib64/camx.device@3.4-impl.so (android::hardware::camera::device::V3_4::implementation::CameraDeviceSession::ResultBatcher_3_4::processCaptureResult_3_4(android::hardware::camera::device::V3_4::CaptureResult&)+164) (BuildId: d565192d743b4417879a4e7838954117)
+11-19 15:47:11.973 24388 24388 F DEBUG   :       #08 pc 0000000000015edc  /vendor/lib64/camx.device@3.4-impl.so (android::hardware::camera::device::V3_4::implementation::CameraDeviceSession::sProcessCaptureResult_3_4(camera3_callback_ops const*, camera3_capture_result const*)+996) (BuildId: d565192d743b4417879a4e7838954117)
+11-19 15:47:11.973 24388 24388 F DEBUG   :       #09 pc 000000000003dc48  /vendor/lib64/hw/camera.xiaomi.so (Xiaomi::MiCamExtensionModule::processResult(camera3_capture_result const*, unsigned int)+464) (BuildId: 5e44a4b5b80c7122f052393d996f1383)
+11-19 15:47:11.973 24388 24388 F DEBUG   :       #10 pc 00000000006084b4  /vendor/lib64/hw/camera.qcom.so (CamX::process_capture_result(camera3_callback_ops const*, camera3_capture_result const*)+3788) (BuildId: 5757fb138da9bc396f7bb0d4503f367f)
+11-19 15:47:11.973 24388 24388 F DEBUG   :       #11 pc 0000000000615b14  /vendor/lib64/hw/camera.qcom.so (CamX::HALDevice::ProcessCaptureResult(camera3_device const*, camera3_capture_result const*)+2612) (BuildId: 5757fb138da9bc396f7bb0d4503f367f)
+11-19 15:47:11.973 24388 24388 F DEBUG   :       #12 pc 000000000031f330  /vendor/lib64/hw/com.qti.chi.override.so (ExtensionModule::ReturnFrameworkResult(camera3_capture_result const*, unsigned int)+8584) (BuildId: 4690c562c8c19f97b1acc9443236e64c)
+11-19 15:47:11.973 24388 24388 F DEBUG   :       #13 pc 0000000000399138  /vendor/lib64/hw/com.qti.chi.override.so (Usecase::ReturnFrameworkResult(camera3_capture_result const*, unsigned int)+33248) (BuildId: 4690c562c8c19f97b1acc9443236e64c)
+11-19 15:47:11.973 24388 24388 F DEBUG   :       #14 pc 0000000000418da8  /vendor/lib64/hw/com.qti.chi.override.so (CameraUsecaseBase::ProcessAndReturnFinishedResults()+2784) (BuildId: 4690c562c8c19f97b1acc9443236e64c)
+[  977.046939] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRawForThirdPartyA[1]
+[  977.046959] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRawForThirdPartyA[4]
+[  977.046971] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRawForThirdPartyA[4]
+[  977.046982] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRawForThirdPartyA[4]
+[  977.046993] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRawForThirdPartyA[4]
+[  977.047008] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRawForThirdPartyA[4]
+[  977.047020] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRawForThirdPartyA[4]
+[  977.047034] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRawForThirdPartyA[4]
+[  977.047287] CAM_ERR: CAM-SYNC: cam_sync_get_obj_ref: 372 Error: accessing an uninitialized sync obj = NodeOutputPortFence_RealTimeFeatureZSLPreviewRawForThirdPartyA[14]
+[  977.191199] CAM_ERR: CAM-CRM: __cam_req_mgr_try_cancel_req: 3099 req_id 2 not found in input queue
+[  997.053522] CAM_ERR: CAM-CRM: cam_get_priv: 321 Invalid state:0
+[  997.053526] CAM_ERR: CAM-ISP: __cam_isp_ctx_release_dev_in_top_state: 5841 releasing hw
+[  997.148387] CAM_INFO: CAM-SMMU: cam_smmu_need_force_alloc_cached: 446 force_cache_allocs=1
+[  997.149494] CAM_ERR: CAM-HFI: hfi_send_freq_info: 544 HFI interface not setup
+[  997.174165] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b01 failed with error -2
+[  997.179099] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b02 failed with error -2
+[  997.180854] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b03 failed with error -2
+[  997.183189] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b04 failed with error -2
+[  997.185254] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b05 failed with error -2
+[  997.186989] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b06 failed with error -2
+[  997.188503] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b07 failed with error -2
+[  997.190614] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b08 failed with error -2
+[  997.198634] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b09 failed with error -2
+[  997.200967] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b17 failed with error -2
+[  997.204251] cam-lx7 ac01000.qcom,lx7: Direct firmware load for CAMERA_ICP.b18 failed with error -2

@@ -1,0 +1,151 @@
+--------- beginning of main
+09-17 11:05:21.163   224   224 W init    : type=1400 audit(0.0:62): avc:  denied  { getattr } for  path="/dev/cpuset/cpus" dev="cgroup" ino=8 scontext=u:r:vendor_init:s0 tcontext=u:object_r:cgroup:s0 tclass=file permissive=0
+09-17 11:05:21.163   224   224 W init    : type=1400 audit(0.0:63): avc:  denied  { getattr } for  path="/dev/cpuset/mems" dev="cgroup" ino=9 scontext=u:r:vendor_init:s0 tcontext=u:object_r:cgroup:s0 tclass=file permissive=0
+09-17 11:05:22.807     1     1 W init    : type=1400 audit(0.0:313): avc:  denied  { ioctl } for  path="/mnt/vendor/mi_ext" dev="dm-13" ino=38 ioctlcmd=0x125d scontext=u:r:init:s0 tcontext=u:object_r:system_file:s0 tclass=dir permissive=0
+--------- beginning of system
+09-17 11:05:22.831   868   868 I vold    : Vold 3.0 (the awakening) firing up
+09-17 11:05:22.832   868   868 D vold    : Detected support for: exfat ext4 f2fs vfat
+09-17 11:05:22.833   868   868 I vold    : [libfstab] Using Android DT directory /proc/device-tree/firmware/android/
+09-17 11:05:22.835   868   868 D vold    : VoldNativeService::start() completed OK
+09-17 11:05:22.895   224   224 W init    : type=1400 audit(0.0:351): avc:  denied  { getattr } for  path="/mnt/rescue" dev="sda30" ino=2 scontext=u:r:vendor_init:s0 tcontext=u:object_r:cache_file:s0 tclass=dir permissive=0
+09-17 11:05:23.135   868   868 I vold    : AIDL IBootControl not available, falling back to HIDL.
+09-17 11:05:23.135   868   868 I vold    : Using HIDL version 1.2 of IBootControl
+09-17 11:05:23.147   868   868 D vold    : fscrypt_mount_metadata_encrypted: /data encrypt: 0 format: 0 with null block device: /dev/block/bootdevice/by-name/userdata with zoned 0
+09-17 11:05:23.147   868   868 D vold    : metadata_key_dir/key: /metadata/vold/metadata_encryption/key
+09-17 11:05:23.148   868   868 D vold    : Key exists, using: /metadata/vold/metadata_encryption/key
+09-17 11:05:23.173   868   868 E vold    : mkdir backup dir failed
+09-17 11:05:23.202   868   868 D vold    : Mounting metadata-encrypted filesystem:/data
+09-17 11:05:23.218   868   868 E vold    : [libfs_mgr] Failed to find eua path: No such file or directory
+09-17 11:05:23.218   868   868 I vold    : [libfs_mgr] Running /system/bin/fsck.f2fs -a -c 10000 --debug-cache /dev/block/dm-53
+09-17 11:05:23.324   868   868 I vold    : [libfs_mgr] Running /system/bin/resize.f2fs /dev/block/dm-53
+09-17 11:05:23.324   868   868 I vold    : [libfs_mgr] Setting resize overprovision ratio to 1.0 for /dev/block/mapper/userdata(512G)
+09-17 11:05:23.393   868   868 I vold    : [libfs_mgr] __mount(source=/dev/block/mapper/userdata,target=/data,type=f2fs)=0: Success
+09-17 11:05:23.393   868   868 D vold    : Mounted /data
+09-17 11:05:23.411   868   868 E vold    : write_file_bootprof: Failed to open /proc/bootprof: No such file or directory
+09-17 11:05:23.411   868   868 I vold    : fscrypt_initialize_systemwide_keys
+09-17 11:05:23.411   868   868 E vold    : write_file_bootprof: Failed to open /proc/bootprof: No such file or directory
+09-17 11:05:23.411   868   868 D vold    : Key exists, using: /data/unencrypted/key
+09-17 11:05:23.423   868   868 E vold    : write_file_bootprof: Failed to open /proc/bootprof: No such file or directory
+09-17 11:05:23.423   868   868 E vold    : start backup
+09-17 11:05:23.423   868   868 E vold    : mkdir backup dir failed
+09-17 11:05:23.423   868   868 E vold    : write_file_bootprof: Failed to open /proc/bootprof: No such file or directory
+09-17 11:05:23.464   868   868 D vold    : Installed fscrypt key with ref 18b8810181d636d4b4fadd1a1d7de46f to /data
+09-17 11:05:23.464   868   868 E vold    : write_file_bootprof: Failed to open /proc/bootprof: No such file or directory
+09-17 11:05:23.465   868   868 I vold    : Wrote system DE key reference to:/data/unencrypted/ref
+09-17 11:05:23.465   868   868 E vold    : write_file_bootprof: Failed to open /proc/bootprof: No such file or directory
+09-17 11:05:23.465   868   868 D vold    : Generating wrapped storage key
+09-17 11:05:23.484   868   868 E vold    : write_file_bootprof: Failed to open /proc/bootprof: No such file or directory
+09-17 11:05:23.484   868   868 E vold    : write_file_bootprof: Failed to open /proc/bootprof: No such file or directory
+09-17 11:05:23.525   868   868 D vold    : Installed fscrypt key with ref fb301b322a59e7544e6a80c44e7aea38 to /data
+09-17 11:05:23.525   868   868 E vold    : write_file_bootprof: Failed to open /proc/bootprof: No such file or directory
+09-17 11:05:23.525   868   868 I vold    : Wrote per boot key reference to:/data/unencrypted/per_boot_ref
+09-17 11:05:23.525   868   868 E vold    : write_file_bootprof: Failed to open /proc/bootprof: No such file or directory
+09-17 11:05:23.575   868   868 E vold    : keystore2 Keystore earlyBootEnded returned service specific error: -68
+09-17 11:05:23.766   868   868 E vold    : write_file_bootprof: Failed to open /proc/bootprof: No such file or directory
+09-17 11:05:23.766   868   868 D vold    : fscrypt_init_user0
+09-17 11:05:23.767   868   868 D vold    : Preparing: /data/misc/vold/user_keys
+09-17 11:05:23.768   868   868 D vold    : Preparing: /data/misc/vold/user_keys/ce
+09-17 11:05:23.769   868   868 D vold    : Preparing: /data/misc/vold/user_keys/de
+09-17 11:05:23.781   868   868 E vold    : mkdir backup dir failed
+09-17 11:05:23.822   868   868 D vold    : Installed fscrypt key with ref 70b69f59064f58033d3372d9be1ac3f2 to /data
+09-17 11:05:23.822   868   868 D vold    : Installed de key for user 0
+09-17 11:05:23.822   868   868 D vold    : Skipping non-de-key 0_backup
+09-17 11:05:23.822   868   868 D vold    : Preparing: /data/data
+09-17 11:05:23.823   868   868 D vold    : Preparing: /data/user/0
+09-17 11:05:23.823   868   868 D vold    : Preparing: /data/media/obb
+09-17 11:05:23.823   868   868 D vold    : fscrypt_prepare_user_storage for volume null, user 0, flags 1
+09-17 11:05:23.823   868   868 D vold    : Preparing: /data/system/users/0
+09-17 11:05:23.823   868   868 D vold    : Preparing: /data/misc/profiles/cur/0
+09-17 11:05:23.824   868   868 D vold    : Preparing: /data/system_de/0
+09-17 11:05:23.824   868   868 I vold    : Verified that /data/system_de/0 has the encryption policy 70b69f59064f58033d3372d9be1ac3f2 v2 modes 1/4 flags 0xa
+09-17 11:05:23.824   868   868 D vold    : Preparing: /data/vendor_de/0
+09-17 11:05:23.824   868   868 I vold    : Verified that /data/vendor_de/0 has the encryption policy 70b69f59064f58033d3372d9be1ac3f2 v2 modes 1/4 flags 0xa
+09-17 11:05:23.824   868   868 D vold    : Preparing: /data/misc_de/0
+09-17 11:05:23.824   868   868 I vold    : Verified that /data/misc_de/0 has the encryption policy 70b69f59064f58033d3372d9be1ac3f2 v2 modes 1/4 flags 0xa
+09-17 11:05:23.824   868   868 D vold    : Preparing: /data/user_de/0
+09-17 11:05:23.824   868   868 I vold    : Verified that /data/user_de/0 has the encryption policy 70b69f59064f58033d3372d9be1ac3f2 v2 modes 1/4 flags 0xa
+09-17 11:05:23.824   868   868 D vold    : /system/bin/vold_prepare_subdirs
+09-17 11:05:23.824   868   868 D vold    :     prepare
+09-17 11:05:23.824   868   868 D vold    :     
+09-17 11:05:23.824   868   868 D vold    :     0
+09-17 11:05:23.824   868   868 D vold    :     1
+09-17 11:05:23.842   868   868 E vold    : write_file_bootprof: Failed to open /proc/bootprof: No such file or directory
+11-16 17:34:12.736     1     1 W init    : type=1400 audit(0.0:381): avc:  denied  { getattr } for  name="init.qti.display.sh" dev="dm-9" ino=143851036 scontext=u:r:init:s0 tcontext=u:object_r:vendor_sys_qti_display_exec:s0 tclass=file permissive=0
+11-16 17:34:13.167     1     1 W init    : type=1400 audit(0.0:420): avc:  denied  { write } for  name="discard_max_bytes" dev="sysfs" ino=81856 scontext=u:r:init:s0 tcontext=u:object_r:sysfs_memory:s0 tclass=file permissive=0
+11-16 17:34:14.921   868  1876 E vold    : [ABREUSE] ab_reuse:298: persist.sys.stability.abreuse_status : on 
+11-16 17:34:14.921   868  1876 E vold    : [ABREUSE] ab_reuse:302: ro.vendor.api_level : 31 
+11-16 17:34:14.921   868  1876 E vold    : [ABREUSE] ab_mkdir:188: making path /mnt/reuse ... 
+11-16 17:34:14.921   868  1876 E vold    : [ABREUSE] ab_mkdir:196:  /mnt/reuse make success!
+11-16 17:34:14.921   868  1876 E vold    : [ABREUSE] ab_reuse:331: persist.sys.abreuse.otastatus :  
+11-16 17:34:14.921   868  1876 E vold    : [ABREUSE] ab_reuse:360: ro.boot.slot_suffix : _a 
+11-16 17:34:14.921   868  1876 E vold    : [ABREUSE] ab_reuse:363: This is slot a! 
+11-16 17:34:14.921   868  1876 E vold    : [ABREUSE] ab_reuse:367: table:/product/etc/android_dm_table_b , device:/dev/block/mapper/mireuse_b
+11-16 17:34:14.921   868  1876 E vold    : [ABREUSE] ab_creat_dm:171: arg_ptrs.size : 78
+11-16 17:34:14.944   868  1876 E vold    : [ABREUSE] ab_reuse:387: persist.sys.abreuse.otastatus :  
+11-16 17:34:14.944   868  1876 E vold    : [ABREUSE] ab_mount:237: Android T to U, no need format at first time!
+11-16 17:34:20.165   868   868 W vold    : CLD is not supported on current device!
+11-16 17:34:26.344   868   868 I vold    : onUserAdded: 0
+11-16 17:34:40.361   868  6636 D vold    : idle maintenance stopped
+11-16 17:34:40.378   868  6637 D vold    : stopFlush enter
+11-16 17:34:40.378   868  6637 D vold    : flush process is not running
+11-16 17:34:42.071   868  6717 D vold    : idle maintenance stopped
+11-16 17:34:42.101   868  6722 D vold    : stopFlush enter
+11-16 17:34:42.101   868  6722 D vold    : flush process is not running
+11-16 17:34:47.457   868   868 D vold    : fscrypt_unlock_ce_storage 0
+11-16 17:34:47.457   868   868 D vold    : Skipping non-key miuser_backup
+11-16 17:34:47.457   868   868 D vold    : Trying user CE key /data/misc/vold/user_keys/ce/0/current
+11-16 17:34:47.458   868   868 D vold    : Successfully retrieved key
+11-16 17:34:47.458   868   868 E vold    : secdiscardable backup file not exists
+11-16 17:34:47.458   868   868 E vold    : start update back_ce_key_path
+11-16 17:34:47.459   868  6844 E vold    : mkdir dir_back dir failed/data/misc/vold/user_keys/ce/0/miuser_backup
+11-16 17:34:47.459   868  6844 E vold    : src: /data/misc/vold/user_keys/ce/0/current/encrypted_key dst: /data/misc/vold/user_keys/ce/0/miuser_backup/encrypted_key
+11-16 17:34:47.459   868  6844 E vold    : src: /data/misc/vold/user_keys/ce/0/current/keymaster_key_blob dst: /data/misc/vold/user_keys/ce/0/miuser_backup/keymaster_key_blob
+11-16 17:34:47.459   868  6844 E vold    : source dir not existsrc: /data/misc/vold/user_keys/ce/0/current/keymaster_key_blob
+11-16 17:34:47.459   868  6844 E vold    : src: /data/misc/vold/user_keys/ce/0/current/secdiscardable dst: /data/misc/vold/user_keys/ce/0/miuser_backup/secdiscardable
+11-16 17:34:47.459   868  6844 E vold    : source dir not existsrc: /data/misc/vold/user_keys/ce/0/current/secdiscardable
+11-16 17:34:47.459   868  6844 E vold    : src: /data/misc/vold/user_keys/ce/0/current/stretching dst: /data/misc/vold/user_keys/ce/0/miuser_backup/stretching
+11-16 17:34:47.459   868  6844 E vold    : source dir not existsrc: /data/misc/vold/user_keys/ce/0/current/stretching
+11-16 17:34:47.459   868  6844 E vold    : src: /data/misc/vold/user_keys/ce/0/current/version dst: /data/misc/vold/user_keys/ce/0/miuser_backup/version
+11-16 17:34:47.509   868   868 D vold    : Installed fscrypt key with ref 56af761825ad34c3f8fe94df93d7547c to /data
+11-16 17:34:47.509   868   868 D vold    : Installed CE key for user 0
+11-16 17:34:47.512   868   868 D vold    : fscrypt_prepare_user_storage for volume null, user 0, flags 2
+11-16 17:34:47.512   868   868 D vold    : Preparing: /data/system_ce/0
+11-16 17:34:47.513   868   868 I vold    : Verified that /data/system_ce/0 has the encryption policy 56af761825ad34c3f8fe94df93d7547c v2 modes 1/4 flags 0xa
+11-16 17:34:47.514   868   868 D vold    : Preparing: /data/vendor_ce/0
+11-16 17:34:47.515   868   868 I vold    : Verified that /data/vendor_ce/0 has the encryption policy 56af761825ad34c3f8fe94df93d7547c v2 modes 1/4 flags 0xa
+11-16 17:34:47.516   868   868 D vold    : Preparing: /data/media/0
+11-16 17:34:47.517   868   868 I vold    : Verified that /data/media/0 has the encryption policy 56af761825ad34c3f8fe94df93d7547c v2 modes 1/4 flags 0xa
+11-16 17:34:47.517   868   868 D vold    : Preparing: /data/misc_ce/0
+11-16 17:34:47.517   868   868 I vold    : Verified that /data/misc_ce/0 has the encryption policy 56af761825ad34c3f8fe94df93d7547c v2 modes 1/4 flags 0xa
+11-16 17:34:47.517   868   868 D vold    : Preparing: /data/user/0
+11-16 17:34:47.517   868   868 I vold    : Verified that /data/user/0 has the encryption policy 56af761825ad34c3f8fe94df93d7547c v2 modes 1/4 flags 0xa
+11-16 17:34:47.517   868   868 D vold    : Starting restorecon of /data/system_ce/0
+11-16 17:34:47.522   868   868 D vold    : Finished restorecon of /data/system_ce/0
+11-16 17:34:47.522   868   868 D vold    : Starting restorecon of /data/vendor_ce/0
+11-16 17:34:47.525   868   868 D vold    : Finished restorecon of /data/vendor_ce/0
+11-16 17:34:47.525   868   868 D vold    : Starting restorecon of /data/misc_ce/0
+11-16 17:34:47.527   868   868 D vold    : Finished restorecon of /data/misc_ce/0
+11-16 17:34:47.527   868   868 D vold    : /system/bin/vold_prepare_subdirs
+11-16 17:34:47.527   868   868 D vold    :     prepare
+11-16 17:34:47.527   868   868 D vold    :     
+11-16 17:34:47.527   868   868 D vold    :     0
+11-16 17:34:47.527   868   868 D vold    :     2
+11-16 17:34:47.861   868   868 I vold    : onUserStarted: 0
+11-16 17:34:47.866   868   868 I vold    : Mounting emulated fuse volume
+11-16 17:34:47.875   868   868 I vold    : Bind mounting /data/media to /mnt/pass_through/0/emulated
+11-16 17:34:48.835   868   868 I vold    : fuse-bpf is enabled because /sys/fs/fuse/features/fuse_bpf reads 'supported'
+11-16 17:34:48.835   868   868 I vold    : Setting ro.fuse.bpf.is_running to true
+11-16 17:34:48.835   868   868 I vold    : Configuring read_ahead of /mnt/user/0/emulated fuse filesystem to 256kb
+11-16 17:34:48.835   868   868 I vold    : Writing 256 to /sys/class/bdi/0:253/read_ahead_kb
+11-16 17:34:48.835   868   868 I vold    : Configuring max_ratio of /mnt/user/0/emulated fuse filesystem to 40
+11-16 17:34:48.835   868   868 I vold    : Writing 40 to /sys/class/bdi/0:253/max_ratio
+11-16 17:34:52.744   868  6860 W vold    : CLD is not supported on current device!
+11-16 17:34:52.760   868  6860 W vold    : CLD is not supported on current device!
+11-16 17:36:42.116   868 16851 D vold    : mark task started
+11-16 17:36:42.121 16852 16852 D vold    :  mark Pid = 16852
+11-16 17:36:42.122 16852 16852 E vold    : maxCpuFreq=2496000
+11-16 17:36:42.122 16852 16852 E vold    : maxCpuFreq=2496000
+11-16 17:36:42.123 16852 16852 D vold    : set cpu affinity policy success
+11-16 17:36:42.203 16852 16852 D vold    :  success write all > /sys/block/zram0/idle
+11-16 17:36:42.622   868 16851 D vold    : mark process has been finished in normal with status: 0
+11-16 17:36:42.622   868 16851 D vold    :  listener->onFinished 

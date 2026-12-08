@@ -1,0 +1,8 @@
+[   11.752384] skyward: mounted /mnt/system_ext/apex/com.android.vndk.v32.apex read-only at /apex/com.android.vndk.v32
+[   12.994084] skyward: Marble USB after controller load: Ok(
+[   13.005712] skyward: bring_up: 2 hardware services to prepare
+[   13.036285] skyward: mounted /mnt/system/system/apex/com.android.runtime.apex read-only at /apex/com.android.runtime
+[   13.252711] skyward: AIDL directory: servicemanager state=Some("running") pid=Some("307"); HIDL directory: hwservicemanager state=Some("running") pid=Some("305")
+[   13.253428] skyward: for the phone's keys: start /vendor/bin/hw/android.hardware.security.keymint-service-qti, as system in system drmrpc, ready with android.hardware.security.keymint.IKeyMintDevice/default, registering android.hardware.security.sharedsecret.ISharedSecret/default as well, registering android.hardware.security.secureclock.ISecureClock/default as well, registering android.hardware.security.keymint.IRemotelyProvisionedComponent/default as well
+[   13.361400] SELinux: avc:  denied  { find } for pid=208 uid=0 name=android.hardware.security.keymint.IKeyMintDevice/default scontext=u:r:recovery:s0 tcontext=u:object_r:hal_keymint_service:s0 tclass=service_manager permissive=1
+[   13.417392] SELinux: avc:  denied  { add } for pid=324 uid=1000 name=android.hardware.security.keymint.IKeyMintDevice/default scontext=u:r:recovery:s0 tcontext=u:object_r:hal_keymint_service:s0 tclass=service_manager permissive=1

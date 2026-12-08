@@ -1,0 +1,26 @@
+e725865f-a095-49cd-9ee6-9046f65bb214
+1437.84 4188.26
+# tracer: nop
+#
+# entries-in-buffer/entries-written: 129133/166978   #P:8
+#
+#                                _-----=> irqs-off/BH-disabled
+#                               / _----=> need-resched
+#                              | / _---=> hardirq/softirq
+#                              || / _--=> preempt-depth
+#                              ||| / _-=> migrate-disable
+#                              |||| /     delay
+#           TASK-PID     CPU#  |||||  TIMESTAMP  FUNCTION
+#              | |         |   |||||     |         |
+##### CPU 1 buffer started ####
+##### CPU 3 buffer started ####
+##### CPU 2 buffer started ####
+##### CPU 0 buffer started ####
+##### CPU 6 buffer started ####
+##### CPU 4 buffer started ####
+##### CPU 7 buffer started ####
+ android.hardwar-885     [007] d....    51.847732: scm_in: (__qseecom_scm_call2_locked+0x0/0x21c [qseecom_dlkm]) command=0x30000006
+ android.hardwar-885     [005] .....   707.894697: scm_out: (qseecom_scm_call+0xab0/0xcb8 [qseecom_dlkm] <- __qseecom_scm_call2_locked) ret=-16
+ android.hardwar-885     [005] d....   708.003228: scm_in: (__qseecom_scm_call2_locked+0x0/0x21c [qseecom_dlkm]) command=0x30000006
+ android.hardwar-885     [004] .....  1329.054723: scm_out: (qseecom_scm_call+0xab0/0xcb8 [qseecom_dlkm] <- __qseecom_scm_call2_locked) ret=-16
+ gatekeeper@1.0--964     [006] d....  1387.843893: scm_in: (__qseecom_scm_call2_locked+0x0/0x21c [qseecom_dlkm]) command=0x30000006

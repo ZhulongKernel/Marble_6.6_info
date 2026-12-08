@@ -1,0 +1,23 @@
+Checking rebuilt before.img on read-only /dev/loop6
+Checking rebuilt vendor.img on read-only /dev/loop7
+Verifying image /var/tmp/marble-ssgtzd-runtime-stage-z9g5glsz/vendor.img using embedded public key
+vbmeta: Successfully verified footer and NONE vbmeta struct in /var/tmp/marble-ssgtzd-runtime-stage-z9g5glsz/vendor.img
+vendor: Successfully verified sha256 hash of /var/tmp/marble-ssgtzd-runtime-stage-z9g5glsz/vendor.img for image of 1616949248 bytes
+Checking rebuilt vendor.img on read-only /dev/loop7
+{
+  "target": "vendor_a",
+  "file": "vendor_a-ssgtzd-runtime-provider-ab.img",
+  "size": 1619030016,
+  "sha256": "2ed2595c4fc627855e592298c5b6ec93de1832bd70905212be4c4b86d2d7b5e8",
+  "previous_sha256": "403661cbcb23a0a3ef6a8ed5df252b8a7175f4d08ea4295ed0db63fd831c61b6",
+  "backup_sha256": "e38aaea1fc6c97219bfd560afd760e3dbca0651332ac5fa89104bdefeca6b679",
+  "vbmeta_sha256": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6",
+  "unchanged_vbmeta_flags": 3,
+  "changed_paths": [
+    "bin/ssgtzd"
+  ],
+  "entries_verified": 5147,
+  "ssgtzd_sha256": "5a3e90269f172d20f5cb5ecaf6b9cda19828087f2f1f200e723cd6ac336c002a",
+  "expected_ioctl": "0xc0109803",
+  "device_tested": false
+}

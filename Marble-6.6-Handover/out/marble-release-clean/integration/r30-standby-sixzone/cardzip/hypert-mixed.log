@@ -1,0 +1,19 @@
+Verified original disabled vbmeta is byte-for-byte preserved
+rootless full staged and read back offline
+Traceback (most recent call last):
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-standby-sixzone/cardzip/verify_candidate.py", line 379, in <module>
+    checked(os.geteuid() == 0, 'offline loop-mount test needs WSL root; never run it on the phone')
+    ^^^^^^^^^
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-standby-sixzone/cardzip/verify_candidate.py", line 341, in verify
+    roundtrip = Path(test) / key
+                      ^^^^^^^^^^
+    overwrites[key] = check_overwrite(package, stage, stock, migrated, peer, roundtrip,
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                       env, stage_options, a.output / f"{key}.log",
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-standby-sixzone/cardzip/verify_candidate.py", line 45, in check_overwrite
+    inspect = subprocess.check_output([*cmd, "--inspect"], env=env, text=True).splitlines()
+    checked(inspect and inspect[-1] == mode,
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r30-standby-sixzone/cardzip/verify_candidate.py", line 30, in checked
+    raise RuntimeError(error)
+RuntimeError: migrated fixture did not select overwrite

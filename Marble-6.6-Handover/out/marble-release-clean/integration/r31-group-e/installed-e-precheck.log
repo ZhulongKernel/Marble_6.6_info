@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r31-group-e/verify-installed-e.py", line 130, in <module>
+    replay()
+    ~~~~~~^^
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r31-group-e/verify-installed-e.py", line 113, in replay
+    V["check_staged"](ANALYSIS, source["vendor"], images, OUT)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE_ROOT>/out/marble-release-clean/integration/r31-group-e/verify-release.py", line 125, in check_staged
+    assert private.returncode != 0
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

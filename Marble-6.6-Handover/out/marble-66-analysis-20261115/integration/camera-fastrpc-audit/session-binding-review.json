@@ -1,0 +1,43 @@
+{
+  "status": "OFFLINE_ELF_BINDING_AND_UNSIGNED_GUARD_COMPARISON_COMPLETE_NOT_CAMERA_ROOT_CAUSE",
+  "device_or_frozen_image_changes": false,
+  "static_evidence": "session-binding-static.json",
+  "real_Bionic_GOT_evidence": "session-binding-runtime.json",
+  "real_Bionic_test_scope": "Actual stock Android linker and captured vendor namespace; separate local rootfs, original/proposed RPC library bytes. Each set loads all 3 libraries with ADSP or CDSP first, RTLD_NOW|LOCAL(2) or RTLD_NOW|GLOBAL(258), inspecting actual relocated function pointers. No DSP operation is invoked.",
+  "real_Bionic_test_result": {
+    "cases": 8,
+    "all_exit_zero": true,
+    "stock_owned_GOT_slots_per_case": 18,
+    "new_owned_GOT_slots_per_case": 24,
+    "cross_library_GOT_targets": 0,
+    "limit": "This excludes cross-binding in the tested groups; full camera process symbol graph and all possible dlopen roots are not recreated."
+  },
+  "SONAME_DT_SYMBOLIC": "All 6 original/new libraries retain their distinct correct SONAME. All lack DT_SYMBOLIC. Reviewed remote-session/handle exports remain GLOBAL DEFAULT and have PLT relocations in both generations. This is not a newly introduced distinction.",
+  "actual_consumer_dependency": "Original camera.qcom.so, SNPE DSP/HTP stubs and many camera processing libraries all DT_NEEDED libcdsprpc.so; shared CDSP-library session state can exist in the original system too. See stock-vendor-rpc-consumers.json.",
+  "stock_unsigned_helper": {
+    "file": "stock-libcdsprpc.so",
+    "entry_VA": "0x39c3c",
+    "hlist_pointer_VA": "0x62ad8",
+    "entry_stride": "0x218",
+    "device_field_offset": "0x84",
+    "unsigned_field_offset": "0x180",
+    "guard_VA": "0x39d58..0x39da8",
+    "behavior": "If dev!=-1 and current unsigned != requested, returns 14 without switching; matching current mode returns0. If dev==-1, stores normalized requested mode and returns0.",
+    "evidence": "session-guard-stock-0x39d04.asm"
+  },
+  "new_unsigned_helper": {
+    "file": "prepared-rpc/libcdsprpc.so",
+    "entry_VA": "0x45de8",
+    "hlist_pointer_VA": "0x78120",
+    "entry_stride": "0x278",
+    "device_field_offset": "0xa4",
+    "unsigned_field_offset": "0x1b8",
+    "guard_VA": "0x45f08..0x45fa8",
+    "behavior": "Same signed/unsigned switch protection; mismatch returns5 instead of14, matching mode0, unopened sets mode0/1.",
+    "evidence": "session-guard-new-0x45f7c.asm"
+  },
+  "important_disambiguation": "The old 'Session already open...Request unsigned offload' string at0x23007/reference0x3a290 belongs to set_pd_dump_attribute, not set_unsigned_pd_attribute. It must not be used as unsigned-helper evidence.",
+  "inference": "Attempt6 signed domain3 creation followed by an unsigned request can explain the explicit error5. Because stock has the same protection, it does not establish why the original5.10 camera worked. First-session selection, capability-error behavior/fallback, DSP protocol and exception handling remain separate hypotheses.",
+  "do_not_apply": ["remove unsigned guard", "force an existing signed session to become unsigned", "change SONAME or add DT_SYMBOLIC based only on exported symbol duplication"],
+  "parallel_followup": "root_features reviews actual multi-session kernel/library APIs and original optional camera feature gates."
+}

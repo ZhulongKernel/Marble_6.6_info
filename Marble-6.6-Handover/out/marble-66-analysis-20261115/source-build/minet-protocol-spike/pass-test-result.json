@@ -1,0 +1,27 @@
+{
+  "scope": "HOST_ONLY_THROWAWAY_NO_KERNEL_MODULE_NO_NETWORK",
+  "compiler": "cc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "command": [
+    "/usr/bin/cc",
+    "-std=c11",
+    "-O1",
+    "-g",
+    "-Wall",
+    "-Wextra",
+    "-fsanitize=address,undefined",
+    "-fno-omit-frame-pointer",
+    "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/source-build/minet-protocol-spike/test_protocol.c",
+    "-o",
+    "<WORKSPACE_ROOT>/out/marble-66-analysis-20261115/source-build/minet-protocol-spike/test_protocol"
+  ],
+  "compile_exit": 0,
+  "compile_stdout": "",
+  "compile_stderr": "",
+  "run_exit": 0,
+  "stdout": "PASS stock add/delete vectors, wire report, short/absurd/unsupported/null/unaligned negatives, one-million payload corpus (305760 accepted); no module/network/device code\n",
+  "stderr": "",
+  "inputs": {
+    "test_protocol.c": "d7a7887f4374cd8d09761c2abd99a2724c6cd45499320703e1a738ccf823143f",
+    "protocol.c": "858311e94a833cad5e32ad4e449a9b8a701750d3c63460756ecacab0a290de8d"
+  }
+}

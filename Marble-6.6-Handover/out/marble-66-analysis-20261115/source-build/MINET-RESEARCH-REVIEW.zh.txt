@@ -1,0 +1,51 @@
+minet 隔离协议审查与可行性记录（2026-11-16）
+
+结论：两份社区源码都不能原样并入 Marble 内核。已完成固定 commit 取件、15 文件 Git blob 和 SHA256 核验、原厂 5.10 ELF 与 minetd 的旧协议交叉核对，以及无内核/无网络的用户态消息夹具测试。没有生成、签名或加载 minet 内核模块，没有改变冻结的 441 模块 stage、build、镜像，也没有访问手机。测试通过只限消息解析与序列化，不是驱动可用、服务恢复或睡死修复证明。
+
+1. 来源与声明的许可
+
+dash：Project-Hikari-MewType/android_kernel_xiaomi_dash_device_modules-EX，固定 0bb531a3429272962a05e5bd750c39cb726c2792，drivers/misc/xiaomi/minet 下 Kconfig/Makefile/minet.c 三文件。minet.c 开头声明 GPL-2.0-only，注明复刻 dash OS3.0.305 / Linux6.6.118 模块行为并有意保留已知缺陷。源码提及 STOCK_CONTRACT.md，但本次该 minet 目录清单没有此文件，完整安全契约未取得；不可视为正式厂商源码。
+https://github.com/Project-Hikari-MewType/android_kernel_xiaomi_dash_device_modules-EX/tree/0bb531a3429272962a05e5bd750c39cb726c2792/drivers/misc/xiaomi/minet
+
+dada：klarnet2009/dada-closed-modules，固定 3c6328d3485aa7a630fe39af99f5a7d3e6e4f58e。README 将目标明确为 Xiaomi15/dada/SM8750，所有成果没有设备验证。minet STATUS 的二进制等价说法针对其 OS4 原厂模块；本次没有他们的全部比较输入、工具和原始结果，不能在 Marble 上转用该结论。根 LICENSE 为 GPLv2，README 声明 GPL-2.0、逆向/移植来源；minet_debug.h 自带 GPL-2.0-or-later。minet_tc.c 和 minet_idletimer.c 明确说是其他设备 OS4 的逆向模块，core 的历史说明提到 XRING 模板，但没有取得可独立核对的上游原始源 commit。仓库公开承认存在 forged CRC / stub 等研究方法；本次没有执行这些构建方法、没有沿用伪造 CRC，也没有采用其 ThinLTO defconfig。
+https://github.com/klarnet2009/dada-closed-modules/tree/3c6328d3485aa7a630fe39af99f5a7d3e6e4f58e/ported/minet
+
+以上是可核对的许可和来源声明，不能单凭 SPDX、MODULE_LICENSE 或作者关于原厂许可的说法证明完整权利链。本次没有作分发许可审定；未来分发前还需明确适用条款及原始来源。本次只有本地研究，没有发布这些源或原厂二进制。
+
+2. Marble 原厂协议证据
+
+数据绑定与机器读取结果：minet-protocol-source-audit.json；反汇编：minet-stock-ko-disassembly.txt、minetd-disassembly.txt。5.10 minet.ko 只作读取，不可放入 6.6 镜像。家族结构采用固定 MiCode marble-s-oss commit48952ed36228217531482b39d5bef13e7fd808ec 的 include/net/genetlink.h 解码，Git blob d66f0f397f2ed4765522bb03af21741f81e69d4a 已核验。
+
+真实 minet_genl：version1、maxattr1、n_ops1、n_mcgrps1、netnsok0、parallel_ops0；唯一请求 cmd1，flags1（GENL_ADMIN_PERM），validate3（旧式宽松验证）。minet_event 为唯一组。minet_genl_policy 位于零 BSS；不是具备长度保障的结构化 policy。ELF 的实际 cmd1 handler 在 0x1900..0x1990 用 maxattr1 重解析，attr1 存在才调用 minet_set_app，但没有传入 attr 长度。
+
+请求 attr1：偏移0 u16版本=1；2 u16操作；4 u32数量；8开始 u32 UID数组。操作1增加、2删除、3全部清空。旧 minet_set_app 在0xe48..0xf40逐个访问 UID；不检查 attr1 实际长度。原厂 minetd 的0x6164..0x61ac和0x62fc..0x6348分别形成12字节单UID增/删消息；0x5328..0x5358以cmd1/version1/attr1发送。没有看到此程序需要新增TC命令才能完成旧版流量订阅。
+
+通知 cmd2 / attr1，通过 minet_event 多播。payload头12字节：0 u16版本1、2保留2字节、4 u32UID、8 u16记录数量、10保留2字节。后跟56*N字节。每条：协议u8@0、保留u8@1、family u16@2、peer_port u16@4、host_port u16@6、peer_addr16字节@8、host_addr16字节@24、rx_packets/rx_bytes/tx_packets/tx_bytes四个u32@40/44/48/52。整数为AArch64本地小端，端口已转主机序，地址保持网络字节序的不透明字节。原厂0x814/0x858..0x880/0x89c/0x92c..0x948证明56字节步长、12字节头和cmd/attr；minetd0x698c读UID@4和count@8，0x6820..0x6898按56字节步长消费，从0x6838..0x687c累加四计数。
+
+计数语义不是逐socket完整五元组：match_flow/merge代码按协议、family、peer端口及peer地址归并，host端点不参与匹配，合并时保留先出现的host端点。packet计数+1，byte累加skb->len，四个u32自然回绕；不是64位累计总网络字节。app_flow_stat 0x1664..0x16a8分别在LOCAL_IN增加RX、LOCAL_OUT增加TX。四hook对象真实为IPv4/IPv6 LOCAL_IN priority+1、LOCAL_OUT priority-1，全部正常返回NF_ACCEPT。IPv4远端过滤包括10/8、172.16/12、192.168/16、127/8、169.254/16、多播及全1地址等；IPv6只直接处理头部nexthdr为TCP/UDP的路径，不可自行假定支持扩展头。UID路径包含socket/conntrack角落分支，还需现代6.6 API逐项审查。报告线程等待1250 jiffies后归并发送；本次没有用未核实的旧HZ把它宣称为固定秒数。
+
+3. 直接复用的阻碍和安全问题
+
+两份社区实现将家族扩为maxattr4、请求cmd1/3/5/6，新增TC列表、IDLETIMER及电源通知。Marble旧ELF没有这些命令/符号。不是硬件名称相同就表示协议和生命周期兼容；将这些额外路径一起启用会增加原用户态不需要的行为与故障面。
+
+dash minet.c：minet_set_app约529行信任wire count，没有attr长度；merge_one_app_flow约340..368行在add_new_app失败后仍解引用app，且重复增加计数；流量通知约422..426行只写部分header，保留字段可能把未初始化堆内容发给接收方。最严重的init约1232..1273行：TC初始化、hook注册、线程启动之后，后续失败直接kfree上下文，未回收hook/线程/timer。退出路径也必须先阻止全部命令和回调再释放上下文，不能复制旧实现最后注销family的次序。此处未把未证实的其他问题列为已确认缺陷。
+
+dada minet_core.c约278..331同样在ai分配失败后取ai->flow，且重复增计数；minet_nl.c给cmd1仍只传裸指针；init约925..968亦是晚期失败直接释放全局上下文，未作完整反向回收。minet STATUS的目标二进制等价不能修复这些生命周期问题，也不能代替Marble API/ABI审查。
+
+原厂旧ELF本身的init/exit亦有不足：init.text0xec..0xfc在family注册失败时释放context，先前hook/线程没有对应撤销；exit0x4c..0x5c先释放context再注销family。安全兼容实现应保留明确的消息与流量语义，不能复制有缺陷的内存/回调生命周期。
+
+4. 仅供评审的最小兼容方案
+
+方案A为移植并修复完整社区版本；其TC/IDLETIMER新增路径与旧用户态无实证需求，审查面最大。方案B为独立实现Marble旧cmd1/流量通知，复用当前6.6支持的socket/conntrack/netfilter API，有限资源且不带TC/IDLETIMER。研究建议B，但尚未实现内核驱动或获得独立审查通过。绝不注册只返回成功、不做流量采集的空family。
+
+候选设计约束：只服务init_net；保留GENL_ADMIN_PERM，另保留现有系统SELinux策略；完整检查attr长度、版本、操作、UID数量和上限，所有批量修改失败前不得提交部分状态；CPU存储按实际内核possible CPU分配，不能固定32后悄然丢包；packet路径使用安全header读取与官方UID/conntrack引用接口，禁止5.10结构偏移；hook中只能有限非阻塞分配，OOM只丢本次统计并记诊断计数，不影响网络NF_ACCEPT；worker先从锁内摘出快照，再锁外构造/发送消息；初始化按资源状态逐层反向撤销，任一失败不能留下注册hook、线程、work或family；退出先关闭命令入口并等待在途handler，注销hook并同步在途packet，再停止worker，最后释放全部引用及数据。必须设计明确锁序和卸载竞态测试。
+
+安全差异需公开：拒绝长度错误消息和unknown op；保留字段写0；消息内记录数和总长度不得溢出；限定并报告资源耗尽。单attr数据上限65531字节，因此12+56*N最多1169记录，应按同UID拆分，原厂userspace累加行为提供支持线索，但真实多消息/顺序/丢失恢复仍须针对原程序离线验证。不能把clip或静默假成功当兼容。
+
+额外阻碍：minetd第一个family成功后才查询miwill_genl/miwill_event。此研究只解决第一家族协议证据；还未证明第二家族在当前内核可用。完成minet并不能宣称守护程序完整启动。
+
+5. 已运行测试及边界
+
+minet-protocol-spike为一次性host夹具，不含内核、socket、netlink注册或设备API。测试先在空实现上因真实增UID向量失败（red-test-result.json），然后在研究decoder/encoder上用Ubuntu GCC15.2 -fsanitize=address,undefined实际编译运行通过（pass-test-result.json，无编译警告和sanitizer报错）。覆盖原厂add/delete向量、12+56通知、保留字段清零、短报文、异常count、unsupported版本/op、null、未对齐地址、输出容量不足和size_t极值、1,000,000组确定性输入。消息实现不分配内存，所以没有声称做过内核OOM、线程故障注入或并发/packet测试。
+
+尚需：完整命令/daemon控制流外部复核；补完UID与过滤语义；真实6.6实现和编译；KUnit/隔离VM中OOM及每层init失败/注册失败/卸载竞态/CPU热插拔/锁依赖测试；真实minetd的无设备协议回放；实际模块vermagic、每个导入CRC、仅交付provider闭合、KCFI、同key签名门。独立审查通过前不能交付到主候选。当前结论仍为研究可行、集成阻塞，未证明睡死因果或修复。

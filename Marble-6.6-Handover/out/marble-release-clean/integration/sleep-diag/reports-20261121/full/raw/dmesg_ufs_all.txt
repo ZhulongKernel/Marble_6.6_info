@@ -1,0 +1,317 @@
+1184:[    0.773990] init: Loading module /lib/modules/ufshcd-crypto-qti.ko with args ''
+1185:[    0.778849] init: Loaded kernel module /lib/modules/ufshcd-crypto-qti.ko
+1223:[    0.872200] ufshcd-qcom 1d84000.ufshc: Adding to iommu group 3
+1224:[    0.872476] ufshcd-qcom 1d84000.ufshc: ufshcd_populate_vreg: unable to find vdd-hba-max-microamp
+1225:[    0.872504] ufshcd-qcom 1d84000.ufshc: ufshcd_populate_vreg: Unable to find vccq2-supply regulator, assuming enabled
+1226:[    0.873248] ufshcd-qcom 1d84000.ufshc: ufs_qcom_parse_reg_info: Unable to find qcom,vccq-parent-supply regulator, assuming enabled
+1227:[    0.873251] ufshcd-qcom 1d84000.ufshc: ufs_qcom_parse_reg_info: Unable to find qcom,vccq2-parent-supply regulator, assuming enabled
+1228:[    0.873253] ufshcd-qcom 1d84000.ufshc: vccq or vccq2 parent node is not provided
+1229:[    0.873376] ufshcd-qcom 1d84000.ufshc: Found QC Inline Crypto Engine (ICE) v3.2.1
+1232:[    0.877102] scsi host0: ufshcd
+4717:[    3.489440] ufs_device_wlun 0:0:0:49488: Attached scsi generic sg0 type 30
+18340:[  158.492435] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+18341:[  158.494613] ufshcd-qcom 1d84000.ufshc: ufshcd_intr: Unhandled interrupt 0x00000000 (0x00000404, 0x00000400)
+18352:[  159.068499] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+18353:[  159.070710] ufshcd-qcom 1d84000.ufshc: ufshcd_intr: Unhandled interrupt 0x00000000 (0x00000404, 0x00000400)
+18364:[  159.676514] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+18365:[  159.678725] ufshcd-qcom 1d84000.ufshc: ufshcd_intr: Unhandled interrupt 0x00000000 (0x00000404, 0x00000400)
+18376:[  160.284693] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+18377:[  160.284709] ufshcd-qcom 1d84000.ufshc: link startup failed -110
+18378:[  160.284715] ufshcd-qcom 1d84000.ufshc: UFS Host state=0
+18379:[  160.284722] ufshcd-qcom 1d84000.ufshc: outstanding reqs=0 tasks=0x0
+18380:[  160.284727] ufshcd-qcom 1d84000.ufshc: saved_err=0x0, saved_uic_err=0x0
+18381:[  160.284732] ufshcd-qcom 1d84000.ufshc: Device power mode=1, UIC link state=0
+18382:[  160.284737] ufshcd-qcom 1d84000.ufshc: PM in progress=1, sys. suspended=1
+18383:[  160.284742] ufshcd-qcom 1d84000.ufshc: Auto BKOPS=0, Host self-block=0
+18384:[  160.284747] ufshcd-qcom 1d84000.ufshc: Clk gate=1
+18385:[  160.284750] ufshcd-qcom 1d84000.ufshc: last_hibern8_exit_tstamp at 0 us, hibern8_exit_cnt=689
+18386:[  160.284756] ufshcd-qcom 1d84000.ufshc: last intr at 159759577 us, last intr status=0x400
+18387:[  160.284763] ufshcd-qcom 1d84000.ufshc: error handling flags=0x0, req. abort count=0
+18388:[  160.284768] ufshcd-qcom 1d84000.ufshc: hba->ufs_version=0x300, Host capabilities=0x1587031f, caps=0x138f
+18389:[  160.284773] ufshcd-qcom 1d84000.ufshc: quirks=0x0, dev. quirks=0x140
+18390:[  160.284778] ufshcd-qcom 1d84000.ufshc: UFS dev info: SKhynix  HN8T15DEHKX075   rev A003
+18391:[  160.284784] ufshcd-qcom 1d84000.ufshc: clk: core_clk, rate: 300000000
+18392:[  160.284791] ufshcd-qcom 1d84000.ufshc: clk: core_clk_unipro, rate: 300000000
+18393:[  160.284795] ufshcd-qcom 1d84000.ufshc: clk: core_clk_ice, rate: 300000000
+18404:[  160.284970] ufshcd-qcom 1d84000.ufshc: No record of pa_err
+18405:[  160.284975] ufshcd-qcom 1d84000.ufshc: No record of dl_err
+18406:[  160.284978] ufshcd-qcom 1d84000.ufshc: No record of nl_err
+18407:[  160.284982] ufshcd-qcom 1d84000.ufshc: No record of tl_err
+18408:[  160.284986] ufshcd-qcom 1d84000.ufshc: No record of dme_err
+18409:[  160.284990] ufshcd-qcom 1d84000.ufshc: No record of auto_hibern8_err
+18410:[  160.284994] ufshcd-qcom 1d84000.ufshc: No record of fatal_err
+18411:[  160.284997] ufshcd-qcom 1d84000.ufshc: link_startup_fail[0] = 0xffffff92 at 160284708 us
+18412:[  160.285004] ufshcd-qcom 1d84000.ufshc: link_startup_fail: total cnt=1
+18413:[  160.285009] ufshcd-qcom 1d84000.ufshc: No record of resume_fail
+18414:[  160.285013] ufshcd-qcom 1d84000.ufshc: No record of suspend_fail
+18415:[  160.285018] ufshcd-qcom 1d84000.ufshc: No record of wlun resume_fail
+18416:[  160.285022] ufshcd-qcom 1d84000.ufshc: No record of wlun suspend_fail
+18417:[  160.285026] ufshcd-qcom 1d84000.ufshc: dev_reset[0] = 0x0 at 879687 us
+18418:[  160.285032] ufshcd-qcom 1d84000.ufshc: dev_reset[1] = 0x0 at 157889298 us
+18419:[  160.285037] ufshcd-qcom 1d84000.ufshc: dev_reset: total cnt=2
+18420:[  160.285041] ufshcd-qcom 1d84000.ufshc: No record of host_reset
+18421:[  160.285045] ufshcd-qcom 1d84000.ufshc: No record of task_abort
+18422:[  160.285054] ufshcd-qcom 1d84000.ufshc: HW_H8_ENTER_CNT=0
+18423:[  160.285061] ufshcd-qcom 1d84000.ufshc: HW_H8_EXIT_CNT=0
+18424:[  160.285068] ufshcd-qcom 1d84000.ufshc: SW_H8_ENTER_CNT=0
+18425:[  160.285073] ufshcd-qcom 1d84000.ufshc: SW_H8_EXIT_CNT=0
+18426:[  160.285080] ufshcd-qcom 1d84000.ufshc: SW_AFTER_HW_H8_ENTER_CNT=0
+18833:[  160.299297] ufshcd-qcom 1d84000.ufshc: ufshcd_host_reset_and_restore: Host init failed -110
+18835:[  160.892556] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+18836:[  160.894880] ufshcd-qcom 1d84000.ufshc: ufshcd_intr: Unhandled interrupt 0x00000000 (0x00000404, 0x00000400)
+18847:[  161.500549] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+18848:[  161.501925] ufshcd-qcom 1d84000.ufshc: ufshcd_intr: Unhandled interrupt 0x00000000 (0x00000404, 0x00000400)
+18859:[  162.108623] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+18860:[  162.110821] ufshcd-qcom 1d84000.ufshc: ufshcd_intr: Unhandled interrupt 0x00000000 (0x00000404, 0x00000400)
+18871:[  162.716452] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+18872:[  162.716471] ufshcd-qcom 1d84000.ufshc: link startup failed -110
+18873:[  162.716477] ufshcd-qcom 1d84000.ufshc: UFS Host state=0
+18874:[  162.716483] ufshcd-qcom 1d84000.ufshc: outstanding reqs=0 tasks=0x0
+18875:[  162.716488] ufshcd-qcom 1d84000.ufshc: saved_err=0x0, saved_uic_err=0x0
+18876:[  162.716492] ufshcd-qcom 1d84000.ufshc: Device power mode=1, UIC link state=0
+18877:[  162.716499] ufshcd-qcom 1d84000.ufshc: PM in progress=1, sys. suspended=1
+18878:[  162.716504] ufshcd-qcom 1d84000.ufshc: Auto BKOPS=0, Host self-block=0
+18879:[  162.716510] ufshcd-qcom 1d84000.ufshc: Clk gate=1
+18880:[  162.716514] ufshcd-qcom 1d84000.ufshc: last_hibern8_exit_tstamp at 0 us, hibern8_exit_cnt=689
+18881:[  162.716521] ufshcd-qcom 1d84000.ufshc: last intr at 162191648 us, last intr status=0x400
+18882:[  162.716528] ufshcd-qcom 1d84000.ufshc: error handling flags=0x0, req. abort count=0
+18883:[  162.716533] ufshcd-qcom 1d84000.ufshc: hba->ufs_version=0x300, Host capabilities=0x1587031f, caps=0x138f
+18884:[  162.716540] ufshcd-qcom 1d84000.ufshc: quirks=0x0, dev. quirks=0x140
+18885:[  162.716546] ufshcd-qcom 1d84000.ufshc: UFS dev info: SKhynix  HN8T15DEHKX075   rev A003
+18886:[  162.716553] ufshcd-qcom 1d84000.ufshc: clk: core_clk, rate: 300000000
+18887:[  162.716561] ufshcd-qcom 1d84000.ufshc: clk: core_clk_unipro, rate: 300000000
+18888:[  162.716566] ufshcd-qcom 1d84000.ufshc: clk: core_clk_ice, rate: 300000000
+18899:[  162.716726] ufshcd-qcom 1d84000.ufshc: No record of pa_err
+18900:[  162.716731] ufshcd-qcom 1d84000.ufshc: No record of dl_err
+18901:[  162.716736] ufshcd-qcom 1d84000.ufshc: No record of nl_err
+18902:[  162.716740] ufshcd-qcom 1d84000.ufshc: No record of tl_err
+18903:[  162.716745] ufshcd-qcom 1d84000.ufshc: No record of dme_err
+18904:[  162.716750] ufshcd-qcom 1d84000.ufshc: No record of auto_hibern8_err
+18905:[  162.716756] ufshcd-qcom 1d84000.ufshc: No record of fatal_err
+18906:[  162.716761] ufshcd-qcom 1d84000.ufshc: link_startup_fail[0] = 0xffffff92 at 160284708 us
+18907:[  162.716767] ufshcd-qcom 1d84000.ufshc: link_startup_fail[1] = 0xffffff92 at 162716469 us
+18908:[  162.716774] ufshcd-qcom 1d84000.ufshc: link_startup_fail: total cnt=2
+18909:[  162.716780] ufshcd-qcom 1d84000.ufshc: No record of resume_fail
+18910:[  162.716785] ufshcd-qcom 1d84000.ufshc: No record of suspend_fail
+18911:[  162.716790] ufshcd-qcom 1d84000.ufshc: No record of wlun resume_fail
+18912:[  162.716795] ufshcd-qcom 1d84000.ufshc: No record of wlun suspend_fail
+18913:[  162.716800] ufshcd-qcom 1d84000.ufshc: dev_reset[0] = 0x0 at 879687 us
+18914:[  162.716807] ufshcd-qcom 1d84000.ufshc: dev_reset[1] = 0x0 at 157889298 us
+18915:[  162.716813] ufshcd-qcom 1d84000.ufshc: dev_reset[2] = 0x0 at 160300762 us
+18916:[  162.716819] ufshcd-qcom 1d84000.ufshc: dev_reset: total cnt=3
+18917:[  162.716824] ufshcd-qcom 1d84000.ufshc: host_reset[0] = 0xffffff92 at 160299302 us
+18918:[  162.716831] ufshcd-qcom 1d84000.ufshc: host_reset: total cnt=1
+18919:[  162.716836] ufshcd-qcom 1d84000.ufshc: No record of task_abort
+18920:[  162.716845] ufshcd-qcom 1d84000.ufshc: HW_H8_ENTER_CNT=0
+18921:[  162.716852] ufshcd-qcom 1d84000.ufshc: HW_H8_EXIT_CNT=0
+18922:[  162.716858] ufshcd-qcom 1d84000.ufshc: SW_H8_ENTER_CNT=0
+18923:[  162.716865] ufshcd-qcom 1d84000.ufshc: SW_H8_EXIT_CNT=0
+18924:[  162.716872] ufshcd-qcom 1d84000.ufshc: SW_AFTER_HW_H8_ENTER_CNT=0
+19331:[  162.730959] ufshcd-qcom 1d84000.ufshc: ufshcd_host_reset_and_restore: Host init failed -110
+19334:[  163.324579] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+19335:[  163.326762] ufshcd-qcom 1d84000.ufshc: ufshcd_intr: Unhandled interrupt 0x00000000 (0x00000404, 0x00000400)
+19346:[  163.933416] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+19347:[  163.935593] ufshcd-qcom 1d84000.ufshc: ufshcd_intr: Unhandled interrupt 0x00000000 (0x00000404, 0x00000400)
+19358:[  164.540628] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+19359:[  164.542976] ufshcd-qcom 1d84000.ufshc: ufshcd_intr: Unhandled interrupt 0x00000000 (0x00000404, 0x00000400)
+19370:[  165.148600] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+19371:[  165.148613] ufshcd-qcom 1d84000.ufshc: link startup failed -110
+19372:[  165.148618] ufshcd-qcom 1d84000.ufshc: UFS Host state=0
+19373:[  165.148624] ufshcd-qcom 1d84000.ufshc: outstanding reqs=0 tasks=0x0
+19374:[  165.148629] ufshcd-qcom 1d84000.ufshc: saved_err=0x0, saved_uic_err=0x0
+19375:[  165.148634] ufshcd-qcom 1d84000.ufshc: Device power mode=1, UIC link state=0
+19376:[  165.148638] ufshcd-qcom 1d84000.ufshc: PM in progress=1, sys. suspended=1
+19377:[  165.148642] ufshcd-qcom 1d84000.ufshc: Auto BKOPS=0, Host self-block=0
+19378:[  165.148647] ufshcd-qcom 1d84000.ufshc: Clk gate=1
+19379:[  165.148650] ufshcd-qcom 1d84000.ufshc: last_hibern8_exit_tstamp at 0 us, hibern8_exit_cnt=689
+19380:[  165.148655] ufshcd-qcom 1d84000.ufshc: last intr at 164623394 us, last intr status=0x400
+19381:[  165.148661] ufshcd-qcom 1d84000.ufshc: error handling flags=0x0, req. abort count=0
+19382:[  165.148665] ufshcd-qcom 1d84000.ufshc: hba->ufs_version=0x300, Host capabilities=0x1587031f, caps=0x138f
+19383:[  165.148671] ufshcd-qcom 1d84000.ufshc: quirks=0x0, dev. quirks=0x140
+19384:[  165.148675] ufshcd-qcom 1d84000.ufshc: UFS dev info: SKhynix  HN8T15DEHKX075   rev A003
+19385:[  165.148681] ufshcd-qcom 1d84000.ufshc: clk: core_clk, rate: 300000000
+19386:[  165.148687] ufshcd-qcom 1d84000.ufshc: clk: core_clk_unipro, rate: 300000000
+19387:[  165.148692] ufshcd-qcom 1d84000.ufshc: clk: core_clk_ice, rate: 300000000
+19398:[  165.148866] ufshcd-qcom 1d84000.ufshc: No record of pa_err
+19399:[  165.148871] ufshcd-qcom 1d84000.ufshc: No record of dl_err
+19400:[  165.148874] ufshcd-qcom 1d84000.ufshc: No record of nl_err
+19401:[  165.148878] ufshcd-qcom 1d84000.ufshc: No record of tl_err
+19402:[  165.148881] ufshcd-qcom 1d84000.ufshc: No record of dme_err
+19403:[  165.148885] ufshcd-qcom 1d84000.ufshc: No record of auto_hibern8_err
+19404:[  165.148889] ufshcd-qcom 1d84000.ufshc: No record of fatal_err
+19405:[  165.148893] ufshcd-qcom 1d84000.ufshc: link_startup_fail[0] = 0xffffff92 at 160284708 us
+19406:[  165.148899] ufshcd-qcom 1d84000.ufshc: link_startup_fail[1] = 0xffffff92 at 162716469 us
+19407:[  165.148905] ufshcd-qcom 1d84000.ufshc: link_startup_fail[2] = 0xffffff92 at 165148612 us
+19408:[  165.148910] ufshcd-qcom 1d84000.ufshc: link_startup_fail: total cnt=3
+19409:[  165.148915] ufshcd-qcom 1d84000.ufshc: No record of resume_fail
+19410:[  165.148919] ufshcd-qcom 1d84000.ufshc: No record of suspend_fail
+19411:[  165.148922] ufshcd-qcom 1d84000.ufshc: No record of wlun resume_fail
+19412:[  165.148926] ufshcd-qcom 1d84000.ufshc: No record of wlun suspend_fail
+19413:[  165.148930] ufshcd-qcom 1d84000.ufshc: dev_reset[0] = 0x0 at 879687 us
+19414:[  165.148935] ufshcd-qcom 1d84000.ufshc: dev_reset[1] = 0x0 at 157889298 us
+19415:[  165.148942] ufshcd-qcom 1d84000.ufshc: dev_reset[2] = 0x0 at 160300762 us
+19416:[  165.148946] ufshcd-qcom 1d84000.ufshc: dev_reset[3] = 0x0 at 162732419 us
+19417:[  165.148951] ufshcd-qcom 1d84000.ufshc: dev_reset: total cnt=4
+19418:[  165.148956] ufshcd-qcom 1d84000.ufshc: host_reset[0] = 0xffffff92 at 160299302 us
+19419:[  165.148962] ufshcd-qcom 1d84000.ufshc: host_reset[1] = 0xffffff92 at 162730963 us
+19420:[  165.148967] ufshcd-qcom 1d84000.ufshc: host_reset: total cnt=2
+19421:[  165.148971] ufshcd-qcom 1d84000.ufshc: No record of task_abort
+19422:[  165.148980] ufshcd-qcom 1d84000.ufshc: HW_H8_ENTER_CNT=0
+19423:[  165.148986] ufshcd-qcom 1d84000.ufshc: HW_H8_EXIT_CNT=0
+19424:[  165.148992] ufshcd-qcom 1d84000.ufshc: SW_H8_ENTER_CNT=0
+19425:[  165.148997] ufshcd-qcom 1d84000.ufshc: SW_H8_EXIT_CNT=0
+19426:[  165.149004] ufshcd-qcom 1d84000.ufshc: SW_AFTER_HW_H8_ENTER_CNT=0
+19833:[  165.163188] ufshcd-qcom 1d84000.ufshc: ufshcd_host_reset_and_restore: Host init failed -110
+19835:[  165.756683] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+19836:[  165.759083] ufshcd-qcom 1d84000.ufshc: ufshcd_intr: Unhandled interrupt 0x00000000 (0x00000404, 0x00000400)
+19847:[  166.364570] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+19848:[  166.366916] ufshcd-qcom 1d84000.ufshc: ufshcd_intr: Unhandled interrupt 0x00000000 (0x00000404, 0x00000400)
+19859:[  166.972675] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+19860:[  166.975105] ufshcd-qcom 1d84000.ufshc: ufshcd_intr: Unhandled interrupt 0x00000000 (0x00000404, 0x00000400)
+19871:[  167.580638] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+19872:[  167.580653] ufshcd-qcom 1d84000.ufshc: link startup failed -110
+19873:[  167.580658] ufshcd-qcom 1d84000.ufshc: UFS Host state=0
+19874:[  167.580664] ufshcd-qcom 1d84000.ufshc: outstanding reqs=0 tasks=0x0
+19875:[  167.580669] ufshcd-qcom 1d84000.ufshc: saved_err=0x0, saved_uic_err=0x0
+19876:[  167.580674] ufshcd-qcom 1d84000.ufshc: Device power mode=1, UIC link state=0
+19877:[  167.580678] ufshcd-qcom 1d84000.ufshc: PM in progress=1, sys. suspended=1
+19878:[  167.580683] ufshcd-qcom 1d84000.ufshc: Auto BKOPS=0, Host self-block=0
+19879:[  167.580686] ufshcd-qcom 1d84000.ufshc: Clk gate=1
+19880:[  167.580690] ufshcd-qcom 1d84000.ufshc: last_hibern8_exit_tstamp at 0 us, hibern8_exit_cnt=689
+19881:[  167.580695] ufshcd-qcom 1d84000.ufshc: last intr at 167056133 us, last intr status=0x400
+19882:[  167.580701] ufshcd-qcom 1d84000.ufshc: error handling flags=0x0, req. abort count=0
+19883:[  167.580705] ufshcd-qcom 1d84000.ufshc: hba->ufs_version=0x300, Host capabilities=0x1587031f, caps=0x138f
+19884:[  167.580710] ufshcd-qcom 1d84000.ufshc: quirks=0x0, dev. quirks=0x140
+19885:[  167.580715] ufshcd-qcom 1d84000.ufshc: UFS dev info: SKhynix  HN8T15DEHKX075   rev A003
+19886:[  167.580722] ufshcd-qcom 1d84000.ufshc: clk: core_clk, rate: 300000000
+19887:[  167.580728] ufshcd-qcom 1d84000.ufshc: clk: core_clk_unipro, rate: 300000000
+19888:[  167.580733] ufshcd-qcom 1d84000.ufshc: clk: core_clk_ice, rate: 300000000
+19899:[  167.580885] ufshcd-qcom 1d84000.ufshc: No record of pa_err
+19900:[  167.580889] ufshcd-qcom 1d84000.ufshc: No record of dl_err
+19901:[  167.580893] ufshcd-qcom 1d84000.ufshc: No record of nl_err
+19902:[  167.580896] ufshcd-qcom 1d84000.ufshc: No record of tl_err
+19903:[  167.580900] ufshcd-qcom 1d84000.ufshc: No record of dme_err
+19904:[  167.580903] ufshcd-qcom 1d84000.ufshc: No record of auto_hibern8_err
+19905:[  167.580907] ufshcd-qcom 1d84000.ufshc: No record of fatal_err
+19906:[  167.580910] ufshcd-qcom 1d84000.ufshc: link_startup_fail[0] = 0xffffff92 at 160284708 us
+19907:[  167.580917] ufshcd-qcom 1d84000.ufshc: link_startup_fail[1] = 0xffffff92 at 162716469 us
+19908:[  167.580922] ufshcd-qcom 1d84000.ufshc: link_startup_fail[2] = 0xffffff92 at 165148612 us
+19909:[  167.580927] ufshcd-qcom 1d84000.ufshc: link_startup_fail[3] = 0xffffff92 at 167580651 us
+19910:[  167.580932] ufshcd-qcom 1d84000.ufshc: link_startup_fail: total cnt=4
+19911:[  167.580937] ufshcd-qcom 1d84000.ufshc: No record of resume_fail
+19912:[  167.580940] ufshcd-qcom 1d84000.ufshc: No record of suspend_fail
+19913:[  167.580944] ufshcd-qcom 1d84000.ufshc: No record of wlun resume_fail
+19914:[  167.580948] ufshcd-qcom 1d84000.ufshc: No record of wlun suspend_fail
+19915:[  167.580951] ufshcd-qcom 1d84000.ufshc: dev_reset[0] = 0x0 at 879687 us
+19916:[  167.580957] ufshcd-qcom 1d84000.ufshc: dev_reset[1] = 0x0 at 157889298 us
+19917:[  167.580962] ufshcd-qcom 1d84000.ufshc: dev_reset[2] = 0x0 at 160300762 us
+19918:[  167.580966] ufshcd-qcom 1d84000.ufshc: dev_reset[3] = 0x0 at 162732419 us
+19919:[  167.580972] ufshcd-qcom 1d84000.ufshc: dev_reset[4] = 0x0 at 165164643 us
+19920:[  167.580976] ufshcd-qcom 1d84000.ufshc: dev_reset: total cnt=5
+19921:[  167.580981] ufshcd-qcom 1d84000.ufshc: host_reset[0] = 0xffffff92 at 160299302 us
+19922:[  167.580986] ufshcd-qcom 1d84000.ufshc: host_reset[1] = 0xffffff92 at 162730963 us
+19923:[  167.580991] ufshcd-qcom 1d84000.ufshc: host_reset[2] = 0xffffff92 at 165163191 us
+19924:[  167.580997] ufshcd-qcom 1d84000.ufshc: host_reset: total cnt=3
+19925:[  167.581001] ufshcd-qcom 1d84000.ufshc: No record of task_abort
+19926:[  167.581010] ufshcd-qcom 1d84000.ufshc: HW_H8_ENTER_CNT=0
+19927:[  167.581016] ufshcd-qcom 1d84000.ufshc: HW_H8_EXIT_CNT=0
+19928:[  167.581021] ufshcd-qcom 1d84000.ufshc: SW_H8_ENTER_CNT=0
+19929:[  167.581027] ufshcd-qcom 1d84000.ufshc: SW_H8_EXIT_CNT=0
+19930:[  167.581033] ufshcd-qcom 1d84000.ufshc: SW_AFTER_HW_H8_ENTER_CNT=0
+20337:[  167.595230] ufshcd-qcom 1d84000.ufshc: ufshcd_host_reset_and_restore: Host init failed -110
+20339:[  168.188612] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+20340:[  168.191000] ufshcd-qcom 1d84000.ufshc: ufshcd_intr: Unhandled interrupt 0x00000000 (0x00000404, 0x00000400)
+20351:[  168.796136] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+20352:[  168.797868] ufshcd-qcom 1d84000.ufshc: ufshcd_intr: Unhandled interrupt 0x00000000 (0x00000404, 0x00000400)
+20363:[  169.404680] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+20364:[  169.407158] ufshcd-qcom 1d84000.ufshc: ufshcd_intr: Unhandled interrupt 0x00000000 (0x00000404, 0x00000400)
+20375:[  170.013630] ufshcd-qcom 1d84000.ufshc: uic cmd 0x16 with arg3 0x0 completion timeout
+20376:[  170.013645] ufshcd-qcom 1d84000.ufshc: link startup failed -110
+20377:[  170.013650] ufshcd-qcom 1d84000.ufshc: UFS Host state=0
+20378:[  170.013656] ufshcd-qcom 1d84000.ufshc: outstanding reqs=0 tasks=0x0
+20379:[  170.013661] ufshcd-qcom 1d84000.ufshc: saved_err=0x0, saved_uic_err=0x0
+20380:[  170.013665] ufshcd-qcom 1d84000.ufshc: Device power mode=1, UIC link state=0
+20381:[  170.013669] ufshcd-qcom 1d84000.ufshc: PM in progress=1, sys. suspended=1
+20382:[  170.013674] ufshcd-qcom 1d84000.ufshc: Auto BKOPS=0, Host self-block=0
+20383:[  170.013678] ufshcd-qcom 1d84000.ufshc: Clk gate=1
+20384:[  170.013681] ufshcd-qcom 1d84000.ufshc: last_hibern8_exit_tstamp at 0 us, hibern8_exit_cnt=689
+20385:[  170.013686] ufshcd-qcom 1d84000.ufshc: last intr at 169484436 us, last intr status=0x400
+20386:[  170.013692] ufshcd-qcom 1d84000.ufshc: error handling flags=0x0, req. abort count=0
+20387:[  170.013697] ufshcd-qcom 1d84000.ufshc: hba->ufs_version=0x300, Host capabilities=0x1587031f, caps=0x138f
+20388:[  170.013703] ufshcd-qcom 1d84000.ufshc: quirks=0x0, dev. quirks=0x140
+20389:[  170.013708] ufshcd-qcom 1d84000.ufshc: UFS dev info: SKhynix  HN8T15DEHKX075   rev A003
+20390:[  170.013715] ufshcd-qcom 1d84000.ufshc: clk: core_clk, rate: 300000000
+20391:[  170.013724] ufshcd-qcom 1d84000.ufshc: clk: core_clk_unipro, rate: 300000000
+20392:[  170.013729] ufshcd-qcom 1d84000.ufshc: clk: core_clk_ice, rate: 300000000
+20403:[  170.013916] ufshcd-qcom 1d84000.ufshc: No record of pa_err
+20404:[  170.013920] ufshcd-qcom 1d84000.ufshc: No record of dl_err
+20405:[  170.013925] ufshcd-qcom 1d84000.ufshc: No record of nl_err
+20406:[  170.013929] ufshcd-qcom 1d84000.ufshc: No record of tl_err
+20407:[  170.013933] ufshcd-qcom 1d84000.ufshc: No record of dme_err
+20408:[  170.013937] ufshcd-qcom 1d84000.ufshc: No record of auto_hibern8_err
+20409:[  170.013941] ufshcd-qcom 1d84000.ufshc: No record of fatal_err
+20410:[  170.013946] ufshcd-qcom 1d84000.ufshc: link_startup_fail[0] = 0xffffff92 at 160284708 us
+20411:[  170.013952] ufshcd-qcom 1d84000.ufshc: link_startup_fail[1] = 0xffffff92 at 162716469 us
+20412:[  170.013959] ufshcd-qcom 1d84000.ufshc: link_startup_fail[2] = 0xffffff92 at 165148612 us
+20413:[  170.013964] ufshcd-qcom 1d84000.ufshc: link_startup_fail[3] = 0xffffff92 at 167580651 us
+20414:[  170.013970] ufshcd-qcom 1d84000.ufshc: link_startup_fail[4] = 0xffffff92 at 170013643 us
+20415:[  170.013975] ufshcd-qcom 1d84000.ufshc: link_startup_fail: total cnt=5
+20416:[  170.013980] ufshcd-qcom 1d84000.ufshc: No record of resume_fail
+20417:[  170.013984] ufshcd-qcom 1d84000.ufshc: No record of suspend_fail
+20418:[  170.013988] ufshcd-qcom 1d84000.ufshc: No record of wlun resume_fail
+20419:[  170.013993] ufshcd-qcom 1d84000.ufshc: No record of wlun suspend_fail
+20420:[  170.013996] ufshcd-qcom 1d84000.ufshc: dev_reset[0] = 0x0 at 879687 us
+20421:[  170.014002] ufshcd-qcom 1d84000.ufshc: dev_reset[1] = 0x0 at 157889298 us
+20422:[  170.014008] ufshcd-qcom 1d84000.ufshc: dev_reset[2] = 0x0 at 160300762 us
+20423:[  170.014013] ufshcd-qcom 1d84000.ufshc: dev_reset[3] = 0x0 at 162732419 us
+20424:[  170.014019] ufshcd-qcom 1d84000.ufshc: dev_reset[4] = 0x0 at 165164643 us
+20425:[  170.014024] ufshcd-qcom 1d84000.ufshc: dev_reset[5] = 0x0 at 167596690 us
+20426:[  170.014029] ufshcd-qcom 1d84000.ufshc: dev_reset: total cnt=6
+20427:[  170.014034] ufshcd-qcom 1d84000.ufshc: host_reset[0] = 0xffffff92 at 160299302 us
+20428:[  170.014040] ufshcd-qcom 1d84000.ufshc: host_reset[1] = 0xffffff92 at 162730963 us
+20429:[  170.014045] ufshcd-qcom 1d84000.ufshc: host_reset[2] = 0xffffff92 at 165163191 us
+20430:[  170.014050] ufshcd-qcom 1d84000.ufshc: host_reset[3] = 0xffffff92 at 167595234 us
+20431:[  170.014055] ufshcd-qcom 1d84000.ufshc: host_reset: total cnt=4
+20432:[  170.014059] ufshcd-qcom 1d84000.ufshc: No record of task_abort
+20433:[  170.014068] ufshcd-qcom 1d84000.ufshc: HW_H8_ENTER_CNT=0
+20434:[  170.014074] ufshcd-qcom 1d84000.ufshc: HW_H8_EXIT_CNT=0
+20435:[  170.014080] ufshcd-qcom 1d84000.ufshc: SW_H8_ENTER_CNT=0
+20436:[  170.014086] ufshcd-qcom 1d84000.ufshc: SW_H8_EXIT_CNT=0
+20437:[  170.014092] ufshcd-qcom 1d84000.ufshc: SW_AFTER_HW_H8_ENTER_CNT=0
+20844:[  170.028338] ufshcd-qcom 1d84000.ufshc: ufshcd_host_reset_and_restore: Host init failed -110
+20845:[  170.028369] ufs_device_wlun 0:0:0:49488: ufshcd_wl_resume failed: -110
+20846:[  170.028376] ufs_device_wlun 0:0:0:49488: PM: dpm_run_callback(): scsi_bus_resume+0x0/0xc4 returns -110
+20847:[  170.028480] ufs_device_wlun 0:0:0:49488: PM: failed to resume async: error -110
+22386:[  311.871448] ufshcd-qcom 1d84000.ufshc: ufshcd_clkscale_enable_store: failed to scale clocks up -16
+27967:[  632.028591] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+28001:[  633.531431] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+28022:[  635.035030] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+28023:[  635.035104] ufshcd-qcom 1d84000.ufshc: ufshcd_read_desc_param: Failed reading descriptor. desc_id 9, desc_index 0, param_offset 2, ret -11
+28083:[  636.540147] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+28084:[  638.044373] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+28152:[  639.549743] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+28153:[  639.549828] ufshcd-qcom 1d84000.ufshc: ufshcd_read_desc_param: Failed reading descriptor. desc_id 9, desc_index 0, param_offset 3, ret -11
+28189:[  641.051384] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+28197:[  642.556383] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+28255:[  644.058879] ufshcd-qcom 1d84000.ufshc: __ufshcd_query_descriptor: opcode 0x01 for idn 9 failed, index 0, err = -11
+28256:[  644.058916] ufshcd-qcom 1d84000.ufshc: ufshcd_read_desc_param: Failed reading descriptor. desc_id 9, desc_index 0, param_offset 4, ret -11
+28264:[  645.723030] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 3 failed, index 0, err = -11
+28318:[  647.228203] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 5 failed, index 0, err = -11
+28341:[  648.731332] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 0 failed, index 0, err = -11
+28377:[  650.236003] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 11 failed, index 0, err = -11
+28437:[  651.740299] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 2 failed, index 0, err = -11
+28442:[  653.243420] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 13 failed, index 0, err = -11
+28484:[  654.748193] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 14 failed, index 0, err = -11
+28512:[  656.250948] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 20 failed, index 0, err = -11
+28526:[  657.754878] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 7 failed, index 0, err = -11
+28569:[  659.258830] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 8 failed, index 0, err = -11
+28592:[  660.762854] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 12 failed, index 0, err = -11
+28620:[  662.268383] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 4 failed, index 0, err = -11
+28653:[  663.770924] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 22 failed, index 0, err = -11
+28695:[  665.274926] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 21 failed, index 0, err = -11
+28739:[  666.779076] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 6 failed, index 0, err = -11
+28744:[  668.283005] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 10 failed, index 0, err = -11
+28782:[  669.788210] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 29 failed, index 0, err = -11
+28811:[  671.291114] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 31 failed, index 0, err = -11
+28834:[  672.795331] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 28 failed, index 0, err = -11
+28868:[  674.299017] ufshcd-qcom 1d84000.ufshc: ufshcd_query_attr: opcode 0x03 for idn 30 failed, index 0, err = -11

@@ -1,0 +1,26 @@
+2026-11-20T16:43:54+08:00
+Linux localhost 6.6.144-4k-marble-r1 #3 SMP PREEMPT Thu Nov 19 19:59:45 CST 2026 aarch64 Toybox
+Linux version 6.6.144-4k-marble-r1 (build@marble) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #3 SMP PREEMPT Thu Nov 19 19:59:45 CST 2026
+/proc/sys/kernel/tainted: 4612
+/proc/sys/kernel/osrelease: 6.6.144-4k-marble-r1
+/proc/sys/kernel/ostype: Linux
+/proc/sys/kernel/version: #3 SMP PREEMPT Thu Nov 19 19:59:45 CST 2026
+ro.build.version.incremental=OS3.0.5.0.VMRCNXM
+ro.boot.slot_suffix=_a
+ro.boot.verifiedbootstate=green
+ro.boot.vbmeta.device_state=locked
+ro.boot.flash.locked=1
+ro.boot.veritymode=enforcing
+ro.build.tags=release-keys
+ro.build.type=user
+persist.vendor.sys.pay.widevine=2
+androidboot.verifiedbootstate = "orange"
+androidboot.vbmeta.avb_version = "1.0"
+androidboot.vbmeta.device_state = "unlocked"
+androidboot.veritymode = "enforcing"
+DM,FC    Y android.hardware.drm@1.4::ICryptoFactory/widevine                                                      0/6        1305   
+DM,FC    Y android.hardware.drm@1.4::IDrmFactory/widevine                                                         0/6        1305   
+Can't find service: media.drm
+system         828     1   11116288   4080 sigsuspend          0 S qseecomd
+media         1305     1   10952052  10228 binder_thread_read  0 S android.hardware.drm@1.4-service.widevine
+[    0.505035] pinctrl_waipio: loading out-of-tree module taints kernel.

@@ -1,0 +1,29 @@
+Verifying image <WSL_HOME>/marble-verified-20261119/seccomp-boot-signed/boot.img using key at <WSL_HOME>/marble-verified-20261119/keys/avb-test-rsa2048.pem
+vbmeta: Successfully verified footer and SHA256_RSA2048 vbmeta struct in <WSL_HOME>/marble-verified-20261119/seccomp-boot-signed/boot.img
+boot: Successfully verified sha256 hash of <WSL_HOME>/marble-verified-20261119/seccomp-boot-signed/boot.img for image of 52465664 bytes
+boot: Successfully verified sha256 hash of <WSL_HOME>/marble-verified-20261119/seccomp-boot-signed/boot.img for image of 52465664 bytes
+{
+  "scope": "boot",
+  "status": "SIGNATURE_AND_PAYLOAD_VERIFIED_OFFLINE",
+  "outputs": {
+    "boot_a.img": {
+      "sha256": "561e3d5b2a26241852937165ba2481c0cd29393d66d02585b37b9d539f61eb5c",
+      "bytes": 201326592
+    },
+    "vbmeta_a.img": {
+      "sha256": "a2928aab1365378ea6fc247803560b22bbda5f0cce35496b3e35f894e92510d2",
+      "bytes": 131072
+    }
+  },
+  "same_root_key_used_by_live_baseline": true,
+  "root_flags": 0,
+  "changed_descriptors": [
+    "boot"
+  ],
+  "device_tested": false,
+  "rollback": {
+    "boot_a.img": "a5cabaccd441e3a20712c8bdae99ce64bd9f476a48d0ca075c6ba52869945dda",
+    "vbmeta_a.img": "c67f1b0f32b4f814030b3c6746ea6a9789f57e48b27483f7bdb80a3bcb6743ca"
+  },
+  "ramdisk_and_other_boot_header_fields_preserved": true
+}

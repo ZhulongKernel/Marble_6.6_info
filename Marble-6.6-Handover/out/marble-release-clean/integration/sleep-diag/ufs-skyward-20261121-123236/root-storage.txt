@@ -1,0 +1,76 @@
+=== identity ===
+Sat Nov 21 12:32:35 CST 2026
+ee7fbfdf-770b-4e91-8bb5-9c5d8476ffbf
+282.94 2038.36
+OS4.0.6.0.XPCCNXM
+reboot,
+reboot,
+6.6.144-4k-marble-r1
+=== persisted kernel logs ===
+total 0
+dr-xr-x---  2 system log  0 1970-09-22 05:59 .
+drwxr-xr-x 11 root   root 0 1970-01-01 08:00 ..
+=== scsi and controller ===
+/sys/class/scsi_host/host0/proc_name=ufshcd
+/sys/class/scsi_host/host0/state=running
+/sys/class/scsi_host/host0/host_busy=0
+/sys/class/scsi_host/host0/eh_deadline=off
+/sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc
+/sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc/power/control=auto
+/sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc/power/runtime_status=active
+/sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc/power/runtime_active_time=282687
+/sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc/power/runtime_suspended_time=0
+/sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc/clkgate_enable=1
+/sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc/auto_hibern8=5000
+/sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc/rpm_lvl=3
+/sys/bus/platform/drivers/ufshcd-qcom/1d84000.ufshc/spm_lvl=3
+/sys/bus/platform/drivers/ufshcd-qcom/module
+=== mappings / counters ===
+/dev/block/by-name/metadata /metadata ext4 rw,seclabel,nosuid,nodev,noatime,discard 0 0
+/dev/block/dm-2 /product erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/dm-5 /vendor erofs ro,seclabel,relatime,user_xattr,acl,cache_strategy=readaround 0 0
+/dev/block/dm-51 /data f2fs rw,lazytime,seclabel,nosuid,nodev,noatime,background_gc=on,gc_merge,discard,discard_unit=block,user_xattr,inline_xattr,acl,inline_data,inline_dentry,flush_merge,barrier,extent_cache,age_extent_cache,mode=adaptive,active_logs=6,reserve_root=32768,reserve_node=0,resuid=0,resgid=1065,inlinecrypt,alloc_mode=default,checkpoint_merge,fsync_mode=nobarrier,atgc,memory=normal,errors=continue,lookup_mode=perf 0 0
+142:      35819       1736      33759          0       3064          0          0          0     GICv3 297 Level     ufshcd
+   8       0 sda 36099 9215 6718744 18184 5864 58 673520 6763 0 8040 144780 55157 1 471770592 119699 336 132
+ 259      17 sda33 20283 8876 2552664 8798 5809 1 672672 6705 0 6632 135195 55088 1 471655832 119690 0 0
+=== saved Recovery logs (names) ===
+skyward-diag.log
+skyward-kernel.log
+staged-install
+=== boot-receiver and UFS messages ===
+Drop box contents: 198 entries
+Max entries: 1000
+Low priority rate limit period: 2000 ms
+Low priority tags: {data_app_wtf, keymaster, system_server_wtf, system_app_strictmode, system_app_wtf, system_server_strictmode, data_app_strictmode, netstats}
+Searching for: SYSTEM_LAST_KMSG
+
+(No entries found.)
+[    0.080064] /soc/ufsphy_mem@1d80000: Fixed dependency cycle(s) with /soc/ufshc@1d84000
+[    0.080074] /soc/ufshc@1d84000: Fixed dependency cycle(s) with /soc/ufsphy_mem@1d80000
+[    0.088506] /soc/ufsphy_mem@1d80000: Fixed dependency cycle(s) with /soc/ufshc@1d84000
+[    0.088548] /soc/ufsphy_mem@1d80000: Fixed dependency cycle(s) with /soc/ufshc@1d84000
+[    0.088592] /soc/ufshc@1d84000: Fixed dependency cycle(s) with /soc/ufsphy_mem@1d80000
+[    0.617105] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-mxclvl: Failed to create device link (0x180) with 17a00000.rsc:drv@2:rpmh-regulator-mmcxlvl
+[    0.741666] ufshcd-qcom 1d84000.ufshc: Adding to iommu group 3
+[    0.741931] ufshcd-qcom 1d84000.ufshc: ufshcd_populate_vreg: unable to find vdd-hba-max-microamp
+[    0.741988] ufshcd-qcom 1d84000.ufshc: ufshcd_populate_vreg: Unable to find vccq2-supply regulator, assuming enabled
+[    0.743174] ufshcd-qcom 1d84000.ufshc: ufs_qcom_parse_reg_info: Unable to find qcom,vccq-parent-supply regulator, assuming enabled
+[    0.743178] ufshcd-qcom 1d84000.ufshc: ufs_qcom_parse_reg_info: Unable to find qcom,vccq2-parent-supply regulator, assuming enabled
+[    0.743179] ufshcd-qcom 1d84000.ufshc: vccq or vccq2 parent node is not provided
+[    0.743300] ufshcd-qcom 1d84000.ufshc: Found QC Inline Crypto Engine (ICE) v3.2.1
+[    0.746235] scsi host0: ufshcd
+[    2.408445] init: wait for '/dev/block/platform/soc/1d84000.ufshc' took 0ms
+[    2.755963] dt_parse_vreg_info: qcom,bt-vdd-ipa-2p2 is not provided in device tree
+[    3.254018] ufs_device_wlun 0:0:0:49488: Attached scsi generic sg0 type 30
+[    3.503029] input: qcom-hv-haptics as /devices/platform/soc/c42d000.qcom,spmi/spmi-0/0-03/c42d000.qcom,spmi:qcom,pm8350b@3:qcom,hv-haptics@f000/input/input6
+[    3.545500] pmic_glink soc:qcom,pmic_glink: Failed to create device link (0x180) with a600000.ssusb
+[    3.588814] SPI driver qcom_eeprom has no spi_device_id for qcom,eeprom
+[    4.447896] gsi soc:qcom,msm_gsi: gsi_register_device:1582 GSI irq is wake enabled 342
+[    4.666383] F2FS-fs (dm-51): Image doesn't support compression
+[    4.666389] F2FS-fs (dm-51): Image doesn't support compression
+[    4.729671] F2FS-fs (dm-51): Mounted with checkpoint version = 3bedb
+[    4.885094] fscrypt: AES-256-XTS using blk-crypto (native)
+[    7.143304] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: fastrpc_setup_service_locator: pdr_add_lookup enabled for avs/audio (audio_pdr_adsp, msm/adsp/audio_pd)
+[    7.143620] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: fastrpc_setup_service_locator: pdr_add_lookup enabled for tms/servreg (sensors_pdr_adsp, msm/adsp/sensor_pd)
+[    7.143913] qcom,fastrpc 3000000.remoteproc-adsp:glink-edge.fastrpcglink-apps-dsp.-1.-1: fastrpc_setup_service_locator: pdr_add_lookup enabled for tms/servreg (ois_pdr_adsprpc, msm/adsp/ois_pd)
+[    7.170416] qcom,fastrpc 2400000.remoteproc-slpi:glink-edge.fastrpcglink-apps-dsp.-1.-1: fastrpc_setup_service_locator: pdr_add_lookup enabled for tms/servreg (sensors_pdr_slpi, msm/slpi/sensor_pd)

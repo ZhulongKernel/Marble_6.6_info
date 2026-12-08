@@ -1,0 +1,22 @@
+{
+  "basis": "Fixed build/waipio.bzl emits wcd938x and wsa883x/cs35l41, excludes wcd937x,wsa881x,cs35l43; native auto config had all enabled causing machine_dlkm imports on modules absent from441 delivery",
+  "keys_removed_from_local_defines": [
+    "CONFIG_SND_SOC_WSA881X",
+    "CONFIG_SND_SOC_WCD937X",
+    "CONFIG_SND_SOC_WCD937X_SLAVE",
+    "CONFIG_SND_SOC_CS35L43"
+  ],
+  "files": [
+    {
+      "path": "qcom/opensource/audio-kernel/config/waipioauto.conf",
+      "before_sha256": "69450de2c4466e4ca8c3948a4ac255b10c1331ba450529e613556da2cb7aee4c",
+      "after_sha256": "bd9b1ccb31b66cc13c259db7c8cb9d7af8c841ba06ca3e2497d8cbb10e09e927"
+    },
+    {
+      "path": "qcom/opensource/audio-kernel/config/waipioautoconf.h",
+      "before_sha256": "47e8e77831d9678977bf3bb1c6e91ccb24941e6489ff5db9a528b301801d8003",
+      "after_sha256": "a03bb69cba60d3c6a4291bfb0229c89a735e1b50089ed22934b9622ee5c226a8"
+    }
+  ],
+  "global_kernel_security_config_unchanged": true
+}

@@ -1,0 +1,87 @@
+{
+  "status": "OFFLINE_DIRECT_NODE_AND_EXISTING_DSP_SHELL_PATHS_SUPPORTED_RUNTIME_DSP_CAMERA_PENDING",
+  "scope": "Read-only local binary/source/captured-log review; no phone access or image/SELinux policy modification.",
+  "created_utc": "2026-11-15T15:51:33.165970+00:00",
+  "evidence": {
+    "pixel-libadsprpc.so": {
+      "path": "integration/camera-fastrpc-audit/pixel-libadsprpc.so",
+      "bytes": 497592,
+      "sha256": "674b445a09743d2579d52b0aed81e5b05ee451dce217e98c27e776f7a8c6770e"
+    },
+    "pixel-libadsprpc.asm": {
+      "path": "integration/camera-fastrpc-audit/pixel-libadsprpc.asm",
+      "bytes": 3033951,
+      "sha256": "abdffdb5af0ef9080219c0ddb74e372efab4ca4239320e686e1ac5364f599322"
+    },
+    "pixel-libcdsprpc.so": {
+      "path": "integration/camera-fastrpc-audit/pixel-libcdsprpc.so",
+      "bytes": 497592,
+      "sha256": "87725158200c4cee3feb720a4ce0a9e70b24d4f08c17aa3b67b1988b00655699"
+    },
+    "pixel-libcdsprpc.asm": {
+      "path": "integration/camera-fastrpc-audit/pixel-libcdsprpc.asm",
+      "bytes": 3034143,
+      "sha256": "9d6de8547fb7ff9c54b3a059c2e438b198135286bb15e538b5688b1c87adea95"
+    },
+    "dsp-shell-inventory.txt": {
+      "path": "device-test/attempt-4/fastrpc-live/dsp-shell-inventory.txt",
+      "bytes": 735,
+      "sha256": "3ce25054b8def3d31bc2f5f677859d67eb2337c27238b15061134c734f12b790"
+    },
+    "android-sphal-secure.log": {
+      "path": "integration/camera-fastrpc-audit/android-sphal-secure.log",
+      "bytes": 188,
+      "sha256": "2aaf4e2ae808fac1729cd378f54b00e6849ee1124353def9d84be4d50cb91ca9"
+    }
+  },
+  "AIDL": {
+    "service_name": "vendor.qti.hardware.dsp.IDspService/default",
+    "binary_string_VA": "libadsprpc 0x1e749",
+    "required_on_successful_direct_node_open": false,
+    "adsprpc_secure_cdsp": "open(path VA0x78f4=/dev/fastrpc-cdsp-secure,flags0x800) at0x3aa34; fd>=0 branch0x3aa38 directly reaches function return0x3b5e0..0x3b60c, before AIDL code.",
+    "adsprpc_other_secure_nodes": "adsp/mdsp/sdsp secure open0x3abac and success0x3abb0 directly returns; nonsecure cdsp open0x3aaa0/success0x3aaa4 also bypasses AIDL.",
+    "actual_cdsprpc_independent_confirmation": "secure cdsp open0x3a9d0/success0x3a9d4→0x3b55c return; nonsecure cdsp open0x3aa3c/success0x3aa40 same; AIDL isDeclared0x3ad38/getService0x3ae6c only later failed-open route.",
+    "fallback_trigger_boundary": "AIDL is an alternative FD-acquisition path after particular direct-open failures, not a universal library-load/session prerequisite. Other errors may return immediately. Third fallback path differs by RPC library; do not generalize adsprpc/adsp fallback to cdsp.",
+    "isDeclared_false_adsprpc": "0x3adbc→0x3adc0→0x3b190 clears object+a4;0x3b39c/3b3a0→3b6d0 logs;3b738 and3b7a4 return fd=-1 through3b594. No HIDL getService fallback on this audited path.",
+    "declared_but_unavailable_adsprpc": "getService null0x3af40→3b1f4;fromBinder null3b00c→3b258; empty interface reaches error branch. Existing HIDL service is not a substitute for this AIDL interface.",
+    "observed_existing_HIDL": "vendor.qti.hardware.dsp@1.0::IDspService/dspservice PID1399",
+    "minimum_plan": "Map exactly the four present new FastRPC device paths to existing qdsp/xdsp types and original DAC, so reviewed camera/sensors/RPC daemons can use the direct O_RDONLY|O_NONBLOCK opens. Do not install a new AIDL service or broaden policy solely for this fallback.",
+    "limits": "This review proves the FD acquisition control flow, not all library paths or successful DSP session operations. Camera/SLPI domains must still pass live labels/DAC/ioctl/user-PD tests."
+  },
+  "shell_search": {
+    "libadsprpc_prefix_selection": "0x3c868..3c888 selects string VA0x25be8 fastrpc_shell_ or VA0x3ec2 fastrpc_shell_unsigned_;0x3c8e0..3c8f8 formats domain number with %d(VA0x20460);0x3c980..3c99c concatenates basename.",
+    "first_path": "0x3c9f0..3ca28 opens /usr/lib/dsp/<shell>. On failure0x3ca84..3caf0 tries /usr/lib/dsp/<domain>/<shell>.",
+    "vendor_path": "0x3cb4c..3cb84 opens /vendor/dsp/<shell>; failure0x3cbe0..3cc3c explicitly appends domain, slash, shell and opens /vendor/dsp/<domain>/<shell> in mode r (VA0x21ea9).",
+    "domain_table": "VA0x740f8 entries point to strings adsp(0x22316), mdsp(0x29d86), sdsp(0x2871a), cdsp(0xc92a).",
+    "captured_matching_files": [
+      "/vendor/dsp/adsp/fastrpc_shell_0",
+      "/vendor/dsp/cdsp/fastrpc_shell_3",
+      "/vendor/dsp/cdsp/fastrpc_shell_unsigned_3",
+      "/vendor/dsp/sdsp/fastrpc_shell_2"
+    ],
+    "missing_dsp_symlink_blocks_audited_path": false,
+    "no_firmware_partition_change_needed_for_path_presence": true,
+    "limits": "Captured inventory establishes names and parent directory type adsprpcd_file. Individual shell SHA/labels and their user-PD protocol/symbol compatibility were not captured. Existing shell search/path presence is not evidence of successful new RPC INIT/INVOKE/MMAP or camera frames."
+  },
+  "permissions": {
+    "file_contexts_fragment": "candidate-file-contexts.fragment",
+    "ueventd_fragment": "candidate-ueventd.fragment",
+    "review": "candidate-permission-and-dsp-gate.json",
+    "secure_three": "vendor_xdsp_device,system:system0644",
+    "nonsecure_cdsp": "vendor_qdsp_device,system:system0664",
+    "open_flags": "0x800 O_RDONLY|O_NONBLOCK, no chr_file write access requested",
+    "three_new_vendor_library_contexts": "same_process_hal_file at exact paths; retain same labels on three replaced libraries.",
+    "generic_ioctl_and_xperm_review": "ioctl-xperm-review.json; original combined CIL review found reviewed qdsp/xdsp tuples not limited by xperm; preserve enforcing and all policy rules."
+  },
+  "offline_loader_gate": "Actual original Android linker plus captured vendor namespace, actual exported SPHAL system entry at AT_SECURE=1, three independent RPC RTLD_NOW/export checks and missing-dependency negative controls PASS; see builder prepared-rpc-manifest.json. This is local loader evidence, not a device SELinux execution test.",
+  "remaining_runtime_gates": [
+    "Actual four FastRPC device inode labels/DAC and absence of relevant AVC denial",
+    "DSP secure/nonsecure user-PD initialization and shell ABI",
+    "Nonempty-FD/Binder Parcel on actual Binder driver where fallback is used",
+    "RPC ioctl/invoke/mmap/FD/SNPE and repeated camera capture",
+    "32-bit and MDSP callers outside the three ARM64 library replacement scope"
+  ],
+  "recommendation": "Proceed with isolated offline camera derivative using exact nodes/labels and these three ARM64 libraries/dependencies; preserve independent brightness candidate and rollback. Do not claim camera fixed before runtime acceptance.",
+  "camera_fixed": false,
+  "Data_keymint_firmware_or_security_changes": false
+}

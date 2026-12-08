@@ -1,0 +1,25 @@
+{
+  "release": "Marble-6.6-Source-Fixes-v1",
+  "format": "source-patches-and-documentation",
+  "checks": {
+    "kernel": "UFS/ICE and affinity combine at 225ffe72",
+    "nova": "Common seccomp and Nova maintenance apply to 225ffe72 / 1439545",
+    "display": "CWB applies to 65014260 under qcom/opensource/display-drivers",
+    "level": "patch application and diff hygiene on clean indices"
+  },
+  "sha256": {
+    "ACKNOWLEDGEMENTS.md": "95149a17667716669dee15eca366bfb16d84934623c93e34fece2d04ebe209d1",
+    "LICENSES/GPL-2.0.txt": "f6b78c087c3ebdf0f3c13415070dd480a3f35d8fc76f3d02180a407c1c812f79",
+    "LICENSES/Linux-COPYING.txt": "fb5a425bd3b3cd6071a3a9aff9909a859e7c1158d54d32e07658398cd67eb6a0",
+    "LICENSES/Linux-syscall-note.txt": "8e378ab93586eb55135d3bc119cce787f7324f48394777d00c34fa3d0be3303f",
+    "README.md": "d77d948e273035a626e5c0b7536a50c49c29550cf5d0ffe70c1b76d97f41e959",
+    "config/upstream-lock.json": "8b61d0d361ebf63e7bd57558778184051f4567e2773473c2127e4047066b1abe",
+    "docs/SOURCE-RELEASE.zh.md": "9da528aad4d257358fe2b065bcc1af466b01513569404ba1e5a1bf3150a5512c",
+    "docs/VENDOR-DEPENDENT-FIXES.zh.md": "f05215d01a2ecd13e5b7748241eb14d847accb19dff0e153d3762b2631909803",
+    "patches/drivers/cwb-idle.patch": "d18e423e5eed8bd1464b457143213b0c4f1003f133b4e288197b3e7436608e90",
+    "patches/kernel/affinity-einval-diagnostics.patch": "39b697d2d30222f4c36a04e837d839dc3e6f252b7004393afde43cd03b195c5d",
+    "patches/kernel/seccomp-detached-filter.patch": "969d9edd5d6e23bea266b3a98e1b440d830bd677d1763a08f5c5f5b7a45dc402",
+    "patches/kernel/ufs-resume.patch": "54fc0edebe0a029b1d60f9853280c2fd7bf2f86d2fbfd8a6700c8dce95ecd08a",
+    "patches/nova/nova-maintenance-source.patch": "0c19af39b0b36616d66395c03fc2128125afd79f9fca451c881152d13ab2ba5d"
+  }
+}

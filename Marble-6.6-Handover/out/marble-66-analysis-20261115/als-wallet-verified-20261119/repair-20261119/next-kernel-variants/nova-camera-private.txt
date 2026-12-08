@@ -1,0 +1,43 @@
+configuration_sha256=9452f87a668546c071d87630e76ccd95eda45de23d85541e881b765187844877
+
+== front ==
+since=11-19 19:15:43.000
+2122
+1396
+binder_dispatcher_started=true
+enumerated camera=0 facing=0 requested_usable=0
+enumerated camera=1 facing=1 requested_usable=1
+submitted camera=1 dimensions=640x480 format=34 usage=256 sequence=0
+  11-19 19:15:46 : Device 1 is open. Client instance dump:
+    Device status: ACTIVE
+      Consumer name: ImageReader-640x480f22u256m4-8535-0
+      Dims: 640 x 480, format 0x22, dataspace 0x0
+      Combined usage: 0x20100, max HAL buffers: 8
+    In-flight requests:
+camera=1 facing=front 640x480 frames=337 span_seconds=11.612 max_gap_ms=99.9 ordered=1 device_error=0 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=339 partial=338 complete=338 failed=0 lost=0 consumer_events=337 acquired=337 hardware_buffers=337 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=0
+11-19 19:15:44.033  4755  5150 W RenderInspector: DequeueBuffer time out on StatusBar, count=8, avg=12 ms, max=35 ms.
+11-19 19:15:48.169  9634 10172 W RenderInspector: DequeueBuffer time out on DockAssistantView, count=1, avg=16 ms, max=16 ms.
+11-19 19:15:55.735  2122  8627 I Camera3-Device: CameraServiceWatchdog watch close process
+11-19 19:15:55.796  2122  8627 I CameraLatencyHistogram: Stream 0 dequeueBuffer latency histogram (341) samples:
+matched_buffer_lines=4
+2122
+1396
+
+== back ==
+since=11-19 19:16:23.000
+2122
+1396
+binder_dispatcher_started=true
+enumerated camera=0 facing=0 requested_usable=1
+submitted camera=0 dimensions=640x480 format=34 usage=256 sequence=0
+camera=0 facing=back 640x480 frames=71 span_seconds=2.318 max_gap_ms=33.3 ordered=1 device_error=4 disconnected=0 early_close=0
+stages active=1 ready=0 shutter=73 partial=72 complete=71 failed=0 lost=0 consumer_events=71 acquired=71 hardware_buffers=71 first_failure_frame=-1 first_failure_reason=-1 image_captured=-1
+probe_exit=1
+11-19 19:16:26.288  2122  2122 I Camera3-Device: CameraServiceWatchdog watch close process
+11-19 19:16:26.390  2122  2122 I CameraLatencyHistogram: Stream 0 dequeueBuffer latency histogram (77) samples:
+matched_buffer_lines=2
+2122
+1396
+measurement_complete=true

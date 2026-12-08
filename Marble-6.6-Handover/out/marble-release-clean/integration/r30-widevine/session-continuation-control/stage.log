@@ -1,0 +1,46 @@
+Checking rebuilt original.img on read-only /dev/loop7
+PASS lib/modules/qseecom_dlkm.ko: PKCS#7 content signature, 109 matching ABI CRCs
+PASS lib/modules/qcom_wdt_core.ko: PKCS#7 content signature, 74 matching ABI CRCs
+Checking rebuilt vendor_dlkm.img on read-only /dev/loop6
+Verifying image /var/tmp/marble-continue-stage-aajt0gjc/vendor_dlkm.img using embedded public key
+vbmeta: Successfully verified footer and NONE vbmeta struct in /var/tmp/marble-continue-stage-aajt0gjc/vendor_dlkm.img
+vendor_dlkm: Successfully verified sha256 hashtree of /var/tmp/marble-continue-stage-aajt0gjc/vendor_dlkm.img for image of 293171200 bytes
+Verifying image /var/tmp/marble-continue-stage-aajt0gjc/vendor_boot.img using embedded public key
+vbmeta: Successfully verified footer and NONE vbmeta struct in /var/tmp/marble-continue-stage-aajt0gjc/vendor_boot.img
+vendor_boot: Successfully verified sha256 hash of /var/tmp/marble-continue-stage-aajt0gjc/vendor_boot.img for image of 28405760 bytes
+Checking rebuilt vendor_dlkm.img on read-only /dev/loop7
+{
+  "base_sha256": {
+    "vendor_dlkm": "6576e3daa9d2afc8fa58352e286c2b68a1245bcbad2a2ef7288f666afffe5885",
+    "vendor_boot": "281e96107bebe41531f23d975de7359010515e10936cfc2b76b6cb1b4f06c652",
+    "vbmeta": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6"
+  },
+  "base_vbmeta_flags": 3,
+  "device_tested": false,
+  "modules": {
+    "lib/modules/qseecom_dlkm.ko": {
+      "sha256": "0a6d329b0f6676bc155d6ad090947b6da2421593d69159f8d76a60f45f86b953",
+      "base_sha256": "3e0dd60384cdfdeb386d84131a5e0154fc79b6ff5c6df762be1dfd7b6a81604f",
+      "import_crcs": 109
+    },
+    "lib/modules/qcom_wdt_core.ko": {
+      "sha256": "9ea9912f38f90e3a6caaada2f80a84dd5b0507f8b2adab55d7c3bab09559c22c",
+      "base_sha256": "1106381f49d92f1cffa1741934398f250eb0fbd8024bd4aab1ad33f95ddab427",
+      "import_crcs": 74
+    }
+  },
+  "images": {
+    "vendor_dlkm_a": {
+      "file": "vendor_dlkm_a-session-continuation-control.img",
+      "bytes": 310378496,
+      "sha256": "69928024d29922eb5c169acd4faa65ed611ce7fea2f52c190fd2bff108fb4540"
+    },
+    "vendor_boot_a": {
+      "file": "vendor_boot_a-session-continuation-control.img",
+      "bytes": 100663296,
+      "sha256": "2290ec6e85823d2d7a490ebffa20cb3de2f29eb1c8e5088719e75c0581d49cbd"
+    }
+  },
+  "vendor_dlkm_entries_verified": 458,
+  "vendor_boot_entries_verified": 98
+}

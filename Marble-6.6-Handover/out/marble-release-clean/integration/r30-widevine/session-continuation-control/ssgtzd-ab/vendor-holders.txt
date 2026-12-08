@@ -1,0 +1,17 @@
+=== active mounts ===
+41 1 254:5 / /vendor ro,relatime - erofs /dev/block/dm-5 ro,seclabel,user_xattr,acl,cache_strategy=readaround
+=== child lifetimes ===
+  217     1 S     do_sys_poll recovery
+ 1271   217 S     sigsuspend qseecomd
+ 1286   217 S     __arm64_sys_nanosleep linker64
+ 1291   217 S     binder_thread_read linker64
+ 1296   217 S     binder_thread_read linker64
+ 1302   217 S     binder_thread_read android.hardware.boot@1.2-service
+=== vendor-backed fds, maps, and working dirs ===
+1271 qseecomd vendor-map
+1271 qseecomd exe /vendor/bin/qseecomd
+1286 linker64 vendor-map
+1291 linker64 vendor-map
+1296 linker64 vendor-map
+1302 boot@1.2-servic vendor-map
+1302 boot@1.2-servic exe /vendor/bin/hw/android.hardware.boot@1.2-service

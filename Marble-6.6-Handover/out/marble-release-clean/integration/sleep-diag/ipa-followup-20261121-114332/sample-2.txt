@@ -1,0 +1,197 @@
+=== identity ===
+Sat Nov 21 11:44:25 CST 2026
+45966b34-eed8-4680-97ab-fdfd5b35081c
+40350.02 308918.09
+6.6.144-4k-marble-r1
+OS4.0.6.0.XPCCNXM
+reboot,userrequested
+reboot,userrequested
+=== suspend ===
+freeze mem disk
+[s2idle] deep
+fail=559
+failed_freeze=134
+failed_prepare=0
+failed_resume=0
+failed_resume_early=0
+failed_resume_noirq=0
+failed_suspend=305
+failed_suspend_late=0
+failed_suspend_noirq=0
+last_failed_dev=
+last_failed_errno=-16
+last_failed_step=freeze
+success=0
+last_resume_reason=Abort: Pending Wakeup Sources: IPA_CLIENT_APPS_LAN_CONS last_suspend_time=0.327044011 0.000000572
+=== wake sources ===
+=== power and services ===
+Current Battery Service state:
+  AC powered: false
+  USB powered: true
+  Wireless powered: false
+  Dock powered: false
+  Max charging current: 500000
+ Time when the latest updated value of the Max charging current was sent via battery changed broadcast: +10h50m3s216ms
+  Max charging voltage: 5000000
+  Charge counter: 5083000
+  status: 2
+  health: 2
+  present: true
+  level: 100
+  scale: 100
+  voltage: 4424
+ Time when the latest updated value of the voltage was sent via battery changed broadcast: +10h50m3s216ms
+ The last voltage value sent via the battery changed broadcast: 4386
+  temperature: 219
+  technology: Li-poly
+  Charging state: 0
+  Charging policy: 0
+  Capacity level: -1
+MiuiBatteryService first usage time:
+  mSetBatteryUsageTimeCount=0
+  mNtpTime=-1
+  mParseNtpTime=
+62	android.system.suspend.ISystemSuspend/default: [android.system.suspend.ISystemSuspend]
+315	suspend_control: [android.system.suspend.ISuspendControlService]
+316	suspend_control_internal: [android.system.suspend.internal.ISuspendControlServiceInternal]
+  mWakefulness=Dozing
+  mStayOn=true
+  mLastWakeTime=38375506 (1975678 ms ago)
+  mLastSleepTime=39318196 (1032988 ms ago)
+  mHoldingWakeLockSuspendBlocker=true
+  mHoldingDisplaySuspendBlocker=false
+mWakefulness=3
+=== module presence ===
+rmnet_perf 57344 0 - Live 0x0000000000000000 (O)
+rmnet_shs 192512 0 - Live 0x0000000000000000 (O)
+rmnet_wlan 53248 0 - Live 0x0000000000000000 (O)
+rmnet_offload 28672 0 - Live 0x0000000000000000 (O)
+rmnet_aps 36864 0 - Live 0x0000000000000000 (O)
+rmnet_perf_tether 20480 0 - Live 0x0000000000000000 (O)
+rmnet_core 299008 7 rmnet_perf,rmnet_shs,rmnet_wlan,rmnet_offload,rmnet_aps,rmnet_perf_tether, Live 0x0000000000000000 (O)
+rmnet_ctl 20480 1 rmnet_core, Live 0x0000000000000000 (O)
+ipanetm 16384 0 - Live 0x0000000000000000 (O)
+ipam 5206016 25 rmnet_core,rmnet_ctl,ipanetm, Live 0x0000000000000000 (O)
+rmnet_sch 20480 0 - Live 0x0000000000000000 (O)
+rmnet_mem 32768 2 rmnet_core,ipam, Live 0x0000000000000000 (O)
+=== latest PM kernel log ===
+[39973.840855] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[39979.291983] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[39991.822674] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[39996.633382] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[39999.836934] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40001.185223] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40002.277893] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40004.105559] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40006.627307] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40008.566066] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40009.150935] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40014.820013] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40015.818716] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40020.384563] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40021.129336] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40024.329768] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40025.197348] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40026.568547] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40032.543310] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40037.338183] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40039.441142] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40040.869841] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40049.125767] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40049.612102] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40052.950573] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40053.424652] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40059.990137] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40070.268370] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40074.982706] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40079.330977] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40080.876339] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40084.167067] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40085.019933] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40089.102559] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40089.515465] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40090.377019] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40099.298074] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40101.594458] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40106.524550] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40109.778725] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40111.005818] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40113.352468] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40113.880431] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40114.914138] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40116.392591] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40130.075924] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40132.392879] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40136.910448] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40144.182229] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40147.225886] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40149.066578] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40149.929168] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40151.777532] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40152.553395] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40157.904508] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40158.902974] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40161.513068] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40163.034264] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40164.582387] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40165.731299] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40169.420340] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40175.599302] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40176.056956] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40177.076703] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40181.914478] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40186.823664] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40189.377283] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40191.501352] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40196.034923] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40204.009616] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40206.276152] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40209.608693] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40212.634595] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40214.226327] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40217.306432] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40217.833964] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40220.109670] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40222.141264] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40226.461358] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40227.239270] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40229.836844] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40230.336393] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40232.168731] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40232.677351] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40233.669141] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40242.409109] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40248.540576] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40251.138540] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40252.628274] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40256.477956] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40257.237008] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40257.991125] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40258.704460] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40262.549365] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40266.469484] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40271.904497] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40277.996749] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40284.633045] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40286.690946] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40293.269382] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40296.542156] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40306.877925] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40311.721660] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40316.947742] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40318.384355] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40320.145819] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40324.556413] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40326.035733] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40328.865049] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40329.899920] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40334.777403] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40343.583960] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40346.314090] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40351.189302] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40351.955485] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40352.713917] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40353.422592] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40353.976750] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40355.315412] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system
+[40357.826685] ipa_pm ipa_pm_handle_suspend:1280 Client IPA_CLIENT_TEST_CONS woke up the system

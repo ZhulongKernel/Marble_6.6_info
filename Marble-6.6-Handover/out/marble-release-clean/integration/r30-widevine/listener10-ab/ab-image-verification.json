@@ -1,0 +1,64 @@
+{
+  "base_sha256": "385762b0e590b84dbd5d3f973f062b7f03ff47253f805d5edd13bcaed163a6bf",
+  "unchanged_vbmeta_sha256": "15f49c60b3cc46c3f9818f7d82890538ca21cf725671e939352d5d8edf8d0ef6",
+  "existing_vbmeta_flags": 3,
+  "images": [
+    {
+      "variant": "baseline",
+      "file": "vendor_dlkm_a-r30-listener10-baseline.img",
+      "sha256": "46dd792bbcb0fa191c4c73c1981bef207ca3373804e479394c274364808cf9d4",
+      "bytes": 310378496,
+      "module_sha256": "b496332bf909b72fb8c9fd96c90fdb775fd51a630272806d6f7b1dd2460477ac",
+      "qseecom_sha256": "d030c3a6942bb4abb0941c2b6c6213cb2b6b0367e7a4a17caccfb6538e36aa93",
+      "changed_paths": [
+        "lib/modules/smcinvoke_dlkm.ko"
+      ],
+      "import_crcs": 104,
+      "inventory_entries": 458
+    },
+    {
+      "variant": "A",
+      "file": "vendor_dlkm_a-r30-listener10-A.img",
+      "sha256": "bac79dfdf5475e689cba6e302304f4f4676bc976b3af6939a1ea2d4311b6a5f7",
+      "bytes": 310378496,
+      "module_sha256": "bf129462199a2edee366e5ae7315aca9f9e46acbc7347a549a4c1d9933776f30",
+      "qseecom_sha256": "d030c3a6942bb4abb0941c2b6c6213cb2b6b0367e7a4a17caccfb6538e36aa93",
+      "changed_paths": [
+        "lib/modules/smcinvoke_dlkm.ko"
+      ],
+      "import_crcs": 104,
+      "inventory_entries": 458
+    },
+    {
+      "variant": "B",
+      "file": "vendor_dlkm_a-r30-listener10-B.img",
+      "sha256": "8bfb738b5b340a2b37ac74044391a9dfe0b0118c8da963ca37ae81af7a6216a8",
+      "bytes": 310378496,
+      "module_sha256": "efb02d1e00763cde552f150122e853af14bfa7879c96317eac69225140371c02",
+      "qseecom_sha256": "d030c3a6942bb4abb0941c2b6c6213cb2b6b0367e7a4a17caccfb6538e36aa93",
+      "changed_paths": [
+        "lib/modules/smcinvoke_dlkm.ko"
+      ],
+      "import_crcs": 104,
+      "inventory_entries": 458
+    }
+  ],
+  "common_vendor": {
+    "file": "vendor_a-r30-stock-qtee-userspace.img",
+    "sha256": "f7e65eaa654e8ad349827488138f0eaf2f29004f8bcf9146f478b1539479e6d2",
+    "bytes": 1619030016,
+    "changed_paths": [
+      "lib64/liboemcrypto.so",
+      "lib64/libwidevine_ta_port.so"
+    ],
+    "stock_files": {
+      "lib64/liboemcrypto.so": "a663a6dfdc82b0a262846d21c6264dc62c6071412e2cbabab3e7ff30fc346b08",
+      "lib64/libminkdescriptor.so": "b4202c8ceb649a829f00d8d5bfd548de7bfbb42d9370056be77791e88b234c63",
+      "lib64/libtrustedapploader.so": "460c67bee140ffba5ac4587dc3b54b5ea86b728094523596f3841abc09e33839",
+      "bin/ssgtzd": "7a28dbe141b4259047252b913b0922f3a9d5b27762f4e4d104dcb0b16a26f16a"
+    },
+    "inventory_entries": 5146
+  },
+  "common_vendor_boot_sha256": "81b4593c5232269f841f83f4527d1c414df0b212d22aee72602a11a751b25698",
+  "device_tested": false
+}

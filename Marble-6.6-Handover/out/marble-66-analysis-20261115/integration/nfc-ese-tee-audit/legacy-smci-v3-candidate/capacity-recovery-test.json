@@ -1,0 +1,9 @@
+{
+  "exit_code": 0,
+  "candidate_source_sha256": "db09177a221e3ec5210500b9033d9da4519b5808d41f34d2a41d0ceb2caa81ca",
+  "actual_reservation_helper_sha256": "789ac63298ba3e4fa69d3374858cb46ab1351614ba35585f160bddcccfb33a5d",
+  "owner_header_sha256": "a1bb081540f3e2c53f83060df84462f5975be0313edcc941d9436cfb4e0c72b1",
+  "output": "V3_OWNERS_4082_CALLBACK_OI_0_EXACT_RESERVATION_DRAIN_AND_READMISSION_PASS\nV3_OWNERS_4082_CALLBACK_OI_14_EXACT_RESERVATION_DRAIN_AND_READMISSION_PASS\nV3_OWNERS_4082_CALLBACK_OI_15_RESOURCE_BOUNDARY_QUARANTINE_NO_RECOVERY_CONFIRMED\nV3_OWNERS_4096_CALLBACK_OI_0_EXACT_RESERVATION_DRAIN_AND_READMISSION_PASS\nV3_OWNERS_4096_CALLBACK_OI_1_RESOURCE_BOUNDARY_QUARANTINE_NO_RECOVERY_CONFIRMED\n",
+  "conclusion": "Exact OI reservation permits zero-OI cleanup at full owner cap; nonzero OI still needs genuine free capacity. Quarantine is retained, not automatically recovered.",
+  "limits": "Exact production reserve helper and owner worker with controlled kernel hash, callback/SCM and ref-transfer boundary model, not secure-world execution. External resolution in failing cases is harness-only teardown."
+}

@@ -1,0 +1,39 @@
+ROM compatibility profile: hypert-os406-marble
+Rebuilding vendor from the installed partition
+Checking rebuilt vendor.img on read-only /dev/loop7
+Checking rebuilt vendor.img on read-only /dev/loop6
+Rebuilding vendor_dlkm from the installed partition
+Checking rebuilt vendor_dlkm.img on read-only /dev/loop7
+Checking rebuilt vendor_dlkm.img on read-only /dev/loop6
+/var/tmp/marble-os3050-m7ditw7k/stage/avbtool.py: Adding hashtree_footer failed: Image size of 1616920576 exceeds maximum image size of 1606201344 in order to fit in a partition size of 1619030016..
+Traceback (most recent call last):
+  File "/var/tmp/marble-os3050-m7ditw7k/stage/stage.py", line 420, in <module>
+    main()
+    ~~~~^^
+  File "/var/tmp/marble-os3050-m7ditw7k/stage/stage.py", line 417, in main
+    stage(archive, config, spec, args.output, args.private, args.variant)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/tmp/marble-os3050-m7ditw7k/stage/stage.py", line 335, in stage
+    changed = {name: sign_image(target(name), name, only_hash(old_desc, name), limits[name])
+                     ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/tmp/marble-os3050-m7ditw7k/stage/stage.py", line 172, in sign_image
+    avb("add_hashtree_footer", "--do_not_generate_fec", *args)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/tmp/marble-os3050-m7ditw7k/stage/stage.py", line 27, in avb
+    return subprocess.check_output(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        [os.environ.get("MARBLE_PYTHON", sys.executable), "-B", Path(avbtool.__file__),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         *map(str, args)], text=True,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3.14/subprocess.py", line 473, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               **kwargs).stdout
+               ^^^^^^^^^
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '-B', PosixPath('/var/tmp/marble-os3050-m7ditw7k/stage/avbtool.py'), 'add_hashtree_footer', '--do_not_generate_fec', '--image', '/var/tmp/marble-os3050-m7ditw7k/rootless-_vlkc488/checked/vendor.img', '--partition_size', '1619030016', '--partition_name', 'vendor', '--hash_algorithm', 'sha256', '--salt', '2a01f2ee3ba7a16fbe3859516216bd2659db74dc98be4269d8ff366e19243011']' returned non-zero exit status 1.

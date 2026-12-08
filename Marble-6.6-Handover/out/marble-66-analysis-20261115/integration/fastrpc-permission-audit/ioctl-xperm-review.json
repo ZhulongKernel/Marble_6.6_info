@@ -1,0 +1,233 @@
+{
+  "status": "STATIC_ORIGINAL_POLICY_AND_RDONLY_FLAGS_PASS",
+  "scope": "Source/complete original platform+system_ext+product+vendor/publicversioned CIL only; no livepolicy extraction or policy edits.",
+  "policy_inputs": {
+    "platform": {
+      "path": "integration\\fastrpc-permission-audit\\plat_sepolicy.cil",
+      "sha256": "f80e3aeb841ca64757daf019cc157eb414cd10eed7c6607ae25b083e43c16df2",
+      "allowx_count": 213,
+      "chr_file_allowx": [
+        {
+          "line": 8835,
+          "text": "(allowx apexd apexd_devpts (ioctl chr_file ((range 0x5401 0x5404) 0x540b (range 0x540e 0x5411) (range 0x5413 0x5414) (range 0x5450 0x5451))))"
+        },
+        {
+          "line": 9073,
+          "text": "(allowx base_typeattr_244 tun_device (ioctl chr_file (0x54d2)))"
+        },
+        {
+          "line": 12086,
+          "text": "(allowx bluetooth tun_device (ioctl chr_file (0x54ca 0x54d2)))"
+        },
+        {
+          "line": 13524,
+          "text": "(allowx domain binder_device (ioctl chr_file (0x6201 0x6203 (range 0x6205 0x6209) (range 0x620b 0x620d) (range 0x6210 0x6211))))"
+        },
+        {
+          "line": 13626,
+          "text": "(allowx domain devpts (ioctl chr_file ((range 0x5401 0x5404) 0x540b (range 0x540e 0x5411) (range 0x5413 0x5414) (range 0x5450 0x5451))))"
+        },
+        {
+          "line": 13651,
+          "text": "(allowx domain tun_device (ioctl chr_file ((range 0x5450 0x5451))))"
+        },
+        {
+          "line": 23152,
+          "text": "(allowx netd tun_device (ioctl chr_file (0x54ca 0x54d2)))"
+        },
+        {
+          "line": 23468,
+          "text": "(allowx network_stack tun_device (ioctl chr_file (0x54ca 0x54cd 0x54d2 0x54e2)))"
+        },
+        {
+          "line": 23654,
+          "text": "(allowx odsign odsign_devpts (ioctl chr_file ((range 0x5401 0x5404) 0x540b (range 0x540e 0x5411) (range 0x5413 0x5414) (range 0x5450 0x5451))))"
+        },
+        {
+          "line": 24282,
+          "text": "(allowx priv_app priv_app_devpts (ioctl chr_file ((range 0x5401 0x5404) 0x540b (range 0x540e 0x5411) (range 0x5413 0x5414) (range 0x5450 0x5451))))"
+        },
+        {
+          "line": 27954,
+          "text": "(allowx system_server tun_device (ioctl chr_file (0x54ca 0x54cd 0x54d2 0x54e2)))"
+        },
+        {
+          "line": 28650,
+          "text": "(allowx system_server binder_device (ioctl chr_file ((range 0x620e 0x620f))))"
+        },
+        {
+          "line": 29872,
+          "text": "(allowx untrusted_app_all untrusted_app_all_devpts (ioctl chr_file ((range 0x5401 0x5404) 0x540b (range 0x540e 0x5411) (range 0x5413 0x5414) (range 0x5450 0x5451))))"
+        }
+      ]
+    },
+    "system_ext": {
+      "path": "integration\\fastrpc-permission-audit\\system_ext_sepolicy.cil",
+      "sha256": "3fb349c3bf36ebe2188b115e95d34345b7cf719684b52a75e8a10cddab8f0afe",
+      "allowx_count": 143,
+      "chr_file_allowx": [
+        {
+          "line": 4911,
+          "text": "(allowx wae_app wae_app_devpts (ioctl chr_file ((range 0x5401 0x5404) 0x540b (range 0x540e 0x5411) (range 0x5413 0x5414) (range 0x5450 0x5451))))"
+        }
+      ]
+    },
+    "product": {
+      "path": "integration\\fastrpc-permission-audit\\product_sepolicy.cil",
+      "sha256": "e9559e3b496d6ded6e24a5be0175eb6eab474cc9182c539fa1f413635018b0b5",
+      "allowx_count": 0,
+      "chr_file_allowx": []
+    },
+    "vendor": {
+      "path": "stock\\vendor-etc\\selinux\\vendor_sepolicy.cil",
+      "sha256": "3a5377712367b054519551a44ba745a7c5943f8a8b5ad3d5ac74bdeb0c797a03",
+      "allowx_count": 97,
+      "chr_file_allowx": [
+        {
+          "line": 3482,
+          "text": "(allowx hal_can_socketcan usb_serial_device_32_0 (ioctl chr_file (0x5401 0x5403 ((range 0x541e 0x541f)) 0x5423)))"
+        },
+        {
+          "line": 3483,
+          "text": "(allowx hal_can_socketcan usb_serial_device_32_0 (ioctl chr_file (0x8910)))"
+        },
+        {
+          "line": 4775,
+          "text": "(allowx hal_graphics_composer_default vendor_dmabuf_system_heap_device (ioctl chr_file (0x4800)))"
+        },
+        {
+          "line": 6473,
+          "text": "(allowx tee_32_0 vendor_rpmb_device (ioctl chr_file (0xb301)))"
+        },
+        {
+          "line": 6842,
+          "text": "(allowx vendor_vm_mgr loop_control_device_32_0 (ioctl chr_file (0x4c82)))"
+        },
+        {
+          "line": 8741,
+          "text": "(allowx tee_32_0 vendor_rpmb_device (ioctl chr_file (0xb301)))"
+        },
+        {
+          "line": 9460,
+          "text": "(allowx hal_camera_default vendor_dmabuf_display_heap_device (ioctl chr_file (0x4800)))"
+        }
+      ]
+    },
+    "public_versioned": {
+      "path": "stock\\vendor-etc\\selinux\\plat_pub_versioned.cil",
+      "sha256": "6159017431b3b8c24601cd5bc9587df411583b238210f980b18279a3f6d05d50",
+      "allowx_count": 151,
+      "chr_file_allowx": [
+        {
+          "line": 5083,
+          "text": "(allowx base_typeattr_193_32_0 tun_device_32_0 (ioctl chr_file (0x54d2)))"
+        },
+        {
+          "line": 5588,
+          "text": "(allowx domain binder_device_32_0 (ioctl chr_file (0x6201 0x6203 ((range 0x6205 0x6209)) ((range 0x620b 0x620d)) 0x6210)))"
+        },
+        {
+          "line": 5716,
+          "text": "(allowx domain devpts_32_0 (ioctl chr_file (((range 0x5401 0x5404)) 0x540b ((range 0x540e 0x5411)) ((range 0x5413 0x5414)) ((range 0x5450 0x5451)))))"
+        },
+        {
+          "line": 5741,
+          "text": "(allowx domain tun_device_32_0 (ioctl chr_file (((range 0x5450 0x5451)))))"
+        },
+        {
+          "line": 9430,
+          "text": "(allowx netd_32_0 tun_device_32_0 (ioctl chr_file (0x54ca 0x54d2)))"
+        },
+        {
+          "line": 10033,
+          "text": "(allowx racoon_32_0 tun_device_32_0 (ioctl chr_file (0x54ca)))"
+        }
+      ]
+    }
+  },
+  "kernel_inputs": {
+    "source-build/root-support/kernel-audit-subset/security/selinux/avc.c": {
+      "sha256": "8a93a20217bcf2e8121d6795510968e846b858ba7fd88b378575558afc36eb37"
+    },
+    "source-build/root-support/kernel-audit-subset/security/selinux/hooks.c": {
+      "sha256": "980f007fecab66df9a9d9f2dd903817103b533f7b777ce7e79fd5d4302b0fb80"
+    }
+  },
+  "chr_file_allowx_target_set": [
+    "apexd_devpts",
+    "binder_device",
+    "binder_device_32_0",
+    "devpts",
+    "devpts_32_0",
+    "loop_control_device_32_0",
+    "odsign_devpts",
+    "priv_app_devpts",
+    "tun_device",
+    "tun_device_32_0",
+    "untrusted_app_all_devpts",
+    "usb_serial_device_32_0",
+    "vendor_dmabuf_display_heap_device",
+    "vendor_dmabuf_system_heap_device",
+    "vendor_rpmb_device",
+    "wae_app_devpts"
+  ],
+  "dsp_tuple_xperm_rules_found": 0,
+  "kernel_semantics": {
+    "hooks.c:3695-3696": "driver=cmd>>8, xperm=cmd&0xff, cmd parameteru16.",
+    "hooks.c:3763-3764": "FastRPC commands use default ioctl_has_perm FILE__IOCTL with(u16)cmd.",
+    "avc.c:1059-1061": "Ifextendedpermissionsarenotdefined, onlyconsiderav_decision.",
+    "avc.c:1073-1075": "Ifxpermsdefinedforpairbutdriverbitabsent, removepermission.",
+    "avc.c:1089-1090": "Ifdriverxpermdecisiondeniesnr, removepermission."
+  },
+  "rpc_command_projection": {
+    "ioctl_type": "0x52",
+    "nr1_to13_low16_values": [
+      "0x5201",
+      "0x5202",
+      "0x5203",
+      "0x5204",
+      "0x5205",
+      "0x5206",
+      "0x5207",
+      "0x5208",
+      "0x5209",
+      "0x520a",
+      "0x520b",
+      "0x520c",
+      "0x520d"
+    ],
+    "old_new_nr8": "SameSELinuxcmd0x5208 despite differentRPC meaning. NewGETINFO nr13 projects0x520d. PermissioncheckdoesnotvalidateABI."
+  },
+  "conclusion": "AcrossinspectedcompletegeneratedstockCIL, nochr_file allowx policytargetmatchesvendor_qdsp_device/vendor_xdsp_device. ThereforetheseDSPdomain/targettuplesfallthrough toexistinggenericioctlAVpermission ratherthan a new nr1..13whitelist. Noaddedallowxruleindicatedbystaticoriginalpolicy. Livepolicy/rootmodulechangesarenotproven.",
+  "open_flags_gate": {
+    "status": "PASS_RDONLY_NONBLOCK_BY_EXACT_DONOR_LIBRARY_ASSEMBLY",
+    "flags": "0x800 O_RDONLY|O_NONBLOCK",
+    "source": "integration/camera-fastrpc-audit/pixel-libcdsprpc.asm",
+    "secure_cdsp": "0x3a9c4..0x3a9d0 w1=0x800, pathVA0x78f4, __open_2",
+    "secure_other_domains": "0x3ab24..0x3ab3c sameflags adsp/mdsp/sdsp-secure",
+    "fallback_cdsp": "0x3abf8..0x3ac00 flags0x800",
+    "fallback_adsp": "0x3ac50..0x3ac58 flags0x800",
+    "reviewed_by": "image_integration_sol, exactassemblyevidence communicated",
+    "write_permission_required": false,
+    "no_new_chr_file_write_rule": true
+  },
+  "library_label": {
+    "paths": [
+      "/vendor/lib/libadsprpc.so",
+      "/vendor/lib64/libadsprpc.so",
+      "/vendor/lib/libcdsprpc.so",
+      "/vendor/lib64/libcdsprpc.so"
+    ],
+    "existing_regex_lines": [
+      359,
+      360
+    ],
+    "type": "same_process_hal_file",
+    "gate": "Samepathreplacementmustpreservefilesystemselabel/owner/mode; newlyintroduceddependenciesrequiretheirownexplicitlabel/namespace/symbolchecksbyimageagent."
+  },
+  "limits": [
+    "Noexistingsecilc/sesearchinstalledinWSL;staticCILinspectionandexactkernelchecksemanticsused,notacompiledlivepolicyquery.",
+    "MappingCILdoesnotintroduceallowxrules;runtimepolicycouldbemodifiedbyexistingrootcomponents.",
+    "NoRPCfunctionalityorHALacceptanceclaimfrompermissionanalysis."
+  ]
+}

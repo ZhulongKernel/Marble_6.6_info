@@ -1,0 +1,927 @@
+--- a/smcinvoke/compat/smcinvoke.c
++++ b/smcinvoke/compat/smcinvoke.c
+@@ -36,8 +36,10 @@
+ #include <asm/cacheflush.h>
+ #include <linux/qtee_shmbridge.h>
+ #include <linux/kthread.h>
++#include <linux/workqueue.h>
+ #include "smcinvoke.h"
+ #include "smcinvoke_object.h"
++#include "smcinvoke_legacy_abi.h"
+ #include "IClientEnv.h"
+ #if IS_ENABLED(CONFIG_QSEECOM_PROXY)
+ #include <linux/qseecom_kernel.h>
+@@ -252,6 +254,7 @@
+ };
+ 
+ struct smcinvoke_file_data {
++	struct smci_remote_owner *remote_owner;
+ 	uint32_t context_type;
+ 	union {
+ 		uint32_t tzhandle;
+@@ -403,7 +406,8 @@
+ 		struct smcinvoke_cmd_req *req,
+ 		union smcinvoke_arg *args_buf,
+ 		bool *tz_acked, uint32_t context_type,
+-		struct qtee_shm *in_shm, struct qtee_shm *out_shm, bool retry);
++		struct qtee_shm *in_shm, struct qtee_shm *out_shm, bool retry,
++		struct smci_pending_handles *pending);
+ 
+ static void process_piggyback_data(void *buf, size_t buf_size);
+ static void add_mem_obj_info_to_async_side_channel_locked(void *buf, size_t buf_size, struct list_head *l_pending_mem_obj);
+@@ -577,7 +581,7 @@
+ 	ret = prepare_send_scm_msg(in_buf, in_shm->paddr,
+ 			SMCINVOKE_TZ_MIN_BUF_SIZE, out_buf, out_shm->paddr,
+ 			SMCINVOKE_TZ_MIN_BUF_SIZE, &req, NULL,
+-			&release_handles, context_type, in_shm, out_shm, false);
++			&release_handles, context_type, in_shm, out_shm, false, NULL);
+ 	process_piggyback_data(out_buf, SMCINVOKE_TZ_MIN_BUF_SIZE);
+ 	if (ret) {
+ 		smci_err_ratelimited("Failed to release object(0x%x), ret:%d\n",
+@@ -1365,12 +1369,21 @@
+ 	return ret;
+ }
+ 
+-static int get_fd_for_obj(uint32_t obj_type, uint32_t obj, int32_t *fd)
++#include "smcinvoke_legacy_owner.h"
++#include "smcinvoke_legacy_resources.h"
++
++static int get_fd_for_obj_pending(uint32_t obj_type, uint32_t obj, int32_t *fd,
++		struct smci_pending_handles *pending)
+ {
+ 	int unused_fd = -1, ret = -EINVAL;
+ 	struct file *f = NULL;
+ 	struct smcinvoke_file_data *cxt = NULL;
+ 
++	if (pending && (pending->nr_fds >= SMCI_PENDING_MAX ||
++		pending->active_owner >= pending->nr_owners ||
++		!pending->owner[pending->active_owner] ||
++		pending->owner[pending->active_owner]->handle != obj))
++		return -EMFILE;
+ 	cxt = kzalloc(sizeof(*cxt), GFP_KERNEL);
+ 	if (!cxt) {
+ 		ret = -ENOMEM;
+@@ -1399,7 +1412,13 @@
+ 		goto out;
+ 
+ 	*fd = unused_fd;
+-	fd_install(*fd, f);
++	if (pending) {
++		cxt->remote_owner = pending->owner[pending->active_owner];
++		pending->owner[pending->active_owner] = NULL;
++		pending->fd[pending->nr_fds] = *fd;
++		pending->file[pending->nr_fds++] = f;
++	} else
++		fd_install(*fd, f);
+ 	return 0;
+ out:
+ 	if (unused_fd >= 0)
+@@ -1407,6 +1426,11 @@
+ 	kfree(cxt);
+ 
+ 	return ret;
++}
++
++static int get_fd_for_obj(uint32_t obj_type, uint32_t obj, int32_t *fd)
++{
++	return get_fd_for_obj_pending(obj_type, obj, fd, NULL);
+ }
+ 
+ static int get_uhandle_from_tzhandle(int32_t tzhandle, int32_t srvr_id,
+@@ -1449,6 +1473,23 @@
+ 				(uint32_t)tzhandle, uhandle);
+ 	}
+ out:
++	return ret;
++}
++
++static int smci_get_uhandle_pending(int32_t tzhandle, int32_t srvr_id,
++		int32_t *uhandle, bool lock, uint32_t context_type,
++		struct smci_pending_handles *pending)
++{
++	int ret;
++	if (pending && !TZHANDLE_IS_NULL(tzhandle) && TZHANDLE_IS_REMOTE(tzhandle))
++		return get_fd_for_obj_pending(context_type, (uint32_t)tzhandle,
++				uhandle, pending);
++	if (pending && TZHANDLE_IS_CB_OBJ(tzhandle) &&
++		pending->nr_cbrefs >= SMCI_PENDING_MAX)
++		return -EMFILE;
++	ret = get_uhandle_from_tzhandle(tzhandle, srvr_id, uhandle, lock, context_type);
++	if (!ret && pending && TZHANDLE_IS_CB_OBJ(tzhandle))
++		pending->cbref[pending->nr_cbrefs++] = tzhandle;
+ 	return ret;
+ }
+ 
+@@ -1828,7 +1869,7 @@
+ static int marshal_out_invoke_req(const uint8_t *buf, uint32_t buf_size,
+ 		struct smcinvoke_cmd_req *req,
+ 		union smcinvoke_arg *args_buf,
+-		uint32_t context_type)
++		uint32_t context_type, struct smci_pending_handles *pending)
+ {
+ 	int ret = -EINVAL, i = 0;
+ 	int32_t temp_fd = UHANDLE_NULL;
+@@ -1843,6 +1884,11 @@
+ 	tz_args = (union smcinvoke_tz_args *)
+ 			(buf + sizeof(struct smcinvoke_msg_hdr));
+ 
++	if (pending) {
++		FOR_ARGS(i, req->counts, OO)
++			smci_owner_adopt(pending, i - OBJECT_COUNTS_INDEX_OO(req->counts),
++				tz_args[i].handle, context_type);
++	}
+ 	tz_args += OBJECT_COUNTS_NUM_BI(req->counts);
+ 
+ 	if (args_buf == NULL)
+@@ -1881,9 +1927,11 @@
+ 		 */
+ 		temp_fd = UHANDLE_NULL;
+ 
+-		ret = get_uhandle_from_tzhandle(tz_args->handle,
++		if (pending)
++			pending->active_owner = i - OBJECT_COUNTS_INDEX_OO(req->counts);
++		ret = smci_get_uhandle_pending(tz_args->handle,
+ 				TZHANDLE_GET_SERVER(tz_args->handle),
+-				&temp_fd, NO_LOCK, context_type);
++				&temp_fd, NO_LOCK, context_type, pending);
+ 
+ 		args_buf[i].o.fd = temp_fd;
+ 
+@@ -1968,7 +2016,8 @@
+ 		union smcinvoke_arg *args_buf,
+ 		bool *tz_acked, uint32_t context_type,
+ 		struct qtee_shm *in_shm, struct qtee_shm *out_shm,
+-		bool retry)
++		bool retry,
++		struct smci_pending_handles *pending)
+ {
+ 	int ret = 0, cmd, retry_count = 0;
+ 	u64 response_type;
+@@ -2003,7 +2052,7 @@
+ 				if (args_buf != NULL)
+ 					ret = marshal_out_invoke_req(in_buf,
+ 							in_buf_len, req, args_buf,
+-							context_type);
++							context_type, pending);
+ 			}
+ 			*tz_acked = true;
+ 		}
+@@ -2026,7 +2075,7 @@
+ 			response_type != SMCINVOKE_RESULT_INBOUND_REQ_NEEDED) {
+ 				ret = marshal_out_invoke_req(in_buf,
+ 						in_buf_len, req, args_buf,
+-						context_type);
++						context_type, pending);
+ 			}
+ 			*tz_acked = true;
+ 		}
+@@ -2148,7 +2197,8 @@
+ }
+ 
+ static int marshal_in_tzcb_req(const struct smcinvoke_cb_txn *cb_txn,
+-				struct smcinvoke_accept *user_req, int srvr_id)
++				struct smcinvoke_accept *user_req, int srvr_id,
++		struct smci_pending_handles *pending)
+ {
+ 	int ret = 0, i = 0;
+ 	int32_t temp_fd = UHANDLE_NULL;
+@@ -2157,24 +2207,34 @@
+ 	union smcinvoke_tz_args *tz_args = tzcb_req->args;
+ 	size_t tzcb_req_len = cb_txn->cb_req_bytes;
+ 	size_t tz_buf_offset = TZCB_BUF_OFFSET(tzcb_req);
+-	size_t user_req_buf_offset = sizeof(union smcinvoke_arg) *
++	size_t user_req_buf_offset = user_req->argsize *
+ 			OBJECT_COUNTS_TOTAL(tzcb_req->hdr.counts);
+ 
+-	if (tz_buf_offset > tzcb_req_len) {
++	if (tz_buf_offset > tzcb_req_len)
++		return -EINVAL;
++	if (pending) {
++		FOR_ARGS(i, tzcb_req->hdr.counts, OI)
++			smci_owner_adopt(pending, i - OBJECT_COUNTS_INDEX_OI(tzcb_req->hdr.counts),
++				tz_args[i].handle, SMCINVOKE_OBJ_TYPE_TZ_OBJ);
++	}
++	if (smci_callback_preflight(user_req,
++			OBJECT_COUNTS_TOTAL(tzcb_req->hdr.counts))) {
+ 		ret = -EINVAL;
+ 		goto out;
+ 	}
+ 
+ 	user_req->txn_id = cb_txn->txn_id;
+-	if (get_uhandle_from_tzhandle(tzcb_req->hdr.tzhandle, srvr_id,
++	if (smci_get_uhandle_pending(tzcb_req->hdr.tzhandle, srvr_id,
+ 			(int32_t*)(&user_req->cbobj_id), TAKE_LOCK,
+-			SMCINVOKE_OBJ_TYPE_TZ_OBJ)) {
++			SMCINVOKE_OBJ_TYPE_TZ_OBJ, pending)) {
+ 		ret = -EINVAL;
+ 		goto out;
+ 	}
+ 	user_req->op = tzcb_req->hdr.op;
+ 	user_req->counts = tzcb_req->hdr.counts;
+-	user_req->argsize = sizeof(union smcinvoke_arg);
++	/* Keep the caller's validated legacy/native argument stride. */
++	if (user_req->argsize == sizeof(union smci_legacy_arg))
++		user_req->cbobj_id = (__s32)user_req->cbobj_id;
+ 
+ 	trace_marshal_in_tzcb_req_handle(tzcb_req->hdr.tzhandle, srvr_id,
+ 			user_req->cbobj_id, user_req->op, user_req->counts);
+@@ -2194,9 +2254,7 @@
+ 		}
+ 		tmp_arg.b.addr = user_req->buf_addr + user_req_buf_offset;
+ 
+-		if (copy_to_user(u64_to_user_ptr
+-				(user_req->buf_addr + i * sizeof(tmp_arg)),
+-				&tmp_arg, sizeof(tmp_arg)) ||
++		if (smci_put_cb_arg(user_req, i, &tmp_arg, false) ||
+ 				copy_to_user(u64_to_user_ptr(tmp_arg.b.addr),
+ 				(uint8_t *)(tzcb_req) + tz_args[i].b.offset,
+ 				tz_args[i].b.size)) {
+@@ -2219,9 +2277,7 @@
+ 		}
+ 		tmp_arg.b.addr = user_req->buf_addr + user_req_buf_offset;
+ 
+-		if (copy_to_user(u64_to_user_ptr
+-				(user_req->buf_addr + i * sizeof(tmp_arg)),
+-				&tmp_arg, sizeof(tmp_arg))) {
++		if (smci_put_cb_arg(user_req, i, &tmp_arg, false)) {
+ 			ret = -EFAULT;
+ 			goto out;
+ 		}
+@@ -2234,18 +2290,19 @@
+ 		 */
+ 		temp_fd = UHANDLE_NULL;
+ 
+-		ret = get_uhandle_from_tzhandle(tz_args[i].handle, srvr_id,
+-				&temp_fd, TAKE_LOCK, SMCINVOKE_OBJ_TYPE_TZ_OBJ);
+-
++		if (pending)
++			pending->active_owner = i - OBJECT_COUNTS_INDEX_OI(tzcb_req->hdr.counts);
++		ret = smci_get_uhandle_pending(tz_args[i].handle, srvr_id,
++				&temp_fd, TAKE_LOCK, SMCINVOKE_OBJ_TYPE_TZ_OBJ, pending);
++
++		tmp_arg = (union smcinvoke_arg){0};
+ 		tmp_arg.o.fd = temp_fd;
+ 
+ 		if (ret) {
+ 			ret = -EINVAL;
+ 			goto out;
+ 		}
+-		if (copy_to_user(u64_to_user_ptr
+-				(user_req->buf_addr + i * sizeof(tmp_arg)),
+-				&tmp_arg, sizeof(tmp_arg))) {
++		if (smci_put_cb_arg(user_req, i, &tmp_arg, true)) {
+ 			ret = -EFAULT;
+ 			goto out;
+ 		}
+@@ -2302,9 +2359,7 @@
+ 	FOR_ARGS(i, tzcb_req->hdr.counts, BO) {
+ 		union smcinvoke_arg tmp_arg;
+ 
+-		if (copy_from_user((uint8_t *)&tmp_arg, u64_to_user_ptr(
+-				user_req->buf_addr + i * sizeof(union smcinvoke_arg)),
+-				sizeof(union smcinvoke_arg))) {
++		if (smci_get_cb_arg(&tmp_arg, user_req, i, false)) {
+ 			ret = -EFAULT;
+ 			goto out;
+ 		}
+@@ -2327,9 +2382,7 @@
+ 	FOR_ARGS(i, tzcb_req->hdr.counts, OO) {
+ 		union smcinvoke_arg tmp_arg;
+ 
+-		if (copy_from_user((uint8_t *)&tmp_arg, u64_to_user_ptr(
+-				user_req->buf_addr + i * sizeof(union smcinvoke_arg)),
+-				sizeof(union smcinvoke_arg))) {
++		if (smci_get_cb_arg(&tmp_arg, user_req, i, true)) {
+ 			ret = -EFAULT;
+ 			goto out;
+ 		}
+@@ -2557,12 +2610,13 @@
+ 	struct smcinvoke_server server_req = {0};
+ 	struct smcinvoke_server_info *server_info = NULL;
+ 
+-	if (_IOC_SIZE(cmd) != sizeof(server_req)) {
++	if (_IOC_SIZE(cmd) != (cmd == SMCI_LEGACY_SERVER ?
++			sizeof(struct smci_legacy_server) : sizeof(server_req))) {
+ 		pr_err("invalid command size received for server request\n");
+ 		return -EINVAL;
+ 	}
+-	ret = copy_from_user(&server_req, (void __user *)(uintptr_t)arg,
+-					sizeof(server_req));
++	ret = smci_get_server(&server_req, (void __user *)(uintptr_t)arg,
++			cmd == SMCI_LEGACY_SERVER);
+ 	if (ret) {
+ 		pr_err("copying server request from user failed\n");
+ 		return -EFAULT;
+@@ -2598,6 +2652,8 @@
+ 	return server_fd;
+ }
+ 
++#include "smcinvoke_legacy_publish.h"
++
+ static long process_accept_req(struct file *filp, unsigned int cmd,
+ 		unsigned long arg)
+ {
+@@ -2606,22 +2662,29 @@
+ 	struct smcinvoke_accept user_args = {0};
+ 	struct smcinvoke_cb_txn *cb_txn = NULL;
+ 	struct smcinvoke_server_info *server_info = NULL;
+-
+-	if (_IOC_SIZE(cmd) != sizeof(struct smcinvoke_accept)) {
++	bool legacy = cmd == SMCI_LEGACY_ACCEPT;
++	struct smci_pending_handles pending = {0};
++
++	if (_IOC_SIZE(cmd) != (cmd == SMCI_LEGACY_ACCEPT ?
++			sizeof(struct smci_legacy_accept) : sizeof(struct smcinvoke_accept))) {
+ 		pr_err("command size invalid for accept request\n");
+ 		return -EINVAL;
+ 	}
+ 
+-	if (copy_from_user(&user_args, (void __user *)arg,
+-			sizeof(struct smcinvoke_accept))) {
++	if (smci_get_accept(&user_args, (void __user *)arg,
++			cmd == SMCI_LEGACY_ACCEPT)) {
+ 		pr_err("copying accept request from user failed\n");
+ 		return -EFAULT;
+ 	}
+ 
+-	if (user_args.argsize != sizeof(union smcinvoke_arg)) {
++	if (user_args.argsize != (cmd == SMCI_LEGACY_ACCEPT ?
++			sizeof(union smci_legacy_arg) : sizeof(union smcinvoke_arg))) {
+ 		pr_err("arguments size is invalid for accept thread\n");
+ 		return -EINVAL;
+ 	}
++
++	if (smci_callback_preflight(&user_args, 0))
++		return -EINVAL;
+ 
+ 	/* ACCEPT is available only on server obj */
+ 	if (server_obj->context_type != SMCINVOKE_OBJ_TYPE_SERVER) {
+@@ -2732,6 +2795,11 @@
+ 			wake_up_interruptible(&server_info->rsp_wait_q);
+ 			goto out;
+ 		}
++		if (legacy) {
++			ret = smci_pending_reserve_owners(&pending, 15);
++			if (ret)
++				goto out;
++		}
+ 		mutex_lock(&g_smcinvoke_lock);
+ 		cb_txn = find_cbtxn_locked(server_info,
+ 				SMCINVOKE_NEXT_AVAILABLE_TXN,
+@@ -2740,8 +2808,9 @@
+ 		if (cb_txn) {
+ 			cb_txn->state = SMCINVOKE_REQ_PROCESSING;
+ 			ret = marshal_in_tzcb_req(cb_txn, &user_args,
+-					server_obj->server_id);
++					server_obj->server_id, legacy ? &pending : NULL);
+ 			if (ret) {
++				smci_pending_finish(&pending, false);
+ 				pr_err("failed to marshal in the callback request\n");
+ 				cb_txn->cb_req->result = OBJECT_ERROR_UNAVAIL;
+ 				cb_txn->state = SMCINVOKE_REQ_PROCESSED;
+@@ -2751,19 +2820,27 @@
+ 				wake_up_interruptible(&server_info->rsp_wait_q);
+ 				continue;
+ 			}
++			if (legacy) {
++				ret = smci_publish_legacy_callback(server_info, cb_txn,
++						&user_args, (void __user *)arg, &pending);
++				if (ret)
++					goto out;
++			} else {
+ 			mutex_lock(&g_smcinvoke_lock);
+ 			hash_add(server_info->responses_table, &cb_txn->hash,
+ 					cb_txn->txn_id);
+ 			kref_put(&cb_txn->ref_cnt, delete_cb_txn_locked);
+ 			mutex_unlock(&g_smcinvoke_lock);
++			}
+ 
+ 			trace_process_accept_req_placed(current->pid, current->tgid);
+ 
+-			ret = copy_to_user((void __user *)arg, &user_args,
+-					sizeof(struct smcinvoke_accept));
++			ret = legacy ? 0 : smci_put_accept((void __user *)arg, &user_args,
++					cmd == SMCI_LEGACY_ACCEPT);
+ 		}
+ 	} while (!cb_txn);
+ out:
++	smci_pending_finish(&pending, false);
+ 	if (server_info) {
+ 		mutex_lock(&g_smcinvoke_lock);
+ 		kref_put(&server_info->ref_cnt, destroy_cb_server);
+@@ -2801,9 +2878,13 @@
+ 	int32_t tzhandles_to_release[OBJECT_COUNTS_MAX_OO] = {0};
+ 	bool tz_acked = false;
+ 	uint32_t context_type = tzobj->context_type;
++	bool legacy = context_type == SMCINVOKE_OBJ_TYPE_TZ_OBJ &&
++		cmd == SMCI_LEGACY_INVOKE;
++	int i, copy_ret;
++	struct smci_pending_handles pending = {0};
+ 
+ 	if (context_type == SMCINVOKE_OBJ_TYPE_TZ_OBJ &&
+-			_IOC_SIZE(cmd) != sizeof(req)) {
++			_IOC_SIZE(cmd) != (legacy ? sizeof(struct smci_legacy_req) : sizeof(req))) {
+ 		pr_err("command size for invoke req is invalid\n");
+ 		return -EINVAL;
+ 	}
+@@ -2814,7 +2895,7 @@
+ 		return -EPERM;
+ 	}
+ 	if (context_type != SMCINVOKE_OBJ_TYPE_TZ_OBJ_FOR_KERNEL) {
+-		ret = copy_from_user(&req, (void __user *)arg, sizeof(req));
++		ret = smci_get_req(&req, (void __user *)arg, legacy);
+ 		if (ret) {
+ 			pr_err("copying invoke req failed\n");
+ 			return -EFAULT;
+@@ -2822,7 +2903,8 @@
+ 	} else {
+ 		req = *(struct smcinvoke_cmd_req *)arg;
+ 	}
+-	if (req.argsize != sizeof(union smcinvoke_arg)) {
++	if (req.argsize != (legacy ? sizeof(union smci_legacy_arg) :
++			sizeof(union smcinvoke_arg))) {
+ 		pr_err("arguments size for invoke req is invalid\n");
+ 		return -EINVAL;
+ 	}
+@@ -2853,14 +2935,23 @@
+ 	 */
+ 	nr_args_cnt = ((nr_args > 0) ? nr_args : 1);
+ 
+-	args_buf = kcalloc(nr_args_cnt, req.argsize, GFP_KERNEL);
++	args_buf = kcalloc(nr_args_cnt, sizeof(*args_buf), GFP_KERNEL);
+ 	if (!args_buf)
+ 		return -ENOMEM;
+ 	if (nr_args) {
+ 		if (context_type == SMCINVOKE_OBJ_TYPE_TZ_OBJ) {
+-			ret = copy_from_user(args_buf,
+-					u64_to_user_ptr(req.args),
+-					nr_args * req.argsize);
++			ret = 0;
++			if (req.args > ~(__u64)0 - (__u64)nr_args * req.argsize) {
++				ret = -EINVAL;
++				goto out;
++			}
++			for (i = 0; i < nr_args; i++) {
++				ret = smci_get_arg(&args_buf[i], u64_to_user_ptr(
++					req.args + (__u64)i * req.argsize),
++					i >= OBJECT_COUNTS_NUM_buffers(req.counts), req.argsize);
++				if (ret)
++					break;
++			}
+ 			if (ret) {
+ 				ret = -EFAULT;
+ 				goto out;
+@@ -2918,10 +3009,15 @@
+ 		mutex_unlock(&g_smcinvoke_lock);
+ 	}
+ 
++	if (legacy) {
++		ret = smci_pending_reserve_owners(&pending, OBJECT_COUNTS_NUM_OO(req.counts));
++		if (ret)
++			goto out;
++	}
+ 	ret = prepare_send_scm_msg(in_msg, in_shm.paddr, inmsg_size,
+ 			out_msg, out_shm.paddr, outmsg_size,
+ 			&req, args_buf, &tz_acked, context_type,
+-			&in_shm, &out_shm, true);
++			&in_shm, &out_shm, true, legacy ? &pending : NULL);
+ 
+ 	/*
+ 	 * If scm_call is success, TZ owns responsibility to release
+@@ -2944,17 +3040,24 @@
+ 		 * occurs. Releasing FD from user space is much simpler than
+ 		 * doing here. ORing of ret is reqd not to miss past error
+ 		 */
+-		if (context_type == SMCINVOKE_OBJ_TYPE_TZ_OBJ)
+-			ret |= copy_to_user(u64_to_user_ptr(req.args),
+-					args_buf, nr_args * req.argsize);
+-		else
++		if (context_type == SMCINVOKE_OBJ_TYPE_TZ_OBJ) {
++			for (i = 0; i < nr_args; i++) {
++				copy_ret = smci_put_arg(u64_to_user_ptr(
++					req.args + (__u64)i * req.argsize), &args_buf[i],
++					i >= OBJECT_COUNTS_NUM_buffers(req.counts), req.argsize);
++				if (copy_ret && !ret)
++					ret = copy_ret;
++			}
++		} else
+ 			memcpy((void *)(req.args), args_buf,
+ 					nr_args * req.argsize);
+ 
+ 	}
+ 	/* copy result of invoke op */
+ 	if (context_type == SMCINVOKE_OBJ_TYPE_TZ_OBJ) {
+-		ret |= copy_to_user((void __user *)arg, &req, sizeof(req));
++		copy_ret = smci_put_req((void __user *)arg, &req, legacy);
++		if (copy_ret && !ret)
++			ret = copy_ret;
+ 		if (ret)
+ 			goto out;
+ 	} else {
+@@ -2964,6 +3067,7 @@
+ 	/* Outbuf could be carrying local objs to be released. */
+ 	process_piggyback_data(out_msg, outmsg_size);
+ out:
++	smci_pending_finish(&pending, !ret);
+ 	trace_process_invoke_req_result(ret, req.result, tzobj->tzhandle,
+ 			req.op, req.counts);
+ 
+@@ -3008,15 +3112,19 @@
+ 	long ret = 0;
+ 
+ 	switch (cmd) {
++	case SMCI_LEGACY_INVOKE:
+ 	case SMCINVOKE_IOCTL_INVOKE_REQ:
+ 		ret = process_invoke_req(filp, cmd, arg);
+ 		break;
++	case SMCI_LEGACY_ACCEPT:
+ 	case SMCINVOKE_IOCTL_ACCEPT_REQ:
+ 		ret = process_accept_req(filp, cmd, arg);
+ 		break;
++	case SMCI_LEGACY_SERVER:
+ 	case SMCINVOKE_IOCTL_SERVER_REQ:
+ 		ret = process_server_req(filp, cmd, arg);
+ 		break;
++	case SMCI_LEGACY_ACK:
+ 	case SMCINVOKE_IOCTL_ACK_LOCAL_OBJ:
+ 		ret = process_ack_local_obj(filp, cmd, arg);
+ 		break;
+@@ -3105,6 +3213,11 @@
+ 		goto out;
+ 	}
+ 
++	if (file_data->remote_owner) {
++		smci_owner_queue(file_data->remote_owner);
++		file_data->remote_owner = NULL;
++		goto out;
++	}
+ 	tzhandle = file_data->tzhandle;
+ 	/* Root object is special in sense it is indestructible */
+ 	if (!tzhandle || tzhandle == SMCINVOKE_TZ_ROOT_OBJ) {
+@@ -3329,6 +3442,7 @@
+ 
+ static void smcinvoke_exit(void)
+ {
++	cancel_delayed_work_sync(&smci_remote_work);
+ 	platform_driver_unregister(&smcinvoke_plat_driver);
+ }
+ 
+--- /dev/null
++++ b/smcinvoke/compat/smcinvoke_legacy_abi.h
+@@ -0,0 +1,162 @@
++/* SPDX-License-Identifier: GPL-2.0-only */
++/* Marble legacy user ABI translation. Include after the native UAPI and
++ * OBJECT_COUNTS definitions. No secure-world operation or permission is changed.
++ * Historical ABI: Android msm commit a14b31bcb4b26e8f232ff0c85b07872d1c9f6632,
++ * verified against the shipped stock libminkdescriptor machine code.
++ */
++#ifndef MARBLE_SMCINVOKE_LEGACY_ABI_H
++#define MARBLE_SMCINVOKE_LEGACY_ABI_H
++struct file;
++struct smci_remote_owner;
++#define SMCI_PENDING_MAX 16
++struct smci_pending_handles {
++	unsigned int nr_fds, nr_cbrefs;
++	int fd[SMCI_PENDING_MAX]; struct file *file[SMCI_PENDING_MAX];
++	__s32 cbref[SMCI_PENDING_MAX];
++	unsigned int nr_owners, active_owner;
++	struct smci_remote_owner *owner[SMCI_PENDING_MAX];
++};
++struct smci_legacy_obj { __s64 fd; __s32 cb_server_fd; __s32 reserved; };
++union smci_legacy_arg { struct smcinvoke_buf b; struct smci_legacy_obj o; };
++struct smci_legacy_req {
++	__u32 op, counts; __s32 result; __u32 argsize; __u64 args;
++};
++struct smci_legacy_accept {
++	__u32 has_resp, txn_id; __s32 result, cbobj_id;
++	__u32 op, counts; __s32 reserved; __u32 argsize;
++	__u64 buf_len, buf_addr;
++};
++struct smci_legacy_server { __u32 cb_buf_size; };
++#define SMCI_LEGACY_INVOKE _IOWR(0x98, 1, struct smci_legacy_req)
++#define SMCI_LEGACY_ACCEPT _IOWR(0x98, 2, struct smci_legacy_accept)
++#define SMCI_LEGACY_SERVER _IOWR(0x98, 3, struct smci_legacy_server)
++#define SMCI_LEGACY_ACK    _IOWR(0x98, 4, __s32)
++_Static_assert(sizeof(union smci_legacy_arg) == 16, "legacy argument size");
++_Static_assert(sizeof(struct smci_legacy_req) == 24, "legacy invoke size");
++_Static_assert(sizeof(struct smci_legacy_accept) == 48, "legacy accept size");
++_Static_assert(sizeof(struct smci_legacy_server) == 4, "legacy server size");
++
++static int smci_get_req(struct smcinvoke_cmd_req *n, const void __user *p,
++		bool legacy)
++{
++	struct smci_legacy_req o;
++	if (!legacy)
++		return copy_from_user(n, p, sizeof(*n)) ? -EFAULT : 0;
++	if (copy_from_user(&o, p, sizeof(o)))
++		return -EFAULT;
++	*n = (struct smcinvoke_cmd_req){ .op=o.op, .counts=o.counts,
++		.result=o.result, .argsize=o.argsize, .args=o.args };
++	return 0;
++}
++static int smci_put_req(void __user *p, const struct smcinvoke_cmd_req *n,
++		bool legacy)
++{
++	struct smci_legacy_req o = { n->op, n->counts, n->result,
++		n->argsize, n->args };
++	return copy_to_user(p, legacy ? (const void *)&o : (const void *)n,
++		legacy ? sizeof(o) : sizeof(*n)) ? -EFAULT : 0;
++}
++static int smci_get_accept(struct smcinvoke_accept *n, const void __user *p,
++		bool legacy)
++{
++	struct smci_legacy_accept o;
++	if (!legacy)
++		return copy_from_user(n, p, sizeof(*n)) ? -EFAULT : 0;
++	if (copy_from_user(&o, p, sizeof(o)))
++		return -EFAULT;
++	*n = (struct smcinvoke_accept){ .has_resp=o.has_resp,
++		.result=o.result, .op=o.op, .counts=o.counts,
++		.reserved=o.reserved, .argsize=o.argsize, .txn_id=o.txn_id,
++		.cbobj_id=o.cbobj_id, .buf_len=o.buf_len, .buf_addr=o.buf_addr };
++	return 0;
++}
++static int smci_put_accept(void __user *p, const struct smcinvoke_accept *n,
++		bool legacy)
++{
++	struct smci_legacy_accept o;
++	if (!legacy)
++		return copy_to_user(p, n, sizeof(*n)) ? -EFAULT : 0;
++	if (n->txn_id > (__u64)~(__u32)0 || n->cbobj_id != (__s64)(__s32)n->cbobj_id)
++		return -EOVERFLOW;
++	o = (struct smci_legacy_accept){ .has_resp=n->has_resp,
++		.txn_id=n->txn_id, .result=n->result, .cbobj_id=n->cbobj_id,
++		.op=n->op, .counts=n->counts, .reserved=n->reserved,
++		.argsize=n->argsize, .buf_len=n->buf_len, .buf_addr=n->buf_addr };
++	return copy_to_user(p, &o, sizeof(o)) ? -EFAULT : 0;
++}
++static int smci_get_server(struct smcinvoke_server *n, const void __user *p,
++		bool legacy)
++{
++	struct smci_legacy_server o;
++	if (!legacy)
++		return copy_from_user(n, p, sizeof(*n)) ? -EFAULT : 0;
++	if (copy_from_user(&o, p, sizeof(o)))
++		return -EFAULT;
++	*n = (struct smcinvoke_server){ .cb_buf_size=o.cb_buf_size };
++	return 0;
++}
++static int smci_get_arg(union smcinvoke_arg *n, const void __user *p,
++		bool object, __u32 stride)
++{
++	union smci_legacy_arg o;
++	if (stride == sizeof(*n))
++		return copy_from_user(n, p, sizeof(*n)) ? -EFAULT : 0;
++	if (stride != sizeof(o))
++		return -EINVAL;
++	if (copy_from_user(&o, p, sizeof(o)))
++		return -EFAULT;
++	*n = (union smcinvoke_arg){0};
++	if (object) { n->o.fd=o.o.fd; n->o.cb_server_fd=o.o.cb_server_fd; }
++	else n->b=o.b;
++	return 0;
++}
++static int smci_put_arg(void __user *p, const union smcinvoke_arg *n,
++		bool object, __u32 stride)
++{
++	union smci_legacy_arg o = {0};
++	if (stride == sizeof(*n))
++		return copy_to_user(p, n, sizeof(*n)) ? -EFAULT : 0;
++	if (stride != sizeof(o))
++		return -EINVAL;
++	if (object) {
++		if (n->o.cb_server_fd != (__s64)(__s32)n->o.cb_server_fd)
++			return -EOVERFLOW;
++		o.o.fd=n->o.fd; o.o.cb_server_fd=n->o.cb_server_fd;
++	} else o.b=n->b;
++	return copy_to_user(p, &o, sizeof(o)) ? -EFAULT : 0;
++}
++/* Header and payload are already protected by the existing callback checks.
++ * Also enforce argument-table bounds and checked user address arithmetic. */
++static int smci_cb_arg_address(const struct smcinvoke_accept *r, unsigned int i,
++		void __user **p)
++{
++	__u64 off = (__u64)i * r->argsize;
++	if (off > r->buf_len || r->argsize > r->buf_len-off ||
++		r->buf_addr > ~(__u64)0-off)
++		return -EINVAL;
++	*p = u64_to_user_ptr(r->buf_addr+off);
++	return 0;
++}
++static int smci_callback_preflight(const struct smcinvoke_accept *r,
++		unsigned int count)
++{
++	if ((r->argsize != sizeof(union smci_legacy_arg) &&
++		r->argsize != sizeof(union smcinvoke_arg)) ||
++		r->buf_addr > ~(__u64)0-r->buf_len ||
++		(__u64)count > r->buf_len/r->argsize)
++		return -EINVAL;
++	return 0;
++}
++static int smci_get_cb_arg(union smcinvoke_arg *n,
++		const struct smcinvoke_accept *r, unsigned int i, bool object)
++{
++	void __user *p; int ret=smci_cb_arg_address(r,i,&p);
++	return ret ? ret : smci_get_arg(n,p,object,r->argsize);
++}
++static int smci_put_cb_arg(const struct smcinvoke_accept *r, unsigned int i,
++		const union smcinvoke_arg *n, bool object)
++{
++	void __user *p; int ret=smci_cb_arg_address(r,i,&p);
++	return ret ? ret : smci_put_arg(p,n,object,r->argsize);
++}
++#endif
+--- /dev/null
++++ b/smcinvoke/compat/smcinvoke_legacy_resources.h
+@@ -0,0 +1,23 @@
++/* SPDX-License-Identifier: GPL-2.0-only */
++/* Publish descriptors only after all legacy outputs have been copied.
++ * Never close an already published descriptor by number: another thread could
++ * close/reuse it. Borrowed memory-region descriptors are never recorded here.
++ */
++static void smci_pending_finish(struct smci_pending_handles *p, bool commit)
++{
++	unsigned int i;
++	if (!p)
++		return;
++	for (i=0; i<p->nr_fds; i++) {
++		if (commit)
++			fd_install(p->fd[i], p->file[i]);
++		else {
++			put_unused_fd(p->fd[i]);
++			fput(p->file[i]);
++		}
++	}
++	if (!commit)
++		release_tzhandles(p->cbref, p->nr_cbrefs);
++	p->nr_fds=0; p->nr_cbrefs=0;
++	smci_pending_finish_owners(p);
++}
+--- /dev/null
++++ b/smcinvoke/compat/smcinvoke_legacy_publish.h
+@@ -0,0 +1,27 @@
++/* SPDX-License-Identifier: GPL-2.0-only */
++/* find_cbtxn_locked() uses the same mutex: userspace can observe its copied
++ * header early, but cannot consume the response before its FDs are installed.
++ * Rollback/fput happens after unlocking to avoid secure-release re-entry. */
++static int smci_publish_legacy_callback(struct smcinvoke_server_info *server,
++		struct smcinvoke_cb_txn *txn, const struct smcinvoke_accept *args,
++		void __user *user, struct smci_pending_handles *pending)
++{
++	int ret;
++	mutex_lock(&g_smcinvoke_lock);
++	hash_add(server->responses_table, &txn->hash, txn->txn_id);
++	ret = smci_put_accept(user, args, true);
++	if (ret) {
++		hash_del(&txn->hash);
++		txn->cb_req->result = OBJECT_ERROR_UNAVAIL;
++		txn->state = SMCINVOKE_REQ_PROCESSED;
++	} else {
++		smci_pending_finish(pending, true);
++	}
++	kref_put(&txn->ref_cnt, delete_cb_txn_locked);
++	mutex_unlock(&g_smcinvoke_lock);
++	if (ret) {
++		smci_pending_finish(pending, false);
++		wake_up_interruptible(&server->rsp_wait_q);
++	}
++	return ret;
++}
+--- /dev/null
++++ b/smcinvoke/compat/smcinvoke_legacy_owner.h
+@@ -0,0 +1,135 @@
++/* SPDX-License-Identifier: GPL-2.0-only */
++/* One node per transferred reference, including repeated equal handles.
++ * Allocation happens before INVOKE or before removing an ACCEPT transaction.
++ * Nodes outlive files and failed conversions; a failed release never discards
++ * an owned reference. No secure result is converted into success. */
++struct smci_remote_owner {
++	struct list_head list;
++	uint32_t handle, context_type;
++};
++static LIST_HEAD(smci_remote_ready);
++static LIST_HEAD(smci_remote_quarantine);
++static DEFINE_MUTEX(smci_remote_lock);
++#define SMCI_REMOTE_OWNER_LIMIT 4096
++static atomic_t smci_remote_owner_count = ATOMIC_INIT(0);
++static void smci_remote_worker(struct work_struct *work);
++static DECLARE_DELAYED_WORK(smci_remote_work, smci_remote_worker);
++
++static void smci_owner_free(struct smci_remote_owner *owner)
++{
++	kfree(owner);
++	atomic_dec(&smci_remote_owner_count);
++	module_put(THIS_MODULE);
++}
++
++static void smci_owner_queue(struct smci_remote_owner *owner)
++{
++	if (!owner)
++		return;
++	if (!owner->handle || owner->handle == SMCINVOKE_TZ_ROOT_OBJ) {
++		smci_owner_free(owner);
++		return;
++	}
++	mutex_lock(&smci_remote_lock);
++	list_add_tail(&owner->list, &smci_remote_ready);
++	mutex_unlock(&smci_remote_lock);
++	mod_delayed_work(system_unbound_wq, &smci_remote_work, 0);
++}
++
++static int smci_pending_reserve_owners(struct smci_pending_handles *pending,
++		unsigned int count)
++{
++	unsigned int i;
++	if (count > SMCI_PENDING_MAX)
++		return -EINVAL;
++	if (pending->nr_owners)
++		return 0;
++	for (i = 0; i < count; i++) {
++		if (atomic_inc_return(&smci_remote_owner_count) <= SMCI_REMOTE_OWNER_LIMIT)
++			pending->owner[i] = kzalloc(sizeof(*pending->owner[i]), GFP_KERNEL);
++		if (!pending->owner[i]) {
++			atomic_dec(&smci_remote_owner_count);
++			while (i)
++				smci_owner_free(pending->owner[--i]);
++			memset(pending->owner, 0, sizeof(pending->owner));
++			return -ENOMEM;
++		}
++		__module_get(THIS_MODULE);
++	}
++	pending->nr_owners = count;
++	return 0;
++}
++
++static void smci_owner_adopt(struct smci_pending_handles *pending,
++		unsigned int slot, int32_t handle, uint32_t context_type)
++{
++	if (pending && TZHANDLE_IS_REMOTE(handle)) {
++		/* count and slot are bounded by the four-bit OO/OI count. */
++		pending->owner[slot]->handle = handle;
++		pending->owner[slot]->context_type = context_type;
++	}
++}
++
++static void smci_pending_finish_owners(struct smci_pending_handles *pending)
++{
++	unsigned int i;
++	for (i = 0; i < pending->nr_owners; i++) {
++		smci_owner_queue(pending->owner[i]);
++		pending->owner[i] = NULL;
++	}
++	pending->nr_owners = 0;
++}
++
++/* Empty and known-completed nodes are freed. SHM OOM before the first secure
++ * call leaves the queue untouched and is retried. Once prepare is entered,
++ * every uncertain result is quarantined, even EBUSY with acked=false: an earlier
++ * phase may already have entered a callback. Never resend that release.
++ * Quarantine retains a module reference and does not mean secure release. */
++static void smci_remote_worker(struct work_struct *work)
++{
++	struct qtee_shm in = {0}, out = {0};
++	struct smci_remote_owner *owner;
++	struct smcinvoke_cmd_req req;
++	struct smcinvoke_msg_hdr hdr;
++	bool acked;
++	int ret;
++	bool retry = false;
++	(void)work;
++	if (qtee_shmbridge_allocate_shm(SMCINVOKE_TZ_MIN_BUF_SIZE, &in) ||
++		qtee_shmbridge_allocate_shm(SMCINVOKE_TZ_MIN_BUF_SIZE, &out)) {
++		retry = true;
++		goto out;
++	}
++	for (;;) {
++		mutex_lock(&smci_remote_lock);
++		if (list_empty(&smci_remote_ready)) {
++			mutex_unlock(&smci_remote_lock);
++			break;
++		}
++		owner = list_first_entry(&smci_remote_ready, struct smci_remote_owner, list);
++		list_del_init(&owner->list);
++		mutex_unlock(&smci_remote_lock);
++		req = (struct smcinvoke_cmd_req){0};
++		hdr = (struct smcinvoke_msg_hdr){owner->handle, OBJECT_OP_RELEASE, 0};
++		*(struct smcinvoke_msg_hdr *)in.vaddr = hdr;
++		acked = false;
++		ret = prepare_send_scm_msg(in.vaddr, in.paddr, SMCINVOKE_TZ_MIN_BUF_SIZE,
++			out.vaddr, out.paddr, SMCINVOKE_TZ_MIN_BUF_SIZE,
++			&req, NULL, &acked, owner->context_type, &in, &out, false, NULL);
++		if (acked)
++			process_piggyback_data(out.vaddr, SMCINVOKE_TZ_MIN_BUF_SIZE);
++		if (!ret && acked && !req.result) {
++			smci_owner_free(owner);
++			continue;
++		}
++		mutex_lock(&smci_remote_lock);
++		list_add_tail(&owner->list, &smci_remote_quarantine);
++		smci_err_ratelimited("legacy remote release incomplete; ownership quarantined\n");
++		mutex_unlock(&smci_remote_lock);
++	}
++out:
++	qtee_shmbridge_free_shm(&in);
++	qtee_shmbridge_free_shm(&out);
++	if (retry)
++		mod_delayed_work(system_unbound_wq, &smci_remote_work, msecs_to_jiffies(100));
++}

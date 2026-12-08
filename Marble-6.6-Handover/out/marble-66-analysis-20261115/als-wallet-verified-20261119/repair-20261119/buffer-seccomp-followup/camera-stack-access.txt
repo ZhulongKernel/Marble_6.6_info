@@ -1,0 +1,24 @@
+cameraserver=17474
+
+
+----- pid 17474 at 2026-11-19 18:32:38.983755230+0800 -----
+Cmd line: /system/bin/cameraserver
+ABI: 'arm64'
+
+"cameraserver" sysTid=17474
+    #00 pc 00000000000c428c  /apex/com.android.runtime/lib64/bionic/libc.so (__ioctl+12) (BuildId: 8db058ad276c2076beda792e0a15f378)
+    #01 pc 000000000006adfc  /apex/com.android.runtime/lib64/bionic/libc.so (ioctl+156) (BuildId: 8db058ad276c2076beda792e0a15f378)
+    #02 pc 000000000004cec0  /system/lib64/libbinder.so (android::IPCThreadState::talkWithDriver(bool)+244) (BuildId: 8b89efe4f74b2adaa7d50b7f4541bfc6)
+    #03 pc 000000000004d200  /system/lib64/libbinder.so (android::IPCThreadState::getAndExecuteCommand()+24) (BuildId: 8b89efe4f74b2adaa7d50b7f4541bfc6)
+    #04 pc 000000000004dbbc  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+108) (BuildId: 8b89efe4f74b2adaa7d50b7f4541bfc6)
+    #05 pc 00000000000b059c  /system/bin/cameraserver (main.cfi+296) (BuildId: 27da03e716040af4925a6224b683fb82)
+    #06 pc 0000000000058164  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+120) (BuildId: 8db058ad276c2076beda792e0a15f378)
+
+"HwBinder:17474_" sysTid=17521
+    #00 pc 00000000000c428c  /apex/com.android.runtime/lib64/bionic/libc.so (__ioctl+12) (BuildId: 8db058ad276c2076beda792e0a15f378)
+    #01 pc 000000000006adfc  /apex/com.android.runtime/lib64/bionic/libc.so (ioctl+156) (BuildId: 8db058ad276c2076beda792e0a15f378)
+    #02 pc 00000000000838b8  /system/lib64/libhidlbase.so (android::hardware::IPCThreadState::talkWithDriver(bool)+276) (BuildId: 5025600c37fb573cc17071eda70de5b0)
+    #03 pc 00000000000839dc  /system/lib64/libhidlbase.so (android::hardware::IPCThreadState::getAndExecuteCommand()+48) (BuildId: 5025600c37fb573cc17071eda70de5b0)
+    #04 pc 0000000000084548  /system/lib64/libhidlbase.so (android::hardware::IPCThreadState::joinThreadPool(bool)+96) (BuildId: 5025600c37fb573cc17071eda70de5b0)
+    #05 pc 000000000008d7f0  /system/lib64/libhidlbase.so (android::hardware::PoolThread::threadLoop()+28) (BuildId: 5025600c37fb573cc17071eda70de5b0)
+total_backtrace_lines=104

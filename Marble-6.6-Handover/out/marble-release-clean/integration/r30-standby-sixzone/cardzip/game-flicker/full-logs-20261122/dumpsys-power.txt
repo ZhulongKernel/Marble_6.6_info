@@ -1,0 +1,1156 @@
+POWER MANAGER (dumpsys power)
+
+Power Manager State:
+  Settings power_manager_constants:
+    no_cached_wake_locks=true
+  mDirty=0x0
+  mWakefulness=Awake
+  mWakefulnessChanging=false
+  mIsPowered=true
+  mPlugType=2
+  mBatteryLevel=89
+  mDreamsBatteryLevelDrain=0
+  mDockState=0
+  mStayOn=true
+  mProximityPositive=false
+  mBootCompleted=true
+  mSystemReady=true
+  mEnhancedDischargeTimeElapsed=0
+  mLastEnhancedDischargeTimeUpdatedElapsed=0
+  mEnhancedDischargePredictionIsPersonalized=false
+  mUseAutoSuspend=true
+  mHalAutoSuspendModeEnabled=false
+  mHalInteractiveModeEnabled=true
+  mWakeLockSummary=0x23
+  mNotifyLongScheduled=+36s688ms
+  mNotifyLongDispatched=-6s10ms
+  mNotifyLongNextCheck=+36s688ms
+  mRequestWaitForNegativeProximity=false
+  mInterceptedPowerKeyForProximity=false
+  mSandmanScheduled=false
+  mBatteryLevelLow=false
+  mLightDeviceIdleMode=false
+  mDeviceIdleMode=false
+  mDeviceIdleWhitelist=[1001, 2000, 6102, 10079, 10080, 10083, 10126, 10127, 10135, 10137, 10138, 10141, 10142, 10146, 10156, 10163, 10164, 10165, 10166, 10167, 10168, 10171, 10180, 10181, 10190, 10193, 10198, 10201, 10202, 10211, 10225, 10227, 10234, 10244, 10257, 10262, 10271, 10279, 10281, 10285, 10286, 10289, 10290, 10292, 10293, 10296, 10298, 10299, 10317, 10356]
+  mDeviceIdleTempWhitelist=[10198]
+  mLowPowerStandbyActive=false
+  mLastWakeTime=4139398 (2453321 ms ago)
+  mLastSleepTime=4135009 (2457710 ms ago)
+  mLastSleepReason=power_button
+  mLastGlobalWakeTimeRealtime=4154407 (2438312 ms ago)
+  mLastGlobalSleepTimeRealtime=4150322 (2442397 ms ago)
+  mLastInteractivePowerHintTime=6568469 (24250 ms ago)
+  mLastScreenBrightnessBoostTime=0 (6592719 ms ago)
+  mScreenBrightnessBoostInProgress=false
+  mHoldingWakeLockSuspendBlocker=true
+  mHoldingDisplaySuspendBlocker=true
+  mLastFlipTime=0
+  mIsFaceDown=false
+
+Settings and Configuration:
+  mDecoupleHalAutoSuspendModeFromDisplayConfig=true
+  mDecoupleHalInteractiveModeFromDisplayConfig=false
+  mWakeUpWhenPluggedOrUnpluggedConfig=true
+  mWakeUpWhenPluggedOrUnpluggedInTheaterModeConfig=false
+  mTheaterModeEnabled=false
+  mKeepDreamingWhenUnplugging=false
+  mGlobalForceDisableWakelocks=false
+  mGroupsToForceDisableWakelocks={}
+  mSuspendWhenScreenOffDueToProximityConfig=false
+  mDreamsSupportedConfig=false
+  mDreamsEnabledByDefaultConfig=true
+  mDreamsActivatedOnSleepByDefaultConfig=false
+  mDreamsActivatedOnDockByDefaultConfig=true
+  mDreamsActivatedWhilePosturedByDefaultConfig=false
+  mDreamsActivatedOnlyWhileWirelessChargingConfig=false
+  mDreamsEnabledOnBatteryConfig=false
+  mDreamsBatteryLevelMinimumWhenPoweredConfig=-1
+  mDreamsBatteryLevelMinimumWhenNotPoweredConfig=15
+  mDreamsBatteryLevelDrainCutoffConfig=5
+  mDreamsEnabledSetting=true
+  mDreamsActivateOnSleepSetting=false
+  mDreamsActivateOnDockSetting=true
+  mDreamsActivateWhilePosturedSetting=false
+  mDreamsOnlyOnWirelessChargingSetting=false
+  mDozeAfterScreenOff=true
+  mBrightWhenDozingConfig=false
+  mAttentiveWarningDurationConfig=30000
+  mStayOnWhilePluggedInSetting=15
+  mUserActivityTimeoutOverrideFromWindowManager=-1
+  mUserInactiveOverrideFromWindowManager=false
+  mDozeScreenStateOverrideFromDreamManager=2
+  mDrawWakeLockOverrideFromSidekick=false
+  mDozeScreenBrightnessOverrideFromDreamManager=NaN
+  mUseNormalBrightnessForDoze=false
+  mScreenBrightnessMinimum=8.54597E-4
+  mScreenBrightnessMaximum=1.0
+  mScreenBrightnessDefault=0.07496032
+  mDoubleTapWakeEnabled=false
+  mForegroundProfile=0
+  mUserId=0
+  mWakeUpDelegate=null
+
+Attentive timeout: -1 ms
+Sleep timeout: -1 ms
+Screen off timeout: 600000 ms
+Screen dim duration: 18000 ms
+mScreenProjectionEnabled: false
+mHangUpEnabled: false
+mSynergyModeEnable: false
+mIsKeyguardHasShownWhenExitHangup: true
+mSituatedDimmingDueToSynergy: false
+mLastRequestDimmingTime: 0
+mPendingSetDirtyDueToRequestDimming: false
+mUserActivityTimeoutOverrideFromMirrorManager: -1
+mSituatedDimmingDueToAttention: false
+mTouchInteractiveUnavailable: false
+mIsPowerSuperSaveModeEnabled: false
+mIsPowerSaveModeEnabled: false
+mAlwaysOnEnabled: false
+mIsFullAod: false
+mIsSubFullAod: false
+mBeingHangUp: false
+mDisableRotationDueToHangUp: false
+
+mIsFreeFormOrSplitWindowMode: false
+
+UID states (changing=false changed=false):
+  UID 1000:   ACTIVE  count=3 state=0
+  UID 1001:   ACTIVE  count=0 state=0
+  UID 1002:   ACTIVE  count=0 state=0
+  UID 1027:   ACTIVE  count=0 state=0
+  UID 1041: INACTIVE  count=2 state=20
+  UID 1068:   ACTIVE  count=0 state=0
+  UID 1073:   ACTIVE  count=0 state=0
+  UID 6101: INACTIVE  count=0 state=19
+  UID 6110: INACTIVE  count=0 state=19
+  UID u0a75:   ACTIVE  count=0 state=0
+  UID u0a83: INACTIVE  count=0 state=17
+  UID u0a86: INACTIVE  count=0 state=19
+  UID u0a88:   ACTIVE  count=0 state=6
+  UID u0a108:   ACTIVE  count=0 state=0
+  UID u0a110:   ACTIVE  count=0 state=0
+  UID u0a111:   ACTIVE  count=0 state=0
+  UID u0a112:   ACTIVE  count=0 state=0
+  UID u0a118:   ACTIVE  count=0 state=0
+  UID u0a121: INACTIVE  count=0 state=8
+  UID u0a126:   ACTIVE  count=0 state=4
+  UID u0a128: INACTIVE  count=0 state=16
+  UID u0a132:   ACTIVE  count=0 state=5
+  UID u0a133:   ACTIVE  count=0 state=5
+  UID u0a135:   ACTIVE  count=0 state=5
+  UID u0a140: INACTIVE  count=0 state=19
+  UID u0a141:   ACTIVE  count=0 state=5
+  UID u0a142:   ACTIVE  count=0 state=3
+  UID u0a143:   ACTIVE  count=0 state=2
+  UID u0a146:   ACTIVE  count=0 state=0
+  UID u0a159:   ACTIVE  count=0 state=3
+  UID u0a163:   ACTIVE  count=0 state=4
+  UID u0a164: INACTIVE  count=0 state=19
+  UID u0a165: INACTIVE  count=0 state=8
+  UID u0a166: INACTIVE  count=0 state=19
+  UID u0a167: INACTIVE  count=0 state=8
+  UID u0a171:   ACTIVE  count=0 state=4
+  UID u0a172:   ACTIVE  count=0 state=4
+  UID u0a183:   ACTIVE  count=0 state=0
+  UID u0a185:   ACTIVE  count=0 state=5
+  UID u0a187: INACTIVE  count=0 state=19
+  UID u0a193:   ACTIVE  count=0 state=5
+  UID u0a198:   ACTIVE  count=0 state=6
+  UID u0a202: INACTIVE  count=0 state=19
+  UID u0a211:   ACTIVE  count=0 state=0
+  UID u0a220:   ACTIVE  count=0 state=0
+  UID u0a240: INACTIVE  count=0 state=19
+  UID u0a246:   ACTIVE  count=0 state=0
+  UID u0a280: INACTIVE  count=0 state=16
+  UID u0a284:   ACTIVE  count=0 state=5
+  UID u0a285: INACTIVE  count=0 state=10
+  UID u0a288:   ACTIVE  count=0 state=2
+  UID u0a289:   ACTIVE  count=0 state=4
+  UID u0a294: INACTIVE  count=1 state=16
+  UID u0a296: INACTIVE  count=0 state=10
+  UID u0a304: INACTIVE  count=0 state=19
+  UID u0a342: INACTIVE  count=0 state=19
+  UID u0a356:   ACTIVE  count=0 state=0
+  UID u0a362:   ACTIVE  count=0 state=5
+  UID u0a373: INACTIVE  count=0 state=16
+  UID u0ai0: INACTIVE  count=0 state=10
+  UID u0ai3: INACTIVE  count=0 state=10
+  UID u0ai5: INACTIVE  count=0 state=10
+  UID u0ai9000: INACTIVE  count=0 state=17
+  UID u0i1: INACTIVE  count=0 state=19
+  UID u0i2:   ACTIVE  count=0 state=5
+  UID u0i6: INACTIVE  count=0 state=17
+  UID u0i7: INACTIVE  count=0 state=17
+  UID u0i8: INACTIVE  count=0 state=10
+  UID u0i9:   ACTIVE  count=0 state=3
+  UID u0i10: INACTIVE  count=0 state=17
+
+Looper state:
+  Looper (PowerManagerService, tid 73) {863b359}
+    (MessageQueue is using DeliQueue implementation)
+    Message 0: { when=+9m17s748ms what=1 target=android.os.Handler async=true heapIndex=1 }
+    Message 1: { when=+36s686ms what=4 target=android.os.Handler async=true heapIndex=0 }
+    (Total messages: 2, polling=true, quitting=false)
+    Dump time: 2026-11-22 00:37:39.568 GMT+08:00
+    Package: system_server
+    Current looper: Looper (PowerManagerService, tid=3041)
+
+
+Wake Locks: size=6
+  SCREEN_BRIGHT_WAKE_LOCK           'WindowManager/displayId:0' ON_AFTER_RELEASE ACQ=-16m35s422ms (uid=1000 isFrozen=false isAttributedUidCached=false pid=2567 pkg=android ws=WorkSource{10143 com.hypergryph.endfield} powerGroupId=0)
+  PARTIAL_WAKE_LOCK                 'AudioMix' ACQ=-31m35s44ms LONG (uid=1041 isFrozen=false isAttributedUidCached=false pkg=audioserver ws=WorkSource{ chains=WorkChain{(10143), (1041)}, WorkChain{(10143), (1041)}} powerGroupId=-1)
+  PARTIAL_WAKE_LOCK                 'com.netease.cloudmusic.media.audioplayer.NCMAudioPlayer' ON_AFTER_RELEASE DISABLED (uid=10294 isFrozen=false isAttributedUidCached=false pid=27029 pkg=com.netease.cloudmusic powerGroupId=0)
+  PARTIAL_WAKE_LOCK                 'AudioMix' ACQ=-23s317ms (uid=1041 isFrozen=false isAttributedUidCached=false pkg=audioserver ws=WorkSource{ chains=WorkChain{(10288), (1041)}} powerGroupId=-1)
+  PARTIAL_WAKE_LOCK                 '*job*r/com.android.vending/com.google.android.finsky.scheduler.process.backgroundimpl.PhoneskyJobServiceBackground' ACQ=-1m6s31ms LONG (uid=1000 isFrozen=false isAttributedUidCached=false pid=2567 pkg=android ws=WorkSource{ chains=WorkChain{(10121), (1000, JobScheduler)}} powerGroupId=0)
+  PARTIAL_WAKE_LOCK                 '*job*e/com.android.vending/com.google.android.finsky.scheduler.process.backgroundimpl.PhoneskyJobServiceBackground' ACQ=-1m6s16ms LONG (uid=1000 isFrozen=false isAttributedUidCached=false pid=2567 pkg=android ws=WorkSource{ chains=WorkChain{(10121), (1000, JobScheduler)}} powerGroupId=0)
+
+Suspend Blockers: size=5
+  PowerManagerService.Booting: ref count=0 []
+  PowerManagerService.WakeLocks: ref count=1 [unknown: (11-21 23:31:19.108)]
+  PowerManagerService.Display: ref count=1 [holding display: (11-21 23:56:45.468)]
+  PowerManagerService.Broadcasts: ref count=0 []
+  PowerManagerService.WirelessChargerDetector: ref count=0 []
+
+Display Power: com.android.server.power.PowerManagerService$3@2eeab1e
+
+ScreenTimeoutConstants: 
+  mAttentiveTimeoutConfig=-1
+  mAttentiveTimeoutSetting=-1
+  mMinimumScreenOffTimeoutConfig=6000
+  mMaximumScreenDimDurationConfig=18000
+  mMaximumScreenDimRatioConfig=0.29999995
+  mMaximumScreenOffTimeoutFromDeviceAdmin=9223372036854775807 (enforced=false)
+  mScreenOffTimeoutSetting=600000
+  mSleepTimeoutSetting=-1
+
+Battery saving stats:
+  Battery Saver is currently: OFF
+    Times full enabled: 0
+    Times adaptive enabled: 0
+  
+  Drain stats:
+                     Battery saver OFF                          ON
+  NonDoze NonIntr:      9m     51mAh(  0%)    323.6mAh/h          0m      0mAh(  0%)      0.0mAh/h
+             Intr:     18m    254mAh(  4%)    822.2mAh/h          0m      0mAh(  0%)      0.0mAh/h
+  Deep    NonIntr:     11m      0mAh(  0%)      0.0mAh/h          0m      0mAh(  0%)      0.0mAh/h
+             Intr:      0m     51mAh(  0%)   7326.7mAh/h          0m      0mAh(  0%)      0.0mAh/h
+  Light   NonIntr:      0m      0mAh(  0%)      0.0mAh/h          0m      0mAh(  0%)      0.0mAh/h
+             Intr:      0m      0mAh(  0%)      0.0mAh/h          0m      0mAh(  0%)      0.0mAh/h
+
+Battery saver policy (*NOTE* they only apply when battery saver is ON):
+  Settings: battery_saver_constants
+    value: 
+  Settings: (overlay)
+    value: 
+  DeviceConfig: battery_saver
+    location_mode: 
+  mAccessibilityEnabled=true
+  mAutomotiveProjectionActive=false
+  mPolicyLevel=0
+  
+  Policy 'default full'
+    advertise_is_enabled=true
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=true
+    defer_keyvalue_backup=true
+    enable_firewall=true
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=0.5
+    location_mode=3
+    force_all_apps_standby=true
+    force_background_check=true
+    disable_optional_sensors=true
+    disable_aod=true
+    soundtrigger_mode=1
+    enable_quick_doze=true
+    enable_night_mode=false
+  
+  Policy 'current full'
+    advertise_is_enabled=true
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=true
+    defer_keyvalue_backup=true
+    enable_firewall=true
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=0.5
+    location_mode=3
+    force_all_apps_standby=true
+    force_background_check=true
+    disable_optional_sensors=true
+    disable_aod=true
+    soundtrigger_mode=1
+    enable_quick_doze=true
+    enable_night_mode=false
+  
+  Policy 'default adaptive'
+    advertise_is_enabled=false
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=false
+    defer_keyvalue_backup=false
+    enable_firewall=false
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=1.0
+    location_mode=0
+    force_all_apps_standby=false
+    force_background_check=false
+    disable_optional_sensors=false
+    disable_aod=false
+    soundtrigger_mode=0
+    enable_quick_doze=false
+    enable_night_mode=false
+  
+  Policy 'current adaptive'
+    advertise_is_enabled=false
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=false
+    defer_keyvalue_backup=false
+    enable_firewall=false
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=1.0
+    location_mode=0
+    force_all_apps_standby=false
+    force_background_check=false
+    disable_optional_sensors=false
+    disable_aod=false
+    soundtrigger_mode=0
+    enable_quick_doze=false
+    enable_night_mode=false
+  
+  Policy 'effective'
+    advertise_is_enabled=false
+    disable_vibration=false
+    disable_animation=false
+    defer_full_backup=false
+    defer_keyvalue_backup=false
+    enable_firewall=false
+    enable_datasaver=false
+    disable_launch_boost=false
+    enable_brightness_adjustment=false
+    adjust_brightness_factor=1.0
+    location_mode=0
+    force_all_apps_standby=false
+    force_background_check=false
+    disable_optional_sensors=false
+    disable_aod=false
+    soundtrigger_mode=0
+    enable_quick_doze=false
+    enable_night_mode=false
+
+Battery saver state machine:
+  Enabled=false
+    full=false
+    adaptive=false
+  mState=1
+  mLastChangedIntReason=0
+  mLastChangedStrReason=null
+  mBootCompleted=true
+  mSettingsLoaded=true
+  mBatteryStatusSet=true
+  mIsPowered=true
+  mBatteryLevel=89
+  mIsBatteryLevelLow=false
+  mSettingAutomaticBatterySaver=0
+  mSettingBatterySaverEnabled=false
+  mSettingBatterySaverEnabledSticky=false
+  mSettingBatterySaverStickyAutoDisableEnabled=true
+  mSettingBatterySaverStickyAutoDisableThreshold=90
+  mSettingBatterySaverTriggerThreshold=0
+  mBatterySaverStickyBehaviourDisabled=false
+  mBatterySaverTurnedOffNotificationEnabled=true
+  mDynamicPowerSavingsDefaultDisableThreshold=80
+  mDynamicPowerSavingsDisableThreshold=80
+  mDynamicPowerSavingsEnableBatterySaver=false
+  mLastAdaptiveBatterySaverChangedExternallyElapsed=0
+AttentionDetector:
+ mIsSettingEnabled=true
+ mMaxExtensionMillis=900000
+ mPreDimCheckDurationMillis=2000
+ mEffectivePostDimTimeout=18000
+ mLastUserActivityTime(excludingAttention)=6568469
+ mAttentionServiceSupported=true
+ mRequested=false
+
+Profile power states: size=0
+Power Group User Activity:
+groupId: 0
+userActivitySummary=0x1
+mWakeLockSummary=0x23
+lastUserActivityTime=6568469 (24264 ms ago)
+lastUserActivityTimeNoChangeLights=0 (6592733 ms ago)
+mLastWakeReason=0
+mLastSleepReason=4
+mDimDuration=-1
+mWakefulness=1
+mIsDefaultGroupAdjacent=false
+mSupportsSandman=true
+mDreamManagerAttemptedDozing=false
+mScreenOffTimeout=-1
+
+Wireless Charger Detector State:
+  mGravitySensor={Sensor name="gravity  Non-wakeup", vendor="QTI", version=1, type=9, maxRange=156.91, resolution=0.01, power=0.515, minDelay=5000}
+  mPoweredWirelessly=false
+  mAtRest=false
+  mRestX=0.0, mRestY=0.0, mRestZ=0.0
+  mDetectionInProgress=false
+  mDetectionStartTime=0 (never)
+  mMustUpdateRestPosition=false
+  mTotalSamples=0
+  mMovingSamples=0
+  mFirstSampleX=0.0, mFirstSampleY=0.0, mFirstSampleZ=0.0
+  mLastSampleX=0.0, mLastSampleY=0.0, mLastSampleZ=0.0
+Notifier:
+Partial Wakelock Log:
+Wake Lock Log
+  11-21 22:47:49.988 - 1001 (com.xiaomi.hypercomm,...) - ACQ GsmInboundSmsHandler (partial)
+  11-21 22:47:49.994 - 1001 (com.xiaomi.hypercomm,...) - ACQ CdmaInboundSmsHandler (partial)
+  11-21 22:48:35.469 - 10285 (com.tencent.mm) - ACQ MicroMsg.CoreService (partial)
+  11-21 22:48:38.090 - 10285 (com.tencent.mm) - ACQ MicroMsg.MMAutoAuth (partial)
+  11-21 22:48:28.861 - 10135 (com.google.android.gsf,...) - ACQ *sync*/com.google.android.location.reporting/com.google (partial)
+  11-21 22:48:29.623 - 10135 (com.google.android.gsf,...) - ACQ *gms_scheduler*/c.g.a.g/.a.s.GcmSchedulerWakeupService (partial)
+  11-21 22:48:26.156 - 1001 (com.xiaomi.hypercomm,...) - ACQ *telephony-radio* (partial)
+  11-21 22:47:56.663 - 10146 (org.codeaurora.ims,...) - ACQ QcrilOemhookMsgTunnel (partial)
+  11-21 22:48:16.754 - 10135 (com.google.android.gsf,...) - ACQ wake:com.google.android.gms/.chimera.GmsIntentOperationService - 913 (partial)
+  11-21 22:48:16.804 - 10135 (com.google.android.gsf,...) - ACQ Checkin Service (partial)
+  11-21 22:48:25.979 - 10108 (com.qualcomm.qti.cne,...) - ACQ IWLAN_PROXY_RESP_WL (partial)
+  11-21 22:48:25.973 - 10146 (org.codeaurora.ims,...) - ACQ NotifyRegistrantLock (partial)
+  11-21 22:48:25.974 - 1001 (com.xiaomi.hypercomm,...) - ACQ RILJ_ACK_WL (partial)
+  11-21 22:48:26.150 - 10135 (com.google.android.gsf,...) - ACQ GCM_CONN_ALARM (partial)
+  11-21 22:48:26.139 - 10135 (com.google.android.gsf,...) - ACQ GCM_WORK (partial)
+  11-21 22:48:12.044 - 6110 (com.xiaomi.finddevice) - ACQ :FindDeviceJobExecutorWakeLock (partial)
+  11-21 23:10:53.170 - 10135 (com.google.android.gsf,...) - ACQ *gms_scheduler*/c.g.a.g/.p.s.IntegrityTokenRefreshTaskService (partial)
+  11-21 23:11:02.827 - 10304 (com.google.android.googlequicksearchbox) - ACQ Icing (partial)
+  11-21 23:18:21.953 - 10167 (com.xiaomi.metoknlp) - ACQ com.xiaomi.location.b.c.e (partial)
+  11-21 23:15:35.677 - 10135 (com.google.android.gsf,...) - ACQ *gms_scheduler*/c.g.a.g/.g.c.SchedulePeriodicTasksService (partial)
+  11-21 23:20:35.501 - 10135 (com.google.android.gsf,...) - ACQ *gms_scheduler*/c.g.a.g/.s.s.SettingsSyncOneOffService (partial)
+  11-21 23:31:16.754 - 10240 (com.android.permissioncontroller) - ACQ *launch* (partial)
+  11-21 23:36:15.610 - 10294 (com.netease.cloudmusic) - ACQ AudioMix (partial)
+  11-21 23:56:42.937 - 1000 (System) - ACQ dream:doze (doze)
+  11-21 23:37:44.570 - 10356 (com.miui.powerinsight) - ACQ *alarm* (partial)
+  11-21 23:38:42.893 - 10280 (com.coolapk.market) - ACQ *alarm* (partial)
+  11-21 23:38:42.900 - 10280 (com.coolapk.market) - ACQ *job*r/#DeleteApkWorker#@androidx.work.systemjobscheduler@com.coolapk.market/androidx.work.impl.background.systemjob.SystemJobService (partial)
+  11-22 00:01:33.695 - 10135 (com.google.android.gsf,...) - ACQ *gms_scheduler*/c.g.a.g/.p.s.IntegrityTokenRefreshTaskService (partial)
+  11-22 00:01:40.862 - 10285 (com.tencent.mm) - ACQ MicroMsg.CoreService (partial)
+  11-21 23:58:56.652 - 10294 (com.netease.cloudmusic) - ACQ com.netease.cloudmusic.media.audioplayer.NCMAudioPlayer (partial,on-after-release)
+  11-21 23:57:31.842 - 10135 (com.google.android.gsf,...) - ACQ *alarm* (partial)
+  11-21 23:56:39.714 - 1001 (com.xiaomi.hypercomm,...) - ACQ RILJ_ACK_WL (partial)
+  11-22 00:01:33.663 - 10135 (com.google.android.gsf,...) - ACQ *gms_scheduler*:internal (partial)
+  11-21 23:58:59.813 - 1041 - ACQ AudioMix (partial)
+  11-21 23:43:37.213 - 10294 (com.netease.cloudmusic) - ACQ AudioMix (partial)
+  11-21 23:51:44.755 - 10280 (com.coolapk.market) - ACQ *launch* (partial)
+  11-21 23:56:38.463 - 1000 (System) - ACQ DozeService (partial)
+  11-21 23:53:27.501 - 10167 (com.xiaomi.metoknlp) - ACQ com.xiaomi.location.b.c.e (partial)
+  11-21 23:55:46.160 - 1000 (System) - ACQ dream:doze (doze)
+  11-21 23:56:38.469 - 1000 (System) - ACQ dream:doze (doze)
+  11-22 00:02:38.156 - 10131 (com.miui.packageinstaller) - ACQ *launch* (partial)
+  11-22 00:02:55.985 - 10143 (com.hypergryph.endfield) - ACQ AudioMix (partial)
+  11-22 00:03:03.051 - 10240 (com.android.permissioncontroller) - ACQ *launch* (partial)
+  11-22 00:18:52.353 - 10294 (com.netease.cloudmusic) - ACQ AudioMix (partial)
+  11-22 00:19:49.829 - 10121 (com.android.vending) - ACQ *alarm* (partial)
+  11-22 00:16:32.446 - 10240 (com.android.permissioncontroller) - ACQ *launch* (partial)
+  11-22 00:15:53.988 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:15:53.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:04:41.875 - 1073 (com.android.networkstack.tethering,...) - ACQ IpReachabilityMonitor.wlan0 (partial)
+  11-22 00:10:12.512 - 10135 (com.google.android.gsf,...) - ACQ *gms_scheduler*/c.g.a.g/.c.u.QosUploaderService (partial)
+  11-22 00:25:27.979 - 10135 (com.google.android.gsf,...) - ACQ *gms_scheduler*/c.g.a.g/.p.s.IntegrityTokenRefreshTaskService (partial)
+  11-22 00:24:21.186 - 10121 (com.android.vending) - ACQ *alarm* (partial)
+  11-22 00:24:25.896 - 1001 (com.xiaomi.hypercomm,...) - ACQ RILJ_ACK_WL (partial)
+  11-22 00:33:06.251 - 10135 (com.google.android.gsf,...) - ACQ *gms_scheduler*/c.g.a.g/.p.s.IntegrityTokenRefreshTaskService (partial)
+  11-22 00:33:46.840 - 10198 (com.xiaomi.xmsf) - ACQ *alarm* (partial)
+  11-22 00:31:43.904 - 10135 (com.google.android.gsf,...) - ACQ *gms_scheduler*/c.g.a.g/.a.j.NegotiationService (partial)
+  11-22 00:34:34.860 - 10288 (tv.danmaku.bili) - ACQ AudioMix (partial)
+  11-22 00:29:26.309 - 10135 (com.google.android.gsf,...) - ACQ *gms_scheduler*/c.g.a.g/.p.s.IntegrityTokenRefreshTaskService (partial)
+  11-22 00:35:33.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:33.075 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:33.502 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:33.517 - 1000 (System) - REL NetworkStats
+  11-22 00:35:34.068 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:34.083 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:34.530 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:34.545 - 1000 (System) - REL NetworkStats
+  11-22 00:35:35.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:35.077 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:35.559 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:35.575 - 1000 (System) - REL NetworkStats
+  11-22 00:35:36.056 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:36.071 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:36.586 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:36.593 - 1000 (System) - REL NetworkStats
+  11-22 00:35:37.064 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:37.074 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:37.605 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:37.623 - 1000 (System) - REL NetworkStats
+  11-22 00:35:38.065 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:38.084 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:38.637 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:38.653 - 1000 (System) - REL NetworkStats
+  11-22 00:35:39.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:39.080 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:39.664 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:39.673 - 1000 (System) - REL NetworkStats
+  11-22 00:35:40.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:40.079 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:40.685 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:40.700 - 1000 (System) - REL NetworkStats
+  11-22 00:35:41.065 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:41.074 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:41.716 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:41.726 - 1000 (System) - REL NetworkStats
+  11-22 00:35:42.066 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:42.084 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:42.741 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:42.754 - 1000 (System) - REL NetworkStats
+  11-22 00:35:43.057 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:43.074 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:43.768 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:43.783 - 1000 (System) - REL NetworkStats
+  11-22 00:35:44.058 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:44.077 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:44.372 - 10135 (com.google.android.gsf,...) - ACQ *gms_scheduler*:internal (partial)
+  11-22 00:35:44.399 - 10135 (com.google.android.gsf,...) - ACQ *gms_scheduler*/c.g.a.g/.d.DroidGuardFastRefreshGmsTaskBoundService (partial)
+  11-22 00:35:44.403 - 10135 (com.google.android.gsf,...) - REL *gms_scheduler*:internal
+  11-22 00:35:44.414 - 10135 (com.google.android.gsf,...) - REL *gms_scheduler*/c.g.a.g/.d.DroidGuardFastRefreshGmsTaskBoundService
+  11-22 00:35:44.417 - 10135 (com.google.android.gsf,...) - ACQ *gms_scheduler*:internal (partial)
+  11-22 00:35:44.419 - 10135 (com.google.android.gsf,...) - REL *gms_scheduler*:internal
+  11-22 00:35:44.420 - 10135 (com.google.android.gsf,...) - ACQ *gms_scheduler*:internal (partial)
+  11-22 00:35:44.423 - 10135 (com.google.android.gsf,...) - REL *gms_scheduler*:internal
+  11-22 00:35:44.796 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:44.817 - 1000 (System) - REL NetworkStats
+  11-22 00:35:45.057 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:45.075 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:45.830 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:45.846 - 1000 (System) - REL NetworkStats
+  11-22 00:35:46.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:46.075 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:46.860 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:46.880 - 1000 (System) - REL NetworkStats
+  11-22 00:35:47.064 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:47.080 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:47.319 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:47.347 - 1000 (System) - REL NetworkStats
+  11-22 00:35:47.893 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:47.908 - 1000 (System) - REL NetworkStats
+  11-22 00:35:48.066 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:48.083 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:48.922 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:48.937 - 1000 (System) - REL NetworkStats
+  11-22 00:35:49.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:49.074 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:49.977 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:49.991 - 1000 (System) - REL NetworkStats
+  11-22 00:35:50.064 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:50.080 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:51.009 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:51.021 - 1000 (System) - REL NetworkStats
+  11-22 00:35:51.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:51.081 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:52.043 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:52.051 - 1000 (System) - REL NetworkStats
+  11-22 00:35:52.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:52.078 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:53.064 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:53.074 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:53.081 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:53.096 - 1000 (System) - REL NetworkStats
+  11-22 00:35:54.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:54.077 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:54.126 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:54.138 - 1000 (System) - REL NetworkStats
+  11-22 00:35:55.059 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:55.076 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:55.178 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:55.189 - 1000 (System) - REL NetworkStats
+  11-22 00:35:56.058 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:56.075 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:56.197 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:56.210 - 1000 (System) - REL NetworkStats
+  11-22 00:35:57.070 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:57.078 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:57.221 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:57.236 - 1000 (System) - REL NetworkStats
+  11-22 00:35:58.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:58.074 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:58.262 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:58.300 - 1000 (System) - REL NetworkStats
+  11-22 00:35:59.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:35:59.082 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:35:59.311 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:35:59.328 - 1000 (System) - REL NetworkStats
+  11-22 00:36:00.006 - 1000 (System) - ACQ *alarm* (partial)
+  11-22 00:36:00.010 - 1000 (System) - REL *alarm*
+  11-22 00:36:00.064 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:00.079 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:00.339 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:00.350 - 1000 (System) - REL NetworkStats
+  11-22 00:36:01.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:01.073 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:01.362 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:01.375 - 1000 (System) - REL NetworkStats
+  11-22 00:36:02.056 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:02.072 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:02.389 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:02.403 - 1000 (System) - REL NetworkStats
+  11-22 00:36:03.062 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:03.076 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:03.417 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:03.424 - 1000 (System) - REL NetworkStats
+  11-22 00:36:04.058 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:04.072 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:04.467 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:04.479 - 1000 (System) - REL NetworkStats
+  11-22 00:36:05.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:05.076 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:05.494 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:05.507 - 1000 (System) - REL NetworkStats
+  11-22 00:36:06.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:06.072 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:06.522 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:06.535 - 1000 (System) - REL NetworkStats
+  11-22 00:36:07.065 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:07.083 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:07.399 - 10146 (org.codeaurora.ims,...) - ACQ QcrilOemhookMsgTunnel (partial)
+  11-22 00:36:07.407 - 10146 (org.codeaurora.ims,...) - REL QcrilOemhookMsgTunnel
+  11-22 00:36:07.409 - 10146 (org.codeaurora.ims,...) - ACQ QcrilOemhookMsgTunnel (partial)
+  11-22 00:36:07.414 - 10146 (org.codeaurora.ims,...) - REL QcrilOemhookMsgTunnel
+  11-22 00:36:07.560 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:07.566 - 1000 (System) - REL NetworkStats
+  11-22 00:36:08.062 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:08.078 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:08.578 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:08.601 - 1000 (System) - REL NetworkStats
+  11-22 00:36:09.058 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:09.080 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:09.618 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:09.627 - 1000 (System) - REL NetworkStats
+  11-22 00:36:10.059 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:10.080 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:10.654 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:10.665 - 1000 (System) - REL NetworkStats
+  11-22 00:36:11.057 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:11.071 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:11.683 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:11.689 - 1000 (System) - REL NetworkStats
+  11-22 00:36:12.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:12.079 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:12.699 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:12.717 - 1000 (System) - REL NetworkStats
+  11-22 00:36:13.055 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:13.067 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:13.731 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:13.743 - 1000 (System) - REL NetworkStats
+  11-22 00:36:14.067 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:14.075 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:14.760 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:14.768 - 1000 (System) - REL NetworkStats
+  11-22 00:36:15.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:15.078 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:15.783 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:15.794 - 1000 (System) - REL NetworkStats
+  11-22 00:36:16.064 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:16.079 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:16.253 - 10135 (com.google.android.gsf,...) - REL *gms_scheduler*/c.g.a.g/.p.s.IntegrityTokenRefreshTaskService
+  11-22 00:36:16.835 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:16.855 - 1000 (System) - REL NetworkStats
+  11-22 00:36:17.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:17.075 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:17.872 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:17.885 - 1000 (System) - REL NetworkStats
+  11-22 00:36:18.062 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:18.072 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:18.898 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:18.910 - 1000 (System) - REL NetworkStats
+  11-22 00:36:19.057 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:19.069 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:19.924 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:19.933 - 1000 (System) - REL NetworkStats
+  11-22 00:36:20.065 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:20.083 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:20.946 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:20.964 - 1000 (System) - REL NetworkStats
+  11-22 00:36:21.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:21.078 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:21.982 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:21.999 - 1000 (System) - REL NetworkStats
+  11-22 00:36:22.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:22.077 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:23.018 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:23.031 - 1000 (System) - REL NetworkStats
+  11-22 00:36:23.062 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:23.077 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:24.046 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:24.059 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:24.063 - 1000 (System) - REL NetworkStats
+  11-22 00:36:24.076 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:25.056 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:25.069 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:25.082 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:25.095 - 1000 (System) - REL NetworkStats
+  11-22 00:36:26.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:26.072 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:26.110 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:26.119 - 1000 (System) - REL NetworkStats
+  11-22 00:36:27.057 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:27.072 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:27.133 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:27.143 - 1000 (System) - REL NetworkStats
+  11-22 00:36:28.071 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:28.089 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:28.158 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:28.171 - 1000 (System) - REL NetworkStats
+  11-22 00:36:29.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:29.076 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:29.206 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:29.224 - 1000 (System) - REL NetworkStats
+  11-22 00:36:30.064 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:30.083 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:30.261 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:30.277 - 1000 (System) - REL NetworkStats
+  11-22 00:36:31.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:31.075 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:31.289 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:31.308 - 1000 (System) - REL NetworkStats
+  11-22 00:36:32.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:32.078 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:32.320 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:32.336 - 1000 (System) - REL NetworkStats
+  11-22 00:36:33.057 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:33.071 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:33.349 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:33.352 - 10121 (com.android.vending) - REL *job*r/com.android.vending/com.google.android.finsky.scheduler.process.backgroundimpl.PhoneskyJobServiceBackground
+  11-22 00:36:33.365 - 1000 (System) - REL NetworkStats
+  11-22 00:36:33.375 - 1000 (System) - ACQ *job*r/com.miui.misightservice/.jobs.service.EventUploadJobService (partial)
+  11-22 00:36:33.375 - 1000 (System) - ACQ *job*r/com.miui.misightservice/.jobs.service.EventUploadJobService (partial)
+  11-22 00:36:33.384 - 1000 (System) - REL *job*r/com.miui.misightservice/.jobs.service.EventUploadJobService
+  11-22 00:36:33.385 - 10121 (com.android.vending) - REL *job*e/com.android.vending/com.google.android.finsky.scheduler.process.backgroundimpl.PhoneskyJobServiceBackground
+  11-22 00:36:33.538 - 10121 (com.android.vending) - ACQ *job*r/com.android.vending/com.google.android.finsky.scheduler.process.backgroundimpl.PhoneskyJobServiceBackground (partial)
+  11-22 00:36:33.539 - 10121 (com.android.vending) - ACQ *job*r/com.android.vending/com.google.android.finsky.scheduler.process.backgroundimpl.PhoneskyJobServiceBackground (partial)
+  11-22 00:36:33.549 - 10121 (com.android.vending) - REL *job*r/com.android.vending/com.google.android.finsky.scheduler.process.backgroundimpl.PhoneskyJobServiceBackground
+  11-22 00:36:33.554 - 10121 (com.android.vending) - ACQ *job*e/com.android.vending/com.google.android.finsky.scheduler.process.backgroundimpl.PhoneskyJobServiceBackground (partial)
+  11-22 00:36:33.555 - 10121 (com.android.vending) - ACQ *job*e/com.android.vending/com.google.android.finsky.scheduler.process.backgroundimpl.PhoneskyJobServiceBackground (partial)
+  11-22 00:36:33.558 - 10121 (com.android.vending) - REL *job*e/com.android.vending/com.google.android.finsky.scheduler.process.backgroundimpl.PhoneskyJobServiceBackground
+  11-22 00:36:33.695 - 1000 (System) - REL *job*r/com.miui.misightservice/.jobs.service.EventUploadJobService
+  11-22 00:36:34.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:34.080 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:34.379 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:34.389 - 1000 (System) - REL NetworkStats
+  11-22 00:36:35.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:35.079 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:35.401 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:35.419 - 1000 (System) - REL NetworkStats
+  11-22 00:36:35.823 - 1000 (System) - ACQ *alarm* (partial)
+  11-22 00:36:35.839 - 1000 (System) - REL *alarm*
+  11-22 00:36:36.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:36.080 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:36.226 - 10288 (tv.danmaku.bili) - ACQ NotificationManagerService:post:tv.danmaku.bili (partial)
+  11-22 00:36:36.232 - 10288 (tv.danmaku.bili) - REL NotificationManagerService:post:tv.danmaku.bili
+  11-22 00:36:36.352 - 10288 (tv.danmaku.bili) - ACQ NotificationManagerService:post:tv.danmaku.bili (partial)
+  11-22 00:36:36.359 - 10288 (tv.danmaku.bili) - REL NotificationManagerService:post:tv.danmaku.bili
+  11-22 00:36:36.424 - 10288 (tv.danmaku.bili) - ACQ NotificationManagerService:post:tv.danmaku.bili (partial)
+  11-22 00:36:36.435 - 10288 (tv.danmaku.bili) - REL NotificationManagerService:post:tv.danmaku.bili
+  11-22 00:36:36.459 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:36.471 - 1000 (System) - REL NetworkStats
+  11-22 00:36:37.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:37.076 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:37.489 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:37.504 - 1000 (System) - REL NetworkStats
+  11-22 00:36:38.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:38.075 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:38.517 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:38.533 - 1000 (System) - REL NetworkStats
+  11-22 00:36:39.059 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:39.075 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:39.549 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:39.566 - 1000 (System) - REL NetworkStats
+  11-22 00:36:40.065 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:40.082 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:40.581 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:40.596 - 1000 (System) - REL NetworkStats
+  11-22 00:36:41.065 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:41.076 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:41.617 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:41.636 - 1000 (System) - REL NetworkStats
+  11-22 00:36:42.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:42.070 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:42.674 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:42.689 - 1000 (System) - REL NetworkStats
+  11-22 00:36:43.062 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:43.081 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:43.723 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:43.737 - 1000 (System) - REL NetworkStats
+  11-22 00:36:44.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:44.076 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:44.756 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:44.777 - 1000 (System) - REL NetworkStats
+  11-22 00:36:45.064 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:45.080 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:45.794 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:45.804 - 1000 (System) - REL NetworkStats
+  11-22 00:36:46.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:46.083 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:46.819 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:46.825 - 1000 (System) - REL NetworkStats
+  11-22 00:36:46.920 - 1000 (System) - ACQ *alarm* (partial)
+  11-22 00:36:46.931 - 1000 (System) - REL *alarm*
+  11-22 00:36:47.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:47.079 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:47.316 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:47.341 - 1000 (System) - REL NetworkStats
+  11-22 00:36:47.838 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:47.848 - 1000 (System) - REL NetworkStats
+  11-22 00:36:48.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:48.079 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:48.859 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:48.876 - 1000 (System) - REL NetworkStats
+  11-22 00:36:49.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:49.080 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:49.891 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:49.903 - 1000 (System) - REL NetworkStats
+  11-22 00:36:50.064 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:50.073 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:50.936 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:50.949 - 1000 (System) - REL NetworkStats
+  11-22 00:36:51.064 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:51.084 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:51.967 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:51.983 - 1000 (System) - REL NetworkStats
+  11-22 00:36:52.062 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:52.081 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:53.004 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:53.021 - 1000 (System) - REL NetworkStats
+  11-22 00:36:53.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:53.074 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:54.037 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:54.053 - 1000 (System) - REL NetworkStats
+  11-22 00:36:54.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:54.076 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:55.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:55.068 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:55.083 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:55.085 - 1000 (System) - REL NetworkStats
+  11-22 00:36:56.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:56.071 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:56.101 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:56.116 - 1000 (System) - REL NetworkStats
+  11-22 00:36:57.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:57.076 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:57.127 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:57.133 - 1000 (System) - REL NetworkStats
+  11-22 00:36:58.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:58.072 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:58.146 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:58.156 - 1000 (System) - REL NetworkStats
+  11-22 00:36:59.066 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:36:59.081 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:36:59.169 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:36:59.187 - 1000 (System) - REL NetworkStats
+  11-22 00:37:00.000 - 1000 (System) - ACQ *alarm* (partial)
+  11-22 00:37:00.011 - 1000 (System) - REL *alarm*
+  11-22 00:37:00.059 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:00.068 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:00.227 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:00.236 - 1000 (System) - REL NetworkStats
+  11-22 00:37:01.055 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:01.069 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:01.249 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:01.264 - 1000 (System) - REL NetworkStats
+  11-22 00:37:02.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:02.081 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:02.276 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:02.299 - 1000 (System) - REL NetworkStats
+  11-22 00:37:03.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:03.075 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:03.319 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:03.333 - 1000 (System) - REL NetworkStats
+  11-22 00:37:04.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:04.077 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:04.346 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:04.360 - 1000 (System) - REL NetworkStats
+  11-22 00:37:05.055 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:05.066 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:05.385 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:05.393 - 1000 (System) - REL NetworkStats
+  11-22 00:37:06.056 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:06.065 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:06.408 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:06.419 - 1000 (System) - REL NetworkStats
+  11-22 00:37:07.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:07.081 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:07.434 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:07.448 - 1000 (System) - REL NetworkStats
+  11-22 00:37:07.521 - 10146 (org.codeaurora.ims,...) - ACQ QcrilOemhookMsgTunnel (partial)
+  11-22 00:37:07.528 - 10146 (org.codeaurora.ims,...) - REL QcrilOemhookMsgTunnel
+  11-22 00:37:07.531 - 10146 (org.codeaurora.ims,...) - ACQ QcrilOemhookMsgTunnel (partial)
+  11-22 00:37:07.536 - 10146 (org.codeaurora.ims,...) - REL QcrilOemhookMsgTunnel
+  11-22 00:37:08.059 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:08.074 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:08.466 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:08.480 - 1000 (System) - REL NetworkStats
+  11-22 00:37:09.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:09.072 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:09.381 - 1000 (System) - ACQ *alarm* (partial)
+  11-22 00:37:09.384 - 1000 (System) - REL *alarm*
+  11-22 00:37:09.498 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:09.508 - 1000 (System) - REL NetworkStats
+  11-22 00:37:10.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:10.080 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:10.499 - 10121 (com.android.vending) - REL *job*r/com.android.vending/com.google.android.finsky.scheduler.process.mainimpl.PhoneskyJobServiceMain
+  11-22 00:37:10.526 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:10.534 - 1000 (System) - REL NetworkStats
+  11-22 00:37:11.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:11.077 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:11.556 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:11.575 - 1000 (System) - REL NetworkStats
+  11-22 00:37:12.066 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:12.082 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:12.589 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:12.604 - 1000 (System) - REL NetworkStats
+  11-22 00:37:13.065 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:13.080 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:13.624 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:13.639 - 1000 (System) - REL NetworkStats
+  11-22 00:37:14.062 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:14.077 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:14.653 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:14.670 - 1000 (System) - REL NetworkStats
+  11-22 00:37:15.059 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:15.072 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:15.618 - 10288 (tv.danmaku.bili) - ACQ *vibrator* (partial)
+  11-22 00:37:15.652 - 10288 (tv.danmaku.bili) - ACQ NotificationManagerService:post:tv.danmaku.bili (partial)
+  11-22 00:37:15.683 - 10288 (tv.danmaku.bili) - REL NotificationManagerService:post:tv.danmaku.bili
+  11-22 00:37:15.687 - 10288 (tv.danmaku.bili) - ACQ NotificationManagerService:post:tv.danmaku.bili (partial)
+  11-22 00:37:15.697 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:15.700 - 10288 (tv.danmaku.bili) - REL *vibrator*
+  11-22 00:37:15.700 - 10288 (tv.danmaku.bili) - REL AudioMix
+  11-22 00:37:15.700 - 1041 (tv.danmaku.bili) - ACQ AudioMix (partial)
+  11-22 00:37:15.709 - 10288 (tv.danmaku.bili) - REL NotificationManagerService:post:tv.danmaku.bili
+  11-22 00:37:15.721 - 1000 (System) - REL NetworkStats
+  11-22 00:37:16.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:16.077 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:16.217 - 10288 (tv.danmaku.bili) - ACQ NotificationManagerService:post:tv.danmaku.bili (partial)
+  11-22 00:37:16.232 - 10288 (tv.danmaku.bili) - REL NotificationManagerService:post:tv.danmaku.bili
+  11-22 00:37:16.254 - 1041 (tv.danmaku.bili) - REL AudioMix
+  11-22 00:37:16.254 - 10288 (tv.danmaku.bili) - ACQ AudioMix (partial)
+  11-22 00:37:16.748 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:16.766 - 1000 (System) - REL NetworkStats
+  11-22 00:37:17.059 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:17.072 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:17.781 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:17.796 - 1000 (System) - REL NetworkStats
+  11-22 00:37:18.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:18.069 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:18.807 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:18.829 - 1000 (System) - REL NetworkStats
+  11-22 00:37:19.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:19.080 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:19.842 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:19.858 - 1000 (System) - REL NetworkStats
+  11-22 00:37:20.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:20.077 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:20.873 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:20.888 - 1000 (System) - REL NetworkStats
+  11-22 00:37:21.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:21.075 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:21.905 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:21.918 - 1000 (System) - REL NetworkStats
+  11-22 00:37:22.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:22.086 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:22.950 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:22.964 - 1000 (System) - REL NetworkStats
+  11-22 00:37:23.059 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:23.077 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:23.978 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:23.994 - 1000 (System) - REL NetworkStats
+  11-22 00:37:24.062 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:24.071 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:25.008 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:25.026 - 1000 (System) - REL NetworkStats
+  11-22 00:37:25.066 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:25.089 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:26.039 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:26.054 - 1000 (System) - REL NetworkStats
+  11-22 00:37:26.066 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:26.077 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:27.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:27.070 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:27.084 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:27.089 - 1000 (System) - REL NetworkStats
+  11-22 00:37:28.056 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:28.072 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:28.104 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:28.119 - 1000 (System) - REL NetworkStats
+  11-22 00:37:29.056 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:29.065 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:29.133 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:29.143 - 1000 (System) - REL NetworkStats
+  11-22 00:37:30.057 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:30.076 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:30.156 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:30.168 - 1000 (System) - REL NetworkStats
+  11-22 00:37:31.059 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:31.068 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:31.183 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:31.199 - 1000 (System) - REL NetworkStats
+  11-22 00:37:31.840 - 10198 (com.xiaomi.xmsf) - ACQ *alarm* (partial)
+  11-22 00:37:31.868 - 10198 (com.xiaomi.xmsf) - REL *alarm*
+  11-22 00:37:32.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:32.079 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:32.217 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:32.236 - 1000 (System) - REL NetworkStats
+  11-22 00:37:33.060 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:33.080 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:33.256 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:33.268 - 1000 (System) - REL NetworkStats
+  11-22 00:37:34.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:34.069 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:34.282 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:34.295 - 1000 (System) - REL NetworkStats
+  11-22 00:37:35.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:35.068 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:35.313 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:35.321 - 1000 (System) - REL NetworkStats
+  11-22 00:37:36.057 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:36.072 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:36.350 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:36.368 - 1000 (System) - REL NetworkStats
+  11-22 00:37:37.066 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:37.085 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:37.302 - 10135 (com.google.android.gsf,...) - ACQ GCM_READ (partial)
+  11-22 00:37:37.304 - 10135 (com.google.android.gsf,...) - ACQ GCM_WORK (partial)
+  11-22 00:37:37.305 - 10135 (com.google.android.gsf,...) - REL GCM_READ
+  11-22 00:37:37.325 - 10135 (com.google.android.gsf,...) - REL GCM_WORK
+  11-22 00:37:37.380 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:37.401 - 1000 (System) - REL NetworkStats
+  11-22 00:37:38.061 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:38.077 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:38.417 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:38.426 - 1000 (System) - REL NetworkStats
+  11-22 00:37:39.063 - 10143 (com.hypergryph.endfield) - ACQ NotificationManagerService:post:com.hypergryph.endfield (partial)
+  11-22 00:37:39.076 - 10143 (com.hypergryph.endfield) - REL NotificationManagerService:post:com.hypergryph.endfield
+  11-22 00:37:39.440 - 1000 (System) - ACQ NetworkStats (partial)
+  11-22 00:37:39.456 - 1000 (System) - REL NetworkStats
+  -
+  Events: 626, Time-Resets: 183
+  Buffer, Bytes used: 3066
+  Tag Database: size(128), entries: 128, Bytes used: 12580
+
+Full Wakelock Log:
+Wake Lock Log
+  11-21 23:02:01.143 - 1000 (System) - ACQ wireless_charge (screen-bright)
+  11-21 23:02:21.146 - 1000 (System) - REL wireless_charge
+  11-21 23:10:26.357 - 10277 (bin.mt.plus) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:10:27.585 - 10277 (bin.mt.plus) - REL WindowManager/displayId:0
+  11-21 23:31:26.797 - 10294 (com.netease.cloudmusic) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:31:28.871 - 10294 (com.netease.cloudmusic) - REL WindowManager/displayId:0
+  11-21 23:33:26.108 - 1000 (System) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:33:27.415 - 10294 (com.netease.cloudmusic) - REL WindowManager/displayId:0
+  11-21 23:33:43.981 - 10280 (com.coolapk.market) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:33:46.583 - 10280 (com.coolapk.market) - REL WindowManager/displayId:0
+  11-21 23:33:48.416 - 10280 (com.coolapk.market) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:33:48.771 - 10280 (com.coolapk.market) - REL WindowManager/displayId:0
+  11-21 23:38:45.243 - 1000 (System) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:38:46.952 - 10294 (com.netease.cloudmusic) - REL WindowManager/displayId:0
+  11-21 23:38:47.777 - 10294 (com.netease.cloudmusic) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:38:49.465 - 10294 (com.netease.cloudmusic) - REL WindowManager/displayId:0
+  11-21 23:38:51.243 - 10294 (com.netease.cloudmusic) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:38:54.508 - 10294 (com.netease.cloudmusic) - REL WindowManager/displayId:0
+  11-21 23:48:53.526 - 10280 (com.coolapk.market) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:48:55.177 - 10280 (com.coolapk.market) - REL WindowManager/displayId:0
+  11-21 23:49:01.741 - 10280 (com.coolapk.market) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:49:02.552 - 10280 (com.coolapk.market) - REL WindowManager/displayId:0
+  11-21 23:49:02.910 - 10280 (com.coolapk.market) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:49:04.046 - 10280 (com.coolapk.market) - REL WindowManager/displayId:0
+  11-21 23:51:14.523 - 10280 (com.coolapk.market) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:51:15.880 - 10280 (com.coolapk.market) - REL WindowManager/displayId:0
+  11-21 23:51:41.954 - 10280 (com.coolapk.market) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:51:43.814 - 10280 (com.coolapk.market) - REL WindowManager/displayId:0
+  11-21 23:55:58.258 - 1000 (System) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:55:59.367 - 10294 (com.netease.cloudmusic) - REL WindowManager/displayId:0
+  11-21 23:56:00.369 - 10294 (com.netease.cloudmusic) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:56:10.527 - 10294 (com.netease.cloudmusic) - REL WindowManager/displayId:0
+  11-21 23:56:11.903 - 10294 (com.netease.cloudmusic) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:56:16.133 - 10294 (com.netease.cloudmusic) - REL WindowManager/displayId:0
+  11-21 23:58:58.053 - 1000 (System) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-21 23:59:02.305 - 10294 (com.netease.cloudmusic) - REL WindowManager/displayId:0
+  11-21 23:59:02.702 - 10294 (com.netease.cloudmusic) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-22 00:01:08.106 - 10294 (com.netease.cloudmusic) - REL WindowManager/displayId:0
+  11-22 00:01:09.882 - 10294 (com.netease.cloudmusic) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-22 00:01:36.192 - 10294 (com.netease.cloudmusic) - REL WindowManager/displayId:0
+  11-22 00:01:39.679 - 1000 (System) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-22 00:01:59.862 - 10294 (com.netease.cloudmusic) - REL WindowManager/displayId:0
+  11-22 00:02:49.274 - 10143 (com.hypergryph.endfield) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  11-22 00:02:52.171 - 10143 (com.hypergryph.endfield) - REL WindowManager/displayId:0
+  11-22 00:02:52.206 - 10143 (com.hypergryph.endfield) - ACQ WindowManager/displayId:0 (screen-bright,on-after-release)
+  -
+  Events: 45, Time-Resets: 43
+  Buffer, Bytes used: 500
+  Tag Database: size(16), entries: 6, Bytes used: 552
+
+
+Wakefulness Session Observer:
+default timeout: 600000
+override timeout: -1
+  Wakefulness Session Power Group powerGroupId: 0
+    current wakefulness: 1
+    current user activity event: 2
+    current user activity duration: 1594118
+    previous user activity event: 0
+    previous user activity duration: 1796038
+    is in override timeout: false
+    mIsInteractive: true
+    current screen policy: 3
+    current screen policy duration: 2453346
+    previous screen policy: 1
+    past screen policy duration: 3314
+
+FaceDownDetector:
+  mFaceDown=false
+  mActive=false
+  mLastFlipTime=0
+  mSensorMaxLatencyMicros=2000000
+  mUserInteractionBackoffMillis=60000
+  mPreviousResultTime=0
+  mPreviousResultType=1
+  mMillisSaved=0
+  mZAccelerationThreshold=-9.5
+  mAccelerationThreshold=0.2
+  mTimeThreshold=PT1S
+  mEnabledOverride=true
+AmbientDisplaySuppressionController:
+ ambientDisplaySuppressed=false
+ mSuppressionTokens={}
+ mSuppressions={}
+
+Low Power Standby Controller:
+  mIsActive=false
+  mIsEnabled=false
+  mSupportedConfig=false
+  mEnabledByDefaultConfig=false
+  mStandbyTimeoutConfig=0
+  mEnableCustomPolicy=false
+  Allowed UIDs=[]
+  
+  UID allowed reasons:
+
+ScreenTimeoutOverridePolicy:
+  mScreenTimeoutOverrideConfig=-1
+  mLastAutoReleaseReason=-1
+PowerManagerFlags:
+ enable_early_screen_timeout_detector:                 true (def:true)
+ per_display_wake_by_touch:                            true (def:true)
+ lock_on_unplug:                                       true (def:true)
+ disable_frozen_process_wakelocks:                     true (def:true)
+ partial_sleep_wakelocks:                              true (def:true)
+ separate_timeouts_flicker:                            true (def:true)
+ wait_for_user_boot_complete:                          false (def:false)

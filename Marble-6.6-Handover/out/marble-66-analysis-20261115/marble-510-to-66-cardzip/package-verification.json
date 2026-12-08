@@ -1,0 +1,27 @@
+{
+  "status": "OFFLINE_CANDIDATE",
+  "device_tested": false,
+  "official_base": "OS3.0.5.0.VMRCNXM",
+  "slot": "_a",
+  "kernel_release": "6.6.144-4k-marble-r1",
+  "recovery": "Skyward r16",
+  "package": "Marble-OS3.0.5.0-5.10-to-6.6.144-r1-Skyward-r16-OFFLINE.zip",
+  "bytes": 1660432510,
+  "sha256": "0dfaf60ae92f64a63e4bc53a5e186bc1bad0386068ae925e00b7d1270667314b",
+  "full_avb_chain_offline_verified": true,
+  "source_profiles": "Exact stock and recorded 5.10 backup bytes",
+  "patch_roundtrip_verified": true,
+  "install_write_order": [
+    "vendor_dlkm",
+    "vendor",
+    "dtbo",
+    "vendor_boot",
+    "boot",
+    "recovery",
+    "vbmeta_system",
+    "vbmeta"
+  ],
+  "modified_dynamic_partition_size": {
+    "vendor_dlkm": 310988800
+  }
+}

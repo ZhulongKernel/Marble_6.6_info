@@ -1,0 +1,3 @@
+# Offline integration fragment only. Merge into a NEW vendor/etc/ueventd.rc.
+# Preserve the existing /dev/ir_spi entry for a separate 5.10 rollback image.
+/dev/lirc0 0660 system system

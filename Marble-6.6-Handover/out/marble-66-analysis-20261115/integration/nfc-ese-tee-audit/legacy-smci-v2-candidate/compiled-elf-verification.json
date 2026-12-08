@@ -1,0 +1,42 @@
+{
+  "module_sha256": "fa6de49737d04af4ba9501cf3517d188a7b2d8965c8c01cca44f907b28637065",
+  "elf": "AARCH64 ELF64 little endian REL",
+  "modinfo": {
+    "license": [
+      "GPL v2"
+    ],
+    "description": [
+      "SMC Invoke driver (compat)"
+    ],
+    "import_ns": [
+      "VFS_internal_I_am_really_a_filesystem_and_am_NOT_a_driver",
+      "DMA_BUF"
+    ],
+    "vermagic": [
+      "6.6.144-4k-g225ffe72c6f3-dirty SMP preempt mod_unload modversions aarch64"
+    ],
+    "name": [
+      "smcinvoke_dlkm"
+    ],
+    "depends": [
+      "qcom-scm,mem_buf_dev"
+    ]
+  },
+  "import_crc_count": 110,
+  "all_import_crcs_match_copied_kernel_symvers": true,
+  "ioctl_constants_visible_in_actual_dispatch": [
+    "0xc0049803",
+    "0xc0049804",
+    "0xc0089804",
+    "0xc0109803",
+    "0xc0189801",
+    "0xc0209801",
+    "0xc0309802",
+    "0xc0389802",
+    "0xc06498ff"
+  ],
+  "ioctl_constants_not_reconstructed_by_simple_linear_scan": [],
+  "module_signature_appended": false,
+  "integration_allowed": false,
+  "limits": "Compilation/CRC consistency is for the copied build inputs, not final-image signature trust, provider closure, loaded code identity, or runtime acceptance."
+}

@@ -1,0 +1,145 @@
+# tracer: nop
+#
+# entries-in-buffer/entries-written: 131/131   #P:8
+#
+#                                _-----=> irqs-off/BH-disabled
+#                               / _----=> need-resched
+#                              | / _---=> hardirq/softirq
+#                              || / _--=> preempt-depth
+#                              ||| / _-=> migrate-disable
+#                              |||| /     delay
+#           TASK-PID     CPU#  |||||  TIMESTAMP  FUNCTION
+#              | |         |   |||||     |         |
+         getprop-25853   [006] d....  8924.774670: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25853   [006] d....  8924.774678: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25853   [006] d....  8924.774685: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25853   [006] .....  8924.774691: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25853   [006] .....  8924.774694: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+         getprop-25854   [005] d....  8924.785893: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25854   [005] d....  8924.785900: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25854   [005] d....  8924.785907: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25854   [005] .....  8924.785913: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25854   [005] .....  8924.785917: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+         getprop-25856   [005] d....  8924.799126: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25856   [005] d....  8924.799132: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25856   [005] d....  8924.799139: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25856   [005] .....  8924.799145: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25856   [005] .....  8924.799147: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+         getprop-25857   [006] d....  8924.815397: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25857   [006] d....  8924.815405: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25857   [006] d....  8924.815412: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25857   [006] .....  8924.815419: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25857   [006] .....  8924.815422: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+         getprop-25858   [001] d....  8924.830746: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25858   [001] d....  8924.830758: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25858   [001] d....  8924.830768: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25858   [001] .....  8924.830776: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25858   [001] .....  8924.830781: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+         getprop-25859   [006] d....  8924.850379: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25859   [006] d....  8924.850386: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25859   [006] d....  8924.850392: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25859   [006] .....  8924.850397: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25859   [006] .....  8924.850400: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+         getprop-25860   [002] d....  8924.864798: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25860   [002] d....  8924.864811: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25860   [002] d....  8924.864823: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25860   [002] .....  8924.864833: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25860   [002] .....  8924.864838: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+ HwBinder:1482_1-1926    [004] d....  8924.890435: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xf0 active=0xff online=0xff
+         getprop-25862   [001] d....  8924.895485: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25862   [001] d....  8924.895497: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25862   [001] d....  8924.895509: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25862   [001] .....  8924.895518: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25862   [001] .....  8924.895523: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+         getprop-25864   [006] d....  8924.925217: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25864   [006] d....  8924.925226: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25864   [006] d....  8924.925234: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25864   [006] .....  8924.925240: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25864   [006] .....  8924.925245: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+         getprop-25865   [005] d....  8924.945678: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25865   [005] d....  8924.945687: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25865   [005] d....  8924.945695: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25865   [005] .....  8924.945704: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25865   [005] .....  8924.945708: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+         getprop-25866   [006] d....  8924.966622: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25866   [006] d....  8924.966632: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25866   [006] d....  8924.966641: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25866   [006] .....  8924.966647: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25866   [006] .....  8924.966652: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+         getprop-25867   [004] d....  8924.987047: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25867   [004] d....  8924.987055: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25867   [004] d....  8924.987064: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25867   [004] .....  8924.987070: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25867   [004] .....  8924.987074: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+         getprop-25869   [005] d....  8924.999389: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25869   [005] d....  8924.999396: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25869   [005] d....  8924.999402: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25869   [005] .....  8924.999407: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25869   [005] .....  8924.999409: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+         getprop-25870   [006] d....  8925.009579: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25870   [006] d....  8925.009584: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25870   [006] d....  8925.009589: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25870   [006] .....  8925.009592: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25870   [006] .....  8925.009594: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+         getprop-25871   [004] d....  8925.021506: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25871   [004] d....  8925.021514: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25871   [004] d....  8925.021521: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25871   [004] .....  8925.021526: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25871   [004] .....  8925.021529: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+         getprop-25872   [003] d....  8925.034348: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+         getprop-25872   [003] d....  8925.034372: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+         getprop-25872   [003] d....  8925.034383: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+         getprop-25872   [003] .....  8925.034392: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+         getprop-25872   [003] .....  8925.034397: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+           sleep-25873   [003] d....  8925.061241: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+           sleep-25873   [003] d....  8925.061254: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+           sleep-25873   [003] d....  8925.061266: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+           sleep-25873   [003] .....  8925.061276: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+           sleep-25873   [003] .....  8925.061281: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+  CrRendererMain-4815    [000] d..11  8925.219095: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+  binder:2424_19-10131   [002] d..11  8926.010091: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+ Analyser-Charge-21475   [002] d....  8926.220889: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+      lowpool[2]-12139   [003] d....  8926.357081: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xf active=0xff online=0xff
+  CrRendererMain-4815    [001] d..11  8926.579254: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+  millet_monitor-25909   [001] d....  8928.092557: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+  millet_monitor-25909   [001] d....  8928.092572: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+  millet_monitor-25909   [001] d....  8928.092586: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+  millet_monitor-25909   [001] .....  8928.092597: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+  millet_monitor-25909   [001] .....  8928.092604: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+          minetd-25910   [001] d....  8928.108005: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+          minetd-25910   [001] d....  8928.108018: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+          minetd-25910   [001] d....  8928.108030: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+          minetd-25910   [001] .....  8928.108040: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+          minetd-25910   [001] .....  8928.108046: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+ flags_health_ch-25914   [002] d....  8928.147413: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+ flags_health_ch-25914   [002] d....  8928.147428: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+ flags_health_ch-25914   [002] d....  8928.147447: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+ flags_health_ch-25914   [002] .....  8928.147458: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+ flags_health_ch-25914   [002] .....  8928.147462: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+    NetworkStats-3660    [001] d..11  8928.284026: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+ HwBinder:1482_3-6503    [004] d....  8930.027392: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xf0 active=0xff online=0xff
+ Analyser-Charge-21475   [000] d....  8932.223792: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+  millet_monitor-25975   [002] d....  8933.107989: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+  millet_monitor-25975   [002] d....  8933.108005: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+  millet_monitor-25975   [002] d....  8933.108021: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+  millet_monitor-25975   [002] .....  8933.108034: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+  millet_monitor-25975   [002] .....  8933.108040: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+          minetd-25976   [005] d....  8933.119181: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+          minetd-25976   [005] d....  8933.119187: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+          minetd-25976   [005] d....  8933.119193: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+          minetd-25976   [005] .....  8933.119199: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+          minetd-25976   [005] .....  8933.119203: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+ flags_health_ch-25980   [001] d....  8933.154939: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+ flags_health_ch-25980   [001] d....  8933.154955: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+ flags_health_ch-25980   [001] d....  8933.154969: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+ flags_health_ch-25980   [001] .....  8933.154980: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+ flags_health_ch-25980   [001] .....  8933.154986: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+    scene-daemon-29280   [001] d..11  8933.699613: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0x7f active=0xff online=0xff
+    lowpool[266]-25750   [001] d....  8934.015582: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+          printf-25993   [005] d....  8934.093456: relax: (relax_compatible_cpus_allowed_ptr+0x0/0x74)
+          printf-25993   [005] d....  8934.093467: request: (__sched_setaffinity+0x0/0x170) req=0xff active=0xff online=0xff
+          printf-25993   [005] d....  8934.093476: target: (__set_cpus_allowed_ptr+0x0/0xdc) target=0xff active=0xff online=0xff
+          printf-25993   [005] .....  8934.093483: result: (relax_compatible_cpus_allowed_ptr+0x40/0x74 <- __sched_setaffinity) ret=0
+          printf-25993   [005] .....  8934.093487: relax_return: (arch_setup_new_exec+0x1f4/0x208 <- relax_compatible_cpus_allowed_ptr)
+[cleanup]
+trace instance and events removed

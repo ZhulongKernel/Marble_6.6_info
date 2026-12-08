@@ -1,0 +1,23 @@
+{
+  "signed_candidate": "recovery-skyward-marble-6.6-ota-r20-AOSP-CHAIN-OFFLINE.img",
+  "sha256": "ff80e20a70eb8f44dc01c7963338156f19a13b2acd0461fde83f296fa5ab96d0",
+  "changed_existing_ramdisk_entries": [
+    "lib/skyward-fastboot/modules/modules.dep",
+    "lib/skyward-fastboot/modules/modules.load",
+    "skyward/device.toml",
+    "system/bin/recovery"
+  ],
+  "added_ramdisk_entries": [
+    "lib/skyward-fastboot/modules/sg.ko"
+  ],
+  "sg_module_sha256": "c2ea99bc80f8d47d1dd5f1238df1cd6b0122cbc5b7092265fc57864cd640b99f",
+  "sg_symbol_crcs_verified": {
+    "marble-als-wallet-20261119/kernel-out": 96,
+    "marble-rootless.fTuEqW/out": 96,
+    "marble-nova.lsrday/out": 96
+  },
+  "recovery_signature_and_payload_verified": true,
+  "captured_recovery_avb_chain_matches": true,
+  "rollback_r19_sha256": "809662205528f46b1602d5989eab65355e072da01b4a195f1a149e0f0d0cb72e",
+  "device_tested": false
+}

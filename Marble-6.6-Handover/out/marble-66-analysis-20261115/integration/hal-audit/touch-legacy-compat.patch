@@ -1,0 +1,98 @@
+--- a/drivers/input/touchscreen/xiaomi/xiaomi_touch.c
++++ b/drivers/input/touchscreen/xiaomi/xiaomi_touch.c
+@@ -447,35 +447,71 @@
+ 	NULL,
+ };
+ 
++/* Official HyperOS uses un-sized 0x54xx commands and an id/mode/value buffer.
++ * Keep this ABI separate from the sized upstream two-word request. Only the
++ * two identically named boolean gesture modes are translated for Marble.
++ * Other modes need individual semantic validation; never acknowledge a no-op.
++ */
++static int xiaomi_touch_legacy_mode(int mode)
++{
++	switch (mode) {
++	case 14: /* Touch_Doubletap_Mode in the Marble legacy header */
++		return TOUCH_MODE_DOUBLETAP_GESTURE;
++	case 21: /* Touch_Singletap_Gesture in the Marble legacy header */
++		return TOUCH_MODE_SINGLETAP_GESTURE;
++	default:
++		return -EOPNOTSUPP;
++	}
++}
++
+ static long xiaomi_touch_dev_ioctl(struct file *file, unsigned int cmd,
+ 				   unsigned long arg)
+ {
+ 	struct touch_mode_request request;
+-	int retval = 0;
+-
+-	if (copy_from_user(&request, (int __user *)arg, sizeof(request)))
++	int legacy[3];
++	int mode, value, ret;
++
++	if (_IOC_TYPE(cmd) != 'T')
++		return -ENOTTY;
++	if (_IOC_SIZE(cmd) == 0 && _IOC_DIR(cmd) == _IOC_NONE) {
++		if (cmd != 0x5400 && cmd != 0x5401)
++			return -EOPNOTSUPP;
++		/* GET only promises two initialized input words. */
++		if (copy_from_user(legacy, (void __user *)arg,
++				   cmd == 0x5400 ? sizeof(legacy) : 2 * sizeof(int)))
++			return -EFAULT;
++		/* Marble has one primary touch surface; do not redirect other IDs. */
++		if (legacy[0] != 0 || active_touch_id != TOUCH_ID_PRIMARY)
++			return -EINVAL;
++		mode = xiaomi_touch_legacy_mode(legacy[1]);
++		if (mode < 0)
++			return mode;
++		if (cmd == 0x5400) {
++			if (legacy[2] != 0 && legacy[2] != 1)
++				return -EINVAL;
++			return touch_mode_set(mode, legacy[2]);
++		}
++		value = touch_mode_get(mode);
++		if (value < 0)
++			return value;
++		/* Official GET reads the first output word, not request.value. */
++		return copy_to_user((void __user *)arg, &value, sizeof(value)) ?
++			-EFAULT : 0;
++	}
++	if (cmd != TOUCH_IOC_SET_CUR_VALUE && cmd != TOUCH_IOC_GET_CUR_VALUE)
++		return -ENOTTY;
++	if (copy_from_user(&request, (void __user *)arg, sizeof(request)))
+ 		return -EFAULT;
+-
+-	pr_debug("cmd: %d, mode: %d, value: %d\n", _IOC_NR(cmd), request.mode,
+-		 request.value);
+-
+-	switch (_IOC_NR(cmd)) {
+-	case TOUCH_MODE_SET:
+-		retval = touch_mode_set(request.mode, request.value);
+-		break;
+-	case TOUCH_MODE_GET:
+-		request.value = touch_mode_get(request.mode);
+-		if (request.value < 0)
+-			retval = -EINVAL;
+-		else
+-			retval = copy_to_user((int __user *)arg, &request,
+-					      sizeof(request));
+-		break;
+-	default:
+-		retval = -EINVAL;
+-	}
+-
+-	return retval;
++	if ((unsigned int)request.mode >= TOUCH_MODE_NUM)
++		return -EINVAL;
++	if (cmd == TOUCH_IOC_SET_CUR_VALUE)
++		return touch_mode_set(request.mode, request.value);
++	ret = touch_mode_get(request.mode);
++	if (ret < 0)
++		return ret;
++	request.value = ret;
++	return copy_to_user((void __user *)arg, &request, sizeof(request)) ?
++		-EFAULT : 0;
+ }
+ 
+ static const struct file_operations xiaomitouch_dev_fops = {

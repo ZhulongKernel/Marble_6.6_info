@@ -1,0 +1,104 @@
+1e863dee51fb69fcea86f62119cec0089ef7922b1ccd5c69da1a0f041f621acc  out/marble-66-analysis-20261115/stock/dlkm-files/qseecom-mod.ko
+   10f10: 52800028     	mov	w8, #0x1                // =1
+   10f14: 39020368     	strb	w8, [x27, #0x80]
+   10f18: b9007b68     	str	w8, [x27, #0x78]
+   10f1c: b4000856     	cbz	x22, 0x11024 <__qseecom_process_reentrancy+0x36c>
+   10f20: 52800021     	mov	w1, #0x1                // =1
+   10f24: aa1603e0     	mov	x0, x22
+   10f28: 94000000     	bl	0x10f28 <__qseecom_process_reentrancy+0x270>
+		0000000000010f28:  R_AARCH64_CALL26	dma_buf_begin_cpu_access
+   10f2c: 52800041     	mov	w1, #0x2                // =2
+   10f30: aa1603e0     	mov	x0, x22
+   10f34: 94000000     	bl	0x10f34 <__qseecom_process_reentrancy+0x27c>
+		0000000000010f34:  R_AARCH64_CALL26	dma_buf_end_cpu_access
+   10f38: 91018360     	add	x0, x27, #0x60
+   10f3c: 52800021     	mov	w1, #0x1                // =1
+   10f40: 52800022     	mov	w2, #0x1                // =1
+   10f44: aa1f03e3     	mov	x3, xzr
+   10f48: 94000000     	bl	0x10f48 <__qseecom_process_reentrancy+0x290>
+		0000000000010f48:  R_AARCH64_CALL26	__wake_up
+   10f4c: b5fff4db     	cbnz	x27, 0x10de4 <__qseecom_process_reentrancy+0x12c>
+--
+   1118c: 2a0003f6     	mov	w22, w0
+   11190: 14000049     	b	0x112b4 <__qseecom_process_reentrancy+0x5fc>
+   11194: f9401b76     	ldr	x22, [x27, #0x30]
+   11198: b40009f6     	cbz	x22, 0x112d4 <__qseecom_process_reentrancy+0x61c>
+   1119c: aa1603e0     	mov	x0, x22
+   111a0: 2a1f03e1     	mov	w1, wzr
+   111a4: 94000000     	bl	0x111a4 <__qseecom_process_reentrancy+0x4ec>
+		00000000000111a4:  R_AARCH64_CALL26	dma_buf_begin_cpu_access
+   111a8: aa1603e0     	mov	x0, x22
+   111ac: 2a1f03e1     	mov	w1, wzr
+   111b0: 94000000     	bl	0x111b0 <__qseecom_process_reentrancy+0x4f8>
+		00000000000111b0:  R_AARCH64_CALL26	dma_buf_end_cpu_access
+   111b4: 52801f80     	mov	w0, #0xfc               // =252
+   111b8: 52800021     	mov	w1, #0x1                // =1
+   111bc: aa1803e2     	mov	x2, x24
+   111c0: aa1503e3     	mov	x3, x21
+   111c4: 94000000     	bl	0x111c4 <__qseecom_process_reentrancy+0x50c>
+		00000000000111c4:  R_AARCH64_CALL26	.text+0x17a08
+   111c8: b940c368     	ldr	w8, [x27, #0xc0]
+enum dma_data_direction {
+	DMA_BIDIRECTIONAL = 0,
+	DMA_TO_DEVICE = 1,
+	DMA_FROM_DEVICE = 2,
+	DMA_NONE = 3,
+};
+static inline int valid_dma_direction(enum dma_data_direction dir)
+{
+	return dir == DMA_BIDIRECTIONAL || dir == DMA_TO_DEVICE ||
+		dir == DMA_FROM_DEVICE;
+  1399	static int qseecom_dmabuf_cache_operations(struct dma_buf *dmabuf,
+  1400						enum qseecom_cache_ops cache_op)
+  1401	{
+  1402		int ret = 0;
+  1403	
+  1404		if (!dmabuf) {
+  1405			pr_err("dmabuf is NULL\n");
+  1406			ret = -EINVAL;
+  1407			goto exit;
+  1408		}
+  1409	
+  1410		switch (cache_op) {
+  1411		case QSEECOM_CACHE_CLEAN: /* Doing CLEAN and INVALIDATE */
+  1412			dma_buf_end_cpu_access(dmabuf, DMA_BIDIRECTIONAL);
+  1413			dma_buf_begin_cpu_access(dmabuf, DMA_BIDIRECTIONAL);
+  1414			break;
+  1415		case QSEECOM_CACHE_INVALIDATE:
+  1416			dma_buf_begin_cpu_access(dmabuf, DMA_FROM_DEVICE);
+  1417			break;
+  1418		default:
+  1419			pr_err("cache (%d) operation not supported\n",
+  1420				 cache_op);
+  1421			ret = -EINVAL;
+  1422			goto exit;
+  1423		}
+  1424	exit:
+  1425		return ret;
+  2600		while (ret == 0 && resp->result == QSEOS_RESULT_INCOMPLETE) {
+  2601			lstnr = resp->data;
+  2602			/*
+  2603			 * Wake up blocking lsitener service with the lstnr id
+  2604			 */
+  2605			mutex_lock(&listener_access_lock);
+  2606			list_for_each_entry(ptr_svc,
+  2607					&qseecom.registered_listener_list_head, list) {
+  2608				if (ptr_svc->svc.listener_id == lstnr) {
+  2609					ptr_svc->listener_in_use = true;
+  2610					ptr_svc->rcv_req_flag = 1;
+  2611					ret = qseecom_dmabuf_cache_operations(
+  2612						ptr_svc->dmabuf,
+  2613						QSEECOM_CACHE_INVALIDATE);
+  2614					if (ret) {
+  2615						rc = -EINVAL;
+  2616						status = QSEOS_RESULT_FAILURE;
+  2617						goto err_resp;
+  2618					}
+  2619					wake_up_interruptible(&ptr_svc->rcv_req_wq);
+  2730				ret = qseecom_dmabuf_cache_operations(ptr_svc->dmabuf,
+  2731							QSEECOM_CACHE_CLEAN);
+  2732				if (ret)
+  2733					goto exit;
+  2734	
+  2735				ret = qseecom_scm_call(SCM_SVC_TZSCHEDULER, 1,
+  2736						cmd_buf, cmd_len, resp, sizeof(*resp));

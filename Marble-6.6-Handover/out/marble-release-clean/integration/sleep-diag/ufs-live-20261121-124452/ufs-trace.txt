@@ -1,0 +1,14 @@
+enabled power/suspend_resume
+enabled ufs/ufshcd_system_suspend
+enabled ufs/ufshcd_system_resume
+enabled ufs/ufshcd_runtime_suspend
+enabled ufs/ufshcd_runtime_resume
+enabled ufs/ufshcd_wl_suspend
+enabled ufs/ufshcd_wl_resume
+enabled ufs/ufshcd_wl_runtime_suspend
+enabled ufs/ufshcd_wl_runtime_resume
+enabled ufs/ufshcd_exception_event
+enabled block/block_rq_error
+enabled scsi/scsi_dispatch_cmd_timeout
+enabled scsi/scsi_dispatch_cmd_error
+          printf-8902    [005] .....  1019.449965: tracing_mark_write: MARBLE_UFS uptime=1019.39 7734.48 wall=1795236291

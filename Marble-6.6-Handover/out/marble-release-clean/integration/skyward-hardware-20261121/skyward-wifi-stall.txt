@@ -1,0 +1,90 @@
+--- skyward processes
+  190   190 S     do_sys_poll ueventd
+  202   202 S     do_sys_poll recovery
+  202   303 S     do_wait recovery
+  202   314 S     do_wait recovery
+  202   315 S     do_wait recovery
+  202   319 S     do_wait recovery
+  202   322 S     do_wait recovery
+  202   328 S     futex_wait_queue recovery
+  202   329 S     do_sys_poll recovery
+  202   338 S     do_sys_poll recovery
+  202   339 S     futex_wait_queue recovery
+  435   435 S     wlan_logging_thread [wlan_logging_thread]
+--- recent recovery
+[  155.183478] the WLAN did not come up: the driver made no wlan0 in 20 seconds
+--- recent wireless
+[   10.977576] qcom,rpmh-regulator 17a00000.rsc:drv@2:rpmh-regulator-ldoe7: sync_state() pending due to b0000000.qcom,cnss-qca6490
+[   13.096180] Multiple same specifications for vendor.qti.hardware.data.iwlan::IIWlan.
+[  134.103619] type=1400 audit(1795245522.520:1307): avc: denied { search } for comm="wlan" name="net" dev="sysfs" ino=47047 scontext=u:r:recovery:s0 tcontext=u:object_r:sysfs_net:s0 tclass=dir permissive=1
+[  134.115382] type=1400 audit(1795245522.528:1308): avc: denied { sys_module } for comm="wlan" capability=16 scontext=u:r:recovery:s0 tcontext=u:r:recovery:s0 tclass=capability permissive=1
+[  134.115455] type=1400 audit(1795245522.536:1309): avc: denied { module_load } for comm="wlan" path="/vendor_dlkm/lib/modules/rfkill.ko" dev="dm-6" ino=9599509 scontext=u:r:recovery:s0 tcontext=u:object_r:vendor_file:s0 tclass=system permissive=1
+[  134.157800] cnss_plat: CNSS Platform IPC QMI Service is started
+[  134.172540] pci-msm 1c00000.pcie: PCIe: msm_pcie_probe
+[  134.174927] pci-msm 1c00000.pcie: supply gdsc-phy-vdd not found, using dummy regulator
+[  134.206742] cnss: Device id: 0x1103
+[  134.206753] cnss: could not find cx mode
+[  134.206762] cnss_prealloc: assign cnss pool for device id 0x1103 with force_prealloc:disabled
+[  134.206819] cnss_prealloc: created mempool cnss-pool-16k of min size 16 * 16384
+[  134.206931] cnss_prealloc: created mempool cnss-pool-32k of min size 22 * 32768
+[  134.207127] cnss_prealloc: created mempool cnss-pool-64k of min size 38 * 65536
+[  134.207252] cnss_prealloc: created mempool cnss-pool-128k of min size 10 * 131072
+[  134.207311] cnss_prealloc: created mempool cnss-pool-256k of min size 2 * 262144
+[  134.207326] cnss: Failed to get power ctrl mode, ret -22
+[  134.207330] cnss: Get power ctrl mode: 0
+[  134.207334] cnss: PMIC auto headroom not set, using default: 16
+[  134.207338] cnss: Wake voltage drop not set, using default: 30
+[  134.207340] cnss: Sleep voltage drop not set, using default: 10
+[  134.207700] cnss: Failed to get cpumask for wlan txrx interrupts
+[  134.208744] cnss: Get customer bdf filename error!
+[  134.208754] cnss: Device id: 0x1103
+[  134.352777] pci-msm 1c00000.pcie: host bridge /soc/pcie@1c00000 ranges:
+[  134.352798] pci-msm 1c00000.pcie:   No bus range found for /soc/pcie@1c00000, using [bus 00-ff]
+[  134.352832] pci-msm 1c00000.pcie:       IO 0x0060200000..0x00602fffff -> 0x0060200000
+[  134.352849] pci-msm 1c00000.pcie:      MEM 0x0060300000..0x0063ffffff -> 0x0060300000
+[  134.353612] pci-msm 1c00000.pcie: PCI host bridge to bus 0000:00
+[  134.372389] pci-msm-rc 0000:00:00.0: Adding to iommu group 10
+[  134.377083] cnss_pci 0000:01:00.0: Adding to iommu group 11
+[  134.380964] cnss_pci 0000:01:00.0: assigned reserved memory node cnss_wlan_region
+[  134.381058] cnss_pci 0000:01:00.0: BAR 0 [mem 0x60400000-0x605fffff 64bit]: assigned
+[  134.381110] pci-msm-rc 0000:00:00.0: enabling device (0006 -> 0007)
+[  134.381133] cnss_pci 0000:01:00.0: enabling device (0000 -> 0002)
+[  134.506455] cnss: Platform driver probed successfully.
+[  135.107808] qca_cld3_qca6490: Loading driver v2.0.9.25F +PANIC_ON_BUG
+[  135.111911] cnss: WLAN register driver deferred for Calibration
+[  135.112658] wlan_hdd_state wlan major(495) initialized
+[  135.114115] skyward: loaded /vendor_dlkm/lib/modules/wlan_firmware_service.ko
+[  135.114122] skyward: loaded /vendor_dlkm/lib/modules/cnss_prealloc.ko
+[  135.114129] skyward: loaded /vendor_dlkm/lib/modules/cnss_utils.ko
+[  135.114193] skyward: loaded /vendor_dlkm/lib/modules/cnss_plat_ipc_qmi_svc.ko
+[  135.114247] skyward: loaded /vendor_dlkm/lib/modules/pci-msm-drv.ko
+[  135.114440] skyward: loaded /vendor_dlkm/lib/modules/cnss2.ko
+[  135.114446] skyward: loaded /vendor_dlkm/lib/modules/cnss_prealloc.ko
+[  135.114452] skyward: loaded /vendor_dlkm/lib/modules/cnss_utils.ko
+[  135.114509] skyward: loaded /vendor_dlkm/lib/modules/cnss_plat_ipc_qmi_svc.ko
+[  135.114514] skyward: loaded /vendor_dlkm/lib/modules/cnss_nl.ko
+[  135.114526] skyward: loaded /vendor_dlkm/lib/modules/wlan_firmware_service.ko
+[  135.114543] skyward: loaded /vendor_dlkm/lib/modules/cnss_prealloc.ko
+[  135.114549] skyward: loaded /vendor_dlkm/lib/modules/cnss_utils.ko
+[  135.114610] skyward: loaded /vendor_dlkm/lib/modules/cnss_plat_ipc_qmi_svc.ko
+[  135.114661] skyward: loaded /vendor_dlkm/lib/modules/pci-msm-drv.ko
+[  135.114704] skyward: loaded /vendor_dlkm/lib/modules/cnss2.ko
+[  135.114711] skyward: loaded /vendor_dlkm/lib/modules/cnss_nl.ko
+[  135.114727] skyward: loaded /vendor_dlkm/lib/modules/qca_cld3_qca6490.ko
+[  135.114831] cnss: Device id: 0x1103
+[  135.114914] type=1400 audit(1795245523.532:1310): avc: denied { write } for comm="wlan" name="fs_ready" dev="sysfs" ino=94138 scontext=u:r:recovery:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  135.114963] type=1400 audit(1795245523.532:1311): avc: denied { open } for comm="wlan" path="/sys/devices/platform/soc/b0000000.qcom,cnss-qca6490/fs_ready" dev="sysfs" ino=94138 scontext=u:r:recovery:s0 tcontext=u:object_r:sysfs:s0 tclass=file permissive=1
+[  135.269647] mhi mhi_1103_00.01.00: Direct firmware load for qca6490/amss20.bin failed with error -2
+[  135.269662] mhi mhi_1103_00.01.00: Falling back to sysfs fallback for: qca6490/amss20.bin
+[  135.273349] ueventd: firmware: loading 'qca6490/amss20.bin' for '/devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/firmware/qca6490!amss20.bin'
+[  135.287014] ueventd: loading /devices/platform/soc/1c00000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0/mhi_1103_00.01.00/firmware/qca6490!amss20.bin took 13ms
+[  155.186417] skyward: the WLAN did not come up: the driver made no wlan0 in 20 seconds
+/dev/wlan
+/sys/kernel/cnss
+/sys/module/cnss2
+/sys/module/cnss_nl
+/sys/module/cnss_plat_ipc_qmi_svc
+/sys/module/cnss_prealloc
+/sys/module/cnss_utils
+/sys/module/qca_cld3_qca6490
+drwxr-xr-x 2 root root 0 1970-09-22 00:47 /sys/class/rfkill

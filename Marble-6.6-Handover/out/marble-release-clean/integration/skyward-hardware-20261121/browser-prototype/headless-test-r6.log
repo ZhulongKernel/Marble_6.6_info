@@ -1,0 +1,209 @@
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Activating service name='org.gtk.vfs.Daemon' requested by ':1.0' (uid=1000 pid=25 comm="/usr/bin/qemu-aarch64 /usr/lib/aarch64-linux-gnu/." label="kernel")
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Successfully activated service 'org.gtk.vfs.Daemon'
+phoc-server-Message: 15:36:31.957: Linux dmabuf support unavailable
+Running compositor on wayland display 'wayland-0'
+phoc-output-Message: 15:36:32.185: Output 'HEADLESS-1' has invalid physical size, using default scale
+phoc-output-Message: 15:36:32.258: Output 'HEADLESS-1' added ('(null)'/'(null)'/'(null)'), 0mm x 0mm
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Activating service name='org.freedesktop.portal.Desktop' requested by ':1.5' (uid=1000 pid=74 comm="/usr/bin/qemu-aarch64 /usr/bin/python3 /usr/bin/py" label="kernel")
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Activating service name='org.freedesktop.impl.portal.PermissionStore' requested by ':1.6' (uid=1000 pid=83 comm="/usr/bin/qemu-aarch64 /usr/libexec/xdg-desktop-por" label="kernel")
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.PermissionStore'
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Activating service name='org.freedesktop.portal.Documents' requested by ':1.6' (uid=1000 pid=83 comm="/usr/bin/qemu-aarch64 /usr/libexec/xdg-desktop-por" label="kernel")
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Successfully activated service 'org.freedesktop.portal.Documents'
+fuse: device /dev/fuse not found. Kernel module not loaded?
+error: fuse init failed: Can't mount path /tmp/work/runtime/doc
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:36:33.869: Document portal fuse mount point unknown: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name :1.8 was not provided by any .service files
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:36:33.873: Choosing gtk.portal for org.freedesktop.impl.portal.Lockdown as a last-resort fallback
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Activating service name='org.freedesktop.impl.portal.desktop.gtk' requested by ':1.6' (uid=1000 pid=83 comm="/usr/bin/qemu-aarch64 /usr/libexec/xdg-desktop-por" label="kernel")
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Activating service name='org.a11y.Bus' requested by ':1.10' (uid=1000 pid=111 comm="/usr/bin/qemu-aarch64 /usr/libexec/xdg-desktop-por" label="kernel")
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Successfully activated service 'org.a11y.Bus'
+dbus-daemon[130]: Activating service name='org.a11y.atspi.Registry' requested by ':1.0' (uid=1000 pid=111 comm="/usr/bin/qemu-aarch64 /usr/libexec/xdg-desktop-por" label="kernel")
+
+(xdg-desktop-portal-gtk:111): xdg-desktop-portal-gtk-WARNING **: 15:36:34.922: error: Could not connect: No such file or directory
+
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.gtk'
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:36:34.957: Choosing gtk.portal for org.freedesktop.impl.portal.Access as a last-resort fallback
+dbus-daemon[130]: Successfully activated service 'org.a11y.atspi.Registry'
+SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:36:35.017: Failed to create RealtimeKit proxy: Could not connect: No such file or directory
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:36:35.018: Choosing gtk.portal for org.freedesktop.impl.portal.Settings as a last-resort fallback
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:36:35.025: Choosing gtk.portal for org.freedesktop.impl.portal.FileChooser as a last-resort fallback
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:36:35.034: Choosing gtk.portal for org.freedesktop.impl.portal.AppChooser as a last-resort fallback
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:36:35.040: Choosing gtk.portal for org.freedesktop.impl.portal.Print as a last-resort fallback
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:36:35.047: Choosing gtk.portal for org.freedesktop.impl.portal.Notification as a last-resort fallback
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:36:35.060: Choosing gtk.portal for org.freedesktop.impl.portal.Inhibit as a last-resort fallback
+[W][15:36:35.081662] pw.conf      | [          conf.c: 1182 try_load_conf()] can't load config client.conf: No such file or directory
+[E][15:36:35.082685] pw.conf      | [          conf.c: 1215 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:36:35.084: Failed to connect to PipeWire: Couldn't create PipeWire context
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:36:35.085: Choosing gtk.portal for org.freedesktop.impl.portal.Account as a last-resort fallback
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:36:35.094: Choosing gtk.portal for org.freedesktop.impl.portal.Email as a last-resort fallback
+
+(/usr/libexec/xdg-desktop-portal:83): xdg-desktop-portal-WARNING **: 15:36:35.100: Choosing gtk.portal for org.freedesktop.impl.portal.DynamicLauncher as a last-resort fallback
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Successfully activated service 'org.freedesktop.portal.Desktop'
+Loading http://127.0.0.1:32843/
+WebKit load event 0
+WebKit load event 2
+0:00:00.068588320        153        153 DEBUG      webkitworkarounds Source/WebCore/platform/graphics/gstreamer/GStreamerSinksWorkarounds.cpp:293:registerAppsinkWithWorkaroundsIfNeededCallOnce: Checking for potentially needed GStreamer workarounds...
+0:00:00.071176459        153        153 DEBUG      webkitworkarounds Source/WebCore/platform/graphics/gstreamer/GStreamerSinksWorkarounds.cpp:107:checkIsNeeded: BaseSinkPositionFlushWorkaroundProbe: running GStreamer 1.28.2, the bug was fixed in 1.24.
+0:00:00.071568433        153        153 DEBUG      webkitworkarounds Source/WebCore/platform/graphics/gstreamer/GStreamerSinksWorkarounds.cpp:126:initializeIsNeeded: BaseSinkPositionFlushWorkaroundProbe is NOT needed in this system.
+0:00:00.071960031        153        153 DEBUG      webkitworkarounds Source/WebCore/platform/graphics/gstreamer/GStreamerSinksWorkarounds.cpp:213:checkIsNeeded: AppSinkFlushCapsWorkaroundProbe: gst-plugins-base version is GStreamer Base Plugins 1.28.2, bug was fixed in 1.21.1 and backported to 1.20.3.
+0:00:00.072134997        153        153 DEBUG      webkitworkarounds Source/WebCore/platform/graphics/gstreamer/GStreamerSinksWorkarounds.cpp:248:initializeIsNeeded: AppSinkFlushCapsWorkaroundProbe is NOT needed in this system.
+0:00:00.072207704        153        153 DEBUG      webkitworkarounds Source/WebCore/platform/graphics/gstreamer/GStreamerSinksWorkarounds.cpp:295:registerAppsinkWithWorkaroundsIfNeededCallOnce: WebKitAppsinkWithWorkarounds WILL NOT be registered.
+0:00:00.651948847        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3337:supportsType: Checking mime-type "video/webm"
+0:00:00.655195668        153        153 DEBUG   webkitvideoencoderprivate Source/WebCore/platform/gstreamer/VideoEncoderPrivateGStreamer.cpp:164:registerEncoder: Encoder omxh264enc not found, will not be used
+0:00:00.655396753        153        153 DEBUG   webkitvideoencoderprivate Source/WebCore/platform/gstreamer/VideoEncoderPrivateGStreamer.cpp:164:registerEncoder: Encoder x264enc not found, will not be used
+0:00:00.655540393        153        153 DEBUG   webkitvideoencoderprivate Source/WebCore/platform/gstreamer/VideoEncoderPrivateGStreamer.cpp:164:registerEncoder: Encoder openh264enc not found, will not be used
+0:00:00.656034960        153        153 INFO    webkitvideoencoderprivate Source/WebCore/platform/gstreamer/VideoEncoderPrivateGStreamer.cpp:204:registerEncoder: Encoder vp8enc registered
+0:00:00.656554276        153        153 INFO    webkitvideoencoderprivate Source/WebCore/platform/gstreamer/VideoEncoderPrivateGStreamer.cpp:204:registerEncoder: Encoder vp9enc registered
+0:00:00.656980215        153        153 DEBUG   webkitvideoencoderprivate Source/WebCore/platform/gstreamer/VideoEncoderPrivateGStreamer.cpp:164:registerEncoder: Encoder vah264lpenc not found, will not be used
+0:00:00.657328189        153        153 DEBUG   webkitvideoencoderprivate Source/WebCore/platform/gstreamer/VideoEncoderPrivateGStreamer.cpp:164:registerEncoder: Encoder vah264enc not found, will not be used
+0:00:00.657722216        153        153 DEBUG   webkitvideoencoderprivate Source/WebCore/platform/gstreamer/VideoEncoderPrivateGStreamer.cpp:164:registerEncoder: Encoder vah265enc not found, will not be used
+0:00:00.657995284        153        153 DEBUG   webkitvideoencoderprivate Source/WebCore/platform/gstreamer/VideoEncoderPrivateGStreamer.cpp:164:registerEncoder: Encoder vaav1enc not found, will not be used
+0:00:00.658345180        153        153 DEBUG   webkitvideoencoderprivate Source/WebCore/platform/gstreamer/VideoEncoderPrivateGStreamer.cpp:164:registerEncoder: Encoder svtav1enc not found, will not be used
+0:00:00.658570530        153        153 DEBUG   webkitvideoencoderprivate Source/WebCore/platform/gstreamer/VideoEncoderPrivateGStreamer.cpp:164:registerEncoder: Encoder av1enc not found, will not be used
+0:00:00.658965003        153        153 DEBUG   webkitvideoencoderprivate Source/WebCore/platform/gstreamer/VideoEncoderPrivateGStreamer.cpp:164:registerEncoder: Encoder x265enc not found, will not be used
+0:00:00.660596142        153        153 DEBUG   webkitvideoencoderprivate Source/WebCore/platform/gstreamer/VideoEncoderPrivateGStreamer.cpp:586:createSrcPadTemplateCaps: Source pad template caps: video/x-vp8; video/x-vp9
+0:00:00.677899424        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3344:supportsType: Supported: MayBeSupported
+0:00:00.722469429        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:905:setPreload: Setting preload to Auto
+0:00:00.722700202        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:896:setPreservesPitch: Preserving audio pitch: true
+0:00:00.723251134        153        153 DEBUG           webkitcommon Source/WebCore/platform/graphics/gstreamer/GStreamerCommon.cpp:307:isProtocolAllowed: URL: http://127.0.0.1:32843/sample.webm
+0:00:00.723414101        153        153 DEBUG           webkitcommon Source/WebCore/platform/graphics/gstreamer/GStreamerCommon.cpp:308:isProtocolAllowed: Requested protocol: http (allowed: yes)
+0:00:00.723843023        153        153 INFO       webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3458:createGSTPlayBin: Creating pipeline for video player
+0:00:00.733919737        153        153 INFO       webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3492:createGSTPlayBin:<regular-media-player-0> WebCore logs identifier for this pipeline is: 5036672905045428106
+0:00:00.734478299        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3511:createGSTPlayBin:<regular-media-player-0> Not setting stream volume, trusting system one
+0:00:00.734560676        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3514:createGSTPlayBin:<regular-media-player-0> Setting stream muted true
+0:00:00.734778942        153        153 INFO       webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3520:createGSTPlayBin:<regular-media-player-0> Using legacy playbin element: true
+0:00:00.735300148        153        153 DEBUG           webkitquirks Source/WebCore/platform/gstreamer/GStreamerQuirks.cpp:278:getAdditionalPlaybinFlags: Quirks didn't request any specific playbin flags, returning default text+soft-colorbalance.
+0:00:00.735433674        153        153 INFO       webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3441:setPlaybackFlags:<regular-media-player-0> text true, audio true (native false), video true (native false, software color balance true)
+0:00:00.735978024        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3444:setPlaybackFlags:<regular-media-player-0> current pipeline flags 617
+0:00:00.738267396        153        153 WARN            webkitcommon Source/WebCore/platform/graphics/gstreamer/GStreamerCommon.cpp:1156:isGStreamerPluginAvailable: Plugin subenc not found. Please check your GStreamer installation
+WebKit wasn't able to find a WebVTT encoder. Subtitles handling will be degraded unless gst-plugins-bad is installed.
+0:00:00.743304450        153        153 INFO                 playbin gstplaybin2.c:2327:gst_play_bin_set_sink:<regular-media-player-0> Setting text sink to <webkittextsink0>
+0:00:00.744640067        153        153 INFO                 playbin gstplaybin2.c:2327:gst_play_bin_set_sink:<regular-media-player-0> Setting audio sink to <audio-sink>
+0:00:00.744750350        153        153 INFO                 playbin gstplaybin2.c:2327:gst_play_bin_set_sink:<regular-media-player-0> Setting video sink to <webkitvideosink0>
+0:00:00.749005767        153        153 INFO       webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:1188:setPlaybinURL:<regular-media-player-0> Load http://127.0.0.1:32843/sample.webm
+0:00:00.749545604        153        153 INFO       webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:4127:setVisibleInViewport:<regular-media-player-0> Muted video player visible in viewport
+0:00:00.749694067        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:384:load:<regular-media-player-0> preload: Auto
+0:00:00.750698483        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:1448:commitLoad:<regular-media-player-0> Committing load.
+0:00:00.751257866        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:1148:changePipelineState:<regular-media-player-0> Changing state from NULL to PAUSED with VOID_PENDING pending
+0:00:00.800551923        153        153 WARN                   pulse pulsesink.c:616:gst_pulseringbuffer_open_device:<autoaudiosink0-actual-sink-pulse> error: Failed to connect: Connection refused
+0:00:00.833600641        153        153 WARN              jackclient gstjackaudioclient.c:51:jack_log_error: Cannot connect to server socket err = No such file or directory
+0:00:00.833755599        153        153 WARN              jackclient gstjackaudioclient.c:51:jack_log_error: Cannot connect to server request channel
+0:00:00.836200964        153        153 WARN              jackclient gstjackaudioclient.c:51:jack_log_error: jack server is not running or cannot be started
+0:00:00.842658402        153        153 WARN              jackclient gstjackaudioclient.c:51:jack_log_error: JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+0:00:00.842748928        153        153 WARN              jackclient gstjackaudioclient.c:51:jack_log_error: JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+0:00:00.842855621        153        153 WARN              jackclient gstjackaudioclient.c:400:gst_jack_audio_get_connection: could not create connection
+0:00:00.843074611        153        153 WARN                jacksink gstjackaudiosink.c:359:gst_jack_ring_buffer_open_device:<autoaudiosink0-actual-sink-jackaudio> error: Jack server not found
+0:00:00.843136215        153        153 WARN                jacksink gstjackaudiosink.c:359:gst_jack_ring_buffer_open_device:<autoaudiosink0-actual-sink-jackaudio> error: Cannot connect to the Jack server (status 17)
+0:00:00.849779489        153        153 WARN                 default oss4-property-probe.c:302:gst_oss4_property_probe_get_values:<autoaudiosink0-actual-sink-oss4> Can't open file descriptor to probe available devices: No such file or directory
+0:00:00.850082659        153        153 WARN                oss4sink oss4-sink.c:515:gst_oss4_sink_open:<autoaudiosink0-actual-sink-oss4> error: Could not open audio device for playback.
+0:00:00.850149754        153        153 WARN                oss4sink oss4-sink.c:515:gst_oss4_sink_open:<autoaudiosink0-actual-sink-oss4> error: system error: No such file or directory
+0:00:00.854174180        153        153 WARN                     oss gstosssink.c:401:gst_oss_sink_open:<autoaudiosink0-actual-sink-oss> error: Could not open audio device for playback.
+0:00:00.854276409        153        153 WARN                     oss gstosssink.c:401:gst_oss_sink_open:<autoaudiosink0-actual-sink-oss> error: system error: No such file or directory
+0:00:00.859990824        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:2777:configureElementPlatformQuirks:<regular-media-player-0> Element set-up for uridecodebin0
+0:00:00.860207315        153        153 DEBUG           webkitquirks Source/WebCore/platform/gstreamer/GStreamerQuirks.cpp:211:configureElement: Configuring element <uridecodebin0>
+0:00:00.863828462        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:271:webkitWebSrcReset:<source> Resetting internal state
+0:00:00.864673785        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:1106:sourceSetup:<regular-media-player-0> Source element set-up for source
+0:00:00.866504826        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:2777:configureElementPlatformQuirks:<regular-media-player-0> Element set-up for source
+0:00:00.866641994        153        153 DEBUG           webkitquirks Source/WebCore/platform/gstreamer/GStreamerQuirks.cpp:211:configureElement: Configuring element <source>
+0:00:00.868582540        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:2777:configureElementPlatformQuirks:<regular-media-player-0> Element set-up for typefindelement0
+0:00:00.868658529        153        153 DEBUG           webkitquirks Source/WebCore/platform/gstreamer/GStreamerQuirks.cpp:211:configureElement: Configuring element <typefindelement0>
+0:00:00.871578468        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:735:webKitWebSrcGetSize:<source> haveSize: false, size: 18446744073709551615
+0:00:00.871854447        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:748:webKitWebSrcIsSeekable:<source> isSeekable: false
+0:00:00.872487998        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:764:webKitWebSrcDoSeek:<source> Seek segment: (0-18446744073709551615) Position previous to seek: 0
+0:00:00.877783122        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:1151:changePipelineState:<regular-media-player-0> Changing state returned ASYNC
+0:00:00.879399439        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3361:isMediaDiskCacheDisabled: Should disable media disk cache: false
+0:00:00.879528308        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3402:updateDownloadBufferingFlag:<regular-media-player-0> Media on-disk cache is enabled
+0:00:00.879732679        153        153 INFO       webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3406:updateDownloadBufferingFlag:<regular-media-player-0> Enabling on-disk buffering
+0:00:00.884713093        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3023:updateStates:<regular-media-player-0> Async: State: READY, pending: PAUSED
+0:00:00.895678853        153        264 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:628:webKitWebSrcMakeRequest:<source> Posting task to request R1 http://127.0.0.1:32843/sample.webm requestedPosition=0 stopPosition=18446744073709551615
+0:00:00.901675200        153        264 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:663:webKitWebSrcMakeRequest:<source> Persistent connection support disabled
+0:00:00.988067297        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:712:operator():<source> Started request R1
+0:00:01.014345297        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:1029:responseReceived:<source> R1: Received response: 200
+0:00:01.017007760        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:1063:responseReceived:<source> R1: Request headers going downstream: request-headers, Referer=(string)http://127.0.0.1:32843/, Connection=(string)close, Icy-Metadata=(string)1;
+0:00:01.018809656        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:1074:responseReceived:<source> R1: Response headers going downstream: response-headers, Date=(string)"Sat\,\ 21\ Nov\ 2026\ 07:36:41\ GMT", Content-Type=(string)video/webm, Content-Length=(guint64)49113, Last-Modified=(string)"Sat\,\ 21\ Nov\ 2026\ 07:36:31\ GMT", Server=(string)"SimpleHTTP/0.6\ Python/3.14.4";
+0:00:01.019237863        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:1103:responseReceived:<source> R1: Size: 49113, isSeekable: true
+0:00:01.021447094        153        264 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:520:webKitWebSrcCreate:<source> Setting duration to 49113
+0:00:01.033130789        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:579:paused:<regular-media-player-0> paused true
+0:00:01.034029698        153        153 INFO            webkitcommon Source/WebCore/platform/graphics/gstreamer/GStreamerCommon.cpp:1118:operator():<regular-media-player-0> State changed (old: NULL, new: READY, pending: PAUSED)
+0:00:01.034684332        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:2272:handleMessage:<regular-media-player-0> Changed state from NULL to READY
+0:00:01.034802493        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3023:updateStates:<regular-media-player-0> Async: State: READY, pending: PAUSED
+0:00:01.140256446        153        264 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:2777:configureElementPlatformQuirks:<regular-media-player-0> Element set-up for decodebin0
+0:00:01.140355928        153        264 DEBUG           webkitquirks Source/WebCore/platform/gstreamer/GStreamerQuirks.cpp:211:configureElement: Configuring element <decodebin0>
+0:00:01.141208098        153        264 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:2777:configureElementPlatformQuirks:<regular-media-player-0> Element set-up for typefind
+0:00:01.141277285        153        264 DEBUG           webkitquirks Source/WebCore/platform/gstreamer/GStreamerQuirks.cpp:211:configureElement: Configuring element <typefind>
+0:00:01.150347562        153        264 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:2777:configureElementPlatformQuirks:<regular-media-player-0> Element set-up for downloadbuffer0
+0:00:01.150430841        153        264 DEBUG           webkitquirks Source/WebCore/platform/gstreamer/GStreamerQuirks.cpp:211:configureElement: Configuring element <downloadbuffer0>
+0:00:01.154235649        153        264 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:2820:configureDownloadBuffer:<regular-media-player-0> Reconfigured file download template from '/tmp/work/cache/WebKitWebProcess-XXXXXX' to '/var/tmp/WebKit-Media-XXXXXX'
+0:00:01.187060063        153        264 WARN          downloadbuffer gstdownloadbuffer.c:940:gst_download_buffer_open_temp_location_file:<downloadbuffer0> error: Could not create temp file "/var/tmp/WebKit-Media-XXXXXX".
+0:00:01.187286301        153        264 WARN          downloadbuffer gstdownloadbuffer.c:940:gst_download_buffer_open_temp_location_file:<downloadbuffer0> error: system error: Read-only file system
+0:00:01.198366728        153        264 WARN          downloadbuffer gstdownloadbuffer.c:940:gst_download_buffer_open_temp_location_file:<downloadbuffer0> error: Could not create temp file "/var/tmp/WebKit-Media-XXXXXX".
+0:00:01.198445023        153        264 WARN          downloadbuffer gstdownloadbuffer.c:940:gst_download_buffer_open_temp_location_file:<downloadbuffer0> error: system error: Read-only file system
+0:00:01.207249288        153        264 WARN                GST_PADS gstpad.c:4458:gst_pad_peer_query:<typefindelement0:src> could not send sticky events
+0:00:01.213681462        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:1528:fillTimerFired:<regular-media-player-0> [Buffering] Unable to determine on-disk buffering status
+0:00:01.222677735        153        153 WARN       webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:2186:handleMessage:<regular-media-player-0> Failed to connect: Connection refused (url=http://127.0.0.1:32843/sample.webm) (code=1)
+0:00:01.224284714        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:2427:handleMessage:<regular-media-player-0> Unhandled GStreamer message type: stream-status
+0:00:01.224486504        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:2427:handleMessage:<regular-media-player-0> Unhandled GStreamer message type: stream-status
+0:00:01.225209466        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:2321:handleMessage:<regular-media-player-0> Processing HTTP headers: http-headers, uri=(string)http://127.0.0.1:32843/sample.webm, http-status-code=(uint)200, request-headers=(structure)"request-headers\,\ Referer\=\(string\)http://127.0.0.1:32843/\,\ Connection\=\(string\)close\,\ Icy-Metadata\=\(string\)1\;", response-headers=(structure)"response-headers\,\ Date\=\(string\)\"Sat\\\,\\\ 21\\\ Nov\\\ 2026\\\ 07:36:41\\\ GMT\"\,\ Content-Type\=\(string\)video/webm\,\ Content-Length\=\(guint64\)49113\,\ Last-Modified\=\(string\)\"Sat\\\,\\\ 21\\\ Nov\\\ 2026\\\ 07:36:31\\\ GMT\"\,\ Server\=\(string\)\"SimpleHTTP/0.6\\\ Python/3.14.4\"\;";
+0:00:01.225720855        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:2336:handleMessage:<regular-media-player-0> Is range request: false
+0:00:01.226089302        153        153 INFO       webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:2357:handleMessage:<regular-media-player-0> Non-live stream detected
+0:00:01.226256981        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3361:isMediaDiskCacheDisabled: Should disable media disk cache: false
+0:00:01.226307948        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3402:updateDownloadBufferingFlag:<regular-media-player-0> Media on-disk cache is enabled
+0:00:01.226349518        153        153 INFO       webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3406:updateDownloadBufferingFlag:<regular-media-player-0> Enabling on-disk buffering
+0:00:01.227888628        153        153 WARN               structure gststructure.c:3117:priv_gst_structure_append_to_gstring: No value transform to serialize field 'gerror' of type 'GError'
+0:00:01.228180919        153        153 ERROR           webkitcommon Source/WebCore/platform/graphics/gstreamer/GStreamerCommon.cpp:1103:operator():<regular-media-player-0> Got message: error message: 0x7048d4036f90, time 99:99:99.999999999, seq-num 86, element 'downloadbuffer0', GstMessageError, gerror=(GError)NULL, debug=(string)"../plugins/elements/gstdownloadbuffer.c\(940\):\ gst_download_buffer_open_temp_location_file\ \(\):\ /GstPlayBin:regular-media-player-0/GstURIDecodeBin:uridecodebin0/GstDownloadBuffer:downloadbuffer0:\012system\ error:\ Read-only\ file\ system";
+0:00:01.228744980        153        153 ERROR      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:2144:handleMessage:<regular-media-player-0> Could not create temp file "/var/tmp/WebKit-Media-XXXXXX". (url=http://127.0.0.1:32843/sample.webm) (code=5)
+0:00:01.230392909        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:440:cancelLoad:<regular-media-player-0> cancelLoad() requested
+0:00:01.230529251        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:444:cancelLoad:<regular-media-player-0> Setting pipeline to READY state
+0:00:01.230644774        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:1148:changePipelineState:<regular-media-player-0> Changing state from READY to READY with PAUSED pending
+0:00:01.234024764        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:840:webKitWebSrcUnLock:<source> Unlock
+0:00:01.234147084        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:845:webKitWebSrcUnLock:<source> Resource request R1 will be stopped
+0:00:01.235689370        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:869:webKitWebSrcUnLockStop:<source> Unlock stop
+0:00:01.235767413        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:271:webkitWebSrcReset:<source> Resetting internal state
+0:00:01.235999269        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:271:webkitWebSrcReset:<source> Resetting internal state
+0:00:01.236057416        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:726:webKitWebSrcStop:<source> Stopped WebKitWebSrc
+0:00:01.236421836        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:1151:changePipelineState:<regular-media-player-0> Changing state returned SUCCESS
+0:00:01.239321208        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:220:tearDown:<regular-media-player-0> Disposing player
+0:00:01.248627693        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:339:mediaPlayerWillBeDestroyed: Parent MediaPlayer is about to be destroyed
+0:00:01.249444602        153        153 DEBUG    webkitaudioprovider Source/WebCore/platform/audio/gstreamer/AudioSourceProviderGStreamer.cpp:189:~AudioSourceProviderGStreamer:<webkit-audio-source-provider-0> Disposing
+0:00:01.249986012        153        153 DEBUG    webkitaudioprovider Source/WebCore/platform/audio/gstreamer/AudioSourceProviderGStreamer.cpp:206:~AudioSourceProviderGStreamer:<webkit-audio-source-provider-0> Disposing DONE
+0:00:01.252523088        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:905:setPreload: Setting preload to Auto
+0:00:01.252615211        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:896:setPreservesPitch: Preserving audio pitch: true
+0:00:01.263804445        153        153 DEBUG           webkitwebsrc Source/WebCore/platform/graphics/gstreamer/WebKitWebSourceGStreamer.cpp:847:operator(): Stopping resource request R1
+WebKit load event 3
+PASS engine rendered document and executed JavaScript
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Activating service name='org.gtk.vfs.Metadata' requested by ':1.15' (uid=1000 pid=146 comm="/usr/bin/qemu-aarch64 /usr/lib/aarch64-linux-gnu/w" label="kernel")
+dbus-daemon[4]: [session uid=1000 pid=4 pidfd=5] Successfully activated service 'org.gtk.vfs.Metadata'
+PASS native download wrote 33 bytes
+0:00:03.513337191        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3337:supportsType: Checking mime-type "video/webm; codecs="vp8""
+0:00:03.515015167        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3344:supportsType: Supported: IsSupported
+0:00:03.515139089        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3337:supportsType: Checking mime-type "video/webm; codecs="vp8""
+0:00:03.515275117        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3344:supportsType: Supported: IsSupported
+Video status {"status":"NotSupportedError: The operation is not supported.","frames":0,"support":"probably","time":0,"ready":0,"error":""}
+0:00:07.511375938        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3337:supportsType: Checking mime-type "video/webm; codecs="vp8""
+0:00:07.511847284        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3344:supportsType: Supported: IsSupported
+0:00:07.511937853        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3337:supportsType: Checking mime-type "video/webm; codecs="vp8""
+0:00:07.512072225        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:3344:supportsType: Supported: IsSupported
+Video status {"status":"NotSupportedError: The operation is not supported.","frames":0,"support":"probably","time":0,"ready":0,"error":""}
+0:00:56.909356180        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:339:mediaPlayerWillBeDestroyed: Parent MediaPlayer is about to be destroyed
+0:00:56.909778302        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:220:tearDown: Disposing player
+0:00:56.909842570        153        153 DEBUG      webkitmediaplayer Source/WebCore/platform/graphics/gstreamer/MediaPlayerPrivateGStreamer.cpp:339:mediaPlayerWillBeDestroyed: Parent MediaPlayer is about to be destroyed
+0:00:56.910289622        153        153 DEBUG    webkitaudioprovider Source/WebCore/platform/audio/gstreamer/AudioSourceProviderGStreamer.cpp:189:~AudioSourceProviderGStreamer:<webkit-audio-source-provider-1> Disposing
+0:00:56.910679380        153        153 DEBUG    webkitaudioprovider Source/WebCore/platform/audio/gstreamer/AudioSourceProviderGStreamer.cpp:206:~AudioSourceProviderGStreamer:<webkit-audio-source-provider-1> Disposing DONE
+Gdk-Message: 15:37:37.331: Error reading events from display: Broken pipe
+0:00:01.076111140 [35m        10[00m         54 [33;01mWARN   [00m [00;35m          aggregator gstaggregator.c:2355:gst_aggregator_query_latency_unlocked:<webmmux0>[00m Latency query failed
+127.0.0.1 - - [21/Nov/2026 15:36:38] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [21/Nov/2026 15:36:41] "GET /sample.webm HTTP/1.1" 200 -
+127.0.0.1 - - [21/Nov/2026 15:36:41] "GET /diagnostic.bin HTTP/1.1" 200 -

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/var/tmp/marble-os3050-x33t77ew/stage/stage.py", line 420, in <module>
+    main()
+    ~~~~^^
+  File "/var/tmp/marble-os3050-x33t77ew/stage/stage.py", line 417, in main
+    stage(archive, config, spec, args.output, args.private, args.variant)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/tmp/marble-os3050-x33t77ew/stage/stage.py", line 274, in stage
+    profile = select_rom_profile(archive, source, limits, config)
+  File "/var/tmp/marble-os3050-x33t77ew/stage/stage.py", line 196, in select_rom_profile
+    hashes[name] = digest(stream, limits[name]).hex()
+                   ~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/tmp/marble-os3050-x33t77ew/stage/stage.py", line 37, in digest
+    raise ValueError("Partition ended before the declared AVB image size")
+ValueError: Partition ended before the declared AVB image size

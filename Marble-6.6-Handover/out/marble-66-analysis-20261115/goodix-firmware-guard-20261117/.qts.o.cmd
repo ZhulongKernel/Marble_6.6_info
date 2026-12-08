@@ -1,0 +1,1 @@
+savedcmd_../modules/qcom/opensource/touch-drivers/qts.o := ld.lld -EL  -maarch64elf -z norelro --compress-debug-sections=zstd -z noexecstack   -r -o ../modules/qcom/opensource/touch-drivers/qts.o @../modules/qcom/opensource/touch-drivers/qts.mod 

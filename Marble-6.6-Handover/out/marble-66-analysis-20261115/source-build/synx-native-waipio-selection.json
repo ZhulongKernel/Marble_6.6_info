@@ -1,0 +1,6 @@
+{
+  "reason": "Fixed official waipio.bzl selects qcom_ipc_lite and synx-driver only; native Kbuild additionally selected legacy ipclite with obsolete linux/qcom_scm.h dependency",
+  "before_sha256": "3ec41a760f0de393d76ab44888cc71924dad4d942329812ea14b40e4a047381b",
+  "after_sha256": "324b513aa3c945f54d264e228d118f14a1db9dd8f2042e9295ace54d86061486",
+  "scope": "Only exact CONFIG_ARCH_WAIPIO=y omits module absent from441 baseline; no actual441 target removed"
+}

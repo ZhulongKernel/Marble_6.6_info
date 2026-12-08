@@ -1,0 +1,16 @@
+b592140d-90b2-42db-b702-eefa363c8cb8
+44.06 199.08
+_a
+1
+encrypted
+file
+
+
+  mStartedUsers:
+    User #0: state=RUNNING_LOCKED
+kernel.log_buf_len = "16M"
+kernel.qseecom_dlkm.dyndbg = "format 'Service %d is registered' +pt; format 'scm_resp->result' +pt; format 'waking up rcv_req_wq' +pt"
+../modules/qcom/opensource/securemsm-kernel/qseecom/qseecom.c:2323 [qseecom_dlkm]__qseecom_process_incomplete_cmd =pt "waking up rcv_req_wq and waiting for send_resp_wq\n"
+../modules/qcom/opensource/securemsm-kernel/qseecom/qseecom.c:2656 [qseecom_dlkm]__qseecom_reentrancy_process_incomplete_cmd =pt "waking up rcv_req_wq and waiting for send_resp_wq\n"
+../modules/qcom/opensource/securemsm-kernel/qseecom/qseecom.c:1371 [qseecom_dlkm]qseecom_scm_call2 =pt "scm_resp->result = 0x%x, scm_resp->resp_type = 0x%x, scm_resp->data = 0x%x\n"
+../modules/qcom/opensource/securemsm-kernel/qseecom/qseecom.c:1782 [qseecom_dlkm]qseecom_register_listener =pt "Service %d is registered\n"

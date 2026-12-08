@@ -1,0 +1,254 @@
+{
+  "status": "OFFLINE_FACT_REVIEW_COMPLETE_NO_CANDIDATE_CHANGE",
+  "scope": "Only local preserved logs and original vendor ELF; no device access, image edit, new boot or patch implementation.",
+  "inputs": {
+    "early_logcat": {
+      "path": "device-test\\attempt-4\\early-logcat.txt",
+      "bytes": 27804444,
+      "sha256": "ed43d6b34e8295c5d7bcb28adc9277f6e0c4f1a7c5bf4677d941dd577cc749d6"
+    },
+    "initial_dmesg": {
+      "path": "device-test\\attempt-4\\boot-observation\\initial-dmesg.txt",
+      "bytes": 1837098,
+      "sha256": "eb7564d3279faf9e776c532359117b5ade18d827e937b2155e1f0c69c0ce6615"
+    },
+    "screen_off_logcat": {
+      "path": "device-test\\attempt-4\\screen-off-141919Z\\logcat.txt",
+      "bytes": 29692089,
+      "sha256": "e1ac4a727ce4fd48e5bfdf7e6d01b078757d761265ef0f07c9ef7e5b5118125b"
+    },
+    "screen_off_dmesg": {
+      "path": "device-test\\attempt-4\\screen-off-141919Z\\dmesg.txt",
+      "bytes": 2251141,
+      "sha256": "822fea8188065d8afd44a3b7d7ee269a387c58828aed95b4a6ccb257cd369259"
+    },
+    "crash_buffer": {
+      "path": "device-test\\attempt-4\\crash-buffer-1.txt",
+      "bytes": 39078,
+      "sha256": "d38532af641afad25e3e8e680d3c0fbf55150c959dae693da2ba75dad174b24f"
+    },
+    "library": {
+      "path": "integration\\attempt-4-hal-audit\\vendor.xiaomi.sensor.citsensorservice@2.0-impl.so",
+      "bytes": 821936,
+      "sha256": "186d5f610b9eb996242151b28f21c64d14b5452bd513fe57df019ae184a66577"
+    }
+  },
+  "snapshot_bounds": {
+    "initial_dmesg_last_uptime_seconds": 10.654881,
+    "screen_off_logcat_first_citsensor_crash": "2026-11-15 22:18:09.165",
+    "wall_clock_caveat": "Clock changes in buffer: one later PID8065 entry is stamped22:17:53.025; use source order/PID/kernel uptime rather than sorting walltime."
+  },
+  "confirmed": {
+    "native_fatal_events": [
+      {
+        "line": 8692,
+        "text": "11-15 22:18:09.165  2322  4843 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 4843 (mFrameBuffer), pid 2322 (citsensorservic)"
+      },
+      {
+        "line": 13756,
+        "text": "11-15 22:18:10.661  4906  4988 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 4988 (mFrameBuffer), pid 4906 (citsensorservic)"
+      },
+      {
+        "line": 19963,
+        "text": "11-15 22:18:14.572  6954  7077 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 7077 (mFrameBuffer), pid 6954 (citsensorservic)"
+      },
+      {
+        "line": 30384,
+        "text": "11-15 22:17:53.025  8065  8156 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 8156 (mFrameBuffer), pid 8065 (citsensorservic)"
+      },
+      {
+        "line": 34881,
+        "text": "11-15 22:18:22.488  8653  8653 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 8653 (qcrosvm), pid 8653 (qcrosvm)"
+      },
+      {
+        "line": 35795,
+        "text": "11-15 22:18:23.960  8838  8989 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 8989 (mFrameBuffer), pid 8838 (citsensorservic)"
+      },
+      {
+        "line": 36750,
+        "text": "11-15 22:18:27.943  9342  9438 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 9438 (mFrameBuffer), pid 9342 (citsensorservic)"
+      },
+      {
+        "line": 38144,
+        "text": "11-15 22:18:34.656  9711  9761 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 9761 (mFrameBuffer), pid 9711 (citsensorservic)"
+      },
+      {
+        "line": 38932,
+        "text": "11-15 22:18:39.650  9957 10008 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 10008 (mFrameBuffer), pid 9957 (citsensorservic)"
+      },
+      {
+        "line": 109608,
+        "text": "11-15 22:19:07.172 10173 10224 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 10224 (mFrameBuffer), pid 10173 (citsensorservic)"
+      },
+      {
+        "line": 113219,
+        "text": "11-15 22:19:07.618 11006 11058 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 11058 (mFrameBuffer), pid 11006 (citsensorservic)"
+      },
+      {
+        "line": 137842,
+        "text": "11-15 22:19:12.622 11292 11342 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 11342 (mFrameBuffer), pid 11292 (citsensorservic)"
+      }
+    ],
+    "citsensor_sigsegv_count": 11,
+    "qcrosvm_sigabrt_count": 1,
+    "crash_buffer_citsensor_count": 8,
+    "citsensor": {
+      "binary_build_id": "f8761d6684c20373a168a3cd5fd1d68c",
+      "pc": "0xad18c",
+      "symbol": "algo::frameBufferCallback(unsigned char*,int,int,int,int)+104",
+      "fault_address": "0xffffffffffffffa0",
+      "instruction": "ldur w1,[x8,#-0x60]",
+      "producer_instruction": "0xad184: ldr x8,[x19,#0xb0]",
+      "recorded_register": "x8=0",
+      "vector_layout_derived": {
+        "begin_offset": "0xa8",
+        "end_offset": "0xb0",
+        "capacity_end_offset": "0xb8",
+        "displayInfo_element_stride_bytes": 96,
+        "evidence": "algo::displayInfoCallback at0xacd20/24 loads begin/end;0xacd94 loads end/capacity;0xacdbc adds0x60 after storing96bytes;0xacde4 calls vector<displayInfo>::__push_back_slow_path. frameBufferCallback reads end-96 without an empty check."
+      },
+      "oem_interface": {
+        "path": "/dev/mi_display/disp_feature",
+        "literal_va": "0x12080",
+        "constructor_open": "0xb597c __open_2(flags0), fd stored at object+0x88",
+        "failure_branch": "0xb5984 ->0xb5a3c logs openfailed ->0xb5ae4 returns, without event registration",
+        "event_register_ioctl": "0x400c4407",
+        "ioc_decode": {
+          "direction": "write",
+          "type": "D",
+          "nr": 7,
+          "encoded_argument_size_bytes": 12
+        },
+        "event_mask_bits_in_constructor": [
+          5,
+          6,
+          1,
+          4,
+          7,
+          8,
+          0,
+          12
+        ],
+        "reader": "displayInfoManager::threadLoop poll/read up to1024bytes from that descriptor"
+      },
+      "runtime_chain": [
+        {
+          "source": "screen_off_logcat",
+          "line": 112801,
+          "text": "11-15 22:19:07.564 11006 11006 E libsensor-displayInfoManager: open /dev/mi_display/disp_feature failed"
+        },
+        {
+          "source": "screen_off_logcat",
+          "line": 112823,
+          "text": "11-15 22:19:07.569 11006 11006 E libsensor-displayalgo: read_int failed to open /sys/class/mi_display/disp-DSI-0/flatmode_check, error: 2"
+        },
+        {
+          "source": "screen_off_logcat",
+          "line": 112826,
+          "text": "11-15 22:19:07.569 11006 11006 E libsensor-displayalgo: open /sys/class/mi_display/disp-DSI-0/panel_info failed, reopen"
+        },
+        {
+          "source": "screen_off_logcat",
+          "line": 113005,
+          "text": "11-15 22:19:07.586 11006 11057 I libsensor-parseRGB: request dump start"
+        },
+        {
+          "source": "screen_off_logcat",
+          "line": 113219,
+          "text": "11-15 22:19:07.618 11006 11058 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 11058 (mFrameBuffer), pid 11006 (citsensorservic)"
+        },
+        {
+          "source": "screen_off_logcat",
+          "line": 137621,
+          "text": "11-15 22:19:12.583 11292 11292 E libsensor-displayInfoManager: open /dev/mi_display/disp_feature failed"
+        },
+        {
+          "source": "screen_off_logcat",
+          "line": 137627,
+          "text": "11-15 22:19:12.585 11292 11292 E libsensor-displayalgo: read_int failed to open /sys/class/mi_display/disp-DSI-0/flatmode_check, error: 2"
+        },
+        {
+          "source": "screen_off_logcat",
+          "line": 137629,
+          "text": "11-15 22:19:12.585 11292 11292 E libsensor-displayalgo: open /sys/class/mi_display/disp-DSI-0/panel_info failed, reopen"
+        },
+        {
+          "source": "screen_off_logcat",
+          "line": 137842,
+          "text": "11-15 22:19:12.622 11292 11342 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 11342 (mFrameBuffer), pid 11292 (citsensorservic)"
+        }
+      ],
+      "classification": "Confirmed user-space null read from absent last displayInfo entry. Missing OEM display/event interface is directly logged upstream and is a strong compatibility explanation; cannot prove every callback/event ordering cause without successful-boot comparison."
+    },
+    "data": [
+      {
+        "source": "screen_off_logcat",
+        "line": 376,
+        "text": "09-16 15:48:47.547   855   855 D vold    : fscrypt_mount_metadata_encrypted: /data encrypt: 0 format: 0 with null block device: /dev/block/bootdevice/by-name/userdata with zoned 0"
+      },
+      {
+        "source": "screen_off_logcat",
+        "line": 34071,
+        "text": "11-15 22:18:21.677  2749  3286 I ActivityManager: User 0 state changed from BOOTING to RUNNING_LOCKED"
+      },
+      {
+        "source": "screen_off_logcat",
+        "line": 34073,
+        "text": "11-15 22:18:21.677   925   948 I keystore2: system/security/keystore2/src/globals.rs:475 - wait_for_boot_completed done, triggering GC"
+      },
+      {
+        "source": "screen_off_logcat",
+        "line": 34077,
+        "text": "11-15 22:18:21.679  2749  3286 D LockSettingsService: Not unlocking CE storage for user 0 yet because user is secured"
+      }
+    ],
+    "data_assessment": "First captured boot mounted encrypted /data and verified DE policies. User0 reached RUNNING_LOCKED; LockSettings explicitly deferred CE because secured. No claim of failed credential unwrap or CE corruption.",
+    "qcrosvm": {
+      "evidence_line": 34898,
+      "abort_message": "/sys/kernel/load_guestvm_cpusys_vm/boot_guestvm path does not exist",
+      "scope": "Separate vendor guest-VM feature incompatibility; no evidence it killed PID1/system_server or directly caused screen-off."
+    },
+    "other_storage": {
+      "source": "initial_dmesg",
+      "lines": [
+        11721,
+        11722,
+        11723,
+        12968,
+        12969,
+        12970
+      ],
+      "device": "sda30",
+      "mount": "/mnt/rescue",
+      "label": "cache_file",
+      "observation": "EXT4 unchecked filesystem, bitmap/freecluster disagreement, allocationENOSPC and Datawillbelost warning. Real issue in rescue/cache mount; do not relabel it as userdata/FBE failure. No repair authorized or performed."
+    }
+  },
+  "unproven": [
+    "A citsensor native crash directly caused display shutdown or later USB disappearance.",
+    "A kernel panic, CFI fault, or SELinux enforcing mode is the cause of this callback SIGSEGV.",
+    "The 96byte local displayInfo structure is a kernel ioctl structure. It is a C++ vector element; the separately encoded OEM event-registration ioctl argument is12bytes.",
+    "All sensor/DSP functionality works once vendor.all.modules.ready=1. Moduleloader completion is distinct from runtime device/interface compatibility."
+  ],
+  "user_followup": {
+    "evidence_class": "Subsequent local machine snapshot plus user functional observation",
+    "source": "device-test/attempt-4/user-second-boot-20261115T142847Z/status.txt",
+    "kernel": "6.6.144-android15-8-g225ffe72c6f3-4k",
+    "boot_completed": "1",
+    "ce_available": "true",
+    "crypto_state": "encrypted",
+    "crypto_type": "file",
+    "user_report": "Originalpassword unlock accepted, personaldata usable.",
+    "limits": "Does not establish allHALs or suspend/resume stability."
+  },
+  "safe_next_steps_no_changes": [
+    "Compare second successful boot uname/build fingerprint/cmdline plus boot_completed,user0 state and CEavailable without collecting user file content.",
+    "Compare citsensor crash frequency/buildID, /dev/mi_display/disp_feature presence and identity, relevant mi_display sysfs nodes and HAL registration across failed/successful boot.",
+    "If interface is absent, audit matching Xiaomi OEM display feature implementation, event UAPI, DT and module configuration in the6.6 source before proposing an actual source fix; do not create dummy device nodes or fabricate event responses.",
+    "A source-level HAL guard that drops frames until displayInfo is available would prevent this particular emptyvector dereference, but requires source/provenance and behavior validation; it would not restore missing sensor/display functionality by itself. No binarypatch recommended or applied.",
+    "Keep SELinux enforcing, AVB and FBE settings; do not weaken policy globally, ignore strict module failures, or alter CE configuration on these observations.",
+    "Treat display/power timeout chain as a separate investigation with dumpsys/log timestamps, not an inferred consequence of sensor crash."
+  ],
+  "analysis_tool_limit": "REA open_binary successfully identified exact ELF; analyze_function unavailable: Windows Ghidra P0 rejectsELF, Hopper unsupportedhost, IDA unconfigured. Used existingWSL llvm-objdump/readelf for byte-exact static evidence; no decompiler/source equivalence claim.",
+  "successful_boot_counterexample": "second-boot-comparison.json: successful6.6 CEtrue boot still has51samecallbackcrashes; cannot claimthisHALfatalissufficientscreenoffcause."
+}

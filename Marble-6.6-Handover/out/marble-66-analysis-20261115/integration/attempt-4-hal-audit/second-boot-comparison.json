@@ -1,0 +1,307 @@
+{
+  "scope": "Local preserved firstboot wakefailure and secondboot success snapshots; no phone access or mutations.",
+  "count_caveat": "Logcat buffers cover different durations and overwrite noisy data. Counts are observations within each snapshot, not normalized failure rates.",
+  "snapshots": {
+    "first_boot_wake_failure": {
+      "directory": "device-test\\attempt-4\\wake-failure-142105Z",
+      "files": {
+        "backlight.txt": {
+          "bytes": 54,
+          "sha256": "c4592d78fab411439c470bdccce4f8d6fd31ecec1eed9dc498b6d6a9f5f37e8c",
+          "lines": 5
+        },
+        "logcat.txt": {
+          "bytes": 30860778,
+          "sha256": "d80b4d8a34f4bf0ffb528b2a16a0ef2493966828c2170f90b69c4f5a6d6c5c1c",
+          "lines": 191615
+        },
+        "dmesg.txt": {
+          "bytes": 2351739,
+          "sha256": "7e3b50c2fcdafd5df006917dec9d754cedc200df7f59f13d14f8c77303306ae3",
+          "lines": 20846
+        },
+        "power.txt": {
+          "bytes": 65508,
+          "sha256": "327ff2d623fb3d4671231d78663f01525bd233a9b226d6cc23e9e378fde3f748",
+          "lines": 1065
+        },
+        "display.txt": {
+          "bytes": 92499,
+          "sha256": "42e1516012f09d3cff8449e620c5f0c56e6b1c949c7be372984895e0c34fb648",
+          "lines": 1025
+        }
+      },
+      "evidence": {
+        "logcat.txt": {
+          "citsensor_sigsegv": {
+            "count": 19,
+            "first": {
+              "line": 8692,
+              "text": "11-15 22:18:09.165  2322  4843 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 4843 (mFrameBuffer), pid 2322 (citsensorservic)"
+            },
+            "last": {
+              "line": 43523,
+              "text": "11-15 22:20:36.629 14455 14508 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 14508 (mFrameBuffer), pid 14455 (citsensorservic)"
+            }
+          },
+          "all_fatal_signals": {
+            "count": 20,
+            "first": {
+              "line": 8692,
+              "text": "11-15 22:18:09.165  2322  4843 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 4843 (mFrameBuffer), pid 2322 (citsensorservic)"
+            },
+            "last": {
+              "line": 43523,
+              "text": "11-15 22:20:36.629 14455 14508 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 14508 (mFrameBuffer), pid 14455 (citsensorservic)"
+            }
+          },
+          "disp_feature_open_failed": {
+            "count": 3,
+            "first": {
+              "line": 65150,
+              "text": "11-15 22:20:41.580 14661 14661 E libsensor-D2SNotifier: open /dev/mi_display/disp_feature failed "
+            },
+            "last": {
+              "line": 65876,
+              "text": "11-15 22:20:41.705 14661 14661 E libsensor-displayInfoManager: open /dev/mi_display/disp_feature failed"
+            }
+          },
+          "sscrpcd_domain2_enoent": {
+            "count": 2864,
+            "first": {
+              "line": 43577,
+              "text": "11-15 22:20:37.367   941   941 E sscrpcd : vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2917: Error 0x0: open_device_node failed for domain ID 2, sess ID 0 (errno 2, No such file or directory)"
+            },
+            "last": {
+              "line": 191610,
+              "text": "11-15 22:21:07.332   941   941 E sscrpcd : vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2917: Error 0x0: open_device_node failed for domain ID 2, sess ID 0 (errno 2, No such file or directory)"
+            }
+          }
+        },
+        "dmesg.txt": {
+          "sda30_bitmap_error": {
+            "count": 1,
+            "first": {
+              "line": 12968,
+              "text": "[    5.855215] EXT4-fs error (device sda30): ext4_mb_generate_buddy:1244: group 0, block bitmap and bg descriptor inconsistent: 32695 vs 32696 free clusters"
+            },
+            "last": {
+              "line": 12968,
+              "text": "[    5.855215] EXT4-fs error (device sda30): ext4_mb_generate_buddy:1244: group 0, block bitmap and bg descriptor inconsistent: 32695 vs 32696 free clusters"
+            }
+          }
+        },
+        "power.txt": [
+          {
+            "line": 7,
+            "text": "mWakefulness=Dozing"
+          },
+          {
+            "line": 39,
+            "text": "mLastSleepReason=timeout"
+          },
+          {
+            "line": 77,
+            "text": "mScreenOffTimeoutSetting=600000"
+          },
+          {
+            "line": 82,
+            "text": "mUserActivityTimeoutOverrideFromWindowManager=10000"
+          }
+        ],
+        "display.txt": [
+          {
+            "line": 291,
+            "text": "mScreenState=OFF"
+          },
+          {
+            "line": 292,
+            "text": "mScreenBrightness=0.0"
+          }
+        ]
+      }
+    },
+    "second_boot_unlocked_success": {
+      "directory": "device-test\\attempt-4\\user-second-boot-20261115T142847Z",
+      "files": {
+        "status.txt": {
+          "bytes": 234,
+          "sha256": "795ea26669632aaa92d2c2b93a4c699344afc721779c28f2876bcc2d3b388a68",
+          "lines": 11
+        },
+        "logcat.txt": {
+          "bytes": 30038114,
+          "sha256": "cc0a145ed724a2a8e3052843060bfc04252d06686480b56dde23fc86e99931e8",
+          "lines": 185117
+        },
+        "dmesg.txt": {
+          "bytes": 2380548,
+          "sha256": "19d0a680abc00458f3c17bb999d384867603fc5bc385b3e6fb8befdb8b8ad3de",
+          "lines": 18288
+        },
+        "crash.txt": {
+          "bytes": 228599,
+          "sha256": "e0cdfa8c5421caad9d42a8dd13133eb6da1af41092b76909355ba039b692e770",
+          "lines": 1679
+        },
+        "power.txt": {
+          "bytes": 310572,
+          "sha256": "956ae42774be9a96644bb159ed7a02323199563b12ec4ba77990663439d36105",
+          "lines": 3814
+        },
+        "display.txt": {
+          "bytes": 80952,
+          "sha256": "afe89773dfe280803b6f2a05ed4cdaa1fad4da474e70adc5e631c69fd0db5aea",
+          "lines": 1033
+        }
+      },
+      "evidence": {
+        "status.txt": [
+          "uid=0(root) gid=0(root) groups=0(root) context=u:r:ksu:s0",
+          " 22:28:46 up 5 min,  0 users,  load average: 5.19, 5.13, 2.53",
+          "6.6.144-android15-8-g225ffe72c6f3-4k",
+          "734895ae-5d38-43d0-9edd-7dae3d477953",
+          "1",
+          "true",
+          "1",
+          "stopped",
+          "stopped",
+          "encrypted",
+          "file"
+        ],
+        "logcat.txt": {
+          "citsensor_sigsegv": {
+            "count": 51,
+            "first": {
+              "line": 2713,
+              "text": "11-15 22:24:30.148 12056 12263 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 12263 (mFrameBuffer), pid 12056 (citsensorservic)"
+            },
+            "last": {
+              "line": 183090,
+              "text": "11-15 22:28:48.688   356   428 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 428 (mFrameBuffer), pid 356 (citsensorservic)"
+            }
+          },
+          "all_fatal_signals": {
+            "count": 53,
+            "first": {
+              "line": 2713,
+              "text": "11-15 22:24:30.148 12056 12263 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 12263 (mFrameBuffer), pid 12056 (citsensorservic)"
+            },
+            "last": {
+              "line": 183090,
+              "text": "11-15 22:28:48.688   356   428 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 428 (mFrameBuffer), pid 356 (citsensorservic)"
+            }
+          },
+          "disp_feature_open_failed": {
+            "count": 18,
+            "first": {
+              "line": 46982,
+              "text": "11-15 22:28:21.474 31733 31733 E libsensor-D2SNotifier: open /dev/mi_display/disp_feature failed "
+            },
+            "last": {
+              "line": 171548,
+              "text": "11-15 22:28:46.495   356   356 E libsensor-displayInfoManager: open /dev/mi_display/disp_feature failed"
+            }
+          },
+          "sscrpcd_domain2_enoent": {
+            "count": 2820,
+            "first": {
+              "line": 36697,
+              "text": "11-15 22:28:19.651   902   902 E sscrpcd : vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2917: Error 0x0: open_device_node failed for domain ID 2, sess ID 0 (errno 2, No such file or directory)"
+            },
+            "last": {
+              "line": 185005,
+              "text": "11-15 22:28:49.039   902   902 E sscrpcd : vendor/qcom/proprietary/adsprpc/src/fastrpc_apps_user.c:2917: Error 0x0: open_device_node failed for domain ID 2, sess ID 0 (errno 2, No such file or directory)"
+            }
+          }
+        },
+        "dmesg.txt": {
+          "sda30_bitmap_error": {
+            "count": 1,
+            "first": {
+              "line": 6115,
+              "text": "[    5.054708] EXT4-fs error (device sda30): ext4_mb_generate_buddy:1244: group 0, block bitmap and bg descriptor inconsistent: 32695 vs 32696 free clusters"
+            },
+            "last": {
+              "line": 6115,
+              "text": "[    5.054708] EXT4-fs error (device sda30): ext4_mb_generate_buddy:1244: group 0, block bitmap and bg descriptor inconsistent: 32695 vs 32696 free clusters"
+            }
+          }
+        },
+        "crash.txt": {
+          "citsensor_sigsegv": {
+            "count": 51,
+            "first": {
+              "line": 2,
+              "text": "11-15 22:24:30.148 12056 12263 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 12263 (mFrameBuffer), pid 12056 (citsensorservic)"
+            },
+            "last": {
+              "line": 1649,
+              "text": "11-15 22:28:48.688   356   428 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 428 (mFrameBuffer), pid 356 (citsensorservic)"
+            }
+          },
+          "all_fatal_signals": {
+            "count": 53,
+            "first": {
+              "line": 2,
+              "text": "11-15 22:24:30.148 12056 12263 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 12263 (mFrameBuffer), pid 12056 (citsensorservic)"
+            },
+            "last": {
+              "line": 1649,
+              "text": "11-15 22:28:48.688   356   428 F libc    : Fatal signal 11 (SIGSEGV), code 1 (SEGV_MAPERR), fault addr 0xffffffffffffffa0 in tid 428 (mFrameBuffer), pid 356 (citsensorservic)"
+            }
+          }
+        },
+        "power.txt": [
+          {
+            "line": 7,
+            "text": "mWakefulness=Awake"
+          },
+          {
+            "line": 39,
+            "text": "mLastSleepReason=application"
+          },
+          {
+            "line": 77,
+            "text": "mScreenOffTimeoutSetting=600000"
+          },
+          {
+            "line": 82,
+            "text": "mUserActivityTimeoutOverrideFromWindowManager=-1"
+          }
+        ],
+        "display.txt": [
+          {
+            "line": 312,
+            "text": "mScreenState=ON"
+          },
+          {
+            "line": 313,
+            "text": "mScreenBrightness=0.09942313"
+          }
+        ]
+      },
+      "citsensor_top_frames": {
+        "00000000000ad18c  /vendor/lib64/hw/vendor.xiaomi.sensor.citsensorservice@2.0-impl.so (algo::frameBufferCallback(unsigned char*, int, int, int, int)+104) (BuildId: f8761d6684c20373a168a3cd5fd1d68c)": 51
+      }
+    }
+  },
+  "confirmed_conclusions": [
+    "Successfulsecondboot status independently shows6.6.144-android15-8-g225ffe72c6f3-4k, boot_completed1, CEtrue, encrypted/file. User also confirms originalpassword and personaldata usable.",
+    "Same citsensor callback crash PC0xad18c/fault-0x60 occurs51times in successfulboot,19times in firstwakefailure snapshot. All51 successfulboot topframes match originalHAL BuildIdf8761d6684c20373a168a3cd5fd1d68c.",
+    "disp_featureopenfailure and sscrpcd domain2ENOENT persist in unlockedAwake successfulboot; these defects are not sufficient alone to explain screenoff or failure to unlock. This does not prove they cannot contribute to other failures.",
+    "sda30rescueEXT4bitmap error exists in bothboots; no inference of userdataFBE failure.",
+    "Firstsnapshot framework Dozing/timeout,displayOFF/brightness0,WM timeoutoverride10000; successAwake,displayON/brightness0.09942313,override-1. Need firstboot lockscreen/power input/wake transition evidence to explain this divergence.",
+    "Successfulsnapshot also contains2native fatal signals in camera provider. Boot/data acceptance does not establish camera or allHAL functionality."
+  ],
+  "not_proven": [
+    "Why WM applied10000ms override in firstboot; lockscreen policy is a hypothesis until corresponding window/keyguard/power logs establish it.",
+    "Whether a driver suspend/resume fault, sensor failure, user activity, or independent USB issue caused the later observed disconnect.",
+    "Full battery/suspend/resume/camera/audio/network acceptance."
+  ],
+  "recommended_next_readonly_evidence": [
+    "Correlate firstboot goToSleep/wakeUp/requestPowerState/keyguard/WM timeoutoverride transitions around22:18–22:21; successfulboot corresponding transitions if retained.",
+    "After user confirms state, preserve getprop/uname, runtimePower/Display/Window and precise USBhost enumeration on any recurrence; do not attribute USB loss to one HAL crash solely by coexistence.",
+    "For HAL source repair planning, identify actual FastRPC device names/domain mapping and Xiaomi displayevent UAPI from matching source; no disabling SELinux, dummy device nodes or CE changes."
+  ]
+}

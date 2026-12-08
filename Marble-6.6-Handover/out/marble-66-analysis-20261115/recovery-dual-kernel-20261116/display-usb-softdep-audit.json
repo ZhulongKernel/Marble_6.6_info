@@ -1,0 +1,94 @@
+{
+  "status": "STATIC_HARD_AND_PRE_SOFTDEP_CLOSURE",
+  "roots": [
+    "msm_drm.ko",
+    "dwc3-msm.ko",
+    "phy-msm-snps-eusb2.ko",
+    "phy-msm-ssusb-qmp.ko",
+    "repeater-i2c-eusb2.ko",
+    "ucsi_qti_glink.ko"
+  ],
+  "ordered": [
+    "spmi-pmic-arb.ko",
+    "msm_ext_display.ko",
+    "qmi_helpers.ko",
+    "qcom_pdr_msg.ko",
+    "qcom_hwspinlock.ko",
+    "smem.ko",
+    "qcom_smd.ko",
+    "debug_symbol.ko",
+    "gh_msgq.ko",
+    "gh_dbl.ko",
+    "gh_arm_drv.ko",
+    "gh_rm_drv.ko",
+    "minidump.ko",
+    "qcom_ipc_logging.ko",
+    "qcom_glink.ko",
+    "qcom_glink_smem.ko",
+    "rproc_qcom_common.ko",
+    "pdr_interface.ko",
+    "qti_pmic_glink.ko",
+    "altmode-glink.ko",
+    "qcom-scm.ko",
+    "secure_buffer.ko",
+    "mem_buf_dev.ko",
+    "smcinvoke_dlkm.ko",
+    "hdcp_qseecom_dlkm.ko",
+    "drm_display_helper.ko",
+    "mdt_loader.ko",
+    "gunyah_loader.ko",
+    "gh_irq_lend.ko",
+    "gh_mem_notifier.ko",
+    "cmd-db.ko",
+    "qcom_rpmh.ko",
+    "msm_dma_iommu_mapping.ko",
+    "phy-generic.ko",
+    "phy-msm-snps-hs.ko",
+    "phy-msm-ssusb-qmp.ko",
+    "eud.ko",
+    "repeater.ko",
+    "qti-regmap-debugfs.ko",
+    "repeater-i2c-eusb2.ko",
+    "phy-msm-snps-eusb2.ko",
+    "redriver.ko",
+    "proxy-consumer.ko",
+    "debug-regulator.ko",
+    "gdsc-regulator.ko",
+    "clk-qcom.ko",
+    "dwc3-msm.ko",
+    "llcc-qcom.ko",
+    "msm-mmrm.ko",
+    "qcom_iommu_util.ko",
+    "panel_event_notifier.ko",
+    "ucsi_qti_glink.ko",
+    "fsa4480-i2c.ko",
+    "qcom-pdc.ko",
+    "pinctrl-msm.ko",
+    "msm_drm.ko"
+  ],
+  "pre_softdeps": {
+    "smem.ko": [
+      "qcom_hwspinlock.ko"
+    ],
+    "dwc3-msm.ko": [
+      "phy-generic.ko",
+      "phy-msm-snps-hs.ko",
+      "phy-msm-ssusb-qmp.ko",
+      "eud.ko"
+    ],
+    "phy-msm-snps-eusb2.ko": [
+      "repeater-i2c-eusb2.ko"
+    ],
+    "pinctrl-msm.ko": [
+      "qcom-pdc.ko"
+    ]
+  },
+  "experimental_device_order": {
+    "dwc3-msm.ko": [
+      "repeater-i2c-eusb2.ko",
+      "phy-msm-snps-eusb2.ko"
+    ]
+  },
+  "builtin_softdeps": [],
+  "warning": "Module dependency closure cannot prove hardware probe completion or correct load ordering for undeclared dependencies."
+}
